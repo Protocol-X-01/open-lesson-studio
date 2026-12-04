@@ -1,0 +1,176 @@
+[
+  {
+    "title": "One for each",
+    "question": "Is there a cup for every person?",
+    "teaching": "Give each person one cup. You can draw a line from each person to a cup. See what is left.",
+    "example": "Three friends sit down. There are four cups. Give each friend one cup. One cup is left.",
+    "steps": [
+      {
+        "prompt": "Four people sit down. There are three cups. What do they need?",
+        "choices": [
+          {"text": "One more person", "feedback": "A new person needs a cup too. Try giving out the three cups first.", "correct": false},
+          {"text": "One more cup", "feedback": "Three people get a cup. The fourth person needs one too.", "correct": true},
+          {"text": "Three more cups", "feedback": "Three people already have cups. Count the people still waiting.", "correct": false}
+        ],
+        "hint": "Hold up four fingers. Tap one finger for each cup."
+      },
+      {
+        "prompt": "Five socks lie far apart. Five pegs sit close together. Can you put one peg on each sock?",
+        "choices": [
+          {"text": "Yes, they match.", "feedback": "Each of the five socks gets one of the five pegs.", "correct": true},
+          {"text": "No, the socks make a longer row.", "feedback": "Sliding socks apart makes the row longer. Count the socks again.", "correct": false},
+          {"text": "Only if you get another peg.", "feedback": "Pair the pegs and socks one at a time. The fifth peg goes on the fifth sock.", "correct": false}
+        ],
+        "hint": "Picture sliding the pegs over, one at a time."
+      }
+    ],
+    "reflect": "Show or tell how to check whether everyone at a table has a spoon.",
+    "rubric": ["Give each person one spoon, or draw lines to make pairs.", "Look for a person still waiting or a spoon left over."],
+    "takeaway": "Make pairs to see if there is one for each."
+  },
+  {
+    "title": "Same share, different counts",
+    "question": "Can two rows have the same share of seats full when one row is longer?",
+    "teaching": "Write the number of full seats over the total number of seats. If you multiply both numbers by the same factor, the fraction still describes the same share.",
+    "example": "Three out of five seats in a row are full. Put two rows like that together. Now six out of ten seats are full. The number of people doubled, and the fraction stayed the same.",
+    "steps": [
+      {
+        "prompt": "Three of eight places at a table are taken. A larger table has 24 places. How many must be taken for the same share?",
+        "choices": [
+          {"text": "3 places", "feedback": "With only three places taken, the bigger table would look much emptier. Scale the taken count along with the total.", "correct": false},
+          {"text": "19 places", "feedback": "Adding 16 to both counts leaves five empty seats at each table. The question asks for the same fraction taken.", "correct": false},
+          {"text": "9 places", "feedback": "The new table fits three groups of eight. Three taken places in each group gives nine.", "correct": true}
+        ],
+        "hint": "How many groups of eight fit into 24?"
+      },
+      {
+        "prompt": "Sam has read 6 pages, which is two fifths of a booklet. How many pages are in the whole booklet?",
+        "choices": [
+          {"text": "12 pages", "feedback": "Six out of twelve is a half. Try splitting the six read pages into two equal parts.", "correct": false},
+          {"text": "15 pages", "feedback": "One fifth is three pages. All five fifths make fifteen pages.", "correct": true},
+          {"text": "30 pages", "feedback": "Thirty would make six pages one fifth. Here six pages already fills two fifths.", "correct": false}
+        ],
+        "hint": "Draw five equal boxes. The first two boxes together hold six pages."
+      }
+    ],
+    "reflect": "Make up two different-sized booklets that are both three quarters read. Give the read count and total for each.",
+    "rubric": ["Choose two different totals that are multiples of four.", "For each total, divide it into four equal parts and count three parts as read."],
+    "takeaway": "Scaling the part and the whole by the same factor keeps the share fixed."
+  },
+  {
+    "title": "Which share is larger?",
+    "question": "How can you compare results when one group had more tries?",
+    "teaching": "Divide the number of successes by the number of tries. The bottom number of that fraction, the denominator, tells you how many tries there were. A percentage puts both shares on a scale of 100.",
+    "example": "In one seed tray, 9 of 12 seeds grew. That is 75%. In another, 12 of 20 grew. That is 60%. The first tray had the higher share grow.",
+    "steps": [
+      {
+        "prompt": "The north locker bank has 8 of 10 lockers in use. The south bank has 14 of 20 in use. Which bank has a larger share in use?",
+        "choices": [
+          {"text": "North", "feedback": "North is 80% in use. South is 70% in use.", "correct": true},
+          {"text": "South", "feedback": "Fourteen is the larger count. South also has twice as many lockers. Compare both banks out of twenty.", "correct": false},
+          {"text": "They are equal.", "feedback": "Eight out of ten equals sixteen out of twenty. Compare sixteen with fourteen.", "correct": false}
+        ],
+        "hint": "Write 8 out of 10 as an equivalent share out of 20."
+      },
+      {
+        "prompt": "Two buses ran 10 and 30 trips. The first was on time for 9 trips and the second for 15. What share of all 40 trips was on time?",
+        "choices": [
+          {"text": "70%", "feedback": "Seventy is halfway between the two bus percentages. The second bus made three times as many trips, so each bus cannot count equally here.", "correct": false},
+          {"text": "50%", "feedback": "That describes the second bus alone. Include the first bus's nine on-time trips too.", "correct": false},
+          {"text": "60%", "feedback": "There were 24 on-time trips out of 40. That is 60%.", "correct": true}
+        ],
+        "hint": "Count how many trips were on time across both buses before dividing."
+      }
+    ],
+    "reflect": "One team says it finished more jobs. What else do you need to compare the share each team finished?",
+    "rubric": ["Ask for each team's completed count and total assigned count.", "Divide completed jobs by assigned jobs for each team."],
+    "takeaway": "Keep each count with its denominator. To combine groups, add their counts and their totals."
+  },
+  {
+    "title": "What does at least one mean?",
+    "question": "How likely are you to see an event at least once in several tries?",
+    "teaching": "The opposite of at least one is none. For independent tries, multiply the chances of missing on each try to find the chance of none. Subtract that result from one.",
+    "example": "A spinner lands on green with probability 0.2 each time. Two independent spins both miss green with probability 0.8 × 0.8 = 0.64. The chance of at least one green is 1 − 0.64 = 0.36.",
+    "steps": [
+      {
+        "prompt": "You toss a fair coin three independent times. What is the chance of at least one head?",
+        "choices": [
+          {"text": "1/8", "feedback": "One eighth is the chance of three tails. That is the only outcome that misses every time.", "correct": false},
+          {"text": "3/8", "feedback": "Three eighths counts exactly one head. Two or three heads also meet the question's condition.", "correct": false},
+          {"text": "7/8", "feedback": "The chance of three tails is 1/2 × 1/2 × 1/2 = 1/8. All other outcomes include a head.", "correct": true}
+        ],
+        "hint": "Which three-toss sequence has no heads at all?"
+      },
+      {
+        "prompt": "A bag holds two star cards and three plain cards. You draw two cards without putting the first back. Which calculation gives the chance of at least one star?",
+        "choices": [
+          {"text": "1 − (3/5 × 2/4)", "feedback": "To miss twice, the first card must be plain and the second must be one of the two plain cards left. The star chance is 7/10.", "correct": true},
+          {"text": "1 − (3/5 × 3/5)", "feedback": "After drawing a plain card, four cards remain and two are plain. The miss probability changes.", "correct": false},
+          {"text": "2/5 × 1/4", "feedback": "That is the chance of two stars. A star followed by a plain card also counts.", "correct": false}
+        ],
+        "hint": "Imagine the first card was plain. Count the plain cards and the total cards left."
+      }
+    ],
+    "reflect": "Would putting the first card back change your calculation? Explain what happens to the second draw.",
+    "rubric": ["After replacement and mixing, three of the five cards are plain again.", "The chance of at least one star becomes 1 − (3/5 × 3/5), or 16/25."],
+    "takeaway": "Calculate the chance of missing every time, checking what each earlier result changes about the next try."
+  },
+  {
+    "title": "How much can a sample tell us?",
+    "question": "How precisely can a sample estimate a share?",
+    "teaching": "For independent random observations, a sample share p has an estimated standard error of √[p(1−p)/n], where n is the sample size. With plenty of observations in both categories, about two standard errors on either side gives an approximate 95% confidence interval.",
+    "example": "In a large batch, a random sample of 100 tiles contains 50 blue tiles. The estimated standard error is √(0.5 × 0.5 / 100) = 0.05. The approximate interval for the batch's blue share is 40% to 60%.",
+    "steps": [
+      {
+        "prompt": "Suppose an independent random sample of 400 tiles is also 50% blue. What happens to the approximate margin on each side?",
+        "choices": [
+          {"text": "It shrinks to 2.5 percentage points.", "feedback": "Four times as many observations divides the variance by four. Take the square root to find the change in standard error.", "correct": false},
+          {"text": "It shrinks to 5 percentage points.", "feedback": "The estimated standard error falls from 0.05 to 0.025. Twice that is 0.05, or five percentage points.", "correct": true},
+          {"text": "It stays at 10 percentage points.", "feedback": "The observed share is unchanged, but n appears in the denominator. More independent observations narrow the interval.", "correct": false}
+        ],
+        "hint": "Look at where the square root sits in the formula."
+      },
+      {
+        "prompt": "A library asks the first 400 visitors on Monday whether Sunday hours suit them. Which claim about all library members is justified?",
+        "choices": [
+          {"text": "The answers describe those visitors. Member-wide support is uncertain.", "feedback": "Monday arrival selects who gets asked. Members who cannot visit then may have different preferences.", "correct": true},
+          {"text": "Four hundred replies guarantee a representative sample.", "feedback": "The size says how many replied. It does not tell us how members who miss Monday mornings would answer.", "correct": false},
+          {"text": "A standard-error interval accounts for the choice of Monday visitors.", "feedback": "That interval models chance variation under a sampling assumption. It does not measure differences between Monday visitors and other members.", "correct": false}
+        ],
+        "hint": "Imagine a member who works every Monday. Could they have been asked?"
+      }
+    ],
+    "reflect": "What would you change about the library survey before estimating support across all members?",
+    "rubric": ["Draw a random sample from a list covering the full membership.", "Explain how missing replies could still affect the estimate."],
+    "takeaway": "Sample size affects precision. Who gets sampled affects whose preferences the estimate can represent."
+  },
+  {
+    "title": "When totals reverse the ranking",
+    "question": "Which comparison answers a decision about a new mix of cases?",
+    "teaching": "A pooled rate gives each subgroup weight according to its frequency. If groups face different mixes of easy and hard cases, their pooled ranking can reverse the ranking within every subgroup. This is Simpson's paradox. Standardize by applying the same target weights to both groups.",
+    "example": "Two repair desks report same-day fixes. On simple jobs, A fixed 9/10 and B fixed 72/90. On complex jobs, A fixed 54/90 and B fixed 5/10. A leads in both strata, 90% to 80% and 60% to 50%. Overall A fixed 63/100 and B fixed 77/100.",
+    "steps": [
+      {
+        "prompt": "A planner expects half simple jobs and half complex jobs at each desk. If the reported subgroup rates hold, what rates should the planner use?",
+        "choices": [
+          {"text": "A 63% and B 77%", "feedback": "Those rates describe the historical mixes. Only 10% of A's past jobs were simple, while 90% of B's were simple.", "correct": false},
+          {"text": "A 90% and B 80%", "feedback": "Those are the rates for simple jobs. Complex jobs make up half the planned work.", "correct": false},
+          {"text": "A 75% and B 65%", "feedback": "Equal weights give A (90% + 60%)/2 = 75% and B (80% + 50%)/2 = 65%.", "correct": true}
+        ],
+        "hint": "Picture each desk receiving 50 simple jobs and 50 complex jobs."
+      },
+      {
+        "prompt": "Two processes differ by file type. On small files X succeeds 70% and Y 80%. On large files X succeeds 90% and Y 75%. If rates hold, when does X have the higher overall rate at a common mix?",
+        "choices": [
+          {"text": "When large files exceed 40% of the mix.", "feedback": "With large-file share q, X's advantage in percentage points is −10(1−q) + 15q. It is positive above q = 0.40.", "correct": true},
+          {"text": "When large files exceed 60% of the mix, and only then.", "feedback": "Try a 50/50 mix. X reaches 80% and Y reaches 77.5%, so X already leads there.", "correct": false},
+          {"text": "At every mix because X has the best single rate.", "feedback": "With only small files, Y leads by ten percentage points. One subgroup's best rate cannot settle the overall comparison.", "correct": false}
+        ],
+        "hint": "Find the large-file share where a 15-point gain on large files balances a 10-point loss on small files."
+      }
+    ],
+    "reflect": "A manager calls A the better repair desk for the coming year. What would you check before endorsing that claim?",
+    "rubric": ["Specify the target job mix and check whether historical rates can plausibly carry over.", "Consider sampling uncertainty and differences within job categories before attributing the gap to the desk."],
+    "takeaway": "Name the target mix, apply it to both groups, and check which conclusions rely on the subgroup rates carrying over."
+  }
+]

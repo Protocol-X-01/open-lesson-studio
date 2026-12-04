@@ -1,0 +1,338 @@
+[
+  {
+    "title": "Can water change shape?",
+    "question": "What happens to the shape of water when we pour it?",
+    "teaching": "Put a little water in a cup. Tip it into a bowl. Watch the water run and spread. A solid block keeps its own shape when you move it.",
+    "example": "A round cup holds water and a red bead. Pour them into a square dish. The water spreads into the dish. The bead stays round.",
+    "steps": [
+      {
+        "prompt": "What keeps its own shape in the dish?",
+        "choices": [
+          {
+            "text": "The water",
+            "feedback": "The water runs into the space around it.",
+            "correct": false
+          },
+          {
+            "text": "The bead",
+            "feedback": "Yes. You can lift the bead and see that it is still round.",
+            "correct": true
+          },
+          {
+            "text": "Both of them",
+            "feedback": "Look at the edge of the water. It has spread out since it left the cup.",
+            "correct": false
+          }
+        ],
+        "hint": "Picture picking each one up with your fingers."
+      },
+      {
+        "prompt": "A small stone and some milk go into new cups. Which one takes the shape of its cup?",
+        "choices": [
+          {
+            "text": "The stone",
+            "feedback": "A stone can roll to one side and still keep its shape.",
+            "correct": false
+          },
+          {
+            "text": "Neither one",
+            "feedback": "Try picturing the milk running across the bottom of its cup.",
+            "correct": false
+          },
+          {
+            "text": "The milk",
+            "feedback": "Yes. Like water, milk flows and fits the space around it.",
+            "correct": true
+          }
+        ],
+        "hint": "Imagine tipping each cup a little."
+      }
+    ],
+    "reflect": "Name one thing that flows and one that keeps its shape.",
+    "rubric": [
+      "I named a liquid that flows.",
+      "I named a solid that keeps its shape when moved."
+    ],
+    "takeaway": "You can learn about a material by watching what happens when you move it."
+  },
+  {
+    "title": "Follow a water droplet",
+    "question": "Where does the water on the outside of a cold bottle come from?",
+    "teaching": "Air can contain water vapour, an invisible gas. When that vapour cools enough at a surface, some becomes liquid drops. That change is called condensation. Liquid water becoming vapour at its surface is called evaporation.",
+    "example": "A sealed bottle comes out of the fridge. Its outside is dry at first. A minute later, tiny drops cover it. Water vapour in the room air cooled on the bottle.",
+    "steps": [
+      {
+        "prompt": "Where did those drops come from?",
+        "choices": [
+          {
+            "text": "Water vapour in the air",
+            "feedback": "Yes. The bottle provided a cold surface for the vapour to condense on.",
+            "correct": true
+          },
+          {
+            "text": "Water soaking through the plastic",
+            "feedback": "Drops also form on a cold, sealed metal can. Look for a source outside the container.",
+            "correct": false
+          },
+          {
+            "text": "Air turning entirely into water",
+            "feedback": "Air contains several gases. The water vapour is the part that condensed.",
+            "correct": false
+          }
+        ],
+        "hint": "The cap is closed. What touched the cold outside?"
+      },
+      {
+        "prompt": "A puddle shrinks on a warm day and the drains are blocked. Which change could explain it?",
+        "choices": [
+          {
+            "text": "Condensation from the surrounding air",
+            "feedback": "That would add liquid water to the surface.",
+            "correct": false
+          },
+          {
+            "text": "Evaporation from the puddle",
+            "feedback": "Yes. Some liquid water leaves the surface as vapour, even below boiling point.",
+            "correct": true
+          },
+          {
+            "text": "Freezing at the surface",
+            "feedback": "Freezing produces solid water. It does not carry water away as vapour.",
+            "correct": false
+          }
+        ],
+        "hint": "Which way is the water moving between liquid and gas?"
+      }
+    ],
+    "reflect": "Trace a drop from a wet towel to a cold window. Name the two changes.",
+    "rubric": [
+      "I used evaporation when water left the towel.",
+      "I used condensation when liquid formed on the window."
+    ],
+    "takeaway": "Follow water from one state to the next before naming the change."
+  },
+  {
+    "title": "Account for energy in heating",
+    "question": "What energy reaches a sample of water as its temperature rises?",
+    "teaching": "For a material with no change of state, the change in thermal energy is mass × specific heat capacity × temperature change. Match kilograms, joules and degrees Celsius. An electrical heater may supply more energy than the sample gains.",
+    "example": "Imagine 0.50 kg of water warms from 20 °C to 24 °C. Using 4,200 J per kilogram per degree, the water gains 0.50 × 4,200 × 4 = 8,400 J.",
+    "steps": [
+      {
+        "prompt": "The heater supplied 10,000 J. Which interpretation fits the measurements?",
+        "choices": [
+          {
+            "text": "The water gained 10,000 J",
+            "feedback": "The temperature change accounts for 8,400 J in the water itself.",
+            "correct": false
+          },
+          {
+            "text": "The missing energy was destroyed",
+            "feedback": "Energy can spread into the cup and the room while the water warms.",
+            "correct": false
+          },
+          {
+            "text": "The water gained 8,400 J and 1,600 J went elsewhere, assuming accurate readings.",
+            "feedback": "Yes. Some input can warm the cup or surroundings. Subtract the water's gain from the input.",
+            "correct": true
+          }
+        ],
+        "hint": "The heater, cup and room can all exchange energy."
+      },
+      {
+        "prompt": "A 2 kg metal block with specific heat capacity 500 J/kg °C gains 3,000 J. How much does it warm, with no change of state?",
+        "choices": [
+          {
+            "text": "3 °C",
+            "feedback": "Yes. Heating this block by one degree takes 1,000 J, so 3,000 J raises it three degrees.",
+            "correct": true
+          },
+          {
+            "text": "6 °C",
+            "feedback": "Dividing by 500 leaves out the block's mass of 2 kg.",
+            "correct": false
+          },
+          {
+            "text": "1.5 °C",
+            "feedback": "The full block requires 2 × 500 = 1,000 J per degree. Try dividing 3,000 by 1,000.",
+            "correct": false
+          }
+        ],
+        "hint": "Rearrange the equation by dividing the energy by mass × specific heat capacity."
+      }
+    ],
+    "reflect": "Two equal masses of different materials receive equal energy. Why might one warm more?",
+    "rubric": [
+      "I connected a smaller specific heat capacity with a larger temperature change.",
+      "I stated an assumption about losses or a change of state."
+    ],
+    "takeaway": "Count the energy entering the material and keep its mass and temperature change in the calculation."
+  },
+  {
+    "title": "Find a half-life in noisy data",
+    "question": "How do you estimate half-life when a detector also counts background events?",
+    "teaching": "Half-life is the time for the expected number of undecayed nuclei to halve. The expected count rate from a source falls in the same way under fixed detection conditions. Subtract the background rate before comparing. Real counts fluctuate, so repeated counts help.",
+    "example": "A detector reads 180 counts per minute at noon and 100 an hour later. Background averages 20 per minute. The source rates are 160 and 80 per minute, suggesting a half-life of one hour.",
+    "steps": [
+      {
+        "prompt": "At 2 pm what total rate does this model predict?",
+        "choices": [
+          {
+            "text": "50 per minute",
+            "feedback": "Halving the combined reading would also halve the background, which is steady here.",
+            "correct": false
+          },
+          {
+            "text": "60 per minute",
+            "feedback": "Yes. The source contributes 40 and the background contributes 20.",
+            "correct": true
+          },
+          {
+            "text": "40 per minute",
+            "feedback": "That is the source rate. The detector also records the background.",
+            "correct": false
+          }
+        ],
+        "hint": "Halve the 1 pm source rate, then add back the steady background."
+      },
+      {
+        "prompt": "A fluorescent signal halves every 3 minutes. A fixed sensor offset adds 5 units. A reading starts at 85. What reading is expected after 6 minutes?",
+        "choices": [
+          {
+            "text": "21.25 units",
+            "feedback": "That halves the fixed offset twice along with the signal.",
+            "correct": false
+          },
+          {
+            "text": "20 units",
+            "feedback": "That is the remaining signal. The sensor still adds its offset.",
+            "correct": false
+          },
+          {
+            "text": "25 units",
+            "feedback": "Yes. The signal goes from 80 to 40 to 20. Adding the offset gives 25.",
+            "correct": true
+          }
+        ],
+        "hint": "Separate the decaying signal from the offset for two half-lives."
+      }
+    ],
+    "reflect": "Explain why a single slightly higher reading during a decay experiment need not overturn the model.",
+    "rubric": [
+      "I distinguished a random count from its expected rate.",
+      "I suggested repeated or longer measurements while keeping conditions comparable."
+    ],
+    "takeaway": "Apply a decay law to the changing signal and model the background separately."
+  },
+  {
+    "title": "Scale the time for diffusion",
+    "question": "If a distance doubles, how does a typical diffusion time change?",
+    "teaching": "In one-dimensional, unbiased diffusion with a constant diffusion coefficient D, the mean squared displacement is 2Dt. Set the root-mean-square displacement to a distance L to obtain the scale t = L²/(2D). This describes a spread of trajectories, not a fixed arrival time.",
+    "example": "For a tracer with D = 2 mm²/s, an RMS displacement of 4 mm takes 16/(2 × 2) = 4 s. An RMS displacement of 8 mm takes 64/4 = 16 s.",
+    "steps": [
+      {
+        "prompt": "If viscosity changes so that D halves at the same distance, what happens to this time scale?",
+        "choices": [
+          {
+            "text": "It doubles.",
+            "feedback": "Yes. A smaller diffusion coefficient means slower spreading and twice the time for the same RMS displacement.",
+            "correct": true
+          },
+          {
+            "text": "It halves.",
+            "feedback": "A lower coefficient reduces the rate of spreading. Revisit where D appears.",
+            "correct": false
+          },
+          {
+            "text": "It increases fourfold.",
+            "feedback": "The square applies to distance. D appears to the first power.",
+            "correct": false
+          }
+        ],
+        "hint": "Keep L² fixed and look at the denominator."
+      },
+      {
+        "prompt": "Tracer in a tube also rides a steady current. Why could a pure-diffusion estimate miss the time to a downstream sensor?",
+        "choices": [
+          {
+            "text": "A detector requires every tracer particle to follow the same path.",
+            "feedback": "A detector measures particles that reach it. Their paths may differ.",
+            "correct": false
+          },
+          {
+            "text": "A current carries the centre of the tracer cloud downstream.",
+            "feedback": "Yes. Advection shifts the mean position while diffusion broadens the cloud. Arrival depends on both.",
+            "correct": true
+          },
+          {
+            "text": "Diffusion stops when there is a current.",
+            "feedback": "Random spreading can continue while the current carries the cloud.",
+            "correct": false
+          }
+        ],
+        "hint": "Think about which part of the motion has a direction."
+      }
+    ],
+    "reflect": "How would you test for directed motion using repeated tracer images?",
+    "rubric": [
+      "I proposed tracking the cloud centre as well as its spread.",
+      "I distinguished drift of the centre from growth in the variance."
+    ],
+    "takeaway": "Use a transport model whose assumptions match the motion you can measure."
+  },
+  {
+    "title": "Identify a parameter from a transient",
+    "question": "Can an entire cooling curve reveal both thermal conductance and heat capacity?",
+    "teaching": "In a lumped thermal model, C dT/dt = −G(T − Tₐ) after heating stops. With constant ambient temperature and a uniform sample, a cooling curve identifies the time constant C/G. Additional observations of that same decay cannot separate parameters that enter only as a ratio.",
+    "example": "A cooling trace gives a 10-second time constant. Both C = 20 J/K, G = 2 W/K and C = 40 J/K, G = 4 W/K reproduce it. Under a known steady input of 6 W, a 3 K temperature rise would identify G = 2 W/K and then C = 20 J/K.",
+    "steps": [
+      {
+        "prompt": "Which additional measurement separates C and G under the stated model?",
+        "choices": [
+          {
+            "text": "A cooling trace recorded at ten times the sampling rate.",
+            "feedback": "That may sharpen the time constant estimate, but its dependence is still C/G.",
+            "correct": false
+          },
+          {
+            "text": "A second unforced cooling trace from a different known start temperature.",
+            "feedback": "The amplitude changes. The normalized decay still depends on the same ratio.",
+            "correct": false
+          },
+          {
+            "text": "The equilibrium temperature rise under a measured constant heating power.",
+            "feedback": "Yes. At equilibrium the input equals G times the temperature rise. Combined with the time constant, this identifies C.",
+            "correct": true
+          }
+        ],
+        "hint": "Seek an observation with a different parameter dependence."
+      },
+      {
+        "prompt": "A well-mixed tank obeys dc/dt = −(Q/V)c after switching to clean inflow. The decay gives Q/V = 0.20 per minute. Which result also identifies tank volume V?",
+        "choices": [
+          {
+            "text": "Double the initial concentration and fit another decay.",
+            "feedback": "The rate constant remains Q/V, so scaling the start leaves the ambiguity.",
+            "correct": false
+          },
+          {
+            "text": "Measure flow Q independently as 4 litres per minute.",
+            "feedback": "Yes. V = Q/0.20 = 20 litres, assuming constant volume, complete mixing and equal inflow and outflow.",
+            "correct": true
+          },
+          {
+            "text": "Observe that concentration approaches zero.",
+            "feedback": "That limit holds across all positive Q/V values and supplies no new scale.",
+            "correct": false
+          }
+        ],
+        "hint": "The decay supplies a ratio. Choose an independent dimensional measurement."
+      }
+    ],
+    "reflect": "Distinguish structural non-identifiability from a noisy estimate in the cooling experiment.",
+    "rubric": [
+      "I showed how proportional changes to C and G leave the ideal curve unchanged.",
+      "I explained why higher precision helps estimate the ratio but an independent measurement is needed to separate its terms."
+    ],
+    "takeaway": "Before fitting a more precise curve, ask which parameter combinations the observations can identify."
+  }
+]

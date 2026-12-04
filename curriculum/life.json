@@ -1,0 +1,338 @@
+[
+  {
+    "title": "Tell me how to find it",
+    "question": "How could you help a friend find a missing pencil?",
+    "teaching": "Pick one place your friend knows. Say where the pencil is next to that place. Try your words on a friend who cannot see you point.",
+    "example": "Tara says, “My red pencil is under the blue book on my desk.” Her friend knows which desk, which book and where to look.",
+    "steps": [
+      {
+        "prompt": "Which clue helps a friend who cannot see Tara point?",
+        "choices": [
+          {
+            "text": "It is over there.",
+            "feedback": "The word “there” needs a pointing finger or another clue.",
+            "correct": false
+          },
+          {
+            "text": "It is under the blue book on my desk.",
+            "feedback": "Yes. A friend can find the desk, look for the book and check underneath.",
+            "correct": true
+          },
+          {
+            "text": "It is my best pencil.",
+            "feedback": "That tells us how Tara feels about it. Where should a friend look?",
+            "correct": false
+          }
+        ],
+        "hint": "Could you follow the words with your eyes shut until you reach the desk?"
+      },
+      {
+        "prompt": "Your class has one yellow box and two green boxes. The glue is in the yellow box. What will help someone find it?",
+        "choices": [
+          {
+            "text": "Look inside the yellow box.",
+            "feedback": "Yes. There is just one yellow box, and you say to look inside.",
+            "correct": true
+          },
+          {
+            "text": "Look in the box.",
+            "feedback": "There are three boxes. Which one should they try first?",
+            "correct": false
+          },
+          {
+            "text": "It feels sticky.",
+            "feedback": "That describes glue. Your friend also needs its hiding place.",
+            "correct": false
+          }
+        ],
+        "hint": "Look for words that pick just one place."
+      }
+    ],
+    "reflect": "Hide a small thing where a friend may look. Give one clue without pointing.",
+    "rubric": [
+      "I named a place my friend knows.",
+      "I said where to look, using a word like in, under or beside."
+    ],
+    "takeaway": "A clear clue names a place and tells someone where to look."
+  },
+  {
+    "title": "Plan a job backwards",
+    "question": "How can you finish a small job when some steps need others first?",
+    "teaching": "Start with the time the job must be ready. Look for steps that must finish before another can start. Work backwards to find the latest start time. A spare few minutes gives room for small surprises.",
+    "example": "A painted sign must be ready at 3:00. Painting takes 10 minutes, then drying takes 20. These two steps need 30 minutes in order, so painting must begin by 2:30.",
+    "steps": [
+      {
+        "prompt": "You also need five minutes to tape the dry sign up. When must painting begin at the latest?",
+        "choices": [
+          {
+            "text": "2:35",
+            "feedback": "That leaves 25 minutes for a 35-minute sequence.",
+            "correct": false
+          },
+          {
+            "text": "2:30",
+            "feedback": "That was enough for painting and drying. Add the time to put up the sign.",
+            "correct": false
+          },
+          {
+            "text": "2:25",
+            "feedback": "Yes. Five minutes to tape, 20 to dry and 10 to paint make 35 minutes.",
+            "correct": true
+          }
+        ],
+        "hint": "Count back from 3:00 through taping, drying and painting."
+      },
+      {
+        "prompt": "For a picnic, chilling a drink takes 30 minutes. Packing sandwiches takes 10 and can happen while it chills. How soon can both be ready if you start together?",
+        "choices": [
+          {
+            "text": "40 minutes",
+            "feedback": "That adds the times as if the jobs had to wait for each other.",
+            "correct": false
+          },
+          {
+            "text": "30 minutes",
+            "feedback": "Yes. The sandwiches finish after 10 minutes and the drink is ready after 30.",
+            "correct": true
+          },
+          {
+            "text": "10 minutes",
+            "feedback": "The sandwiches are ready then. The drink still needs 20 more minutes.",
+            "correct": false
+          }
+        ],
+        "hint": "Think about which job finishes last when both start now."
+      }
+    ],
+    "reflect": "Pick a small job. Name two steps that must go in order and one thing you could do while waiting.",
+    "rubric": [
+      "I described why one step needs another to finish.",
+      "I identified a task that can safely overlap with waiting."
+    ],
+    "takeaway": "Add steps that must follow each other. For tasks running together, check which one finishes last."
+  },
+  {
+    "title": "Test a design against its job",
+    "question": "How would you compare two reusable lunch bags before choosing one?",
+    "teaching": "Turn what a user needs into measurable requirements. Some are essential, while others are preferences. Agree on a realistic test and pass mark before seeing results. A winning score on one feature cannot make up for failure on an essential requirement.",
+    "example": "A club needs a bag that holds 2 litres and keeps a bottle upright in a set walking test. Bag A holds 2.5 litres but the bottle falls. Bag B holds 2.1 litres and the bottle stays upright.",
+    "steps": [
+      {
+        "prompt": "Both requirements are essential. Which bag qualifies in this test?",
+        "choices": [
+          {
+            "text": "Bag B alone",
+            "feedback": "Yes. B clears 2 litres and keeps the bottle upright in this test.",
+            "correct": true
+          },
+          {
+            "text": "Bag A alone",
+            "feedback": "A has more space, but fails the stability requirement.",
+            "correct": false
+          },
+          {
+            "text": "Both bags",
+            "feedback": "Both meet the capacity minimum. Check the other essential requirement too.",
+            "correct": false
+          }
+        ],
+        "hint": "Check capacity and stability separately for each bag."
+      },
+      {
+        "prompt": "A library wants a sign readable from five metres. Which acceptance test best addresses the need?",
+        "choices": [
+          {
+            "text": "Ask the designer whether the colours look good.",
+            "feedback": "Colour preference cannot establish whether readers understand the message at five metres.",
+            "correct": false
+          },
+          {
+            "text": "Measure only the sign's width.",
+            "feedback": "Width affects available space, but does not measure legibility.",
+            "correct": false
+          },
+          {
+            "text": "Ask representative readers to read it from five metres in the library's lighting, using an agreed pass mark.",
+            "feedback": "Yes. This checks the intended task and conditions directly.",
+            "correct": true
+          }
+        ],
+        "hint": "Match the measurement to the reader's actual job."
+      }
+    ],
+    "reflect": "Create an acceptance test for a container that should travel in a school bag without leaking.",
+    "rubric": [
+      "I described a realistic fill level, motion and test time.",
+      "I specified a clear pass condition, such as no visible wet patch."
+    ],
+    "takeaway": "Write the need as a test someone else could carry out and judge."
+  },
+  {
+    "title": "Compare cost over a run",
+    "question": "How many copies make a reusable printing setup worthwhile?",
+    "teaching": "A fixed cost is paid once. A variable cost rises with the number made. Compare total costs at the same quantity, and inspect the break-even point. Check practical limits such as capacity or staff time before committing.",
+    "example": "For a fictional club, setup A costs £40 plus £2 per poster. Setup B costs £10 plus £5 per poster. At 10 posters each costs £60. Above 10, A's lower cost per poster makes its total lower.",
+    "steps": [
+      {
+        "prompt": "Which option costs less for 14 posters?",
+        "choices": [
+          {
+            "text": "B costs less because setup is cheaper.",
+            "feedback": "That compares only the starting charge. B also charges £5 for every poster.",
+            "correct": false
+          },
+          {
+            "text": "A costs £68 and B costs £80.",
+            "feedback": "Yes. A is £40 + £28. B is £10 + £70.",
+            "correct": true
+          },
+          {
+            "text": "Both cost £60.",
+            "feedback": "They meet at 10 posters. The extra four posters cost different amounts.",
+            "correct": false
+          }
+        ],
+        "hint": "Calculate both totals at exactly 14."
+      },
+      {
+        "prompt": "Two fictional room hires cost £90 flat, or £30 plus £4 per attendee. At what attendance are their totals equal?",
+        "choices": [
+          {
+            "text": "15 attendees",
+            "feedback": "Yes. £30 + 15 × £4 = £90.",
+            "correct": true
+          },
+          {
+            "text": "22.5 attendees",
+            "feedback": "That divides £90 by £4 and leaves out the £30 charge.",
+            "correct": false
+          },
+          {
+            "text": "30 attendees",
+            "feedback": "Check the variable total at 30. It would be £150.",
+            "correct": false
+          }
+        ],
+        "hint": "After paying £30, how many £4 charges use the remaining £60?"
+      }
+    ],
+    "reflect": "Only 12 posters are certain, with perhaps eight more later. What extra detail would you check before recommending a setup?",
+    "rubric": [
+      "I checked whether another batch would need a new setup charge or whether capacity changes.",
+      "I explained how the answer could change the comparison."
+    ],
+    "takeaway": "Compare full costs at each realistic quantity and state which assumptions the comparison uses."
+  },
+  {
+    "title": "Find the critical path",
+    "question": "Which tasks set the earliest project finish when people can work in parallel?",
+    "teaching": "Draw an arrow from each prerequisite to the task that needs it. A task starts after its latest prerequisite finishes. The critical path is a longest chain of dependent tasks. Under fixed durations and adequate resources, delaying that chain delays the project.",
+    "example": "A display needs a plan (2 days), then artwork (4) and a stand (3) in parallel. Installation (1) waits for both. The earliest finish is day 7 along plan → artwork → installation. The stand can slip one day.",
+    "steps": [
+      {
+        "prompt": "The stand takes five days instead of three. When can installation finish?",
+        "choices": [
+          {
+            "text": "Day 7",
+            "feedback": "The stand now finishes after the artwork, so the previous critical path changes.",
+            "correct": false
+          },
+          {
+            "text": "Day 12",
+            "feedback": "That sums all work as if the stand and artwork were sequential.",
+            "correct": false
+          },
+          {
+            "text": "Day 8",
+            "feedback": "Yes. Add the plan's 2 days, the longer branch's 5 days, and the final day.",
+            "correct": true
+          }
+        ],
+        "hint": "After the plan, compare the new stand duration with the four-day artwork."
+      },
+      {
+        "prompt": "A repair has two independent three-hour jobs but only one specialist can do either job. A diagram predicts a three-hour finish. What is missing?",
+        "choices": [
+          {
+            "text": "A longer list of deliverables.",
+            "feedback": "More detail about outputs does not resolve the staffing conflict.",
+            "correct": false
+          },
+          {
+            "text": "A resource constraint that makes six working hours necessary.",
+            "feedback": "Yes. With one specialist and no overlap of their time, the logical parallelism is unavailable.",
+            "correct": true
+          },
+          {
+            "text": "Proof that the jobs have a technical dependency.",
+            "feedback": "Jobs can be logically independent and still compete for the same person.",
+            "correct": false
+          }
+        ],
+        "hint": "Can both jobs have the specialist's attention during the same three hours?"
+      }
+    ],
+    "reflect": "Explain a scheduling risk for a project with two paths that each take about the same time.",
+    "rubric": [
+      "I explained how a small delay can switch which path controls completion.",
+      "I described checking uncertain durations and shared resources before promising a date."
+    ],
+    "takeaway": "Trace dependencies to find the longest path, then test whether people and equipment can support that schedule."
+  },
+  {
+    "title": "Price the value of information",
+    "question": "How much is it worth learning which conditions a design will face?",
+    "teaching": "For a risk-neutral decision, compare expected payoffs in common units. With perfect information you can choose the best action in each state before averaging. Its value is the improvement over the best single action chosen now. A less informative study cannot be worth more under the same decision model.",
+    "example": "A fictional festival expects rain with probability 0.4. A snack stall earns 60 units in either state. A raincoat stall earns 100 when wet and 20 when dry. Without a forecast, choose snacks (60 versus 52). A perfect forecast gives 0.4 × 100 + 0.6 × 60 = 76. Its value is 16.",
+    "steps": [
+      {
+        "prompt": "A fallible forecast costs 18 units and changes only this decision. Should the team buy it under these assumptions?",
+        "choices": [
+          {
+            "text": "No. Even perfect information adds only 16 units before cost.",
+            "feedback": "Yes. An imperfect forecast cannot improve on perfect information in the same model, so 18 exceeds the benefit bound.",
+            "correct": true
+          },
+          {
+            "text": "Yes. An expected payoff of 76 exceeds its price of 18.",
+            "feedback": "Compare the gain over the existing decision. The team already has a 60-unit option without a forecast.",
+            "correct": false
+          },
+          {
+            "text": "Yes. Any accurate forecast must pay for itself.",
+            "feedback": "Accuracy alone does not tell you how often a forecast changes the decision or by how much.",
+            "correct": false
+          }
+        ],
+        "hint": "First bound what even a perfect forecast could add."
+      },
+      {
+        "prompt": "A second project has two equally likely states. Option A pays 8 in both. B pays 14 or 0. What is the value of perfect information?",
+        "choices": [
+          {
+            "text": "7 units",
+            "feedback": "Seven is B's expected payoff when used in both states.",
+            "correct": false
+          },
+          {
+            "text": "11 units",
+            "feedback": "Eleven is the total expected payoff with perfect information. Subtract the existing best option.",
+            "correct": false
+          },
+          {
+            "text": "3 units",
+            "feedback": "Yes. Without information choose A for 8. With information choose 14 or 8, averaging 11. The gain is 3.",
+            "correct": true
+          }
+        ],
+        "hint": "Average the better payoff in each state, then subtract the best fixed option."
+      }
+    ],
+    "reflect": "Describe one situation where expected payoff in money alone could give a misleading recommendation, and how you would change the model.",
+    "rubric": [
+      "I named a relevant issue such as risk aversion, equity, capacity or irreversible loss.",
+      "I explained how a changed payoff function, constraint or scenario would represent it."
+    ],
+    "takeaway": "Value information by the decisions it can change and the extra payoff those changes bring."
+  }
+]

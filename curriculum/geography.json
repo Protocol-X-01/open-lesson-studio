@@ -1,0 +1,338 @@
+[
+  {
+    "title": "Read a tiny map",
+    "question": "How can a little drawing help you find a real place?",
+    "teaching": "A map is a drawing of a place. It can show a big thing with a little sign. A map key tells you what each sign stands for.",
+    "example": "Milo draws his park. A star stands for the gate. A circle stands for the pond. He puts the circle beside the star because the pond is beside the gate.",
+    "steps": [
+      {
+        "prompt": "Milo wants to point to the pond on his map. What should he touch?",
+        "choices": [
+          {
+            "text": "The circle",
+            "feedback": "Yes. Milo's key says a circle means the pond.",
+            "correct": true
+          },
+          {
+            "text": "The star",
+            "feedback": "The star marks the gate in Milo's key.",
+            "correct": false
+          },
+          {
+            "text": "Any blue mark",
+            "feedback": "Milo used a shape for the pond. His key tells you which one.",
+            "correct": false
+          }
+        ],
+        "hint": "Look for the sign Milo picked for water."
+      },
+      {
+        "prompt": "On a farm map, the key says a square means a barn. What is at a square on this map?",
+        "choices": [
+          {
+            "text": "A square pond",
+            "feedback": "This map's key gives the square a different meaning.",
+            "correct": false
+          },
+          {
+            "text": "A gate",
+            "feedback": "Milo's map had a sign for a gate. Check the farm key.",
+            "correct": false
+          },
+          {
+            "text": "A barn",
+            "feedback": "Yes. The farm key tells you that the square marks the barn.",
+            "correct": true
+          }
+        ],
+        "hint": "Use the key for the map in your hand."
+      }
+    ],
+    "reflect": "Draw a map of one room. Pick a sign for a chair and show someone your key.",
+    "rubric": [
+      "I put my sign where the chair belongs.",
+      "I showed what the sign means."
+    ],
+    "takeaway": "Read a map's key to find out what its signs mean."
+  },
+  {
+    "title": "Walk the map scale",
+    "question": "How far is a bendy path on a paper map?",
+    "teaching": "A scale links a length on a map to a length on the ground. For a winding route, follow the bends with a piece of string, straighten the string, and measure it against the scale bar.",
+    "example": "On a park map, 1 cm represents 200 m. A winding path measures 6 cm along its bends. The walking distance is about 1,200 m, or 1.2 km.",
+    "steps": [
+      {
+        "prompt": "The straight gap between the path's ends measures 4 cm. What does 800 m describe?",
+        "choices": [
+          {
+            "text": "The length of the winding walk",
+            "feedback": "Straight across misses the bends. The traced walking route was 6 cm.",
+            "correct": false
+          },
+          {
+            "text": "The straight-line distance between the ends",
+            "feedback": "Yes. The 4 cm gap represents 800 m along a straight line.",
+            "correct": true
+          },
+          {
+            "text": "The distance walked after two laps",
+            "feedback": "A lap follows a route. This measurement only joins two points directly.",
+            "correct": false
+          }
+        ],
+        "hint": "Imagine a bird flying straight across the map."
+      },
+      {
+        "prompt": "On a new map, 2 cm represent 1 km. A cycle path measures 7 cm along its bends. How long is it?",
+        "choices": [
+          {
+            "text": "3.5 km",
+            "feedback": "Yes. Each centimetre represents half a kilometre, so seven represent 3.5 km.",
+            "correct": true
+          },
+          {
+            "text": "14 km",
+            "feedback": "Two centimetres give just one kilometre. Try dividing the map length by two.",
+            "correct": false
+          },
+          {
+            "text": "1.4 km",
+            "feedback": "That would use the previous park scale. Each map comes with its own scale.",
+            "correct": false
+          }
+        ],
+        "hint": "Find what one centimetre stands for on this map."
+      }
+    ],
+    "reflect": "Explain how to compare the length of two winding routes on the same map.",
+    "rubric": [
+      "I described measuring both routes along their bends.",
+      "I used the map's scale and included ground-distance units."
+    ],
+    "takeaway": "Measure the route you mean and convert it with the scale of that map."
+  },
+  {
+    "title": "When does a river peak?",
+    "question": "How can two catchments respond differently to the same storm?",
+    "teaching": "Rain falling on a catchment can soak in, move over the surface or stay in storage. A storm hydrograph plots river discharge over time. Peak lag is the time between peak rainfall and peak discharge. Quick routes can shorten the lag.",
+    "example": "In two small catchments, rainfall peaks at 10 am. River discharge peaks at 11 am in Paved Brook and at 1 pm in Wood Brook. Their peak lags are one hour and three hours. The names suggest differences in cover that we could investigate.",
+    "steps": [
+      {
+        "prompt": "Which statement is supported by the timings alone?",
+        "choices": [
+          {
+            "text": "Paved Brook had the larger peak discharge.",
+            "feedback": "Peak times give timing. You would need the discharge values to compare peak size.",
+            "correct": false
+          },
+          {
+            "text": "Paving alone caused the difference.",
+            "feedback": "The timing is consistent with faster runoff, but slopes, soils and other features may differ.",
+            "correct": false
+          },
+          {
+            "text": "Paved Brook had a peak lag two hours shorter.",
+            "feedback": "Yes. Count forwards from the 10 am rainfall peak. The river peaks one hour later in Paved Brook and three hours later in Wood Brook.",
+            "correct": true
+          }
+        ],
+        "hint": "Separate the time difference you measured from a cause you have inferred."
+      },
+      {
+        "prompt": "A school replaces a sealed yard with rain gardens. How could it check whether runoff arrives later at its outlet?",
+        "choices": [
+          {
+            "text": "Count flowers in the gardens once.",
+            "feedback": "That describes planting, but gives no timing for rain or outlet flow.",
+            "correct": false
+          },
+          {
+            "text": "Measure rainfall and outlet flow through comparable storms before and after the change.",
+            "feedback": "Yes. Compare peak lags, and record storm size and earlier wetness because they can also change the response.",
+            "correct": true
+          },
+          {
+            "text": "Measure only the deepest puddle on one dry morning.",
+            "feedback": "A single depth cannot tell you when the rainfall and discharge peaked.",
+            "correct": false
+          }
+        ],
+        "hint": "To compare lag, you need times for both the rainfall and the outlet response."
+      }
+    ],
+    "reflect": "A river peaks quickly after rain. Name two features you would check before explaining why.",
+    "rubric": [
+      "I named plausible features such as slopes, paving, drains or saturated soils.",
+      "I explained how each could alter the route or speed of runoff."
+    ],
+    "takeaway": "Use the hydrograph to measure timing and the catchment evidence to explain it."
+  },
+  {
+    "title": "Close a catchment water budget",
+    "question": "How can a basin lose water from storage even in a rainy month?",
+    "teaching": "Over one period and boundary, change in storage equals inputs minus outputs. Express every term as an equivalent depth over the same area. Precipitation is an input. Streamflow out and evapotranspiration are outputs. Groundwater crossing the boundary may matter too.",
+    "example": "A basin receives 80 mm of rain this month. Evapotranspiration totals 30 mm and streamflow out equals 65 mm over the same area. With no other transfers, storage changes by 80 − 30 − 65 = −15 mm.",
+    "steps": [
+      {
+        "prompt": "What does the −15 mm mean?",
+        "choices": [
+          {
+            "text": "The rainfall gauge must have failed.",
+            "feedback": "The budget can balance with stored water supplying some flow.",
+            "correct": false
+          },
+          {
+            "text": "Net storage fell by the equivalent of 15 mm.",
+            "feedback": "Yes. Outputs exceeded this month's measured input by 15 mm.",
+            "correct": true
+          },
+          {
+            "text": "The river level dropped exactly 15 mm.",
+            "feedback": "Equivalent depth averages a volume over the whole basin. River level is a different measurement.",
+            "correct": false
+          }
+        ],
+        "hint": "Think about where outgoing water can come from besides the latest rainfall."
+      },
+      {
+        "prompt": "An enclosed lake receives 60,000 m³ and loses 45,000 m³ over a week. With surface area fixed at 50,000 m², what mean level change follows?",
+        "choices": [
+          {
+            "text": "A rise of 0.30 m",
+            "feedback": "Yes. The lake stores 15,000 m³ more, and 15,000/50,000 = 0.30 m.",
+            "correct": true
+          },
+          {
+            "text": "A fall of 0.30 m",
+            "feedback": "More water entered than left. Check the sign of the storage change.",
+            "correct": false
+          },
+          {
+            "text": "A rise of 1.20 m",
+            "feedback": "That uses the full inflow without subtracting losses.",
+            "correct": false
+          }
+        ],
+        "hint": "Divide the stored volume change by the lake surface area."
+      }
+    ],
+    "reflect": "Your basin's calculated storage increase exceeds the measured increase. Suggest one missing term and the direction it would need to take.",
+    "rubric": [
+      "I named an unmeasured loss, such as groundwater leaving the basin.",
+      "I showed how adding that loss reduces the calculated storage increase."
+    ],
+    "takeaway": "Set the boundary, period and units before interpreting a water-budget residual."
+  },
+  {
+    "title": "Choose a map for area",
+    "question": "How can a map choice change an estimate of habitat loss?",
+    "teaching": "Map projections transform a curved surface onto a plane. An equal-area projection preserves relative areas, though shapes and distances may distort. For area totals, use suitable equal-area measurements or compute areas geodesically on a specified earth model.",
+    "example": "Imagine equal ground areas of habitat shown as polygons. On a display projection, the northern polygon covers 160 pixels and the southern one 100. A count of coloured pixels would imply a 60% difference even though their ground areas are equal.",
+    "steps": [
+      {
+        "prompt": "A team must total habitat area across latitudes. Which method addresses this source of error?",
+        "choices": [
+          {
+            "text": "Count colours on the same display at higher resolution.",
+            "feedback": "Extra pixels refine edges but preserve the projection's systematic area distortion.",
+            "correct": false
+          },
+          {
+            "text": "Apply one metres-per-pixel value measured at the equator.",
+            "feedback": "A scale factor can vary with position. A single local value will misweight other latitudes.",
+            "correct": false
+          },
+          {
+            "text": "Measure polygons in a suitable equal-area coordinate system.",
+            "feedback": "Yes. Then account for boundary accuracy separately when reporting the totals.",
+            "correct": true
+          }
+        ],
+        "hint": "Use a method in which equal measurements correspond to equal ground areas."
+      },
+      {
+        "prompt": "A global rainfall raster uses 1° by 1° cells. Why weight cell means by ground area when estimating a global average depth?",
+        "choices": [
+          {
+            "text": "Averaging more decimal places changes the size of each cell.",
+            "feedback": "Precision of a value does not determine the area it represents.",
+            "correct": false
+          },
+          {
+            "text": "Cells span different ground areas despite equal angular widths.",
+            "feedback": "Yes. An area-weighted mean counts a square kilometre consistently, wherever it lies.",
+            "correct": true
+          },
+          {
+            "text": "Equal angular cells always cover equal physical area.",
+            "feedback": "Their east–west widths shrink towards the poles.",
+            "correct": false
+          }
+        ],
+        "hint": "Think of meridians drawing closer together near the poles."
+      }
+    ],
+    "reflect": "After choosing an equal-area map, name a different source of uncertainty in habitat loss and a way to estimate it.",
+    "rubric": [
+      "I identified uncertainty in classification, dates, resolution or boundaries.",
+      "I linked it to a check such as independent reference samples or repeated boundary estimates."
+    ],
+    "takeaway": "Choose a spatial measurement that preserves the property your question asks about."
+  },
+  {
+    "title": "What changes when boundaries move?",
+    "question": "Can a district map hide a neighbourhood pattern even if every count is accurate?",
+    "teaching": "The modifiable areal unit problem arises when results change with the scale or grouping of the same small areas. Recalculate using other defensible boundaries and denominators. Area-level associations also leave individual experiences unresolved, even when the boundaries are sensible.",
+    "example": "Four blocks form a square. Each has 100 residents. The northwest and southwest blocks each have 80 residents within walking distance of a park. Both eastern blocks have 20. Grouped west/east, access is 80% versus 20%. Grouped north/south, both districts have 50%.",
+    "steps": [
+      {
+        "prompt": "Which claim survives the regrouping?",
+        "choices": [
+          {
+            "text": "Across the whole square, 200 of 400 residents have access.",
+            "feedback": "Yes. The same residents remain inside the outer boundary, so the overall 50% survives.",
+            "correct": true
+          },
+          {
+            "text": "No local differences exist because north and south match.",
+            "feedback": "A pooled 50% can combine areas with 80% and 20% access.",
+            "correct": false
+          },
+          {
+            "text": "Every possible district division produces a 60-point gap.",
+            "feedback": "The north/south calculation provides a counterexample.",
+            "correct": false
+          }
+        ],
+        "hint": "Add the four numerators and four denominators before drawing any new boundary."
+      },
+      {
+        "prompt": "A city finds that districts with more renters have longer mean commutes. Can it conclude individual renters travel farther than owners?",
+        "choices": [
+          {
+            "text": "Yes, if the district correlation is very strong.",
+            "feedback": "A strong district relationship still leaves the within-district relationship unknown.",
+            "correct": false
+          },
+          {
+            "text": "Yes, after weighting districts by population.",
+            "feedback": "Weights can refine an area-level statistic, but cannot recover who made each journey.",
+            "correct": false
+          },
+          {
+            "text": "No. Linked individual tenure and commute data, or explicit assumptions, are needed.",
+            "feedback": "Yes. District averages alone do not identify the individual relationship. An individual study should still consider confounding.",
+            "correct": true
+          }
+        ],
+        "hint": "Picture long journeys by homeowners living in a district that also has many renters."
+      }
+    ],
+    "reflect": "Plan a sensitivity analysis for a district map that will guide new park investment.",
+    "rubric": [
+      "I proposed alternative plausible boundaries or finer units and a population-based denominator.",
+      "I stated which rankings or decisions would change and what individual-level evidence is missing."
+    ],
+    "takeaway": "Test the stability of geographic conclusions to grouping, scale and the level of inference."
+  }
+]

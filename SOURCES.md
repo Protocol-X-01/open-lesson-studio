@@ -1,0 +1,12 @@
+# History sources
+
+The six history lessons can be completed offline. These open collection records and research guides let teachers and learners follow up the historical examples.
+
+| Lesson | What to examine |
+| --- | --- |
+| Four days in London | Compare the dates on London Museum’s event cards with the date assigned to its later painting of the fire. [Great Fire chronology, PDF](https://media.londonmuseum.org.uk/documents/How-did-the-Great-Fire-of-London-start-standard.pdf) · [Painting catalogue entry](https://www.londonmuseum.org.uk/collections/v/object-102110/the-great-fire-of-london-1666/) |
+| Gold on a medieval map | Follow Mansa Musa’s passage through Cairo and the representation of Mali’s ruler with gold on a map made in 1375. [The Metropolitan Museum of Art on the trans-Saharan gold trade](https://www.metmuseum.org/essays/the-trans-saharan-gold-trade-7th-14th-century) |
+| Who gained the vote? | Read section 4 of the 1918 Act for the different requirements for parliamentary registration. Use the Commons Library account to trace the change in 1928. [1918 Act, PDF](https://www.parliament.uk/globalassets/documents/upload/1918-rep-people-act.pdf) · [Commons Library history of the franchise](https://commonslibrary.parliament.uk/research-briefings/cbp-11777/) |
+| Whose timeline of the Haitian Revolution? | Trace the 1791 uprising, local emancipation in 1793, the Convention’s 1794 decision and independence in 1804. [Gusti-Klara Gaillard-Pourchet for the Bibliothèque nationale de France](https://heritage.bnf.fr/france-ameriques/en/haitis-independence-debt-slave-unit-account-1794-1922) |
+| What did factory inspection change? | Read how the 1833 Act established inspectors and how many mills their work covered. The lesson supplies invented returns for its rate calculations. [UK Parliament on the Factory Act](https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/19thcentury/overview/factoryact/) |
+| Reconstruct a medieval landscape from Domesday | Compare the survey questions about landholders and value across dates. The estate names, values and proposed matches in the exercise are invented. [The National Archives’ guide to Domesday Book](https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/domesday-book/) |

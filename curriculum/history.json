@@ -1,0 +1,338 @@
+[
+  {
+    "title": "Four days in London",
+    "question": "Can you put the story of the Great Fire in order?",
+    "teaching": "A timeline puts events in order. Look first at the day. If two things happened on the same day, look at the time.",
+    "example": "On 2 September 1666, a fire started in a bakery on Pudding Lane. On 3 September, people set up places to fight the fire. On 4 September, it reached a busy street called Cheapside.",
+    "steps": [
+      {
+        "prompt": "Which label goes between ‘the bakery caught fire’ and ‘the fire reached Cheapside’?",
+        "choices": [
+          {
+            "text": "The bakery opened again.",
+            "feedback": "The story gives no day when the bakery opened again.",
+            "correct": false
+          },
+          {
+            "text": "People set up places to fight the fire.",
+            "feedback": "Yes. They set these up on 3 September.",
+            "correct": true
+          },
+          {
+            "text": "The fire reached Cheapside.",
+            "feedback": "That is the event at the end of these three cards.",
+            "correct": false
+          }
+        ],
+        "hint": "Find the event on the day between 2 and 4 September."
+      },
+      {
+        "prompt": "A museum keeps a painting made around 1675. It shows people fleeing the 1666 fire. Which label goes with the painting?",
+        "choices": [
+          {
+            "text": "Painted before the fire.",
+            "feedback": "1675 comes after 1666 on a timeline.",
+            "correct": false
+          },
+          {
+            "text": "Painted on the day the fire began.",
+            "feedback": "A picture can show something that happened years before it was painted.",
+            "correct": false
+          },
+          {
+            "text": "Painted some years after the fire.",
+            "feedback": "Yes. The picture and the fire belong at different points on the timeline.",
+            "correct": true
+          }
+        ],
+        "hint": "Look at the year of the fire and the year of the painting."
+      }
+    ],
+    "reflect": "Tell the fire story in two sentences. Begin one with ‘First’ and one with ‘Later’.",
+    "rubric": [
+      "Name two things that happened in the fire story.",
+      "Use the dates to put them in order."
+    ],
+    "takeaway": "The date of an event can be different from the date of a picture showing it."
+  },
+  {
+    "title": "Gold on a medieval map",
+    "question": "What does a map drawn far from Mali tell us about its ruler?",
+    "teaching": "In 1324 Mansa Musa, ruler of Mali in West Africa, passed through Cairo on his pilgrimage to Mecca. Accounts of the gold he brought travelled beyond the places he visited.",
+    "example": "The Catalan Atlas, made around 1375, shows the ruler of Mali holding gold. The map gives us evidence of Mali’s reputation among its makers about fifty years after the journey.",
+    "steps": [
+      {
+        "prompt": "Which museum caption fits the gold in this map?",
+        "choices": [
+          {
+            "text": "The map associates Mali’s ruler with gold.",
+            "feedback": "Yes. That association is visible in the chosen image.",
+            "correct": true
+          },
+          {
+            "text": "Every family in Mali owned gold.",
+            "feedback": "One picture of a ruler cannot show what every household owned.",
+            "correct": false
+          },
+          {
+            "text": "The mapmaker weighed Musa’s gold in Cairo.",
+            "feedback": "Neither the picture nor its date places its maker at the pilgrimage.",
+            "correct": false
+          }
+        ],
+        "hint": "Ask whose idea of Mali survives on the page."
+      },
+      {
+        "prompt": "A historian wants to see whether goods moved between particular towns. Which find would most directly address that question?",
+        "choices": [
+          {
+            "text": "A second drawing of a ruler wearing a crown.",
+            "feedback": "It could illuminate royal imagery, but gives no origin or destination for a shipment.",
+            "correct": false
+          },
+          {
+            "text": "A list of how much a blank map cost.",
+            "feedback": "The price concerns mapmaking rather than the movement of the goods in question.",
+            "correct": false
+          },
+          {
+            "text": "A dated merchant’s account naming cargo, departure and arrival towns.",
+            "feedback": "Yes. This could establish one documented movement and provide a route to investigate.",
+            "correct": true
+          }
+        ],
+        "hint": "Look for evidence that names goods and places together."
+      }
+    ],
+    "reflect": "Write a two-sentence caption for the map. In the second sentence, name a question you would ask someone who traded in Mali.",
+    "rubric": [
+      "Link the gold in the image to Mali’s reputation and identify the map as later than the pilgrimage.",
+      "Ask about something the map leaves open, such as who worked in the trade or where goods went."
+    ],
+    "takeaway": "A medieval map can preserve a reputation as well as locations."
+  },
+  {
+    "title": "Who gained the vote?",
+    "question": "Why do 1918 and 1928 both matter in British parliamentary history?",
+    "teaching": "In 1918 some women aged 30 and over gained the parliamentary vote, subject to further qualifications. In 1928 women gained the vote on the same terms as men, from age 21. A turning point can open a door for one group while others still wait.",
+    "example": "Imagine two sisters in 1918, aged 31 and 28. Even if both otherwise satisfied the relevant requirements, the younger one was below the age threshold for women.",
+    "steps": [
+      {
+        "prompt": "Imagine Nell is 29 in 1920 and satisfies the relevant property qualification. Could she register as a parliamentary voter under the 1918 rule for women?",
+        "choices": [
+          {
+            "text": "Yes, property replaced the age requirement.",
+            "feedback": "Those qualifications operated together. Meeting one did not remove the other.",
+            "correct": false
+          },
+          {
+            "text": "No, she was still below the age threshold.",
+            "feedback": "Yes. A qualified woman had to have reached 30.",
+            "correct": true
+          },
+          {
+            "text": "No, no woman could register until 1928.",
+            "feedback": "Some women gained the vote a decade earlier.",
+            "correct": false
+          }
+        ],
+        "hint": "Check both the age and the other condition."
+      },
+      {
+        "prompt": "An exhibition has room for one caption about the two reforms. Which one preserves the difference?",
+        "choices": [
+          {
+            "text": "1918 widened women’s access to the vote. In 1928 women gained equal voting terms with men.",
+            "feedback": "Yes. This explains the significance of both reforms.",
+            "correct": true
+          },
+          {
+            "text": "Equal voting terms arrived in 1918 and were withdrawn in 1928.",
+            "feedback": "The second reform extended equality rather than withdrawing it.",
+            "correct": false
+          },
+          {
+            "text": "Women first gained the parliamentary vote at 18 in 1928.",
+            "feedback": "The equal voting age in 1928 was 21.",
+            "correct": false
+          }
+        ],
+        "hint": "Identify what changed in each year."
+      }
+    ],
+    "reflect": "Choose one of the two years as a turning point. Write a museum label explaining your choice, then give one reason to include the other year.",
+    "rubric": [
+      "Identify the actual change brought by your chosen year.",
+      "Show why the other reform mattered to a different claim about voting rights."
+    ],
+    "takeaway": "Explain a reform by naming who gained a right and which restrictions still applied."
+  },
+  {
+    "title": "Whose timeline of the Haitian Revolution?",
+    "question": "How does the opening date of a historical account shape its explanation?",
+    "teaching": "Saint-Domingue was a French colony sustained by enslaved labour. In 1791 enslaved people rose in revolt in its northern plain. France’s Convention abolished slavery in the colonies in 1794. Haiti declared independence in 1804. The order matters when explaining whose actions shaped change.",
+    "example": "A chapter starting with the 1794 decree could suggest that change began in Paris. Moving the opening scene to the 1791 uprising makes the agency of enslaved people visible and raises a question about how the struggle affected lawmakers.",
+    "steps": [
+      {
+        "prompt": "Which claim can you challenge from these dates alone?",
+        "choices": [
+          {
+            "text": "News and decisions travelled between the colony and France.",
+            "feedback": "The dates alone cannot settle which information travelled when.",
+            "correct": false
+          },
+          {
+            "text": "Independence and emancipation answer different political questions.",
+            "feedback": "The chronology is compatible with this distinction between sovereignty and freedom.",
+            "correct": false
+          },
+          {
+            "text": "The 1794 decree triggered the outbreak of the 1791 uprising.",
+            "feedback": "Yes. A decree issued three years later cannot have triggered that outbreak.",
+            "correct": true
+          }
+        ],
+        "hint": "Look for a claim that requires a later event to start an earlier one."
+      },
+      {
+        "prompt": "Which source would best help investigate whether reports from Saint-Domingue influenced the Convention’s decision?",
+        "choices": [
+          {
+            "text": "A modern list of chapter titles about independence.",
+            "feedback": "Chapter titles reveal later framing, not what the delegates heard.",
+            "correct": false
+          },
+          {
+            "text": "Dated reports received by delegates alongside records of how delegates used them in debate.",
+            "feedback": "Yes. Receipt and use can establish a connection that chronology alone leaves open.",
+            "correct": true
+          },
+          {
+            "text": "The text of a law passed in 1804, without earlier correspondence.",
+            "feedback": "It may show a later settlement but cannot by itself trace information reaching the Convention in 1794.",
+            "correct": false
+          }
+        ],
+        "hint": "Seek a link between information arriving and people making a decision."
+      }
+    ],
+    "reflect": "Draft two possible opening sentences for this history, one beginning in Saint-Domingue and one in Paris. Explain what each foregrounds.",
+    "rubric": [
+      "Let each sentence give an identifiable actor and historically possible action.",
+      "Explain how changing the starting point changes who appears to initiate change."
+    ],
+    "takeaway": "A chronology can rule out impossible causal orderings. A causal narrative also needs evidence of connections."
+  },
+  {
+    "title": "What did factory inspection change?",
+    "question": "Can conviction counts show whether factory conditions improved?",
+    "teaching": "Britain’s 1833 Factory Act created an inspectorate for covered factories. With few inspectors and many mills, enforcement was uneven. Conviction counts depend on opportunities to detect offences as well as on what employers did.",
+    "example": "Imagine 10 convictions after 50 inspections in one year and 16 after 160 in another. Convictions rose, but convictions per inspection fell from 0.20 to 0.10. Both statements describe the same invented returns.",
+    "steps": [
+      {
+        "prompt": "Another district records 6 convictions from 30 inspections, then 12 from 60. What changed in this practice series?",
+        "choices": [
+          {
+            "text": "The total doubled, and convictions per inspection stayed at 0.20.",
+            "feedback": "Yes. Each year produced one conviction for every five inspections on average.",
+            "correct": true
+          },
+          {
+            "text": "Convictions per inspection doubled.",
+            "feedback": "The numerator and denominator both doubled, leaving their ratio constant.",
+            "correct": false
+          },
+          {
+            "text": "The number of offences committed doubled.",
+            "feedback": "The returns count convictions, which leave undetected or unprosecuted offences unmeasured.",
+            "correct": false
+          }
+        ],
+        "hint": "Compare the totals and then divide each total by its corresponding inspections."
+      },
+      {
+        "prompt": "The inspector began visiting mainly mills with complaints. How would you investigate a later rise in convictions per visit?",
+        "choices": [
+          {
+            "text": "Treat the rise as a direct index of offending at all mills.",
+            "feedback": "Visits concentrated on complaints may find a different mix of mills.",
+            "correct": false
+          },
+          {
+            "text": "Remove every conviction recorded since the inspector changed policy.",
+            "feedback": "Those entries remain useful when their selection and purpose are understood.",
+            "correct": false
+          },
+          {
+            "text": "Compare like categories of visits and consult complaints, case files and worker testimony.",
+            "feedback": "Yes. This can distinguish changing inspection practice from changing conditions and expose gaps in both.",
+            "correct": true
+          }
+        ],
+        "hint": "The population of mills being visited has changed."
+      }
+    ],
+    "reflect": "Write a three-sentence interpretation of the invented returns. Name one additional source and a possible disagreement it might reveal.",
+    "rubric": [
+      "Report the count and the rate accurately, with the denominator named.",
+      "Give a plausible route by which workers’ experiences and official convictions could diverge."
+    ],
+    "takeaway": "Administrative totals record the operation of an institution as well as the conduct it observes."
+  },
+  {
+    "title": "Reconstruct a medieval landscape from Domesday",
+    "question": "How sensitive is a claim about landholding to the way an editor matches estates?",
+    "teaching": "William I’s Domesday survey of 1086 asked who held land before and after the conquest and what it was worth. An estate could be divided or renamed. A historian comparing entries has to defend decisions about which units correspond across dates.",
+    "example": "Consider an invented working table. In 1066 Westmere was valued at £8. Two candidate 1086 entries, Westmere and Little Westmere, are valued at £5 and £3. Matching just the first implies a fall of £3. Treating both as successor holdings yields the same total value.",
+    "steps": [
+      {
+        "prompt": "In a second invented case, an estate worth £12 has a secure successor worth £9 and a disputed neighbour worth £5. Which result should a provisional analysis report?",
+        "choices": [
+          {
+            "text": "A certain fall of £3 because the first match is secure.",
+            "feedback": "That is one defensible calculation, but the disputed match would reverse its direction.",
+            "correct": false
+          },
+          {
+            "text": "A fall of £3 or a rise of £2, depending on the disputed match.",
+            "feedback": "Yes. The plausible matching choices change even the sign of the result.",
+            "correct": true
+          },
+          {
+            "text": "An observed rise of £5 because the disputed holding is worth £5.",
+            "feedback": "The size of the extra holding is different from the change relative to £12.",
+            "correct": false
+          }
+        ],
+        "hint": "Calculate once with the disputed match and once without it."
+      },
+      {
+        "prompt": "An editor argues that similar place names settle every uncertain match. Which method would give the inference the strongest historical test?",
+        "choices": [
+          {
+            "text": "Compare geography, ownership succession and recorded resources, documenting conflicting clues and alternative matches.",
+            "feedback": "Yes. These clues can challenge a name-based match and let readers reconstruct the decision.",
+            "correct": true
+          },
+          {
+            "text": "Accept only the spelling used by a modern gazetteer.",
+            "feedback": "Modern spelling can conceal historical variants, divisions and mergers.",
+            "correct": false
+          },
+          {
+            "text": "Choose the mapping that yields the smallest national change.",
+            "feedback": "That selects evidence to favour a preferred aggregate result.",
+            "correct": false
+          }
+        ],
+        "hint": "Think about boundaries, divisions and how independent clues would agree or conflict."
+      }
+    ],
+    "reflect": "Write a short editorial note on the £12 case. Give your provisional match, a reason it might fail, and the claim you could still make under either reading.",
+    "rubric": [
+      "Show the arithmetic and identify which substantive conclusion depends on matching the neighbour.",
+      "Name inspectable evidence that could revise the linkage, and distinguish recorded value from a household’s lived standard of living."
+    ],
+    "takeaway": "Publish the matching choices alongside the estimate so a reader can see which historical claims survive a plausible alternative."
+  }
+]

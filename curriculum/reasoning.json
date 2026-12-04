@@ -1,0 +1,176 @@
+[
+  {
+    "title": "Can one sock change your mind?",
+    "question": "What would show that a rule about every sock is wrong?",
+    "teaching": "The word ‘every’ means each one. To check a rule that uses ‘every’, look for one thing that breaks it.",
+    "example": "Jo says, ‘Every sock in this bag is red.’ Jo pulls out two red socks. Then a yellow sock falls out of the same bag. That yellow sock breaks Jo’s rule.",
+    "steps": [
+      {
+        "prompt": "Sam says, ‘Every button in this tin is round.’ What would show Sam is wrong?",
+        "choices": [
+          {"text": "A square button in the tin.", "feedback": "Yes. It is one of the buttons Sam means, and it has the wrong shape for the rule.", "correct": true},
+          {"text": "A round button in the tin.", "feedback": "That button fits Sam’s rule. Could you find one in the tin with a different shape?", "correct": false},
+          {"text": "A square button on a coat.", "feedback": "Check where the button is. Sam’s rule is only about buttons in the tin.", "correct": false}
+        ],
+        "hint": "The button has to come from the tin. What shape would break the rule?"
+      },
+      {
+        "prompt": "A toy box holds three toy cars. Two are blue. The third is under a scarf. Which claim can you make now?",
+        "choices": [
+          {"text": "Every car in the box is blue.", "feedback": "Two cars are blue. Lifting the scarf could still show a different colour.", "correct": false},
+          {"text": "The hidden car is red.", "feedback": "The scarf hides its colour. What do the cars you can see tell you?", "correct": false},
+          {"text": "At least two cars in the box are blue.", "feedback": "Yes. You can point to both blue cars, whatever colour the last car turns out to be.", "correct": true}
+        ],
+        "hint": "Think about what you can already see."
+      }
+    ],
+    "reflect": "Imagine someone says, ‘Every cup on this tray is green.’ Describe one thing you could see that would change their mind. You can start with ‘I can see …’.",
+    "rubric": ["Name a cup on the tray.", "Give the cup a colour that breaks the rule."],
+    "takeaway": "One thing that breaks an ‘every’ rule is enough to show the rule is wrong."
+  },
+  {
+    "title": "Find the missing reason",
+    "question": "What does a speaker take for granted when they give a reason?",
+    "teaching": "An argument gives a reason for a claim. Sometimes the speaker leaves out a link. Ask what would have to be true for their reason to support their claim.",
+    "example": "‘The club starts at four, so I can go straight there after school.’ The speaker assumes they can reach the club by four. A school finish time of half past three helps only if the journey fits.",
+    "steps": [
+      {
+        "prompt": "‘Our class already has a box of coloured pencils, so nobody needs to bring any for tomorrow’s drawing lesson.’ Which missing detail matters most?",
+        "choices": [
+          {"text": "The pencils came in a cardboard box.", "feedback": "The box material tells us little about who can draw tomorrow.", "correct": false},
+          {"text": "The box has enough usable pencils for the class to share.", "feedback": "Yes. A nearly empty box could leave pupils without a pencil even though the class owns one.", "correct": true},
+          {"text": "Tomorrow is the class’s first drawing lesson.", "feedback": "A returning class could also share pencils. Check what the reason assumes about the supplies.", "correct": false}
+        ],
+        "hint": "Picture a box with only two short pencils in it. Does the claim still work?"
+      },
+      {
+        "prompt": "‘Our team can travel to the match for £18 altogether because there are six of us and that bus advert says £3 each.’ Which question checks the link?",
+        "choices": [
+          {"text": "Does the £3 fare cover the journey each player needs?", "feedback": "Yes. The sum works only if each player can make the required journey for £3.", "correct": true},
+          {"text": "Has the team played at that ground before?", "feedback": "Experience might help them find the ground. It does not settle what their tickets cost.", "correct": false},
+          {"text": "What colour shirts will the team wear?", "feedback": "Knowing the shirt colour gives no reason to accept the fare calculation.", "correct": false}
+        ],
+        "hint": "Which answer could change the £18 total?"
+      }
+    ],
+    "reflect": "‘The hall has 40 chairs, so there will be a seat for every guest.’ Write one question you would ask before agreeing. Explain how its answer could change your mind.",
+    "rubric": ["Ask about a fact the argument depends on, such as the number of guests or usable chairs.", "Show how one possible answer would leave a guest without a seat."],
+    "takeaway": "A good question tests the link between a reason and its claim."
+  },
+  {
+    "title": "Give an objection a fair hearing",
+    "question": "How can you challenge a proposal while doing justice to the best reason for it?",
+    "teaching": "Start with a reason the other side would recognise. Preserve its limits. Then ask what evidence would answer the disagreement. Giving the strongest fair version of a view is sometimes called steelmanning.",
+    "example": "A librarian proposes a chat table because pupils doing group work need space. A fair objection accepts that need and asks whether conversations would carry into the only quiet reading area. Measuring noise there during a trial would help both sides judge the proposal.",
+    "steps": [
+      {
+        "prompt": "A pupil says, ‘Keep one canteen till open for cash. Sometimes a pupil’s payment card fails.’ Which reply gives their reason the fairest hearing?",
+        "choices": [
+          {"text": "You think cash is always quicker than paying by card.", "feedback": "The pupil gave a reason about access to lunch. They made no claim about which payment is quicker.", "correct": false},
+          {"text": "You want the canteen to stop taking cards.", "feedback": "One till would take cash under the proposal. The other tills could still take cards.", "correct": false},
+          {"text": "You want pupils with cash to have a way to pay when their card fails.", "feedback": "Yes. That keeps both the reason and the limits of the proposal.", "correct": true}
+        ],
+        "hint": "Keep the words ‘one’ and ‘sometimes’ in mind."
+      },
+      {
+        "prompt": "A youth club might move Friday’s session an hour later. Supporters say more apprentices could attend after work. Opponents say some members would miss their last bus home. Which evidence addresses both reasons?",
+        "choices": [
+          {"text": "The result of a yes-or-no vote among the members already present on Friday.", "feedback": "A vote records preferences, but it misses apprentices who cannot attend and leaves the bus concern unexplored.", "correct": false},
+          {"text": "Counts of current and potential members who could attend and get home at each time.", "feedback": "Yes. Comparing the same two times for both groups shows whose access would change.", "correct": true},
+          {"text": "The average number of minutes the club stays open each week.", "feedback": "The weekly total could stay the same under either proposal. The disagreement concerns which people can use the session.", "correct": false}
+        ],
+        "hint": "Find evidence that includes people who might gain access and people who might lose it."
+      }
+    ],
+    "reflect": "A town wants a Saturday street market. One group wants space for local stalls. Another worries about blocking the step-free route to the shops. Write a question both groups could accept as fair.",
+    "rubric": ["Preserve both concerns without adding motives.", "Ask about a checkable feature, such as whether a trial layout leaves a usable step-free route while fitting the stalls."],
+    "takeaway": "A fair challenge keeps the other side’s actual reason in view and asks for evidence that bears on it."
+  },
+  {
+    "title": "Which way does the rule run?",
+    "question": "What can you conclude from an ‘if’ rule?",
+    "teaching": "‘If A, then B’ guarantees B whenever A holds. So if B is absent, A must be absent too. Seeing B alone leaves open other ways B could have happened.",
+    "example": "Every finalist wears a silver badge. A steward also wears one. Seeing a silver badge leaves the wearer’s role open, but a person without one cannot be a finalist if the rule holds.",
+    "steps": [
+      {
+        "prompt": "A studio’s rule says every recording made in room A has a bell at the start. A recording opens with a bell. Assuming the rule holds, which conclusion follows?",
+        "choices": [
+          {"text": "Room A is one possible origin for the recording.", "feedback": "Yes. The bell is consistent with room A. The rule allows other rooms to use a bell too.", "correct": true},
+          {"text": "The recording definitely came from room A.", "feedback": "That would require a second rule saying that only recordings from room A start with a bell.", "correct": false},
+          {"text": "At least one other room must use the same bell.", "feedback": "The rule allows another room to use a bell, but it does not say that any room actually does.", "correct": false}
+        ],
+        "hint": "Try imagining a second room that sometimes rings a bell. Would that break the stated rule?"
+      },
+      {
+        "prompt": "A catalogue follows this rule without exception. If a map was printed after 1950, its entry includes the printer’s name. One map entry has no printer’s name. What follows?",
+        "choices": [
+          {"text": "The map was printed before 1950.", "feedback": "That rules out one year too many. The stated rule also allows a map printed during 1950 to lack a name.", "correct": false},
+          {"text": "No map printed in 1950 has a printer’s name listed.", "feedback": "One missing name and a rule about later maps cannot tell us what every 1950 entry contains.", "correct": false},
+          {"text": "The map was printed in 1950 or earlier.", "feedback": "Yes. A later printing would require a name, which this entry lacks.", "correct": true}
+        ],
+        "hint": "Ask which dates would force a name to appear. Check the boundary year."
+      }
+    ],
+    "reflect": "A curator says, ‘Every work on loan carries a blue label. This work has a blue label, so it is on loan.’ Describe a possible gallery where the rule holds and the conclusion fails.",
+    "rubric": ["Keep a blue label on every loaned work.", "Allow at least one work owned by the gallery to have a blue label as well."],
+    "takeaway": "An ‘if’ rule lets you trace a missing consequence back to a missing condition. Reversing the rule needs a further premise."
+  },
+  {
+    "title": "Separate selection from cause",
+    "question": "When two groups have different outcomes, how could you tell whether a programme made the difference?",
+    "teaching": "A comparison needs to account for how people entered each group. A pre-existing difference that affects both group membership and the outcome can create a misleading association. Ask what would have happened to comparable people without the programme.",
+    "example": "Runners who chose a hill-training club improved more than runners who trained alone. Runners already preparing for a race may have been more likely to join and to increase their mileage anyway. The observed difference fits both a training benefit and this selection explanation.",
+    "steps": [
+      {
+        "prompt": "First-year students chose whether to attend a weekly essay workshop. Attendees scored higher on the final essay. Which finding most directly supports a selection explanation?",
+        "choices": [
+          {"text": "The same marking guide applied to both groups’ final essays.", "feedback": "Common marking addresses a measurement difference. It leaves open how the groups differed before teaching began.", "correct": false},
+          {"text": "Before the workshop began, future attendees already scored higher on a comparable essay.", "feedback": "Yes. An existing difference in writing performance could account for some or all of the final gap.", "correct": true},
+          {"text": "Attendees could remember examples discussed at the workshop.", "feedback": "That suggests they engaged with the workshop, but it says little about their starting points.", "correct": false}
+        ],
+        "hint": "Look for a difference that existed before anyone received the teaching."
+      },
+      {
+        "prompt": "A repair café has more eligible volunteers than places on a new training day. It wants to estimate how offering the day affects repair accuracy among applicants. Which design gives the clearest comparison?",
+        "choices": [
+          {"text": "Let the keenest attend and compare their accuracy with everyone else’s.", "feedback": "Enthusiasm could affect both attendance and later practice. It gives the groups another reason to differ.", "correct": false},
+          {"text": "Compare those who finish the training with those who drop out.", "feedback": "Completion may depend on prior skill or available time. The groups could differ for those reasons.", "correct": false},
+          {"text": "Allocate offers by lottery and assess both original groups on the same tasks.", "feedback": "Yes. Random offers break systematic links to applicants’ starting characteristics. Keeping the original groups estimates the effect of an offer, including cases where someone declines.", "correct": true}
+        ],
+        "hint": "How can the café allocate offers independently of existing skill and keep that comparison intact?"
+      }
+    ],
+    "reflect": "After a training lottery, an organiser removes everyone who turned down a place from the analysis. Explain how this changes the comparison and give one characteristic that might make the result misleading.",
+    "rubric": ["Explain that excluding people according to a choice made after allocation loses the original random comparison.", "Name a plausible characteristic linked to declining a place and to the measured outcome."],
+    "takeaway": "Check how comparison groups formed and whether the analysis preserves the comparison the design created."
+  },
+  {
+    "title": "Design an observation that separates rival models",
+    "question": "When could unlimited observations of the same kind still leave two explanations tied?",
+    "teaching": "Two models are observationally equivalent under a design if they assign the same probability to every possible result of that design. More data collected in that way can refine an estimate shared by both models. To distinguish them, find a feasible observation for which their predictions differ.",
+    "example": "A print shop always orders 100 cards. One pricing model predicts £10 per order plus 10p per card. Another predicts 20p per card with no order fee. Both predict exactly £20 for every 100-card order. For a 50-card quote, the first predicts £15 and the second predicts £10, assuming each pricing rule still applies.",
+    "steps": [
+      {
+        "prompt": "Two models describe independent ponds. In model A, each pond has a one-half chance of containing a frog, and a visit always detects a frog if present. In model B, every pond contains a frog, but each visit detects it with probability one-half. There are no false detections. With one visit per pond and only detection or no detection recorded, what can a larger sample establish?",
+        "choices": [
+          {"text": "The detection rate more precisely, while leaving the two models observationally equivalent.", "feedback": "Yes. Each model generates independent detections with probability one-half. Every possible one-visit record has the same probability under either model.", "correct": true},
+          {"text": "Which model is right, once the observed detection rate is close enough to one-half.", "feedback": "Both models predict that same detection rate. An estimate close to one-half fits them equally well.", "correct": false},
+          {"text": "The fraction of occupied ponds directly, because false detections are impossible.", "feedback": "A detection establishes presence. A missed detection may still conceal presence under model B.", "correct": false}
+        ],
+        "hint": "Calculate the chance of detection on one visit under each model. Consider the full sequence across independent ponds."
+      },
+      {
+        "prompt": "Revisit each of the same ponds once. Assume occupancy stays fixed between visits and detection attempts are independent given occupancy. For a randomly selected pond, which pair gives the probability of detecting a frog on both visits?",
+        "choices": [
+          {"text": "One-quarter in A and one-quarter in B.", "feedback": "In A the visits share one occupancy state. They do not draw a new occupancy state each time.", "correct": false},
+          {"text": "One-half in A and one-quarter in B.", "feedback": "Yes. In A, occupied ponds yield two detections with certainty. In B, every pond is occupied and two independent successful detections have probability one-half times one-half.", "correct": true},
+          {"text": "One-half in A and one-half in B.", "feedback": "One-half is the chance of a single successful visit in B. Both attempts must succeed for a pair of detections.", "correct": false}
+        ],
+        "hint": "In each model, multiply the probability of occupancy by the chance of two detections given occupancy."
+      }
+    ],
+    "reflect": "Suppose a frog that hides on the first visit tends to keep hiding on the second. Explain which paired-visit calculation now needs revision and what extra observation or design change could help.",
+    "rubric": ["Identify the one-quarter prediction in B and explain that the second detection probability may depend on the first outcome even at an occupied pond.", "Propose a concrete check, such as sampling known-occupied ponds to estimate the paired detection pattern, and state what it would tell you."],
+    "takeaway": "Write down what each model predicts under the actual observation design, then change the design where their predictions coincide."
+  }
+]

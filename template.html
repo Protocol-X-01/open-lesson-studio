@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#163d34">
+    <title>Open Lesson Studio · Classroom</title>
+    <style>@@STYLE@@</style>
+  </head>
+  <body>
+    <a class="skip" href="#classroom">Skip to lesson</a>
+    <header class="mast">
+      <div class="wrap mast-inner">
+        <span class="wordmark">
+          <i class="book" aria-hidden="true"></i>Open Lesson Studio
+        </span>
+        <span class="access">Free through GCSE</span>
+      </div>
+    </header>
+    <div class="wrap layout">
+      <aside aria-label="Lesson library">
+        <h2>Lesson library</h2>
+        <label for="subject-picker">Subject</label>
+        <select id="subject-picker">
+          <optgroup label="Thinking skills">
+            <option value="evidence">Evidence &amp; enquiry</option>
+            <option value="numbers">Numerical judgement</option>
+            <option value="reasoning">Critical reasoning</option>
+          </optgroup>
+          <optgroup label="Subject lessons">
+            <option value="maths">Mathematics</option>
+            <option value="science">Science</option>
+            <option value="computing">Computing</option>
+            <option value="english">English</option>
+            <option value="history">History</option>
+            <option value="geography">Geography</option>
+            <option value="languages">Spanish</option>
+            <option value="arts">Arts &amp; design</option>
+            <option value="life">Practical skills</option>
+          </optgroup>
+        </select>
+        <label for="level">Learning level</label>
+        <select id="level">
+          <option value="0">Primary</option>
+          <option value="1">Key Stage 3</option>
+          <option value="2">GCSE</option>
+          <option value="3">Sixth form</option>
+          <option value="4">Undergraduate</option>
+          <option value="5">Master’s</option>
+        </select>
+        <div class="topic-links">
+          <h3>Thinking skills</h3>
+          <nav id="topics" aria-label="Thinking skills">
+            <button type="button" data-topic="evidence">Evidence &amp; enquiry</button>
+            <button type="button" data-topic="numbers">Numerical judgement</button>
+            <button type="button" data-topic="reasoning">Critical reasoning</button>
+          </nav>
+        </div>
+        <details class="notebook" open>
+          <summary>My notebook &amp; printing</summary>
+          <p id="progress"></p>
+          <div class="notebook-actions">
+            <button type="button" id="save-progress">Save my place</button>
+            <button type="button" id="clear-progress">Clear saved place</button>
+            <button type="button" id="print-lesson">Print this lesson</button>
+            <button type="button" id="print-week">Print a study week</button>
+          </div>
+          <small>Saves on this device when you choose.</small>
+          <p id="save-status" role="status"></p>
+        </details>
+      </aside>
+      <main id="classroom" tabindex="-1">
+        <section class="hero" aria-labelledby="lesson-title">
+          <div class="hero-text">
+            <span class="eyebrow">Guided lesson</span>
+            <h1 id="lesson-title"></h1>
+            <p id="lesson-question"></p>
+          </div>
+          <div class="teacher-card">
+            <span class="portrait" id="teacher-avatar" aria-hidden="true"></span>
+            <div class="teacher-caption">
+              <span id="teacher-line"></span>
+              <strong id="teacher-name">
+              </strong>
+            </div>
+            <button type="button" id="choose-teacher">Choose teacher</button>
+          </div>
+        </section>
+        <div class="lesson-body">
+          <section class="study-block" aria-labelledby="explore-title">
+            <h2 id="explore-title">Explore the idea</h2>
+            <p id="teaching"></p>
+            <div class="example">
+              <h3>Worked example</h3>
+              <p id="example"></p>
+            </div>
+            <div id="plant-demo" hidden></div>
+          </section>
+          <section class="practice" aria-labelledby="step-label">
+            <div class="exercise-head">
+              <h2>Try it yourself</h2>
+              <span class="step" id="step-label"></span>
+            </div>
+            <p id="prompt"></p>
+            <div id="choices"></div>
+            <button type="button" id="hint" class="quiet">Give me a hint</button>
+            <div id="reflect-area" hidden>
+              <label for="reflection" id="reflect-prompt"></label>
+              <textarea id="reflection" rows="4" placeholder="Write here, or explain your answer aloud."></textarea>
+              <button type="button" class="quiet" id="show-rubric">Show self-check</button>
+              <ul id="rubric" hidden></ul>
+              <p id="takeaway" hidden></p>
+            </div>
+            <p id="feedback" role="status"></p>
+            <button type="button" class="primary" id="next">Continue</button>
+          </section>
+          <details id="tutor-panel">
+            <summary>Ask the local AI teacher</summary>
+            <div class="tutor-body">
+              <p id="tutor-status" role="status"></p>
+              <form id="tutor-form">
+                <label for="tutor-question">Your question</label>
+                <textarea id="tutor-question" maxlength="1800" rows="3" placeholder="What else are you curious about?" required></textarea>
+                <button class="primary" type="submit" id="ask-tutor">Ask local AI</button>
+              </form>
+              <p id="tutor-answer" aria-live="polite"></p>
+            </div>
+          </details>
+        </div>
+      </main>
+    </div>
+    <dialog id="teacher-dialog" aria-labelledby="teachers-title" aria-describedby="teachers-description">
+      <div class="dialog-head">
+        <div>
+          <span class="eyebrow">Open Lesson Studio</span>
+          <h2 id="teachers-title">Choose your teacher</h2>
+        </div>
+        <button type="button" id="close-teachers" aria-label="Close teacher chooser">Close</button>
+      </div>
+      <p id="teachers-description">Eight fictional teachers. Choose who appears in your lessons. You can switch at any time.</p>
+      <div id="teachers"></div>
+    </dialog>
+    <section id="print-sheet" aria-label="Printable lesson worksheet"></section>
+    <script>const curriculum=@@CURRICULUM@@;
+      @@SCRIPT@@</script>
+  </body>
+</html>

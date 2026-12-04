@@ -1,0 +1,338 @@
+[
+  {
+    "title": "Greet someone in Spanish",
+    "question": "What could you say when you meet someone?",
+    "teaching": "Hola means hello. Me llamo means my name is. You can practise out loud, point to a phrase or write your reply.",
+    "example": "Luz says, ‘Hola, me llamo Luz.’ She is saying hello and telling you her name. You can put your own name after me llamo.",
+    "steps": [
+      {
+        "prompt": "You meet a new classmate. Which Spanish word says hello?",
+        "choices": [
+          {
+            "text": "Adiós",
+            "feedback": "Adiós is a way to say goodbye when you leave.",
+            "correct": false
+          },
+          {
+            "text": "Hola",
+            "feedback": "Hola works as a greeting when you meet someone.",
+            "correct": true
+          },
+          {
+            "text": "Gracias",
+            "feedback": "Gracias means thank you. You can use it when someone helps.",
+            "correct": false
+          }
+        ],
+        "hint": "Look for the word Luz used first."
+      },
+      {
+        "prompt": "Someone asks, ‘¿Cómo te llamas?’ They want to know your name. If your name is Dani, how could you reply?",
+        "choices": [
+          {
+            "text": "Me llamo Dani.",
+            "feedback": "This means ‘My name is Dani.’ You can use your own name in the same spot.",
+            "correct": true
+          },
+          {
+            "text": "Gracias, Dani.",
+            "feedback": "This thanks someone called Dani. It does not introduce you.",
+            "correct": false
+          },
+          {
+            "text": "Adiós, Dani.",
+            "feedback": "This says goodbye to someone called Dani. The question asks what to call you.",
+            "correct": false
+          }
+        ],
+        "hint": "Remember the two words Luz put before her name."
+      }
+    ],
+    "reflect": "Pretend someone has just arrived. Say, point to or write a greeting and your name. You may use a made-up name.",
+    "rubric": [
+      "Use hola to greet the person.",
+      "Use me llamo and a name to introduce yourself."
+    ],
+    "takeaway": "Hola starts a conversation. Me llamo introduces your name."
+  },
+  {
+    "title": "Describe things that match",
+    "question": "How do Spanish descriptions change with the noun?",
+    "teaching": "Many Spanish adjectives have forms ending in -o, -a, -os and -as. Choose a form that matches the noun's grammatical gender and number. Learn a noun with its article, such as la mesa, the table.",
+    "example": "El libro rojo means the red book. For two or more, say los libros rojos. La carpeta roja means the red folder. Its plural is las carpetas rojas.",
+    "steps": [
+      {
+        "prompt": "Which phrase means ‘the red tables’? Mesa goes with la.",
+        "choices": [
+          {
+            "text": "La mesa roja",
+            "feedback": "All three words agree, but the phrase describes just one table.",
+            "correct": false
+          },
+          {
+            "text": "Las mesas rojos",
+            "feedback": "Las mesas is feminine plural. Rojos is the masculine plural form.",
+            "correct": false
+          },
+          {
+            "text": "Las mesas rojas",
+            "feedback": "Las, mesas and rojas fit together as a feminine plural phrase.",
+            "correct": true
+          }
+        ],
+        "hint": "Look for a plural article, a plural noun and the matching adjective."
+      },
+      {
+        "prompt": "A notebook is un cuaderno. How would you label two small notebooks using pequeño, small?",
+        "choices": [
+          {
+            "text": "Dos cuadernos pequeños",
+            "feedback": "Cuaderno is masculine and there are two, so the noun and adjective take their plural forms.",
+            "correct": true
+          },
+          {
+            "text": "Dos cuaderno pequeño",
+            "feedback": "Dos is plural in meaning, but both following words are still singular.",
+            "correct": false
+          },
+          {
+            "text": "Dos cuadernos pequeñas",
+            "feedback": "Pequeñas goes with a feminine plural noun. Cuadernos is masculine plural.",
+            "correct": false
+          }
+        ],
+        "hint": "Dos already tells you there is more than one. Check the endings on both following words."
+      }
+    ],
+    "reflect": "Use alto or alta, meaning tall, to describe one tower, una torre. Then describe two towers.",
+    "rubric": [
+      "Use una torre alta for the singular phrase.",
+      "Use dos torres altas for two towers, changing both noun and adjective."
+    ],
+    "takeaway": "Use the noun's grammatical gender and number to choose a matching adjective form."
+  },
+  {
+    "title": "Tell a story in the past",
+    "question": "How can Spanish show an event against an ongoing background?",
+    "teaching": "In a past narrative, the imperfect often presents a situation in progress or a habit. The preterite often presents an event as a bounded whole. Choose the viewpoint you want the listener to take.",
+    "example": "Leía cuando sonó el teléfono means ‘I was reading when the phone rang.’ Leía gives the ongoing activity. Sonó presents the ring as an event.",
+    "steps": [
+      {
+        "prompt": "Which sentence presents rain as already in progress when the bus arrived?",
+        "choices": [
+          {
+            "text": "Llovió cuando llegaba el autobús.",
+            "feedback": "Here the rain is presented as the bounded event and the arrival as ongoing. The requested viewpoint is reversed.",
+            "correct": false
+          },
+          {
+            "text": "Llovía cuando llegó el autobús.",
+            "feedback": "Llovía sets the rainy background. Llegó places the bus's arrival inside that scene.",
+            "correct": true
+          },
+          {
+            "text": "Llueve cuando llega el autobús.",
+            "feedback": "Both forms are present tense. This sounds like a general or present-time statement.",
+            "correct": false
+          }
+        ],
+        "hint": "Llover means to rain. Llegar means to arrive. Decide which event forms the background."
+      },
+      {
+        "prompt": "You mean ‘I visited Madrid three times last summer’ as a finished total. Which verb form fits that viewpoint?",
+        "choices": [
+          {
+            "text": "Visito Madrid tres veces el verano pasado.",
+            "feedback": "Visito is present tense, while el verano pasado places the visits in a finished past period.",
+            "correct": false
+          },
+          {
+            "text": "Visitaba Madrid tres veces el verano pasado.",
+            "feedback": "Visitaba typically invites a habitual or background reading. A finished total is more naturally presented as a whole here.",
+            "correct": false
+          },
+          {
+            "text": "Visité Madrid tres veces el verano pasado.",
+            "feedback": "Visité presents the three visits within last summer as a completed total.",
+            "correct": true
+          }
+        ],
+        "hint": "The count and the finished time period package the visits as a complete series."
+      }
+    ],
+    "reflect": "Complete and explain this scene using estudiaba, I was studying, and entró, entered. ‘Yo ___ cuando mi amiga ___.’",
+    "rubric": [
+      "Use estudiaba for the ongoing study and entró for the friend's arrival.",
+      "Explain how the two choices lead the listener through the scene."
+    ],
+    "takeaway": "Choose how to present the past event or situation, then select the form that conveys that viewpoint."
+  },
+  {
+    "title": "Build a hypothetical condition",
+    "question": "How do you discuss an imagined situation and its result?",
+    "teaching": "One common Spanish pattern for a remote present hypothetical uses si plus the imperfect subjunctive for the condition and a conditional verb for the imagined result. Tuviera means ‘I had’ in this pattern. Haría means ‘I would do’.",
+    "example": "Si tuviera más tiempo, aprendería a nadar means ‘If I had more time, I would learn to swim.’ The speaker frames the extra time as imagined.",
+    "steps": [
+      {
+        "prompt": "You want to say ‘If I lived closer, I would walk.’ Which version gives that hypothetical pattern?",
+        "choices": [
+          {
+            "text": "Si viviera más cerca, caminaría.",
+            "feedback": "Viviera marks the imagined condition and caminaría gives its possible result.",
+            "correct": true
+          },
+          {
+            "text": "Si viviría más cerca, caminaría.",
+            "feedback": "In this standard si-pattern, the condition takes viviera. Save the conditional form for the result.",
+            "correct": false
+          },
+          {
+            "text": "Si vivo más cerca, camino.",
+            "feedback": "These are present indicative forms. They frame the situation as open or habitual, rather than the remote hypothetical requested.",
+            "correct": false
+          }
+        ],
+        "hint": "Vivir is to live. Caminar is to walk. Identify which clause is the condition."
+      },
+      {
+        "prompt": "‘If it rains tomorrow, we will stay home’ leaves the weather as a real possibility. Which sentence expresses that open condition?",
+        "choices": [
+          {
+            "text": "Si lloviera mañana, nos quedaríamos en casa.",
+            "feedback": "This is a grammatical hypothetical, but frames the rain more remotely than the intended open condition.",
+            "correct": false
+          },
+          {
+            "text": "Si lloverá mañana, nos quedaremos en casa.",
+            "feedback": "In this predictive condition, use present llueve after si. The result can use the future.",
+            "correct": false
+          },
+          {
+            "text": "Si llueve mañana, nos quedaremos en casa.",
+            "feedback": "The si-clause uses the present to leave tomorrow's rain open. The future gives the planned response.",
+            "correct": true
+          }
+        ],
+        "hint": "An open future condition can take the present indicative after si."
+      }
+    ],
+    "reflect": "Express ‘If I spoke Spanish, I would travel more’ as an imagined situation. Which verb sets up the condition?",
+    "rubric": [
+      "A suitable version is Si hablara español, viajaría más. Hablase is also possible.",
+      "Identify hablara or hablase as the imperfect subjunctive and viajaría as the conditional result."
+    ],
+    "takeaway": "Choose whether the condition is open or imagined before selecting a si-clause pattern."
+  },
+  {
+    "title": "Translate the request someone hears",
+    "question": "How can a translation preserve what a speaker is doing with a sentence?",
+    "teaching": "A sentence can perform an action beyond its literal grammatical form. A question about ability can act as a request. Identify the action, the relationship and the setting before choosing wording in another language.",
+    "example": "At a table, ‘¿Me pasas el pan?’ literally asks about passing bread. ‘Could you pass me the bread?’ often conveys the intended request in English. A classroom grammar exercise may instead require a literal gloss.",
+    "steps": [
+      {
+        "prompt": "A host says ‘¿Te apetece un café?’ while holding a coffee pot. Which English subtitle best fits that moment?",
+        "choices": [
+          {
+            "text": "Do you usually drink coffee?",
+            "feedback": "That requests information about a habit. The pot and the immediate setting point to an offer.",
+            "correct": false
+          },
+          {
+            "text": "You must have coffee.",
+            "feedback": "That makes the choice sound compulsory. The Spanish question leaves acceptance to the guest.",
+            "correct": false
+          },
+          {
+            "text": "Would you like a coffee?",
+            "feedback": "This concise offer invites the guest to accept or decline.",
+            "correct": true
+          }
+        ],
+        "hint": "Consider what response the host is inviting from the guest."
+      },
+      {
+        "prompt": "An interpreter hears ‘¿Puede cerrar la ventana?’ twice. First a speaker points at an open window in a chilly room. Later an assessor asks whether someone can operate a new handle. What should guide the translations?",
+        "choices": [
+          {
+            "text": "Always translate it as an order.",
+            "feedback": "An order could erase the question about ability in the assessment and change the tone in the room.",
+            "correct": false
+          },
+          {
+            "text": "Convey the request in the first setting and the ability question in the second.",
+            "feedback": "The same wording supports different actions. ‘Could you close the window?’ and ‘Are you able to close it?’ can make that difference clear.",
+            "correct": true
+          },
+          {
+            "text": "Keep the meaning identical by ignoring both settings.",
+            "feedback": "Treating both utterances identically risks giving one listener the wrong expectation about a response.",
+            "correct": false
+          }
+        ],
+        "hint": "Ask whether each speaker wants an action now or information about ability."
+      }
+    ],
+    "reflect": "A visitor says ‘Hace frío aquí’ beside an open door. Give two plausible readings and one clue that would help you choose.",
+    "rubric": [
+      "Distinguish a comment about temperature from an indirect request to close the door.",
+      "Use a contextual clue such as gaze, a gesture, the preceding exchange or the hearer's response, and acknowledge ambiguity."
+    ],
+    "takeaway": "A translation choice should preserve the communicative action a listener can infer in context."
+  },
+  {
+    "title": "Test a claim about address forms",
+    "question": "What evidence would support a claim about choosing tú or usted?",
+    "teaching": "Treat address choice as a sociolinguistic research question. Define comparable interactions, distinguish an observed pronoun from a form inferred from a verb, and account for repeated observations of the same speakers. Patterns can vary by relationship, activity and community.",
+    "example": "At a fictional museum, 18 of 20 explicitly addressed tours use usted. In its café, 8 of 20 explicitly addressed peer exchanges do so. The contrast describes these recorded exchanges. Venue, relationship and activity all vary together.",
+    "steps": [
+      {
+        "prompt": "Which follow-up best helps separate the association with venue from the association with relationship?",
+        "choices": [
+          {
+            "text": "Record 200 more tours and 200 more peer café chats under the same design.",
+            "feedback": "This sharpens the original contrast while leaving activity and relationship tied to venue.",
+            "correct": false
+          },
+          {
+            "text": "Sample comparable relationship and activity types in both venues, across multiple speakers.",
+            "feedback": "Overlapping comparison groups make it possible to estimate a venue association conditional on recorded context.",
+            "correct": true
+          },
+          {
+            "text": "Treat every spoken word as an independent address choice.",
+            "feedback": "Most words are not address choices. Repeated words from one exchange would also inflate the apparent sample size.",
+            "correct": false
+          }
+        ],
+        "hint": "Look for comparisons where one feature varies while the other can be held similar."
+      },
+      {
+        "prompt": "In a new corpus, ‘¿Quiere pasar?’ lacks a subject pronoun. Quiere can fit usted, él or ella. How should an annotator handle a clip with no recoverable addressee?",
+        "choices": [
+          {
+            "text": "Record the verb form, mark address as unresolved and test sensitivity to unresolved cases.",
+            "feedback": "This preserves what was observed and prevents an ungrounded address decision from silently entering the analysis.",
+            "correct": true
+          },
+          {
+            "text": "Count it automatically as an explicit usted.",
+            "feedback": "No pronoun is audible and the verb alone has more than one possible subject.",
+            "correct": false
+          },
+          {
+            "text": "Count it as tú whenever the speaker sounds young.",
+            "feedback": "Age impressions do not identify the missing subject. That rule would bake the researcher's expectation into the outcome.",
+            "correct": false
+          }
+        ],
+        "hint": "Distinguish the signal you can hear from the interpretation you are trying to measure."
+      }
+    ],
+    "reflect": "Design a check before claiming the museum pattern applies across a city.",
+    "rubric": [
+      "Describe a sampling plan spanning different speakers, settings and relationships, with clear eligibility and coding rules.",
+      "Specify how you would handle repeated speakers, unresolved cases and the limits of generalization."
+    ],
+    "takeaway": "Define what you observed, who was sampled and which alternative explanations your design can address."
+  }
+]

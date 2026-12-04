@@ -1,0 +1,338 @@
+[
+  {
+    "title": "Turn a shape",
+    "question": "What stays the same when you turn a shape?",
+    "teaching": "Trace a shape's edge with your finger. A corner is where two straight sides meet. You can count the corners from any starting place.",
+    "example": "A square cracker has four straight sides of the same length and four square corners. Turn it so one corner points up. Trace it again. The sides and corners are still there.",
+    "steps": [
+      {
+        "prompt": "A paper triangle points up. You turn it to point left. How many corners does it have now?",
+        "choices": [
+          {
+            "text": "Two",
+            "feedback": "A turn moves all the corners together. Trace all the way around the triangle.",
+            "correct": false
+          },
+          {
+            "text": "Three",
+            "feedback": "The same three corners now point in different directions.",
+            "correct": true
+          },
+          {
+            "text": "Four",
+            "feedback": "A fourth corner would need a change to the outline. The paper only turned.",
+            "correct": false
+          }
+        ],
+        "hint": "Imagine putting a dot on each corner before the turn."
+      },
+      {
+        "prompt": "Which shape can you match to a square sticker just by turning it and sliding it?",
+        "choices": [
+          {
+            "text": "A long, narrow rectangle",
+            "feedback": "Its long and short sides will still be different lengths after a turn.",
+            "correct": false
+          },
+          {
+            "text": "A circle the same width",
+            "feedback": "A circle has a curved edge. Trace the four straight edges of the sticker.",
+            "correct": false
+          },
+          {
+            "text": "A square the same size, standing on one corner",
+            "feedback": "Turning lines up its sides. Sliding puts it over the sticker.",
+            "correct": true
+          }
+        ],
+        "hint": "Think about the length of every side as well as the corners."
+      }
+    ],
+    "reflect": "Draw or describe a shape, turn it, and name one thing that stayed the same.",
+    "rubric": [
+      "Name a feature you can check, such as its number of sides.",
+      "Describe finding that same feature after the turn."
+    ],
+    "takeaway": "Turning a shape changes which way it points. Its sides and corners travel with it."
+  },
+  {
+    "title": "Find the hidden number",
+    "question": "How can you undo a calculation to uncover a missing value?",
+    "teaching": "An equation says that two expressions have equal value. Apply the same operation to both sides. Undo adding with subtracting and undo multiplying with dividing.",
+    "example": "Three identical bags and two loose counters make 17 counters. Take two off both sides of 3b + 2 = 17. Three bags hold 15, so one bag holds five.",
+    "steps": [
+      {
+        "prompt": "Solve 4x + 3 = 27. What value of x makes both sides equal?",
+        "choices": [
+          {
+            "text": "6",
+            "feedback": "Four groups of six make 24. Adding three gives 27.",
+            "correct": true
+          },
+          {
+            "text": "7.5",
+            "feedback": "Adding three to 27 gives 30. Undo the addition on the left by subtracting three instead.",
+            "correct": false
+          },
+          {
+            "text": "24",
+            "feedback": "Twenty-four is the value of four groups together. Divide it between the four groups.",
+            "correct": false
+          }
+        ],
+        "hint": "Remove the three loose units before sharing the rest into four groups."
+      },
+      {
+        "prompt": "A taxi fare includes a £4 starting fee and £3 for each kilometre. Your fare is £19. How far did you go?",
+        "choices": [
+          {
+            "text": "About 6.3 km",
+            "feedback": "Dividing the whole £19 by three would charge the starting fee as distance too.",
+            "correct": false
+          },
+          {
+            "text": "15 km",
+            "feedback": "Fifteen is the number of pounds covering distance. Each kilometre costs three pounds.",
+            "correct": false
+          },
+          {
+            "text": "5 km",
+            "feedback": "After the £4 starting fee, £15 pays for five kilometres at £3 each.",
+            "correct": true
+          }
+        ],
+        "hint": "Write the fare for d kilometres. Which part would you pay even for zero kilometres?"
+      }
+    ],
+    "reflect": "Make a one-step or two-step equation whose solution is seven. Show how you checked it.",
+    "rubric": [
+      "Write an equation with an unknown and an equals sign.",
+      "Replace the unknown with seven and show that both sides give the same value."
+    ],
+    "takeaway": "Keep both sides equal as you undo operations, then substitute your answer to check."
+  },
+  {
+    "title": "Where two lines meet",
+    "question": "What does the intersection of two graphs tell us?",
+    "teaching": "In y = mx + c, m is the change in y for one more unit of x and c is the value at x = 0. At an intersection, both rules give the same y for the same x.",
+    "example": "Two candles start at 24 cm and 18 cm. They lose 3 cm and 1 cm each hour. Setting 24 − 3t = 18 − t gives t = 3. Both candles are then 15 cm tall.",
+    "steps": [
+      {
+        "prompt": "A bike hire costs £6 plus £2 an hour. Another costs £2 plus £3 an hour. At how many hours do the charges match?",
+        "choices": [
+          {
+            "text": "2 hours",
+            "feedback": "At two hours the costs are £10 and £8. The gap has narrowed but is still there.",
+            "correct": false
+          },
+          {
+            "text": "4 hours",
+            "feedback": "At four hours each costs £14. One pound of the starting gap closes each hour.",
+            "correct": true
+          },
+          {
+            "text": "14 hours",
+            "feedback": "Fourteen is the common charge in pounds. The question asks for hours.",
+            "correct": false
+          }
+        ],
+        "hint": "Set the two total charges equal. The starting gap is £4."
+      },
+      {
+        "prompt": "Two straight-line models are h = 10 + 2t and h = 14 + 2t. Will the modelled heights ever match?",
+        "choices": [
+          {
+            "text": "No, the gap stays at four.",
+            "feedback": "Both add two units per step, so subtracting one height from the other always gives four.",
+            "correct": true
+          },
+          {
+            "text": "Yes, at t = 2.",
+            "feedback": "At t = 2 the heights are 14 and 18. Each model advanced by the same amount.",
+            "correct": false
+          },
+          {
+            "text": "Yes, at t = 4.",
+            "feedback": "Four is the gap in height. The equal growth rates keep it from closing.",
+            "correct": false
+          }
+        ],
+        "hint": "Compare how much each height changes over a single time step."
+      }
+    ],
+    "reflect": "What would the crossing point (3, 15) mean on the candle graph? Give both units.",
+    "rubric": [
+      "Interpret 3 as three hours since the start.",
+      "Interpret 15 as the height in centimetres of each candle at that time."
+    ],
+    "takeaway": "A crossing gives an input and a shared output. Read both coordinates in context."
+  },
+  {
+    "title": "Find the best value on an interval",
+    "question": "How do you decide where a smooth function reaches its maximum?",
+    "teaching": "On a closed interval, a continuous function has a maximum. For a differentiable function, check interior points where the derivative is zero and both endpoints. A zero derivative alone does not settle which value is largest.",
+    "example": "For f(x) = 6x − x² on [0, 5], f′(x) = 6 − 2x vanishes at 3. Compare f(0) = 0, f(3) = 9 and f(5) = 5. The maximum is 9 at x = 3.",
+    "steps": [
+      {
+        "prompt": "For g(x) = x² − 4x on [0, 5], where is the global maximum?",
+        "choices": [
+          {
+            "text": "x = 2",
+            "feedback": "The derivative is zero here, but g(2) = −4. Both endpoint values are larger.",
+            "correct": false
+          },
+          {
+            "text": "x = 0",
+            "feedback": "The value at zero is 0. At the other endpoint, g(5) = 5.",
+            "correct": false
+          },
+          {
+            "text": "x = 5",
+            "feedback": "The candidate values are 0, −4 and 5. The largest occurs at the right endpoint.",
+            "correct": true
+          }
+        ],
+        "hint": "Evaluate g at the zero of g′ and at both ends."
+      },
+      {
+        "prompt": "A rectangular pen uses 20 m of fencing and an existing wall as one side. Each of its two equal depths is x. Which depth maximizes area?",
+        "choices": [
+          {
+            "text": "10 m",
+            "feedback": "At that depth the two side fences use all 20 m, leaving zero width and zero area.",
+            "correct": false
+          },
+          {
+            "text": "5 m",
+            "feedback": "The area is 20x − 2x² on [0, 10]. Its derivative vanishes at five, where area is 50 m². Both endpoints give zero.",
+            "correct": true
+          },
+          {
+            "text": "About 6.67 m",
+            "feedback": "Equal lengths for the three fence segments give one possible pen. Its area is smaller than a pen of depth five and width ten.",
+            "correct": false
+          }
+        ],
+        "hint": "The part of the fence parallel to the wall has length 20 − 2x."
+      }
+    ],
+    "reflect": "Why does the zero derivative at x = 2 fail to maximize g(x) in the first check?",
+    "rubric": [
+      "Use the function value at the stationary point or the upward curvature.",
+      "Compare with at least one endpoint that has a greater value."
+    ],
+    "takeaway": "Find candidates with the derivative. Decide which wins by comparing their values on the allowed interval."
+  },
+  {
+    "title": "When can you recover an input?",
+    "question": "How does the kernel of a linear map explain ambiguity?",
+    "teaching": "The kernel of a linear map T consists of inputs sent to zero. If two inputs give the same observation, their difference lies in the kernel. An observation in the image has a unique preimage exactly when the kernel is trivial.",
+    "example": "For T(x, y) = x + y, both (3, 1) and (2, 2) give four. Their difference (1, −1) gives zero. Adding any multiple of (1, −1) preserves the observation.",
+    "steps": [
+      {
+        "prompt": "A linear map from ℝ³ to ℝ² has rank two. If b is an observed output, what shape is the solution set of T(v) = b?",
+        "choices": [
+          {
+            "text": "A single point",
+            "feedback": "Full rank in the output space establishes that every b occurs. The input dimension leaves one free direction.",
+            "correct": false
+          },
+          {
+            "text": "An affine line",
+            "feedback": "The kernel has dimension one. Translating it by any particular solution gives all solutions.",
+            "correct": true
+          },
+          {
+            "text": "A plane",
+            "feedback": "A plane would require two free directions. Rank two leaves only one in a three-dimensional input space.",
+            "correct": false
+          }
+        ],
+        "hint": "Rank plus kernel dimension equals input dimension."
+      },
+      {
+        "prompt": "A sensor records p(0) and p(1) for a real polynomial p of degree at most two. Which extra reading guarantees unique recovery?",
+        "choices": [
+          {
+            "text": "p(2)",
+            "feedback": "Two candidate polynomials agreeing at all three points have a difference with three distinct roots. That difference must vanish identically.",
+            "correct": true
+          },
+          {
+            "text": "p(0) measured again exactly",
+            "feedback": "Repeating an exact reading adds no independent constraint on the polynomial.",
+            "correct": false
+          },
+          {
+            "text": "p(0) + p(1)",
+            "feedback": "That sum is already fixed by the first two readings. Polynomials that differ by a multiple of x(x−1) still give the same measurements.",
+            "correct": false
+          }
+        ],
+        "hint": "A nonzero polynomial of degree at most two can have at most two distinct roots."
+      }
+    ],
+    "reflect": "Explain why seeing a zero kernel establishes uniqueness but may leave existence unresolved.",
+    "rubric": [
+      "A zero kernel forces any two solutions for the same output to coincide.",
+      "A solution exists only for outputs in the image, which may be a proper subspace of the codomain."
+    ],
+    "takeaway": "Check the image for existence and the kernel for uniqueness."
+  },
+  {
+    "title": "Identify the active constraint",
+    "question": "How do optimality conditions tell you which limits affect a convex optimum?",
+    "teaching": "For differentiable convex minimization with affine inequalities and a strictly feasible point, the Karush–Kuhn–Tucker conditions characterize optimality. For a limit g(x) ≤ 0, use a multiplier λ ≥ 0. Stationarity balances objective and constraint gradients, and complementary slackness requires λg(x) = 0.",
+    "example": "Minimize (x − 3)² subject to x ≤ 1. The optimum is x = 1. With g(x) = x − 1, stationarity gives 2(x − 3) + λ = 0, hence λ = 4. Allowing a slightly larger cap reduces the optimal cost.",
+    "steps": [
+      {
+        "prompt": "Now minimize (x − 3)² subject to x ≤ 5. Which pair satisfies the conditions?",
+        "choices": [
+          {
+            "text": "x = 5, λ = 4",
+            "feedback": "At x = 5 the objective gradient is 4. Adding another 4 fails stationarity.",
+            "correct": false
+          },
+          {
+            "text": "x = 3, λ = 2",
+            "feedback": "The limit has slack at x = 3. A positive multiplier violates complementary slackness.",
+            "correct": false
+          },
+          {
+            "text": "x = 3, λ = 0",
+            "feedback": "The objective gradient vanishes and the constraint has slack. All conditions hold.",
+            "correct": true
+          }
+        ],
+        "hint": "Try the unconstrained minimizer, then inspect the slack at that point."
+      },
+      {
+        "prompt": "Minimize (x − 2)² + (y − 2)² with x + y ≤ b. At b = 2 the optimum is (1, 1) and λ = 2 for g = x + y − b. What is the first-order effect of raising b by 0.1?",
+        "choices": [
+          {
+            "text": "The optimal cost falls by about 0.2.",
+            "feedback": "The local slope of optimal cost against b is −2. The exact fall is 0.195, close to the linear prediction.",
+            "correct": true
+          },
+          {
+            "text": "The optimal cost rises by about 0.2.",
+            "feedback": "Raising b expands the feasible set. The previous optimum is still available.",
+            "correct": false
+          },
+          {
+            "text": "The optimal cost falls by exactly 2.",
+            "feedback": "The multiplier is a local rate per unit change. The perturbation is a tenth of a unit, and curvature affects the exact result.",
+            "correct": false
+          }
+        ],
+        "hint": "In the Lagrangian the cap b enters through −λb. Track the sign and the size of the change."
+      }
+    ],
+    "reflect": "A colleague says every binding constraint must have a positive multiplier. Give a one-variable counterexample.",
+    "rubric": [
+      "For instance, minimize x² subject to x ≤ 0. The optimum x = 0 lies on the boundary.",
+      "At that point the objective gradient is zero, so stationarity gives λ = 0 despite the binding constraint."
+    ],
+    "takeaway": "Complementary slackness forces a slack limit's multiplier to zero. A binding limit can still have zero marginal value."
+  }
+]
