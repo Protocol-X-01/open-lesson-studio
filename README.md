@@ -2,9 +2,11 @@
 
 An offline classroom for families and independent learners, from first sounds and counting to master’s-level projects. Everything through GCSE is free. The current university courses are free too.
 
-[![Open the Open Lesson Studio showcase](showcase/cover.jpg)](showcase/Open-Lesson-Studio.pdf)
+**[Open the classroom showcase](showcase/README.md)** · [Browse every subject](docs/subjects.md)
 
-**[View the showcase](showcase/Open-Lesson-Studio.pdf)** · [Download the PowerPoint](showcase/Open-Lesson-Studio.pptx?raw=1) · **[Download the offline classroom](examples/Open-Lesson-Studio-offline.zip?raw=1)**
+[![Open Lesson Studio classroom showcase](showcase/cover.jpg)](showcase/README.md)
+
+**[Download the offline classroom](examples/Open-Lesson-Studio-offline.zip?raw=1)** · [Download the PDF slides](showcase/Open-Lesson-Studio.pdf?raw=1) · [Download the PowerPoint](showcase/Open-Lesson-Studio.pptx?raw=1)
 
 Unzip the classroom and open the HTML file in a browser. It works without an account or an internet connection.
 
