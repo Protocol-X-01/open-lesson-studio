@@ -1,0 +1,28 @@
+# Optional local AI teacher
+
+The written lessons work immediately. For extra questions, a local Ollama installation and an installed **local** chat model are required. Use Node.js 22 or later for the following commands.
+
+1. Start Ollama on this computer and check the exact local model name with `ollama list`.
+2. From this folder, substitute that name for MODEL_NAME and run `OLLAMA_MODEL=MODEL_NAME node serve.mjs`.
+3. Open the loopback address reported by the server (by default `http://127.0.0.1:4173`), expand **Ask the local AI teacher**, and send a question. Use Ctrl+C to stop the classroom server.
+
+When you press Ask, the tutor receives your question, selected teacher, pace, level and the current written lesson as reference. For a follow-up, tick **Include my last question and its answer** to give the model the preceding exchange (up to 2,400 characters of the answer). The teacher uses the notebook nickname locally. Your saved answers and reflections stay in your notebook. Generated replies are labelled and can make mistakes. The classroom server binds to the loopback interface and does not save questions or answers. Any model installation and its hardware requirements are separate from the classroom.
+
+## Build and verify
+
+The repository includes the built classroom. To edit the source, change the teaching units under `curriculum/`, then run:
+
+```sh
+node build.mjs
+node tools/build-catalog.mjs
+node --test test.mjs server.test.mjs profiles.test.mjs
+```
+
+The build embeds the teacher portraits, authored lessons, styles and interactions in the single HTML file. Each lesson has a worked example, two multiple-choice checks with specific feedback, a teach-back prompt, two self-check criteria and a takeaway. The tests validate the lesson structure, offline packaging and local tutor request handling.
+
+
+**Language choices.** The six books have complete offline editions in English, Spanish, French and Arabic. The course texts are written in English. You can name another written language for replies and translations with a compatible local chat model. A translation sends only the library selection and requested language to the local server. Your personal notes stay in your notebook. Output quality and language coverage depend on the installed model.
+
+**Content.** The twelve guided strands live in `curriculum/`. The further three-part school and university courses live in `courses/`, and original reading editions live in `books.json`. The first-card audio is included in the built page. Recreating the audio assets is optional and uses local eSpeak and FFmpeg via `tools/generate-card-audio.py`.
+
+[Return to the project](../README.md)

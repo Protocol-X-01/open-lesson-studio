@@ -1,0 +1,226 @@
+[
+  {
+    "subject": "Mathematics",
+    "stage": "undergrad",
+    "title": "Fit a line and interrogate its assumptions",
+    "prerequisites": "Straight-line equations, means and sums of squares. Use paper or a basic calculator.",
+    "outcomes": "Derive a least-squares fit, use residuals to check it and quantify the effect of changing one observation.",
+    "capstone": "Write a one-page calibration note. Include a reproducible calculation, a sensitivity comparison and a boundary on where you would use the line.",
+    "lessons": [
+      {
+        "title": "Fit a line by centring",
+        "teach": "A sensor has calibration pairs (0,1), (1,1) and (2,4). For a straight-line fit, the slope is the sum of (x − mean x)(y − mean y) divided by the sum of (x − mean x)². The fitted line passes through the two means.",
+        "try": "Calculate both means, the two sums, the slope and the intercept. Predict the response at x = 1.5.",
+        "check": "The means are 1 and 2. The centred cross-products sum to 3 and the squared input deviations sum to 2. The slope is 1.5 and the intercept is 0.5. At 1.5 the predicted response is 2.75."
+      },
+      {
+        "title": "Test what the residuals say",
+        "teach": "A residual is the measured response minus the fitted response. With an intercept, least-squares residuals sum to zero. A zero sum can still hide a systematic pattern.",
+        "try": "For the same three pairs, list the fitted responses, residuals and squared-error sum. Suggest another measurement that would help distinguish curvature from measurement noise.",
+        "check": "Fitted responses are 0.5, 2 and 3.5. Residuals are 0.5, −1 and 0.5. Their squares sum to 1.5. A new input between existing ones tests the curve between points. Repeating the readings at the original inputs estimates noise. Both kinds of evidence help."
+      },
+      {
+        "title": "Write the calibration note",
+        "teach": "Suppose the technician finds that the response at x = 2 might have been 7 instead of 4. Both readings are plausible and neither has been verified.",
+        "try": "Independently fit the alternative dataset. Report how predictions at x = 1 and x = 3 change. Choose a calibration range and explain which extra reading you would make first.",
+        "check": "For (0,1), (1,1), (2,7), the line is y = 3x. At x = 1 the two predictions are 2 and 3. At x = 3 they are 5 and 9. A strong note identifies x = 3 as extrapolation, quantifies the discrepancy and prioritises checking the disputed endpoint before extending the range."
+      }
+    ]
+  },
+  {
+    "subject": "Mathematics",
+    "stage": "masters",
+    "title": "Inverse problems when a sensor nearly loses a direction",
+    "prerequisites": "Matrix-vector multiplication, singular values, least squares and elementary differentiation. All matrices and synthetic measurements are provided.",
+    "outcomes": "Separate conditioning from rank, derive a regularised estimate, quantify bias and noise gain, and defend an experimental design.",
+    "capstone": "Prepare a methods memo for a two-channel sensor. Include the inverse calculation, the uncertainty interval from a stated noise bound and a reasoned recommendation about redesign.",
+    "lessons": [
+      {
+        "title": "Separate identifiability from stability",
+        "teach": "In suitable orthonormal coordinates a sensor has A = diag(1, 0.01), with data y = (1, 0.02). Its singular values are the diagonal entries. An invertible system can still amplify absolute measurement errors in a weak channel.",
+        "try": "Recover x from Ax = y. Increase only y₂ by 0.01 and compute the absolute change in x₂. Find the two-norm condition number. Interpret the limiting case A₂₂ = 0 in terms of what can be learned.",
+        "check": "The solution is (1, 2); the perturbed solution is (1, 3). A 0.01 measurement change creates an absolute change of 1 in x₂. The condition number is 1/0.01 = 100. With a zero second diagonal entry, all x₂ values produce the same second predicted measurement, so x₂ is unidentifiable from these data."
+      },
+      {
+        "title": "Derive the price of regularisation",
+        "teach": "Ridge estimation minimises the squared residual norm plus α times the squared solution norm. For a single singular direction with gain s, set the derivative of (sx − y)² + αx² equal to zero before substituting numbers.",
+        "try": "For α = 0.0001, derive the estimator and calculate both components for the original y. Calculate the weak channel’s gain from data noise to estimated x. If true x₂ = 2 and the measurement error has mean zero, what is the bias?",
+        "check": "Solving 2s(sx − y) + 2αx = 0 gives x̂ = sy/(s² + α). The first component is 1/1.0001 ≈ 0.99990 and the second is 1. Weak-channel noise gain is 0.01/0.0002 = 50, half the unregularised gain of 100. Expected x̂₂ is 1 when true x₂ is 2, giving bias −1."
+      },
+      {
+        "title": "Defend a sensor redesign",
+        "teach": "A redesign raises the second gain to 0.10. In a calibration trial it reads 0.20 where the old sensor reads 0.02. Each reading independently carries the same deterministic absolute error bound of 0.01; assume exact gains for this comparison.",
+        "try": "Compare the feasible intervals for x₂ on both designs. Write a memo recommending a sensor or regulariser for a task needing absolute error below 0.25 in this calibration. Name a missing assumption and propose a check that could overturn the recommendation.",
+        "check": "Old feasible interval: [0.01, 0.03]/0.01 = [1, 3]. New: [0.19, 0.21]/0.10 = [1.9, 2.1]. The redesigned raw estimate meets the stated bound here. Ridge can reduce random-error gain but introduces bias and cannot guarantee the same bound under these assumptions. A defensible memo assesses gain-calibration error, saturation or changed noise under real operating conditions, and specifies a measurement to test its chosen risk."
+      }
+    ]
+  },
+  {
+    "subject": "Science",
+    "stage": "undergrad",
+    "title": "Infer a physical law from light readings",
+    "prerequisites": "Ratios, powers and means. Work from the supplied simulated light readings.",
+    "outcomes": "Subtract a background signal, predict an independent reading and distinguish a good fit from evidence against a competing model.",
+    "capstone": "Design a short follow-up study capable of testing inverse-square behaviour against an inverse-distance model.",
+    "lessons": [
+      {
+        "title": "Isolate light from the source",
+        "teach": "A sensor records illumination from a small lamp plus the room background. At 1 m it records 101, 99 and 100 units. With the lamp off the stable background is 20 units.",
+        "try": "Find the mean with the lamp on and the estimated lamp contribution. Explain why it is useful to measure the background in the same room.",
+        "check": "The mean is 100. Subtracting the measured background gives 80 units from the lamp. A background measured elsewhere could contain a different contribution from windows or other lights."
+      },
+      {
+        "title": "Compare two distance laws",
+        "teach": "At 2 m the gross readings are 42, 39 and 39 units, and the background remains 20. An inverse-distance model predicts half as much source light at twice the distance; an inverse-square model predicts a quarter.",
+        "try": "Use the 1 m source estimate of 80 to predict the gross reading at 2 m under each model. Compare predictions with the observed mean. Predict both gross values at 4 m.",
+        "check": "At 2 m the predictions are 60 and 40 gross units; the observed mean is 40. At 4 m the predictions are 40 and 25. The inverse-square prediction fits these observations better, conditional on the background and the measurement geometry."
+      },
+      {
+        "title": "Design an informative test",
+        "teach": "At large distances the expected contribution from the lamp can become smaller than fluctuations in background illumination. The placement of a sensor can also change its angle to the lamp.",
+        "try": "Write a plan for testing at a new distance. Include a predicted difference between models, one control, one independent repeat and a rule for interpreting ambiguous data.",
+        "check": "At 4 m the competing gross predictions differ by 15 units. A suitable design fixes angle, measures background alongside each trial and repeats after repositioning the sensor. Compare model discrepancies to observed repeat variability. If uncertainty swamps the 15-unit difference, report inconclusive results or select a more informative distance."
+      }
+    ]
+  },
+  {
+    "subject": "Science",
+    "stage": "masters",
+    "title": "Design and audit a blocked materials experiment",
+    "prerequisites": "Experimental units, paired differences, sample variance and the purpose of a confidence interval. No physical experiment is required.",
+    "outcomes": "Choose an allocation and analysis unit, compare paired inference with a randomisation test, and write a conclusion that separates statistical evidence from practical benefit.",
+    "capstone": "Submit a short preregistration and results abstract for a synthetic cooling study, including a sensitivity analysis and the evidence needed before scaling up.",
+    "lessons": [
+      {
+        "title": "Specify what is randomised",
+        "teach": "Two insulating sleeves are tested on six days. On each day the lab prepares two identical containers at the same initial temperature and randomly assigns one sleeve of each type. Measurements over time determine each container’s time to a fixed threshold. The estimand is the mean within-day difference in minutes, A minus B.",
+        "try": "Diagram the allocation, experimental units and six independent contrasts. Explain why treating every recorded temperature as a separately randomised replicate would be misleading.",
+        "check": "Sleeves are assigned to containers within days, and each day yields one paired contrast from the two endpoint times. Repeated readings on the same container refine its endpoint but share its treatment assignment and physical history. A paired analysis can remove additive day effects. Define in advance how to handle a container that never reaches threshold."
+      },
+      {
+        "title": "Quantify evidence two ways",
+        "teach": "The six paired differences are 2, 4, 6, 0, 3 and 3 minutes. For a paired t interval use t with five degrees of freedom, critical value 2.571. An exact sharp-null randomisation test can instead reverse each pair’s sign, under independent fair within-pair assignment and no interference.",
+        "try": "Calculate the mean, sample standard deviation, standard error and 95% t interval. For a two-sided test using the absolute sum, count the sign assignments at least as extreme as the observed result.",
+        "check": "Mean = 3; the squared deviations sum to 20, giving sample SD = 2 and SE = 2/√6 ≈ 0.816. The t interval is about [0.90, 5.10]. The five nonzero pairs can take 32 sign patterns. Only all-positive and all-negative attain the observed absolute sum of 18, giving 2/32 = 0.0625. The procedures address different nulls and have different assumptions and small-sample behaviour."
+      },
+      {
+        "title": "Write a bounded recommendation",
+        "teach": "The lab requires a mean improvement of at least 2 minutes to justify changing production. One investigator proposes deleting the largest difference solely because it looks unusual.",
+        "try": "Write a brief preregistration for a repeat study and an abstract for the six-day pilot. Include the practical threshold, the consequence of deleting the largest value, and the assumptions behind an inference to other laboratories.",
+        "check": "Removing 6 lowers the mean to 12/5 = 2.4. The full estimated gain is 3 minutes, but the lower t limit of 0.90 falls below the 2-minute threshold. A strong report retains all valid records, labels deletion as sensitivity analysis, prespecifies eligibility and missing-endpoint rules, and proposes independent batches or labs to assess transfer beyond these six days."
+      }
+    ]
+  },
+  {
+    "subject": "English literature",
+    "stage": "undergrad",
+    "title": "Whose account are we hearing?",
+    "prerequisites": "Comfort reading a short scene, quoting a phrase and offering an interpretation. All passages in this course are studio originals.",
+    "outcomes": "Distinguish the narrator’s observations from inferences, analyse how a revision changes voice, and defend an interpretation against a plausible rival.",
+    "capstone": "Write a 200-word close reading and a short counter-reading. Quote the original scenes precisely and identify one limit of your argument.",
+    "lessons": [
+      {
+        "title": "Mark the boundary of a voice",
+        "teach": "Studio original: “At six the keeper hung the keys on the middle hook. From the bakery opposite, Lina could see the brass wink once. She decided the building was empty.” Narrative viewpoint determines who can perceive a detail. A character’s inference can enter a narrative without becoming confirmed fact.",
+        "try": "Separate something Lina can see from something she concludes. Rewrite the last sentence as a statement by an all-knowing narrator and explain the change.",
+        "check": "Lina can see the reflection. She concludes the building is empty. “No one remained in the building” would give a direct narrative assertion. The original leaves open whether the glint of brass warrants Lina’s conclusion."
+      },
+      {
+        "title": "Read the effect of revision",
+        "teach": "Studio-original second version: “At six the keeper hung the keys. Brass winked at the bakery window. Empty, then. Lina turned her hands back to the dough.” A fragment can bring narration close to a character’s inner speech without quotation marks.",
+        "try": "Compare “She decided the building was empty” with “Empty, then.” Offer one reading in which Lina is confident and another in which she is persuading herself.",
+        "check": "The clipped cadence may sound decisive. The inferential “then” can also suggest an unfinished attempt to convince herself. Both readings can cite the fragment’s punctuation and placement. Neither can prove the actual state of the building."
+      },
+      {
+        "title": "Argue with a counter-reading",
+        "teach": "The keys, window and dough belong to different spaces. Moving between them can direct attention to work, distance or curiosity. A close reading builds a claim through verbal evidence, then tests an alternative.",
+        "try": "Write your 200-word reading of what the second version asks a reader to trust. Include two exact phrases, one alternative explanation and one question the text leaves unresolved.",
+        "check": "Assess your work on four points: a specific claim about trust, accurate quotations, attention to form such as the fragment or spatial movement, and a fair alternative supported by a detail. An argument that states who actually occupies the building needs evidence outside these scenes."
+      }
+    ]
+  },
+  {
+    "subject": "English literature",
+    "stage": "masters",
+    "title": "Edit a text whose witnesses disagree",
+    "prerequisites": "Close reading, the difference between a witness and an edition, and the ability to distinguish evidence from conjecture. All quoted texts and archive descriptions here are invented for this course.",
+    "outcomes": "Construct a compact apparatus, defend a copy-text policy, compare plausible transmission histories and offer a competing critical interpretation.",
+    "capstone": "Prepare a small critical edition, an editorial note and a 350-word interpretive argument for another editor to challenge.",
+    "lessons": [
+      {
+        "title": "Collate three witnesses",
+        "teach": "Studio-original small archive. A, an unsigned pencil slip: “The bell kept rain / inside its throat; / we waited.” B, an undated typescript: “The bell held rain / inside its throat. / I waited.” C, a dated programme: “The bell held rain / inside its throat; / we waited.” Slashes mark line breaks. The date on C dates the programme, not necessarily the composition.",
+        "try": "Using A as a provisional base, record lexical, punctuation and pronoun variants. Identify one pattern compatible with common ancestry and one that complicates a simple copying tree.",
+        "check": "Line 1: kept A | held B C. Line 2: semicolon A C | full stop B. Line 3: we A C | I B. B and C agree against A on “held”; A and C agree elsewhere. A single lexical agreement could arise independently. Mixed agreement is compatible with revision or mixed exemplars, and the data cannot establish a unique transmission history."
+      },
+      {
+        "title": "Choose an editorial policy",
+        "teach": "An exhibition wants a reading text of the performance associated with C. A different reader wants to study how the lyric voice changed. Neither the programme date nor the pencil medium establishes an original or final authorial intention.",
+        "try": "Give a defensible base and presentation for each audience. Explain one substantive cost of silently substituting “I” for “we” and one cost of regularising the punctuation.",
+        "check": "For the exhibition, C documents programme wording while leaving actual performance practice open. A synoptic edition or diplomatic transcriptions suit revision research. Silently substituting the pronoun collapses collective waiting into a single voice. Normalising the stop can remove the pause connecting the bell image to the waiting speakers. A good policy records interventions and declares its audience."
+      },
+      {
+        "title": "Publish an edition someone can dispute",
+        "teach": "A fourth hypothetical leaf is found with the phrase “the whole street waited”, but its date and relationship to the other texts are unknown. It offers an interpretation of collective waiting without settling which pronoun belongs in a chosen base.",
+        "try": "Prepare an edited three-line text with apparatus, a 100-word editorial note and a 350-word interpretive argument. State how the fourth leaf affects your confidence and specify material evidence that could distinguish two transmission hypotheses.",
+        "check": "The edition should be reproducible from the witnesses, identify every introduced reading and keep editorial choice distinct from historical certainty. The essay should link a specific pause or verb to the scale of the speaking voice, address a serious counter-reading and explain how provenance, corrections, paper sequence or a performance record could change the conclusion. Multiple base texts can meet these criteria."
+      }
+    ]
+  },
+  {
+    "subject": "Research methods",
+    "stage": "undergrad",
+    "title": "Design a fair comparison for two reading guides",
+    "prerequisites": "Fractions, percentages and basic tables. The classroom data are fictional.",
+    "outcomes": "Define an outcome before collection, compare within groups, and identify a threat to causal interpretation.",
+    "capstone": "Write an evaluation plan for two versions of a reading guide, with an outcome, allocation rule and analysis table.",
+    "lessons": [
+      {
+        "title": "Choose a question you can measure",
+        "teach": "A class wants to compare guides A and B for reading an unfamiliar bus timetable. A useful outcome might be whether a learner correctly selects a departure allowing a stated connection. A question such as “Which guide feels better?” measures a different outcome.",
+        "try": "Write the main comparison, one observable primary outcome and one secondary outcome. State when each would be measured.",
+        "check": "Example: compare the proportion answering the same independent transfer question correctly, immediately after using each guide. A later confidence rating is a possible secondary outcome. Use consistent wording and specify partial credit before seeing responses."
+      },
+      {
+        "title": "Notice an imbalance",
+        "teach": "Guide A users include 8 experienced and 2 novice readers. Seven experienced and one novice reader succeed. Guide B users include 2 experienced and 8 novice readers. Both experienced and four novice readers succeed.",
+        "try": "Calculate overall success by guide, then report the experienced and novice proportions separately. Explain one risk in attributing the overall difference to the guides.",
+        "check": "Overall A = 8/10, B = 6/10. Within the experienced group A = 7/8 and B = 2/2; for novices A = 1/2 and B = 4/8. The mixes differ, which can change the overall comparison. The small groups also make these estimates imprecise."
+      },
+      {
+        "title": "Plan the next evaluation",
+        "teach": "The next class can randomly allocate guides within prior-experience bands. Learners may talk to each other during the session, changing what the assignment actually exposes them to.",
+        "try": "Write a one-page design with an allocation method, an outcome table, a plan for missing answers and one practical way to limit or document sharing between groups.",
+        "check": "A sound plan uses a chance mechanism within each band, records assigned guide and outcome for every allocated learner, separates missingness from an incorrect response and prespecifies the primary comparison. Reporting possible sharing draws attention to interference."
+      }
+    ]
+  },
+  {
+    "subject": "Research methods",
+    "stage": "masters",
+    "title": "Transport a treatment effect to a different population",
+    "prerequisites": "Risk differences, conditional expectations and sampling variability. The two studies and all data are hypothetical.",
+    "outcomes": "Standardise subgroup effects, articulate assumptions for transport, propagate uncertainty, and bound the influence of an unrepresented group.",
+    "capstone": "Submit an evidence brief recommending whether to roll out a learning aid, collect further data or target the pilot more narrowly.",
+    "lessons": [
+      {
+        "title": "Specify the target estimand",
+        "teach": "A randomised trial of a learning aid estimates a success-probability difference of +0.10 among learners familiar with the task and −0.05 among unfamiliar learners. Familiar learners form 80% of the trial but 20% of the target. Assume for now that each conditional effect transports across settings.",
+        "try": "Calculate trial-weighted and target-weighted effects. Solve for the familiar-group fraction where the weighted effect changes sign. State one reason randomisation alone does not justify transport.",
+        "check": "Trial: 0.8(0.10) + 0.2(−0.05) = 0.07. Target: 0.2(0.10) + 0.8(−0.05) = −0.02. The effect is 0.15p − 0.05 and crosses zero at p = 1/3. Randomisation addresses assignment inside the trial; other effect modifiers or intervention differences may separate trial and target."
+      },
+      {
+        "title": "Propagate and challenge uncertainty",
+        "teach": "Assume the two subgroup estimates are independent, with variances 0.0025 and 0.0016. Treat the target fraction 0.20 as fixed. For a rough 95% interval use 1.96 standard errors. The representativeness of that fraction is a separate question.",
+        "try": "Derive the variance of the weighted estimate, give the interval and repeat the point estimate at target fractions 0.25 and 0.40. Explain which uncertainty is missing from the interval.",
+        "check": "Variance = 0.2²(0.0025) + 0.8²(0.0016) = 0.001124. SE ≈ 0.03353. The approximate interval is [−0.0857, 0.0457]. At p = 0.25 and 0.40 the estimates are −0.0125 and 0.0100. Sampling uncertainty in population weights, unmeasured effect modification and model bias are absent from the interval."
+      },
+      {
+        "title": "Recommend a data-collection decision",
+        "teach": "An audit finds that the two studied groups cover only 90% of the intended service population. The other 10% use a different interface and have no trial counterparts. The estimate for the represented 90% is −0.02. A success-probability difference lies between −1 and +1.",
+        "try": "Derive worst-case bounds for the full target effect using the represented group’s point estimate. Write a brief distinguishing these bounds from sampling uncertainty. Propose one credible way to reduce the most consequential uncertainty.",
+        "check": "At the point estimate the full-population effect is 0.9(−0.02) + 0.1δ, giving [−0.118, 0.082]. These are partial-identification bounds under a range for δ, not a confidence interval; the represented estimate itself is uncertain. A persuasive brief identifies the overlap failure, proposes recruiting the missing group or justifies a narrower target, and states which results would change the rollout decision."
+      }
+    ]
+  }
+]

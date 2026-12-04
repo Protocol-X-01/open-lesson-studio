@@ -1,0 +1,414 @@
+(() => {
+  'use strict';
+
+  function picture(image, en, es, ar, prompt, extras = {}) {
+    return {image, words: {en, es, ar}, prompt, ...extras};
+  }
+  const sounds = [
+    picture('🔔','bell','campana','جرس','Ring out the pattern with your voice. Pause and give your child a turn.',{sound:'bell'}),
+    picture('🥁','drum','tambor','طبل','Tap the two beats gently on your own knees. Invite another pair.',{sound:'drum'}),
+    picture('🌧️','rain','lluvia','مطر','Wiggle your fingers like falling drops. Can you make a gentle rain sound?',{sound:'rain'}),
+    picture('🪇','shaker','maraca','خشخيشة','Shake an imaginary shaker. Stop, listen, and shake again together.',{sound:'shaker'}),
+    picture('🐦','bird','pájaro','طائر','Listen for the two chirps. Trace their rise with a finger.',{sound:'chirp'}),
+    picture('🐝','bee','abeja','نحلة','Hum softly together if you like. Is the buzz smooth or made of separate beats?',{sound:'buzz'}),
+    picture('👏','clap','palmada','تصفيق','Make two gentle claps, then wait. Your child can answer in any way.',{sound:'clap'}),
+    picture('🕰️','clock','reloj','ساعة','Tap left, right, left, right as the clock ticks.',{sound:'tick'})
+  ];
+  const animals = [
+    picture('🐈','cat','gato','قط','Stroke an imaginary cat. Where are its whiskers?'),
+    picture('🐕','dog','perro','كلب','Point to the tail. Can you make a wagging motion?'),
+    picture('🐄','cow','vaca','بقرة','Say the word and leave a pause for a sound or gesture.'),
+    picture('🐑','sheep','oveja','خروف','Trace the curly coat in the air. What else feels soft?'),
+    picture('🦆','duck','pato','بطة','Make a beak with your hand. What might a duck do on a pond?'),
+    picture('🐘','elephant','elefante','فيل','Swing one arm like a long trunk.'),
+    picture('🐇','rabbit','conejo','أرنب','Hold up two fingers for the ears. What does a rabbit do with its back legs?'),
+    picture('🐟','fish','pez','سمكة','Move your hand as if a fish is swimming through water.'),
+    picture('🦋','butterfly','mariposa','فراشة','Open and close your hands like wings.'),
+    picture('🐢','turtle','tortuga','سلحفاة','Trace the curved shell. Describe one difference between the turtle and the fish.'),
+    sounds[4],sounds[5]
+  ];
+  const colours = [
+    ['red','rojo','أحمر','#c2373b'],['yellow','amarillo','أصفر','#f4c530'],
+    ['blue','azul','أزرق','#386fbd'],['green','verde','أخضر','#41845a'],
+    ['orange','naranja','برتقالي','#e97a2f'],['purple','morado','بنفسجي','#8460aa'],
+    ['black','negro','أسود','#222b2b'],['white','blanco','أبيض','#fffef8']
+  ].map(([en,es,ar,colour])=>picture('',en,es,ar,'Look around together. Can you find something else this colour?',{colour}));
+  const shapes = [
+    ['circle','círculo','دائرة','●','Trace the curved edge in the air. Can you find a round plate?'],
+    ['square','cuadrado','مربع','■','Follow the four straight sides. Count four corners together.'],
+    ['triangle','triángulo','مثلث','▲','Tap the three corners one at a time.'],
+    ['rectangle','rectángulo','مستطيل','▬','Find the two long sides and two short sides in this picture.'],
+    ['star','estrella','نجمة','★','Touch each outer point once. How many outer points has this star?'],
+    ['heart','corazón','قلب','♥','Draw the two curves and the point with your finger.']
+  ].map(([en,es,ar,shape,prompt])=>picture(shape,en,es,ar,prompt,{shape:true}));
+  const numeralsEn=['zero','one','two','three','four','five','six','seven','eight','nine','ten'];
+  const numeralsEs=['cero','uno','dos','tres','cuatro','cinco','seis','siete','ocho','nueve','diez'];
+  const numeralsAr=['صفر','واحد','اثنان','ثلاثة','أربعة','خمسة','ستة','سبعة','ثمانية','تسعة','عشرة'];
+  const numbers = numeralsEn.map((en,n) => picture('',en,numeralsEs[n],numeralsAr[n],
+    n === 0 ? 'Look at the empty frame. There are no counters to touch. Zero tells us how many.'
+      : 'Touch each filled circle once as you count. Say the last number again to tell how many there are.',{count:n}));
+  const body = [
+    picture('👋','hand','mano','يد','Wave your hand. Let your child choose whether to wave back.'),
+    picture('👃','nose','nariz','أنف','Point to your own nose. What do we do with our noses?'),
+    picture('👂','ear','oreja','أذن','Point to your ear and listen together for a sound nearby.'),
+    picture('🦶','foot','pie','قدم','Wiggle the toes on one foot.'),
+    picture('🧦','sock','calcetín','جورب','Find something that goes inside a sock.'),
+    picture('👒','hat','sombrero','قبعة','Tap your head to show where a hat goes.')
+  ];
+  const food = [
+    picture('🍎','apple','manzana','تفاحة','Describe the colour of this apple. Can apples be other colours?'),
+    picture('🍌','banana','plátano','موزة','Trace the banana’s curved shape with a finger.'),
+    picture('🥕','carrot','zanahoria','جزرة','Trace the pointed end and the leafy end.'),
+    picture('🍞','bread','pan','خبز','Name a kind of bread someone in your family enjoys.'),
+    picture('🥣','bowl','cuenco','وعاء','Make a bowl shape with your hands. What might go inside?'),
+    picture('🥄','spoon','cuchara','ملعقة','Pretend to stir a bowl with a spoon.')
+  ];
+  const routines = [
+    picture('🤲','help','ayudar','مساعدة','Take turns asking for help and offering it in words or gestures.'),
+    picture('🧼','wash','lavar','غسل','Pretend to rub soapy hands together.'),
+    picture('🪥','brush','cepillar','تنظيف بالفرشاة','Mime brushing teeth and give your child a turn.'),
+    picture('📖','read','leer','قراءة','Pretend to turn a page. Tell one thing you can see in a book nearby.'),
+    picture('🧺','tidy','ordenar','ترتيب','Choose a toy and show where it belongs.'),
+    picture('🛏️','rest','descansar','راحة','Think of a calm part of your family’s day.')
+  ];
+  const feelings = [
+    picture('🙂','happy','feliz','سعيد','This is one drawing of happiness. What makes you smile?'),
+    picture('😢','sad','triste','حزين','Someone might feel sad. Think of a kind thing you could do for them.'),
+    picture('😮','surprised','sorprendido','متفاجئ','Try saying “oh!” in a surprised voice.'),
+    picture('😴','sleepy','con sueño','نعسان','Mime a yawn. We can ask someone how they feel.'),
+    picture('🦘','jump','saltar','قفز','Make two fingers jump on the table.'),
+    picture('🙋','wave','saludar','تلويح','Say hello with a wave, a word or a smile.')
+  ];
+  const science = [
+    picture('🌱','seedling','plántula','بادرة','A seedling is a young plant. Point to its first leaves. What changes could you look for tomorrow?'),
+    picture('🍃','leaf','hoja','ورقة شجر','Compare two fallen leaves. Look for one difference in their edges or veins.'),
+    picture('☀️','sunlight','luz solar','ضوء الشمس','Plants use light to make food. Compare a bright patch on the floor with a patch in shade.'),
+    picture('💧','water','agua','ماء','Water can flow. Use your finger to trace the way a drop runs down a window.'),
+    picture('🧊','ice','hielo','جليد','Ice is solid water. Where might a small ice cube turn back into liquid water?'),
+    picture('☁️','cloud','nube','سحابة','Look out of a window with an adult. Describe one thing you notice about the sky today.'),
+    picture('🪵','wood','madera','خشب','Wood is a material. Can you find something in the room made from wood?'),
+    picture('🪨','rock','roca','صخرة','Look at a rock with a grown-up. Describe its surface without guessing where it came from.'),
+    picture('🐌','snail','caracol','حلزون','Snails are animals. Point to the shell and describe its shape.'),
+    picture('🌬️','wind','viento','رياح','Air in motion is wind. What could move outside that shows you it is windy?')
+  ];
+  const patterns = [
+    picture('● ▲ ● ▲','circle and triangle','círculo y triángulo','دائرة ومثلث','Circle, triangle, circle, triangle. Which shape comes next? A circle starts the pair again.',{sequence:true}),
+    picture('★ ★ ● ★ ★ ●','two stars and a circle','dos estrellas y un círculo','نجمتان ودائرة','Find the smallest repeated group. It has two stars and one circle.',{sequence:true}),
+    picture('🍎 🍌 🍎 🍌','apple and banana','manzana y plátano','تفاحة وموزة','After the last banana, which fruit comes next? Repeat the pair aloud.',{sequence:true}),
+    picture('👏 👏 🥁 👏 👏 🥁','clap, clap, drum','palmada, palmada, tambor','صفقة، صفقة، طبل','Copy the pattern with two claps and one knee tap, then give your partner a turn.',{sequence:true})
+  ];
+  const phonics = [
+    ['☀️','s','sun','sun, sock, sit','a long hiss'],['🌙','m','moon','moon, map, milk','a closed-mouth hum'],
+    ['🪺','n','nest','nest, net, nose','a humming sound with the tongue up'],['🐟','f','fish','fish, fan, foot','a soft breath through the teeth and lip'],
+    ['🐕','d','dog','dog, dig, dish','a short sound at the start'],['🐈','c','cat','cat, cup, cot','a short sound like the start of kite'],
+    ['🐇','r','rabbit','rabbit, red, run','the first sound in red'],['🍃','l','leaf','leaf, leg, log','the first sound in leg'],
+    ['🐢','t','turtle','turtle, tap, tin','a short sound at the start'],['🐝','b','bee','bee, bed, bat','a short sound at the start'],
+    ['🐑','sh','sheep','sheep, ship, shop','the quiet sound you might use when shushing'],
+    ['🪑','ch','chair','chair, chin, chat','the first sound in chin']
+  ].map(([image,letters,en,examples,clue])=>picture(image,en,'','','Say “'+examples.split(', ')[0]+'” naturally. Model its first sound ('+clue+'), then try “'+examples.split(', ').slice(1).join('” and “')+'”. Listen for what stays the same.',{letters}));
+  const firstWords = [
+    picture('👋','hello','hola','مرحبًا','Take turns greeting each other in a way that feels familiar.'),
+    picture('🖐️','stop','para','توقّف','Hold up a palm as you say the word. Let your child tell you when to stop tapping.'),
+    picture('➕','more','más','المزيد','Offer one more turn of a favourite game and pause for a response.'),
+    picture('⬆️','up','arriba','فوق','Move your hand up, then give your partner a turn to direct it.'),
+    picture('⬇️','down','abajo','تحت','Move a toy down. What is the opposite direction?'),
+    picture('👐','open','abrir','فتح','Slowly open your hands like a book as you say the word.')
+  ];
+  const decks = {
+    words:{title:'First words',cards:firstWords}, sounds:{title:'Listen to sounds',cards:sounds}, animals:{title:'Animals',cards:animals},
+    colours:{title:'Colours',cards:colours}, shapes:{title:'Shapes',cards:shapes}, numbers:{title:'Numbers 0–10',cards:numbers},
+    patterns:{title:'Repeating patterns',cards:patterns}, body:{title:'Body & clothing',cards:body},
+    food:{title:'Food & kitchen',cards:food}, routines:{title:'Family routines',cards:routines},
+    feelings:{title:'Feelings & actions',cards:feelings}, science:{title:'Look at the world',cards:science},
+    phonics:{title:'English beginning sounds',cards:phonics}
+  };
+  if (typeof module !== 'undefined' && module.exports) module.exports = decks;
+  if (typeof document === 'undefined') return;
+
+  const panel = document.getElementById('first-cards');
+  const area = document.createElement('div');
+  area.className = 'first-cards-body';
+  area.innerHTML = `
+    <p class="cards-intro">Explore a picture together. Tap to hear it, then leave space for a sound, a word or a gesture.</p>
+    <div class="cards-choices">
+      <label>Explore together<select id="first-card-stage">
+        <option value="baby">Baby with a grown-up</option><option value="toddler">Toddler</option><option value="reader">Early reader</option>
+      </select></label>
+      <label>Card set<select id="first-card-deck"></select></label>
+      <label>Word language<select id="first-card-language"><option value="en">English</option><option value="es">Español</option><option value="ar">العربية</option></select></label>
+    </div>
+    <div class="cards-picture" id="first-card-face">
+      <p id="first-card-count"></p>
+      <div id="first-card-picture"></div>
+      <div id="first-card-word"></div>
+      <button type="button" id="first-card-reveal"></button>
+    </div>
+    <div class="cards-audio"><button type="button" id="first-card-sound">Play sound pattern</button><button type="button" id="first-card-speak">Hear the word</button><button type="button" id="first-card-stop" hidden>Stop sound</button></div>
+    <p class="cards-status" id="first-card-audio-status" role="status"></p>
+    <div class="cards-nav" role="group" aria-label="Choose a flashcard"><button type="button" id="first-card-prev">Previous card</button><button type="button" class="primary" id="first-card-next">Next card</button></div>
+    <details class="cards-together"><summary>Learn together</summary><p id="first-card-prompt"></p></details>
+    <p class="cards-sr" id="first-card-announcement" aria-live="polite"></p>`;
+  panel.append(area);
+  const get = suffix => document.getElementById('first-card-' + suffix);
+  const stage = get('stage'), deckPicker = get('deck'), language = get('language');
+  const word = get('word'), visual = get('picture'), reveal = get('reveal');
+  const hear = get('speak'), patternButton = get('sound'), audioStatus = get('audio-status'), stopButton = get('stop');
+  const langNames = {en:'English',es:'Spanish',ar:'Arabic'};
+  // Each stage starts with a suitable set while leaving all decks available to the family.
+  const stageFirst = {baby:'sounds', toddler:'animals', reader:'phonics'};
+  let index = 0;
+  let showWord = true;
+  let preferredLanguage = 'en';
+  let audioContext;
+  let channels = [];
+  let clip;
+  let utterance;
+  let generation = 0;
+
+  function stopSound() {
+    generation++;
+    for (const source of channels) {
+      source.onended = null;
+      try { source.stop(); } catch { /* Source already stopped. */ }
+      source.disconnect();
+    }
+    channels = [];
+    if (clip) {
+      clip.onended = clip.onerror = null;
+      clip.pause();
+      clip = undefined;
+    }
+    if (utterance) {
+      utterance.onend = utterance.onerror = null;
+      window.speechSynthesis?.cancel();
+      utterance = undefined;
+    }
+    stopButton.hidden = true;
+  }
+
+  function getCard() { return decks[deckPicker.value].cards[index]; }
+
+  function localVoice(lang) {
+    return window.speechSynthesis?.getVoices().find(v => v.localService && v.lang.toLowerCase().split(/[-_]/)[0] === lang);
+  }
+
+  function wordClip(card, lang) {
+    return typeof studioFirstCardAudio === 'undefined' ? '' : studioFirstCardAudio[lang]?.[card.words[lang]];
+  }
+
+  function syncVoice() {
+    const card = getCard(), lang = language.value;
+    const supported = Boolean(wordClip(card,lang) || localVoice(lang));
+    hear.disabled = !supported;
+    hear.textContent = card.letters ? 'Hear the example word' : 'Hear the word';
+    if (!supported) audioStatus.textContent = langNames[lang] + ' is shown in writing. A grown-up can say the word aloud.';
+    else if (card.letters) audioStatus.textContent = 'Audio says the whole example word. Open Learn together to practise its first sound.';
+    else audioStatus.textContent = '';
+  }
+
+  function drawPicture(card) {
+    visual.replaceChildren();
+    visual.className = '';
+    visual.removeAttribute('aria-label');
+    visual.setAttribute('role','img');
+    if (card.colour) {
+      visual.className = 'cards-swatch';
+      visual.style.setProperty('--swatch',card.colour);
+    } else if (card.count !== undefined) {
+      visual.className = 'cards-number-picture';
+      const numeral = document.createElement('strong');
+      numeral.textContent = String(card.count);
+      const frame = document.createElement('span');
+      frame.className = 'cards-ten-frame';
+      for (let n=0; n<10; n++) {
+        const cell = document.createElement('i');
+        if (n < card.count) cell.className = 'filled';
+        frame.append(cell);
+      }
+      visual.append(numeral,frame);
+    } else {
+      visual.className = card.sequence ? 'cards-sequence' : card.shape ? 'cards-shape' : 'cards-symbol';
+      visual.textContent = card.image;
+      if (card.letters) {
+        const letters = document.createElement('span');
+        letters.className = 'cards-letters';
+        letters.textContent = card.letters;
+        visual.append(letters);
+      }
+    }
+    const alt = card.count !== undefined ? 'Numeral '+card.count+' and a ten frame with '+card.count+' filled circles'
+      : card.sequence ? 'Repeating pattern: '+card.image : card.letters ? 'Picture of a '+card.words.en+', with the letters '+card.letters : card.words.en;
+    visual.setAttribute('aria-label',alt);
+  }
+
+  function syncLabel() {
+    const lang = language.value;
+    word.lang = lang;
+    word.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    word.textContent = showWord ? getCard().words[lang] : '';
+    reveal.textContent = showWord ? 'Hide word' : 'Show word';
+    reveal.setAttribute('aria-expanded',String(showWord));
+    reveal.setAttribute('aria-controls','first-card-word');
+  }
+
+  function render() {
+    stopSound();
+    const deck = decks[deckPicker.value];
+    const card = getCard();
+    const original = Boolean(card.letters);
+    language.disabled = original;
+    language.value = original ? 'en' : preferredLanguage;
+    showWord = stage.value !== 'reader';
+    panel.dataset.cardStage = stage.value;
+    drawPicture(card);
+    syncLabel();
+    syncVoice();
+    get('prompt').textContent = card.prompt;
+    get('count').textContent = deck.title + ' · ' + (index+1) + ' of ' + deck.cards.length;
+    get('announcement').textContent = deck.title + ', card ' + (index+1) + ' of ' + deck.cards.length;
+    patternButton.hidden = !card.sound;
+    get('prev').disabled = index === 0;
+    get('next').disabled = index === deck.cards.length-1;
+  }
+
+  function setStage(age) {
+    stage.value = age === 'baby' ? 'baby' : age === 'toddler' ? 'toddler' : ['early','ks1','reader'].includes(age) ? 'reader' : 'toddler';
+    deckPicker.value = stageFirst[stage.value];
+    index = 0;
+    render();
+  }
+
+  for (const [key,deck] of Object.entries(decks)) deckPicker.add(new Option(deck.title,key));
+  const link = document.querySelector('a[href="#first-cards"]');
+  link?.addEventListener('click', () => { panel.open = true; });
+  stage.addEventListener('change',() => setStage(stage.value));
+  deckPicker.addEventListener('change',() => { index=0; render(); });
+  language.addEventListener('change', () => {
+    preferredLanguage = language.value;
+    stopSound();
+    syncLabel();
+    syncVoice();
+  });
+  get('prev').addEventListener('click',() => { if(index>0) {index--;render();} });
+  get('next').addEventListener('click',() => { if(index+1<decks[deckPicker.value].cards.length) {index++;render();} });
+  reveal.addEventListener('click',() => { showWord=!showWord; syncLabel(); });
+  stopButton.addEventListener('click', () => { stopSound(); syncVoice(); });
+
+  async function speakWord() {
+    stopSound();
+    const token = generation;
+    const card = getCard(), lang = language.value;
+    const recording = wordClip(card,lang);
+    stopButton.hidden = false;
+    function ended() {
+      if (generation !== token) return;
+      stopSound();
+      syncVoice();
+    }
+    function failed() {
+      if (generation !== token) return;
+      stopSound();
+      audioStatus.textContent = 'Sound could not play. Check the device’s sound settings or say the word together.';
+    }
+    if (recording) {
+      clip = new Audio('data:audio/mpeg;base64,' + recording);
+      clip.volume = .75;
+      clip.onended = ended;
+      clip.onerror = failed;
+      try { await clip.play(); } catch { failed(); }
+    } else {
+      const voice = localVoice(lang);
+      if (!voice) { ended(); return; }
+      utterance = new SpeechSynthesisUtterance(card.words[lang]);
+      utterance.voice = voice;
+      utterance.lang = voice.lang;
+      utterance.onend = ended;
+      utterance.onerror = failed;
+      window.speechSynthesis.speak(utterance);
+    }
+  }
+  hear.addEventListener('click',speakWord);
+  window.speechSynthesis?.addEventListener('voiceschanged',syncVoice);
+
+  function makePattern(context, kind) {
+    const rate = 22050;
+    const events = {
+      bell: [[0,.85,720,'bell'],[.45,.7,900,'bell']],
+      drum: [[0,.26,115,'drum'],[.42,.34,92,'drum']],
+      rain: Array.from({length:24},(_,i)=>[i*.052+(i%3)*.008,.11,700+(i*137)%800,'rain']),
+      shaker: [[0,.14,0,'noise'],[.22,.13,0,'noise'],[.52,.16,0,'noise']],
+      chirp: [[0,.22,1500,'chirp'],[.32,.22,1800,'chirp']],
+      buzz: [[0,.9,145,'buzz']],
+      clap: [[0,.12,0,'clap'],[.38,.13,0,'clap']],
+      tick: [[0,.045,1280,'tick'],[.4,.045,950,'tick'],[.8,.045,1280,'tick']]
+    }[kind];
+    const duration = Math.max(...events.map(([start,length])=>start+length));
+    const buffer = context.createBuffer(1,Math.ceil(rate*duration),rate);
+    const samples = buffer.getChannelData(0);
+    for (const [start,length,pitch,type] of events) {
+      const offset = Math.floor(start*rate);
+      let smooth = 0;
+      for (let n=0;n<Math.floor(length*rate);n++) {
+        const time=n/rate, fraction=time/length, phase=2*Math.PI*pitch*time;
+        const noise = Math.random()*2-1;
+        smooth = smooth*.63 + noise*.37;
+        let wave;
+        switch(type) {
+          case 'bell': wave = (Math.sin(phase)+.38*Math.sin(phase*2.67)) * Math.exp(-4*fraction); break;
+          case 'drum': wave = Math.sin(phase*(1.6-.55*fraction)) * Math.exp(-6*fraction); break;
+          case 'rain': wave = (.4*Math.sin(phase)*Math.exp(-15*fraction)+smooth) * Math.exp(-5*fraction); break;
+          case 'chirp': wave = Math.sin(phase*(1+.25*fraction)) * Math.sin(Math.PI*fraction)**2; break;
+          case 'buzz': wave = (Math.sin(phase)+.35*Math.sin(2*phase)+.2*Math.sin(3*phase)) * (.65+.2*Math.sin(55*time)); break;
+          case 'tick': wave = (Math.sin(phase)+.4*noise) * Math.exp(-8*fraction); break;
+          case 'clap': wave = (noise-.55*smooth) * Math.exp(-7*fraction); break;
+          default: wave = (noise-smooth) * Math.sin(Math.PI*fraction)**2;
+        }
+        const edge = Math.min(1,time/.007,(length-time)/.012);
+        samples[offset+n] += wave*edge;
+      }
+    }
+    let peak=0;
+    for(const value of samples) peak=Math.max(peak,Math.abs(value));
+    if(peak>0) for(let n=0;n<samples.length;n++) samples[n]*=.32/peak;
+    return buffer;
+  }
+  patternButton.addEventListener('click', async () => {
+    stopSound();
+    const token = generation, kind = getCard().sound;
+    try {
+      const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+      if (!AudioContextClass || !kind) throw new Error('Audio unavailable');
+      audioContext ||= new AudioContextClass();
+      if (audioContext.state !== 'running') await audioContext.resume();
+      if (generation !== token) return;
+      const source = audioContext.createBufferSource();
+      source.buffer = makePattern(audioContext,kind);
+      source.connect(audioContext.destination);
+      channels.push(source);
+      source.onended = () => { if (generation===token) { stopSound(); syncVoice(); } };
+      stopButton.hidden = false;
+      audioStatus.textContent = 'Playing a sound pattern.';
+      source.start();
+    } catch {
+      if (generation!==token) return;
+      stopSound();
+      audioStatus.textContent = 'This device could not play the sound pattern. Try the movement in Learn together.';
+    }
+  });
+  panel.addEventListener('toggle',() => { if(!panel.open) {stopSound();syncVoice();} });
+  document.addEventListener('visibilitychange',() => { if(document.hidden) {stopSound();syncVoice();} });
+  window.addEventListener('pagehide',stopSound);
+  const familyMode = document.getElementById('family-mode');
+  function reflectFamilyMode() {
+    panel.querySelector('.cards-together').open = Boolean(familyMode?.checked);
+  }
+  familyMode?.addEventListener('change', reflectFamilyMode);
+  function reset(age) {
+    panel.open = false;
+    reflectFamilyMode();
+    preferredLanguage = 'en';
+    setStage(age);
+  }
+  window.studioFirstCards = {setStage,reset};
+  reset();
+})();

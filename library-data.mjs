@@ -1,0 +1,35 @@
+import { readFile, readdir } from 'node:fs/promises';
+
+const root = new URL('./', import.meta.url);
+export const stages = ['early', 'ks1', 'ks2', 'ks3', 'ks4', 'post16', 'undergrad', 'masters'];
+
+function requireText(value, where) {
+  if (typeof value !== 'string' || !value.trim()) throw new Error('Missing text in ' + where);
+}
+
+export async function readLibrary() {
+  const folder = new URL('courses/', root);
+  const files = (await readdir(folder)).filter(name => name.endsWith('.json')).sort();
+  const courses = (await Promise.all(files.map(async name => JSON.parse(await readFile(new URL(name, folder), 'utf8'))))).flat();
+  const books = JSON.parse(await readFile(new URL('books.json', root), 'utf8'));
+  const seen = new Set();
+  for (const course of courses) {
+    const id = course.stage + '/' + course.subject;
+    if (!stages.includes(course.stage) || seen.has(id) || course.lessons?.length !== 3) throw new Error('Invalid course: ' + id);
+    seen.add(id);
+    for (const field of ['subject','title']) requireText(course[field], id);
+    for (const lesson of course.lessons) {
+      for (const field of ['title','teach','try','check']) requireText(lesson[field], id);
+    }
+  }
+  const ids = new Set();
+  for (const book of books) {
+    if (!stages.includes(book.stage) || !book.editions?.en || ids.has(book.id)) throw new Error('Invalid book: ' + book.id);
+    requireText(book.id, 'book ID');
+    ids.add(book.id);
+    for (const edition of Object.values(book.editions)) {
+      for (const key of ['title','body','question']) requireText(edition[key], book.id);
+    }
+  }
+  return {courses, books};
+}

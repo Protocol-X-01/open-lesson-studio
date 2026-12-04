@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { createServer, request } from 'node:http';
 import { test } from 'node:test';
 import { ollamaAddress, startTutorServer } from './serve.mjs';
+import { readLibrary } from './library-data.mjs';
 
 const input = {
   question: 'What can a fossil tell us?', subject: 'Geography', level: 'Primary', teacher: 'Mira',
@@ -23,7 +24,7 @@ async function setup(t, options = {}) {
     const replies = {
       '/api/tags': { models: [options.entry || localModel] },
       '/api/show': options.info || { details: { format: 'gguf' }, capabilities: ['completion'] },
-      '/api/chat': { message: { role: 'assistant', content: 'A fossil can show the shape of an ancient leaf.' } },
+      '/api/chat': options.chatReply || { message: { role: 'assistant', content: 'A fossil can show the shape of an ancient leaf.' } },
     };
     if (req.url === '/api/chat' && options.hang) return;
     res.writeHead(replies[req.url] ? 200 : 404, { 'Content-Type': 'application/json' });
@@ -39,11 +40,13 @@ async function setup(t, options = {}) {
     chatTimeout: options.chatTimeout || 4000, page: () => '<!doctype html><title>Tutor</title>' });
   t.after(() => close(tutor));
   const origin = 'http://127.0.0.1:' + tutor.address().port;
-  const post = (value, headers = {}) => fetch(origin + '/api/tutor', {
+  const send = (path, value, headers = {}) => fetch(origin + path, {
     method: 'POST', headers: { 'Content-Type': 'application/json', Origin: origin, ...headers },
     body: typeof value === 'string' ? value : JSON.stringify(value),
   });
-  return { origin, post, calls, tutor };
+  const post = (value, headers) => send('/api/tutor', value, headers);
+  const translate = (value, headers) => send('/api/translation', value, headers);
+  return { origin, post, translate, calls, tutor };
 }
 
 test('local address is pinned and incompatible upstream locations are rejected', () => {
@@ -181,4 +184,91 @@ test('includes a single previous exchange only when the learner includes it', as
   for (const invalid of [null, [], { ...previous, nickname: 'someone' }, { ...previous, answer: 'a'.repeat(2401) }]) {
     assert.equal((await post({ ...input, previous: invalid })).status, 400);
   }
+});
+
+
+test('tutor accepts Unicode language names without adding learner information', async t => {
+  const { post, calls } = await setup(t);
+  for (const language of ['العربية', '日本語', 'Português (Brasil)', 'K’iche’']) {
+    assert.equal((await post({ ...input, language })).status, 200);
+    const [system, user] = calls.at(-1).body.messages;
+    assert.match(system.content, /requested written language/);
+    assert.deepEqual(JSON.parse(user.content), {
+      subject: input.subject, teacher: input.teacher, question: input.question, language,
+    });
+  }
+  const count = calls.length;
+  for (const language of [null, 1, {}, '', 'a'.repeat(65), 'Japanese\n', 'a/b', '日本語<script>']) {
+    assert.equal((await post({ ...input, language })).status, 400);
+  }
+  assert.equal((await post({ ...input, language: 'French', ageBand: 'under11' })).status, 400);
+  assert.equal(count, calls.length);
+});
+
+test('translation resolves only authored story and selected lesson passages from the library', async t => {
+  const library = await readLibrary();
+  const book = library.books[0];
+  const course = library.courses.find(c => c.stage === 'ks2' && c.subject === 'Everyday skills');
+  const lesson = course.lessons[1];
+  const response = 'Un exemple de traduction.';
+  const { translate, calls } = await setup(t, { chatReply: {message: {content: response}} });
+  const selections = [
+    [{kind: 'story', book: book.id, language: 'Français'}, [book.editions.en.title, book.editions.en.body, book.editions.en.question]],
+    [{kind: 'course', stage: course.stage, subject: course.subject, step: 1, includeAnswer: false, language: 'Français'},
+      [lesson.title, lesson.teach, lesson.try]],
+    [{kind: 'course', stage: course.stage, subject: course.subject, step: 1, includeAnswer: true, language: 'Français'},
+      [lesson.title, lesson.teach, lesson.try, lesson.check]],
+  ];
+  for (const [selection, paragraphs] of selections) {
+    const res = await translate(selection);
+    assert.equal(res.status, 200);
+    assert.deepEqual(await res.json(), {answer: response});
+    const {model, messages, options} = calls.at(-1).body;
+    assert.equal(model, 'classroom:latest');
+    assert.equal(options.num_predict, 1200);
+    assert.match(messages[0].content, /paragraph breaks/);
+    assert.deepEqual(JSON.parse(messages[1].content), {language: 'Français', source: paragraphs.join('\n\n')});
+  }
+});
+
+test('invalid or untrusted translation requests never reach the model', async t => {
+  const { origin, translate, calls } = await setup(t);
+  const course = {kind: 'course', stage: 'ks1', subject: 'Everyday skills', step: 0, includeAnswer: false, language: 'Deutsch'};
+  const book = {kind: 'story', book: (await readLibrary()).books[0].id, language: '日本語'};
+  for (const invalid of [
+    null, [], {kind: 'text', text: 'my own document', language: 'German'},
+    {...book, source: 'untrusted user material'}, {...book, book: '../../private'}, {...book, language: 'x'.repeat(65)},
+    {...course, subject: ['Everyday skills']}, {...course, stage: 'other'}, {...course, step: 3},
+    {...course, step: '1'}, {...course, includeAnswer: 'false'}, {...course, includeAnswer: undefined},
+    {...book, notes: ['learner notebook']}, {...book, ageBand: '11to13'},
+  ]) {
+    assert.equal((await translate(invalid)).status, 400);
+  }
+  assert.equal((await translate(book, {Origin: 'https://example.org'})).status, 403);
+  assert.equal((await translate(book, {'Content-Type': 'text/plain'})).status, 415);
+  assert.equal((await fetch(origin + '/api/translation')).status, 405);
+  assert.equal(calls.length, 0);
+});
+
+test('translation rejects cloud models and reports a truncated response as incomplete', async t => {
+  const request = { kind: 'story', book: (await readLibrary()).books[0].id, language: 'Español' };
+  const unavailable = await setup(t, { info: { details: {format:'gguf'}, remote_model: 'remote' } });
+  assert.equal((await unavailable.translate(request)).status, 503);
+  assert.ok(!unavailable.calls.some(call => call.path === '/api/chat'));
+  const truncated = await setup(t, {chatReply: {done_reason: 'length', message: {content:'Unfinished sentence'}}});
+  assert.equal((await truncated.translate(request)).status, 502);
+});
+
+test('discussing a graduate course sends its selected task and leaves learner working local', async t => {
+  const {post, calls} = await setup(t);
+  const {courses} = await readLibrary();
+  const course = courses.find(c => c.stage === 'masters' && c.subject === 'Mathematics');
+  const query = {...input, subject: 'course/masters/Mathematics/2', level: 'Master’s', question: 'Which assumption should I challenge first?'};
+  assert.equal((await post(query)).status, 200);
+  const actual = JSON.parse(calls.at(-1).body.messages[1].content);
+  assert.equal(actual.lesson.course, course.title);
+  assert.deepEqual(actual.lesson.practicePrompts, [course.lessons[2].try]);
+  assert.equal(actual.lesson.teaching, course.lessons[2].teach);
+  assert.equal(Object.hasOwn(actual.lesson,'check'), false);
+  assert.equal((await post({...query,subject: 'course/masters/Mathematics/5'})).status, 400);
 });

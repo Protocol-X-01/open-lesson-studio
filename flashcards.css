@@ -1,0 +1,81 @@
+#first-cards > summary {
+  color: var(--forest);
+  cursor: pointer;
+  font: 600 clamp(1.2rem, 2.8vw, 1.6rem)/1.3 var(--serif);
+  padding-block: .3rem;
+}
+.first-cards-body { margin-top: .85rem; }
+.cards-intro { max-width: 56ch; }
+.cards-choices, .cards-audio, .cards-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+}
+.cards-choices { margin: 1rem 0; }
+.cards-choices label { flex: 1 1 9.5rem; }
+.cards-choices select { margin: .3rem 0 0; }
+.cards-picture {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: .55rem;
+  min-height: 16rem;
+  padding: 1rem;
+  border: 1px solid #9fae93;
+  border-radius: 16px;
+  color: #19382d;
+  background: #f2f5e6;
+}
+#first-cards[data-card-stage="baby"] .cards-picture { background: var(--white); }
+#first-card-count { font-size: .85rem; }
+#first-card-picture {
+  text-align: center;
+  line-height: 1.12;
+  overflow-wrap: anywhere;
+}
+.cards-symbol, .cards-shape { font-size: clamp(4rem, 13vw, 7rem); }
+.cards-shape { color: #183e72; }
+.cards-sequence { font-size: clamp(1.6rem, 5vw, 3.6rem); }
+.cards-swatch {
+  width: min(10rem, 80%);
+  height: 6rem;
+  border-radius: 25%;
+  border: 3px solid #172c26;
+  background: var(--swatch);
+}
+.cards-number-picture { display: grid; justify-items: center; gap: .35rem; }
+.cards-number-picture strong { font: 700 3.5rem/1 var(--serif); }
+.cards-ten-frame {
+  display: grid;
+  grid-template-columns: repeat(5,1fr);
+  gap: .4rem;
+  padding: .4rem;
+  border: 2px solid var(--forest);
+}
+.cards-ten-frame i {
+  width: clamp(1.25rem,4vw,1.8rem);
+  aspect-ratio: 1;
+  border: 1px solid #657565;
+  border-radius: 100%;
+}
+.cards-ten-frame i.filled { background: #245541; }
+.cards-letters {
+  display: inline-block;
+  margin-inline-start: .28em;
+  font: 600 clamp(2.5rem, 8vw, 5rem)/1 var(--serif);
+  vertical-align: middle;
+}
+#first-card-word { min-height: 1.45em; font: 600 1.8rem/1.3 var(--serif); }
+.cards-audio, .cards-nav, .cards-together { margin-top: .8rem; }
+.cards-nav { justify-content: space-between; }
+.cards-together summary { padding-block: .45rem; font-weight: 650; }
+.cards-status { margin-top: .45rem; color: var(--muted); font-size: .87rem; }
+.cards-status:empty { display: none; }
+.cards-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+  white-space: nowrap;
+}

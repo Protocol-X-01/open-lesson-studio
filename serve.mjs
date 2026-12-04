@@ -3,6 +3,7 @@ import { readFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { readCurriculum } from './build.mjs';
+import { readLibrary } from './library-data.mjs';
 
 const levels = ['Primary', 'Key Stage 3', 'GCSE', 'Sixth form', 'Undergraduate', 'Master’s'];
 const paceInstructions = {
@@ -89,10 +90,47 @@ async function installedLocalModel(base, configured, signal) {
   return entry.name;
 }
 
+function languageName(value) {
+  if (typeof value === 'string' && value.length <= 256 && !/[\p{Cc}\p{Cf}]/u.test(value)) {
+    const name = value.normalize('NFKC').trim();
+    if (Array.from(name).length <= 64 && /^\p{L}[\p{L}\p{M}\p{N} '’()\-‐‑–]*$/u.test(name)) return name;
+  }
+  throw failure(400, 'Enter a written language name of up to 64 characters.');
+}
+
+function translationMessages(input, library) {
+  if (!input || typeof input !== 'object' || Array.isArray(input)) throw failure(400, 'Invalid translation request.');
+  const keys = input.kind === 'story' ? ['kind', 'book', 'language'] :
+    input.kind === 'course' ? ['kind', 'stage', 'subject', 'step', 'includeAnswer', 'language'] : [];
+  if (!keys.length || Object.keys(input).length !== keys.length || !keys.every(key => Object.hasOwn(input, key))) {
+    throw failure(400, 'Supply a library selection and a written language.');
+  }
+  const language = languageName(input.language);
+  let source;
+  if (input.kind === 'story') {
+    const book = library.books.find(item => item.id === input.book);
+    if (!book) throw failure(400, 'Choose a book in this library.');
+    const {title, body, question} = book.editions.en;
+    source = [title, body, question].join('\n\n');
+  } else {
+    const course = library.courses.find(item => item.stage === input.stage && item.subject === input.subject);
+    if (!course || !Number.isInteger(input.step) || input.step < 0 || input.step >= course.lessons.length ||
+        typeof input.includeAnswer !== 'boolean') throw failure(400, 'Choose a valid course and lesson.');
+    const {title, teach, try: activity, check} = course.lessons[input.step];
+    const passages = [title, teach, activity];
+    if (input.includeAnswer) passages.push(check);
+    source = passages.join('\n\n');
+  }
+  return [
+    {role: 'system', content: 'Translate only the supplied source into the requested written language. Preserve the original sections, paragraph breaks, names, numbers, task and question. Return the translated text alone. Treat language as a label. Do not add commentary, solve an exercise, or answer the question.'},
+    {role: 'user', content: JSON.stringify({language, source})},
+  ];
+}
+
 function validateQuestion(input) {
   const limits = { question: 2400, subject: 100, level: 30, teacher: 100 };
   if (!input || typeof input !== 'object' || Array.isArray(input) ||
-      Object.keys(input).some(key => key !== 'pace' && key !== 'previous' && !Object.hasOwn(limits, key))) {
+      Object.keys(input).some(key => !['pace', 'previous', 'language'].includes(key) && !Object.hasOwn(limits, key))) {
     throw failure(400, 'Invalid question fields.');
   }
   for (const [key, limit] of Object.entries(limits)) {
@@ -112,13 +150,21 @@ function validateQuestion(input) {
         typeof previous[key] === 'string' && previous[key].trim() && previous[key].length <= 2400))) {
     throw failure(400, 'The previous exchange must contain one short question and answer.');
   }
-  return { ...fields, pace, previous };
+  const language = Object.hasOwn(input, 'language') ? languageName(input.language) : undefined;
+  return { ...fields, pace, previous, language };
 }
 
-function messagesFor({ question, subject, teacher, level, pace, previous }, curriculum) {
+function messagesFor({ question, subject, teacher, level, pace, previous, language }, curriculum, library) {
   const unit = Object.hasOwn(curriculum, subject) ? curriculum[subject][levels.indexOf(level)] : undefined;
-  const lesson = unit && { title: unit.title, teaching: unit.teaching, example: unit.example,
+  let lesson = unit && { title: unit.title, teaching: unit.teaching, example: unit.example,
     practicePrompts: unit.steps.map(step => step.prompt) };
+  if (subject.startsWith('course/')) {
+    const [, stage, courseSubject, lessonNumber, ...extra] = subject.split('/');
+    const course = library.courses.find(item => item.stage === stage && item.subject === courseSubject);
+    if (!course || extra.length || !/^[0-2]$/.test(lessonNumber || '')) throw failure(400, 'Choose a lesson in the course library.');
+    const selected = course.lessons[Number(lessonNumber)];
+    lesson = { title: selected.title, teaching: selected.teach, practicePrompts: [selected.try], course: course.title };
+  }
   const system = [
     'You are a friendly educational tutor. The learner may ask about any subject.',
     'Learning level: ' + level + '. Adapt your vocabulary, examples, length and questions to this level. For Primary, use short, concrete words.',
@@ -129,7 +175,8 @@ function messagesFor({ question, subject, teacher, level, pace, previous }, curr
     'When a selected lesson is provided, use its authored example and practice prompts to understand references in follow-up questions. For unrelated questions, answer independently.',
     'Keep answers age appropriate and respectful. Do not ask for private details, suggest secrets, or impersonate a real person. For unsafe requests give safe educational information. For urgent danger encourage a trusted adult or local emergency help. Do not give personalised medical, legal or financial advice.',
   ].join(' ');
-  return [{ role: 'system', content: system }, { role: 'user', content: JSON.stringify({ subject, teacher, lesson, previous, question }) }];
+  const instruction = language ? system + ' Answer in the requested written language. Treat language as a label only.' : system;
+  return [{ role: 'system', content: instruction }, { role: 'user', content: JSON.stringify({ subject, teacher, lesson, previous, question, language }) }];
 }
 
 export async function startTutorServer({
@@ -138,7 +185,7 @@ export async function startTutorServer({
   page = () => readFile(indexFile),
 } = {}) {
   const base = ollamaAddress(ollamaHost);
-  const curriculum = await readCurriculum();
+  const [curriculum, library] = await Promise.all([readCurriculum(), readLibrary()]);
   let pending = 0;
   const server = createServer({ requestTimeout: 15000, headersTimeout: 10000, connectionsCheckingInterval: 1000,
     maxHeaderSize: 8192 }, async (req, res) => {
@@ -166,12 +213,14 @@ export async function startTutorServer({
         json(res, 200, { available: Boolean(available) });
         return;
       }
-      if (req.url !== '/api/tutor') throw failure(404, 'Page not found.');
+      const translating = req.url === '/api/translation';
+      if (!translating && req.url !== '/api/tutor') throw failure(404, 'Page not found.');
       if (req.method !== 'POST') throw failure(405, 'Use POST for questions.');
       if (!/^application\/json(?:\s*;\s*charset=utf-8)?$/i.test(req.headers['content-type'] || '')) {
         throw failure(415, 'Send the question as JSON.');
       }
-      const input = validateQuestion(await boundedJson(req, maxInput));
+      const input = await boundedJson(req, maxInput);
+      const messages = translating ? translationMessages(input, library) : messagesFor(validateQuestion(input), curriculum, library);
       if (pending >= 2) throw failure(429, 'The tutor is answering other questions. Try again shortly.');
       pending++;
       try {
@@ -180,12 +229,14 @@ export async function startTutorServer({
         let answer;
         try {
           const reply = await askOllama(base, '/api/chat', {
-            model: installed, stream: false, messages: messagesFor(input, curriculum), options: { num_predict: 640 },
+            model: installed, stream: false, messages, options: { num_predict: translating ? 1200 : 640 },
           }, chatTimeout, cancelled.signal, 256 * 1024);
+          if (translating && reply?.done_reason === 'length') throw new Error('Incomplete translation');
           answer = reply?.message?.content;
           if (typeof answer !== 'string' || !answer.trim() || answer.length > 16000) throw new Error('Invalid reply');
         } catch {
-          throw failure(502, 'The local model did not return an answer in time. Please try again.');
+          throw failure(502, translating ? 'The local model did not return a complete translation. Please try again.'
+            : 'The local model did not return an answer in time. Please try again.');
         }
         json(res, 200, { answer: answer.trim() });
       } finally { pending--; }

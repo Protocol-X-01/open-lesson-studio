@@ -206,20 +206,24 @@
     toggle.setAttribute('aria-expanded', String(!form.hidden));
     if (!form.hidden) nameInput.focus();
   });
-  select.addEventListener('change', () => {
-    const chosen = select.value;
+  function switchNotebook(chosen) {
+    if (chosen === notebooks.activeKey()) return true;
     if (!confirmSwitch()) {
       select.value = notebooks.activeKey();
-      return;
+      return false;
     }
     try {
       notebooks.select(chosen);
       finishSwitch();
+      return true;
     } catch (error) {
       render();
       showError(error);
+      return false;
     }
-  });
+  }
+  notebooks.openFromWelcome = switchNotebook;
+  select.addEventListener('change', () => switchNotebook(select.value));
   form.addEventListener('submit', event => {
     event.preventDefault();
     if (!confirmSwitch()) return;

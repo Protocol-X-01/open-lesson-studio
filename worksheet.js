@@ -3,6 +3,7 @@
   const weekSubjects = ['maths', 'english', 'science', 'geography', 'arts'];
   const days = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'];
   let printWeek = false;
+  let printCourse = false;
   const compact = window.matchMedia('(max-width: 650px)');
   const notebook = document.querySelector('.notebook');
   notebook.open = !compact.matches;
@@ -20,6 +21,31 @@
   }
   function renderSheet() {
     sheet.replaceChildren();
+    if (printCourse) {
+      const course = window.studioLibrary.currentCourse();
+      const {notes} = window.studioLibrary.snapshot();
+      const heading = add(sheet, 'article', '', 'worksheet');
+      add(heading, 'p', 'Open Lesson Studio · ' + document.getElementById('course-stage').selectedOptions[0].text);
+      add(heading, 'h1', course.title);
+      for (const [field,label] of [['prerequisites','Before you start'],['outcomes','Learning outcomes'],['capstone','Final project']]) {
+        if (course[field]) { add(heading, 'h2', label); add(heading, 'p', course[field]); }
+      }
+      for (const [i,unit] of course.lessons.entries()) {
+        const block = add(sheet, 'article', '', 'worksheet');
+        add(block,'h2',(i + 1) + '. ' + unit.title);
+        add(block,'p',unit.teach);
+        add(block,'h2','Your task');
+        add(block,'p',unit.try);
+        add(block,'h2','Your working');
+        const response = notes[course.stage + '/' + course.subject + '/' + i];
+        if (response) add(block,'p',response);
+        add(block,'div','','writing-space');
+      }
+      const guide = add(sheet,'article','','answer-key');
+      add(guide,'h1','Checks and feedback');
+      for (const unit of course.lessons) { add(guide,'h2',unit.title); add(guide,'p',unit.check); }
+      return;
+    }
     const levels = document.getElementById('level');
     const level = Number(levels.value);
     const levelName = levels.selectedOptions[0].text;
@@ -75,12 +101,18 @@
       unit.rubric.forEach(point => add(list, 'li', point));
     });
   }
+  document.getElementById('print-course').addEventListener('click', () => {
+    printCourse = true; printWeek = false;
+    renderSheet();
+    window.print();
+  });
   document.getElementById('print-week').addEventListener('click', () => {
+    printCourse = false;
     printWeek = true;
     renderSheet();
     window.print();
   });
-  document.getElementById('print-lesson').addEventListener('click', () => { printWeek = false; }, true);
+  document.getElementById('print-lesson').addEventListener('click', () => { printWeek = false; printCourse = false; }, true);
   window.addEventListener('beforeprint', renderSheet);
-  window.addEventListener('afterprint', () => { printWeek = false; });
+  window.addEventListener('afterprint', () => { printWeek = false; printCourse = false; });
 })();

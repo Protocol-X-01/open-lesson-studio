@@ -27,6 +27,14 @@
   const cleanChecks = new Map();
   let lastLayout = '';
   let keptQuestion = '';
+  let ageBand = '';
+  let welcomeDone = false;
+  let restoredNotebook = false;
+  const welcome = byId('welcome-dialog');
+  const ageStages = {
+    baby: [0, 'early'], toddler: [0, 'early'], early: [0, 'early'], ks1: [0, 'ks1'], under11: [0, 'ks2'], '11to13': [1, 'ks3'],
+    '14to15': [2, 'ks4'], '16to18': [3, 'post16'], adult: [2, 'post16']
+  };
   const lessons = new Map();
   const totalLessons = Object.values(curriculum).reduce((sum, units) => sum + units.length, 0);
   let topic = 'evidence';
@@ -129,7 +137,8 @@
     try {
       notebooks.save(JSON.stringify({
         version: 1, teacher: teacherNames[teacherIndex], topic, level, pace: pace.value,
-        cleanChecks: Object.fromEntries(cleanChecks), keptQuestion, lessons: records
+        cleanChecks: Object.fromEntries(cleanChecks), keptQuestion, lessons: records,
+        welcomeDone, ageBand, library: window.studioLibrary.snapshot()
       }));
       saveStatus.textContent = 'Saved your place and written reflections in this browser.';
     } catch (error) {
@@ -192,6 +201,10 @@
       saveStatus.textContent = 'This saved place is incompatible. A new session is open.';
       return;
     }
+    restoredNotebook = true;
+    ageBand = Object.hasOwn(ageStages, saved.ageBand) ? saved.ageBand : '';
+    welcomeDone = saved.welcomeDone === true;
+    window.studioLibrary.restore(saved.library, ageStages[ageBand]?.[1] || ['ks2','ks3','ks4','post16','undergrad','masters'][saved.level] || 'ks2');
     if (['auto', 'standard', 'guided', 'practice'].includes(saved.pace)) pace.value = saved.pace;
     if (typeof saved.keptQuestion === 'string' && saved.keptQuestion.length <= 1800) keptQuestion = saved.keptQuestion;
     for (const [subject, units] of Object.entries(curriculum)) {
@@ -459,6 +472,10 @@
   });
 
   function openNotebook() {
+    restoredNotebook = false;
+    welcomeDone = false;
+    ageBand = '';
+    window.studioLibrary.restore(null, 'ks2');
     lessons.clear();
     cleanChecks.clear();
     topic = 'evidence';
@@ -473,10 +490,76 @@
     document.querySelector('.bean-counter__reset')?.click();
     selectTeacher(0);
     resumeSavedProgress();
+    window.studioFirstCards.reset(ageBand);
     renderLesson();
     showKeptQuestion();
     notebooks.markClean();
   }
-  window.addEventListener('studio:notebook-change', openNotebook);
+  const ageSelect = byId('welcome-age');
+  const returning = byId('welcome-returning');
+  const notebookSelect = byId('welcome-notebook');
+  let editingWelcome = false;
+
+  function showWelcome(editing = false, offerNotebooks = false) {
+    editingWelcome = editing;
+    ageSelect.value = ageBand;
+    byId('welcome-status').textContent = '';
+    let named = [];
+    try { named = notebooks.list(); } catch { /* The classroom also works without storage. */ }
+    returning.hidden = !offerNotebooks || !named.length;
+    notebookSelect.replaceChildren(new Option('Choose a notebook', ''));
+    for (const entry of named) notebookSelect.add(new Option(entry.name, entry.key));
+    if (offerNotebooks && restoredNotebook) notebookSelect.add(new Option('Shared notebook', '__shared__'));
+    byId('welcome-resume').disabled = true;
+    if (!welcome.open) welcome.showModal();
+  }
+
+  function finishWelcome() {
+    welcomeDone = true;
+    if (welcome.open) welcome.close();
+    byId(editingWelcome ? 'welcome-edit' : 'classroom').focus({preventScroll:true});
+  }
+  notebookSelect.addEventListener('change', () => { byId('welcome-resume').disabled = !notebookSelect.value; });
+  byId('welcome-resume').addEventListener('click', () => {
+    const key = notebookSelect.value;
+    if (!key) return;
+    if (!notebooks.openFromWelcome(key === '__shared__' ? '' : key)) {
+      byId('welcome-status').textContent = 'This notebook could not be opened. You can choose another.';
+    } else if (restoredNotebook || welcomeDone) {
+      finishWelcome();
+    } else {
+      showWelcome(false, false);
+    }
+  });
+  byId('welcome-form').addEventListener('submit', event => {
+    event.preventDefault();
+    const band = ageSelect.value;
+    if (Object.hasOwn(ageStages, band) && (ageBand !== band || !welcomeDone)) {
+      const [levelIndex, stage] = ageStages[band];
+      ageBand = band;
+      topic = band === 'adult' ? 'life' : topic;
+      level = levelIndex;
+      window.studioLibrary.setStage(stage);
+      window.studioLibrary.alignReader(stage);
+      window.studioFirstCards.setStage(band);
+      const firstCards = ['baby','toddler','early'].includes(band);
+      byId('first-cards').open = firstCards;
+      byId('school-courses').open = !firstCards;
+      renderLesson();
+      gesture('question', currentUnit().question);
+    } else if (!band) ageBand = '';
+    notebooks.markDirty();
+    finishWelcome();
+  });
+  byId('welcome-skip').addEventListener('click', finishWelcome);
+  welcome.addEventListener('cancel', event => { event.preventDefault(); finishWelcome(); });
+  byId('welcome-edit').addEventListener('click', () => showWelcome(true));
+  window.addEventListener('studio:notebook-change', () => {
+    openNotebook();
+    if (!welcome.open && !restoredNotebook && !welcomeDone) showWelcome();
+  });
   openNotebook();
+  let hasNamed = false;
+  try { hasNamed = notebooks.list().length > 0; } catch { /* Local saving may be disabled. */ }
+  if (hasNamed || (!welcomeDone && !restoredNotebook)) showWelcome(false, true);
 })();

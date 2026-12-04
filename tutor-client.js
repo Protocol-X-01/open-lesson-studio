@@ -11,6 +11,7 @@
   let enabled = false;
   let controller;
   let previous;
+  let courseContext;
   const followup = byId('use-previous');
   form.hidden = true;
   const offline = 'You can use every written lesson and worksheet offline. For extra questions, open the classroom from its local AI server with a model installed.';
@@ -35,6 +36,7 @@
   byId('study-to-tutor').addEventListener('click', () => {
     const source = byId('study-query');
     if (!source.value.trim()) { source.reportValidity(); return; }
+    resetQuestion();
     question.value = source.value.trim();
     panel.open = true;
     if (enabled) question.focus();
@@ -44,12 +46,22 @@
     controller?.abort();
     controller = undefined;
     previous = undefined;
+    courseContext = undefined;
     followup.checked = false;
     byId('followup-option').hidden = true;
     question.value = '';
     answer.textContent = '';
     submit.disabled = false;
   }
+  document.addEventListener('studio:course-change', () => { if (courseContext) resetQuestion(); });
+  byId('course-discuss').addEventListener('click', () => {
+    resetQuestion();
+    courseContext = window.studioLibrary.tutorContext();
+    question.value = 'Help me get started with “' + byId('course-lesson-title').textContent + '”. What should I consider first?';
+    panel.open = true;
+    if (enabled) question.focus();
+    else panel.querySelector('summary').focus();
+  });
   window.addEventListener('studio:notebook-change', resetQuestion);
   byId('subject-picker').addEventListener('change', resetQuestion);
   byId('topics').addEventListener('click', resetQuestion);
@@ -68,8 +80,9 @@
         method: 'POST', headers: {'Content-Type': 'application/json'}, signal: current.signal,
         body: JSON.stringify({
           question: input,
-          subject: byId('subject-picker').value,
-          level: byId('level').selectedOptions[0].text,
+          language: byId('study-language').value.trim() || undefined,
+          subject: courseContext?.subject || byId('subject-picker').value,
+          level: courseContext?.level || byId('level').selectedOptions[0].text,
           teacher: byId('teacher-name').textContent,
           pace: byId('pace')?.dataset.effectivePace || 'standard',
           previous: followup.checked ? previous : undefined,

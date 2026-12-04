@@ -10,3 +10,13 @@ The six history lessons can be completed offline. These open collection records 
 | Whose timeline of the Haitian Revolution? | Trace the 1791 uprising, local emancipation in 1793, the Convention’s 1794 decision and independence in 1804. [Gusti-Klara Gaillard-Pourchet for the Bibliothèque nationale de France](https://heritage.bnf.fr/france-ameriques/en/haitis-independence-debt-slave-unit-account-1794-1922) |
 | What did factory inspection change? | Read how the 1833 Act established inspectors and how many mills their work covered. The lesson supplies invented returns for its rate calculations. [UK Parliament on the Factory Act](https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/19thcentury/overview/factoryact/) |
 | Reconstruct a medieval landscape from Domesday | Compare the survey questions about landholders and value across dates. The estate names, values and proposed matches in the exercise are invented. [The National Archives’ guide to Domesday Book](https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/domesday-book/) |
+
+## School stages and reading rights
+
+School-course subject groupings use England’s education stages. Stage selection is flexible and availability of qualifications depends on the school and exam board. [Early years areas](https://www.gov.uk/early-years-foundation-stage) · [Primary subjects](https://www.gov.uk/national-curriculum/key-stage-1-and-2) · [Secondary subjects](https://www.gov.uk/national-curriculum/key-stage-3-and-4) · [Department for Education GCSE subject collection](https://www.gov.uk/government/collections/gcse-subject-content)
+
+The BSL introduction examines visual communication and regional variation. The British Deaf Association offers Deaf-led material for further study. [Behind the Signs](https://bda.org.uk/behind-the-signs/)
+
+The six reading-shelf titles, their discussion prompts and the four language editions are original to Open Lesson Studio. The short literary passages used for close reading and editorial comparison were written for these lessons. Third-party sources are linked for context; their books and illustrations have not been copied into the library.
+
+The illustrated virtual teachers and working classroom appear in the presentation. The physical home humanoid scene is concept artwork.

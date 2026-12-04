@@ -20,6 +20,12 @@
     <div class="wrap layout">
       <aside aria-label="Lesson library">
         <h2>Lesson library</h2>
+        <nav class="library-nav" aria-label="Explore the library">
+          <a href="#first-cards">First sounds &amp; flashcards</a>
+          <a href="#school-courses">School courses</a>
+          <a href="#school-courses" data-stage="masters">Master’s courses</a>
+          <a href="#reading-shelf">Stories &amp; reading</a>
+        </nav>
         <label for="subject-picker">Subject</label>
         <select id="subject-picker">
           <optgroup label="Thinking skills">
@@ -62,6 +68,7 @@
           <p id="progress"></p>
           <div class="notebook-actions">
             <button type="button" id="save-progress">Save my place</button>
+            <button type="button" id="welcome-edit">Change starting age group</button>
             <button type="button" id="clear-progress">Clear saved place</button>
             <button type="button" id="print-lesson">Print this lesson</button>
             <button type="button" id="print-week">Print a study week</button>
@@ -114,6 +121,47 @@
           <p id="stage-action" role="status"></p>
         </section>
         <div class="lesson-body">
+          <label class="family-mode"><input type="checkbox" id="family-mode"> Learn together <small>Read and take turns with a parent, carer or sibling.</small></label>
+          <details id="first-cards" class="practice">
+            <summary>First sounds &amp; flashcards</summary>
+          </details>
+          <details id="school-courses" class="practice course-library" aria-labelledby="courses-heading">
+            <summary><h2 id="courses-heading">School courses</h2></summary>
+            <p>Choose a subject for your stage. Each short course has three lessons to work through at your own pace.</p>
+            <div class="library-choices">
+              <div><label for="course-stage">School stage</label><select id="course-stage"></select></div>
+              <div><label for="course-subject">Subject</label><select id="course-subject"></select></div>
+            </div>
+            <h3 id="course-title"></h3><div id="course-overview"></div><p id="course-count"></p>
+            <div id="course-steps" aria-label="Course lessons"></div>
+            <article id="course-lesson" aria-live="polite">
+              <p id="course-position"></p><h3 id="course-lesson-title"></h3>
+              <p id="course-teach"></p><h4>Try it</h4><p id="course-task"></p>
+              <label for="course-response">Your notes or working</label><textarea id="course-response" maxlength="8000" rows="3"></textarea>
+              <details id="course-check"><summary>Check your thinking</summary><p id="course-answer"></p></details>
+            </article>
+            <div id="course-solo" class="family-note"><button type="button" id="course-guide">Guide me through this</button><p id="solo-cue" role="status"></p></div>
+            <div id="course-family" class="family-note" hidden><h4>Try it together</h4><p id="course-family-prompt"></p><button type="button" id="course-swap">Swap roles</button></div>
+            <div class="question-actions"><button type="button" id="course-complete"></button><button type="button" id="course-discuss">Discuss this lesson with local AI</button><button type="button" id="print-course">Print course workbook</button><button type="button" id="course-translate">Read this lesson in another language</button></div>
+            <div id="language-tools"><label for="study-language">Language for local AI</label>
+              <input id="study-language" maxlength="64" list="study-languages" placeholder="e.g. Español, العربية, 日本語" dir="auto">
+              <datalist id="study-languages"><option value="English"></option><option value="Español"></option><option value="Français"></option><option value="العربية"></option><option value="中文"></option><option value="हिन्दी"></option><option value="Português"></option><option value="日本語"></option><option value="Kiswahili"></option><option value="Cymraeg"></option></datalist>
+              <small>Enter a language for local AI replies and translations. Language support depends on the model on this computer.</small>
+              <p id="course-translation" dir="auto" role="status"></p>
+            </div>
+          </details>
+          <details id="reading-shelf" class="practice course-library" aria-labelledby="shelf-heading">
+            <summary><h2 id="shelf-heading">Stories &amp; reading</h2></summary>
+            <p>Original stories and poems to read alone or share aloud.</p>
+            <div class="library-choices"><div><label for="story-select">Choose a book</label><select id="story-select"></select></div>
+              <div><label for="story-language">Reading language</label><select id="story-language"></select></div></div>
+            <article id="story-reader" dir="auto"><h3 id="story-heading"></h3><p id="story-credit"></p><div id="story-body"></div><p id="story-prompt"></p></article>
+            <div id="story-family" class="family-note" hidden>
+              <h4>Read together</h4><p id="story-turn" role="status"></p>
+              <div class="question-actions"><button type="button" id="story-back">Previous part</button><button type="button" id="story-pass">Pass the reading turn</button></div>
+            </div>
+            <button type="button" id="story-translate">Translate with local AI</button><p id="story-translation" role="status" dir="auto"></p>
+          </details>
           <div class="pace-controls">
             <div>
               <label for="pace">My lesson pace</label>
@@ -192,6 +240,43 @@
         </div>
       </main>
     </div>
+    <dialog id="welcome-dialog" aria-labelledby="welcome-title" aria-describedby="welcome-intro">
+      <header class="welcome-header">
+        <i class="book" aria-hidden="true"></i>
+        <h2 id="welcome-title" tabindex="-1" autofocus>Welcome to Open Lesson Studio</h2>
+        <p id="welcome-intro">Your age group can help us suggest a starting lesson level. You can change the level at any time.</p>
+      </header>
+      <div class="welcome-body">
+        <div id="welcome-returning" hidden>
+          <label for="welcome-notebook">Continue with a saved notebook</label>
+          <div class="welcome-notebooks">
+            <select id="welcome-notebook"></select>
+            <button type="button" id="welcome-resume">Continue learning</button>
+          </div>
+        </div>
+        <form id="welcome-form">
+          <label for="welcome-age">What’s your age group? <span class="welcome-optional">(optional)</span></label>
+          <select id="welcome-age">
+            <option value="">Choose an age group</option>
+            <option value="baby">Under 2</option>
+            <option value="toddler">2–3</option>
+            <option value="early">4</option>
+            <option value="ks1">5–6</option>
+            <option value="under11">7–10</option>
+            <option value="11to13">11–13</option>
+            <option value="14to15">14–15</option>
+            <option value="16to18">16–18</option>
+            <option value="adult">19 or older</option>
+          </select>
+          <p class="welcome-save">Choose <strong>Save my place</strong> in your notebook to remember this age group and your learning choices in this browser.</p>
+          <div class="welcome-actions">
+            <button type="submit" class="primary" id="welcome-begin">Start learning</button>
+            <button type="button" id="welcome-skip">Skip for now</button>
+          </div>
+        </form>
+        <p id="welcome-status" role="status"></p>
+      </div>
+    </dialog>
     <dialog id="teacher-dialog" aria-labelledby="teachers-title" aria-describedby="teachers-description">
       <div class="dialog-head">
         <div>

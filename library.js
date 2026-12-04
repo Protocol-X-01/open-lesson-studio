@@ -1,0 +1,220 @@
+(() => {
+  'use strict';
+  const id = name => document.getElementById(name);
+  const stageNames = {early:'Early years',ks1:'Key Stage 1',ks2:'Key Stage 2',ks3:'Key Stage 3',ks4:'GCSE / Key Stage 4',post16:'Post-16',undergrad:'Undergraduate',masters:'Master’s'};
+  const languages = {en:'English', es:'Español', fr:'Français', ar:'العربية'};
+  const {courses, books} = schoolLibrary;
+  const key = item => item.stage + '/' + item.subject;
+  const stage = id('course-stage'), subject = id('course-subject');
+  const shelf = id('story-select'), edition = id('story-language');
+  const family = id('family-mode'), target = id('study-language');
+  let steps, notes, done, currentStep, paragraph, swapped, guideIndex;
+  let activeRequest;
+  const dirty = () => window.studioNotebooks.markDirty();
+  for (const [code,name] of Object.entries(stageNames)) {
+    if (courses.some(item => item.stage === code)) stage.add(new Option(name,code));
+  }
+  for (const book of books) shelf.add(new Option(book.editions.en.title,book.id));
+  function currentCourse() { return courses.find(item => item.stage === stage.value && item.subject === subject.value); }
+  function currentBook() { return books.find(item => item.id === shelf.value); }
+  function populateSubjects(wanted) {
+    const available = courses.filter(item => item.stage === stage.value).sort((a,b) => a.subject.localeCompare(b.subject,'en'));
+    subject.replaceChildren(...available.map(item => new Option(item.subject,item.subject)));
+    subject.value = available.some(item => item.subject === wanted) ? wanted : (available.find(item => item.subject === 'Mathematics') || available[0]).subject;
+  }
+  function contextChanged() {
+    activeRequest?.abort();
+    activeRequest = null;
+    id('course-translation').textContent = '';
+    id('story-translation').textContent = '';
+    guideIndex = 0;
+    id('solo-cue').textContent = '';
+  }
+  function renderFamily() {
+    id('course-family').hidden = !family.checked;
+    id('story-family').hidden = !family.checked;
+    id('course-solo').hidden = family.checked;
+    id('course-family-prompt').textContent = swapped
+      ? 'The next learner explains their idea. The other person asks, “What helped you decide?” Then compare with the check.'
+      : 'One person reads the task aloud. Another tries it and explains their thinking. Give everyone a turn before opening the check.';
+    const cardsTogether = document.querySelector('#first-cards .cards-together');
+    if (cardsTogether) cardsTogether.open = family.checked;
+  }
+  function renderCourse() {
+    document.dispatchEvent(new Event('studio:course-change'));
+    contextChanged();
+    const course = currentCourse();
+    const courseKey = key(course);
+    currentStep = steps[courseKey] || 0;
+    const lesson = course.lessons[currentStep];
+    id('course-title').textContent = course.title;
+    id('course-position').textContent = 'Lesson ' + (currentStep + 1) + ' of ' + course.lessons.length;
+    id('course-lesson-title').textContent = lesson.title;
+    id('course-teach').textContent = lesson.teach;
+    id('course-task').textContent = lesson.try;
+    id('course-answer').textContent = lesson.check;
+    id('course-check').open = false;
+    id('course-response').value = notes[courseKey + '/' + currentStep] || '';
+    const metadata = id('course-overview');
+    metadata.replaceChildren();
+    for (const [field,label] of [['prerequisites','Before you start'],['outcomes','What you’ll learn'],['capstone','Final project']]) {
+      if (!course[field]) continue;
+      const heading = document.createElement('strong');
+      heading.textContent = label;
+      const line = document.createElement('p');
+      line.append(heading,document.createTextNode(' · ' + course[field]));
+      metadata.append(line);
+    }
+    const mask = done[courseKey] || 0;
+    id('course-steps').replaceChildren(...course.lessons.map((part,i) => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      const completed = Boolean(mask & (1 << i));
+      button.textContent = (completed ? '✓ ' : '') + (i + 1) + '. ' + part.title;
+      if (i === currentStep) button.setAttribute('aria-current','step');
+      if (completed) button.setAttribute('aria-label', 'Completed: ' + part.title);
+      button.addEventListener('click', () => { steps[courseKey] = i; dirty(); renderCourse(); });
+      return button;
+    }));
+    id('course-complete').textContent = (mask & (1 << currentStep)) ? 'Mark for another try' : 'Mark this lesson complete';
+    id('course-count').textContent = [0,1,2].filter(i => mask & (1 << i)).length + ' of 3 complete';
+    renderFamily();
+  }
+  function setStage(code, wanted) {
+    stage.value = Array.from(stage.options).some(option => option.value === code) ? code : 'ks2';
+    populateSubjects(wanted);
+    renderCourse();
+  }
+  function alignReader(stageCode) {
+    const match = books.find(book => book.stage === stageCode);
+    if (match) shelf.value = match.id;
+    paragraph = 0;
+    populateEditions(edition.value);
+    renderBook();
+  }
+  function populateEditions(wanted) {
+    const versions = Object.keys(currentBook().editions);
+    edition.replaceChildren(...versions.map(code => new Option(languages[code] || code,code)));
+    edition.value = versions.includes(wanted) ? wanted : 'en';
+  }
+  function renderBook() {
+    const book = currentBook(), text = book.editions[edition.value];
+    const parts = text.body.split(/\n\s*\n/);
+    paragraph = Math.min(paragraph, parts.length - 1);
+    id('story-heading').textContent = text.title;
+    id('story-credit').textContent = 'Open Lesson Studio original · ' + book.kind + ' · ' + stageNames[book.stage];
+    id('story-reader').lang = edition.value;
+    id('story-reader').dir = edition.value === 'ar' ? 'rtl' : 'ltr';
+    const content = family.checked ? [parts[paragraph]] : parts;
+    id('story-body').replaceChildren(...content.map(words => {
+      const p = document.createElement('p'); p.textContent = words; return p;
+    }));
+    const finished = paragraph === parts.length - 1;
+    id('story-prompt').textContent = text.question;
+    id('story-prompt').hidden = family.checked && !finished;
+    id('story-turn').textContent = finished ? 'Last part. Talk about the question together.' :
+      'Part ' + (paragraph + 1) + ' of ' + parts.length + '. Read aloud, then invite someone to guess what comes next.';
+    id('story-back').disabled = paragraph === 0;
+    id('story-pass').disabled = finished;
+  }
+  function tutorContext() {
+    const selected = currentCourse();
+    const levels = {early:'Primary',ks1:'Primary',ks2:'Primary',ks3:'Key Stage 3',ks4:'GCSE',post16:'Sixth form',undergrad:'Undergraduate',masters:'Master’s'};
+    return {subject: 'course/' + key(selected) + '/' + currentStep, level: levels[stage.value]};
+  }
+  function snapshot() {
+    return {stage:stage.value, subject:subject.value, steps, notes, done, book:shelf.value,
+      edition:edition.value, paragraph, family:family.checked, language:target.value.trim()};
+  }
+  function restore(saved, fallback) {
+    const data = saved && typeof saved === 'object' ? saved : {};
+    steps = Object.create(null); done = Object.create(null); notes = Object.create(null);
+    for (const course of courses) {
+      const k = key(course);
+      const step = data.steps?.[k], mask = data.done?.[k];
+      if (Number.isInteger(step) && step >= 0 && step < 3) steps[k] = step;
+      if (Number.isInteger(mask) && mask >= 0 && mask <= 7) done[k] = mask;
+      course.lessons.forEach((_,i) => {
+        const address = k + '/' + i, response = data.notes?.[address];
+        if (typeof response === 'string' && response.length <= 8000) notes[address] = response;
+      });
+    }
+    swapped = false;
+    family.checked = data.family === true;
+    target.value = typeof data.language === 'string' && data.language.length <= 64 ? data.language : '';
+    setStage(data.stage || fallback, data.subject);
+    shelf.value = books.some(book => book.id === data.book) ? data.book : (books.find(book => book.stage === stage.value) || books[0]).id;
+    populateEditions(data.edition);
+    paragraph = Number.isInteger(data.paragraph) && data.paragraph >= 0 ? data.paragraph : 0;
+    renderBook();
+    id('school-courses').open = false;
+    id('reading-shelf').open = false;
+  }
+  stage.addEventListener('change', () => { dirty(); setStage(stage.value,subject.value); });
+  subject.addEventListener('change', () => { dirty(); renderCourse(); });
+  id('course-complete').addEventListener('click', () => {
+    const k = key(currentCourse());
+    done[k] = (done[k] || 0) ^ (1 << currentStep);
+    dirty(); renderCourse();
+  });
+  id('course-response').addEventListener('input', event => {
+    notes[key(currentCourse()) + '/' + currentStep] = event.target.value;
+    dirty();
+  });
+  id('course-guide').addEventListener('click', () => {
+    const unit = currentCourse().lessons[currentStep];
+    const cues = [unit.teach, unit.try, 'Work at your own pace. Open “Check your thinking” when you want to compare your reasoning.'];
+    const text = cues[guideIndex % cues.length];
+    id('solo-cue').textContent = id('teacher-name').textContent + ' · ' + text;
+    document.dispatchEvent(new CustomEvent('studio:gesture',{detail:{kind:guideIndex % 3 === 0 ? 'example' : 'question',cue:text}}));
+    guideIndex++;
+  });
+  family.addEventListener('change', () => { dirty(); renderFamily(); renderBook(); });
+  id('course-swap').addEventListener('click', () => { swapped = !swapped; renderFamily(); });
+  shelf.addEventListener('change', () => { contextChanged(); dirty(); paragraph=0; populateEditions(edition.value); renderBook(); });
+  edition.addEventListener('change', () => { contextChanged(); dirty(); renderBook(); });
+  id('story-back').addEventListener('click', () => { paragraph--; dirty(); renderBook(); });
+  id('story-pass').addEventListener('click', () => { paragraph++; dirty(); renderBook(); });
+  target.addEventListener('input', () => { contextChanged(); dirty(); });
+  async function translate(kind) {
+    contextChanged();
+    const output = id(kind + '-translation');
+    const language = target.value.trim();
+    if (!language) {
+      output.textContent = 'First enter the language you’d like to read.';
+      id('school-courses').open = true;
+      target.focus();
+      return;
+    }
+    if (location.protocol !== 'http:' || !['127.0.0.1','localhost','[::1]'].includes(location.hostname)) {
+      output.textContent = 'Extra translations need the classroom’s local AI server. The four reading-shelf editions work offline.';
+      return;
+    }
+    const request = new AbortController();
+    activeRequest = request;
+    const timeout = setTimeout(() => request.abort(), 120000);
+    const payload = kind === 'story' ? {kind,language,book:shelf.value}
+      : {kind,language,stage:stage.value,subject:subject.value,step:currentStep,includeAnswer:id('course-check').open};
+    output.textContent = 'Translating on this computer…';
+    try {
+      const response = await fetch('/api/translation',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),signal:request.signal});
+      if (!response.ok) throw new Error();
+      const result = await response.json();
+      if (typeof result.answer !== 'string' || !result.answer.trim()) throw new Error();
+      if (activeRequest === request) output.textContent = 'Local AI translation · ' + language + '\n\n' + result.answer;
+    } catch {
+      if (activeRequest === request) output.textContent = 'Translation is unavailable. Check that a local model is connected, or use an edition from the reading shelf.';
+    } finally {
+      clearTimeout(timeout);
+      if (activeRequest === request) activeRequest = null;
+    }
+  }
+  id('course-translate').addEventListener('click', () => translate('course'));
+  id('story-translate').addEventListener('click', () => translate('story'));
+  document.querySelectorAll('.library-nav a').forEach(link => link.addEventListener('click', () => {
+    const panel = document.querySelector(link.hash);
+    if (panel) panel.open = true;
+    if (link.dataset.stage) { setStage(link.dataset.stage); dirty(); }
+  }));
+  window.studioLibrary = {snapshot,restore,setStage,alignReader,currentCourse,tutorContext};
+})();

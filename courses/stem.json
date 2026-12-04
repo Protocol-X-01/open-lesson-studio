@@ -1,0 +1,827 @@
+[
+  {
+    "subject": "Mathematics",
+    "stage": "ks1",
+    "title": "Make ten and use it",
+    "lessons": [
+      {
+        "title": "Fill the ten frame",
+        "teach": "Draw two rows of five spaces. If six spaces are filled, four spaces are empty. Six and four are partners that make ten.",
+        "try": "Draw a ten frame and fill seven spaces. How many more would fill it?",
+        "check": "Three spaces are empty. Seven and three make ten."
+      },
+      {
+        "title": "Bridge across ten",
+        "teach": "To add 8 + 5, split the five into two and three. Eight plus two fills the frame, and the three left over make thirteen.",
+        "try": "Use the same idea for 9 + 4. How do you split the four?",
+        "check": "Split four into one and three. Nine plus one is ten, then ten plus three is thirteen."
+      },
+      {
+        "title": "Find the missing part",
+        "teach": "If there are twelve buttons and nine are red, count up from nine to twelve. One step reaches ten and two more reach twelve. Three buttons are another colour.",
+        "try": "Fifteen counters are in a bag. Eight are blue. How many are another colour? Show the jump through ten.",
+        "check": "Eight to ten takes two. Ten to fifteen takes five. Two and five make seven, so seven counters are another colour."
+      }
+    ]
+  },
+  {
+    "subject": "Mathematics",
+    "stage": "ks2",
+    "title": "Share one whole",
+    "lessons": [
+      {
+        "title": "Name equal parts",
+        "teach": "A fraction counts equal parts of one whole. Fold a paper strip into four equal parts. Two of those parts together cover half the strip.",
+        "try": "Draw a strip divided into eight equal parts and shade half. Write the fraction you shaded in eighths.",
+        "check": "Shade four parts. Four eighths cover exactly half of the same whole strip."
+      },
+      {
+        "title": "Compare two shares",
+        "teach": "Use equal-length strips to compare shares. One quarter is two eighths. Three eighths is therefore more than one quarter by one eighth.",
+        "try": "Compare three quarters with five eighths of the same whole. Which is larger and by how much?",
+        "check": "Three quarters is six eighths. Six eighths exceeds five eighths by one eighth."
+      },
+      {
+        "title": "Scale a recipe",
+        "teach": "A jug needs three quarters of a litre of water. For two jugs, add three quarters twice. Six quarters is one and a half litres.",
+        "try": "One batch needs three eighths of a litre. How much is needed for four batches? Give the total in litres.",
+        "check": "Four lots of three eighths is twelve eighths. Eight eighths fill a litre, leaving four eighths. The total is one and a half litres."
+      }
+    ]
+  },
+  {
+    "subject": "Mathematics",
+    "stage": "ks3",
+    "title": "From a pattern to a rule",
+    "lessons": [
+      {
+        "title": "Describe a growing pattern",
+        "teach": "A pattern has 5, 8, 11 and 14 tiles in its first four rows. The increase of three tells us how to extend it. Row numbers start at one.",
+        "try": "A pattern begins 6, 10, 14, 18. Give its fifth and sixth terms and explain the step.",
+        "check": "The fifth term is 22 and the sixth is 26. Each row adds four tiles."
+      },
+      {
+        "title": "Write the nth term",
+        "teach": "For the 5, 8, 11 pattern, three times the row number gives 3, 6, 9. Add two each time. Row n therefore has 3n + 2 tiles.",
+        "try": "Write an expression for row n in the 6, 10, 14 pattern. Check it at n = 3.",
+        "check": "The expression is 4n + 2. At row three, four times three plus two gives fourteen."
+      },
+      {
+        "title": "Test membership",
+        "teach": "To test whether 32 occurs in 3n + 2, solve 3n + 2 = 32. Subtract two then divide by three to get the whole-number row ten.",
+        "try": "Does 44 occur in the 4n + 2 pattern? Show how you know.",
+        "check": "Subtracting two from 44 leaves 42. Dividing by four gives 10.5, which is not a whole-number row. Its neighbours are row ten at 42 and row eleven at 46."
+      }
+    ]
+  },
+  {
+    "subject": "Mathematics",
+    "stage": "ks4",
+    "title": "Compare two linear prices",
+    "lessons": [
+      {
+        "title": "Build a cost model",
+        "teach": "A bike hire costs £3 to start and £2 per hour. C = 3 + 2h gives the cost in pounds for h hours. The starting fee is the value at h = 0.",
+        "try": "Write a formula for a second hire that charges £7 to start and £1 per hour. Find its charge for three hours.",
+        "check": "The second formula is C = 7 + h. At three hours the cost is £10."
+      },
+      {
+        "title": "Find a break-even point",
+        "teach": "Two plans break even where their costs match. For fees 2 + 3h and 8 + h, the equation 2h = 6 gives h = 3. Both then cost £11.",
+        "try": "When do 3 + 2h and 7 + h give equal prices? Calculate that price.",
+        "check": "Subtract h and then 3 to obtain h = 4. Both plans cost £11 at four hours."
+      },
+      {
+        "title": "Interpret the solution",
+        "teach": "A crossing point alone does not say which plan is cheaper on either side. Substituting a time on each side checks that interpretation.",
+        "try": "Compare both bike schemes for two and six hours. A rider expects six hours. Which saves money and how much?",
+        "check": "At two hours the first costs £7 and the second £9. At six hours they cost £15 and £13. The second saves £2 for this rider."
+      }
+    ]
+  },
+  {
+    "subject": "Science",
+    "stage": "ks1",
+    "title": "Choose a material for a job",
+    "lessons": [
+      {
+        "title": "Describe an object and its material",
+        "teach": "A spoon is an object. It might be made of metal or wood. A material describes what something is made from.",
+        "try": "Look at a pencil and a metal key, or picture them. Name each object and one material used in it.",
+        "check": "The pencil is an object often made with a wooden casing. The key is an object often made from metal. A pencil can contain more than one material."
+      },
+      {
+        "title": "Observe what a drop does",
+        "teach": "A tissue may soak up a drop of water. Water may sit in a bead on a smooth piece of plastic. These observations can help us compare materials.",
+        "try": "A paper towel absorbs a drop and a plastic lid keeps its drop on the surface. Which would you choose to mop up a spill, and what did you observe?",
+        "check": "The paper towel is a sensible choice because water went into it. The drop on the lid stayed on the surface."
+      },
+      {
+        "title": "Pick a cover",
+        "teach": "A toy shelter should keep a paper figure dry. A useful roof lets little water through. An absorbent towel could get soggy.",
+        "try": "Choose a roof from a sound plastic sheet or a paper towel. Name one thing you would check before putting the figure underneath.",
+        "check": "The plastic sheet is a reasonable first choice. Check that it covers the figure and has no holes, or test it over a dry piece of paper first."
+      }
+    ]
+  },
+  {
+    "subject": "Science",
+    "stage": "ks2",
+    "title": "Follow water as it changes",
+    "lessons": [
+      {
+        "title": "Spot the state",
+        "teach": "Ice keeps its own shape. Liquid water flows into the shape of its container. Both are water. When ice warms enough to become liquid, it melts.",
+        "try": "An ice cube becomes a puddle in a dish. Name the starting state, ending state and change.",
+        "check": "It starts as solid water and ends as liquid water. The change is melting."
+      },
+      {
+        "title": "Explain a drying patch",
+        "teach": "A damp cloth can dry at room temperature. Some liquid water leaves its surface as invisible water vapour. This change is evaporation.",
+        "try": "A shallow tray of water gets lighter while sitting in a room without spilling. Where could the missing water have gone?",
+        "check": "Some water could have evaporated into the air. It has changed state, even though the tray did not boil."
+      },
+      {
+        "title": "Interpret droplets",
+        "teach": "Water vapour in air can turn back into liquid on a cold surface. This change is condensation. Droplets outside a sealed cold bottle can come from the surrounding air.",
+        "try": "Draw a path from a puddle to water vapour and then to droplets on a cold window. Label both changes.",
+        "check": "Puddle to water vapour is evaporation. Water vapour to droplets is condensation. Liquid droplets and invisible water vapour are different states."
+      }
+    ]
+  },
+  {
+    "subject": "Science",
+    "stage": "ks3",
+    "title": "Build a particle explanation",
+    "lessons": [
+      {
+        "title": "Model three states",
+        "teach": "In a simple model of a solid, particles vibrate around fixed positions. In a liquid, close particles can move past one another. In a gas, widely spaced particles move in different directions.",
+        "try": "Which state can flow and still be difficult to compress? Explain using the positions and movement of its particles.",
+        "check": "A liquid fits both observations. The particles can move past one another but already sit close together."
+      },
+      {
+        "title": "Explain diffusion",
+        "teach": "Imagine a box of air with scent particles initially near one side. Random movement gradually spreads them throughout the box, even without a fan.",
+        "try": "Sketch scent particles just after release and much later. Has each particle had to travel in a straight line across the box?",
+        "check": "The later sketch should show a more even spread. Individual particles change direction as they collide, so straight paths are unnecessary."
+      },
+      {
+        "title": "Use the model to predict",
+        "teach": "Gas pressure comes from particles striking surfaces. If a sealed gas is squeezed into a smaller volume at the same temperature, collisions with the walls become more frequent per unit area.",
+        "try": "A sealed syringe holds air. Its volume falls slowly while the temperature stays the same. Predict the pressure change and explain why.",
+        "check": "Pressure rises. The same particles have less space and strike each unit area of the walls more often."
+      }
+    ]
+  },
+  {
+    "subject": "Science",
+    "stage": "ks4",
+    "title": "Read an investigation critically",
+    "lessons": [
+      {
+        "title": "Choose variables",
+        "teach": "A class investigates how surface area affects the time for equal masses of sugar to dissolve. Grain size is changed; the finishing time is measured. Warm water would introduce another influence.",
+        "try": "For a comparison of small crystals and large crystals, name two quantities to control and one outcome to record.",
+        "check": "Control quantities such as water temperature, water volume, stirring and sugar mass. Record time until all visible crystals disappear, using the same end point each time."
+      },
+      {
+        "title": "Use repeat readings",
+        "teach": "For one crystal size, repeat times are 29, 30 and 31 seconds. The mean is 30 seconds and the range is two seconds. Repeats show variation.",
+        "try": "A second set gives 43, 45 and 47 seconds. Find its mean and range, then compare its mean with the first set.",
+        "check": "The mean is 45 seconds and the range is four seconds. This set took 15 seconds longer on average."
+      },
+      {
+        "title": "Evaluate an explanation",
+        "teach": "Shorter times for small crystals are consistent with a larger exposed surface per unit mass. If the small-crystal beaker alone was stirred, stirring could also explain the difference.",
+        "try": "Write one cautious conclusion from the times and one change that would help distinguish the two explanations.",
+        "check": "The small-crystal runs were faster in this trial. Repeat with the same stirring method for both crystal sizes so the comparison isolates size more closely."
+      }
+    ]
+  },
+  {
+    "subject": "Computing",
+    "stage": "ks1",
+    "title": "Give a floor robot clear steps",
+    "lessons": [
+      {
+        "title": "Order commands",
+        "teach": "A pretend robot can move one square forward or turn on the spot. A turn changes its direction without moving it to another square.",
+        "try": "Facing the top of a grid, follow forward, right turn, forward. Where are you compared with your start?",
+        "check": "One square up and one square to the right. Only the two forward commands changed your square."
+      },
+      {
+        "title": "Debug a route",
+        "teach": "The robot should move two squares forward but its plan says forward, turn left, forward. The second move goes the wrong way.",
+        "try": "Change the plan so it moves two squares straight ahead. Explain your edit.",
+        "check": "Remove the left turn. Forward, forward keeps the robot facing the same way."
+      },
+      {
+        "title": "Compress a repeat",
+        "teach": "A repeat command saves writing the same instruction several times. Repeat forward three times means three separate moves.",
+        "try": "Write a short plan to go three squares forward, turn left, then go two squares forward.",
+        "check": "Repeat forward three times; turn left; repeat forward twice. The left turn happens once between the two groups of moves."
+      }
+    ]
+  },
+  {
+    "subject": "Computing",
+    "stage": "ks2",
+    "title": "Program a score counter",
+    "lessons": [
+      {
+        "title": "Store the score",
+        "teach": "A variable stores a value that can change. If score is set to zero and then increased by three, its new value is three.",
+        "try": "Starting at zero, add two, add two again, then subtract one. Trace every value.",
+        "check": "The values are zero, two, four and three. Each update starts from the value left by the previous step."
+      },
+      {
+        "title": "Add a decision",
+        "teach": "An if statement chooses an action. After a round, if score is at least five, display Star; otherwise display Keep trying.",
+        "try": "What message appears for scores of four, five and six?",
+        "check": "Four gives Keep trying. Five and six give Star because at least five includes five itself."
+      },
+      {
+        "title": "Test a boundary",
+        "teach": "Suppose a game accidentally checks score greater than five. Four and six behave as expected, but five gives the wrong message. Testing on both sides of a boundary can reveal this.",
+        "try": "A badge should unlock at ten points. Suggest three test scores and state the expected result for each.",
+        "check": "Try nine for locked, ten for unlocked and eleven for unlocked. Ten checks the exact value where the behaviour changes."
+      }
+    ]
+  },
+  {
+    "subject": "Computing",
+    "stage": "ks3",
+    "title": "Represent pictures with bits",
+    "lessons": [
+      {
+        "title": "Read binary places",
+        "teach": "In a four-bit unsigned number, positions from left to right represent eight, four, two and one. The pattern 1010 means eight plus two.",
+        "try": "Write 13 as four bits, then explain how to decode it.",
+        "check": "1101 represents eight plus four plus one, which equals thirteen."
+      },
+      {
+        "title": "Decode a tiny bitmap",
+        "teach": "In a two-colour bitmap, one bit can describe each pixel. If one means dark and zero means pale, the row 1001 has dark pixels at both ends.",
+        "try": "Draw a four-by-two image with rows 0110 and 1001. How many pixels are dark?",
+        "check": "The first row has dark pixels in the middle two columns. The second has dark pixels at both ends. Four pixels are dark in total."
+      },
+      {
+        "title": "Estimate storage",
+        "teach": "A four-by-two bitmap has eight pixels. At one bit per pixel its raw pixel data is eight bits, or one byte. File headers can add more.",
+        "try": "A 16-by-8 bitmap uses two bits per pixel. How many bytes of raw pixel data are needed?",
+        "check": "There are 128 pixels, so 256 bits are needed. Dividing by eight gives 32 bytes before any header or compression."
+      }
+    ]
+  },
+  {
+    "subject": "Computing",
+    "stage": "ks4",
+    "title": "Measure an algorithm’s work",
+    "lessons": [
+      {
+        "title": "Count comparisons",
+        "teach": "A linear search checks a list in order. In the list [2, 5, 9, 12], searching for 9 checks three positions and stops.",
+        "try": "Search the same list for 7 using a simple linear search that goes to the end if no match appears. How many equal-to-target comparisons are made?",
+        "check": "Four. Each item is checked once and none equals seven."
+      },
+      {
+        "title": "Halve a sorted search",
+        "teach": "In binary search, compare the target with the middle of a sorted interval. If the middle value is too small, discard it and every smaller value in the interval.",
+        "try": "For [2, 4, 6, 8, 10, 12, 14], trace a search for 12 starting with the middle value eight.",
+        "check": "Twelve is larger than eight, leaving [10, 12, 14]. Its middle is twelve, so two inspected values find the target."
+      },
+      {
+        "title": "Choose a strategy",
+        "teach": "Binary search relies on ordering. On an unsorted list, discarding half can lose the target. Sorting once can pay off when many searches share the same list.",
+        "try": "A small guest list arrives unsorted and will be searched once. A catalogue stays sorted and will be searched thousands of times. Choose a search for each and justify it.",
+        "check": "Linear search is a reasonable choice for the single small list. Binary search takes advantage of the catalogue’s maintained order to inspect fewer items on repeated searches."
+      }
+    ]
+  },
+  {
+    "subject": "Design and technology",
+    "stage": "ks1",
+    "title": "Design a standing card",
+    "lessons": [
+      {
+        "title": "Find the job",
+        "teach": "A table label needs a flat place for a name and a way to stand up. A user sitting across the table should be able to read it.",
+        "try": "Draw a front view of a name card. Point to the part that shows the name and the part that will touch the table.",
+        "check": "A possible drawing shows large letters above a folded base. You should be able to locate both the message and its support."
+      },
+      {
+        "title": "Try a fold",
+        "teach": "One flat sheet can flop over. Folding it into an upside-down V gives it two edges that rest on the table. A scrap of used paper is enough for a model.",
+        "try": "Make or sketch a folded card. Predict what happens if you squeeze the two bottom edges very close together.",
+        "check": "The narrower base can tip more easily. A wider, steady V is often easier to stand upright."
+      },
+      {
+        "title": "Test with a reader",
+        "teach": "A useful test matches the design’s job. A friend might try reading the card from their seat while you check whether it stays upright.",
+        "try": "The card stands but your reader cannot read the small name. Suggest one change and say how to test it.",
+        "check": "Make the letters larger or darker. Ask the reader to try again from the same place so you can compare the two versions."
+      }
+    ]
+  },
+  {
+    "subject": "Design and technology",
+    "stage": "ks2",
+    "title": "Build a paper structure",
+    "lessons": [
+      {
+        "title": "Set a measurable brief",
+        "teach": "A brief describes what the design should do. A model bridge might need to span a ten-centimetre gap and support five small counters.",
+        "try": "Write two tests for a model bridge: one for the gap it must cross and one for the load it must hold.",
+        "check": "For example, it must span 10 cm without a support in the middle and hold five identical counters for ten seconds. Both can be checked."
+      },
+      {
+        "title": "Compare beam shapes",
+        "teach": "A folded paper beam can be stiffer than the same sheet laid flat. A fair comparison uses the same paper, gap and load position.",
+        "try": "One bridge is flat and another has concertina folds. Describe how to compare their sag using identical counters.",
+        "check": "Place both over the same gap. Add the same load at the centre and compare how far each middle drops, measuring from the same starting height."
+      },
+      {
+        "title": "Improve from a test",
+        "teach": "A bridge might hold its load yet slip off a support. That failure points to contact with the supports as well as beam stiffness.",
+        "try": "A bridge slips off one end after three counters although its beam is still straight. Suggest a change and a retest.",
+        "check": "Extend the end that rests on the support or change the contact surface. Retest over the same gap with the same counters."
+      }
+    ]
+  },
+  {
+    "subject": "Design and technology",
+    "stage": "ks3",
+    "title": "Design an accessible package",
+    "lessons": [
+      {
+        "title": "Turn a need into a criterion",
+        "teach": "A learner who has one hand free needs to open a stationery box on a desk. A useful criterion is that opening takes one hand while the box stays still.",
+        "try": "Write one testable criterion for the closure and another for identifying the contents.",
+        "check": "Examples include opening with one hand in ten seconds and correctly identifying the contents from a large label at arm’s length. Criteria should reflect an actual user’s needs."
+      },
+      {
+        "title": "Compare prototypes",
+        "teach": "A paper mock-up can test the shape of a pull tab before making a complete box. Compare a wide tab and a narrow tab while keeping the lid material the same.",
+        "try": "Three people report that the narrow tab is hard to grasp. What would you change first, and what would you keep fixed?",
+        "check": "Try a wider or differently shaped tab. Keep the lid, load and test task the same so changes in grasp can be linked to the tab."
+      },
+      {
+        "title": "Weigh trade-offs",
+        "teach": "A larger tab helps opening but may catch when boxes are stacked. Successful designs address competing needs.",
+        "try": "Sketch or describe a tab that is easy to find and unlikely to snag. Give two tests for your proposal.",
+        "check": "A recessed, contrasting tab is one possibility. Test one-handed opening and repeatedly slide the closed box past another box to check snagging."
+      }
+    ]
+  },
+  {
+    "subject": "Design and technology",
+    "stage": "ks4",
+    "title": "Choose a manufacturing route",
+    "lessons": [
+      {
+        "title": "Calculate material yield",
+        "teach": "Sheet yield compares usable product area with purchased sheet area. If parts occupy 750 square centimetres of a 1,000-square-centimetre sheet, area yield is 75%.",
+        "try": "A layout fits twelve usable pieces of 40 square centimetres on a sheet of 600 square centimetres. Calculate yield.",
+        "check": "The parts occupy 480 square centimetres. The yield is 480 divided by 600 times 100, or 80%."
+      },
+      {
+        "title": "Compare batch costs",
+        "teach": "Fixed cost is paid once for a setup. Variable cost is paid for each unit. A £30 setup and £1 per unit give a £50 total for twenty units.",
+        "try": "Route A costs £20 setup plus £2 per unit. Route B costs £80 setup plus £1 per unit. Compare both at 30 and 100 units.",
+        "check": "At 30 units A costs £80 and B £110. At 100 units A costs £220 and B £180. The cheaper route depends on the batch size."
+      },
+      {
+        "title": "Justify a decision",
+        "teach": "Material yield and price are only two constraints. A route with a lower price might fail a tolerance or make a product difficult to repair.",
+        "try": "For a run of 100, both routes meet the fit tolerance. Route B saves £40 but makes the case impossible to open for repair. Name one piece of evidence needed to decide.",
+        "check": "Consider likely repair frequency or the cost of replacing a whole case. Compare that evidence with the £40 saving before recommending a route."
+      }
+    ]
+  },
+  {
+    "subject": "Geography",
+    "stage": "ks1",
+    "title": "Follow a map of a place",
+    "lessons": [
+      {
+        "title": "Make a map key",
+        "teach": "A map shows a place from above. A key tells the reader what a symbol means: a square could mean a building and a circle could mean a tree.",
+        "try": "Draw two different symbols for a bench and a gate. Make a key so someone else can tell them apart.",
+        "check": "Any two distinct symbols can work if the key matches them correctly. Ask a reader to use the key without extra clues."
+      },
+      {
+        "title": "Describe a route",
+        "teach": "On a simple map, the gate is beside a path. Walk along the path past a tree and you reach the bench. Landmarks help another person follow the route.",
+        "try": "Describe the return route from the bench to the gate using the same landmarks in the correct order.",
+        "check": "Start at the bench, follow the path past the tree and finish at the gate. The landmarks come in reverse order."
+      },
+      {
+        "title": "Use compass directions",
+        "teach": "On a north-up map, north is at the top and east is on the right. A compass arrow tells you how the directions are drawn.",
+        "try": "On a north-up map, the shop is directly above the park. The school is directly to the right of the park. Give the compass direction from the park to each place.",
+        "check": "Go north from the park to the shop and east from the park to the school. Use the arrow on each map before reading directions."
+      }
+    ]
+  },
+  {
+    "subject": "Geography",
+    "stage": "ks2",
+    "title": "Use a map to plan a walk",
+    "lessons": [
+      {
+        "title": "Read a grid reference",
+        "teach": "On a labelled grid, read across first and then up. A square whose lower-left corner is where easting 12 meets northing 34 has four-figure reference 1234.",
+        "try": "What is the four-figure reference for the square starting at easting 24 and northing 17?",
+        "check": "2417. The first pair gives the easting and the second pair gives the northing. The reference identifies a square, not a single point inside it."
+      },
+      {
+        "title": "Use scale",
+        "teach": "If 1 cm on a map represents 200 m on the ground, a straight 3 cm section represents 600 m. Follow bends in small sections when measuring a path.",
+        "try": "A path has three mapped sections measuring 2 cm, 1.5 cm and 1 cm. Find its ground length at the same scale.",
+        "check": "The sections total 4.5 cm. Multiply by 200 to give 900 m, or 0.9 km."
+      },
+      {
+        "title": "Read relief",
+        "teach": "Contour lines join places at the same height. If each contour step is 10 m, climbing from the 40 m contour to the 70 m contour gains 30 m.",
+        "try": "Two paths reach the same hilltop. Contours are close together along path A and far apart along B, on the same map. Which is generally steeper? Why?",
+        "check": "A is generally steeper. The same height changes occur over shorter horizontal distances. Check the scale and contour interval before comparing maps."
+      }
+    ]
+  },
+  {
+    "subject": "Geography",
+    "stage": "ks3",
+    "title": "Investigate a changing river",
+    "lessons": [
+      {
+        "title": "Describe a cross-section",
+        "teach": "A river cross-section is a slice across the channel. For a rough rectangular estimate, multiply width by mean depth. A channel 5 m wide and 0.4 m deep has an area near 2 square metres.",
+        "try": "Using survey notes, estimate the cross-sectional area at a site 8 m wide with a mean depth of 0.5 m.",
+        "check": "The estimate is 4 square metres. Uneven depth means this is an approximation."
+      },
+      {
+        "title": "Estimate discharge",
+        "teach": "Discharge is the volume passing a point each second. Multiply cross-sectional area by mean water speed. Two square metres at 0.6 m per second gives 1.2 cubic metres per second.",
+        "try": "Using the earlier area of 4 square metres and a mean speed of 0.75 m per second, calculate discharge.",
+        "check": "Four times 0.75 gives 3 cubic metres per second. The units are volume per unit time."
+      },
+      {
+        "title": "Interpret site differences",
+        "teach": "Two river sites may differ in width, speed, tributary inflow and recent rainfall. A bigger flow downstream is an observation; explaining it requires evidence.",
+        "try": "Upstream discharge was 2 cubic metres per second and downstream discharge was 3. Suggest one explanation and one observation that would help check it.",
+        "check": "A tributary may have added water. Check for tributaries between sites and their measured flow at the time. Comparing sites under similar rainfall conditions helps too."
+      }
+    ]
+  },
+  {
+    "subject": "Geography",
+    "stage": "ks4",
+    "title": "Evaluate an urban fieldwork enquiry",
+    "lessons": [
+      {
+        "title": "Design a fair comparison",
+        "teach": "An enquiry asks whether a town centre is noisier than its edge. Noise levels can vary with time, weather and distance from roads. A comparison needs a shared sampling method.",
+        "try": "Choose two conditions to standardise at every site and explain one reason to repeat a reading.",
+        "check": "Keep the observation duration and distance from the road similar. Repeat readings to see whether an unusual passing vehicle affected one result."
+      },
+      {
+        "title": "Compare medians",
+        "teach": "Sorting readings allows you to find the median. For [48, 50, 55, 57, 62] the middle reading is 55. A median is useful when occasional extremes occur.",
+        "try": "Sort the centre readings 68, 60, 72, 65 and 63 decibels. Find their median and compare it with the edge median of 55.",
+        "check": "In order the readings are 60, 63, 65, 68, 72. The median is 65 decibels, ten decibels above the edge median. This numerical gap alone does not establish a cause."
+      },
+      {
+        "title": "Qualify the conclusion",
+        "teach": "A single street and a single morning give limited coverage. Presenting the recorded difference alongside the sampling limits makes a conclusion more precise.",
+        "try": "Write a one-sentence conclusion and propose a follow-up to test whether the pattern holds more widely.",
+        "check": "A reasonable conclusion is that the sampled centre sites had a higher median that morning. Repeat across several streets and times using the same method."
+      }
+    ]
+  },
+  {
+    "subject": "Biology",
+    "stage": "ks4",
+    "title": "Measure cells and explain exchange",
+    "lessons": [
+      {
+        "title": "Calculate magnification",
+        "teach": "Magnification equals image size divided by actual size in matching units. A 20 mm image of a 0.05 mm cell is magnified 400 times.",
+        "try": "A cell image measures 18 mm at a magnification of 300. Find the actual length in millimetres and micrometres.",
+        "check": "Divide 18 by 300 to get 0.06 mm. Multiply by 1,000 to convert this to 60 micrometres."
+      },
+      {
+        "title": "Compare surface and volume",
+        "teach": "Model cells as cubes. A cube of side 1 has a surface area of 6 and volume of 1. A cube of side 2 has a surface area of 24 and volume of 8.",
+        "try": "Calculate the surface-area-to-volume ratio for both cubes. Which has more surface per unit of volume?",
+        "check": "The ratios are 6 to 1 and 3 to 1 in the same units. The smaller cube has more surface per unit of volume."
+      },
+      {
+        "title": "Connect structure with function",
+        "teach": "A root hair is a long extension of a plant cell. It gives the cell extra surface in contact with soil water. The cube model helps explain why contact area matters.",
+        "try": "Describe how a root hair can increase uptake surface without making the whole root much thicker. Name one limitation of the cube model.",
+        "check": "A long, thin extension adds surface in contact with soil. A cube lacks the root hair shape and does not represent membranes or transport processes."
+      }
+    ]
+  },
+  {
+    "subject": "Chemistry",
+    "stage": "ks4",
+    "title": "Account for atoms and mass",
+    "lessons": [
+      {
+        "title": "Balance an equation",
+        "teach": "In 2H₂ + O₂ → 2H₂O, each side contains four hydrogen atoms and two oxygen atoms. Change the numbers in front of formulae to balance atoms while keeping substances the same.",
+        "try": "Balance Mg + O₂ → MgO by changing only the numbers in front.",
+        "check": "2Mg + O₂ → 2MgO. Each side has two magnesium atoms and two oxygen atoms."
+      },
+      {
+        "title": "Use relative formula mass",
+        "teach": "Add relative atomic masses according to the formula. Using Mg = 24 and O = 16, MgO has relative formula mass 40. A mole of MgO therefore has mass 40 g using these rounded values.",
+        "try": "Using C = 12 and O = 16, find the relative formula mass of CO₂ and the mass of half a mole.",
+        "check": "CO₂ has relative formula mass 12 + 16 + 16 = 44. Half a mole has mass 22 g."
+      },
+      {
+        "title": "Use the mole ratio",
+        "teach": "The balanced magnesium equation gives two moles of MgO for two moles of Mg. The mole ratio is one to one if oxygen is in excess and reaction is complete.",
+        "try": "On paper, find the mass of MgO corresponding to 12 g of Mg under these assumptions. Where did the extra mass come from?",
+        "check": "Twelve grams of Mg is half a mole, producing half a mole of MgO or 20 g. The other 8 g is oxygen incorporated into the product."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "stage": "ks4",
+    "title": "Track energy on a ramp",
+    "lessons": [
+      {
+        "title": "Calculate height energy",
+        "teach": "A gain in gravitational potential energy equals mass × gravitational field strength × vertical height. With g = 10 N/kg, lifting 2 kg through 3 m transfers 60 J.",
+        "try": "Using g = 10 N/kg, find the gain for a 4 kg object lifted vertically through 1.5 m.",
+        "check": "4 × 10 × 1.5 = 60 joules. The vertical height change matters even when the path is sloped."
+      },
+      {
+        "title": "Calculate kinetic energy",
+        "teach": "Kinetic energy equals one half × mass × speed squared. A 2 kg trolley moving at 3 m/s has 9 J of kinetic energy.",
+        "try": "Find the kinetic energy of the same trolley at 6 m/s. By what factor has it increased?",
+        "check": "One half × 2 × 6² = 36 J. Doubling the speed quadruples kinetic energy at the same mass."
+      },
+      {
+        "title": "Build an energy balance",
+        "teach": "A trolley starting from rest loses 40 J from its gravitational store. If 30 J appears as extra kinetic energy, the remaining 10 J has been transferred elsewhere.",
+        "try": "A different trolley loses 60 J of gravitational energy and gains 45 J of kinetic energy. Find the difference and suggest a destination.",
+        "check": "The difference is 15 J. Friction can transfer energy to the thermal stores of the trolley and track. The energy total is still conserved when the surroundings are included."
+      }
+    ]
+  },
+  {
+    "subject": "Mathematics",
+    "stage": "post16",
+    "title": "Model change with a derivative",
+    "lessons": [
+      {
+        "title": "Estimate a gradient",
+        "teach": "If displacement is s(t) = t² metres, the average rate from 2 to 3 seconds is (9 − 4) / (3 − 2) = 5 m/s. This is the gradient of a chord.",
+        "try": "Estimate the average rate from t = 2 to t = 2.1. Compare it with the one-second estimate.",
+        "check": "Displacement changes from 4 to 4.41 m in 0.1 s, giving 4.1 m/s. A shorter interval near two seconds gives a different average."
+      },
+      {
+        "title": "Take a limit",
+        "teach": "Starting at time t, the average rate over h seconds is ((t + h)² − t²) / h. For non-zero h this simplifies to 2t + h. Its limit as h tends to zero is 2t.",
+        "try": "Use the same difference quotient for s(t) = 3t². Find the instantaneous rate at t = 2.",
+        "check": "The quotient simplifies to 6t + 3h, tending to 6t. At two seconds the rate is 12 m/s."
+      },
+      {
+        "title": "Interpret a stationary point",
+        "teach": "For height y = 12t − 2t², the derivative is 12 − 4t. A stationary point occurs at t = 3; the gradient changes from positive to negative there.",
+        "try": "For y = 8t − t², find the time and height at the stationary point. Explain why it is a maximum.",
+        "check": "The derivative 8 − 2t vanishes at t = 4. Then y = 16. The gradient is positive before four and negative after, so height is maximal there."
+      }
+    ]
+  },
+  {
+    "subject": "Science",
+    "stage": "post16",
+    "title": "Calibrate an instrument",
+    "lessons": [
+      {
+        "title": "Build a calibration line",
+        "teach": "A model sensor gives 0.10 V at zero units of concentration and 0.50 V at 20 units. Assuming linearity, the slope is 0.020 V per unit and the intercept is 0.10 V.",
+        "try": "Estimate the concentration of an unknown with output 0.34 V using that line.",
+        "check": "Subtract the 0.10 V intercept, then divide 0.24 by 0.020. The estimate is 12 concentration units."
+      },
+      {
+        "title": "Use repeatability to qualify a result",
+        "teach": "Repeat measurements of the same sample can produce a range even under similar conditions. A range describes observed scatter; it does not account for every source of error.",
+        "try": "Three signals are 0.33, 0.34 and 0.35 V. Convert the lowest and highest to concentrations with the same calibration.",
+        "check": "The endpoints correspond to 11.5 and 12.5 units. This interval describes those repeat readings; a biased calibration could shift all three."
+      },
+      {
+        "title": "Check a calibration assumption",
+        "teach": "A straight line fitted over zero to 20 units may curve outside that range. A reading from a known check sample tests the fitted relationship without relying on an unknown.",
+        "try": "A 15-unit check sample repeatedly reads 0.46 V. Calculate the predicted output and describe one next step.",
+        "check": "The line predicts 0.10 + 0.020 × 15 = 0.40 V. Investigate the 0.06 V discrepancy using fresh reference values and checks at several concentrations before reporting unknowns."
+      }
+    ]
+  },
+  {
+    "subject": "Computing",
+    "stage": "post16",
+    "title": "Reason about search correctness",
+    "lessons": [
+      {
+        "title": "State a search invariant",
+        "teach": "For binary search using a half-open interval [lo, hi), a useful invariant is that any remaining occurrence of the target lies in that interval. Initially [0, n) covers the whole sorted array.",
+        "try": "For sorted values [3, 7, 12, 18, 25], lo = 0 and hi = 5. At mid = 2 the value is 12. The target is 18. Which interval remains?",
+        "check": "Keep [3, 5). Every value at or below index two is smaller than 18. The new interval still contains its possible location."
+      },
+      {
+        "title": "Show progress towards termination",
+        "teach": "When the middle value is below the target, set lo to mid + 1. Using lo = mid can leave the interval unchanged. For a one-element interval, mid can equal lo.",
+        "try": "Trace a search for 9 in [7] with lo = 0 and hi = 1. What happens under the two updates?",
+        "check": "The middle value 7 is too small. Updating lo to mid leaves [0, 1) unchanged. Updating to mid + 1 gives [1, 1), the empty interval, so search terminates."
+      },
+      {
+        "title": "Connect proof and cost",
+        "teach": "When the current interval is halved at each unsuccessful comparison, the number of iterations grows logarithmically. Correctness still depends on having sorted input and valid bounds.",
+        "try": "A colleague claims that doubling a sorted array doubles the worst-case comparison count. Respond using interval lengths, then give an input that breaks the ordering assumption.",
+        "check": "Halving lengths 16 → 8 → 4 → 2 → 1 takes only one more halving than starting at 8. Exact counts depend on implementation. In [9, 2, 5], discarding the left half after seeing 2 can lose the target 9."
+      }
+    ]
+  },
+  {
+    "subject": "Design and technology",
+    "stage": "post16",
+    "title": "Compare the whole life of a design",
+    "lessons": [
+      {
+        "title": "Choose a functional unit",
+        "teach": "A fair environmental comparison specifies the service provided. Comparing one single-use container with one reusable container overlooks repeated uses. A functional unit could be providing 100 deliveries.",
+        "try": "For two rival lamps, propose a functional unit that fixes both the light output and the duration.",
+        "check": "One possible unit is providing 800 lumens for 1,000 hours in the same setting. The comparison also needs a shared assumption about electricity supply."
+      },
+      {
+        "title": "Find a break-even use count",
+        "teach": "A model single-use package produces 0.12 kg CO₂e per delivery. A reusable one has 2.0 kg CO₂e upfront and 0.02 kg CO₂e per delivery for washing. These are illustrative figures.",
+        "try": "After how many deliveries are their modelled totals equal? Which has the lower total at 30 deliveries?",
+        "check": "Solve 0.12n = 2.0 + 0.02n to get n = 20. At 30, single-use totals 3.6 kg CO₂e and reusable totals 2.6 kg CO₂e."
+      },
+      {
+        "title": "Test a sensitive assumption",
+        "teach": "The reusable option only achieves the predicted saving when it returns for enough trips. Extra transport or early losses change the comparison.",
+        "try": "If the return trip adds 0.05 kg CO₂e per delivery to the reusable option, recalculate break-even and name one measurement worth collecting.",
+        "check": "Reusable emissions become 2.0 + 0.07n. Equating this with 0.12n gives 40 deliveries. Measure actual return distances or the number of uses before loss."
+      }
+    ]
+  },
+  {
+    "subject": "Geography",
+    "stage": "post16",
+    "title": "Test a spatial comparison",
+    "lessons": [
+      {
+        "title": "Choose a denominator",
+        "teach": "A map of raw counts can mainly reflect population size. If a district has 20 bus stops and 10,000 residents, its rate is two stops per thousand residents.",
+        "try": "District A has 48 stops for 24,000 people. B has 30 stops for 10,000. Compare their counts and rates.",
+        "check": "A has more stops in total. A has two stops per thousand residents while B has three, so B has the higher population-based rate."
+      },
+      {
+        "title": "Aggregate without losing the weights",
+        "teach": "Rates should be combined using their denominators. For the two districts, add all stops and all people before dividing, since the populations differ.",
+        "try": "Calculate the combined stops per thousand for A and B and compare it with the unweighted mean of two and three.",
+        "check": "78 stops for 34,000 residents gives about 2.29 per thousand. The unweighted mean is 2.5 and gives the smaller district as much influence as the larger one."
+      },
+      {
+        "title": "Question the spatial unit",
+        "teach": "A district-wide rate cannot show how far any household must travel. A boundary might place a stop immediately outside the district containing the people who use it.",
+        "try": "Design one additional measure that better captures access for people travelling on foot. What data would it need?",
+        "check": "For example, calculate the share of residents within a ten-minute walk of a served stop. Use population locations, walkable street links, crossing times and stop/service data on both sides of boundaries."
+      }
+    ]
+  },
+  {
+    "subject": "Astronomy",
+    "stage": "ks4",
+    "title": "Read an orbit from observations",
+    "lessons": [
+      {
+        "title": "Model phases of the Moon",
+        "teach": "The Sun illuminates about half the Moon at any time. The phase depends on how much of that lit half faces an observer on Earth. Earth’s shadow usually has no role in the normal sequence of phases.",
+        "try": "At first quarter we see half the Moon’s disc lit. Has the Sun stopped illuminating the far half of the Moon? Explain what the observer sees.",
+        "check": "The Sun still illuminates about half the sphere. At this angle we see part of the lit hemisphere and part of the dark hemisphere."
+      },
+      {
+        "title": "Estimate a phase interval",
+        "teach": "One cycle from new Moon to the next averages about 29.5 days. For a simple estimate, a quarter of this time separates successive major phases.",
+        "try": "From first quarter to full Moon, roughly how long would you expect to wait? Why is this an estimate?",
+        "check": "A quarter of 29.5 is about 7.4 days. The orbit is not uniform in speed, so the actual interval varies."
+      },
+      {
+        "title": "Distinguish phases from eclipses",
+        "teach": "A lunar eclipse occurs near full Moon when the Moon passes through Earth’s shadow. The Moon’s orbital plane is tilted relative to Earth’s orbital plane, so alignment is often incomplete.",
+        "try": "Someone predicts a lunar eclipse every full Moon. Use the tilt to explain why that prediction fails.",
+        "check": "Most full Moons pass above or below Earth’s shadow. An eclipse requires the full Moon to be close enough to a crossing of the two orbital planes."
+      }
+    ]
+  },
+  {
+    "subject": "Geology",
+    "stage": "ks4",
+    "title": "Reconstruct the order of geological events",
+    "lessons": [
+      {
+        "title": "Read a stack of beds",
+        "teach": "In an undisturbed sequence of sedimentary beds, a lower bed was deposited before the one above it. The principle gives relative order without a calendar age.",
+        "try": "In an upright section, sandstone lies below shale, which lies below limestone. Order the deposits from oldest to youngest.",
+        "check": "Sandstone, shale, limestone. This assumes the beds have not been overturned."
+      },
+      {
+        "title": "Use a cross-cutting feature",
+        "teach": "An igneous dyke cuts across pre-existing rock. If it crosses sandstone and shale, it must be younger than both. An uncut layer deposited across the eroded dyke top can be younger still.",
+        "try": "A dyke cuts beds A and B. Erosion levels the beds and dyke, then bed C covers all three. Order intrusion, erosion and deposition of C.",
+        "check": "The dyke intruded first, erosion cut its top next, and C was deposited last. The cross-cut and covering relationships provide the evidence."
+      },
+      {
+        "title": "Recognise an unconformity",
+        "teach": "Tilted beds beneath flat younger beds can record missing time. The older deposits were tilted and eroded before younger sediment was laid across the surface.",
+        "try": "Describe a sequence that would produce tilted sandstone, an uneven surface cutting it and a horizontal conglomerate above. Can you calculate the missing years from this alone?",
+        "check": "Deposit sandstone, tilt it, erode its surface, then deposit conglomerate. The relationships order the events, but additional dating evidence is needed to estimate the time gap."
+      }
+    ]
+  },
+  {
+    "subject": "Statistics",
+    "stage": "ks4",
+    "title": "Estimate a proportion from a sample",
+    "lessons": [
+      {
+        "title": "Choose a sampling method",
+        "teach": "A school wants the proportion of all pupils who cycle in. Asking only cyclists at the bike shed would favour one answer. Randomly sampling a whole-school list can include non-cyclists.",
+        "try": "Suggest a sampling method for a school with five year groups that gives each year group representation.",
+        "check": "Use a stratified sample: split the list by year group and sample randomly within each, ideally in proportion to group size."
+      },
+      {
+        "title": "Scale the sample estimate",
+        "teach": "If 18 of 90 sampled pupils cycle, the sample proportion is 18/90 = 0.20. Multiplying by a population of 600 gives an estimate of 120 cycling pupils.",
+        "try": "In another random sample, 24 of 80 walk. Estimate how many of 500 pupils walk.",
+        "check": "The sample proportion is 0.30. Multiplying by 500 gives an estimate of 150 pupils."
+      },
+      {
+        "title": "Explain sampling variation",
+        "teach": "Different random samples can produce different proportions even when the population is unchanged. A larger random sample usually gives a more precise estimate; it does not fix systematic exclusion.",
+        "try": "A second sample of 80 gives 28 walkers. Compare its estimate for 500 pupils with the earlier estimate. Does the difference prove that travel habits changed?",
+        "check": "28/80 is 0.35, giving 175 pupils, 25 above the first estimate. Sampling variation alone could explain the difference."
+      }
+    ]
+  },
+  {
+    "subject": "Engineering",
+    "stage": "ks4",
+    "title": "Check a simple beam model",
+    "lessons": [
+      {
+        "title": "Balance vertical forces",
+        "teach": "A model shelf at rest has two supports. Upward reactions together balance the downward load. For an ideal symmetrical arrangement with a centred 20 N load and negligible shelf weight, each support carries 10 N.",
+        "try": "Use the same model with a centred 60 N load. What vertical reaction is there at each support?",
+        "check": "Each upward reaction is 30 N. They sum to 60 N and symmetry makes them equal."
+      },
+      {
+        "title": "Balance turning effects",
+        "teach": "Moment equals force times perpendicular distance from a pivot. A 10 N force acting at right angles 0.4 m away produces 4 N m.",
+        "try": "A simply supported beam is 1 m long. A 40 N point load is 0.25 m from the left support. Take moments about the left support to find the right reaction.",
+        "check": "The load moment is 40 × 0.25 = 10 N m. The right reaction acts 1 m away, so it must be 10 N upward."
+      },
+      {
+        "title": "Test assumptions",
+        "teach": "For the off-centre 40 N load, vertical force balance gives a 30 N left reaction. Real beams can have significant self-weight, unlike this simple calculation.",
+        "try": "Now add a 20 N beam weight acting at the centre. Find both new support reactions under the same point load.",
+        "check": "Moments about the left support total 40 × 0.25 + 20 × 0.5 = 20 N m. The right reaction is 20 N. The left reaction is 60 − 20 = 40 N."
+      }
+    ]
+  },
+  {
+    "subject": "Electronics",
+    "stage": "ks4",
+    "title": "Model a low-voltage sensor on paper",
+    "lessons": [
+      {
+        "title": "Use the resistor model",
+        "teach": "Across an ideal resistor, V = IR. A 1,000 Ω resistor with 3 V across it draws 0.003 A, or 3 mA. All circuits in this course are paper models.",
+        "try": "Calculate the current through an ideal 2,000 Ω resistor with 6 V across it.",
+        "check": "I = V / R = 6/2,000 = 0.003 A, so the current is 3 mA."
+      },
+      {
+        "title": "Model a potential divider",
+        "teach": "Two series resistors carry the same current. Two equal 1 kΩ resistors across an ideal 6 V supply share the voltage equally when nothing else draws current from their junction.",
+        "try": "Replace the upper resistor with 2 kΩ and keep the lower at 1 kΩ. Find the unloaded output measured across the lower resistor.",
+        "check": "The series total is 3 kΩ and the current is 2 mA. Across the lower resistor the output is 0.002 × 1,000 = 2 V."
+      },
+      {
+        "title": "Interpret a sensor output",
+        "teach": "An LDR’s resistance usually decreases as light increases. In an unloaded divider with a fixed upper resistor and an LDR below it, the output across the LDR falls as it becomes brighter.",
+        "try": "With a 6 V supply and a 1 kΩ upper resistor, compare output when the LDR is 2 kΩ and when it is 0.5 kΩ.",
+        "check": "At 2 kΩ the lower share is two thirds, giving 4 V. At 0.5 kΩ the lower share is one third, giving 2 V. The brighter condition has the lower output."
+      }
+    ]
+  }
+]

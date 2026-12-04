@@ -1,0 +1,164 @@
+[
+  {
+    "id": "tap-on-the-tin",
+    "stage": "early",
+    "kind": "Poem",
+    "editions": {
+      "en": {
+        "title": "Tap on the Tin",
+        "body": "Tap, tap. One drop\non the upside-down tin.\n\nPlip, plop. Two drops.\nThe song can begin.\n\nRain on the lid,\nrain on my shoe.\n\nThen out comes the sun.\nOne last drop. Plop!\nWas that me or you?",
+        "question": "Can you tap a quiet ending for the rain?"
+      },
+      "es": {
+        "title": "Gotas en la lata",
+        "body": "Toc, toc. Una gota\nen la lata boca abajo.\n\nPlin, plon. Dos gotas.\n¡Ya empieza la canción!\n\nLlueve en la tapa,\nllueve en mi zapato.\n\nSale el sol.\nCae una gota más. ¡Ploc!\n¿Has sido tú o yo?",
+        "question": "¿Puedes dar golpecitos suaves para que termine la lluvia?"
+      },
+      "fr": {
+        "title": "La boîte sous la pluie",
+        "body": "Toc, toc. Une goutte\nsur la boîte à l’envers.\n\nPlif, plaf. Deux gouttes.\nLa chanson peut commencer.\n\nPluie sur le couvercle,\npluie sur ma chaussure.\n\nLe soleil revient.\nUne dernière goutte. Ploc !\nC’était toi ou moi ?",
+        "question": "Peux-tu tapoter tout doucement pour faire la fin de la pluie ?"
+      },
+      "ar": {
+        "title": "نقر على العلبة",
+        "body": "تِك، تِك. قطرة واحدة\nعلى علبة مقلوبة.\n\nطِق، طَق. قطرتان.\nتبدأ الأغنية الآن.\n\nمطر على الغطاء،\nومطر على حذائي.\n\nثم تطل الشمس.\nقطرة أخيرة. طَق!\nهل نقرتَ أنت أم أنا؟",
+        "question": "كيف تنقر بأصابعك نقرة خفيفة في نهاية أغنية المطر؟"
+      }
+    }
+  },
+  {
+    "id": "pocket-for-a-pea",
+    "stage": "ks1",
+    "kind": "Story",
+    "editions": {
+      "en": {
+        "title": "A Pocket for a Pea",
+        "body": "Pip had sewn a pocket on a toy bear. It was just big enough for a pea. “A useful pocket,” Pip said. The bear looked pleased.\n\nOn the way to the garden, the pea slipped out. Pip looked under a boot and behind the gate. No pea. There was a tiny hole in the pocket.\n\nGrandad helped mend the hole with yellow thread. The bear carried a button instead.\n\nWeeks later, Pip saw a thin green curl beside the gate. Then came a white flower. Then a pod! Pip opened it. Six peas lay in a row. One for the pocket and five for the garden.",
+        "question": "When did you first suspect where the missing pea had gone?"
+      },
+      "es": {
+        "title": "Un bolsillo para un guisante",
+        "body": "Pip había cosido un bolsillo en su oso de peluche. Tenía el tamaño justo para guardar un guisante. «Un bolsillo muy útil», dijo Pip. El oso parecía contento.\n\nCamino del huerto, el guisante se cayó. Pip buscó debajo de una bota y detrás de la verja. Ni rastro. El bolsillo tenía un agujerito.\n\nEl abuelo ayudó a remendarlo con hilo amarillo. Ahora el oso llevaba un botón.\n\nSemanas después, Pip vio un brote verde junto a la verja. Luego salió una flor blanca. ¡Y después una vaina! Pip la abrió. Había seis guisantes en fila. Uno para el bolsillo y cinco para el huerto.",
+        "question": "¿En qué momento empezaste a sospechar dónde había caído el guisante?"
+      },
+      "fr": {
+        "title": "Une poche pour un petit pois",
+        "body": "Pip avait cousu une poche sur son ours en peluche. Un petit pois y tenait tout juste. « Une poche bien utile », dit Pip. L’ours avait l’air ravi.\n\nSur le chemin du potager, le petit pois tomba. Pip regarda sous une botte et derrière le portail. Rien. Il y avait un tout petit trou dans la poche.\n\nPapi aida Pip à le repriser avec du fil jaune. L’ours y glissa un bouton à la place.\n\nQuelques semaines plus tard, Pip aperçut une petite pousse verte près du portail. Puis vint une fleur blanche. Puis une cosse ! Pip l’ouvrit. Six petits pois bien alignés ! Un pour la poche et cinq pour le potager.",
+        "question": "À quel moment as-tu commencé à deviner où était tombé le petit pois ?"
+      },
+      "ar": {
+        "title": "جيب لحبّة بازلاء",
+        "body": "خاط بيب جيباً لدبّه القماشي. كان الجيب يتّسع لحبّة بازلاء واحدة بالكاد. قال بيب: «يا له من جيب مفيد!» وبدا الدبّ مسروراً.\n\nفي الطريق إلى الحديقة سقطت الحبّة. بحث بيب تحت جزمة وخلف البوّابة. لم يجدها. كان في الجيب ثقب صغير.\n\nساعده جدّه على رتق الثقب بخيط أصفر. وحمل الدبّ زرّاً في جيبه بدلاً من الحبّة.\n\nبعد أسابيع لمح بيب نبتة خضراء دقيقة قرب البوّابة. ثم ظهرت زهرة بيضاء، وبعدها قرن بازلاء! فتحه بيب فوجد ستّ حبّات في صفّ واحد. واحدة للجيب وخمس للحديقة.",
+        "question": "متى بدأت تخمّن أين سقطت حبّة البازلاء؟"
+      }
+    }
+  },
+  {
+    "id": "the-upside-down-choir",
+    "stage": "ks2",
+    "kind": "Story",
+    "editions": {
+      "en": {
+        "title": "The Upside-Down Choir",
+        "body": "When the hall roof began to leak, Hadi put a saucepan under each drip. One pan sang ting. A deep pot said bong. The crack in the skylight filled a biscuit tin with a nervous little rattle.\n\nThe choir had nowhere dry to rehearse. “We could sing with the roof,” Hadi suggested. The conductor raised a finger. Ting. She lowered it. Bong. By the third verse everybody was laughing and nobody had wet socks.\n\nOn concert night the roof was mended. Hadi missed the soft, untidy beat. Then someone in the front row tapped a biscuit tin. The conductor turned it upside down, gave Hadi two spoons and waited. This time the roof listened to them.",
+        "question": "What changes between the first and last times the biscuit tin makes music?"
+      },
+      "es": {
+        "title": "El coro de las cacerolas",
+        "body": "Cuando el techo del salón empezó a gotear, Hadi puso una cacerola bajo cada gotera. Una cantaba «tin». Una olla honda respondía «ton». Las gotas de una grieta en el tragaluz tamborileaban, inquietas, en una lata de galletas.\n\nEl coro no tenía un sitio seco donde ensayar. «Podríamos cantar con el techo», propuso Hadi. La directora levantó un dedo. Tin. Lo bajó. Ton. En la tercera estrofa todos se reían y nadie tenía los calcetines mojados.\n\nLa noche del concierto ya habían arreglado el techo. Hadi echaba de menos aquel ritmo suave y un poco torpe. Entonces alguien de la primera fila dio un golpecito en una lata de galletas. La directora le dio la vuelta, le entregó a Hadi dos cucharas y esperó. Esta vez el techo los escuchó a ellos.",
+        "question": "¿Qué cambia entre la primera vez que suena la lata y la última?"
+      },
+      "fr": {
+        "title": "La chorale des casseroles",
+        "body": "Quand le toit de la salle se mit à fuir, Hadi plaça une casserole sous chaque fuite. L’une chantait ting. Une marmite répondait bong. Sous une fente de la verrière, les gouttes faisaient résonner une boîte à biscuits d’un petit roulement nerveux.\n\nLa chorale n’avait plus un coin sec où répéter. « On pourrait chanter avec le toit », proposa Hadi. La cheffe de chœur leva un doigt. Ting. Elle le baissa. Bong. À la troisième strophe, tout le monde riait et les chaussettes de chacun étaient sèches.\n\nLe soir du concert, le toit était réparé. Le petit rythme irrégulier manquait à Hadi. Alors, au premier rang, quelqu’un tapota une boîte à biscuits. La cheffe de chœur la retourna, tendit deux cuillères à Hadi et attendit. Cette fois, c’était au toit de les écouter.",
+        "question": "Entre la première et la dernière fois où la boîte fait de la musique, qu’est-ce qui a changé ?"
+      },
+      "ar": {
+        "title": "جوقة القدور",
+        "body": "لمّا تسرّب المطر من سقف القاعة وضع هادي قدراً تحت كلّ موضع يقطر منه الماء. رنّت قدر صغيرة: تِنّ. وأجابتها قدر عميقة: دُنّ. أمّا الشقّ في النافذة السقفيّة فكانت قطراته تقرع علبة بسكويت قرعاً خفيفاً قلقاً.\n\nلم تجد الجوقة مكاناً جافّاً للتمرين. قال هادي: «يمكننا أن نغنّي مع السقف». رفعت قائدة الجوقة إصبعها. تِنّ. ثم خفضته. دُنّ. ومع المقطع الثالث كان الجميع يضحكون، وجواربهم كلّها جافّة.\n\nليلة الحفل كان السقف قد أُصلح. افتقد هادي ذلك الإيقاع الخافت المتعثّر. وفجأة نقر أحد الجالسين في الصفّ الأوّل على علبة بسكويت. قلبتها القائدة، وناولت هادي ملعقتين وانتظرت. هذه المرّة كان الدور على السقف ليستمع إليهم.",
+        "question": "ماذا تغيّر بين أوّل مرّة عزفت فيها علبة البسكويت وآخر مرّة؟"
+      }
+    }
+  },
+  {
+    "id": "a-map-without-north",
+    "stage": "ks3",
+    "kind": "Story",
+    "editions": {
+      "en": {
+        "title": "A Map Without North",
+        "body": "The council had printed a beautiful map of our estate. Every path had a name. For my aunt, who found her way by sound, it was about as useful as a neatly folded napkin.\n\nI tried drawing a better one. Bakery fan. Football fence. Rattling drain. “Lovely,” she said, “but on Sundays the bakery sleeps.” I rubbed out my proudest arrow.\n\nWe walked the route again on Sunday. She showed me a stretch where the pavement changed underfoot. I showed her a shortcut that smelled of rosemary after rain. We left a space for summer, when the school gate would be quiet.\n\nAt the bus stop my aunt folded the paper into four. “Have we finished?” I asked. She handed me the pencil. A new sound was coming round the corner.",
+        "question": "Why does the narrator leave an empty space on the second map?"
+      },
+      "es": {
+        "title": "Un mapa sin norte",
+        "body": "El ayuntamiento había impreso un mapa precioso de nuestro barrio. Cada sendero tenía nombre. A mi tía, que se orientaba por los sonidos, le servía tanto como una servilleta bien doblada.\n\nIntenté dibujar uno mejor. Ventilador de la panadería. Valla de la cancha. Rejilla que traquetea. «Muy bonito —dijo—, pero los domingos la panadería duerme». Borré la flecha de la que más presumía.\n\nVolvimos a hacer el recorrido un domingo. Me enseñó un tramo donde cambiaba el tacto de la acera bajo los pies. Le enseñé un atajo que olía a romero después de la lluvia. Dejamos un hueco para el verano, cuando la puerta del colegio estaría en silencio.\n\nEn la parada, mi tía dobló el papel en cuatro. «¿Ya hemos acabado?», pregunté. Me pasó el lápiz. Un sonido nuevo venía de la esquina.",
+        "question": "¿Por qué queda un hueco en la segunda versión del mapa?"
+      },
+      "fr": {
+        "title": "Une carte sans nord",
+        "body": "La mairie avait imprimé une belle carte de notre quartier. Chaque allée portait un nom. Pour ma tante, qui se repérait aux bruits, elle était à peu près aussi utile qu’une serviette bien pliée.\n\nJ’ai voulu en dessiner une meilleure. Ventilateur du boulanger. Grillage du terrain de foot. Grille d’égout qui cliquette. « Très jolie, a dit ma tante, mais le dimanche, la boulangerie dort. » J’ai gommé la flèche dont je tirais le plus de fierté.\n\nNous avons refait le trajet un dimanche. Elle m’a montré où le trottoir changeait de texture sous nos pieds. Je lui ai montré un raccourci qui sentait le romarin après la pluie. Nous avons laissé une place pour l’été, quand le portail de l’école se tairait.\n\nÀ l’arrêt de bus, ma tante a plié le papier en quatre. « On a fini ? » Elle m’a tendu le crayon. Un bruit nouveau arrivait du coin de la rue.",
+        "question": "Pourquoi reste-t-il un espace vide sur la deuxième carte ?"
+      },
+      "ar": {
+        "title": "خريطة بلا شمال",
+        "body": "طبعت البلديّة خريطة جميلة لحيّنا، ووضعت اسماً لكلّ ممرّ فيه. أمّا خالتي، التي تهتدي بالأصوات، فلم تنفعها الخريطة أكثر ممّا ينفعها منديل مطويّ بعناية.\n\nحاولت أن أرسم خريطة أفضل. مروحة المخبز. سياج الملعب. غطاء مصرف يقرقع. قالت: «جميلة، لكنّ المخبز ينام يوم الأحد». محوت السهم الذي كنت أعتزّ به أكثر من سواه.\n\nمشينا في الطريق ثانية يوم الأحد. أرتني موضعاً يتغيّر فيه ملمس الرصيف تحت القدمين، وأريتها درباً قصيراً تفوح منه رائحة إكليل الجبل بعد المطر. تركنا مساحة للصيف، حين تهدأ بوّابة المدرسة.\n\nعند موقف الحافلة طوت خالتي الورقة أربع طيّات. سألتها: «هل انتهينا؟» فمدّت إليّ القلم. كان صوت جديد يقترب من منعطف الشارع.",
+        "question": "لماذا تُركت مساحة فارغة في الخريطة الثانية؟"
+      }
+    }
+  },
+  {
+    "id": "the-missing-name",
+    "stage": "ks4",
+    "kind": "Story",
+    "editions": {
+      "en": {
+        "title": "The Missing Name",
+        "body": "By Friday the mural had a silver river, three improbable herons and a queue of people wanting their names in the corner. Jo had painted the river. I had worked on the lettering. Nobody mentioned the caretaker who had scraped four winters of old paint off the wall.\n\nI added her name at the bottom. She found me touching up the last letter. “You might have asked,” she said. I wished the river would take me with it.\n\nShe came back with a square of sandpaper. Together we smoothed away the name. I expected her to walk off. Instead she picked up the narrowest brush and painted, beneath a heron’s foot, a snail no bigger than a thumbnail.\n\nAt the opening people kept bending down. Nobody had to tell them where to look.",
+        "question": "How does the caretaker choose to be present in the finished mural?"
+      },
+      "es": {
+        "title": "El nombre que faltaba",
+        "body": "Para el viernes, el mural ya tenía un río plateado, tres garzas inverosímiles y una cola de gente que quería ver su nombre en una esquina. Jo había pintado el río. Yo me había encargado de las letras. Nadie mencionó a la conserje que había raspado de la pared cuatro inviernos de pintura vieja.\n\nAñadí su nombre al pie del mural. Me encontró retocando la última letra. «Podrías haberme preguntado», dijo. Ojalá el río me hubiera llevado consigo.\n\nVolvió con un trozo de papel de lija. Entre los dos borramos el nombre. Creí que se marcharía. En cambio, cogió el pincel más fino y pintó bajo la pata de una garza un caracol del tamaño de una uña.\n\nEn la inauguración, la gente no paraba de agacharse. No hizo falta decirle a nadie dónde mirar.",
+        "question": "¿Cómo elige la conserje estar presente en el mural terminado?"
+      },
+      "fr": {
+        "title": "Le nom qui manquait",
+        "body": "Vendredi, la fresque avait une rivière d’argent, trois hérons invraisemblables et une file de gens qui voulaient leur nom dans un coin. Jo avait peint la rivière. Moi, j’avais travaillé sur les lettres. Personne n’avait parlé de la gardienne qui avait gratté sur le mur quatre hivers de vieille peinture.\n\nJ’ai ajouté son nom tout en bas. Elle m’a trouvé en train de retoucher la dernière lettre. « Tu aurais pu me demander », a-t-elle dit. J’aurais voulu que la rivière m’emporte.\n\nElle est revenue avec un carré de papier de verre. Ensemble, nous avons effacé le nom. Je croyais qu’elle allait partir. Elle a pris le pinceau le plus fin et, sous la patte d’un héron, elle a peint un escargot pas plus gros que l’ongle d’un pouce.\n\nÀ l’inauguration, les gens n’arrêtaient pas de se pencher. Personne n’a eu besoin de leur montrer où regarder.",
+        "question": "Comment la gardienne choisit-elle de laisser sa trace sur la fresque ?"
+      },
+      "ar": {
+        "title": "الاسم الغائب",
+        "body": "مع حلول الجمعة كان على الجدارية نهر فضّي وثلاثة طيور بلشون عجيبة، وأمامها صفّ ممّن أرادوا كتابة أسمائهم في الزاوية. رسمت جو النهر، وتولّيت أنا رسم الحروف. لم يذكر أحد عاملة الصيانة التي كشطت عن الحائط طلاءً قديماً تراكم طوال أربعة فصول شتاء.\n\nأضفت اسمها في الأسفل. رأتني وأنا أضع اللمسة الأخيرة على آخر حرف. قالت: «كان بإمكانك أن تسألني». تمنّيت لو حملني النهر بعيداً.\n\nعادت ومعها قطعة من ورق الصنفرة. محونا الاسم معاً حتى عاد الحائط أملس. توقّعت أن تنصرف، لكنّها أخذت أنحف فرشاة ورسمت تحت قدم أحد الطيور حلزوناً لا يتجاوز حجمه ظفر الإبهام.\n\nيوم الافتتاح ظلّ الناس ينحنون ليتأمّلوا الجدارية. لم يحتج أحد إلى من يدلّه أين ينظر.",
+        "question": "كيف اختارت عاملة الصيانة أن تترك أثراً لها في الجدارية؟"
+      }
+    }
+  },
+  {
+    "id": "room-for-an-answer",
+    "stage": "post16",
+    "kind": "Story",
+    "editions": {
+      "en": {
+        "title": "Room for an Answer",
+        "body": "My last job at the newspaper was to fit the letters page into the space left by a furniture advertisement. Four centimetres had to go. The easiest cut was a short letter from a woman who had planted a pear tree outside the old clinic. It contained no complaint, no proposal. Its last line asked who, if anyone, had tasted the fruit.\n\nI moved my cursor to the first word. Then I read the other letters again. Two writers had taken a whole sentence apiece to thank us in advance for printing them. A third had said “in my personal opinion” twice. By midnight the pear tree fitted.\n\nThree weeks later an envelope came to the office addressed simply to Letters. Inside was a drawing of a pear, split down the middle, and two flat brown seeds taped below it. There wasn’t a word I could cut.",
+        "question": "How does the last sentence change the meaning of the editor’s job?"
+      },
+      "es": {
+        "title": "Sitio para una respuesta",
+        "body": "Mi última tarea en el periódico fue encajar la página de cartas en el hueco que dejaba un anuncio de muebles. Sobraban cuatro centímetros. Lo más fácil era quitar la breve carta de una mujer que había plantado un peral junto al antiguo centro de salud. No contenía queja ni propuesta. En la última línea preguntaba si alguien había probado la fruta.\n\nLlevé el cursor a la primera palabra. Después releí las otras cartas. Dos autores habían dedicado una frase entera cada uno a darnos las gracias de antemano por publicarlos. Otro había escrito dos veces «en mi opinión personal». A medianoche, el peral ya cabía.\n\nTres semanas después llegó a la redacción un sobre que solo decía «Cartas». Dentro había un dibujo de una pera partida por la mitad y, debajo, dos semillas planas y pardas sujetas con cinta adhesiva. No había una sola palabra que pudiera recortar.",
+        "question": "¿Cómo cambia la última frase el sentido del trabajo de quien edita las cartas?"
+      },
+      "fr": {
+        "title": "Une place pour la réponse",
+        "body": "Ma dernière tâche au journal consistait à faire tenir le courrier des lecteurs dans l’espace laissé par une publicité pour des meubles. Il fallait gagner quatre centimètres. Le plus simple était de supprimer la courte lettre d’une femme qui avait planté un poirier devant l’ancien dispensaire. Ni plainte ni proposition. À la dernière ligne, elle demandait si quelqu’un avait goûté les fruits.\n\nJ’ai placé le curseur sur le premier mot. Puis j’ai relu les autres lettres. Deux lecteurs avaient chacun consacré une phrase entière à nous remercier d’avance de les publier. Un troisième avait écrit deux fois « à mon avis personnel ». À minuit, il y avait de la place pour le poirier.\n\nTrois semaines plus tard, nous avons reçu une enveloppe qui portait simplement la mention « Courrier des lecteurs ». À l’intérieur, on avait dessiné une poire coupée en deux. Deux pépins bruns et plats étaient collés sous le dessin. Il n’y avait pas un mot que je puisse couper.",
+        "question": "Comment la dernière phrase change-t-elle le sens du travail de la personne qui prépare cette page ?"
+      },
+      "ar": {
+        "title": "متّسع لجواب",
+        "body": "كانت مهمّتي الأخيرة في الصحيفة أن أرتّب رسائل القرّاء في المساحة التي تركها إعلان عن الأثاث. كان عليّ أن أوفّر أربعة سنتيمترات. وأسهل حلّ أن أحذف رسالة قصيرة لامرأة غرست شجرة إجّاص أمام المستوصف القديم. لم تحمل شكوى ولا اقتراحاً. سألت في سطرها الأخير إن كان أحد قد ذاق ثمر الشجرة.\n\nوضعت مؤشّر الكتابة عند الكلمة الأولى، ثم عدت أقرأ الرسائل الأخرى. خصّص اثنان من القرّاء جملة كاملة لكلّ منهما ليشكرانا سلفاً على نشر رسالتيهما. وكتب ثالث «في رأيي الشخصي» مرّتين. وعند منتصف الليل اتّسعت الصفحة لشجرة الإجّاص.\n\nبعد ثلاثة أسابيع وصل إلى المكتب ظرف لم يُكتب عليه سوى «رسائل القرّاء». في داخله رسم لثمرة إجّاص مشقوقة نصفين، وتحت الرسم بذرتان بنّيّتان مسطّحتان ثُبّتتا بشريط لاصق. لم تكن هناك كلمة واحدة أستطيع حذفها.",
+        "question": "كيف تغيّر الجملة الأخيرة معنى عمل محرّر الرسائل؟"
+      }
+    }
+  }
+]
