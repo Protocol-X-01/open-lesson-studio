@@ -6,6 +6,10 @@
 
 - [Early years · Make a trail with your hands](#course-early)
 
+![Physical development classroom activity: Early years · Follow a winding road](../images/subjects/physical-development.webp)
+
+[Open the pictured lesson · Early years · Follow a winding road](#course-early-lesson-1)
+
 <a name="course-early"></a>
 ## Early years · Make a trail with your hands
 

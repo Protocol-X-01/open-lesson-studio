@@ -8,6 +8,15 @@ Open Lesson Studio original · Story · Key Stage 3
 
 [English](#en) · [Español](#es) · [Français](#fr) · [العربية](#ar)
 
+![A sprig of rosemary rests across an unfolded street map.](../images/reading/a-map-without-north.jpg)
+
+<details>
+<summary>See a passage in the family reader</summary>
+
+![The Arabic reader displays the aunt’s advice about the bakery, right to left, with a button to pass the reading turn.](../images/reading/a-map-without-north.png)
+
+</details>
+
 <a name="en"></a>
 ## English · A Map Without North
 

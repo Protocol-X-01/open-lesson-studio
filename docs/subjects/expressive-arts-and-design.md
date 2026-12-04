@@ -6,6 +6,10 @@
 
 - [Early years · Make a little performance](#course-early)
 
+![Expressive arts and design classroom activity: Early years · Give rain a sound](../images/subjects/expressive-arts-and-design.webp)
+
+[Open the pictured lesson · Early years · Give rain a sound](#course-early-lesson-1)
+
 <a name="course-early"></a>
 ## Early years · Make a little performance
 

@@ -6,6 +6,8 @@ Pick a subject and a level. Read the example, try both checks and explain your t
 
 Use **Meet** on the teacher card to open the illustrated learning companion. Each of the eight teachers can wave, point to a worked example or hint, nod at an answer and wait for you to continue. The controls let you turn movement off or replay a gesture. The classroom follows your system’s reduced-motion preference initially.
 
+![Samira asks what happens to water when it is poured into another container. The movement and replay controls appear below her question.](../showcase/images/teacher-in-class.png)
+
 Open **My notebook & printing**, choose **New notebook** and enter a nickname. Each learner can save their own teacher, lesson, pace, checks, reflections and one question to revisit. Use **Save my place** after changes. On the next visit, choose the nickname again. The teacher uses it to greet you on this device. The shared notebook still opens existing saves from the original classroom. A notebook is local to the browser and device, and its contents are visible to anyone using that browser profile. You can clear the saved place or forget a named notebook.
 
 **Ask a study question** looks for passages in the 72 written lessons, across subjects. Results identify the source lesson and level. Use **Keep this question**, then **Save my place**, to revisit it later. For an open-ended explanation, take the same question to the optional local AI teacher.
@@ -18,6 +20,8 @@ Open **My notebook & printing**, choose **New notebook** and enter a nickname. E
 ## Early years and shared reading
 
 Open **First sounds & flashcards**. Choose the baby, toddler or early reader deck, reveal a card, then press its sound or word button. The English phonics activity plays the example word; the adult prompt helps the learner listen for its initial sound. English and Spanish word clips are included. Additional local device voices vary.
+
+![A cat flashcard with a word button and a Learn together prompt that invites a child to point to the whiskers.](../showcase/images/early-animals.png)
 
 In **Learn together**, one person can read a passage while another predicts what happens next. Use **Pass the reading turn** for the next part. The last part reveals the edition’s discussion question. Children may point, speak or listen. In solo study, **Guide me through this** presents one idea or prompt at a time and waits for the learner.
 

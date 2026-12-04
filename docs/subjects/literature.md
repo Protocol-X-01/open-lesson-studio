@@ -10,6 +10,10 @@
 - [GCSE / Key Stage 4 · Interpret power in a dramatic exchange](#course-ks4)
 - [Post-16 · Compare the ethics of two narrative voices](#course-post16)
 
+![Literature classroom activity: Key Stage 3 · Notice a structural turn](../images/subjects/literature.webp)
+
+[Open the pictured lesson · Key Stage 3 · Notice a structural turn](#course-ks3-lesson-2)
+
 <a name="course-ks1"></a>
 ## Key Stage 1 · Listen for story and sound
 

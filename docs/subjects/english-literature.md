@@ -7,6 +7,10 @@
 - [Undergraduate · Whose account are we hearing?](#course-undergrad)
 - [Master’s · Edit a text whose witnesses disagree](#course-masters)
 
+![English literature classroom activity: Master’s · Choose an editorial policy](../images/subjects/english-literature.webp)
+
+[Open the pictured lesson · Master’s · Choose an editorial policy](#course-masters-lesson-2)
+
 <a name="course-undergrad"></a>
 ## Undergraduate · Whose account are we hearing?
 

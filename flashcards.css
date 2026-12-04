@@ -79,3 +79,15 @@
   overflow: hidden;
   white-space: nowrap;
 }
+
+.cards-experiments { display: flex; gap: .5rem; flex-wrap: wrap; margin-top: .75rem; }
+.cards-experiments button { background: #e4efd9; color: var(--forest); }
+#shadow-model { margin: 1rem 0; padding: .8rem 1rem; border-radius: .75rem; background: #edf2e4; }
+#shadow-model h4 { margin-top: 0; }
+.shadow-wall {
+  display: grid; place-items: center; height: 8rem; margin: .5rem 0 .75rem;
+  border-radius: .5rem; background: radial-gradient(ellipse 7.4rem 5rem at center, #fff5c5 68%, #d9c992 75%, #707d6f 86%);
+}
+.shadow-wall span { width: 3.8rem; height: 3.8rem; border-radius: 50%; background: #52594e; visibility: hidden; }
+#shadow-model.blocked .shadow-wall span { visibility: visible; }
+#shadow-result { color: var(--forest); }

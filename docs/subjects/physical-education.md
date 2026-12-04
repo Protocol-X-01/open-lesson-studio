@@ -9,6 +9,10 @@
 - [Key Stage 3 · Read space and evaluate practice](#course-ks3)
 - [GCSE / Key Stage 4 · Evaluate tactics and inclusive design](#course-ks4)
 
+![Physical education classroom activity: Key Stage 2 · Count successful attempts](../images/subjects/physical-education.webp)
+
+[Open the pictured lesson · Key Stage 2 · Count successful attempts](#course-ks2-lesson-2)
+
 <a name="course-ks1"></a>
 ## Key Stage 1 · Move, aim and make a pattern
 

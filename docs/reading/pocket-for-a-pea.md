@@ -8,6 +8,15 @@ Open Lesson Studio original · Story · Key Stage 1
 
 [English](#en) · [Español](#es) · [Français](#fr) · [العربية](#ar)
 
+![A toy bear carries a pea in a small stitched pocket.](../images/reading/pocket-for-a-pea.jpg)
+
+<details>
+<summary>See a passage in the family reader</summary>
+
+![In the Spanish reader, Grandad uses yellow thread to mend the pocket and the bear carries a button.](../images/reading/pocket-for-a-pea.png)
+
+</details>
+
 <a name="en"></a>
 ## English · A Pocket for a Pea
 

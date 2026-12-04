@@ -6,6 +6,10 @@
 
 - [GCSE / Key Stage 4 · Notice the visual structure of a signed conversation](#course-ks4)
 
+![British Sign Language classroom activity: GCSE / Key Stage 4 · Plan a visual turn](../images/subjects/british-sign-language.webp)
+
+[Open the pictured lesson · GCSE / Key Stage 4 · Plan a visual turn](#course-ks4-lesson-2)
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Notice the visual structure of a signed conversation
 

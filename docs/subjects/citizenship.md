@@ -9,6 +9,10 @@
 - [Key Stage 3 · Investigate a decision in your community](#course-ks3)
 - [GCSE / Key Stage 4 · Scrutinise a public proposal](#course-ks4)
 
+![Citizenship classroom activity: Key Stage 2 · Represent a different view](../images/subjects/citizenship.webp)
+
+[Open the pictured lesson · Key Stage 2 · Represent a different view](#course-ks2-lesson-2)
+
 <a name="course-ks1"></a>
 ## Key Stage 1 · Take part in a group
 

@@ -9,6 +9,10 @@
 - [Key Stage 3 · Trace a claim across the web](#course-ks3)
 - [GCSE / Key Stage 4 · Audit evidence behind a headline](#course-ks4)
 
+![Finding information classroom activity: Key Stage 3 · Notice two reports with one source](../images/subjects/finding-information.webp)
+
+[Open the pictured lesson · Key Stage 3 · Notice two reports with one source](#course-ks3-lesson-2)
+
 <a name="course-ks1"></a>
 ## Key Stage 1 · Find a clue in a book or notice
 

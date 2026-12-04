@@ -130,6 +130,10 @@
   area.className = 'first-cards-body';
   area.innerHTML = `
     <p class="cards-intro">Explore a picture together. Tap to hear it, then leave space for a sound, a word or a gesture.</p>
+    <div class="cards-experiments" role="group" aria-label="Early science activities with a grown-up">
+      <button type="button" data-early-subject="Science" aria-controls="school-courses">Science with water, leaves and clouds</button>
+      <button type="button" data-early-subject="Physics" aria-controls="school-courses">Physics with light, rolling and sound</button>
+    </div>
     <div class="cards-choices">
       <label>Explore together<select id="first-card-stage">
         <option value="baby">Baby with a grown-up</option><option value="toddler">Toddler</option><option value="reader">Early reader</option>

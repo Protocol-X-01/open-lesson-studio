@@ -11,6 +11,10 @@
 - [Post-16 · Make and check a cash-flow calendar](#course-post16)
 - [Guided lessons · Practical skills](#guided-practical-skills)
 
+![Everyday skills classroom activity: Post-16 · Put each payment on its date](../images/subjects/everyday-skills.webp)
+
+[Open the pictured lesson · Post-16 · Put each payment on its date](#course-post16-lesson-1)
+
 <a name="course-ks1"></a>
 ## Key Stage 1 · Shop, tell the time and leave a note
 

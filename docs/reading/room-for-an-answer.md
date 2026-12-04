@@ -8,6 +8,15 @@ Open Lesson Studio original · Story · Post-16
 
 [English](#en) · [Español](#es) · [Français](#fr) · [العربية](#ar)
 
+![A drawing of a pear and two brown seeds peek out of an envelope.](../images/reading/room-for-an-answer.jpg)
+
+<details>
+<summary>See a passage in the family reader</summary>
+
+![The English reader opens with an editor considering a short letter about a pear tree.](../images/reading/room-for-an-answer.png)
+
+</details>
+
 <a name="en"></a>
 ## English · Room for an Answer
 

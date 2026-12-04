@@ -4,6 +4,7 @@
 
 [All subjects](../subjects.md) · [Reading shelf](../reading.md)
 
+- [Early years · Watch water, leaves and clouds](#course-early)
 - [Key Stage 1 · Choose a material for a job](#course-ks1)
 - [Key Stage 2 · Follow water as it changes](#course-ks2)
 - [Key Stage 3 · Build a particle explanation](#course-ks3)
@@ -12,6 +13,61 @@
 - [Undergraduate · Infer a physical law from light readings](#course-undergrad)
 - [Master’s · Design and audit a blocked materials experiment](#course-masters)
 - [Guided lessons · Science](#guided-science)
+
+![Science classroom activity: Key Stage 3 · Explain diffusion](../images/subjects/science.webp)
+
+[Open the pictured lesson · Key Stage 3 · Explain diffusion](#course-ks3-lesson-2)
+
+<a name="course-early"></a>
+## Early years · Watch water, leaves and clouds
+
+<a name="course-early-lesson-1"></a>
+### 1. Follow a little stream
+
+A grown-up holds a shallow tray over a sink or towel and pours a little water onto one end. Before pouring, lift that end slightly. Ask, “Where do you think the water will go?” A child can look towards an end, point or simply watch.
+
+**Try it**
+
+Let the water settle. Lift the other end of the tray and pause before it moves. Invite the child to trace the water’s path in the air. If they are watching quietly, trace it for them and say “this way” as it flows.
+
+<details>
+<summary>Check your thinking</summary>
+
+Look for where the water gathered each time. In a smooth tray it usually runs towards the lower end. A little may stay behind in drops. Tip the tray again to check an idea together.
+
+</details>
+
+<a name="course-early-lesson-2"></a>
+### 2. Find a path on a leaf
+
+A grown-up holds up a large, broad leaf with a visible line down its middle. Turn it over together. Let the child predict where a little line from the middle might lead by looking or pointing.
+
+**Try it**
+
+Follow one side line with your finger just above the leaf. Does it reach the edge, fork or fade from view? Now look for another line on the same leaf. A child can copy the path in the air or watch you trace it.
+
+<details>
+<summary>Check your thinking</summary>
+
+Describe the path you could see on this leaf. Many broad leaves have a middle vein with smaller veins branching from it, and some are easier to see on the underside. If a line fades, say where you lost sight of it.
+
+</details>
+
+<a name="course-early-lesson-3"></a>
+### 3. Look twice at a cloud
+
+From a window, a grown-up chooses a cloud near a rooftop or tree and asks, “Will it still be over that spot when we look again?” Pick a view away from the sun. A baby can watch while you describe the cloud’s edge.
+
+**Try it**
+
+Keep your viewing place and point out the same rooftop or tree. Wait while you sing a short song, then look again. Use your hands to show whether the edge is in the same place, has moved or looks different.
+
+<details>
+<summary>Check your thinking</summary>
+
+Tell each other what you actually saw. The cloud may have moved, changed shape or looked much the same during the song. If the sky is clear, notice that together and try again on a cloudy day.
+
+</details>
 
 <a name="course-ks1"></a>
 ## Key Stage 1 · Choose a material for a job
@@ -189,6 +245,8 @@ Control quantities such as water temperature, water volume, stirring and sugar m
 ### 2. Use repeat readings
 
 For one crystal size, repeat times are 29, 30 and 31 seconds. The mean is 30 seconds and the range is two seconds. Repeats show variation.
+
+![Two sets of dissolving times on one scale. Set A takes 29, 30 and 31 seconds. Set B takes 43, 45 and 47 seconds.](../images/examples/repeat-readings.png)
 
 **Try it**
 

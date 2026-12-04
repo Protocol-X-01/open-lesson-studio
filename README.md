@@ -13,7 +13,7 @@ Unzip the classroom and open the HTML file in a browser. It works without an acc
 | Explore | Start here |
 | --- | --- |
 | Subjects and stages | [Browse the subject directory](docs/subjects.md) |
-| Family learning | [First sounds, flashcards and reading together](docs/classroom.md#early-years-and-shared-reading) |
+| Family learning | [First sounds and shared reading](docs/classroom.md#early-years-and-shared-reading) · [First science experiments](docs/subjects/science.md#course-early) · [Physics through play](docs/subjects/physics.md#course-early) |
 | Stories and literature | [Six original books in four languages](docs/reading.md) |
 | University study | [Browse master’s courses and projects](docs/subjects.md#stage-masters) · [Sample master’s maths workbook](examples/Masters-Mathematics-Workbook.pdf) |
 | Virtual teachers | [See a teacher move](examples/teacher-in-motion.gif) · [Pace and learner notebooks](docs/classroom.md) |

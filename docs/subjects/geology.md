@@ -6,6 +6,10 @@
 
 - [GCSE / Key Stage 4 · Reconstruct the order of geological events](#course-ks4)
 
+![Geology classroom activity: GCSE / Key Stage 4 · Read a stack of beds](../images/subjects/geology.webp)
+
+[Open the pictured lesson · GCSE / Key Stage 4 · Read a stack of beds](#course-ks4-lesson-1)
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Reconstruct the order of geological events
 

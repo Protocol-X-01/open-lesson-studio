@@ -6,6 +6,10 @@
 
 - [GCSE / Key Stage 4 · Read a campaign across two formats](#course-ks4)
 
+![Media studies classroom activity: GCSE / Key Stage 4 · Analyse a designed message](../images/subjects/media-studies.webp)
+
+[Open the pictured lesson · GCSE / Key Stage 4 · Analyse a designed message](#course-ks4-lesson-1)
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Read a campaign across two formats
 

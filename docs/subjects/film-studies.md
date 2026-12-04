@@ -6,6 +6,10 @@
 
 - [GCSE / Key Stage 4 · Create suspense through a cut](#course-ks4)
 
+![Film studies classroom activity: GCSE / Key Stage 4 · Choose a frame](../images/subjects/film-studies.webp)
+
+[Open the pictured lesson · GCSE / Key Stage 4 · Choose a frame](#course-ks4-lesson-1)
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Create suspense through a cut
 

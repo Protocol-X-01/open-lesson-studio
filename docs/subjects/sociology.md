@@ -6,6 +6,10 @@
 
 - [GCSE / Key Stage 4 · Investigate use of a public space](#course-ks4)
 
+![Sociology classroom activity: GCSE / Key Stage 4 · Turn an idea into a measure](../images/subjects/sociology.webp)
+
+[Open the pictured lesson · GCSE / Key Stage 4 · Turn an idea into a measure](#course-ks4-lesson-1)
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Investigate use of a public space
 

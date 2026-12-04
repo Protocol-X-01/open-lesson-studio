@@ -8,6 +8,15 @@ Open Lesson Studio original · Story · Key Stage 2
 
 [English](#en) · [Español](#es) · [Français](#fr) · [العربية](#ar)
 
+![Wooden spoons lean against two pots ready to play.](../images/reading/the-upside-down-choir.jpg)
+
+<details>
+<summary>See a passage in the family reader</summary>
+
+![The English family reader describes the conductor leading the choir in time with the dripping roof.](../images/reading/the-upside-down-choir.png)
+
+</details>
+
 <a name="en"></a>
 ## English · The Upside-Down Choir
 

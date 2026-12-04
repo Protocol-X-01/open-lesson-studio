@@ -1,0 +1,198 @@
+{
+  "ancient-history": {
+    "lesson": "course-ks4-lesson-1",
+    "caption": "GCSE / Key Stage 4 · Identify a source and its audience"
+  },
+  "ancient-languages": {
+    "lesson": "course-ks4-lesson-1",
+    "caption": "GCSE / Key Stage 4 · Find the subject and object"
+  },
+  "art-and-design": {
+    "lesson": "course-ks2-lesson-2",
+    "caption": "Key Stage 2 · Turn a circle into a sphere"
+  },
+  "astronomy": {
+    "lesson": "course-ks4-lesson-2",
+    "caption": "GCSE / Key Stage 4 · Estimate a phase interval"
+  },
+  "biology": {
+    "lesson": "course-ks4-lesson-2",
+    "caption": "GCSE / Key Stage 4 · Compare surface and volume"
+  },
+  "british-sign-language": {
+    "lesson": "course-ks4-lesson-2",
+    "caption": "GCSE / Key Stage 4 · Plan a visual turn"
+  },
+  "business": {
+    "lesson": "course-ks4-lesson-1",
+    "caption": "GCSE / Key Stage 4 · Calculate contribution"
+  },
+  "chemistry": {
+    "lesson": "course-ks4-lesson-1",
+    "caption": "GCSE / Key Stage 4 · Balance an equation"
+  },
+  "citizenship": {
+    "lesson": "course-ks2-lesson-2",
+    "caption": "Key Stage 2 · Represent a different view"
+  },
+  "classical-civilisation": {
+    "lesson": "course-ks4-lesson-1",
+    "caption": "GCSE / Key Stage 4 · Read the two sides of an object"
+  },
+  "communication-and-language": {
+    "lesson": "course-early-lesson-1",
+    "caption": "Early years · Where is Bear?"
+  },
+  "computing": {
+    "lesson": "course-ks1-lesson-2",
+    "caption": "Key Stage 1 · Debug a route"
+  },
+  "critical-reasoning": {
+    "lesson": "guided-critical-reasoning-ks3",
+    "caption": "Key Stage 3 · Find the missing reason"
+  },
+  "dance": {
+    "lesson": "course-ks4-lesson-1",
+    "caption": "GCSE / Key Stage 4 · Choose three actions"
+  },
+  "design-and-technology": {
+    "lesson": "course-ks2-lesson-1",
+    "caption": "Key Stage 2 · Set a measurable brief"
+  },
+  "drama": {
+    "lesson": "course-ks4-lesson-2",
+    "caption": "GCSE / Key Stage 4 · Change the distance"
+  },
+  "economics": {
+    "lesson": "course-ks4-lesson-1",
+    "caption": "GCSE / Key Stage 4 · Calculate opportunity cost"
+  },
+  "electronics": {
+    "lesson": "course-ks4-lesson-2",
+    "caption": "GCSE / Key Stage 4 · Model a potential divider"
+  },
+  "engineering": {
+    "lesson": "course-ks4-lesson-2",
+    "caption": "GCSE / Key Stage 4 · Balance turning effects"
+  },
+  "english": {
+    "lesson": "course-ks3-lesson-2",
+    "caption": "Key Stage 3 · Use evidence with care"
+  },
+  "english-literature": {
+    "lesson": "course-masters-lesson-2",
+    "caption": "Master’s · Choose an editorial policy"
+  },
+  "everyday-skills": {
+    "lesson": "course-post16-lesson-1",
+    "caption": "Post-16 · Put each payment on its date"
+  },
+  "evidence-and-enquiry": {
+    "lesson": "guided-evidence-and-enquiry-primary",
+    "caption": "Primary · What can you see?"
+  },
+  "expressive-arts-and-design": {
+    "lesson": "course-early-lesson-1",
+    "caption": "Early years · Give rain a sound"
+  },
+  "film-studies": {
+    "lesson": "course-ks4-lesson-1",
+    "caption": "GCSE / Key Stage 4 · Choose a frame"
+  },
+  "finding-information": {
+    "lesson": "course-ks3-lesson-2",
+    "caption": "Key Stage 3 · Notice two reports with one source"
+  },
+  "food-preparation-and-nutrition": {
+    "lesson": "course-ks4-lesson-2",
+    "caption": "GCSE / Key Stage 4 · Compare two toppings"
+  },
+  "geography": {
+    "lesson": "course-ks3-lesson-2",
+    "caption": "Key Stage 3 · Estimate discharge"
+  },
+  "geology": {
+    "lesson": "course-ks4-lesson-1",
+    "caption": "GCSE / Key Stage 4 · Read a stack of beds"
+  },
+  "history": {
+    "lesson": "course-ks2-lesson-2",
+    "caption": "Key Stage 2 · Ask how a place changes evidence"
+  },
+  "languages": {
+    "lesson": "course-ks2-lesson-1",
+    "caption": "Key Stage 2 · Ask for one item"
+  },
+  "literacy": {
+    "lesson": "course-early-lesson-1",
+    "caption": "Early years · Spot the cover"
+  },
+  "literature": {
+    "lesson": "course-ks3-lesson-2",
+    "caption": "Key Stage 3 · Notice a structural turn"
+  },
+  "mathematics": {
+    "lesson": "course-ks2-lesson-2",
+    "caption": "Key Stage 2 · Compare two shares"
+  },
+  "media-studies": {
+    "lesson": "course-ks4-lesson-1",
+    "caption": "GCSE / Key Stage 4 · Analyse a designed message"
+  },
+  "music": {
+    "lesson": "course-ks1-lesson-2",
+    "caption": "Key Stage 1 · Fit words into beats"
+  },
+  "numerical-judgement": {
+    "lesson": "guided-numerical-judgement-ks4",
+    "caption": "GCSE · Which share is larger?"
+  },
+  "personal-social-and-emotional-development": {
+    "lesson": "course-early-lesson-1",
+    "caption": "Early years · Choose a greeting"
+  },
+  "physical-development": {
+    "lesson": "course-early-lesson-1",
+    "caption": "Early years · Follow a winding road"
+  },
+  "physical-education": {
+    "lesson": "course-ks2-lesson-2",
+    "caption": "Key Stage 2 · Count successful attempts"
+  },
+  "physics": {
+    "lesson": "course-ks4-lesson-2",
+    "caption": "GCSE / Key Stage 4 · Calculate kinetic energy"
+  },
+  "psychology": {
+    "lesson": "course-ks4-lesson-2",
+    "caption": "GCSE / Key Stage 4 · Reduce an order effect"
+  },
+  "relationships-and-health": {
+    "lesson": "course-ks2-lesson-1",
+    "caption": "Key Stage 2 · Respect a changed mind"
+  },
+  "religious-education": {
+    "lesson": "course-ks2-lesson-2",
+    "caption": "Key Stage 2 · Compare meaning and action"
+  },
+  "research-methods": {
+    "lesson": "course-masters-lesson-1",
+    "caption": "Master’s · Specify the target estimand"
+  },
+  "science": {
+    "lesson": "course-ks3-lesson-2",
+    "caption": "Key Stage 3 · Explain diffusion"
+  },
+  "sociology": {
+    "lesson": "course-ks4-lesson-1",
+    "caption": "GCSE / Key Stage 4 · Turn an idea into a measure"
+  },
+  "statistics": {
+    "lesson": "course-ks4-lesson-2",
+    "caption": "GCSE / Key Stage 4 · Scale the sample estimate"
+  },
+  "understanding-the-world": {
+    "lesson": "course-early-lesson-1",
+    "caption": "Early years · Sort by what you see"
+  }
+}

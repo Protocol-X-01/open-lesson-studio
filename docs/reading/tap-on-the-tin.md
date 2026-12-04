@@ -8,6 +8,15 @@ Open Lesson Studio original · Poem · Early years
 
 [English](#en) · [Español](#es) · [Français](#fr) · [العربية](#ar)
 
+![Two raindrops fall towards a silver tin.](../images/reading/tap-on-the-tin.jpg)
+
+<details>
+<summary>See a passage in the family reader</summary>
+
+![The English family reader opens with a single drop landing on the tin.](../images/reading/tap-on-the-tin.png)
+
+</details>
+
 <a name="en"></a>
 ## English · Tap on the Tin
 

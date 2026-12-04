@@ -6,6 +6,10 @@
 
 - [Early years · Read and make marks together](#course-early)
 
+![Literacy classroom activity: Early years · Spot the cover](../images/subjects/literacy.webp)
+
+[Open the pictured lesson · Early years · Spot the cover](#course-early-lesson-1)
+
 <a name="course-early"></a>
 ## Early years · Read and make marks together
 

@@ -10,6 +10,10 @@
 - [GCSE / Key Stage 4 · Negotiate a change of plan in Spanish](#course-ks4)
 - [Guided lessons · Spanish](#guided-spanish)
 
+![Languages classroom activity: Key Stage 2 · Ask for one item](../images/subjects/languages.webp)
+
+[Open the pictured lesson · Key Stage 2 · Ask for one item](#course-ks2-lesson-1)
+
 <a name="course-ks1"></a>
 ## Key Stage 1 · Say hello in Spanish
 

@@ -6,6 +6,15 @@
 
 These original Open Lesson Studio stories and poems can be read aloud together or independently. Open a title for all its editions and their discussion questions.
 
+![On the shelf sit a tin in the rain, a bear carrying a pea, pots and spoons, a folded map, a painted heron and a drawing of a pear.](images/reading/shelf.jpg)
+
+<details>
+<summary>See how shared reading works</summary>
+
+![A family reading A Pocket for a Pea can pause at the missing pea and predict what happens before passing the reading turn.](../showcase/images/family-reading.png)
+
+</details>
+
 <a name="tap-on-the-tin"></a>
 ## [Tap on the Tin](reading/tap-on-the-tin.md)
 

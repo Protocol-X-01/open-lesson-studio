@@ -10,6 +10,12 @@ A family can use the same offline classroom to sound out an animal’s name, sha
 
 Hear the word, say it together, then let the child turn the card. The early decks also cover counting, shapes and sounds. [Explore early learning](../docs/classroom.md#early-years-and-shared-reading)
 
+## A first physics experiment
+
+[![Light reaches a surface in one picture. In the next, an object blocks some light and casts a shadow.](../docs/images/examples/early-shadows.png)](../docs/subjects/physics.md#course-early)
+
+Where will the shadow go? A grown-up can do the moving while the child points, watches or tells them what changed. [Try early physics](../docs/subjects/physics.md#course-early) · [Explore early science](../docs/subjects/science.md#course-early)
+
 ## Read a story together
 
 [![Part two of A Pocket for a Pea with a prediction prompt and a button to pass the reading turn](images/family-reading.png)](images/family-reading.png)

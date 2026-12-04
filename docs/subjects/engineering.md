@@ -6,6 +6,10 @@
 
 - [GCSE / Key Stage 4 · Check a simple beam model](#course-ks4)
 
+![Engineering classroom activity: GCSE / Key Stage 4 · Balance turning effects](../images/subjects/engineering.webp)
+
+[Open the pictured lesson · GCSE / Key Stage 4 · Balance turning effects](#course-ks4-lesson-2)
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Check a simple beam model
 

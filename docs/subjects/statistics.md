@@ -6,6 +6,10 @@
 
 - [GCSE / Key Stage 4 · Estimate a proportion from a sample](#course-ks4)
 
+![Statistics classroom activity: GCSE / Key Stage 4 · Scale the sample estimate](../images/subjects/statistics.webp)
+
+[Open the pictured lesson · GCSE / Key Stage 4 · Scale the sample estimate](#course-ks4-lesson-2)
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Estimate a proportion from a sample
 

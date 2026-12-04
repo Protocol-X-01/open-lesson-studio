@@ -10,6 +10,10 @@
 - [GCSE / Key Stage 4 · Evaluate an account of voting reform](#course-ks4)
 - [Guided lessons · History](#guided-history)
 
+![History classroom activity: Key Stage 2 · Ask how a place changes evidence](../images/subjects/history.webp)
+
+[Open the pictured lesson · Key Stage 2 · Ask how a place changes evidence](#course-ks2-lesson-2)
+
 <a name="course-ks1"></a>
 ## Key Stage 1 · Put the past in order
 

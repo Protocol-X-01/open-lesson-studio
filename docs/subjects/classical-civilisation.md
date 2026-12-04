@@ -6,6 +6,10 @@
 
 - [GCSE / Key Stage 4 · Interpret an Athenian prize amphora](#course-ks4)
 
+![Classical civilisation classroom activity: GCSE / Key Stage 4 · Read the two sides of an object](../images/subjects/classical-civilisation.webp)
+
+[Open the pictured lesson · GCSE / Key Stage 4 · Read the two sides of an object](#course-ks4-lesson-1)
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Interpret an Athenian prize amphora
 

@@ -9,6 +9,10 @@
 - [Key Stage 3 · Investigate silence in a community](#course-ks3)
 - [GCSE / Key Stage 4 · Evaluate reasons in an ethical debate](#course-ks4)
 
+![Religious education classroom activity: Key Stage 2 · Compare meaning and action](../images/subjects/religious-education.webp)
+
+[Open the pictured lesson · Key Stage 2 · Compare meaning and action](#course-ks2-lesson-2)
+
 <a name="course-ks1"></a>
 ## Key Stage 1 · Learn about a shared meal
 

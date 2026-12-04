@@ -8,6 +8,10 @@ Choose a subject to read its complete lessons on GitHub. Each course has three a
 
 [Early development](#early-development) · [English, literature and languages](#english-literature-and-languages) · [Mathematics, science and technology](#mathematics-science-and-technology) · [People, places and society](#people-places-and-society) · [Arts and performance](#arts-and-performance) · [Everyday life and wellbeing](#everyday-life-and-wellbeing) · [Thinking and research](#thinking-and-research)
 
+For a child who is still learning to talk, try [early science with a grown-up](subjects/science.md#course-early) or [play with light, movement and sound](subjects/physics.md#course-early). Pointing, listening and watching are ways to join in.
+
+<a href="subjects/physics.md#course-early-lesson-1"><img src="images/examples/early-shadows.png" width="215" alt="Light reaches a pale surface. An opaque object blocks some of the light and a shadow appears behind it."></a> <a href="subjects/geography.md#course-ks1-lesson-2"><img src="images/examples/map-landmarks.png" width="215" alt="A path goes from a gate past a tree to a bench. Which landmark comes first on the way back?"></a> <a href="subjects/science.md#course-ks4-lesson-2"><img src="images/examples/repeat-readings.png" width="215" alt="Two sets of dissolving times on one scale. Set A takes 29, 30 and 31 seconds. Set B takes 43, 45 and 47 seconds."></a> <a href="subjects/music.md#course-ks1-lesson-2"><img src="images/examples/four-beat-phrase.png" width="215" alt="Four equal beats with rain, pat-ter, rain and stop. Two sounds fit into the second beat."></a>
+
 <a name="early-development"></a>
 ## Early development
 
@@ -47,8 +51,8 @@ Choose a subject to read its complete lessons on GitHub. Each course has three a
 | [Geology](subjects/geology.md) | [GCSE / Key Stage 4](subjects/geology.md#course-ks4) |
 | [Mathematics](subjects/mathematics.md) | [Early years](subjects/mathematics.md#course-early) · [Key Stage 1](subjects/mathematics.md#course-ks1) · [Key Stage 2](subjects/mathematics.md#course-ks2) · [Key Stage 3](subjects/mathematics.md#course-ks3) · [GCSE / Key Stage 4](subjects/mathematics.md#course-ks4) · [Post-16](subjects/mathematics.md#course-post16) · [Undergraduate](subjects/mathematics.md#course-undergrad) · [Master’s](subjects/mathematics.md#course-masters) · [Guided lessons · Mathematics](subjects/mathematics.md#guided-mathematics) |
 | [Numerical judgement](subjects/numerical-judgement.md) | [Guided lessons · Numerical judgement](subjects/numerical-judgement.md#guided-numerical-judgement) |
-| [Physics](subjects/physics.md) | [GCSE / Key Stage 4](subjects/physics.md#course-ks4) |
-| [Science](subjects/science.md) | [Key Stage 1](subjects/science.md#course-ks1) · [Key Stage 2](subjects/science.md#course-ks2) · [Key Stage 3](subjects/science.md#course-ks3) · [GCSE / Key Stage 4](subjects/science.md#course-ks4) · [Post-16](subjects/science.md#course-post16) · [Undergraduate](subjects/science.md#course-undergrad) · [Master’s](subjects/science.md#course-masters) · [Guided lessons · Science](subjects/science.md#guided-science) |
+| [Physics](subjects/physics.md) | [Early years](subjects/physics.md#course-early) · [GCSE / Key Stage 4](subjects/physics.md#course-ks4) |
+| [Science](subjects/science.md) | [Early years](subjects/science.md#course-early) · [Key Stage 1](subjects/science.md#course-ks1) · [Key Stage 2](subjects/science.md#course-ks2) · [Key Stage 3](subjects/science.md#course-ks3) · [GCSE / Key Stage 4](subjects/science.md#course-ks4) · [Post-16](subjects/science.md#course-post16) · [Undergraduate](subjects/science.md#course-undergrad) · [Master’s](subjects/science.md#course-masters) · [Guided lessons · Science](subjects/science.md#guided-science) |
 | [Statistics](subjects/statistics.md) | [GCSE / Key Stage 4](subjects/statistics.md#course-ks4) |
 
 <a name="people-places-and-society"></a>
@@ -113,6 +117,8 @@ Choose a subject to read its complete lessons on GitHub. Each course has three a
 - [Mathematics · Set a picnic for toys](subjects/mathematics.md#course-early)
 - [Personal, social and emotional development · Play together with two toys](subjects/personal-social-and-emotional-development.md#course-early)
 - [Physical development · Make a trail with your hands](subjects/physical-development.md#course-early)
+- [Physics · Play with light, rolling and sound](subjects/physics.md#course-early)
+- [Science · Watch water, leaves and clouds](subjects/science.md#course-early)
 - [Understanding the world · Look closely at everyday change](subjects/understanding-the-world.md#course-early)
 
 <a name="stage-ks1"></a>

@@ -7,6 +7,10 @@
 - [Undergraduate · Design a fair comparison for two reading guides](#course-undergrad)
 - [Master’s · Transport a treatment effect to a different population](#course-masters)
 
+![Research methods classroom activity: Master’s · Specify the target estimand](../images/subjects/research-methods.webp)
+
+[Open the pictured lesson · Master’s · Specify the target estimand](#course-masters-lesson-1)
+
 <a name="course-undergrad"></a>
 ## Undergraduate · Design a fair comparison for two reading guides
 

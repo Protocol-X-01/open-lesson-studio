@@ -6,6 +6,10 @@
 
 - [GCSE / Key Stage 4 · Account for atoms and mass](#course-ks4)
 
+![Chemistry classroom activity: GCSE / Key Stage 4 · Balance an equation](../images/subjects/chemistry.webp)
+
+[Open the pictured lesson · GCSE / Key Stage 4 · Balance an equation](#course-ks4-lesson-1)
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Account for atoms and mass
 

@@ -10,6 +10,10 @@
 - [GCSE / Key Stage 4 · Craft and evaluate an argument](#course-ks4)
 - [Guided lessons · English](#guided-english)
 
+![English classroom activity: Key Stage 3 · Use evidence with care](../images/subjects/english.webp)
+
+[Open the pictured lesson · Key Stage 3 · Use evidence with care](#course-ks3-lesson-2)
+
 <a name="course-ks1"></a>
 ## Key Stage 1 · From sounds to a tiny story
 

@@ -6,6 +6,10 @@
 
 - [Early years · Talk with a toy](#course-early)
 
+![Communication and language classroom activity: Early years · Where is Bear?](../images/subjects/communication-and-language.webp)
+
+[Open the pictured lesson · Early years · Where is Bear?](#course-early-lesson-1)
+
 <a name="course-early"></a>
 ## Early years · Talk with a toy
 

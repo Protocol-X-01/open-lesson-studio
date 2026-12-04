@@ -34,9 +34,16 @@
     id('course-family').hidden = !family.checked;
     id('story-family').hidden = !family.checked;
     id('course-solo').hidden = family.checked;
-    id('course-family-prompt').textContent = swapped
-      ? 'The next learner explains their idea. The other person asks, “What helped you decide?” Then compare with the check.'
-      : 'One person reads the task aloud. Another tries it and explains their thinking. Give everyone a turn before opening the check.';
+    const prompt = id('course-family-prompt');
+    if (stage.value === 'early') {
+      prompt.textContent = swapped
+        ? 'The child chooses the next move with a look, a point or a gesture. The grown-up follows their lead and describes what happens.'
+        : 'A grown-up reads the invitation aloud. Pause for the child to watch or choose a response, then name what you notice together.';
+    } else {
+      prompt.textContent = swapped
+        ? 'The next learner explains their idea. The other person asks, “What helped you decide?” Then compare with the check.'
+        : 'One person reads the task aloud. Another tries it and explains their thinking. Give everyone a turn before opening the check.';
+    }
     const cardsTogether = document.querySelector('#first-cards .cards-together');
     if (cardsTogether) cardsTogether.open = family.checked;
   }
@@ -50,6 +57,10 @@
     id('course-title').textContent = course.title;
     id('course-position').textContent = 'Lesson ' + (currentStep + 1) + ' of ' + course.lessons.length;
     id('course-lesson-title').textContent = lesson.title;
+    const shadowModel = id('shadow-model');
+    shadowModel.hidden = lesson.model !== 'shadow';
+    if (!shadowModel.hidden) showShadow(false);
+    document.querySelector('label[for="course-response"]').textContent = course.stage === 'early' ? 'Grown-up’s notes (optional)' : 'Your notes or working';
     id('course-teach').textContent = lesson.teach;
     id('course-task').textContent = lesson.try;
     id('course-answer').textContent = lesson.check;
@@ -150,6 +161,23 @@
     id('school-courses').open = false;
     id('reading-shelf').open = false;
   }
+  function showShadow(blocked) {
+    id('shadow-model').classList.toggle('blocked', blocked);
+    id('shadow-move').textContent = blocked ? 'Move the coaster out' : 'Put the coaster in the light';
+    id('shadow-result').textContent = blocked
+      ? 'A round shadow appears where the coaster blocks the light.'
+      : 'The light makes a bright patch on the wall.';
+  }
+  id('shadow-move').addEventListener('click', () => showShadow(!id('shadow-model').classList.contains('blocked')));
+  document.querySelectorAll('[data-early-subject]').forEach(button => button.addEventListener('click', () => {
+    setStage('early', button.dataset.earlySubject);
+    dirty();
+    id('first-cards').open = false;
+    const panel = id('school-courses');
+    panel.open = true;
+    panel.querySelector('summary').focus({preventScroll:true});
+    panel.scrollIntoView({block:'start'});
+  }));
   stage.addEventListener('change', () => { dirty(); setStage(stage.value,subject.value); });
   subject.addEventListener('change', () => { dirty(); renderCourse(); });
   id('course-complete').addEventListener('click', () => {

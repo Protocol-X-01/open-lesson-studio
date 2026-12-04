@@ -1,0 +1,53 @@
+[
+  {
+    "stage": "early",
+    "subject": "Science",
+    "title": "Watch water, leaves and clouds",
+    "lessons": [
+      {
+        "title": "Follow a little stream",
+        "teach": "A grown-up holds a shallow tray over a sink or towel and pours a little water onto one end. Before pouring, lift that end slightly. Ask, “Where do you think the water will go?” A child can look towards an end, point or simply watch.",
+        "try": "Let the water settle. Lift the other end of the tray and pause before it moves. Invite the child to trace the water’s path in the air. If they are watching quietly, trace it for them and say “this way” as it flows.",
+        "check": "Look for where the water gathered each time. In a smooth tray it usually runs towards the lower end. A little may stay behind in drops. Tip the tray again to check an idea together."
+      },
+      {
+        "title": "Find a path on a leaf",
+        "teach": "A grown-up holds up a large, broad leaf with a visible line down its middle. Turn it over together. Let the child predict where a little line from the middle might lead by looking or pointing.",
+        "try": "Follow one side line with your finger just above the leaf. Does it reach the edge, fork or fade from view? Now look for another line on the same leaf. A child can copy the path in the air or watch you trace it.",
+        "check": "Describe the path you could see on this leaf. Many broad leaves have a middle vein with smaller veins branching from it, and some are easier to see on the underside. If a line fades, say where you lost sight of it."
+      },
+      {
+        "title": "Look twice at a cloud",
+        "teach": "From a window, a grown-up chooses a cloud near a rooftop or tree and asks, “Will it still be over that spot when we look again?” Pick a view away from the sun. A baby can watch while you describe the cloud’s edge.",
+        "try": "Keep your viewing place and point out the same rooftop or tree. Wait while you sing a short song, then look again. Use your hands to show whether the edge is in the same place, has moved or looks different.",
+        "check": "Tell each other what you actually saw. The cloud may have moved, changed shape or looked much the same during the song. If the sky is clear, notice that together and try again on a cloudy day."
+      }
+    ]
+  },
+  {
+    "stage": "early",
+    "subject": "Physics",
+    "title": "Play with light, rolling and sound",
+    "lessons": [
+      {
+        "title": "Make a shadow appear",
+        "model": "shadow",
+        "teach": "A grown-up points a torch at a plain wall and shows a large round coaster. Ask, “What might appear on the bright patch if I hold the coaster in the light?” A child can look at the wall, make a circle in the air or wait and watch.",
+        "try": "Keep the torch still. Bring the coaster between the torch and the wall, hold it there, then take it away. Take turns predicting when the darker patch will appear. A child can signal the next move with a finger or a nod.",
+        "check": "A darker patch appears where the coaster blocks some light from reaching the wall. It disappears when you move the coaster out of the beam. Look at the wall together and describe the shape you actually see."
+      },
+      {
+        "title": "Which way will the ball roll?",
+        "teach": "Make a short, gentle ramp on the floor with a sturdy board and a folded towel under one end. A grown-up holds a large soft ball at the raised end. Before letting go, ask which way it will move. Look or point down the ramp together.",
+        "try": "Let the ball go without pushing. Mark where it leaves the ramp by pointing. Turn the whole ramp to face another direction, then ask the child to show the new path. A younger child can watch the ball reach a waiting pair of hands.",
+        "check": "Each time, the ball rolls towards the lower end if the slope is steep enough. If the soft ball stays still, lift the high end a little and try again. Turning the ramp changes the direction the ball travels across the room."
+      },
+      {
+        "title": "Feel when a hum starts",
+        "teach": "A grown-up hums a gentle “mmm”, then goes quiet. Rest your fingers lightly on your own throat and wonder aloud, “When will my fingers feel a buzz?” A child can listen, watch your signal or try on their own throat.",
+        "try": "Hum, pause, then hum again. Open your other hand when you feel the vibration and close it when you stop. Let the child choose the next start or stop with a look or gesture. Quiet watching is a turn, too.",
+        "check": "During the hum, you may feel a small vibration beneath your fingers. It stops when the humming stops. The vibrating vocal folds help make the sound. Try listening for the same start and stop even if the vibration is hard to feel."
+      }
+    ]
+  }
+]

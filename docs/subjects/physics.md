@@ -4,7 +4,65 @@
 
 [All subjects](../subjects.md) · [Reading shelf](../reading.md)
 
+- [Early years · Play with light, rolling and sound](#course-early)
 - [GCSE / Key Stage 4 · Track energy on a ramp](#course-ks4)
+
+![Physics classroom activity: GCSE / Key Stage 4 · Calculate kinetic energy](../images/subjects/physics.webp)
+
+[Open the pictured lesson · GCSE / Key Stage 4 · Calculate kinetic energy](#course-ks4-lesson-2)
+
+<a name="course-early"></a>
+## Early years · Play with light, rolling and sound
+
+<a name="course-early-lesson-1"></a>
+### 1. Make a shadow appear
+
+A grown-up points a torch at a plain wall and shows a large round coaster. Ask, “What might appear on the bright patch if I hold the coaster in the light?” A child can look at the wall, make a circle in the air or wait and watch.
+
+![Light reaches a pale surface. An opaque object blocks some of the light and a shadow appears behind it.](../images/examples/early-shadows.png)
+
+**Try it**
+
+Keep the torch still. Bring the coaster between the torch and the wall, hold it there, then take it away. Take turns predicting when the darker patch will appear. A child can signal the next move with a finger or a nod.
+
+<details>
+<summary>Check your thinking</summary>
+
+A darker patch appears where the coaster blocks some light from reaching the wall. It disappears when you move the coaster out of the beam. Look at the wall together and describe the shape you actually see.
+
+</details>
+
+<a name="course-early-lesson-2"></a>
+### 2. Which way will the ball roll?
+
+Make a short, gentle ramp on the floor with a sturdy board and a folded towel under one end. A grown-up holds a large soft ball at the raised end. Before letting go, ask which way it will move. Look or point down the ramp together.
+
+**Try it**
+
+Let the ball go without pushing. Mark where it leaves the ramp by pointing. Turn the whole ramp to face another direction, then ask the child to show the new path. A younger child can watch the ball reach a waiting pair of hands.
+
+<details>
+<summary>Check your thinking</summary>
+
+Each time, the ball rolls towards the lower end if the slope is steep enough. If the soft ball stays still, lift the high end a little and try again. Turning the ramp changes the direction the ball travels across the room.
+
+</details>
+
+<a name="course-early-lesson-3"></a>
+### 3. Feel when a hum starts
+
+A grown-up hums a gentle “mmm”, then goes quiet. Rest your fingers lightly on your own throat and wonder aloud, “When will my fingers feel a buzz?” A child can listen, watch your signal or try on their own throat.
+
+**Try it**
+
+Hum, pause, then hum again. Open your other hand when you feel the vibration and close it when you stop. Let the child choose the next start or stop with a look or gesture. Quiet watching is a turn, too.
+
+<details>
+<summary>Check your thinking</summary>
+
+During the hum, you may feel a small vibration beneath your fingers. It stops when the humming stops. The vibrating vocal folds help make the sound. Try listening for the same start and stop even if the vibration is hard to feel.
+
+</details>
 
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Track energy on a ramp

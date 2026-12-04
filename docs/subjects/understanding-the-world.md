@@ -6,6 +6,10 @@
 
 - [Early years · Look closely at everyday change](#course-early)
 
+![Understanding the world classroom activity: Early years · Sort by what you see](../images/subjects/understanding-the-world.webp)
+
+[Open the pictured lesson · Early years · Sort by what you see](#course-early-lesson-1)
+
 <a name="course-early"></a>
 ## Early years · Look closely at everyday change
 

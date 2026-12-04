@@ -6,6 +6,10 @@
 
 - [GCSE / Key Stage 4 · Design a fruit crumble for a group](#course-ks4)
 
+![Food preparation and nutrition classroom activity: GCSE / Key Stage 4 · Compare two toppings](../images/subjects/food-preparation-and-nutrition.webp)
+
+[Open the pictured lesson · GCSE / Key Stage 4 · Compare two toppings](#course-ks4-lesson-2)
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Design a fruit crumble for a group
 

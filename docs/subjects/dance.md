@@ -6,6 +6,10 @@
 
 - [GCSE / Key Stage 4 · Develop a movement motif](#course-ks4)
 
+![Dance classroom activity: GCSE / Key Stage 4 · Choose three actions](../images/subjects/dance.webp)
+
+[Open the pictured lesson · GCSE / Key Stage 4 · Choose three actions](#course-ks4-lesson-1)
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Develop a movement motif
 

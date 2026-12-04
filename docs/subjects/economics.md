@@ -6,6 +6,10 @@
 
 - [GCSE / Key Stage 4 · Compare choices under scarcity](#course-ks4)
 
+![Economics classroom activity: GCSE / Key Stage 4 · Calculate opportunity cost](../images/subjects/economics.webp)
+
+[Open the pictured lesson · GCSE / Key Stage 4 · Calculate opportunity cost](#course-ks4-lesson-1)
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Compare choices under scarcity
 

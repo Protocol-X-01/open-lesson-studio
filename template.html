@@ -136,7 +136,14 @@
             <div id="course-steps" aria-label="Course lessons"></div>
             <article id="course-lesson" aria-live="polite">
               <p id="course-position"></p><h3 id="course-lesson-title"></h3>
-              <p id="course-teach"></p><h4>Try it</h4><p id="course-task"></p>
+              <p id="course-teach"></p>
+              <section id="shadow-model" aria-labelledby="shadow-title" hidden>
+                <h4 id="shadow-title">Try the shadow on screen</h4>
+                <div class="shadow-wall" aria-hidden="true"><span></span></div>
+                <button type="button" id="shadow-move">Put the coaster in the light</button>
+                <p id="shadow-result" role="status">The light makes a bright patch on the wall.</p>
+              </section>
+              <h4>Try it</h4><p id="course-task"></p>
               <label for="course-response">Your notes or working</label><textarea id="course-response" maxlength="8000" rows="3"></textarea>
               <details id="course-check"><summary>Check your thinking</summary><p id="course-answer"></p></details>
             </article>

@@ -13,6 +13,10 @@
 - [Master’s · When can a stream processor promise one effect?](#course-masters)
 - [Guided lessons · Computing](#guided-computing)
 
+![Computing classroom activity: Key Stage 1 · Debug a route](../images/subjects/computing.webp)
+
+[Open the pictured lesson · Key Stage 1 · Debug a route](#course-ks1-lesson-2)
+
 <a name="course-ks1"></a>
 ## Key Stage 1 · Give a floor robot clear steps
 

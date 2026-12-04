@@ -6,6 +6,10 @@
 
 - [GCSE / Key Stage 4 · Plan an investigation of recall](#course-ks4)
 
+![Psychology classroom activity: GCSE / Key Stage 4 · Reduce an order effect](../images/subjects/psychology.webp)
+
+[Open the pictured lesson · GCSE / Key Stage 4 · Reduce an order effect](#course-ks4-lesson-2)
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Plan an investigation of recall
 

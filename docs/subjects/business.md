@@ -6,6 +6,10 @@
 
 - [GCSE / Key Stage 4 · Evaluate a small trading idea](#course-ks4)
 
+![Business classroom activity: GCSE / Key Stage 4 · Calculate contribution](../images/subjects/business.webp)
+
+[Open the pictured lesson · GCSE / Key Stage 4 · Calculate contribution](#course-ks4-lesson-1)
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Evaluate a small trading idea
 

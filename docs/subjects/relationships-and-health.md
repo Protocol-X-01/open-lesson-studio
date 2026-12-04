@@ -9,6 +9,10 @@
 - [Key Stage 3 · Consent, online boundaries and seeking support](#course-ks3)
 - [GCSE / Key Stage 4 · Make room for choice and reliable support](#course-ks4)
 
+![Relationships and health classroom activity: Key Stage 2 · Respect a changed mind](../images/subjects/relationships-and-health.webp)
+
+[Open the pictured lesson · Key Stage 2 · Respect a changed mind](#course-ks2-lesson-1)
+
 <a name="course-ks1"></a>
 ## Key Stage 1 · Kind choices and asking for help
 

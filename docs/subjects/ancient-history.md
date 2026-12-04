@@ -6,6 +6,10 @@
 
 - [GCSE / Key Stage 4 · Read a letter from Vindolanda](#course-ks4)
 
+![Ancient history classroom activity: GCSE / Key Stage 4 · Identify a source and its audience](../images/subjects/ancient-history.webp)
+
+[Open the pictured lesson · GCSE / Key Stage 4 · Identify a source and its audience](#course-ks4-lesson-1)
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Read a letter from Vindolanda
 

@@ -4,6 +4,8 @@ import { test } from 'node:test';
 import { Script } from 'node:vm';
 import { buildPage, readCurriculum, renderPage, scriptLiteral, validateCurriculum } from './build.mjs';
 
+import { readLibrary } from './library-data.mjs';
+
 const root = new URL('./', import.meta.url);
 const [curriculum, portraits] = await Promise.all([
   readCurriculum(),
@@ -30,6 +32,19 @@ test('every subject file is included with six complete units and two checks per 
   const units = Object.values(curriculum).flat();
   assert.equal(units.length, names.length * 6);
   assert.equal(units.flatMap(unit => unit.steps).length, units.length * 2);
+});
+
+test('early science shortcuts open authored three-activity courses with the shadow model on the physics activity', async () => {
+  const [{ courses }, cards] = await Promise.all([readLibrary(), readFile(new URL('flashcards.js', root), 'utf8')]);
+  const shortcuts = [...cards.matchAll(/data-early-subject="([^"]+)"/g)].map(match => match[1]);
+  assert.deepEqual(shortcuts.sort(), ['Physics', 'Science']);
+  const activities = shortcuts.flatMap(subject => {
+    const course = courses.find(item => item.stage === 'early' && item.subject === subject);
+    assert.equal(course?.lessons.length, 3, subject);
+    return course.lessons;
+  });
+  assert.equal(new Set(activities.map(lesson => lesson.title)).size, 6);
+  assert.deepEqual(activities.filter(lesson => lesson.model === 'shadow').map(lesson => lesson.title), ['Make a shadow appear']);
 });
 
 test('invalid fields, missing content, invalid choices and duplicate prompts are rejected', () => {

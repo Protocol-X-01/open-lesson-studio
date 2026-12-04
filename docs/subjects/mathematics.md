@@ -14,6 +14,10 @@
 - [Master’s · Inverse problems when a sensor nearly loses a direction](#course-masters)
 - [Guided lessons · Mathematics](#guided-mathematics)
 
+![Mathematics classroom activity: Key Stage 2 · Compare two shares](../images/subjects/mathematics.webp)
+
+[Open the pictured lesson · Key Stage 2 · Compare two shares](#course-ks2-lesson-2)
+
 <a name="course-early"></a>
 ## Early years · Set a picnic for toys
 

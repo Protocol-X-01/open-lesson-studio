@@ -6,6 +6,10 @@
 
 - [Guided lessons · Critical reasoning](#guided-critical-reasoning)
 
+![Critical reasoning classroom activity: Key Stage 3 · Find the missing reason](../images/subjects/critical-reasoning.webp)
+
+[Open the pictured lesson · Key Stage 3 · Find the missing reason](#guided-critical-reasoning-ks3)
+
 <a name="guided-critical-reasoning"></a>
 ## Guided lessons · Critical reasoning
 

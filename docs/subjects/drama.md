@@ -6,6 +6,10 @@
 
 - [GCSE / Key Stage 4 · Stage a change in status](#course-ks4)
 
+![Drama classroom activity: GCSE / Key Stage 4 · Change the distance](../images/subjects/drama.webp)
+
+[Open the pictured lesson · GCSE / Key Stage 4 · Change the distance](#course-ks4-lesson-2)
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Stage a change in status
 

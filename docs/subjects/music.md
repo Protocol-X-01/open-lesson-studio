@@ -9,6 +9,10 @@
 - [Key Stage 3 · Develop a melodic motif](#course-ks3)
 - [GCSE / Key Stage 4 · Compose and evaluate a variation](#course-ks4)
 
+![Music classroom activity: Key Stage 1 · Fit words into beats](../images/subjects/music.webp)
+
+[Open the pictured lesson · Key Stage 1 · Fit words into beats](#course-ks1-lesson-2)
+
 <a name="course-ks1"></a>
 ## Key Stage 1 · Make a four-beat phrase
 
@@ -32,6 +36,8 @@ The movement takes the same time as a tap. The next group still begins on one.
 ### 2. Fit words into beats
 
 A rhythm can put two quick sounds inside a single beat. Try “rain, pat-ter, rain, stop” over four steady beats.
+
+![Four equal beats with rain, pat-ter, rain and stop. Two sounds fit into the second beat.](../images/examples/four-beat-phrase.png)
 
 **Try it**
 

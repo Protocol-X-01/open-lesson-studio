@@ -6,6 +6,10 @@
 
 - [GCSE / Key Stage 4 · Measure cells and explain exchange](#course-ks4)
 
+![Biology classroom activity: GCSE / Key Stage 4 · Compare surface and volume](../images/subjects/biology.webp)
+
+[Open the pictured lesson · GCSE / Key Stage 4 · Compare surface and volume](#course-ks4-lesson-2)
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Measure cells and explain exchange
 

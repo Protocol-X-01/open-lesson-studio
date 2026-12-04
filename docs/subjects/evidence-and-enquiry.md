@@ -6,6 +6,10 @@
 
 - [Guided lessons · Evidence and enquiry](#guided-evidence-and-enquiry)
 
+![Evidence and enquiry classroom activity: Primary · What can you see?](../images/subjects/evidence-and-enquiry.webp)
+
+[Open the pictured lesson · Primary · What can you see?](#guided-evidence-and-enquiry-primary)
+
 <a name="guided-evidence-and-enquiry"></a>
 ## Guided lessons · Evidence and enquiry
 

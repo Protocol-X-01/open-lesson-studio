@@ -13,6 +13,10 @@
 - [Master’s · Whose street is represented in a flood survey?](#course-masters)
 - [Guided lessons · Geography](#guided-geography)
 
+![Geography classroom activity: Key Stage 3 · Estimate discharge](../images/subjects/geography.webp)
+
+[Open the pictured lesson · Key Stage 3 · Estimate discharge](#course-ks3-lesson-2)
+
 <a name="course-ks1"></a>
 ## Key Stage 1 · Follow a map of a place
 
@@ -36,6 +40,8 @@ Any two distinct symbols can work if the key matches them correctly. Ask a reade
 ### 2. Describe a route
 
 On a simple map, the gate is beside a path. Walk along the path past a tree and you reach the bench. Landmarks help another person follow the route.
+
+![A path goes from a gate past a tree to a bench. Which landmark comes first on the way back?](../images/examples/map-landmarks.png)
 
 **Try it**
 

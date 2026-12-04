@@ -8,6 +8,15 @@ Open Lesson Studio original · Story · GCSE / Key Stage 4
 
 [English](#en) · [Español](#es) · [Français](#fr) · [العربية](#ar)
 
+![A painted heron stands by a silver river with a tiny snail at the edge of the water.](../images/reading/the-missing-name.jpg)
+
+<details>
+<summary>See a passage in the family reader</summary>
+
+![In the French reader, the caretaker asks why the narrator added her name without asking.](../images/reading/the-missing-name.png)
+
+</details>
+
 <a name="en"></a>
 ## English · The Missing Name
 

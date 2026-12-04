@@ -6,6 +6,10 @@
 
 - [Early years · Play together with two toys](#course-early)
 
+![Personal, social and emotional development classroom activity: Early years · Choose a greeting](../images/subjects/personal-social-and-emotional-development.webp)
+
+[Open the pictured lesson · Early years · Choose a greeting](#course-early-lesson-1)
+
 <a name="course-early"></a>
 ## Early years · Play together with two toys
 

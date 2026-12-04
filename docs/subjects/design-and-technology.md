@@ -10,6 +10,10 @@
 - [GCSE / Key Stage 4 · Choose a manufacturing route](#course-ks4)
 - [Post-16 · Compare the whole life of a design](#course-post16)
 
+![Design and technology classroom activity: Key Stage 2 · Set a measurable brief](../images/subjects/design-and-technology.webp)
+
+[Open the pictured lesson · Key Stage 2 · Set a measurable brief](#course-ks2-lesson-1)
+
 <a name="course-ks1"></a>
 ## Key Stage 1 · Design a standing card
 

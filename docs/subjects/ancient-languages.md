@@ -6,6 +6,10 @@
 
 - [GCSE / Key Stage 4 · Read a short Latin scene](#course-ks4)
 
+![Ancient languages classroom activity: GCSE / Key Stage 4 · Find the subject and object](../images/subjects/ancient-languages.webp)
+
+[Open the pictured lesson · GCSE / Key Stage 4 · Find the subject and object](#course-ks4-lesson-1)
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Read a short Latin scene
 

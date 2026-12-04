@@ -1,4 +1,4 @@
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { access, mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readCurriculum } from '../build.mjs';
@@ -45,6 +45,13 @@ const link = (label, target) => `[${prose(label)}](${target})`;
 const subjectPath = subject => 'subjects/' + slug(subject) + '.md';
 const bookPath = book => 'reading/' + slug(book.id) + '.md';
 const compare = (a, b) => a.localeCompare(b, 'en');
+const subjectPreviews = JSON.parse(await readFile(new URL('./subject-previews.json', import.meta.url), 'utf8'));
+const examples = [
+  { subject: 'Physics', lesson: 'course-early-lesson-1', file: 'early-shadows', alt: 'Light reaches a pale surface. An opaque object blocks some of the light and a shadow appears behind it.' },
+  { subject: 'Geography', lesson: 'course-ks1-lesson-2', file: 'map-landmarks', alt: 'A path goes from a gate past a tree to a bench. Which landmark comes first on the way back?' },
+  { subject: 'Science', lesson: 'course-ks4-lesson-2', file: 'repeat-readings', alt: 'Two sets of dissolving times on one scale. Set A takes 29, 30 and 31 seconds. Set B takes 43, 45 and 47 seconds.' },
+  { subject: 'Music', lesson: 'course-ks1-lesson-2', file: 'four-beat-phrase', alt: 'Four equal beats with rain, pat-ter, rain and stop. Two sounds fit into the second beat.' },
+];
 function page(filename, lines) {
   if (pages.has(filename)) throw Error('Duplicate generated page: ' + filename);
   pages.set(filename, marker + '\n\n' + lines.join('\n\n').trim() + '\n');
@@ -76,8 +83,11 @@ function courseSection(course) {
     if (course[key]) content.push('**' + label + '**', prose(course[key]));
   }
   for (const [index, lesson] of course.lessons.entries()) {
-    content.push(anchor('course-' + course.stage + '-lesson-' + (index + 1)) + '### ' + (index + 1) + '. ' + prose(lesson.title),
-      prose(lesson.teach), '**Try it**', prose(lesson.try), feedback('Check your thinking', [prose(lesson.check)]));
+    const lessonId = 'course-' + course.stage + '-lesson-' + (index + 1);
+    content.push(anchor(lessonId) + '### ' + (index + 1) + '. ' + prose(lesson.title), prose(lesson.teach));
+    const example = examples.find(item => item.subject === course.subject && item.lesson === lessonId);
+    if (example) content.push('![' + prose(example.alt) + '](../images/examples/' + example.file + '.png)');
+    content.push('**Try it**', prose(lesson.try), feedback('Check your thinking', [prose(lesson.check)]));
   }
   return content;
 }
@@ -106,8 +116,13 @@ for (const name of sorted) {
   subject.courses.sort((a, b) => stages.indexOf(a.stage) - stages.indexOf(b.stage));
   const contents = subject.courses.map(course => '- ' + link(stageNames[course.stage] + ' · ' + course.title, '#course-' + course.stage));
   contents.push(...subject.guided.map(strand => '- ' + link('Guided lessons · ' + strand.name, '#guided-' + slug(strand.name))));
+  const sample = subjectPreviews[slug(name)];
+  const preview = sample ? [
+    '![' + prose(name + ' classroom activity: ' + sample.caption) + '](../images/subjects/' + slug(name) + '.webp)',
+    link('Open the pictured lesson · ' + sample.caption, '#' + sample.lesson),
+  ] : [];
   page('docs/' + subjectPath(name), ['# ' + prose(name), '[All subjects](../subjects.md) · [Reading shelf](../reading.md)',
-    contents.join('\n'),
+    contents.join('\n'), ...preview,
     ...subject.courses.flatMap(courseSection), ...subject.guided.flatMap(guidedSection)]);
 }
 
@@ -115,6 +130,10 @@ const index = ['# Subjects and learning stages',
   'Choose a subject to read its complete lessons on GitHub. Each course has three activities and a worked answer or self-check. The guided lessons also include hints and feedback for every answer choice.',
   '[Project home](../README.md) · [Stories in four languages](reading.md) · [Browse by stage](#by-stage)',
   subjectGroups.filter(([, names]) => names.length).map(([name]) => link(name, '#' + slug(name))).join(' · ')];
+index.push('For a child who is still learning to talk, try ' + link('early science with a grown-up', 'subjects/science.md#course-early') +
+  ' or ' + link('play with light, movement and sound', 'subjects/physics.md#course-early') + '. Pointing, listening and watching are ways to join in.');
+index.push(examples.map(item => '<a href="' + subjectPath(item.subject) + '#' + item.lesson + '"><img src="images/examples/' +
+  item.file + '.png" width="215" alt="' + item.alt + '"></a>').join(' '));
 for (const [group, names] of subjectGroups) {
   if (!names.length) continue;
   index.push(anchor(slug(group)) + '## ' + group);
@@ -137,8 +156,18 @@ for (const stage of stages) {
 }
 page('docs/subjects.md', index);
 
+const readerPreviews = {
+  'tap-on-the-tin': ['Two raindrops fall towards a silver tin.', 'The English family reader opens with a single drop landing on the tin.'],
+  'pocket-for-a-pea': ['A toy bear carries a pea in a small stitched pocket.', 'In the Spanish reader, Grandad uses yellow thread to mend the pocket and the bear carries a button.'],
+  'the-upside-down-choir': ['Wooden spoons lean against two pots ready to play.', 'The English family reader describes the conductor leading the choir in time with the dripping roof.'],
+  'a-map-without-north': ['A sprig of rosemary rests across an unfolded street map.', 'The Arabic reader displays the aunt’s advice about the bakery, right to left, with a button to pass the reading turn.'],
+  'the-missing-name': ['A painted heron stands by a silver river with a tiny snail at the edge of the water.', 'In the French reader, the caretaker asks why the narrator added her name without asking.'],
+  'room-for-an-answer': ['A drawing of a pear and two brown seeds peek out of an envelope.', 'The English reader opens with an editor considering a short letter about a pear tree.'],
+};
 const reading = ['# Reading shelf', '[All subjects](subjects.md) · [Project home](../README.md)',
-  'These original Open Lesson Studio stories and poems can be read aloud together or independently. Open a title for all its editions and their discussion questions.'];
+  'These original Open Lesson Studio stories and poems can be read aloud together or independently. Open a title for all its editions and their discussion questions.',
+  '![On the shelf sit a tin in the rain, a bear carrying a pea, pots and spoons, a folded map, a painted heron and a drawing of a pear.](images/reading/shelf.jpg)',
+  feedback('See how shared reading works', ['![A family reading A Pocket for a Pea can pause at the missing pea and predict what happens before passing the reading turn.](../showcase/images/family-reading.png)'])];
 for (const book of books) {
   const english = book.editions.en;
   const target = bookPath(book);
@@ -150,6 +179,12 @@ for (const book of books) {
   const content = ['# ' + prose(english.title), '[Reading shelf](../reading.md) · [All subjects](../subjects.md)',
     'Open Lesson Studio original · ' + prose(book.kind) + ' · ' + stageNames[book.stage],
     editions.map(code => link(languageNames[code] || code, '#' + code)).join(' · ')];
+  if (readerPreviews[book.id]) {
+    const [illustration, screenshot] = readerPreviews[book.id];
+    const picture = '../images/reading/' + slug(book.id);
+    content.push('![' + illustration + '](' + picture + '.jpg)',
+      feedback('See a passage in the family reader', ['![' + screenshot + '](' + picture + '.png)']));
+  }
   for (const [code, edition] of Object.entries(book.editions)) {
     const body = prose(edition.body).split(/\n\s*\n/).map(paragraph => paragraph.replaceAll('\n', '<br>\n'));
     content.push(anchor(code) + '## ' + (languageNames[code] || code) + ' · ' + prose(edition.title), ...body,
@@ -163,12 +198,20 @@ let checkedLinks = 0;
 for (const [filename, markdown] of pages) {
   const anchors = [...markdown.matchAll(/<a name="([^"]+)"><\/a>/g)].map(match => match[1]);
   if (new Set(anchors).size !== anchors.length) throw Error('Duplicate anchor in ' + filename);
-  for (const match of markdown.matchAll(/(?<!\\)\[[^\]\n]+\]\(([^)\s]+)\)/g)) {
-    const [relativePath, anchorId] = match[1].split('#');
+  const urls = [
+    ...Array.from(markdown.matchAll(/(?<!\\)\[[^\]\n]+\]\(([^)\s]+)\)/g), match => match[1]),
+    ...Array.from(markdown.matchAll(/\b(?:src|href)="([^"]+)"/g), match => match[1]),
+  ];
+  for (const url of urls) {
+    const [relativePath, anchorId] = url.split('#');
     if (/^https?:/.test(relativePath)) continue;
     const destination = relativePath ? path.posix.normalize(path.posix.join(path.posix.dirname(filename), relativePath)) : filename;
-    const target = pages.get(destination) ?? await readFile(path.join(root, destination), 'utf8');
-    if (anchorId && !target.includes('<a name="' + anchorId + '"></a>')) throw Error('Missing anchor ' + match[1] + ' in ' + filename);
+    if (anchorId) {
+      const target = pages.get(destination) ?? await readFile(path.join(root, destination), 'utf8');
+      if (!target.includes('<a name="' + anchorId + '"></a>')) throw Error('Missing anchor ' + url + ' in ' + filename);
+    } else if (!pages.has(destination)) {
+      await access(path.join(root, destination));
+    }
     checkedLinks++;
   }
 }
