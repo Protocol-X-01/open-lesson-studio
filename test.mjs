@@ -34,6 +34,31 @@ test('every subject file is included with six complete units and two checks per 
   assert.equal(units.flatMap(unit => unit.steps).length, units.length * 2);
 });
 
+test('a delayed audio failure cannot interrupt the next teacher’s greeting', async () => {
+  const tracks = [];
+  class Audio {
+    constructor(src) { this.src = src; tracks.push(this); }
+    play() { return new Promise((resolve, reject) => { this.rejectPlay = reject; }); }
+    pause() { this.paused = true; }
+  }
+  const source = await readFile(new URL('teacher-voice.js', root), 'utf8');
+  const createPlayer = new Script(source + '\ncreateTeacherVoicePlayer').runInNewContext({
+    Audio, CustomEvent, document: new EventTarget(), window: new EventTarget(),
+  });
+  let active;
+  const player = createPlayer({Maya: 'first', Samira: 'second'}, name => { active = name; });
+  assert.equal(tracks.length, 0);
+  player.toggle('Maya');
+  player.toggle('Samira');
+  tracks[0].rejectPlay(new Error('Superseded play request'));
+  await Promise.resolve();
+  assert.equal(tracks[0].paused, true);
+  assert.equal(tracks[1].src, 'second');
+  assert.equal(active, 'Samira');
+  tracks[1].onended();
+  assert.equal(active, '');
+});
+
 test('early science shortcuts open authored three-activity courses with the shadow model on the physics activity', async () => {
   const [{ courses }, cards] = await Promise.all([readLibrary(), readFile(new URL('flashcards.js', root), 'utf8')]);
   const shortcuts = [...cards.matchAll(/data-early-subject="([^"]+)"/g)].map(match => match[1]);

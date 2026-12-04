@@ -75,15 +75,34 @@ details.wave{margin-top:15px;color:var(--ink)}summary{cursor:pointer;font-weight
 .reader-head strong{font-family:Georgia,serif}.reader-head button{flex:none}.reader-body{padding:1rem clamp(15px,4vw,46px) 3rem;overflow-wrap:anywhere}.reader-body img{max-width:100%;height:auto}.reader-body h1{font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.11;letter-spacing:-.035em}.reader-body h2{font-size:clamp(1.4rem,3vw,2.1rem);margin:1.2em 0 .45em}.reader-body h3{line-height:1.25;margin:1em 0 .4em}.reader-body p,.reader-body ul,.reader-body ol{margin:.65em 0}.reader-body table{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse}.reader-body td,.reader-body th{border:1px solid var(--line);padding:.4em .6em;text-align:left}.reader-body details{margin:.65em 0;background:#eef2e4;padding:.65em .85em;border-radius:5px}.reader-body [name],.reader-body [id]{scroll-margin-top:5rem}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
 
+
+.voices{padding-top:clamp(25px,4vw,44px)}
+.voices h2{font-size:clamp(1.65rem,2.65vw,2.55rem);letter-spacing:-.045em}
+.voice-grid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:clamp(6px,1vw,14px);margin-top:12px}
+.voice-portrait{display:grid;align-content:start;gap:5px;width:100%;padding:5px 5px 8px;text-align:center;font-weight:650;border:1px solid #b7c4ac;border-radius:10px;background:#fffdf2}
+.voice-portrait[aria-pressed=true],.reader-body [data-greeting-voice][aria-pressed=true]{background:#224938;color:#fff}
+.voice-photo{position:relative;display:block}
+.voice-photo img{width:100%;display:block;border-radius:6px}
+.speaker-mark{position:absolute;bottom:3px;right:3px;width:1.55rem;height:1.55rem;border-radius:50%;display:grid;place-content:center;background:#fffdf4;color:#203e32;font-size:.95rem}
+.voice-caption:empty{display:none}.voice-caption{margin-top:10px;max-width:65ch}
+.reader-body [data-greeting-voice]{border:1px solid #b7c4ac;border-radius:6px;background:#f7f8ed;padding:.4rem;min-height:44px}
+.reader-body [data-greeting-voice],.reader-body summary{scroll-margin-block:5rem 1rem}
+@media(max-width:720px){.voice-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 </style></head><body>
 <a href="#pictures" class="skip">Skip to classroom pictures</a>
 <header class="top"><div class="wrap"><span class="brand">Open Lesson Studio</span><nav aria-label="Presentation downloads"><a href="Open-Lesson-Studio-Showcase.pdf" download>PDF slides</a><a href="Open-Lesson-Studio-Showcase.pptx" download>Editable PowerPoint</a></nav></div></header>
-<main><section class="intro"><div class="wrap"><h1>Inside Open<br><em>Lesson Studio</em></h1><div><p>Sound out an animal’s name, read a story with someone or work through a master’s project. Choose a teacher to begin, or explore the classroom pictures below.</p><div class="actions"><a class="launch" href="Open-Lesson-Studio.html#meet-teachers">Try a lesson with a teacher</a><a href="#read/subjects">Browse subjects offline</a></div></div></div></section><div class="gallery wrap" id="pictures">
+<main><section class="intro"><div class="wrap"><h1>Inside Open<br><em>Lesson Studio</em></h1><div><p>Sound out an animal’s name, read a story with someone or work through a master’s project. Choose a teacher to begin, or explore the classroom pictures below.</p><div class="actions"><a class="launch" href="Open-Lesson-Studio.html#meet-teachers">Try a lesson with a teacher</a><a href="#read/subjects">Browse subjects offline</a></div></div></div></section>
+<section class="voices wrap" aria-labelledby="voices-heading" id="voices">
+<h2 id="voices-heading">Hear the teachers say hello</h2>
+<div class="voice-grid">@@VOICE_PORTRAITS@@</div>
+<p class="voice-caption" id="gallery-voice-caption" role="status"></p>
+</section><div class="gallery wrap" id="pictures">
 @@CARDS@@
 </div></main><footer><div class="wrap"><span class="brand">Open Lesson Studio</span><nav class="related" aria-label="Classroom resources"><a href="#read/reading">Reading shelf</a><a href="#read/teachers">Meet the teachers</a><a href="Open-Lesson-Studio.html#meet-teachers">Open the classroom</a><a href="https://github.com/Protocol-X-01/open-lesson-studio">GitHub project (online)</a></nav></div></footer>
 <dialog id="viewer" aria-labelledby="viewer-title"><div class="viewer-head"><h2 id="viewer-title"></h2><div class="viewer-actions"><button type="button" id="actual-size" aria-pressed="false">Actual size</button><button type="button" id="close">Close</button></div></div><div class="view-pane"><img id="zoomed" alt=""></div></dialog>
-<dialog id="reader" aria-label="Offline reading guide"><header class="reader-head"><strong>Open Lesson Studio guides</strong><button type="button" class="guide-close">Close guide</button></header><article class="reader-body"></article></dialog>
+<dialog id="reader" aria-label="Offline reading guide"><header class="reader-head"><strong>Open Lesson Studio guides</strong><button type="button" class="guide-close">Close guide</button></header><article class="reader-body"></article><p class="voice-caption" id="reader-voice-caption" role="status"></p></dialog>
 @@GUIDES@@
+<script type="application/json" id="greetings-data">@@VOICES@@</script>
 <script type="application/json" id="pictures-data">@@IMAGES@@</script>
 <script>
 const images = JSON.parse(document.querySelector('#pictures-data').textContent);
@@ -92,6 +111,30 @@ function showAssets(root) {
   for (const image of root.querySelectorAll('img[data-asset]')) image.src = images[image.dataset.asset];
 }
 showAssets(document);
+
+@@VOICE_PLAYER@@
+const greetings = JSON.parse(document.getElementById('greetings-data').textContent);
+const recordings = Object.fromEntries(Object.entries(greetings).map(([name, entry]) => [name, entry.audio]));
+const voice = createTeacherVoicePlayer(recordings, (name, error) => {
+  for (const button of document.querySelectorAll('button[data-greeting-voice]')) {
+    const teacher = button.dataset.greetingVoice;
+    const active = name === teacher;
+    button.setAttribute('aria-pressed', String(active));
+    button.setAttribute('aria-label', (active ? 'Stop ' : 'Hear ') + teacher + '’s greeting');
+    const mark = button.querySelector('.speaker-mark');
+    if (mark) mark.textContent = active ? '■' : '🔊';
+  }
+  const caption = error || (name ? greetings[name].hello : '');
+  const inGuide = document.getElementById('reader').open;
+  for (const id of ['gallery-voice-caption','reader-voice-caption']) document.getElementById(id).setAttribute('aria-live', error ? 'polite' : 'off');
+  document.getElementById('gallery-voice-caption').textContent = inGuide ? '' : caption;
+  document.getElementById('reader-voice-caption').textContent = inGuide ? caption : '';
+});
+document.addEventListener('click', event => {
+  const button = event.target.closest('button[data-greeting-voice]');
+  if (button) voice.toggle(button.dataset.greetingVoice);
+});
+
 const viewer = document.querySelector('#viewer'), viewPane = viewer.querySelector('.view-pane');
 const zoomed = document.querySelector('#zoomed'), resize = document.querySelector('#actual-size');
 function resetZoom() {
@@ -120,13 +163,14 @@ function readRoute() {
   const template=document.getElementById('guide-'+key);
   if (!template) return;
   if (!reader.open) opener=document.activeElement;
-  if (key !== guideKey || !reader.open) {body.replaceChildren(template.content.cloneNode(true));showAssets(body);guideKey=key;}
+  if (key !== guideKey || !reader.open) {voice.stop();body.replaceChildren(template.content.cloneNode(true));showAssets(body);guideKey=key;}
   if (!reader.open) {reader.showModal();reader.querySelector('button').focus();}
   reader.scrollTop=0;
   if (anchor) {const target=body.querySelector('[name="'+CSS.escape(decodeURIComponent(anchor))+'"]') || body.querySelector('#'+CSS.escape(decodeURIComponent(anchor)));if(target) target.scrollIntoView({block:'start'});}
 }
 reader.querySelector('button').addEventListener('click',()=>reader.close());
 reader.addEventListener('close',()=>{
+  voice.stop();
   if(location.hash.startsWith('#read/')) history.replaceState(null,'',location.href.split('#')[0]);
   if(opener?.isConnected) opener.focus({preventScroll:true});
 });

@@ -548,6 +548,20 @@ dialog h2 {
   overflow: hidden;
   background: var(--white);
 }
+.teacher-option .portrait { position: relative; }
+.teacher-speaker {
+  position: absolute;
+  bottom: .25rem;
+  right: .25rem;
+  display: grid;
+  place-content: center;
+  width: 1.65rem;
+  height: 1.65rem;
+  border-radius: 50%;
+  background: #fffdf2;
+  color: #173c32;
+  font-size: .95rem;
+}
 
 .teacher-option>span:last-child {
   display: block;

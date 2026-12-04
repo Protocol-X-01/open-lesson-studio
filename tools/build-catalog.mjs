@@ -194,7 +194,18 @@ for (const book of books) {
 }
 page('docs/reading.md', reading);
 
+const voiceMedia = JSON.parse(await readFile(new URL('./teacher-voice-media.json', import.meta.url), 'utf8'));
+function voicePicker(voiceDirectory) {
+  return Object.keys(teachers).map(name => {
+    const id = slug(name);
+    return '<a href="' + voiceDirectory + id + '.md"><img src="' + voiceDirectory + 'portraits/' + id +
+      '.webp" width="84" alt="Hear ' + name + ' say hello"></a>';
+  }).join(' ');
+}
+const playTip = 'Press ▶ to play. If the speaker shows 🔇, tap it for sound 🔊.';
 const introductions = ['# Meet your teachers',
+  'Pick a face to hear that teacher say hello. ' + playTip,
+  voicePicker('../showcase/voices/'),
   'Open a greeting and try the teacher’s question. All eight fictional teachers can teach the lesson you choose.',
   '[Open the interactive showcase](../showcase/README.md) · [Download just the classroom](../examples/Open-Lesson-Studio-offline.zip?raw=1)'];
 const replies = {
@@ -209,13 +220,20 @@ const replies = {
 };
 const galleryGreetings = [];
 for (const [name, { hello, question, answer }] of Object.entries(teachers)) {
+  const id = slug(name);
+  const video = voiceMedia[name];
+  if (!/^https:\/\/github\.com\/user-attachments\/assets\/[0-9a-f-]+$/.test(video)) throw Error('Missing GitHub voice attachment for ' + name);
+  const mp3 = '../assets/voices/' + id + '.mp3?raw=1';
+  const listen = link('Listen to ' + name + ' (MP3)', mp3);
+  page('showcase/voices/' + id + '.md', ['# ' + name + ' says hello', playTip, video, prose(hello),
+    link('Listen to ' + name + ' (MP3)', '../' + mp3) + ' · ' + link('Choose another teacher', '../README.md')]);
   const portrait = '<img src="images/teachers/' + slug(name) + '.webp" width="145" alt="Classroom portrait of ' + name + '">';
   const [first, second, alternative] = replies[name];
   const conversation = [prose(hello), '**' + prose(question) + '**', feedback(first, [prose(answer)]),
     feedback(second, [prose(alternative)])].join('\n\n');
   const greeting = '<details>\n<summary>Meet ' + name + '</summary>\n\n';
-  introductions.push(greeting + portrait + '\n\n' + conversation + '\n\n</details>');
-  galleryGreetings.push(greeting + conversation + '\n\n</details>');
+  introductions.push(greeting + portrait + '\n\n' + video + '\n\n' + listen + '\n\n' + conversation + '\n\n</details>');
+  galleryGreetings.push(greeting + video + '\n\n' + listen + '\n\n' + conversation + '\n\n</details>');
 }
 introductions.push('To try a lesson, unzip the classroom and open the HTML file. Select **Choose teacher**, pick a name, then try a question or ask for a clue. The classroom works offline.');
 page('docs/teachers.md', introductions);
@@ -223,11 +241,15 @@ page('docs/teachers.md', introductions);
 // Keep the two sets of introductions in sync while preserving the hand-edited gallery.
 const galleryPath = path.join(root, 'showcase/README.md');
 const existingGallery = await readFile(galleryPath, 'utf8');
-const start = '<!-- teacher-greetings:start -->', end = '<!-- teacher-greetings:end -->';
-const opening = existingGallery.indexOf(start), closing = existingGallery.indexOf(end);
-if (opening < 0 || closing < opening || opening !== existingGallery.lastIndexOf(start) ||
-    closing !== existingGallery.lastIndexOf(end)) throw Error('Expected one teacher greeting section in the showcase.');
-const updatedGallery = existingGallery.slice(0, opening + start.length) + '\n\n' + galleryGreetings.join('\n\n') + '\n\n' + existingGallery.slice(closing);
+function replaceGallerySection(markdown, section, content) {
+  const start = '<!-- ' + section + ':start -->', end = '<!-- ' + section + ':end -->';
+  const opening = markdown.indexOf(start), closing = markdown.indexOf(end);
+  if (opening < 0 || closing < opening || opening !== markdown.lastIndexOf(start) ||
+      closing !== markdown.lastIndexOf(end)) throw Error('Expected one ' + section + ' section in the showcase.');
+  return markdown.slice(0, opening + start.length) + '\n\n' + content + '\n\n' + markdown.slice(closing);
+}
+const greetingsGallery = replaceGallerySection(existingGallery, 'teacher-greetings', galleryGreetings.join('\n\n'));
+const updatedGallery = replaceGallerySection(greetingsGallery, 'voice-picker', voicePicker('voices/'));
 if (updatedGallery !== existingGallery) {
   if (checkOnly) throw Error('Out of date teacher greetings in showcase/README.md');
   await writeFile(galleryPath, updatedGallery);

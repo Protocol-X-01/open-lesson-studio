@@ -2,6 +2,16 @@
 
 A family can use the same offline classroom to sound out an animal’s name, share a story or work through a university project.
 
+## Hear the teachers
+
+Pick a face, then press ▶. If the speaker shows 🔇, tap it for sound 🔊.
+
+<!-- voice-picker:start -->
+
+<a href="voices/maya.md"><img src="voices/portraits/maya.webp" width="84" alt="Hear Maya say hello"></a> <a href="voices/daniel.md"><img src="voices/portraits/daniel.webp" width="84" alt="Hear Daniel say hello"></a> <a href="voices/anika.md"><img src="voices/portraits/anika.webp" width="84" alt="Hear Anika say hello"></a> <a href="voices/robin.md"><img src="voices/portraits/robin.webp" width="84" alt="Hear Robin say hello"></a> <a href="voices/samira.md"><img src="voices/portraits/samira.webp" width="84" alt="Hear Samira say hello"></a> <a href="voices/rafael.md"><img src="voices/portraits/rafael.webp" width="84" alt="Hear Rafael say hello"></a> <a href="voices/alex.md"><img src="voices/portraits/alex.webp" width="84" alt="Hear Alex say hello"></a> <a href="voices/elena.md"><img src="voices/portraits/elena.webp" width="84" alt="Hear Elena say hello"></a>
+
+<!-- voice-picker:end -->
+
 **[Try a lesson with a teacher](Interactive-classroom.zip?raw=1)**. Unzip the download and open the gallery. Choose a teacher, ask for a clue and try an answer. To meet them here on GitHub, [open their introductions](../docs/teachers.md).
 
 [Browse every subject and stage](../docs/subjects.md) · [Download the PDF slides](Open-Lesson-Studio.pdf?raw=1) · [Download the editable PowerPoint](Open-Lesson-Studio.pptx?raw=1)
@@ -47,6 +57,10 @@ Choose a name and try either reply. Each teacher answers here on GitHub. [Open t
 <details>
 <summary>Meet Maya</summary>
 
+https://github.com/user-attachments/assets/18a17143-9b71-498c-b8e6-2408672e3f92
+
+[Listen to Maya (MP3)](../assets/voices/maya.mp3?raw=1)
+
 Hi, I’m Maya. I like hearing a guess before we count. Sometimes the most interesting part is how you figured it out.
 
 **Tap the table twice, pause, then tap twice more. How many taps did you hear altogether?**
@@ -69,6 +83,10 @@ I heard two before the pause. Let’s hold up two fingers, then add one for each
 
 <details>
 <summary>Meet Daniel</summary>
+
+https://github.com/user-attachments/assets/fb639ea3-2fd8-4ce5-b275-17a4c508c0e9
+
+[Listen to Daniel (MP3)](../assets/voices/daniel.mp3?raw=1)
 
 Hello, I’m Daniel. Walk me through what you noticed. A sketch or a gesture can explain it just as well as words.
 
@@ -93,6 +111,10 @@ Put your finger on the bench and trace the path backwards. You reached the tree 
 <details>
 <summary>Meet Anika</summary>
 
+https://github.com/user-attachments/assets/9e666612-c7ad-4fca-bb85-9b240a53743d
+
+[Listen to Anika (MP3)](../assets/voices/anika.mp3?raw=1)
+
 I’m Anika. I love checking a hunch. If something surprises us, that’s usually where I want to look again.
 
 **One sugar cube is in warm water and another is in cold water. If we want to test temperature, what should stay the same?**
@@ -115,6 +137,10 @@ That would change two things at once. If the bigger cube took longer, how would 
 
 <details>
 <summary>Meet Robin</summary>
+
+https://github.com/user-attachments/assets/66a82748-132e-4682-a7ca-449f297eb3ce
+
+[Listen to Robin (MP3)](../assets/voices/robin.mp3?raw=1)
 
 Hello, I’m Robin. I often start with a rhythm. You can tap, nod or follow along quietly while I count.
 
@@ -139,6 +165,10 @@ Try nodding four times at the same speed. On the second nod, keep your hands sti
 <details>
 <summary>Meet Samira</summary>
 
+https://github.com/user-attachments/assets/bdc091e5-08af-4acc-843f-60e980cf9b85
+
+[Listen to Samira (MP3)](../assets/voices/samira.mp3?raw=1)
+
 Hello, I’m Samira. I’ve got a torch and a round coaster. Before I move anything, show me where you think the shadow will appear.
 
 **The torch lights the wall. What do you think will change when I hold the coaster in the beam?**
@@ -161,6 +191,10 @@ Let’s look at the wall beside the coaster’s shadow. Light can still pass aro
 
 <details>
 <summary>Meet Rafael</summary>
+
+https://github.com/user-attachments/assets/a9f2e984-63a0-455a-b03f-260420a573b2
+
+[Listen to Rafael (MP3)](../assets/voices/rafael.mp3?raw=1)
 
 Hi, I’m Rafael. I like slowing down to look at something small. A single leaf can give us plenty to wonder about.
 
@@ -185,6 +219,10 @@ Try following one line slowly. If it gets too faint to see, point to the last pl
 <details>
 <summary>Meet Alex</summary>
 
+https://github.com/user-attachments/assets/2cf9b973-f596-4870-967d-a22ed249d226
+
+[Listen to Alex (MP3)](../assets/voices/alex.mp3?raw=1)
+
 I’m Alex. Let’s draw the problem. Moving a line on a piece of paper can make a tricky idea much easier to see.
 
 **Fold two strips of the same length. If you shade half of one and two quarters of the other, will the shaded lengths match?**
@@ -207,6 +245,10 @@ Fold each half in half again. How many quarter-sized pieces cover one whole half
 
 <details>
 <summary>Meet Elena</summary>
+
+https://github.com/user-attachments/assets/aa990bee-317e-42af-a380-894a24d636d6
+
+[Listen to Elena (MP3)](../assets/voices/elena.mp3?raw=1)
 
 Hello, I’m Elena. Read a line with me, then tell me what you imagine happens next. I want to hear which word gave you the idea.
 

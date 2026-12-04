@@ -55,6 +55,10 @@ def data_uri(data, media_type):
 
 def write_gallery():
     images = {}
+    introductions = json.loads((ROOT / 'teacher-introductions.json').read_text())
+    voices = {}
+    portraits = []
+    voice_targets = {}
 
     def asset(path):
         names = {WAVE: 'wave', STILL: 'still'}
@@ -65,6 +69,17 @@ def write_gallery():
 
     asset(WAVE)
     asset(STILL)
+    for name, introduction in introductions.items():
+        slug = name.lower()
+        mp3 = ROOT / 'assets/voices' / (slug + '.mp3')
+        voices[name] = {'audio': data_uri(mp3.read_bytes(), 'audio/mpeg'), 'hello': introduction['hello']}
+        voice_targets[mp3] = voice_targets[SHOWCASE / 'voices' / (slug + '.md')] = name
+        portrait = asset(DOCS / 'images/teachers' / (slug + '.webp'))
+        portraits.append(f'<button class="voice-portrait" type="button" data-greeting-voice="{escape(name)}" '
+                         f'aria-label="Hear {escape(name)}’s greeting" aria-pressed="false">'
+                         f'<span class="voice-photo"><img data-asset="{portrait}" alt="">'
+                         f'<span class="speaker-mark" aria-hidden="true">🔊</span></span>'
+                         f'<span>{escape(name)}</span></button>')
     cards = []
     for name, title, alt, description, actions in CARDS:
         folder = DOCS / 'images/examples' if name == 'early-shadows' else SHOWCASE / 'images'
@@ -86,6 +101,14 @@ def write_gallery():
     for source in sources:
         key = keys[source]
         page = BeautifulSoup(markdown.render(source.read_text()), 'html.parser')
+        if source == DOCS / 'teachers.md':
+            # GitHub embeds the online clip. The adjacent speaker control plays the same greeting offline.
+            for paragraph in page.select('p'):
+                text = paragraph.get_text(strip=True)
+                if re.fullmatch(r'https://github\.com/user-attachments/assets/[\w-]+', text):
+                    paragraph.decompose()
+                elif text.startswith('Pick a face to hear that teacher say hello.'):
+                    paragraph.string = 'Tap a face to hear that teacher say hello. Tap it again to stop.'
         for heading in page.find_all(re.compile(r'^h[1-6]$')):
             heading['id'] = re.sub(r'[^\w -]', '', heading.get_text().lower()).replace(' ', '-')
         for img in page.select('img[src]'):
@@ -99,7 +122,17 @@ def write_gallery():
             if href.scheme or href.netloc:
                 continue
             dest = (source.parent / unquote(href.path)).resolve() if href.path else source
-            if dest in keys:
+            if dest in voice_targets:
+                name = voice_targets[dest]
+                link.name = 'button'
+                del link['href']
+                link['type'] = 'button'
+                link['data-greeting-voice'] = name
+                link['aria-label'] = 'Hear ' + name + '’s greeting'
+                link['aria-pressed'] = 'false'
+                if not link.find('img'):
+                    link.string = '🔊 ' + name
+            elif dest in keys:
                 link['href'] = '#read/' + keys[dest] + ('~' + href.fragment if href.fragment else '')
             elif dest in (ROOT / 'README.md', SHOWCASE / 'README.md'):
                 link['href'] = '#pictures'
@@ -115,6 +148,9 @@ def write_gallery():
         templates.append(f'<template id="guide-{key}">{page}</template>')
     html = (ROOT / 'tools/gallery-template.html').read_text()
     for token, value in [('@@CARDS@@', ''.join(cards)), ('@@GUIDES@@', ''.join(templates)),
+                         ('@@VOICE_PORTRAITS@@', ''.join(portraits)),
+                         ('@@VOICES@@', json.dumps(voices, ensure_ascii=True, separators=(',', ':')).replace('<', r'\u003c')),
+                         ('@@VOICE_PLAYER@@', (ROOT / 'teacher-voice.js').read_text()),
                          ('@@IMAGES@@', json.dumps(images, ensure_ascii=True, separators=(',', ':')))]:
         if html.count(token) != 1:
             raise ValueError(f'Expected one gallery marker {token}')

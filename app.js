@@ -250,10 +250,15 @@
     button.type = 'button';
     button.className = 'teacher-option';
     button.dataset.teacher = name;
+    button.setAttribute('aria-label', 'Meet and hear ' + name);
     const portrait = document.createElement('span');
     portrait.className = 'portrait';
     portrait.setAttribute('aria-hidden', 'true');
     placePortrait(portrait, index);
+    const speaker = document.createElement('span');
+    speaker.className = 'teacher-speaker';
+    speaker.textContent = '🔊';
+    portrait.append(speaker);
     const label = document.createElement('span');
     label.textContent = name;
     button.append(portrait, label);

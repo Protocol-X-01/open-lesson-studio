@@ -115,10 +115,12 @@
             </div>
           </div>
           <div class="stage-controls">
+            <button type="button" id="stage-voice" aria-pressed="false"><span aria-hidden="true" class="voice-icon">🔊</span> <span id="stage-voice-label">Hear my hello</span></button>
             <button type="button" id="stage-wave">Wave hello</button>
             <button type="button" id="stage-replay">Replay gesture</button>
             <button type="button" id="stage-motion" aria-pressed="true">Movement on</button>
           </div>
+          <p id="stage-voice-status" role="status"></p>
           <p id="stage-action" role="status"></p>
           <div id="stage-lesson"></div>
           <a class="stage-question-link" href="#study-query">Ask a study question</a>
@@ -296,7 +298,7 @@
         </div>
         <button type="button" id="close-teachers" aria-label="Close teacher chooser">Close</button>
       </div>
-      <p id="teachers-description">Eight fictional teachers. Choose who appears in your lessons. You can switch at any time.</p>
+      <p id="teachers-description">Choose a portrait to meet a teacher and hear their hello. You can switch teachers at any time.</p>
       <div id="teachers"></div>
     </dialog>
     <section id="print-sheet" aria-label="Printable lesson worksheet"></section>

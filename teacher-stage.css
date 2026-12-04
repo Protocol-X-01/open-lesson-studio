@@ -100,6 +100,10 @@
 }
 
 .stage-controls button { font-size: .86rem; }
+#stage-voice { min-height: 44px; }
+#stage-voice[aria-pressed="true"] { background: #214f42; color: white; }
+#stage-voice-status { color: var(--muted); font-size: .85rem; }
+#stage-voice-status:empty { display: none; }
 #stage-motion[aria-pressed="true"] { background: #e2edde; border-color: #a7bda5; }
 #stage-action { font-size: .85rem; color: var(--muted); margin-top: .45rem; }
 

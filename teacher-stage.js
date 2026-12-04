@@ -18,6 +18,14 @@
   let lastGesture = 'welcome';
   let movement = !motionPreference.matches;
   let customMovement = false;
+  const voiceButton = byId('stage-voice');
+  const voice = createTeacherVoicePlayer(studioTeacherVoices, (name, error) => {
+    voiceButton.setAttribute('aria-pressed', String(Boolean(name)));
+    voiceButton.setAttribute('aria-label', (name ? 'Stop ' : 'Hear ') + teacher.name + '’s greeting');
+    voiceButton.querySelector('.voice-icon').textContent = name ? '■' : '🔊';
+    byId('stage-voice-label').textContent = name ? 'Stop greeting' : 'Hear my hello';
+    byId('stage-voice-status').textContent = error;
+  });
 
   // Artwork and palette are bundled studio assets. Lesson text is assigned with textContent.
   function drawTeacher(profile) {
@@ -77,12 +85,16 @@
 
   function selectTeacher(index, introduce = false) {
     teacher = studioTeacherArt[index] || studioTeacherArt[0];
+    voice.stop();
     drawTeacher(teacher);
     byId('stage-introduction').textContent = studioTeacherIntroductions[teacher.name].hello;
     byId('stage-name').textContent = 'In class with ' + teacher.name;
     updateGreeting();
     opener.textContent = stage.hidden ? 'Meet ' + teacher.name : 'Hide teacher view';
-    if (introduce) showStage();
+    if (introduce) {
+      showStage();
+      voice.toggle(teacher.name);
+    }
     else if (!stage.hidden) {
       byId('check-title').textContent = 'Try it with ' + teacher.name;
       byId('lesson-check-return').textContent = 'Continue the activity with ' + teacher.name;
@@ -151,6 +163,7 @@
   }
 
   function hideStage() {
+    voice.stop();
     const returnLink = byId('lesson-check-return');
     returnLink.after(byId('guided-check'));
     returnLink.hidden = true;
@@ -163,6 +176,10 @@
   }
   opener.addEventListener('click', () => stage.hidden ? showStage() : hideStage());
   byId('stage-close').addEventListener('click', hideStage);
+  voiceButton.addEventListener('click', () => {
+    if (voiceButton.getAttribute('aria-pressed') !== 'true') perform('welcome');
+    voice.toggle(teacher.name);
+  });
   actor.addEventListener('animationend', event => {
     if (event.animationName === 'studio-wave' && actor.dataset.phase === 'wave') {
       actor.dataset.playing = 'false';
@@ -197,6 +214,7 @@
     }
   });
   window.addEventListener('studio:notebook-change', () => {
+    voice.stop();
     lastCue = undefined;
     updateGreeting();
     if (!stage.hidden) {

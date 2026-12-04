@@ -2,6 +2,10 @@
 
 # Meet your teachers
 
+Pick a face to hear that teacher say hello. Press ▶ to play. If the speaker shows 🔇, tap it for sound 🔊.
+
+<a href="../showcase/voices/maya.md"><img src="../showcase/voices/portraits/maya.webp" width="84" alt="Hear Maya say hello"></a> <a href="../showcase/voices/daniel.md"><img src="../showcase/voices/portraits/daniel.webp" width="84" alt="Hear Daniel say hello"></a> <a href="../showcase/voices/anika.md"><img src="../showcase/voices/portraits/anika.webp" width="84" alt="Hear Anika say hello"></a> <a href="../showcase/voices/robin.md"><img src="../showcase/voices/portraits/robin.webp" width="84" alt="Hear Robin say hello"></a> <a href="../showcase/voices/samira.md"><img src="../showcase/voices/portraits/samira.webp" width="84" alt="Hear Samira say hello"></a> <a href="../showcase/voices/rafael.md"><img src="../showcase/voices/portraits/rafael.webp" width="84" alt="Hear Rafael say hello"></a> <a href="../showcase/voices/alex.md"><img src="../showcase/voices/portraits/alex.webp" width="84" alt="Hear Alex say hello"></a> <a href="../showcase/voices/elena.md"><img src="../showcase/voices/portraits/elena.webp" width="84" alt="Hear Elena say hello"></a>
+
 Open a greeting and try the teacher’s question. All eight fictional teachers can teach the lesson you choose.
 
 [Open the interactive showcase](../showcase/README.md) · [Download just the classroom](../examples/Open-Lesson-Studio-offline.zip?raw=1)
@@ -10,6 +14,10 @@ Open a greeting and try the teacher’s question. All eight fictional teachers c
 <summary>Meet Maya</summary>
 
 <img src="images/teachers/maya.webp" width="145" alt="Classroom portrait of Maya">
+
+https://github.com/user-attachments/assets/18a17143-9b71-498c-b8e6-2408672e3f92
+
+[Listen to Maya (MP3)](../assets/voices/maya.mp3?raw=1)
 
 Hi, I’m Maya. I like hearing a guess before we count. Sometimes the most interesting part is how you figured it out.
 
@@ -36,6 +44,10 @@ I heard two before the pause. Let’s hold up two fingers, then add one for each
 
 <img src="images/teachers/daniel.webp" width="145" alt="Classroom portrait of Daniel">
 
+https://github.com/user-attachments/assets/fb639ea3-2fd8-4ce5-b275-17a4c508c0e9
+
+[Listen to Daniel (MP3)](../assets/voices/daniel.mp3?raw=1)
+
 Hello, I’m Daniel. Walk me through what you noticed. A sketch or a gesture can explain it just as well as words.
 
 **On the way to a bench you pass a gate and then a tree. Which of those two will you reach first on the way back?**
@@ -60,6 +72,10 @@ Put your finger on the bench and trace the path backwards. You reached the tree 
 <summary>Meet Anika</summary>
 
 <img src="images/teachers/anika.webp" width="145" alt="Classroom portrait of Anika">
+
+https://github.com/user-attachments/assets/9e666612-c7ad-4fca-bb85-9b240a53743d
+
+[Listen to Anika (MP3)](../assets/voices/anika.mp3?raw=1)
 
 I’m Anika. I love checking a hunch. If something surprises us, that’s usually where I want to look again.
 
@@ -86,6 +102,10 @@ That would change two things at once. If the bigger cube took longer, how would 
 
 <img src="images/teachers/robin.webp" width="145" alt="Classroom portrait of Robin">
 
+https://github.com/user-attachments/assets/66a82748-132e-4682-a7ca-449f297eb3ce
+
+[Listen to Robin (MP3)](../assets/voices/robin.mp3?raw=1)
+
 Hello, I’m Robin. I often start with a rhythm. You can tap, nod or follow along quietly while I count.
 
 **Tap on one, stay quiet on two, then tap on three and four. Has the second beat disappeared?**
@@ -110,6 +130,10 @@ Try nodding four times at the same speed. On the second nod, keep your hands sti
 <summary>Meet Samira</summary>
 
 <img src="images/teachers/samira.webp" width="145" alt="Classroom portrait of Samira">
+
+https://github.com/user-attachments/assets/bdc091e5-08af-4acc-843f-60e980cf9b85
+
+[Listen to Samira (MP3)](../assets/voices/samira.mp3?raw=1)
 
 Hello, I’m Samira. I’ve got a torch and a round coaster. Before I move anything, show me where you think the shadow will appear.
 
@@ -136,6 +160,10 @@ Let’s look at the wall beside the coaster’s shadow. Light can still pass aro
 
 <img src="images/teachers/rafael.webp" width="145" alt="Classroom portrait of Rafael">
 
+https://github.com/user-attachments/assets/a9f2e984-63a0-455a-b03f-260420a573b2
+
+[Listen to Rafael (MP3)](../assets/voices/rafael.mp3?raw=1)
+
 Hi, I’m Rafael. I like slowing down to look at something small. A single leaf can give us plenty to wonder about.
 
 **If you follow a little vein on a leaf, must you be able to see it all the way to the edge?**
@@ -161,6 +189,10 @@ Try following one line slowly. If it gets too faint to see, point to the last pl
 
 <img src="images/teachers/alex.webp" width="145" alt="Classroom portrait of Alex">
 
+https://github.com/user-attachments/assets/2cf9b973-f596-4870-967d-a22ed249d226
+
+[Listen to Alex (MP3)](../assets/voices/alex.mp3?raw=1)
+
 I’m Alex. Let’s draw the problem. Moving a line on a piece of paper can make a tricky idea much easier to see.
 
 **Fold two strips of the same length. If you shade half of one and two quarters of the other, will the shaded lengths match?**
@@ -185,6 +217,10 @@ Fold each half in half again. How many quarter-sized pieces cover one whole half
 <summary>Meet Elena</summary>
 
 <img src="images/teachers/elena.webp" width="145" alt="Classroom portrait of Elena">
+
+https://github.com/user-attachments/assets/aa990bee-317e-42af-a380-894a24d636d6
+
+[Listen to Elena (MP3)](../assets/voices/elena.mp3?raw=1)
 
 Hello, I’m Elena. Read a line with me, then tell me what you imagine happens next. I want to hear which word gave you the idea.
 

@@ -299,6 +299,7 @@
   stopButton.addEventListener('click', () => { stopSound(); syncVoice(); });
 
   async function speakWord() {
+    document.dispatchEvent(new CustomEvent('studio:audio-start', {detail: 'flashcards'}));
     stopSound();
     const token = generation;
     const card = getCard(), lang = language.value;
@@ -377,6 +378,7 @@
     return buffer;
   }
   patternButton.addEventListener('click', async () => {
+    document.dispatchEvent(new CustomEvent('studio:audio-start', {detail: 'flashcards'}));
     stopSound();
     const token = generation, kind = getCard().sound;
     try {
@@ -414,5 +416,8 @@
     setStage(age);
   }
   window.studioFirstCards = {setStage,reset};
+  document.addEventListener('studio:audio-start', event => {
+    if (event.detail === 'teacher') { stopSound(); syncVoice(); }
+  });
   reset();
 })();
