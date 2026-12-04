@@ -6,7 +6,12 @@ Pick a subject and a level. Read the example, try both checks and explain your t
 
 Use **Meet** on the teacher card to open the illustrated learning companion. Each of the eight teachers can wave, point to a worked example or hint, nod at an answer and wait for you to continue. The controls let you turn movement off or replay a gesture. The classroom follows your system’s reduced-motion preference initially.
 
-![Samira asks what happens to water when it is poured into another container. The movement and replay controls appear below her question.](../showcase/images/teacher-in-class.png)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="../showcase/images/teacher-in-class-still.png">
+  <img src="../showcase/images/samira-waves.gif" alt="Samira raises her hand to wave beside the lesson board.">
+</picture>
+
+Choose **Samira** and select **Wave hello** to see the greeting again. [Read all eight teachers’ introductions](teachers.md) · [Open Samira’s animated greeting](../showcase/images/samira-waves.gif)
 
 Open **My notebook & printing**, choose **New notebook** and enter a nickname. Each learner can save their own teacher, lesson, pace, checks, reflections and one question to revisit. Use **Save my place** after changes. On the next visit, choose the nickname again. The teacher uses it to greet you on this device. The shared notebook still opens existing saves from the original classroom. A notebook is local to the browser and device, and its contents are visible to anyone using that browser profile. You can clear the saved place or forget a named notebook.
 

@@ -8,6 +8,7 @@
   const gestures = {
     welcome: {pose: 'wave', action: 'waves hello', label: 'Today’s question'},
     example: {pose: 'point', action: 'points to the worked example', label: 'Worked example'},
+    retry: {pose: 'listen', action: 'invites you to try again', label: 'Try again'},
     hint: {pose: 'point', action: 'points to the hint', label: 'A hint to try'},
     correct: {pose: 'nod', action: 'nods in agreement', label: 'Feedback'},
     question: {pose: 'listen', action: 'listens while you think', label: 'Your turn'}
@@ -74,13 +75,19 @@
     `;
   }
 
-  function selectTeacher(index) {
+  function selectTeacher(index, introduce = false) {
     teacher = studioTeacherArt[index] || studioTeacherArt[0];
     drawTeacher(teacher);
+    byId('stage-introduction').textContent = studioTeacherIntroductions[teacher.name].hello;
     byId('stage-name').textContent = 'In class with ' + teacher.name;
     updateGreeting();
     opener.textContent = stage.hidden ? 'Meet ' + teacher.name : 'Hide teacher view';
-    if (!stage.hidden) perform('welcome');
+    if (introduce) showStage();
+    else if (!stage.hidden) {
+      byId('check-title').textContent = 'Try it with ' + teacher.name;
+      byId('lesson-check-return').textContent = 'Continue the activity with ' + teacher.name;
+      perform('welcome');
+    }
   }
 
   function updateGreeting() {
@@ -102,6 +109,7 @@
 
   function perform(kind) {
     lastGesture = kind;
+    byId('stage-introduction').hidden = kind !== 'welcome';
     const gesture = gestures[kind];
     actor.dataset.playing = 'false';
     actor.dataset.phase = gesture.pose;
@@ -110,7 +118,9 @@
       actor.getBoundingClientRect();
       actor.dataset.playing = 'true';
     }
-    byId('stage-action').textContent = teacher.name + ' ' + gesture.action + '.';
+    byId('stage-action').textContent = !movement && kind === 'welcome'
+      ? teacher.name + ' holds up a hand to say hello. Movement is off.'
+      : teacher.name + ' ' + gesture.action + '.';
   }
 
   function activeCue() {
@@ -124,22 +134,40 @@
     byId('stage-cue').textContent = cue.cue;
   }
 
-  function toggleStage() {
-    stage.hidden = !stage.hidden;
-    opener.setAttribute('aria-expanded', String(!stage.hidden));
-    opener.textContent = stage.hidden ? 'Meet ' + teacher.name : 'Hide teacher view';
-    if (stage.hidden) {
-      actor.dataset.playing = 'false';
-      return;
-    }
+  function showStage() {
+    stage.hidden = false;
+    opener.setAttribute('aria-expanded', 'true');
+    opener.textContent = 'Hide teacher view';
+    byId('stage-lesson').append(byId('guided-check'));
+    byId('check-title').textContent = 'Try it with ' + teacher.name;
+    const returnLink = byId('lesson-check-return');
+    returnLink.textContent = 'Continue the activity with ' + teacher.name;
+    returnLink.hidden = false;
     updateGreeting();
     board(activeCue());
+    byId('stage-name').focus({preventScroll:true});
+    stage.scrollIntoView({block:'start'});
     perform('welcome');
   }
-  opener.addEventListener('click', toggleStage);
-  byId('stage-close').addEventListener('click', () => {
-    toggleStage();
-    opener.focus({preventScroll: true});
+
+  function hideStage() {
+    const returnLink = byId('lesson-check-return');
+    returnLink.after(byId('guided-check'));
+    returnLink.hidden = true;
+    byId('check-title').textContent = 'Try it yourself';
+    stage.hidden = true;
+    actor.dataset.playing = 'false';
+    opener.setAttribute('aria-expanded', 'false');
+    opener.textContent = 'Meet ' + teacher.name;
+    opener.focus();
+  }
+  opener.addEventListener('click', () => stage.hidden ? showStage() : hideStage());
+  byId('stage-close').addEventListener('click', hideStage);
+  actor.addEventListener('animationend', event => {
+    if (event.animationName === 'studio-wave' && actor.dataset.phase === 'wave') {
+      actor.dataset.playing = 'false';
+      byId('stage-action').textContent = teacher.name + ' waved hello.';
+    }
   });
   byId('stage-wave').addEventListener('click', () => perform('welcome'));
   byId('stage-replay').addEventListener('click', () => perform(lastGesture));
@@ -156,7 +184,7 @@
     actor.dataset.playing = 'false';
   });
   document.addEventListener('studio:teacher', event => {
-    selectTeacher(event.detail.index);
+    selectTeacher(event.detail.index, event.detail.introduce);
   });
   document.addEventListener('studio:gesture', event => {
     const { kind, cue } = event.detail;
@@ -176,6 +204,17 @@
       perform('welcome');
     }
   });
+  function openTeacherLink() {
+    if (location.hash !== '#meet-teachers') return;
+    const welcome = byId('welcome-dialog');
+    if (welcome.open) {
+      welcome.addEventListener('close', openTeacherLink, {once:true});
+      return;
+    }
+    showStage();
+  }
+  window.addEventListener('hashchange', openTeacherLink);
   syncMotion();
   selectTeacher(studioTeacherArt.findIndex(profile => profile.name === byId('teacher-name').textContent));
+  openTeacherLink();
 })();

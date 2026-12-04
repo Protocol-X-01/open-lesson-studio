@@ -100,7 +100,7 @@ export function renderPage({ template, styles, leavesStyles, profilesCss, stageC
     throw new Error('Portrait sheet must be a complete WebP file');
   }
   const css = [styles, leavesStyles, profilesCss, stageCss, cardStyles].filter(Boolean).join('\n');
-  const js = ['const schoolLibrary = ' + scriptLiteral(library) + ';', profiles, cardAudio, cards, libraryUI, app, leavesApp, worksheet, studyQuestions, tutorClient, stageArt, stage].filter(Boolean).join('\n;\n');
+  const js = ['const schoolLibrary = ' + scriptLiteral(library) + ';', 'const studioTeacherIntroductions = schoolLibrary.teachers || {};', profiles, cardAudio, cards, libraryUI, app, leavesApp, worksheet, studyQuestions, tutorClient, stageArt, stage].filter(Boolean).join('\n;\n');
   if (/<\/style\b/i.test(css) || /<\/script\b|<!--/i.test(js)) {
     throw new Error('Inline source contains an unsafe HTML delimiter');
   }

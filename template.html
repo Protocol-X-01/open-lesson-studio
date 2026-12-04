@@ -99,8 +99,9 @@
           <header class="stage-heading">
             <div>
               <span class="eyebrow">Illustrated virtual teacher</span>
-              <h2 id="stage-name"></h2>
+              <h2 id="stage-name" tabindex="-1"></h2>
               <p id="stage-greeting"></p>
+              <p id="stage-introduction"></p>
             </div>
             <button type="button" id="stage-close">Close classroom view</button>
           </header>
@@ -119,6 +120,8 @@
             <button type="button" id="stage-motion" aria-pressed="true">Movement on</button>
           </div>
           <p id="stage-action" role="status"></p>
+          <div id="stage-lesson"></div>
+          <a class="stage-question-link" href="#study-query">Ask a study question</a>
         </section>
         <div class="lesson-body">
           <label class="family-mode"><input type="checkbox" id="family-mode"> Learn together <small>Read and take turns with a parent, carer or sibling.</small></label>
@@ -193,9 +196,10 @@
               <div id="plant-demo" hidden></div>
             </div>
           </details>
-          <section class="practice" aria-labelledby="step-label">
+          <a href="#guided-check" id="lesson-check-return" hidden>Continue the activity with your teacher</a>
+          <section id="guided-check" class="practice" aria-labelledby="check-title" tabindex="-1">
             <div class="exercise-head">
-              <h2>Try it yourself</h2>
+              <h2 id="check-title">Try it yourself</h2>
               <span class="step" id="step-label"></span>
             </div>
             <p id="prompt"></p>

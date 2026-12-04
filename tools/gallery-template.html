@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><title>Inside Open Lesson Studio</title>
+<style>
+:root{--ink:#15382d;--paper:#f6f4e9;--line:#c8cebd;--accent:#d8ecc7;--muted:#456253;color:var(--ink);background:var(--paper);font:16px/1.5 system-ui,sans-serif;font-synthesis:none}
+
+*{box-sizing:border-box}
+body{margin:0}
+.wrap{width:min(1340px,100%);margin:auto;padding-inline:clamp(19px,5vw,76px)}
+a{color:inherit;text-underline-offset:.2em}
+button{font:inherit;color:inherit;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:3px solid #347974;outline-offset:4px}
+.top{border-bottom:1px solid #3b5c4d;background:var(--ink);color:#fffef2}
+.top .wrap{min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.top a{font-size:.87rem;text-decoration:none}
+.brand{font-family:Georgia,serif;font-size:1.25rem}
+.top nav{display:flex;flex-wrap:wrap;gap:16px}
+.intro{background:var(--ink);color:#faf9ec}
+.intro .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.83fr);gap:60px;align-items:end;padding-top:clamp(38px,5vw,72px);padding-bottom:clamp(42px,5vw,73px)}
+h1,h2,p{margin:0}
+h1,h2{font-family:Georgia,"DejaVu Serif",serif;font-weight:400}
+h1{font-size:clamp(3.4rem,7.3vw,6.8rem);letter-spacing:-.07em;line-height:.93}
+h1 em{color:#d6eac2;font-weight:normal}
+.intro p{max-width:42ch;color:#e5ecde;line-height:1.55}
+.intro a{display:inline-block;margin-top:18px;color:#d8ecc7;font-size:.92rem;font-weight:650}
+
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:42px 34px;padding-block:42px 60px}
+.card{min-width:0}
+.frame{height:clamp(240px,27vw,350px);width:100%;border:1px solid #c7cdba;padding:15px;border-radius:12px;background:#e5e8d9;display:flex;align-items:center;justify-content:center;position:relative;transition:background-color .18s}
+.frame:hover{background:#dce4d1}
+.frame img{display:block;max-width:100%;max-height:100%;object-fit:contain;border:1px solid #d1d5c4;box-shadow:0 4px 15px #1d382710}
+.expand{position:absolute;bottom:8px;right:8px;width:34px;height:34px;display:grid;place-content:center;border-radius:50%;background:#fffef4;color:var(--ink);border:1px solid #b7c2b1;font-size:1.1rem}
+.card h2{font-size:clamp(1.65rem,2.65vw,2.55rem);letter-spacing:-.045em;line-height:1.09;margin:17px 0 8px}
+.card p{color:var(--muted);max-width:58ch}
+.related{display:flex;flex-wrap:wrap;gap:6px 18px;font-weight:625;font-size:.88rem;margin-top:10px}
+footer{padding:25px 0;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+footer .related{margin:0}
+.skip{position:fixed;left:.7rem;top:-5rem;z-index:9;padding:.5rem;background:white}
+.skip:focus{top:.7rem}
+
+dialog{padding:0;border:0;background:#142c25;color:#f4f5e8;width:min(1500px,98vw);max-width:98vw;max-height:96dvh;border-radius:12px}
+dialog::backdrop{background:#10231ee8}
+.viewer-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px}
+.viewer-head h2{font-size:clamp(1rem,2.4vw,1.5rem)}
+.viewer-actions{display:flex;gap:7px}
+.viewer-actions button{border:1px solid #73877c;border-radius:5px;background:#203f33;color:inherit;padding:5px 11px;min-height:41px}
+.view-pane{display:flex;max-height:calc(94dvh - 72px);overflow:auto;align-items:flex-start;background:#2b4338}
+.view-pane img{display:block;margin:0 auto;max-width:100%;max-height:calc(94dvh - 72px);object-fit:contain}
+.view-pane.actual{display:block}
+.view-pane.actual img{max-width:none;max-height:none}
+
+@media(max-width:720px){.top .wrap{padding-block:12px;gap:8px;flex-wrap:wrap}
+.top nav{gap:9px}
+.intro .wrap{display:block}
+.intro p{margin-top:22px}
+.intro a{margin-top:10px}
+.gallery{grid-template-columns:minmax(0,1fr);gap:32px;padding-block:26px}
+.frame{height:clamp(220px,56vw,352px)}
+.viewer-head{align-items:flex-start}
+.viewer-actions button{padding:4px 7px}
+.viewer-actions{flex-wrap:wrap;justify-content:flex-end}
+.viewer-head h2{padding-top:4px}
+}
+
+
+.intro .actions{display:flex;gap:10px 16px;align-items:center;flex-wrap:wrap;margin-top:18px}
+.intro .actions a{margin:0}
+.launch{background:#d6eac2;color:#14392d!important;border:1px solid #eaf6df;border-radius:6px;padding:.8rem 1rem;font-weight:750;text-decoration:none}
+.intro .launch:hover{background:#eff9e8}
+details.wave{margin-top:15px;color:var(--ink)}summary{cursor:pointer;font-weight:650}details.wave img{display:block;margin-top:10px;width:min(100%,390px);height:auto;border-radius:8px}
+.wave button,.guide-close{margin:.5rem 0;border:1px solid #95ad95;border-radius:5px;padding:.5rem .75rem;background:#f7f8ed}
+#reader{width:min(960px,96vw);max-height:92dvh;color:var(--ink);background:#fffdf4}
+.reader-head{position:sticky;top:0;z-index:1;background:#eaf0df;border-bottom:1px solid #c7cfb9;padding:.6rem clamp(12px,3vw,32px);display:flex;align-items:center;justify-content:space-between;gap:12px}
+.reader-head strong{font-family:Georgia,serif}.reader-head button{flex:none}.reader-body{padding:1rem clamp(15px,4vw,46px) 3rem;overflow-wrap:anywhere}.reader-body img{max-width:100%;height:auto}.reader-body h1{font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.11;letter-spacing:-.035em}.reader-body h2{font-size:clamp(1.4rem,3vw,2.1rem);margin:1.2em 0 .45em}.reader-body h3{line-height:1.25;margin:1em 0 .4em}.reader-body p,.reader-body ul,.reader-body ol{margin:.65em 0}.reader-body table{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse}.reader-body td,.reader-body th{border:1px solid var(--line);padding:.4em .6em;text-align:left}.reader-body details{margin:.65em 0;background:#eef2e4;padding:.65em .85em;border-radius:5px}.reader-body [name],.reader-body [id]{scroll-margin-top:5rem}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+</style></head><body>
+<a href="#pictures" class="skip">Skip to classroom pictures</a>
+<header class="top"><div class="wrap"><span class="brand">Open Lesson Studio</span><nav aria-label="Presentation downloads"><a href="Open-Lesson-Studio-Showcase.pdf" download>PDF slides</a><a href="Open-Lesson-Studio-Showcase.pptx" download>Editable PowerPoint</a></nav></div></header>
+<main><section class="intro"><div class="wrap"><h1>Inside Open<br><em>Lesson Studio</em></h1><div><p>Sound out an animal’s name, read a story with someone or work through a master’s project. Choose a teacher to begin, or explore the classroom pictures below.</p><div class="actions"><a class="launch" href="Open-Lesson-Studio.html#meet-teachers">Try a lesson with a teacher</a><a href="#read/subjects">Browse subjects offline</a></div></div></div></section><div class="gallery wrap" id="pictures">
+@@CARDS@@
+</div></main><footer><div class="wrap"><span class="brand">Open Lesson Studio</span><nav class="related" aria-label="Classroom resources"><a href="#read/reading">Reading shelf</a><a href="#read/teachers">Meet the teachers</a><a href="Open-Lesson-Studio.html#meet-teachers">Open the classroom</a><a href="https://github.com/Protocol-X-01/open-lesson-studio">GitHub project (online)</a></nav></div></footer>
+<dialog id="viewer" aria-labelledby="viewer-title"><div class="viewer-head"><h2 id="viewer-title"></h2><div class="viewer-actions"><button type="button" id="actual-size" aria-pressed="false">Actual size</button><button type="button" id="close">Close</button></div></div><div class="view-pane"><img id="zoomed" alt=""></div></dialog>
+<dialog id="reader" aria-label="Offline reading guide"><header class="reader-head"><strong>Open Lesson Studio guides</strong><button type="button" class="guide-close">Close guide</button></header><article class="reader-body"></article></dialog>
+@@GUIDES@@
+<script type="application/json" id="pictures-data">@@IMAGES@@</script>
+<script>
+const images = JSON.parse(document.querySelector('#pictures-data').textContent);
+function showAssets(root) {
+  for (const source of root.querySelectorAll('source[data-asset-set]')) source.srcset = images[source.dataset.assetSet];
+  for (const image of root.querySelectorAll('img[data-asset]')) image.src = images[image.dataset.asset];
+}
+showAssets(document);
+const viewer = document.querySelector('#viewer'), viewPane = viewer.querySelector('.view-pane');
+const zoomed = document.querySelector('#zoomed'), resize = document.querySelector('#actual-size');
+function resetZoom() {
+  viewPane.classList.remove('actual');resize.textContent='Actual size';resize.setAttribute('aria-pressed','false');viewPane.scrollTo(0,0);
+}
+for (const button of document.querySelectorAll('button.frame')) button.addEventListener('click',()=>{
+  const preview = button.querySelector('img');
+  zoomed.src=preview.src;zoomed.alt=preview.alt;
+  viewer.querySelector('h2').textContent=button.dataset.title;
+  resetZoom();viewer.showModal();document.querySelector('#close').focus();
+});
+resize.addEventListener('click',()=>{
+  const enabled = viewPane.classList.toggle('actual');
+  resize.textContent=enabled?'Fit picture':'Actual size';resize.setAttribute('aria-pressed',String(enabled));viewPane.scrollTo(0,0);
+});
+document.querySelector('#close').addEventListener('click',()=>viewer.close());
+const reader=document.querySelector('#reader'), body=reader.querySelector('article');
+let guideKey, opener;
+function readRoute() {
+  if (!location.hash.startsWith('#read/')) {
+    if (reader.open) reader.close();
+    if (location.hash === '#greeting') document.querySelector('#greeting').open=true;
+    return;
+  }
+  const [key,anchor]=location.hash.substring(6).split('~');
+  const template=document.getElementById('guide-'+key);
+  if (!template) return;
+  if (!reader.open) opener=document.activeElement;
+  if (key !== guideKey || !reader.open) {body.replaceChildren(template.content.cloneNode(true));showAssets(body);guideKey=key;}
+  if (!reader.open) {reader.showModal();reader.querySelector('button').focus();}
+  reader.scrollTop=0;
+  if (anchor) {const target=body.querySelector('[name="'+CSS.escape(decodeURIComponent(anchor))+'"]') || body.querySelector('#'+CSS.escape(decodeURIComponent(anchor)));if(target) target.scrollIntoView({block:'start'});}
+}
+reader.querySelector('button').addEventListener('click',()=>reader.close());
+reader.addEventListener('close',()=>{
+  if(location.hash.startsWith('#read/')) history.replaceState(null,'',location.href.split('#')[0]);
+  if(opener?.isConnected) opener.focus({preventScroll:true});
+});
+for (const d of [viewer,reader]) d.addEventListener('click',event=>{
+  if(event.target!==d)return;const r=d.getBoundingClientRect();
+  if(event.clientX<r.left || event.clientX>r.right || event.clientY<r.top || event.clientY>r.bottom)d.close();
+});
+window.addEventListener('hashchange',readRoute);readRoute();
+const reduce=matchMedia('(prefers-reduced-motion: reduce)'), wave=document.querySelector('details.wave');
+const waveImage=wave.querySelector('img'), waveButton=wave.querySelector('button');
+function setWave(playing) {
+  waveImage.src=images[playing?'wave':'still'];
+  waveButton.textContent=playing?'Show still picture':'Play greeting';
+  waveButton.setAttribute('aria-pressed',String(playing));
+}
+wave.addEventListener('toggle',()=>setWave(wave.open && !reduce.matches));
+reduce.addEventListener('change',()=>setWave(wave.open && !reduce.matches));
+waveButton.addEventListener('click',()=>setWave(waveButton.getAttribute('aria-pressed')!=='true'));
+setWave(false);
+</script></body></html>

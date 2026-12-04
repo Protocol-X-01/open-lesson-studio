@@ -133,7 +133,7 @@
 }
 #stage-actor[data-phase="point"] .stage-point-hand { display: initial; }
 #stage-actor[data-phase="point"] .stage-open-hand { display: none; }
-#stage-actor[data-phase="wave"] {
+#stage-actor[data-motion="off"][data-phase="wave"] {
   --shoulder: -90deg;
   --elbow: -74deg;
   --wrist: -9deg;
@@ -145,7 +145,10 @@
 #stage-actor[data-motion="on"][data-playing="true"] .stage-upper { animation: studio-raise .68s ease-out both; }
 #stage-actor[data-motion="on"][data-playing="true"] .stage-lower { animation: studio-reach .75s ease-in-out both; }
 #stage-actor[data-motion="on"][data-playing="true"] .stage-head { animation: studio-tilt .72s ease-in-out both; }
-#stage-actor[data-motion="on"][data-playing="true"][data-phase="wave"] .stage-hand { animation: studio-wave 1.38s ease-in-out both; }
+#stage-actor[data-motion="on"][data-playing="true"][data-phase="wave"] { --hello-duration: 3.2s; }
+#stage-actor[data-motion="on"][data-playing="true"][data-phase="wave"] .stage-upper { animation: studio-hello-shoulder var(--hello-duration) ease-in-out both; }
+#stage-actor[data-motion="on"][data-playing="true"][data-phase="wave"] .stage-lower { animation: studio-hello-elbow var(--hello-duration) ease-in-out both; }
+#stage-actor[data-motion="on"][data-playing="true"][data-phase="wave"] .stage-hand { animation: studio-wave var(--hello-duration) ease-in-out both; }
 #stage-actor[data-motion="on"][data-playing="true"][data-phase="nod"] .stage-head { animation: studio-nod 1s ease-in-out both; }
 
 @keyframes studio-raise {
@@ -160,11 +163,19 @@
   from { transform: rotate(0deg) translateY(0); }
   to { transform: rotate(var(--tilt)) translateY(var(--dip)); }
 }
+@keyframes studio-hello-shoulder {
+  0%, 100% { transform: rotate(-7deg); }
+  20%, 77% { transform: rotate(-86deg); }
+}
+@keyframes studio-hello-elbow {
+  0%, 100% { transform: rotate(67deg); }
+  20%, 40%, 60%, 80% { transform: rotate(-96deg); }
+  30%, 50%, 70% { transform: rotate(-54deg); }
+}
 @keyframes studio-wave {
-  0%, 23% { transform: rotate(12deg); }
-  39%, 69% { transform: rotate(-24deg); }
-  54%, 84% { transform: rotate(12deg); }
-  100% { transform: rotate(var(--wrist)); }
+  0%, 100% { transform: rotate(-10deg); }
+  20%, 40%, 60%, 80% { transform: rotate(-22deg); }
+  30%, 50%, 70% { transform: rotate(17deg); }
 }
 @keyframes studio-nod {
   0%, 65% { transform: rotate(-1deg) translateY(0); }
@@ -183,3 +194,10 @@
   .stage-controls { gap: .4rem; }
   .stage-controls button { padding-inline: .6rem; }
 }
+
+
+#stage-introduction { max-width: 66ch; margin-top: .45rem; color: var(--forest); font-family: var(--serif); }
+#stage-lesson .practice { margin: .9rem 0; background: #f5f7ee; padding: clamp(.9rem,2vw,1.4rem); }
+#stage-lesson h2 { font-size: clamp(1.35rem,2.3vw,1.85rem); }
+.stage-question-link, #lesson-check-return { display: inline-block; padding: .5rem 0; color: var(--forest); font-weight: 650; text-underline-offset: .18em; }
+#lesson-check-return { margin-bottom: 1rem; }

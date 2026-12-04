@@ -60,7 +60,7 @@ function feedback(title, lines) {
   return '<details>\n<summary>' + title + '</summary>\n\n' + lines.join('\n\n') + '\n\n</details>';
 }
 
-const [{ courses, books }, curriculum] = await Promise.all([readLibrary(), readCurriculum()]);
+const [{ courses, books, teachers }, curriculum] = await Promise.all([readLibrary(), readCurriculum()]);
 const subjects = new Map();
 
 function getSubject(name) {
@@ -194,6 +194,45 @@ for (const book of books) {
 }
 page('docs/reading.md', reading);
 
+const introductions = ['# Meet your teachers',
+  'Open a greeting and try the teacher’s question. All eight fictional teachers can teach the lesson you choose.',
+  '[Open the interactive showcase](../showcase/README.md) · [Download just the classroom](../examples/Open-Lesson-Studio-offline.zip?raw=1)'];
+const replies = {
+  Maya: ['Four taps', 'Two taps', 'I heard two before the pause. Let’s hold up two fingers, then add one for each tap after it. How many fingers are up now?'],
+  Daniel: ['The tree', 'The gate', 'Put your finger on the bench and trace the path backwards. You reached the tree just before the bench on the outward walk.'],
+  Anika: ['Keep the cubes the same size', 'Use a bigger cube in the cold water', 'That would change two things at once. If the bigger cube took longer, how would we tell whether size or temperature mattered?'],
+  Robin: ['The quiet beat still counts', 'The count jumps from one to three', 'Try nodding four times at the same speed. On the second nod, keep your hands still. Can you feel the space where a tap could go?'],
+  Samira: ['A round shadow will appear', 'The whole wall will go dark', 'Let’s look at the wall beside the coaster’s shadow. Light can still pass around the coaster and reach those parts.'],
+  Rafael: ['The vein might fade from sight', 'Every vein must reach the edge in plain sight', 'Try following one line slowly. If it gets too faint to see, point to the last place you can actually see it. A different leaf might show more.'],
+  Alex: ['The shaded lengths will match', 'Two quarters must be more because two is bigger', 'Fold each half in half again. How many quarter-sized pieces cover one whole half of that same strip?'],
+  Elena: ['I think Pip will put in a pea', 'I imagine a tiny note', 'A tiny folded note could fit too. What makes you think Pip might want to leave a message? Let’s read the next part and see.'],
+};
+const galleryGreetings = [];
+for (const [name, { hello, question, answer }] of Object.entries(teachers)) {
+  const portrait = '<img src="images/teachers/' + slug(name) + '.webp" width="145" alt="Classroom portrait of ' + name + '">';
+  const [first, second, alternative] = replies[name];
+  const conversation = [prose(hello), '**' + prose(question) + '**', feedback(first, [prose(answer)]),
+    feedback(second, [prose(alternative)])].join('\n\n');
+  const greeting = '<details>\n<summary>Meet ' + name + '</summary>\n\n';
+  introductions.push(greeting + portrait + '\n\n' + conversation + '\n\n</details>');
+  galleryGreetings.push(greeting + conversation + '\n\n</details>');
+}
+introductions.push('To try a lesson, unzip the classroom and open the HTML file. Select **Choose teacher**, pick a name, then try a question or ask for a clue. The classroom works offline.');
+page('docs/teachers.md', introductions);
+
+// Keep the two sets of introductions in sync while preserving the hand-edited gallery.
+const galleryPath = path.join(root, 'showcase/README.md');
+const existingGallery = await readFile(galleryPath, 'utf8');
+const start = '<!-- teacher-greetings:start -->', end = '<!-- teacher-greetings:end -->';
+const opening = existingGallery.indexOf(start), closing = existingGallery.indexOf(end);
+if (opening < 0 || closing < opening || opening !== existingGallery.lastIndexOf(start) ||
+    closing !== existingGallery.lastIndexOf(end)) throw Error('Expected one teacher greeting section in the showcase.');
+const updatedGallery = existingGallery.slice(0, opening + start.length) + '\n\n' + galleryGreetings.join('\n\n') + '\n\n' + existingGallery.slice(closing);
+if (updatedGallery !== existingGallery) {
+  if (checkOnly) throw Error('Out of date teacher greetings in showcase/README.md');
+  await writeFile(galleryPath, updatedGallery);
+}
+
 let checkedLinks = 0;
 for (const [filename, markdown] of pages) {
   const anchors = [...markdown.matchAll(/<a name="([^"]+)"><\/a>/g)].map(match => match[1]);
@@ -203,7 +242,8 @@ for (const [filename, markdown] of pages) {
     ...Array.from(markdown.matchAll(/\b(?:src|href)="([^"]+)"/g), match => match[1]),
   ];
   for (const url of urls) {
-    const [relativePath, anchorId] = url.split('#');
+    const [location, anchorId] = url.split('#');
+    const [relativePath] = location.split('?');
     if (/^https?:/.test(relativePath)) continue;
     const destination = relativePath ? path.posix.normalize(path.posix.join(path.posix.dirname(filename), relativePath)) : filename;
     if (anchorId) {

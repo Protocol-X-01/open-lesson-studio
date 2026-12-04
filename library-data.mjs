@@ -12,6 +12,10 @@ export async function readLibrary() {
   const files = (await readdir(folder)).filter(name => name.endsWith('.json')).sort();
   const courses = (await Promise.all(files.map(async name => JSON.parse(await readFile(new URL(name, folder), 'utf8'))))).flat();
   const books = JSON.parse(await readFile(new URL('books.json', root), 'utf8'));
+  const teachers = JSON.parse(await readFile(new URL('teacher-introductions.json', root), 'utf8'));
+  for (const [name, introduction] of Object.entries(teachers)) {
+    for (const field of ['hello', 'question', 'answer']) requireText(introduction[field], name + ' ' + field);
+  }
   const seen = new Set();
   for (const course of courses) {
     const id = course.stage + '/' + course.subject;
@@ -31,5 +35,5 @@ export async function readLibrary() {
       for (const key of ['title','body','question']) requireText(edition[key], book.id);
     }
   }
-  return {courses, books};
+  return {courses, books, teachers};
 }

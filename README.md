@@ -2,7 +2,7 @@
 
 An offline classroom for families and independent learners, from first sounds and counting to master’s-level projects. Everything through GCSE is free. The current university courses are free too.
 
-**[Open the classroom showcase](showcase/README.md)** · [Browse every subject](docs/subjects.md)
+**[Open the classroom showcase](showcase/README.md)** · [Meet the teachers](docs/teachers.md) · [Browse every subject](docs/subjects.md)
 
 [![Open Lesson Studio classroom showcase](showcase/cover.jpg)](showcase/README.md)
 
@@ -16,7 +16,7 @@ Unzip the classroom and open the HTML file in a browser. It works without an acc
 | Family learning | [First sounds and shared reading](docs/classroom.md#early-years-and-shared-reading) · [First science experiments](docs/subjects/science.md#course-early) · [Physics through play](docs/subjects/physics.md#course-early) |
 | Stories and literature | [Six original books in four languages](docs/reading.md) |
 | University study | [Browse master’s courses and projects](docs/subjects.md#stage-masters) · [Sample master’s maths workbook](examples/Masters-Mathematics-Workbook.pdf) |
-| Virtual teachers | [See a teacher move](examples/teacher-in-motion.gif) · [Pace and learner notebooks](docs/classroom.md) |
+| Virtual teachers | [See Samira wave](showcase/README.md#meet-the-teachers) · [Pace and learner notebooks](docs/classroom.md) |
 | Local AI and languages | [How to connect a model on your computer](docs/setup.md) |
 
 [Print a primary study week](examples/Primary-Home-Study-Week.pdf) · [Sources and teaching materials](SOURCES.md)

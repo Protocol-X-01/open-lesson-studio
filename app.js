@@ -233,12 +233,12 @@
     element.style.setProperty('--row', String(Math.floor(index / 4)));
   }
 
-  function selectTeacher(index) {
+  function selectTeacher(index, introduce = false) {
     teacherIndex = index;
     byId('teacher-name').textContent = teacherNames[index];
     byId('teacher-line').textContent = 'Your virtual teacher';
     placePortrait(byId('teacher-avatar'), index);
-    document.dispatchEvent(new CustomEvent('studio:teacher', { detail: {index, name: teacherNames[index]} }));
+    document.dispatchEvent(new CustomEvent('studio:teacher', { detail: {index, name: teacherNames[index], introduce} }));
     Array.from(teacherGrid.children).forEach((button, i) => {
       button.classList.toggle('is-active', i === index);
       button.setAttribute('aria-pressed', String(i === index));
@@ -259,8 +259,8 @@
     button.append(portrait, label);
     button.addEventListener('click', () => {
       notebooks.markDirty();
-      selectTeacher(index);
       teacherDialog.close();
+      selectTeacher(index, true);
     });
     teacherGrid.append(button);
   });
@@ -276,7 +276,6 @@
   byId('close-teachers').addEventListener('click', () => teacherDialog.close());
   teacherDialog.addEventListener('close', () => {
     teacherPicker.setAttribute('aria-expanded', 'false');
-    teacherPicker.focus();
   });
 
   function updateAnswers(step, attempt) {
@@ -313,7 +312,7 @@
         attempt.message = answerFeedback(answer);
         updateAnswers(step, attempt);
         showPace(unit, lesson);
-        gesture(answer.correct ? 'correct' : 'hint', answer.feedback);
+        gesture(answer.correct ? 'correct' : 'retry', answer.feedback);
       });
       return button;
     });
