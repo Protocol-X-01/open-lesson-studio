@@ -339,6 +339,7 @@
   }
 
   function renderLesson() {
+    document.dispatchEvent(new Event('studio:guided-change'));
     const unit = currentUnit();
     const lesson = currentLesson();
     const reflecting = lesson.step === unit.steps.length;

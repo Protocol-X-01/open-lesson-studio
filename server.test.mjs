@@ -3,10 +3,110 @@ import { createServer, request } from 'node:http';
 import { test } from 'node:test';
 import { ollamaAddress, startTutorServer } from './serve.mjs';
 import { readLibrary } from './library-data.mjs';
+import { createSpeechWorker } from './speech-worker.mjs';
 
 const input = {
   question: 'What can a fossil tell us?', subject: 'Geography', level: 'Primary', teacher: 'Mira',
 };
+
+function sampleWave(rate, samples = 8) {
+  const wave = Buffer.alloc(44 + 2 * samples);
+  wave.write('RIFF'); wave.writeUInt32LE(wave.length - 8, 4);
+  wave.write('WAVEfmt ', 8); wave.writeUInt32LE(16, 16);
+  wave.writeUInt16LE(1, 20); wave.writeUInt16LE(1, 22);
+  wave.writeUInt32LE(rate, 24); wave.writeUInt32LE(2 * rate, 28);
+  wave.writeUInt16LE(2, 32); wave.writeUInt16LE(16, 34);
+  wave.write('data', 36); wave.writeUInt32LE(2 * samples, 40);
+  return wave;
+}
+
+test('speech routes accept same-origin, bounded teacher text and PCM audio without storing either', async t => {
+  const calls = [];
+  const speech = {
+    async run(job) {
+      calls.push(job);
+      if (job.op === 'status') return { tts: true, stt: true };
+      if (job.op === 'transcribe') return { text: 'The light!' };
+      return { audio: sampleWave(24000).toString('base64') };
+    },
+    close() {},
+  };
+  const server = await startTutorServer({ port: 0, speech });
+  t.after(() => close(server));
+  const base = 'http://127.0.0.1:' + server.address().port;
+  const post = (op, body, type = 'application/json', origin = base) => fetch(base + '/api/speech/' + op,
+    { method: 'POST', headers: { 'Content-Type': type, Origin: origin }, body });
+  const body = JSON.stringify({ teacher: 'Maya', text: 'What do you see?' });
+  assert.deepEqual(await (await fetch(base + '/api/speech/status')).json(), { tts: true, stt: true });
+  const narration = await post('speak', body);
+  assert.equal(narration.headers.get('cache-control'), 'no-store');
+  assert.equal(narration.headers.get('content-type'), 'audio/wav');
+  assert.deepEqual(Buffer.from(await narration.arrayBuffer()), sampleWave(24000));
+  const heard = await post('transcribe', sampleWave(16000), 'audio/wav');
+  assert.deepEqual(await heard.json(), { text: 'The light!' });
+  assert.deepEqual(calls[2], { op: 'transcribe', audio: sampleWave(16000).toString('base64') });
+  assert.equal((await post('speak', body, 'application/json', 'null')).status, 403);
+  assert.equal((await post('transcribe', sampleWave(16000), 'audio/wav', 'https://example.org')).status, 403);
+  assert.equal((await post('speak', body, 'text/plain')).status, 415);
+  assert.equal((await post('speak', JSON.stringify({ teacher: '__proto__', text: 'Hi.' }))).status, 400);
+  assert.equal((await post('speak', JSON.stringify({ teacher: 'Maya', text: 'a'.repeat(1401) }))).status, 400);
+  assert.equal((await post('transcribe', Buffer.alloc(10), 'audio/wav')).status, 400);
+  assert.equal((await post('transcribe', sampleWave(24000), 'audio/wav')).status, 400);
+  assert.equal((await post('transcribe', sampleWave(16000, 45 * 16000 + 1), 'audio/wav')).status, 413);
+  assert.equal(calls.length, 3);
+});
+
+test('a missing voice installation leaves the normal classroom available', async t => {
+  const speech = createSpeechWorker({ command: 'open-lesson-missing-test-executable' });
+  const server = await startTutorServer({ port: 0, speech, page: () => 'Classroom' });
+  t.after(() => close(server));
+  const base = 'http://127.0.0.1:' + server.address().port;
+  assert.deepEqual(await (await fetch(base + '/api/speech/status')).json(), { tts: false, stt: false });
+  assert.equal((await fetch(base)).status, 200);
+  assert.equal((await fetch(base + '/api/speech/speak', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ teacher: 'Maya', text: 'Hi!' }) })).status, 503);
+});
+
+test('a link from the showcase can open the classroom while speech routes stay local', async t => {
+  const server = await startTutorServer({port: 0, page: () => 'Classroom'});
+  t.after(() => close(server));
+  const base = 'http://127.0.0.1:' + server.address().port;
+  function follow(path, dest) {
+    return new Promise((resolve, reject) => {
+      const headers = {'sec-fetch-site': 'cross-site', 'sec-fetch-mode': 'navigate', 'sec-fetch-dest': dest};
+      request(base + path, {headers}, res => {
+        res.resume();
+        resolve(res.statusCode);
+      }).on('error', reject).end();
+    });
+  }
+  assert.equal(await follow('/', 'document'), 200);
+  assert.equal(await follow('/', 'iframe'), 403);
+  assert.equal(await follow('/api/speech/status', 'document'), 403);
+});
+
+test('speech worker reuses its process and recovers from cancellation, invalid replies and timeout', async t => {
+  const responder = `require('node:readline').createInterface({input:process.stdin}).on('line', line => {
+    const {id,op} = JSON.parse(line);
+    if (op === 'wait') return;
+    if (op === 'malformed') return console.log('not JSON');
+    console.log(JSON.stringify({id,ok:true,pid:process.pid}));
+  })`;
+  const worker = createSpeechWorker({ command: process.execPath, args: ['-e', responder], timeout: 150, statusTimeout: 3000 });
+  t.after(() => worker.close());
+  const run = (op, signal = new AbortController().signal) => worker.run({ op }, signal);
+  const warm = await run('status');
+  assert.equal((await run('status')).pid, warm.pid);
+  const controller = new AbortController();
+  const waiting = run('wait', controller.signal);
+  await assert.rejects(run('status'), { httpStatus: 429 });
+  controller.abort();
+  await assert.rejects(waiting, { httpStatus: 499 });
+  assert.notEqual((await run('status')).pid, warm.pid);
+  await assert.rejects(run('malformed'), { httpStatus: 502 });
+  await assert.rejects(run('wait'), { httpStatus: 504 });
+  assert.equal(typeof (await run('status')).pid, 'number');
+});
 
 async function close(server) {
   server.closeAllConnections();

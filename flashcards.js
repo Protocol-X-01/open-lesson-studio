@@ -417,7 +417,7 @@
   }
   window.studioFirstCards = {setStage,reset};
   document.addEventListener('studio:audio-start', event => {
-    if (event.detail === 'teacher') { stopSound(); syncVoice(); }
+    if (event.detail !== 'flashcards') { stopSound(); syncVoice(); }
   });
   reset();
 })();

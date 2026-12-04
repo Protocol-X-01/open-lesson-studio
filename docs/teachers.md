@@ -8,7 +8,7 @@ Pick a face to hear that teacher say hello. Press ▶ to play. If the speaker sh
 
 Open a greeting and try the teacher’s question. All eight fictional teachers can teach the lesson you choose.
 
-[Open the interactive showcase](../showcase/README.md) · [Download just the classroom](../examples/Open-Lesson-Studio-offline.zip?raw=1)
+[Listen and answer out loud in the classroom](spoken-lessons.md) · [Open the interactive showcase](../showcase/README.md) · [Download just the classroom](../examples/Open-Lesson-Studio-offline.zip?raw=1)
 
 <details>
 <summary>Meet Maya</summary>

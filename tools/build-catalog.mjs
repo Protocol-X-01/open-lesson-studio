@@ -195,6 +195,8 @@ for (const book of books) {
 page('docs/reading.md', reading);
 
 const voiceMedia = JSON.parse(await readFile(new URL('./teacher-voice-media.json', import.meta.url), 'utf8'));
+const shadowMedia = JSON.parse(await readFile(new URL('./teacher-shadow-media.json', import.meta.url), 'utf8'));
+const shadowLesson = courses.find(c => c.stage === 'early' && c.subject === 'Physics').lessons.find(l => l.model === 'shadow');
 function voicePicker(voiceDirectory) {
   return Object.keys(teachers).map(name => {
     const id = slug(name);
@@ -207,7 +209,7 @@ const introductions = ['# Meet your teachers',
   'Pick a face to hear that teacher say hello. ' + playTip,
   voicePicker('../showcase/voices/'),
   'Open a greeting and try the teacher’s question. All eight fictional teachers can teach the lesson you choose.',
-  '[Open the interactive showcase](../showcase/README.md) · [Download just the classroom](../examples/Open-Lesson-Studio-offline.zip?raw=1)'];
+  '[Listen and answer out loud in the classroom](spoken-lessons.md) · [Open the interactive showcase](../showcase/README.md) · [Download just the classroom](../examples/Open-Lesson-Studio-offline.zip?raw=1)'];
 const replies = {
   Maya: ['Four taps', 'Two taps', 'I heard two before the pause. Let’s hold up two fingers, then add one for each tap after it. How many fingers are up now?'],
   Daniel: ['The tree', 'The gate', 'Put your finger on the bench and trace the path backwards. You reached the tree just before the bench on the outward walk.'],
@@ -223,10 +225,16 @@ for (const [name, { hello, question, answer }] of Object.entries(teachers)) {
   const id = slug(name);
   const video = voiceMedia[name];
   if (!/^https:\/\/github\.com\/user-attachments\/assets\/[0-9a-f-]+$/.test(video)) throw Error('Missing GitHub voice attachment for ' + name);
+  const shadowVideo = shadowMedia[name];
+  if (!/^https:\/\/github\.com\/user-attachments\/assets\/[0-9a-f-]+$/.test(shadowVideo)) throw Error('Missing shadow lesson for ' + name);
   const mp3 = '../assets/voices/' + id + '.mp3?raw=1';
   const listen = link('Listen to ' + name + ' (MP3)', mp3);
   page('showcase/voices/' + id + '.md', ['# ' + name + ' says hello', playTip, video, prose(hello),
-    link('Listen to ' + name + ' (MP3)', '../' + mp3) + ' · ' + link('Choose another teacher', '../README.md')]);
+    link('Listen to ' + name + ' (MP3)', '../' + mp3),
+    anchor('shadow-lesson') + '## Make a shadow appear with ' + name,
+    shadowVideo, prose(shadowLesson.spoken),
+    link('Listen to the activity (MP3)', '../../assets/early-lesson-voices/physics-1-' + id + '.mp3?raw=1'),
+    link('Answer the teacher out loud in the classroom', '../../docs/spoken-lessons.md') + ' · ' + link('Choose another teacher', '../README.md')]);
   const portrait = '<img src="images/teachers/' + slug(name) + '.webp" width="145" alt="Classroom portrait of ' + name + '">';
   const [first, second, alternative] = replies[name];
   const conversation = [prose(hello), '**' + prose(question) + '**', feedback(first, [prose(answer)]),

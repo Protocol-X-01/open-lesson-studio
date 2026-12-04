@@ -8,4 +8,15 @@ https://github.com/user-attachments/assets/2cf9b973-f596-4870-967d-a22ed249d226
 
 I’m Alex. Let’s draw the problem. Moving a line on a piece of paper can make a tricky idea much easier to see.
 
-[Listen to Alex (MP3)](../../assets/voices/alex.mp3?raw=1) · [Choose another teacher](../README.md)
+[Listen to Alex (MP3)](../../assets/voices/alex.mp3?raw=1)
+
+<a name="shadow-lesson"></a>
+## Make a shadow appear with Alex
+
+https://github.com/user-attachments/assets/d205db5b-eae9-4655-b2a6-4043bf9d01de
+
+Let’s make a shadow. Ask a grown-up to shine a torch on the wall. Here comes a round coaster. What do you think will happen when it moves into the light? Try it on the wall or on the screen. The coaster blocks some light, so a shadow appears. What changes when you move the coaster away?
+
+[Listen to the activity (MP3)](../../assets/early-lesson-voices/physics-1-alex.mp3?raw=1)
+
+[Answer the teacher out loud in the classroom](../../docs/spoken-lessons.md) · [Choose another teacher](../README.md)

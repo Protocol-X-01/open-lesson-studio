@@ -8,4 +8,15 @@ https://github.com/user-attachments/assets/a9f2e984-63a0-455a-b03f-260420a573b2
 
 Hi, I’m Rafael. I like slowing down to look at something small. A single leaf can give us plenty to wonder about.
 
-[Listen to Rafael (MP3)](../../assets/voices/rafael.mp3?raw=1) · [Choose another teacher](../README.md)
+[Listen to Rafael (MP3)](../../assets/voices/rafael.mp3?raw=1)
+
+<a name="shadow-lesson"></a>
+## Make a shadow appear with Rafael
+
+https://github.com/user-attachments/assets/b50e2fa2-09c8-4a7e-b634-6560b1562a9f
+
+Let’s make a shadow. Ask a grown-up to shine a torch on the wall. Here comes a round coaster. What do you think will happen when it moves into the light? Try it on the wall or on the screen. The coaster blocks some light, so a shadow appears. What changes when you move the coaster away?
+
+[Listen to the activity (MP3)](../../assets/early-lesson-voices/physics-1-rafael.mp3?raw=1)
+
+[Answer the teacher out loud in the classroom](../../docs/spoken-lessons.md) · [Choose another teacher](../README.md)

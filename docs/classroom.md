@@ -2,6 +2,8 @@
 
 Pick a subject and a level. Read the example, try both checks and explain your thinking in your own words or aloud. Every choice has written feedback. Hints, retries and self-checks work offline. Pick any of the eight fictional teachers to appear in your lesson. Changing a portrait preserves your work.
 
+Choose **Read lesson aloud** to hear your teacher explain the lesson. At a question, **Speak an answer** lets you hear and correct the words before using them. [Set up the spoken classroom](spoken-lessons.md).
+
 **My lesson pace** can adapt as you go. Asking for a hint or trying two different incorrect answers brings the hint or worked example alongside the question. Two unaided correct checks in one subject can put practice first in the next fresh lesson you open there. You can also choose Step by step, Practice first or Full lesson. Reading time and pauses do not affect these choices.
 
 Use **Meet** on the teacher card to open the illustrated learning companion. Each of the eight teachers can wave, point to a worked example or hint, nod at an answer and wait for you to continue. The controls let you turn movement off or replay a gesture. The classroom follows your system’s reduced-motion preference initially.

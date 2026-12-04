@@ -8,6 +8,8 @@ The written lessons work immediately. For extra questions, a local Ollama instal
 
 When you press Ask, the tutor receives your question, selected teacher, pace, level and the current written lesson as reference. For a follow-up, tick **Include my last question and its answer** to give the model the preceding exchange (up to 2,400 characters of the answer). The teacher uses the notebook nickname locally. Your saved answers and reflections stay in your notebook. Generated replies are labelled and can make mistakes. The classroom server binds to the loopback interface and does not save questions or answers. Any model installation and its hardware requirements are separate from the classroom.
 
+The spoken classroom uses a separate English voice and listening pack. You can use it with the written lessons irrespective of whether you install Ollama. [Set up spoken lessons and microphone answers](spoken-lessons.md).
+
 ## Build and verify
 
 The repository includes the built classroom. To edit the source, change the teaching units under `curriculum/`, then run:

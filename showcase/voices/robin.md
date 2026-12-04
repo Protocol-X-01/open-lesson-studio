@@ -8,4 +8,15 @@ https://github.com/user-attachments/assets/66a82748-132e-4682-a7ca-449f297eb3ce
 
 Hello, I’m Robin. I often start with a rhythm. You can tap, nod or follow along quietly while I count.
 
-[Listen to Robin (MP3)](../../assets/voices/robin.mp3?raw=1) · [Choose another teacher](../README.md)
+[Listen to Robin (MP3)](../../assets/voices/robin.mp3?raw=1)
+
+<a name="shadow-lesson"></a>
+## Make a shadow appear with Robin
+
+https://github.com/user-attachments/assets/1b62d23e-27dc-4d02-8fe2-116fc744aab5
+
+Let’s make a shadow. Ask a grown-up to shine a torch on the wall. Here comes a round coaster. What do you think will happen when it moves into the light? Try it on the wall or on the screen. The coaster blocks some light, so a shadow appears. What changes when you move the coaster away?
+
+[Listen to the activity (MP3)](../../assets/early-lesson-voices/physics-1-robin.mp3?raw=1)
+
+[Answer the teacher out loud in the classroom](../../docs/spoken-lessons.md) · [Choose another teacher](../README.md)

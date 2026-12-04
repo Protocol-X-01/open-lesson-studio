@@ -8,4 +8,15 @@ https://github.com/user-attachments/assets/bdc091e5-08af-4acc-843f-60e980cf9b85
 
 Hello, I’m Samira. I’ve got a torch and a round coaster. Before I move anything, show me where you think the shadow will appear.
 
-[Listen to Samira (MP3)](../../assets/voices/samira.mp3?raw=1) · [Choose another teacher](../README.md)
+[Listen to Samira (MP3)](../../assets/voices/samira.mp3?raw=1)
+
+<a name="shadow-lesson"></a>
+## Make a shadow appear with Samira
+
+https://github.com/user-attachments/assets/27004773-b8d8-4cb2-b77b-7fc56a65bbbb
+
+Let’s make a shadow. Ask a grown-up to shine a torch on the wall. Here comes a round coaster. What do you think will happen when it moves into the light? Try it on the wall or on the screen. The coaster blocks some light, so a shadow appears. What changes when you move the coaster away?
+
+[Listen to the activity (MP3)](../../assets/early-lesson-voices/physics-1-samira.mp3?raw=1)
+
+[Answer the teacher out loud in the classroom](../../docs/spoken-lessons.md) · [Choose another teacher](../README.md)

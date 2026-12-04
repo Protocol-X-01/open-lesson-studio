@@ -16,6 +16,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 from bs4 import BeautifulSoup
 from markdown_it import MarkdownIt
+from spoken_package import runtime_files
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / 'docs'
@@ -139,6 +140,9 @@ def write_gallery():
             elif dest.name == 'Open-Lesson-Studio-offline.zip':
                 link['href'] = CLASSROOM + '#meet-teachers'
                 link.string = 'Open the classroom'
+            elif dest.name == 'Spoken-Classroom.zip':
+                link['href'] = 'START%20HERE.txt'
+                link.string = 'Open the spoken classroom setup instructions'
             elif dest.name == 'Primary-Home-Study-Week.pdf':
                 link['href'] = dest.name
             elif dest == WAVE:
@@ -167,20 +171,25 @@ def main():
         'Open-Lesson-Studio-Showcase.pdf': (SHOWCASE / 'Open-Lesson-Studio.pdf').read_bytes(),
         'Open-Lesson-Studio-Showcase.pptx': (SHOWCASE / 'Open-Lesson-Studio.pptx').read_bytes(),
         'Primary-Home-Study-Week.pdf': (ROOT / 'examples/Primary-Home-Study-Week.pdf').read_bytes(),
+        **runtime_files(),
     }
     archive = SHOWCASE / 'Interactive-classroom.zip'
     with ZipFile(archive, 'w') as package:
         for filename, contents in files.items():
             entry = ZipInfo(filename, (2020, 1, 1, 0, 0, 0))
             entry.compress_type = ZIP_DEFLATED
-            entry.external_attr = 0o100644 << 16
+            entry.create_system = 3
+            entry.external_attr = (0o100755 if filename.endswith('.command') else 0o100644) << 16
             package.writestr(entry, contents, compresslevel=9)
     if output:
         output.mkdir(parents=True, exist_ok=True)
         for filename, contents in files.items():
             path = output / filename
+            path.parent.mkdir(parents=True, exist_ok=True)
             if not path.exists() or path.read_bytes() != contents:
                 path.write_bytes(contents)
+            if filename.endswith('.command'):
+                path.chmod(0o755)
         shutil.copyfile(archive, output / archive.name)
     print(f'{archive.name}: {archive.stat().st_size:,} bytes. Open {ENTRY}.')
 

@@ -1,0 +1,10 @@
+kokoro-onnx==0.5.0
+faster-whisper==1.2.1
+numpy==2.5.5
+onnxruntime==1.32.0 ; sys_platform != 'darwin' or platform_machine != 'x86_64'
+# Later ONNX Runtime wheels support Apple Silicon only on macOS.
+onnxruntime==1.23.2 ; sys_platform == 'darwin' and platform_machine == 'x86_64'
+ctranslate2==4.9.2
+av==19.0.2
+espeakng-loader==0.2.4
+phonemizer-fork==3.3.2

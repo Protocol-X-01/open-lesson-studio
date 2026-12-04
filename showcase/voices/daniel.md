@@ -8,4 +8,15 @@ https://github.com/user-attachments/assets/fb639ea3-2fd8-4ce5-b275-17a4c508c0e9
 
 Hello, I’m Daniel. Walk me through what you noticed. A sketch or a gesture can explain it just as well as words.
 
-[Listen to Daniel (MP3)](../../assets/voices/daniel.mp3?raw=1) · [Choose another teacher](../README.md)
+[Listen to Daniel (MP3)](../../assets/voices/daniel.mp3?raw=1)
+
+<a name="shadow-lesson"></a>
+## Make a shadow appear with Daniel
+
+https://github.com/user-attachments/assets/3442cccc-8431-4b65-96dc-c489472f6494
+
+Let’s make a shadow. Ask a grown-up to shine a torch on the wall. Here comes a round coaster. What do you think will happen when it moves into the light? Try it on the wall or on the screen. The coaster blocks some light, so a shadow appears. What changes when you move the coaster away?
+
+[Listen to the activity (MP3)](../../assets/early-lesson-voices/physics-1-daniel.mp3?raw=1)
+
+[Answer the teacher out loud in the classroom](../../docs/spoken-lessons.md) · [Choose another teacher](../README.md)

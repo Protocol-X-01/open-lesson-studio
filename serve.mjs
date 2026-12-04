@@ -4,6 +4,7 @@ import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { readCurriculum } from './build.mjs';
 import { readLibrary } from './library-data.mjs';
+import { createSpeechWorker } from './speech-worker.mjs';
 
 const levels = ['Primary', 'Key Stage 3', 'GCSE', 'Sixth form', 'Undergraduate', 'Master’s'];
 const paceInstructions = {
@@ -12,6 +13,14 @@ const paceInstructions = {
   practice: 'Give a concise answer to the learner’s question. Set one new challenge to apply the idea, then wait for the learner to try it.',
 };
 const indexFile = new URL('index.html', import.meta.url);
+async function classroomPage() {
+  try {
+    return await readFile(indexFile);
+  } catch (error) {
+    if (error.code !== 'ENOENT') throw error;
+    return readFile(new URL('Open-Lesson-Studio.html', import.meta.url));
+  }
+}
 const maxInput = 16 * 1024;
 
 function failure(status, message) {
@@ -33,7 +42,7 @@ export function ollamaAddress(value = 'http://127.0.0.1:11434') {
   return url;
 }
 
-async function boundedJson(stream, limit) {
+async function boundedBody(stream, limit) {
   if (Number(stream.headers['content-length']) > limit) throw failure(413, 'Request is too large.');
   let total = 0;
   const chunks = [];
@@ -42,10 +51,65 @@ async function boundedJson(stream, limit) {
     if (total > limit) throw failure(413, 'Request is too large.');
     chunks.push(chunk);
   }
+  return Buffer.concat(chunks);
+}
+
+async function boundedJson(stream, limit) {
+  const bytes = await boundedBody(stream, limit);
   try {
-    return JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(Buffer.concat(chunks)));
+    return JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(bytes));
   } catch {
     throw failure(400, 'A UTF-8 JSON object is required.');
+  }
+}
+
+function pcmWave(bytes, rate) {
+  return bytes.length > 44 && bytes.length % 2 === 0 &&
+    bytes.toString('ascii', 0, 4) === 'RIFF' && bytes.readUInt32LE(4) === bytes.length - 8 &&
+    bytes.toString('ascii', 8, 16) === 'WAVEfmt ' && bytes.readUInt32LE(16) === 16 &&
+    bytes.readUInt16LE(20) === 1 && bytes.readUInt16LE(22) === 1 &&
+    bytes.readUInt32LE(24) === rate && bytes.readUInt32LE(28) === rate * 2 &&
+    bytes.readUInt16LE(32) === 2 && bytes.readUInt16LE(34) === 16 &&
+    bytes.toString('ascii', 36, 40) === 'data' && bytes.readUInt32LE(40) === bytes.length - 44;
+}
+
+async function serveSpeech(req, res, signal, worker, teachers) {
+  if (req.url === '/api/speech/status') {
+    if (req.method !== 'GET') throw failure(405, 'Use GET to check lesson speech.');
+    try {
+      const result = await worker.run({ op: 'status' }, signal);
+      json(res, 200, { tts: result.tts === true, stt: result.stt === true });
+    } catch (error) {
+      if (error.httpStatus !== 503) throw error;
+      json(res, 200, { tts: false, stt: false });
+    }
+    return;
+  }
+  const speaking = req.url === '/api/speech/speak';
+  if (!speaking && req.url !== '/api/speech/transcribe') throw failure(404, 'Page not found.');
+  if (req.method !== 'POST') throw failure(405, 'Use POST for lesson speech.');
+  const type = req.headers['content-type'] || '';
+  if (speaking) {
+    if (!/^application\/json(?:\s*;\s*charset=utf-8)?$/i.test(type)) throw failure(415, 'Send a JSON speech request.');
+    const input = await boundedJson(req, maxInput);
+    if (!input || typeof input !== 'object' || Array.isArray(input) || Object.keys(input).length !== 2 ||
+        typeof input.teacher !== 'string' || !Object.hasOwn(teachers, input.teacher) ||
+        typeof input.text !== 'string' || !input.text.trim() || Array.from(input.text).length > 1400) {
+      throw failure(400, 'Choose a classroom teacher and up to 1,400 characters to speak.');
+    }
+    const reply = await worker.run({ op: 'speak', teacher: input.teacher, text: input.text.trim() }, signal);
+    const bytes = typeof reply.audio === 'string' ? Buffer.from(reply.audio, 'base64') : Buffer.alloc(0);
+    if (!pcmWave(bytes, 24000)) throw failure(502, 'The local teacher did not return playable audio.');
+    res.writeHead(200, { 'Content-Type': 'audio/wav', 'Content-Length': bytes.length });
+    res.end(bytes);
+  } else {
+    if (!/^audio\/wav$/i.test(type)) throw failure(415, 'Send a mono 16 kHz PCM WAV recording.');
+    const audio = await boundedBody(req, 44 + 45 * 16000 * 2);
+    if (!pcmWave(audio, 16000)) throw failure(400, 'Send up to 45 seconds of mono 16 kHz PCM WAV audio.');
+    const reply = await worker.run({ op: 'transcribe', audio: audio.toString('base64') }, signal);
+    if (typeof reply.text !== 'string' || reply.text.length > 8192) throw failure(502, 'No usable transcript was returned.');
+    if (!reply.text.trim()) throw failure(422, 'No words were heard. Try speaking again.');
+    json(res, 200, { text: reply.text.trim() });
   }
 }
 
@@ -182,11 +246,12 @@ function messagesFor({ question, subject, teacher, level, pace, previous, langua
 export async function startTutorServer({
   port = Number(process.env.PORT || 4173), model = process.env.OLLAMA_MODEL?.trim() || '',
   ollamaHost = process.env.OLLAMA_HOST || 'http://127.0.0.1:11434', chatTimeout = 90000,
-  page = () => readFile(indexFile),
+  page = classroomPage, speech = createSpeechWorker(),
 } = {}) {
   const base = ollamaAddress(ollamaHost);
   const [curriculum, library] = await Promise.all([readCurriculum(), readLibrary()]);
   let pending = 0;
+  let speechPending = false;
   const server = createServer({ requestTimeout: 15000, headersTimeout: 10000, connectionsCheckingInterval: 1000,
     maxHeaderSize: 8192 }, async (req, res) => {
     const cancelled = new AbortController();
@@ -199,13 +264,23 @@ export async function startTutorServer({
       const address = server.address();
       const suffix = address.port === 80 ? '' : ':' + address.port;
       const host = req.headers.host;
+      const home = req.url === '/' && req.method === 'GET';
+      const openingClassroom = home && req.headers['sec-fetch-mode'] === 'navigate' &&
+        req.headers['sec-fetch-dest'] === 'document';
       if (!['127.0.0.1' + suffix, 'localhost' + suffix].includes(host) ||
           (req.headers.origin !== undefined && req.headers.origin !== 'http://' + host) ||
-          req.headers['sec-fetch-site'] === 'cross-site') throw failure(403, 'Local same-origin requests only.');
-      if (req.url === '/' && req.method === 'GET') {
+          (req.headers['sec-fetch-site'] === 'cross-site' && !openingClassroom)) throw failure(403, 'Local same-origin requests only.');
+      if (home) {
         const html = await page();
         res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' });
         res.end(html);
+        return;
+      }
+      if (req.url?.startsWith('/api/speech/')) {
+        if (speechPending) throw failure(429, 'The local speech engine is busy. Try again shortly.');
+        speechPending = true;
+        try { await serveSpeech(req, res, cancelled.signal, speech, library.teachers); }
+        finally { speechPending = false; }
         return;
       }
       if (req.url === '/api/tutor/status' && req.method === 'GET') {
@@ -247,6 +322,7 @@ export async function startTutorServer({
       });
     }
   });
+  server.once('close', () => speech.close());
   await new Promise((accept, reject) => {
     server.once('error', reject);
     server.listen(port, '127.0.0.1', accept);
@@ -256,5 +332,11 @@ export async function startTutorServer({
 
 if (process.argv[1] && pathToFileURL(resolve(process.argv[1])).href === import.meta.url) {
   const server = await startTutorServer();
+  const shutdown = () => {
+    server.close();
+    server.closeAllConnections();
+  };
+  process.once('SIGINT', shutdown);
+  process.once('SIGTERM', shutdown);
   console.log('Tutor is listening at http://127.0.0.1:' + server.address().port);
 }

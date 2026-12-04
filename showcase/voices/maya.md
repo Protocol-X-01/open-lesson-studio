@@ -8,4 +8,15 @@ https://github.com/user-attachments/assets/18a17143-9b71-498c-b8e6-2408672e3f92
 
 Hi, I’m Maya. I like hearing a guess before we count. Sometimes the most interesting part is how you figured it out.
 
-[Listen to Maya (MP3)](../../assets/voices/maya.mp3?raw=1) · [Choose another teacher](../README.md)
+[Listen to Maya (MP3)](../../assets/voices/maya.mp3?raw=1)
+
+<a name="shadow-lesson"></a>
+## Make a shadow appear with Maya
+
+https://github.com/user-attachments/assets/7e01a4b8-a357-4ed2-937a-11da8e4c3208
+
+Let’s make a shadow. Ask a grown-up to shine a torch on the wall. Here comes a round coaster. What do you think will happen when it moves into the light? Try it on the wall or on the screen. The coaster blocks some light, so a shadow appears. What changes when you move the coaster away?
+
+[Listen to the activity (MP3)](../../assets/early-lesson-voices/physics-1-maya.mp3?raw=1)
+
+[Answer the teacher out loud in the classroom](../../docs/spoken-lessons.md) · [Choose another teacher](../README.md)

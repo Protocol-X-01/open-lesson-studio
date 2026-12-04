@@ -4,13 +4,15 @@ A family can use the same offline classroom to sound out an animal’s name, sha
 
 ## Hear the teachers
 
-Pick a face, then press ▶. If the speaker shows 🔇, tap it for sound 🔊.
+Pick a face to hear a greeting and a short shadow lesson, then press ▶. If the speaker shows 🔇, tap it for sound 🔊.
 
 <!-- voice-picker:start -->
 
 <a href="voices/maya.md"><img src="voices/portraits/maya.webp" width="84" alt="Hear Maya say hello"></a> <a href="voices/daniel.md"><img src="voices/portraits/daniel.webp" width="84" alt="Hear Daniel say hello"></a> <a href="voices/anika.md"><img src="voices/portraits/anika.webp" width="84" alt="Hear Anika say hello"></a> <a href="voices/robin.md"><img src="voices/portraits/robin.webp" width="84" alt="Hear Robin say hello"></a> <a href="voices/samira.md"><img src="voices/portraits/samira.webp" width="84" alt="Hear Samira say hello"></a> <a href="voices/rafael.md"><img src="voices/portraits/rafael.webp" width="84" alt="Hear Rafael say hello"></a> <a href="voices/alex.md"><img src="voices/portraits/alex.webp" width="84" alt="Hear Alex say hello"></a> <a href="voices/elena.md"><img src="voices/portraits/elena.webp" width="84" alt="Hear Elena say hello"></a>
 
 <!-- voice-picker:end -->
+
+[Hear Samira teach a shadow lesson](voices/samira.md#shadow-lesson) · [Answer a teacher out loud in the classroom](../docs/spoken-lessons.md)
 
 **[Try a lesson with a teacher](Interactive-classroom.zip?raw=1)**. Unzip the download and open the gallery. Choose a teacher, ask for a clue and try an answer. To meet them here on GitHub, [open their introductions](../docs/teachers.md).
 

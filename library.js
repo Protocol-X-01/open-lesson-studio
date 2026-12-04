@@ -62,6 +62,10 @@
     if (!shadowModel.hidden) showShadow(false);
     document.querySelector('label[for="course-response"]').textContent = course.stage === 'early' ? 'Grown-up’s notes (optional)' : 'Your notes or working';
     id('course-teach').textContent = lesson.teach;
+    const spoken = id('course-spoken-words');
+    spoken.hidden = !lesson.spoken;
+    spoken.open = false;
+    spoken.querySelector('p').textContent = lesson.spoken || '';
     id('course-task').textContent = lesson.try;
     id('course-answer').textContent = lesson.check;
     id('course-check').open = false;
@@ -109,6 +113,8 @@
     edition.value = versions.includes(wanted) ? wanted : 'en';
   }
   function renderBook() {
+    document.dispatchEvent(new Event('studio:story-change'));
+    document.querySelector('[data-read-lesson="story"]').hidden = edition.value !== 'en';
     const book = currentBook(), text = book.editions[edition.value];
     const parts = text.body.split(/\n\s*\n/);
     paragraph = Math.min(paragraph, parts.length - 1);

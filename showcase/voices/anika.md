@@ -8,4 +8,15 @@ https://github.com/user-attachments/assets/9e666612-c7ad-4fca-bb85-9b240a53743d
 
 I’m Anika. I love checking a hunch. If something surprises us, that’s usually where I want to look again.
 
-[Listen to Anika (MP3)](../../assets/voices/anika.mp3?raw=1) · [Choose another teacher](../README.md)
+[Listen to Anika (MP3)](../../assets/voices/anika.mp3?raw=1)
+
+<a name="shadow-lesson"></a>
+## Make a shadow appear with Anika
+
+https://github.com/user-attachments/assets/d9824d51-08d1-4a6b-9f21-44f4e7dc7fd1
+
+Let’s make a shadow. Ask a grown-up to shine a torch on the wall. Here comes a round coaster. What do you think will happen when it moves into the light? Try it on the wall or on the screen. The coaster blocks some light, so a shadow appears. What changes when you move the coaster away?
+
+[Listen to the activity (MP3)](../../assets/early-lesson-voices/physics-1-anika.mp3?raw=1)
+
+[Answer the teacher out loud in the classroom](../../docs/spoken-lessons.md) · [Choose another teacher](../README.md)

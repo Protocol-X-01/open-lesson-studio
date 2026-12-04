@@ -896,3 +896,14 @@ dialog h2 {
 .course-library>summary h2{display:inline}
 .family-mode{margin:.4rem 0 1rem;font-size:1rem;display:block}.family-mode small{display:block;color:var(--muted);font-weight:400}
 .family-note{background:#eaf1e4;padding:.8rem 1rem;border-radius:8px;margin:.75rem 0}.family-note h4{margin:0}.family-note p{margin:.3rem 0}
+
+.speech-actions { display:flex; align-items:center; flex-wrap:wrap; gap:.5rem; margin:.55rem 0; }
+.speech-status:empty { display:none; }
+#spoken-answer-dialog { max-width:min(29rem,calc(100vw - 2rem)); padding:1.4rem; }
+#spoken-answer-dialog h2 { margin-top:0; }
+#spoken-draft { width:100%; box-sizing:border-box; }
+#spoken-review label { display:block; }
+#spoken-cancel { margin-top:.65rem; }
+#spoken-answer-dialog button, .speech-actions button { min-height:44px; }
+#spoken-answer-dialog [hidden], .speech-actions [hidden] { display:none; }
+@media print { .speech-actions, .speech-status, #spoken-answer-dialog, [data-read-lesson] { display:none!important; } }

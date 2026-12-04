@@ -8,4 +8,15 @@ https://github.com/user-attachments/assets/aa990bee-317e-42af-a380-894a24d636d6
 
 Hello, I’m Elena. Read a line with me, then tell me what you imagine happens next. I want to hear which word gave you the idea.
 
-[Listen to Elena (MP3)](../../assets/voices/elena.mp3?raw=1) · [Choose another teacher](../README.md)
+[Listen to Elena (MP3)](../../assets/voices/elena.mp3?raw=1)
+
+<a name="shadow-lesson"></a>
+## Make a shadow appear with Elena
+
+https://github.com/user-attachments/assets/b5b271e0-08d0-4242-aebd-f8a622a723aa
+
+Let’s make a shadow. Ask a grown-up to shine a torch on the wall. Here comes a round coaster. What do you think will happen when it moves into the light? Try it on the wall or on the screen. The coaster blocks some light, so a shadow appears. What changes when you move the coaster away?
+
+[Listen to the activity (MP3)](../../assets/early-lesson-voices/physics-1-elena.mp3?raw=1)
+
+[Answer the teacher out loud in the classroom](../../docs/spoken-lessons.md) · [Choose another teacher](../README.md)

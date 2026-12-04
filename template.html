@@ -83,6 +83,8 @@
             <span class="eyebrow">Guided lesson</span>
             <h1 id="lesson-title"></h1>
             <p id="lesson-question"></p>
+            <button type="button" data-read-lesson="guided"><span aria-hidden="true">🔊</span> <span>Read lesson aloud</span></button>
+            <p id="hero-speech-status" class="speech-status" role="status"></p>
             <button type="button" id="open-teacher-stage" aria-controls="teacher-stage" aria-expanded="false">Meet your teacher</button>
           </div>
           <div class="teacher-card">
@@ -142,6 +144,12 @@
             <article id="course-lesson" aria-live="polite">
               <p id="course-position"></p><h3 id="course-lesson-title"></h3>
               <p id="course-teach"></p>
+              <div class="speech-actions">
+                <button type="button" data-read-lesson="course"><span aria-hidden="true">🔊</span> <span>Read activity aloud</span></button>
+                <button type="button" data-speak-answer="course"><span aria-hidden="true">🎙</span> Speak an answer</button>
+              </div>
+              <details id="course-spoken-words" hidden><summary>Words you’ll hear</summary><p></p></details>
+              <p id="course-speech-status" class="speech-status" role="status"></p>
               <section id="shadow-model" aria-labelledby="shadow-title" hidden>
                 <h4 id="shadow-title">Try the shadow on screen</h4>
                 <div class="shadow-wall" aria-hidden="true"><span></span></div>
@@ -150,7 +158,7 @@
               </section>
               <h4>Try it</h4><p id="course-task"></p>
               <label for="course-response">Your notes or working</label><textarea id="course-response" maxlength="8000" rows="3"></textarea>
-              <details id="course-check"><summary>Check your thinking</summary><p id="course-answer"></p></details>
+              <details id="course-check"><summary>Check your thinking</summary><p id="course-answer"></p><button type="button" data-read-lesson="course-check"><span aria-hidden="true">🔊</span> <span>Hear the self-check</span></button></details>
             </article>
             <div id="course-solo" class="family-note"><button type="button" id="course-guide">Guide me through this</button><p id="solo-cue" role="status"></p></div>
             <div id="course-family" class="family-note" hidden><h4>Try it together</h4><p id="course-family-prompt"></p><button type="button" id="course-swap">Swap roles</button></div>
@@ -168,6 +176,8 @@
             <div class="library-choices"><div><label for="story-select">Choose a book</label><select id="story-select"></select></div>
               <div><label for="story-language">Reading language</label><select id="story-language"></select></div></div>
             <article id="story-reader" dir="auto"><h3 id="story-heading"></h3><p id="story-credit"></p><div id="story-body"></div><p id="story-prompt"></p></article>
+            <div class="speech-actions"><button type="button" data-read-lesson="story"><span aria-hidden="true">🔊</span> <span>Read this story aloud</span></button></div>
+            <p id="story-speech-status" class="speech-status" role="status"></p>
             <div id="story-family" class="family-note" hidden>
               <h4>Read together</h4><p id="story-turn" role="status"></p>
               <div class="question-actions"><button type="button" id="story-back">Previous part</button><button type="button" id="story-pass">Pass the reading turn</button></div>
@@ -204,6 +214,12 @@
               <h2 id="check-title">Try it yourself</h2>
               <span class="step" id="step-label"></span>
             </div>
+            <div class="speech-actions">
+              <button type="button" data-read-lesson="guided"><span aria-hidden="true">🔊</span> <span>Read lesson aloud</span></button>
+              <button type="button" data-read-lesson="question"><span aria-hidden="true">🔊</span> <span>Hear the question</span></button>
+              <button type="button" data-speak-answer="guided"><span aria-hidden="true">🎙</span> Speak an answer</button>
+            </div>
+            <p id="guided-speech-status" class="speech-status" role="status"></p>
             <p id="prompt"></p>
             <section id="pace-support" aria-labelledby="pace-support-title" hidden>
               <h3 id="pace-support-title">Try this first</h3>
@@ -289,6 +305,25 @@
         </form>
         <p id="welcome-status" role="status"></p>
       </div>
+    </dialog>
+    <dialog id="spoken-answer-dialog" aria-labelledby="spoken-answer-title">
+      <h2 id="spoken-answer-title">Speak an answer</h2>
+      <p id="spoken-question"></p>
+      <p id="mic-instructions">Start the microphone, speak in English, then choose Finish speaking. Your voice stays on this computer.</p>
+      <p id="spoken-status" role="status"></p>
+      <div class="speech-actions">
+        <button type="button" id="mic-start">🎙 Start microphone</button>
+        <button type="button" id="mic-finish" hidden>■ Finish speaking</button>
+      </div>
+      <div id="spoken-review" hidden>
+        <label for="spoken-draft">What the teacher heard</label>
+        <textarea id="spoken-draft" maxlength="1800" rows="3"></textarea>
+        <div class="speech-actions">
+          <button type="button" id="spoken-replay"><span aria-hidden="true">🔊</span> <span>Hear my answer</span></button>
+          <button type="button" id="spoken-use" class="primary"><span aria-hidden="true">✓</span> Use my answer</button>
+        </div>
+      </div>
+      <button type="button" id="spoken-cancel">Cancel</button>
     </dialog>
     <dialog id="teacher-dialog" aria-labelledby="teachers-title" aria-describedby="teachers-description">
       <div class="dialog-head">

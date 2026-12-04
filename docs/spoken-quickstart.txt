@@ -1,0 +1,28 @@
+OPEN LESSON STUDIO · LEARN BY SPEAKING
+
+For a first listen, open the classroom HTML file in this folder. Choose a
+teacher, then School courses → Early years → Physics → Make a shadow appear.
+Press “Read activity aloud”. All six early science and physics activities have
+a recording in every teacher’s voice.
+
+To speak back or hear other lessons, set up the voice classroom once.
+A grown-up may want to help. This edition speaks and listens in English.
+
+1. Extract the whole ZIP into a folder you intend to keep. Install Node.js 22
+   or later and Python 3.12 or 3.13 if they are not on this computer.
+2. Windows: open “Start classroom.cmd”.
+   macOS or Linux: in the extracted folder, run sh "Start classroom.command".
+3. On first use, the launcher offers to download about 200 MB of voice models
+   plus the software to run them. Once installed, speech works offline.
+4. Keep the launcher open. It opens the classroom in your browser and also
+   prints an address you can open yourself. Choose your teacher.
+5. Choose “Read lesson aloud” or “Read activity aloud”. At a question, choose
+   “Speak an answer”, then “Start microphone”. Allow microphone access for this
+   local classroom. Say your answer and choose “Finish speaking”.
+6. “Hear my answer” reads back the words. You can edit them or try again.
+   Choose “Use my answer” when they are right. Choose Cancel to discard.
+   Spoken course notes can be kept with “Save my place”.
+
+The microphone also stops after 40 seconds. The classroom processes the
+recording on this computer and discards the audio. Stop the classroom with
+Ctrl+C in the launcher window. Use the same folder next time.
