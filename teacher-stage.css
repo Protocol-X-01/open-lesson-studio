@@ -1,0 +1,185 @@
+#open-teacher-stage {
+  margin-top: 1rem;
+  padding: .45rem .95rem;
+  color: #183f34;
+  background: #e1efd6;
+  border-color: transparent;
+}
+
+#open-teacher-stage:hover { background: #f0f6df; }
+
+#teacher-stage {
+  margin: 1rem auto;
+  background: #fffef7;
+  border: 1px solid #bacbb9;
+  border-radius: 16px;
+  padding: clamp(.8rem, 2.2vw, 1.6rem);
+}
+
+.stage-heading {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: .8rem;
+  margin-bottom: .95rem;
+}
+
+.stage-heading .eyebrow { color: #50705d; }
+.stage-heading h2 { margin-top: .25rem; font-size: clamp(1.65rem, 3vw, 2.25rem); letter-spacing: -.045em; }
+#stage-greeting { color: var(--muted); margin-top: .4rem; font-size: .94rem; }
+#stage-close { font-size: .84rem; flex: none; }
+
+.stage-room {
+  display: grid;
+  grid-template-columns: minmax(0, 39%) minmax(0, 1fr);
+  align-items: center;
+  overflow: hidden;
+  border-radius: 10px;
+  background: linear-gradient(115deg, #edecd5, #dae8cf 55%, #c5dac5);
+  padding: .45rem clamp(.55rem, 1.5vw, 1.2rem) .45rem 0;
+}
+
+.stage-figure {
+  width: 100%;
+  max-width: 350px;
+  justify-self: end;
+}
+
+#stage-actor {
+  width: 100%;
+  height: auto;
+  display: block;
+  overflow: visible;
+}
+
+.stage-board {
+  position: relative;
+  display: grid;
+  gap: .55rem;
+  align-content: center;
+  min-height: clamp(126px, 12vw, 180px);
+  border-radius: 5px;
+  background: #285447;
+  box-shadow: inset 0 0 0 2px #406655, 0 4px 0 #977e5c;
+  color: #fffef0;
+  padding: clamp(.8rem, 2.2vw, 1.7rem);
+  margin: .45rem 0 .7rem;
+}
+
+.stage-board::after {
+  content: "";
+  position: absolute;
+  bottom: 2px;
+  right: 13%;
+  width: 19px;
+  height: 3px;
+  border-radius: 3px;
+  background: #e2e0c9;
+  transform: rotate(-3deg);
+}
+
+#stage-board-label {
+  color: #d3eabd;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+#stage-cue {
+  font: 500 clamp(1.02rem, 1.6vw, 1.4rem)/1.39 var(--serif);
+  overflow-wrap: anywhere;
+}
+
+.stage-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .4rem .5rem;
+  margin-top: .9rem;
+}
+
+.stage-controls button { font-size: .86rem; }
+#stage-motion[aria-pressed="true"] { background: #e2edde; border-color: #a7bda5; }
+#stage-action { font-size: .85rem; color: var(--muted); margin-top: .45rem; }
+
+#stage-actor .stage-upper,
+#stage-actor .stage-lower,
+#stage-actor .stage-hand {
+  transform-origin: 0 0;
+  transform-box: view-box;
+}
+
+#stage-actor .stage-head { transform-origin: 50px 92px; transform-box: view-box; }
+#stage-actor .stage-upper { transform: rotate(var(--shoulder)); }
+#stage-actor .stage-lower { transform: rotate(var(--elbow)); }
+#stage-actor .stage-hand { transform: rotate(var(--wrist)); }
+#stage-actor .stage-head { transform: rotate(var(--tilt)) translateY(var(--dip)); }
+#stage-actor .stage-point-hand { display: none; }
+
+#stage-actor {
+  --shoulder: -7deg;
+  --elbow: 67deg;
+  --wrist: -10deg;
+  --tilt: 0deg;
+  --dip: 0px;
+}
+
+#stage-actor[data-phase="point"] {
+  --shoulder: -66deg;
+  --elbow: -26deg;
+  --wrist: -5deg;
+  --tilt: 4deg;
+}
+#stage-actor[data-phase="point"] .stage-point-hand { display: initial; }
+#stage-actor[data-phase="point"] .stage-open-hand { display: none; }
+#stage-actor[data-phase="wave"] {
+  --shoulder: -90deg;
+  --elbow: -74deg;
+  --wrist: -9deg;
+  --tilt: -2deg;
+}
+#stage-actor[data-phase="listen"] { --tilt: -5deg; --shoulder: 5deg; --elbow: 73deg; }
+#stage-actor[data-phase="nod"] { --tilt: 3deg; --dip: 1px; }
+
+#stage-actor[data-motion="on"][data-playing="true"] .stage-upper { animation: studio-raise .68s ease-out both; }
+#stage-actor[data-motion="on"][data-playing="true"] .stage-lower { animation: studio-reach .75s ease-in-out both; }
+#stage-actor[data-motion="on"][data-playing="true"] .stage-head { animation: studio-tilt .72s ease-in-out both; }
+#stage-actor[data-motion="on"][data-playing="true"][data-phase="wave"] .stage-hand { animation: studio-wave 1.38s ease-in-out both; }
+#stage-actor[data-motion="on"][data-playing="true"][data-phase="nod"] .stage-head { animation: studio-nod 1s ease-in-out both; }
+
+@keyframes studio-raise {
+  from { transform: rotate(-6deg); }
+  to { transform: rotate(var(--shoulder)); }
+}
+@keyframes studio-reach {
+  from { transform: rotate(65deg); }
+  to { transform: rotate(var(--elbow)); }
+}
+@keyframes studio-tilt {
+  from { transform: rotate(0deg) translateY(0); }
+  to { transform: rotate(var(--tilt)) translateY(var(--dip)); }
+}
+@keyframes studio-wave {
+  0%, 23% { transform: rotate(12deg); }
+  39%, 69% { transform: rotate(-24deg); }
+  54%, 84% { transform: rotate(12deg); }
+  100% { transform: rotate(var(--wrist)); }
+}
+@keyframes studio-nod {
+  0%, 65% { transform: rotate(-1deg) translateY(0); }
+  38% { transform: rotate(5deg) translateY(5px); }
+  100% { transform: rotate(var(--tilt)) translateY(var(--dip)); }
+}
+
+@media (max-width: 650px) {
+  #teacher-stage { padding: .8rem; }
+  .stage-heading { flex-wrap: wrap; gap: .3rem; margin-bottom: .5rem; }
+  #stage-close { padding: .35rem 0; background: transparent; border: 0; text-decoration: underline; text-underline-offset: 3px; }
+  .stage-room { grid-template-columns: minmax(0, 35%) minmax(0, 1fr); padding-right: .5rem; }
+  .stage-board { padding: .65rem; gap: .35rem; min-height: 93px; }
+  #stage-board-label { font-size: .67rem; }
+  #stage-cue { font-size: .96rem; }
+  .stage-controls { gap: .4rem; }
+  .stage-controls button { padding-inline: .6rem; }
+}

@@ -350,6 +350,54 @@ aside h3 {
   max-width: 850px;
 }
 
+.pace-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .55rem 1.15rem;
+  margin-bottom: 1rem;
+}
+
+.pace-controls select {
+  width: auto;
+  min-width: 10.5rem;
+  margin: 0;
+}
+
+#pace-status {
+  flex: 1 1 20rem;
+  color: var(--muted);
+  font-size: .91rem;
+  max-width: 58ch;
+}
+
+.study-block summary {
+  min-height: 44px;
+  align-content: center;
+  color: var(--forest);
+}
+
+.study-block summary h2 {
+  display: inline;
+  vertical-align: middle;
+}
+
+#pace-example {
+  margin-top: .9rem;
+}
+
+#pace-support {
+  margin: .65rem 0 1rem;
+  padding: .75rem 1rem;
+  border-left: 3px solid #86ae83;
+  background: #edf3e7;
+}
+
+#pace-support-text {
+  margin-top: .2rem;
+  max-width: 65ch;
+}
+
 .study-block,.practice,#tutor-panel {
   padding: clamp(1.1rem,2.5vw,2rem);
   background: var(--white);
@@ -729,6 +777,21 @@ dialog h2 {
   }
 }
 
+.study-questions > p, .study-questions form, #study-result:not(:empty) {
+  margin-top: .8rem;
+}
+.question-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-top: .5rem;
+}
+#study-result p { margin: .4rem 0; }
+#study-result button, #revisit-question { overflow-wrap: anywhere; }
+#question-note:not(:empty), #revisit-question:not([hidden]) { margin-top: .6rem; }
+#followup-option { margin-block: .5rem; }
+.notebook .save-explanation { font-size: .78rem; margin-top: .5rem; }
+
 .bean-counter {
   --bean-ink: #233f35;
   color: var(--bean-ink);
@@ -884,6 +947,248 @@ dialog h2 {
   }
   .bean-counter__leaf span { color: ButtonText; }
 }
+
+#learner-notebooks {
+  grid-column: 1 / -1;
+  margin-bottom: 1rem;
+  min-width: 0;
+}
+
+#learner-notebooks select {
+  margin-bottom: .2rem;
+}
+
+.learner-notebook-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .2rem .5rem;
+}
+
+.learner-notebook-actions button {
+  padding: .25rem 0;
+  min-height: 40px;
+  text-align: left;
+  font-size: .84rem;
+  background: transparent;
+  border-color: transparent;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+#new-notebook-form {
+  margin: .4rem 0 .6rem;
+}
+
+#notebook-nickname {
+  width: 100%;
+  padding: .55rem;
+  margin-bottom: .4rem;
+  border: 1px solid #a7b7a9;
+  border-radius: 8px;
+  font: inherit;
+  background: var(--white);
+  color: var(--ink);
+}
+
+#notebook-nickname:focus-visible {
+  outline: 3px solid #137897;
+  outline-offset: 3px;
+}
+
+#notebook-privacy, #notebook-message {
+  font-size: .8rem;
+  color: var(--muted);
+}
+
+#notebook-message:not(:empty) {
+  margin-top: .4rem;
+}
+
+#open-teacher-stage {
+  margin-top: 1rem;
+  padding: .45rem .95rem;
+  color: #183f34;
+  background: #e1efd6;
+  border-color: transparent;
+}
+
+#open-teacher-stage:hover { background: #f0f6df; }
+
+#teacher-stage {
+  margin: 1rem auto;
+  background: #fffef7;
+  border: 1px solid #bacbb9;
+  border-radius: 16px;
+  padding: clamp(.8rem, 2.2vw, 1.6rem);
+}
+
+.stage-heading {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: .8rem;
+  margin-bottom: .95rem;
+}
+
+.stage-heading .eyebrow { color: #50705d; }
+.stage-heading h2 { margin-top: .25rem; font-size: clamp(1.65rem, 3vw, 2.25rem); letter-spacing: -.045em; }
+#stage-greeting { color: var(--muted); margin-top: .4rem; font-size: .94rem; }
+#stage-close { font-size: .84rem; flex: none; }
+
+.stage-room {
+  display: grid;
+  grid-template-columns: minmax(0, 39%) minmax(0, 1fr);
+  align-items: center;
+  overflow: hidden;
+  border-radius: 10px;
+  background: linear-gradient(115deg, #edecd5, #dae8cf 55%, #c5dac5);
+  padding: .45rem clamp(.55rem, 1.5vw, 1.2rem) .45rem 0;
+}
+
+.stage-figure {
+  width: 100%;
+  max-width: 350px;
+  justify-self: end;
+}
+
+#stage-actor {
+  width: 100%;
+  height: auto;
+  display: block;
+  overflow: visible;
+}
+
+.stage-board {
+  position: relative;
+  display: grid;
+  gap: .55rem;
+  align-content: center;
+  min-height: clamp(126px, 12vw, 180px);
+  border-radius: 5px;
+  background: #285447;
+  box-shadow: inset 0 0 0 2px #406655, 0 4px 0 #977e5c;
+  color: #fffef0;
+  padding: clamp(.8rem, 2.2vw, 1.7rem);
+  margin: .45rem 0 .7rem;
+}
+
+.stage-board::after {
+  content: "";
+  position: absolute;
+  bottom: 2px;
+  right: 13%;
+  width: 19px;
+  height: 3px;
+  border-radius: 3px;
+  background: #e2e0c9;
+  transform: rotate(-3deg);
+}
+
+#stage-board-label {
+  color: #d3eabd;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+#stage-cue {
+  font: 500 clamp(1.02rem, 1.6vw, 1.4rem)/1.39 var(--serif);
+  overflow-wrap: anywhere;
+}
+
+.stage-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .4rem .5rem;
+  margin-top: .9rem;
+}
+
+.stage-controls button { font-size: .86rem; }
+#stage-motion[aria-pressed="true"] { background: #e2edde; border-color: #a7bda5; }
+#stage-action { font-size: .85rem; color: var(--muted); margin-top: .45rem; }
+
+#stage-actor .stage-upper,
+#stage-actor .stage-lower,
+#stage-actor .stage-hand {
+  transform-origin: 0 0;
+  transform-box: view-box;
+}
+
+#stage-actor .stage-head { transform-origin: 50px 92px; transform-box: view-box; }
+#stage-actor .stage-upper { transform: rotate(var(--shoulder)); }
+#stage-actor .stage-lower { transform: rotate(var(--elbow)); }
+#stage-actor .stage-hand { transform: rotate(var(--wrist)); }
+#stage-actor .stage-head { transform: rotate(var(--tilt)) translateY(var(--dip)); }
+#stage-actor .stage-point-hand { display: none; }
+
+#stage-actor {
+  --shoulder: -7deg;
+  --elbow: 67deg;
+  --wrist: -10deg;
+  --tilt: 0deg;
+  --dip: 0px;
+}
+
+#stage-actor[data-phase="point"] {
+  --shoulder: -66deg;
+  --elbow: -26deg;
+  --wrist: -5deg;
+  --tilt: 4deg;
+}
+#stage-actor[data-phase="point"] .stage-point-hand { display: initial; }
+#stage-actor[data-phase="point"] .stage-open-hand { display: none; }
+#stage-actor[data-phase="wave"] {
+  --shoulder: -90deg;
+  --elbow: -74deg;
+  --wrist: -9deg;
+  --tilt: -2deg;
+}
+#stage-actor[data-phase="listen"] { --tilt: -5deg; --shoulder: 5deg; --elbow: 73deg; }
+#stage-actor[data-phase="nod"] { --tilt: 3deg; --dip: 1px; }
+
+#stage-actor[data-motion="on"][data-playing="true"] .stage-upper { animation: studio-raise .68s ease-out both; }
+#stage-actor[data-motion="on"][data-playing="true"] .stage-lower { animation: studio-reach .75s ease-in-out both; }
+#stage-actor[data-motion="on"][data-playing="true"] .stage-head { animation: studio-tilt .72s ease-in-out both; }
+#stage-actor[data-motion="on"][data-playing="true"][data-phase="wave"] .stage-hand { animation: studio-wave 1.38s ease-in-out both; }
+#stage-actor[data-motion="on"][data-playing="true"][data-phase="nod"] .stage-head { animation: studio-nod 1s ease-in-out both; }
+
+@keyframes studio-raise {
+  from { transform: rotate(-6deg); }
+  to { transform: rotate(var(--shoulder)); }
+}
+@keyframes studio-reach {
+  from { transform: rotate(65deg); }
+  to { transform: rotate(var(--elbow)); }
+}
+@keyframes studio-tilt {
+  from { transform: rotate(0deg) translateY(0); }
+  to { transform: rotate(var(--tilt)) translateY(var(--dip)); }
+}
+@keyframes studio-wave {
+  0%, 23% { transform: rotate(12deg); }
+  39%, 69% { transform: rotate(-24deg); }
+  54%, 84% { transform: rotate(12deg); }
+  100% { transform: rotate(var(--wrist)); }
+}
+@keyframes studio-nod {
+  0%, 65% { transform: rotate(-1deg) translateY(0); }
+  38% { transform: rotate(5deg) translateY(5px); }
+  100% { transform: rotate(var(--tilt)) translateY(var(--dip)); }
+}
+
+@media (max-width: 650px) {
+  #teacher-stage { padding: .8rem; }
+  .stage-heading { flex-wrap: wrap; gap: .3rem; margin-bottom: .5rem; }
+  #stage-close { padding: .35rem 0; background: transparent; border: 0; text-decoration: underline; text-underline-offset: 3px; }
+  .stage-room { grid-template-columns: minmax(0, 35%) minmax(0, 1fr); padding-right: .5rem; }
+  .stage-board { padding: .65rem; gap: .35rem; min-height: 93px; }
+  #stage-board-label { font-size: .67rem; }
+  #stage-cue { font-size: .96rem; }
+  .stage-controls { gap: .4rem; }
+  .stage-controls button { padding-inline: .6rem; }
+}
 </style>
   </head>
   <body>
@@ -937,6 +1242,7 @@ dialog h2 {
         </div>
         <details class="notebook" open>
           <summary>My notebook &amp; printing</summary>
+          <div id="learner-notebooks"></div>
           <p id="progress"></p>
           <div class="notebook-actions">
             <button type="button" id="save-progress">Save my place</button>
@@ -944,7 +1250,7 @@ dialog h2 {
             <button type="button" id="print-lesson">Print this lesson</button>
             <button type="button" id="print-week">Print a study week</button>
           </div>
-          <small>Saves on this device when you choose.</small>
+          <p class="save-explanation">Choose Save my place to keep your progress and reflections.</p>
           <p id="save-status" role="status"></p>
         </details>
       </aside>
@@ -954,6 +1260,7 @@ dialog h2 {
             <span class="eyebrow">Guided lesson</span>
             <h1 id="lesson-title"></h1>
             <p id="lesson-question"></p>
+            <button type="button" id="open-teacher-stage" aria-controls="teacher-stage" aria-expanded="false">Meet your teacher</button>
           </div>
           <div class="teacher-card">
             <span class="portrait" id="teacher-avatar" aria-hidden="true"></span>
@@ -965,22 +1272,66 @@ dialog h2 {
             <button type="button" id="choose-teacher">Choose teacher</button>
           </div>
         </section>
-        <div class="lesson-body">
-          <section class="study-block" aria-labelledby="explore-title">
-            <h2 id="explore-title">Explore the idea</h2>
-            <p id="teaching"></p>
-            <div class="example">
-              <h3>Worked example</h3>
-              <p id="example"></p>
+        <section id="teacher-stage" aria-labelledby="stage-name" hidden>
+          <header class="stage-heading">
+            <div>
+              <span class="eyebrow">Illustrated virtual teacher</span>
+              <h2 id="stage-name"></h2>
+              <p id="stage-greeting"></p>
             </div>
-            <div id="plant-demo" hidden></div>
-          </section>
+            <button type="button" id="stage-close">Close classroom view</button>
+          </header>
+          <div class="stage-room">
+            <div class="stage-figure" aria-hidden="true">
+              <svg id="stage-actor" viewBox="0 0 224 182" focusable="false"></svg>
+            </div>
+            <div class="stage-board">
+              <span id="stage-board-label">On the board</span>
+              <p id="stage-cue"></p>
+            </div>
+          </div>
+          <div class="stage-controls">
+            <button type="button" id="stage-wave">Wave hello</button>
+            <button type="button" id="stage-replay">Replay gesture</button>
+            <button type="button" id="stage-motion" aria-pressed="true">Movement on</button>
+          </div>
+          <p id="stage-action" role="status"></p>
+        </section>
+        <div class="lesson-body">
+          <div class="pace-controls">
+            <div>
+              <label for="pace">My lesson pace</label>
+              <select id="pace" aria-describedby="pace-status">
+                <option value="auto" selected>Adapt as I go</option>
+                <option value="guided">Step by step</option>
+                <option value="practice">Practice first</option>
+                <option value="standard">Full lesson</option>
+              </select>
+            </div>
+            <p id="pace-status" role="status"></p>
+          </div>
+          <details id="study-intro" class="study-block" open>
+            <summary><h2 id="explore-title">Explore the idea</h2></summary>
+            <p id="teaching"></p>
+            <button type="button" id="pace-example" aria-controls="worked-example" hidden>Show worked example</button>
+            <div id="worked-example">
+              <div class="example">
+                <h3>Worked example</h3>
+                <p id="example"></p>
+              </div>
+              <div id="plant-demo" hidden></div>
+            </div>
+          </details>
           <section class="practice" aria-labelledby="step-label">
             <div class="exercise-head">
               <h2>Try it yourself</h2>
               <span class="step" id="step-label"></span>
             </div>
             <p id="prompt"></p>
+            <section id="pace-support" aria-labelledby="pace-support-title" hidden>
+              <h3 id="pace-support-title">Try this first</h3>
+              <p id="pace-support-text"></p>
+            </section>
             <div id="choices"></div>
             <button type="button" id="hint" class="quiet">Give me a hint</button>
             <div id="reflect-area" hidden>
@@ -993,13 +1344,30 @@ dialog h2 {
             <p id="feedback" role="status"></p>
             <button type="button" class="primary" id="next">Continue</button>
           </section>
+          <section class="practice study-questions" aria-labelledby="study-question-title">
+            <h2 id="study-question-title">Ask a study question</h2>
+            <p>Explore the written lessons on this device, including subjects beyond your current lesson.</p>
+            <form id="study-question-form">
+              <label for="study-query">What would you like to know?</label>
+              <textarea id="study-query" rows="2" maxlength="1800" required></textarea>
+              <div class="question-actions">
+                <button class="primary" type="submit">Look in lessons</button>
+                <button id="keep-question" type="button">Keep this question</button>
+                <button id="study-to-tutor" type="button">Take this to the local AI teacher</button>
+              </div>
+            </form>
+            <p id="question-note" role="status"></p>
+            <button id="revisit-question" type="button" hidden></button>
+            <div id="study-result" role="status"></div>
+          </section>
           <details id="tutor-panel">
-            <summary>Ask the local AI teacher</summary>
+            <summary>Ask the local AI teacher · experimental</summary>
             <div class="tutor-body">
               <p id="tutor-status" role="status"></p>
               <form id="tutor-form">
                 <label for="tutor-question">Your question</label>
                 <textarea id="tutor-question" maxlength="1800" rows="3" placeholder="What else are you curious about?" required></textarea>
+                <label id="followup-option" hidden><input id="use-previous" type="checkbox"> Include my last question and its answer</label>
                 <button class="primary" type="submit" id="ask-tutor">Ask local AI</button>
               </form>
               <p id="tutor-answer" aria-live="polite"></p>
@@ -1024,6 +1392,260 @@ dialog h2 {
       (() => {
   'use strict';
 
+  const sharedKey = 'open-lesson-studio.progress.v1';
+  const prefix = 'open-lesson-studio.notebook.v1:';
+
+  function cleanName(raw) {
+    if (typeof raw !== 'string' || /[\p{Cc}\p{Cs}]/u.test(raw)) return '';
+    const name = raw.normalize('NFKC').trim().replace(/\s+/gu, ' ');
+    return Array.from(name).length <= 32 && /[\p{L}\p{N}\p{S}]/u.test(name) ? name : '';
+  }
+
+  function nameKey(name) {
+    return prefix + encodeURIComponent(name.toLowerCase());
+  }
+
+  function createNotebooks(getStorage, newToken) {
+    let active = null;
+    let dirty = false;
+    let observed;
+
+    function recordAt(key) {
+      const raw = getStorage().getItem(key);
+      if (raw === null) return null;
+      let record;
+      try { record = JSON.parse(raw); } catch { return null; }
+      if (!record || !cleanName(record.name) || nameKey(cleanName(record.name)) !== key
+          || typeof record.token !== 'string' || !record.token
+          || (record.snapshot !== null && typeof record.snapshot !== 'string')) return null;
+      return record;
+    }
+
+    function activeRecord() {
+      const record = recordAt(active.key);
+      if (!record || record.token !== active.token) {
+        throw new Error('This notebook was removed or replaced. Choose another notebook.');
+      }
+      return record;
+    }
+
+    function list() {
+      const storage = getStorage();
+      const entries = [];
+      for (let index = 0; index < storage.length; index++) {
+        const key = storage.key(index);
+        if (!key?.startsWith(prefix)) continue;
+        const record = recordAt(key);
+        if (record) entries.push({ key, name: record.name, token: record.token });
+      }
+      return entries.sort((a, b) => a.name.localeCompare(b.name));
+    }
+
+    function create(rawName) {
+      const name = cleanName(rawName);
+      if (!name) throw new Error('Choose a nickname of 1 to 32 characters.');
+      if (name.toLowerCase() === 'shared notebook') throw new Error('Choose a different name from the shared notebook.');
+      const key = nameKey(name);
+      const storage = getStorage();
+      if (storage.getItem(key) !== null) throw new Error('That notebook name is already in use.');
+      const record = { name, token: newToken(), snapshot: null };
+      storage.setItem(key, JSON.stringify(record));
+      return key;
+    }
+
+    function select(key) {
+      if (key === '') {
+        active = null;
+        observed = undefined;
+      } else {
+        const record = key.startsWith(prefix) ? recordAt(key) : null;
+        if (!record) throw new Error('This notebook is unavailable. Choose another.');
+        active = { name: record.name, token: record.token, key };
+        observed = record.snapshot;
+      }
+      dirty = false;
+    }
+
+    function read() {
+      observed = active ? activeRecord().snapshot : getStorage().getItem(sharedKey);
+      return observed;
+    }
+
+    function checkCurrent(current) {
+      if (observed !== undefined && observed !== current) {
+        const error = new Error('Another tab saved a different copy. Reopen the notebook to load that work.');
+        error.name = 'NotebookConflict';
+        throw error;
+      }
+    }
+
+    function save(snapshot) {
+      if (typeof snapshot !== 'string') throw new TypeError('A saved notebook needs a text snapshot.');
+      const storage = getStorage();
+      if (active) {
+        const record = activeRecord();
+        checkCurrent(record.snapshot);
+        storage.setItem(active.key, JSON.stringify({ ...record, snapshot }));
+      } else {
+        checkCurrent(storage.getItem(sharedKey));
+        storage.setItem(sharedKey, snapshot);
+      }
+      observed = snapshot;
+      dirty = false;
+    }
+
+    function clear() {
+      const record = active ? activeRecord() : null;
+      const current = record ? record.snapshot : getStorage().getItem(sharedKey);
+      checkCurrent(current);
+      if (record) getStorage().setItem(active.key, JSON.stringify({ ...record, snapshot: null }));
+      else getStorage().removeItem(sharedKey);
+      // The open lesson is still onscreen and can be saved again.
+      dirty ||= current !== null;
+      observed = null;
+    }
+
+    function forget() {
+      if (!active) return;
+      checkCurrent(activeRecord().snapshot);
+      getStorage().removeItem(active.key);
+      select('');
+    }
+
+    return {
+      read, save, clear, list, create, select, forget,
+      activeName: () => active?.name || '',
+      activeKey: () => active?.key || '',
+      activeToken: () => active?.token || '',
+      isDirty: () => dirty,
+      markDirty: () => { dirty = true; },
+      markClean: () => { dirty = false; }
+    };
+  }
+
+  if (typeof module !== 'undefined' && module.exports) module.exports = { createNotebooks };
+  if (typeof document === 'undefined') return;
+  const notebooks = createNotebooks(() => window.localStorage, () => {
+    const bytes = new Uint8Array(16);
+    window.crypto.getRandomValues(bytes);
+    return Array.from(bytes, n => n.toString(16).padStart(2, '0')).join('');
+  });
+  window.studioNotebooks = notebooks;
+  const panel = document.getElementById('learner-notebooks');
+  if (!panel) return;
+  panel.innerHTML = `
+    <label for="learner-notebook">Learner notebook</label>
+    <select id="learner-notebook" aria-describedby="notebook-privacy"></select>
+    <div class="learner-notebook-actions">
+      <button type="button" id="new-notebook" aria-expanded="false" aria-controls="new-notebook-form">New notebook</button>
+      <button type="button" id="forget-notebook" hidden>Forget this notebook</button>
+    </div>
+    <form id="new-notebook-form" hidden>
+      <label for="notebook-nickname">Choose a nickname</label>
+      <input id="notebook-nickname" type="text" autocomplete="off" maxlength="64" required>
+      <button type="submit">Create notebook</button>
+    </form>
+    <p id="notebook-privacy">Notebooks stay in this browser. Anyone using it can open them and read saved work.</p>
+    <p id="notebook-message" role="status"></p>`;
+  const select = panel.querySelector('select');
+  const form = panel.querySelector('form');
+  const nameInput = panel.querySelector('input');
+  const toggle = panel.querySelector('#new-notebook');
+  const forget = panel.querySelector('#forget-notebook');
+  const message = panel.querySelector('#notebook-message');
+
+  function render() {
+    select.replaceChildren(new Option('Shared notebook', ''));
+    forget.hidden = !notebooks.activeKey();
+    try {
+      let missing = Boolean(notebooks.activeKey());
+      for (const entry of notebooks.list()) {
+        if (entry.key === notebooks.activeKey() && entry.token !== notebooks.activeToken()) continue;
+        select.add(new Option(entry.name, entry.key));
+        if (entry.key === notebooks.activeKey()) missing = false;
+      }
+      if (missing) {
+        select.add(new Option(notebooks.activeName() + ' (unavailable)', notebooks.activeKey()));
+        forget.hidden = true;
+        message.textContent = 'The selected notebook has changed in another tab. Choose another notebook to continue.';
+      }
+    } catch {
+      message.textContent = 'This browser could not open its notebooks. You can still study here.';
+    }
+    select.value = notebooks.activeKey();
+  }
+
+  function confirmSwitch() {
+    return !notebooks.isDirty() || window.confirm('Switch notebooks and leave your unsaved changes? Cancel to keep working or use Save my place first.');
+  }
+
+  function finishSwitch() {
+    message.textContent = '';
+    form.hidden = true;
+    toggle.setAttribute('aria-expanded', 'false');
+    nameInput.value = '';
+    render();
+    window.dispatchEvent(new CustomEvent('studio:notebook-change', { detail: { name: notebooks.activeName() } }));
+  }
+
+  function showError(error) {
+    message.textContent = error instanceof DOMException ? 'This browser could not update the notebook.' : error.message;
+  }
+
+  toggle.addEventListener('click', () => {
+    form.hidden = !form.hidden;
+    toggle.setAttribute('aria-expanded', String(!form.hidden));
+    if (!form.hidden) nameInput.focus();
+  });
+  select.addEventListener('change', () => {
+    const chosen = select.value;
+    if (!confirmSwitch()) {
+      select.value = notebooks.activeKey();
+      return;
+    }
+    try {
+      notebooks.select(chosen);
+      finishSwitch();
+    } catch (error) {
+      render();
+      showError(error);
+    }
+  });
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    if (!confirmSwitch()) return;
+    try {
+      const key = notebooks.create(nameInput.value);
+      notebooks.select(key);
+      finishSwitch();
+      select.focus();
+    } catch (error) {
+      showError(error);
+    }
+  });
+  forget.addEventListener('click', () => {
+    const name = notebooks.activeName();
+    if (!window.confirm('Forget ' + name + ' and remove its saved work from this browser? Any unsaved changes in this lesson will also be lost.')) return;
+    try {
+      notebooks.forget();
+      finishSwitch();
+      message.textContent = 'Notebook removed.';
+      select.focus();
+    } catch (error) {
+      render();
+      showError(error);
+    }
+  });
+  window.addEventListener('storage', event => {
+    if (event.key === null || event.key.startsWith(prefix)) render();
+  });
+  render();
+})();
+
+;
+(() => {
+  'use strict';
+
   const byId = (id) => document.getElementById(id);
   const teacherNames = ['Maya', 'Daniel', 'Anika', 'Robin', 'Samira', 'Rafael', 'Alex', 'Elena'];
   const teacherDialog = byId('teacher-dialog');
@@ -1042,7 +1664,14 @@ dialog h2 {
   const rubric = byId('rubric');
   const takeaway = byId('takeaway');
   const saveStatus = byId('save-status');
-  const storageKey = 'open-lesson-studio.progress.v1';
+  const notebooks = window.studioNotebooks;
+  const pace = byId('pace');
+  const exampleToggle = byId('pace-example');
+  const exampleBlock = byId('worked-example');
+  const intro = byId('study-intro');
+  const cleanChecks = new Map();
+  let lastLayout = '';
+  let keptQuestion = '';
   const lessons = new Map();
   const totalLessons = Object.values(curriculum).reduce((sum, units) => sum + units.length, 0);
   let topic = 'evidence';
@@ -1058,7 +1687,7 @@ dialog h2 {
     if (!lessons.has(key)) {
       lessons.set(key, {
         step: 0,
-        attempts: currentUnit().steps.map(() => ({ tried: new Set(), selected: null, message: '', solved: false })),
+        attempts: currentUnit().steps.map(() => ({ tried: new Set(), selected: null, message: '', solved: false, hintUsed: false })),
         reflection: '',
         rubricOpen: false,
         complete: false
@@ -1066,6 +1695,58 @@ dialog h2 {
     }
     return lessons.get(key);
   }
+
+  function gesture(kind, cue) {
+    document.dispatchEvent(new CustomEvent('studio:gesture', { detail: { kind, cue } }));
+  }
+
+  function showPace(unit, lesson) {
+    const attempt = lesson.attempts[lesson.step];
+    const needsSupport = attempt && (attempt.hintUsed || [...attempt.tried].filter(i => !unit.steps[lesson.step].choices[i].correct).length >= 2);
+    const fresh = lesson.step === 0 && attempt.tried.size === 0 && !attempt.hintUsed;
+    if (fresh) lesson.practiceStart = (cleanChecks.get(topic) || 0) >= 2;
+    let mode = pace.value;
+    let note;
+    if (mode === 'auto') {
+      mode = needsSupport ? 'guided' : lesson.practiceStart ? 'practice' : 'standard';
+      if (needsSupport) note = 'Here’s a smaller step for this question. Continue whenever you’re ready.';
+      else if (mode === 'practice') note = 'You solved two checks in this subject independently. Try the question first, or open the example.';
+      else note = 'Start with the idea and an example. You can take as long as you like.';
+    } else {
+      note = {
+        guided: 'Take one idea at a time. Open the example when you’re ready.',
+        practice: 'Start with the question. You can open the explanation at any time.',
+        standard: 'Read the idea and worked example together, then try the questions.'
+      }[mode];
+    }
+    pace.dataset.effectivePace = mode;
+    const status = byId('pace-status');
+    if (status.textContent !== note) status.textContent = note;
+    const layout = [topic, level, pace.value, mode].join('/');
+    if (layout !== lastLayout) {
+      intro.open = mode !== 'practice';
+      exampleToggle.hidden = mode !== 'guided';
+      exampleBlock.hidden = mode === 'guided' && !needsSupport;
+      exampleToggle.setAttribute('aria-expanded', String(!exampleBlock.hidden));
+      exampleToggle.textContent = exampleBlock.hidden ? 'Show worked example' : 'Hide worked example';
+      lastLayout = layout;
+    }
+    const supporting = Boolean(attempt && !attempt.solved && mode === 'guided');
+    byId('pace-support').hidden = !supporting;
+    byId('pace-support-text').textContent = supporting
+      ? (attempt.hintUsed ? unit.example : unit.steps[lesson.step].hint) : '';
+  }
+
+  pace.addEventListener('change', () => {
+    notebooks.markDirty();
+    showPace(currentUnit(), currentLesson());
+  });
+  exampleToggle.addEventListener('click', () => {
+    exampleBlock.hidden = !exampleBlock.hidden;
+    exampleToggle.setAttribute('aria-expanded', String(!exampleBlock.hidden));
+    exampleToggle.textContent = exampleBlock.hidden ? 'Show worked example' : 'Hide worked example';
+    if (!exampleBlock.hidden) gesture('example', currentUnit().example);
+  });
 
   function answerFeedback(answer) {
     return (answer.correct ? 'Correct. ' : 'Try again. ') + answer.feedback;
@@ -1078,10 +1759,12 @@ dialog h2 {
       records[key] = {
         title: curriculum[subject][index].title,
         step: lesson.step,
+        practiceStart: Boolean(lesson.practiceStart),
         attempts: lesson.attempts.map(attempt => ({
           tried: [...attempt.tried],
           selected: attempt.selected,
-          hint: attempt.message.startsWith('Hint. ')
+          hint: attempt.message.startsWith('Hint. '),
+          hintUsed: attempt.hintUsed
         })),
         reflection: lesson.reflection,
         rubricOpen: lesson.rubricOpen,
@@ -1089,12 +1772,14 @@ dialog h2 {
       };
     }
     try {
-      localStorage.setItem(storageKey, JSON.stringify({
-        version: 1, teacher: teacherNames[teacherIndex], topic, level, lessons: records
+      notebooks.save(JSON.stringify({
+        version: 1, teacher: teacherNames[teacherIndex], topic, level, pace: pace.value,
+        cleanChecks: Object.fromEntries(cleanChecks), keptQuestion, lessons: records
       }));
       saveStatus.textContent = 'Saved your place and written reflections in this browser.';
-    } catch {
-      saveStatus.textContent = 'This browser could not save your place. Your open lesson is still available.';
+    } catch (error) {
+      saveStatus.textContent = error.name === 'NotebookConflict' ? error.message
+        : 'This browser could not save your place. Your open lesson is still available.';
     }
   }
 
@@ -1111,7 +1796,7 @@ dialog h2 {
     let message = '';
     if (record.hint) message = 'Hint. ' + step.hint;
     else if (answer) message = answerFeedback(answer);
-    return { tried, selected, message, solved };
+    return { tried, selected, message, solved, hintUsed: record.hintUsed === true || record.hint };
   }
 
   function restoreLesson(record, unit) {
@@ -1125,7 +1810,7 @@ dialog h2 {
         || (i > record.step && (attempt.tried.size || attempt.message)))) return null;
     if (record.step < unit.steps.length && (record.complete || record.rubricOpen || record.reflection)) return null;
     return {
-      step: record.step, attempts, reflection: record.reflection,
+      step: record.step, attempts, practiceStart: record.practiceStart === true, reflection: record.reflection,
       rubricOpen: record.rubricOpen, complete: record.complete
     };
   }
@@ -1133,7 +1818,7 @@ dialog h2 {
   function resumeSavedProgress() {
     let raw;
     try {
-      raw = localStorage.getItem(storageKey);
+      raw = notebooks.read();
     } catch {
       saveStatus.textContent = 'This browser does not allow saved progress here. You can still use the lessons.';
       return;
@@ -1152,7 +1837,11 @@ dialog h2 {
       saveStatus.textContent = 'This saved place is incompatible. A new session is open.';
       return;
     }
+    if (['auto', 'standard', 'guided', 'practice'].includes(saved.pace)) pace.value = saved.pace;
+    if (typeof saved.keptQuestion === 'string' && saved.keptQuestion.length <= 1800) keptQuestion = saved.keptQuestion;
     for (const [subject, units] of Object.entries(curriculum)) {
+      const count = saved.cleanChecks?.[subject];
+      if (Number.isInteger(count) && count >= 0 && count <= 2) cleanChecks.set(subject, count);
       units.forEach((unit, index) => {
         const key = subject + '/' + index;
         const record = restoreLesson(saved.lessons[key], unit);
@@ -1165,6 +1854,7 @@ dialog h2 {
     }
     const index = teacherNames.indexOf(saved.teacher);
     if (index >= 0) selectTeacher(index);
+    if (lessons.has(topic + '/' + level)) byId('classroom').dataset.resumedLesson = currentUnit().title;
     saveStatus.textContent = lessons.size === Object.keys(saved.lessons).length
       ? 'Resumed your saved place. Choose Save my place again to keep further changes.'
       : 'Opened the saved lessons that still match this edition. Other entries were skipped.';
@@ -1180,6 +1870,7 @@ dialog h2 {
     byId('teacher-name').textContent = teacherNames[index];
     byId('teacher-line').textContent = 'Your virtual teacher';
     placePortrait(byId('teacher-avatar'), index);
+    document.dispatchEvent(new CustomEvent('studio:teacher', { detail: {index, name: teacherNames[index]} }));
     Array.from(teacherGrid.children).forEach((button, i) => {
       button.classList.toggle('is-active', i === index);
       button.setAttribute('aria-pressed', String(i === index));
@@ -1199,6 +1890,7 @@ dialog h2 {
     label.textContent = name;
     button.append(portrait, label);
     button.addEventListener('click', () => {
+      notebooks.markDirty();
       selectTeacher(index);
       teacherDialog.close();
     });
@@ -1243,11 +1935,17 @@ dialog h2 {
       button.textContent = answer.text;
       button.addEventListener('click', () => {
         if (attempt.solved) return;
+        notebooks.markDirty();
+        if (pace.dataset.effectivePace === 'guided') attempt.hintUsed = true;
+        const independent = answer.correct && !attempt.hintUsed && attempt.tried.size === 0;
+        cleanChecks.set(topic, independent ? Math.min(2, (cleanChecks.get(topic) || 0) + 1) : 0);
         attempt.tried.add(index);
         attempt.selected = index;
         attempt.solved = answer.correct;
         attempt.message = answerFeedback(answer);
         updateAnswers(step, attempt);
+        showPace(unit, lesson);
+        gesture(answer.correct ? 'correct' : 'hint', answer.feedback);
       });
       return button;
     });
@@ -1292,6 +1990,7 @@ dialog h2 {
     hint.hidden = reflecting;
     takeaway.hidden = !reflecting;
     rubric.hidden = !reflecting || !lesson.rubricOpen;
+    showPace(unit, lesson);
     if (!reflecting) {
       renderCheck(unit, lesson);
       return;
@@ -1309,8 +2008,10 @@ dialog h2 {
 
   function selectTopic(selected) {
     if (Object.hasOwn(curriculum, selected)) {
+      if (topic !== selected) notebooks.markDirty();
       topic = selected;
       renderLesson();
+      gesture('question', currentUnit().question);
     }
   }
   topics.forEach((button) => {
@@ -1318,8 +2019,10 @@ dialog h2 {
   });
   subjectPicker?.addEventListener('change', () => selectTopic(subjectPicker.value));
   levelSelect.addEventListener('change', () => {
+    notebooks.markDirty();
     level = Number(levelSelect.value);
     renderLesson();
+    gesture('question', currentUnit().question);
   });
   hint.addEventListener('click', () => {
     const unit = currentUnit();
@@ -1327,15 +2030,22 @@ dialog h2 {
     const step = unit.steps[lesson.step];
     const attempt = lesson.attempts[lesson.step];
     if (!step || attempt.solved) return;
+    notebooks.markDirty();
+    cleanChecks.set(topic, 0);
+    attempt.hintUsed = true;
     attempt.message = 'Hint. ' + step.hint;
     feedback.textContent = attempt.message;
+    showPace(unit, lesson);
+    gesture('hint', step.hint);
   });
   reflection.addEventListener('input', () => {
+    notebooks.markDirty();
     currentLesson().reflection = reflection.value;
   });
   showRubric.setAttribute('aria-controls', 'rubric');
   showRubric.addEventListener('click', () => {
     const lesson = currentLesson();
+    notebooks.markDirty();
     lesson.rubricOpen = !lesson.rubricOpen;
     updateRubric(currentUnit(), lesson);
   });
@@ -1352,7 +2062,10 @@ dialog h2 {
       if (lesson.complete) return;
       lesson.complete = true;
     }
+    notebooks.markDirty();
     renderLesson();
+    gesture(lesson.complete ? 'correct' : 'question', lesson.complete ? currentUnit().takeaway :
+      (currentUnit().steps[lesson.step]?.prompt || currentUnit().reflect));
     if (lesson.complete) byId('step-label').focus();
     else if (lesson.step < currentUnit().steps.length) prompt.focus();
     else byId('reflect-prompt').focus();
@@ -1360,15 +2073,57 @@ dialog h2 {
   byId('save-progress')?.addEventListener('click', saveProgress);
   byId('clear-progress')?.addEventListener('click', () => {
     try {
-      localStorage.removeItem(storageKey);
+      notebooks.clear();
       saveStatus.textContent = 'Cleared the saved copy from this browser. Your open lesson is still available.';
-    } catch {
-      saveStatus.textContent = 'This browser did not allow the saved copy to be cleared.';
+    } catch (error) {
+      saveStatus.textContent = error.name === 'NotebookConflict' ? error.message
+        : 'This browser did not allow the saved copy to be cleared.';
     }
   });
   byId('print-lesson')?.addEventListener('click', () => window.print());
-  if (saveStatus) resumeSavedProgress();
-  renderLesson();
+  const revisit = byId('revisit-question');
+  function showKeptQuestion() {
+    revisit.hidden = !keptQuestion;
+    revisit.textContent = keptQuestion ? 'Revisit: ' + keptQuestion : '';
+  }
+  byId('keep-question').addEventListener('click', () => {
+    const value = byId('study-query').value.trim();
+    if (!value) {
+      byId('study-query').reportValidity();
+      return;
+    }
+    keptQuestion = value.slice(0, 1800);
+    showKeptQuestion();
+    notebooks.markDirty();
+    byId('question-note').textContent = 'Added to this notebook. Use Save my place to keep it for next time.';
+  });
+  revisit.addEventListener('click', () => {
+    byId('study-query').value = keptQuestion;
+    byId('study-question-form').requestSubmit();
+    byId('study-query').focus();
+  });
+
+  function openNotebook() {
+    lessons.clear();
+    cleanChecks.clear();
+    topic = 'evidence';
+    level = 0;
+    pace.value = 'auto';
+    lastLayout = '';
+    keptQuestion = '';
+    saveStatus.textContent = '';
+    delete byId('classroom').dataset.resumedLesson;
+    byId('question-note').textContent = '';
+    byId('reflection').value = '';
+    document.querySelector('.bean-counter__reset')?.click();
+    selectTeacher(0);
+    resumeSavedProgress();
+    renderLesson();
+    showKeptQuestion();
+    notebooks.markClean();
+  }
+  window.addEventListener('studio:notebook-change', openNotebook);
+  openNotebook();
 })();
 
 ;
@@ -1549,6 +2304,106 @@ dialog h2 {
 ;
 (() => {
   const byId = id => document.getElementById(id);
+  const question = byId('study-query');
+  const results = byId('study-result');
+  const subject = byId('subject-picker');
+  const level = byId('level');
+  const common = new Set(('a about after all an and any are as at before be by can could did do does for from had has have how i in into is it its learn lesson like me my of on or our please should some than that the their them there these they this those to was we what when where which who why will with would you your').split(' '));
+  function words(text) {
+    const tokens = text.toLocaleLowerCase('en-GB').match(/[\p{L}\p{N}]+/gu) || [];
+    const meaningful = tokens.filter(word => word.length > 1 && !common.has(word));
+    const normalized = meaningful.map(word => {
+      const plural = word.length > 4 && word.endsWith('s') && !word.endsWith('ss');
+      return plural ? word.slice(0, -1) : word;
+    });
+    return [...new Set(normalized)];
+  }
+  let lastMatch;
+  const entries = [];
+  const frequency = new Map();
+  for (const option of subject.options) {
+    curriculum[option.value].forEach((unit, index) => {
+      const titleTerms = new Set(words(unit.title + ' ' + unit.question + ' ' + option.text));
+      const bodyTerms = new Set(words([unit.teaching, unit.example, unit.takeaway, ...unit.steps.map(step => step.prompt)].join(' ')));
+      const all = new Set([...titleTerms, ...bodyTerms]);
+      all.forEach(word => frequency.set(word, (frequency.get(word) || 0) + 1));
+      entries.push({key: option.value, index, unit, titleTerms, bodyTerms});
+    });
+  }
+
+  function append(tag, text) {
+    const el = document.createElement(tag);
+    el.textContent = text;
+    results.append(el);
+    return el;
+  }
+  function show(entry, query) {
+    const option = Array.from(subject.options).find(option => option.value === entry.key);
+    append('h3', entry.unit.title);
+    append('small', 'From the written lesson · ' + option.text + ' · ' + level.options[entry.index].text);
+    const score = passage => words(passage).filter(word => query.includes(word)).length;
+    const passage = score(entry.unit.example) > score(entry.unit.teaching) ? entry.unit.example : entry.unit.teaching;
+    append('p', passage);
+    if (entry.key !== subject.value || entry.index !== Number(level.value)) {
+      const button = append('button', 'Open this lesson');
+      button.type = 'button';
+      button.addEventListener('click', () => {
+        subject.value = entry.key;
+        subject.dispatchEvent(new Event('change', {bubbles: true}));
+        level.value = String(entry.index);
+        level.dispatchEvent(new Event('change', {bubbles: true}));
+        byId('classroom').focus();
+      });
+    }
+  }
+
+  byId('study-question-form').addEventListener('submit', event => {
+    event.preventDefault();
+    const input = question.value.trim();
+    if (!input) return;
+    results.replaceChildren();
+    const query = words(input);
+    const current = entries.find(entry => entry.key === subject.value && entry.index === Number(level.value));
+    if (/^(why|how|what do you mean|can you explain|show me an example|tell me more)[\s?.!]*$/i.test(input)) {
+      const related = lastMatch || current;
+      append('h3', 'From the written lesson · ' + related.unit.title);
+      append('p', related.unit.example);
+      append('p', related.unit.takeaway);
+      return;
+    }
+    const minimumMatches = Math.min(2, query.length);
+    const found = entries.map(entry => {
+      let score = 0;
+      let matches = 0;
+      for (const w of query) {
+        if (!entry.titleTerms.has(w) && !entry.bodyTerms.has(w)) continue;
+        const importance = Math.log((entries.length + 1) / (frequency.get(w) + 1));
+        matches++;
+        score += importance * (entry.titleTerms.has(w) ? 2 : 1);
+      }
+      return { entry, score, matches };
+    }).filter(hit => hit.score >= 2 && hit.matches >= minimumMatches);
+    const ranked = hit => hit.score + (hit.entry.index === Number(level.value) ? 1.6 : 0) + (hit.entry === current ? 0.7 : 0);
+    found.sort((a, b) => ranked(b) - ranked(a));
+    lastMatch = found[0]?.entry;
+    if (lastMatch) show(lastMatch, query);
+    else append('p', 'I couldn’t find a close match in the written lessons. Try a topic word, or take the question to the local AI teacher or a person studying with you.');
+  });
+  function reset() {
+    lastMatch = undefined;
+    results.replaceChildren();
+    question.value = '';
+    byId('question-note').textContent = '';
+  }
+  window.addEventListener('studio:notebook-change', reset);
+  subject.addEventListener('change', reset);
+  level.addEventListener('change', reset);
+  byId('topics').addEventListener('click', reset);
+})();
+
+;
+(() => {
+  const byId = id => document.getElementById(id);
   const panel = byId('tutor-panel');
   const status = byId('tutor-status');
   const form = byId('tutor-form');
@@ -1559,6 +2414,8 @@ dialog h2 {
   let checking = false;
   let enabled = false;
   let controller;
+  let previous;
+  const followup = byId('use-previous');
   form.hidden = true;
   const offline = 'You can use every written lesson and worksheet offline. For extra questions, open the classroom from its local AI server with a model installed.';
   status.textContent = offline;
@@ -1579,13 +2436,25 @@ dialog h2 {
     form.hidden = !enabled;
   }
   panel.addEventListener('toggle', refresh);
+  byId('study-to-tutor').addEventListener('click', () => {
+    const source = byId('study-query');
+    if (!source.value.trim()) { source.reportValidity(); return; }
+    question.value = source.value.trim();
+    panel.open = true;
+    if (enabled) question.focus();
+    else panel.querySelector('summary').focus();
+  });
   function resetQuestion() {
     controller?.abort();
     controller = undefined;
+    previous = undefined;
+    followup.checked = false;
+    byId('followup-option').hidden = true;
     question.value = '';
     answer.textContent = '';
     submit.disabled = false;
   }
+  window.addEventListener('studio:notebook-change', resetQuestion);
   byId('subject-picker').addEventListener('change', resetQuestion);
   byId('topics').addEventListener('click', resetQuestion);
   byId('level').addEventListener('change', resetQuestion);
@@ -1601,12 +2470,25 @@ dialog h2 {
     try {
       const response = await fetch('/api/tutor', {
         method: 'POST', headers: {'Content-Type': 'application/json'}, signal: current.signal,
-        body: JSON.stringify({question:input, subject:byId('subject-picker').value, level:byId('level').selectedOptions[0].text, teacher:byId('teacher-name').textContent})
+        body: JSON.stringify({
+          question: input,
+          subject: byId('subject-picker').value,
+          level: byId('level').selectedOptions[0].text,
+          teacher: byId('teacher-name').textContent,
+          pace: byId('pace')?.dataset.effectivePace || 'standard',
+          previous: followup.checked ? previous : undefined,
+        })
       });
       if (!response.ok) throw new Error('Unavailable');
       const result = await response.json();
       if (typeof result.answer !== 'string' || !result.answer.trim()) throw new Error('Empty reply');
-      if (controller === current) answer.textContent = 'Local AI teacher\n\n' + result.answer;
+      if (controller === current) {
+        answer.textContent = 'Local AI teacher\n\n' + result.answer;
+        previous = { question: input, answer: result.answer.slice(0, 2400) };
+        byId('followup-option').hidden = false;
+        followup.checked = false;
+        question.value = '';
+      }
     } catch {
       if (controller === current) answer.textContent = 'The model could not finish that answer. You can try again or continue with the written lesson.';
     } finally {
@@ -1617,6 +2499,308 @@ dialog h2 {
       }
     }
   });
+})();
+
+;
+// Original classroom illustrations, in the same order as the portrait chooser.
+// Each head uses the same 100 × 112 drawing space so the stage can animate the figure.
+const studioTeacherArt = (() => {
+  function path(shape, fill, extra = '') {
+    return '<path d="' + shape + '" fill="' + fill + '" ' + extra + '/>';
+  }
+  function line(shape, colour, width, opacity = 1) {
+    return path(shape, 'none', 'stroke="' + colour + '" stroke-width="' + width + '" stroke-opacity="' + opacity + '" stroke-linecap="round" stroke-linejoin="round"');
+  }
+  function oval(x, y, rx, ry, colour) {
+    return '<ellipse cx="' + x + '" cy="' + y + '" rx="' + rx + '" ry="' + ry + '" fill="' + colour + '"/>';
+  }
+  function curls(points, shadow, light) {
+    return points.map(([x,y,r]) => oval(x,y,r,r*.91,shadow) +
+      line('M'+(x-r*.6)+' '+y+'q0 -'+(r*.9)+' '+(r*.8)+' -'+(r*.65),light,1,.7)).join('');
+  }
+  function glasses(round, frame) {
+    const lenses = round
+      ? 'M24 51C26 44 42 43 45 49C48 58 39 62 32 60C26 59 23 55 24 51ZM54 49C59 44 73 44 76 50C78 57 69 62 61 60C55 59 53 54 54 49Z'
+      : 'M24 48Q33 44 45 47L45 54Q43 61 32 59Q26 58 25 54ZM54 47Q64 44 76 47L74 55Q71 61 61 59Q55 59 54 54Z';
+    return path(lenses, 'none', 'stroke="'+frame+'" stroke-width="1.45"') +
+      line('M45 50Q50 47 54 50M23 50L19 47M76 49L80 46',frame,1.35);
+  }
+  const longWaves = path('M20 72C7 72 9 61 13 54C7 45 17 38 16 30C14 16 30 6 45 7C63 2 84 13 83 29C92 37 86 45 91 53C97 65 87 70 90 78C92 88 80 93 72 89L24 91C14 96 7 87 11 79Z','#302725') +
+    line('M17 44Q22 39 21 31Q18 23 27 17M13 78Q22 72 17 64M83 46Q79 54 85 61Q89 68 83 76','#796152',1.6,.65);
+  const curlsTop = path('M18 41C12 23 23 12 35 11C44 3 73 7 80 20L81 40L74 42L72 29Q58 30 45 26Q31 31 24 38Z','#302a28');
+  const faces = [
+    {
+      name:'Maya',shirt:'#c68a36',shirtDark:'#97652e',trim:'#efd48d',skin:'#a67150',skinShade:'#77513f',lip:'#75453d',hair:'#302b29',earrings:true,
+      face:'M21 39Q20 17 49 16Q76 15 79 39L77 62Q73 83 52 87Q32 85 24 70Z',
+      back:path('M15 54Q5 47 13 39Q7 28 19 22Q17 13 31 12Q38 2 52 9Q63 4 72 11Q86 10 85 24Q94 31 84 40L81 55Z','#292625'),
+      front:path('M17 47Q13 22 26 16Q49 3 72 13Q85 17 80 37L76 45L72 29Q65 27 61 21Q52 29 40 26Q32 34 25 35L23 49Z','#302b29') +
+        curls([[17,32,6],[19,24,7],[26,18,8],[33,13,7],[41,10,7],[49,14,7],[57,12,6],[65,15,7],[74,19,6],[80,25,6],[19,39,5],[25,29,6],[31,24,5],[39,21,6],[49,20,5],[59,20,5]],'#302b29','#615044'),
+    },
+    {
+      name:'Daniel',shirt:'#477291',shirtDark:'#314f6a',trim:'#c1ced2',skin:'#deb28c',skinShade:'#b1856b',lip:'#a46b60',hair:'#47413c',glasses:glasses(true,'#5a574e'),mature:true,
+      face:'M21 40Q20 16 49 15Q78 17 79 40L76 65Q70 84 53 87Q30 87 24 67Z',
+      front:path('M18 51L16 36Q13 21 27 16Q35 5 51 8Q69 5 77 16Q86 23 81 42L77 51L74 32Q66 25 61 19Q46 29 32 31Q25 35 23 48L22 55Z','#423e39')+
+        line('M18 35Q21 26 33 23Q49 20 58 13M22 32Q31 25 42 24M62 15Q71 16 77 26M76 32L79 40','#9a9386',2,.8),
+    },
+    {
+      name:'Anika',shirt:'#39435a',shirtDark:'#293145',trim:'#a9b8ca',skin:'#c48a61',skinShade:'#986746',lip:'#a15649',hair:'#332824',earrings:true,teeth:true,
+      face:'M22 41Q21 18 49 16Q75 16 78 37L76 62Q72 80 52 88Q31 84 24 65Z',back:longWaves,
+      front:path('M17 52Q18 37 16 33Q14 18 29 10Q45 1 56 10Q69 4 82 21Q85 30 82 43L78 48Q79 28 59 21L54 16Q48 26 33 33Q23 38 19 55Z','#302624')+
+        line('M22 33Q25 23 34 20Q46 16 50 11M56 13Q68 13 76 26','#6d5447',1.8),
+    },
+    {
+      name:'Robin',shirt:'#475a6b',shirtDark:'#303f4c',trim:'#c1d2db',skin:'#e4b59e',skinShade:'#c28f79',lip:'#a66d62',hair:'#827e72',mature:true,
+      face:'M21 41Q19 14 49 13Q77 12 79 39L75 67Q70 85 51 88Q30 86 24 68Z',
+      front:path('M19 53Q13 37 20 26Q21 15 33 12Q48 4 62 10Q77 11 82 28L80 49L76 49L74 30Q71 19 63 20Q61 15 55 17Q44 14 38 20Q28 20 25 36L23 53Z','#99988b')+
+        line('M23 28Q27 17 37 16M35 14Q49 9 58 13M65 14Q76 16 78 25','#d6d0bf',2.1),
+      beard:path('M25 59Q26 68 33 71Q37 66 46 68Q50 70 53 68Q60 66 67 70Q72 66 76 58L74 71Q67 85 52 88Q36 87 28 75ZM35 74Q51 83 66 73Q60 67 53 72Q48 70 44 71Z','#a39d8d','fill-rule="evenodd"')+
+        line('M31 75L35 80M65 80L69 76M42 84Q49 87 58 84','#dfd6c0',1.45,.8),
+    },
+    {
+      name:'Samira',shirt:'#d7c8ac',shirtDark:'#ac9b82',trim:'#2b6068',skin:'#dba980',skinShade:'#af8064',lip:'#aa6d5f',hair:'#4b362d',
+      face:'M23 40Q24 17 50 17Q76 18 77 40L75 63Q70 79 51 86Q31 81 25 65Z',
+      back:path('M8 100Q14 89 13 72L14 43Q12 20 29 12Q40 2 54 6Q80 6 85 32Q90 48 85 65Q83 81 93 97Q82 104 61 109L28 110Z','#24565d'),
+      front:path('M12 87Q21 75 18 55Q16 30 28 18Q37 7 51 9Q74 8 81 29L86 53Q78 68 78 74Q75 88 63 95Q43 103 28 93Q18 99 12 98ZM23 45Q24 29 34 25Q48 17 58 22Q73 27 75 44L74 62Q71 78 52 85Q37 83 28 69Z','#275b61','fill-rule="evenodd"')+
+        line('M18 76Q24 70 22 54M24 32Q34 15 53 16M77 75Q73 90 58 96Q45 101 33 98M29 91Q41 99 50 99','#4c8080',2.2),
+    },
+    {
+      name:'Rafael',shirt:'#b2694d',shirtDark:'#8f503d',trim:'#f1d4b2',skin:'#b87c56',skinShade:'#925f44',lip:'#95594f',hair:'#382c27',teeth:true,
+      face:'M21 39Q22 16 50 16Q76 16 79 40L77 65Q72 83 54 88Q32 86 24 68Z',
+      front:curlsTop+curls([[21,29,5],[24,23,6],[30,19,6],[36,16,6],[44,15,6],[50,13,6],[57,14,7],[65,15,6],[72,19,6],[77,24,5],[80,29,4]],'#302923','#554337'),
+      beard:path('M23 55L27 65Q30 71 34 71Q37 65 47 66L51 68Q60 64 67 69Q73 67 77 54L76 67Q71 87 54 89Q35 87 27 74ZM35 73Q48 83 65 73Q60 69 54 71L49 73Q42 70 35 73Z','#49362e','fill-rule="evenodd"'),
+    },
+    {
+      name:'Alex',shirt:'#527264',shirtDark:'#384e42',trim:'#bac8a3',skin:'#cb9872',skinShade:'#a5775e',lip:'#986356',hair:'#3a302b',glasses:glasses(false,'#726650'),earrings:true,
+      face:'M22 42Q21 16 51 15Q76 16 78 40L75 67Q69 80 52 88Q34 84 25 68Z',
+      front:path('M18 50Q12 34 20 23Q22 10 36 10Q52 3 67 11Q78 10 83 22Q84 35 78 45L76 52L73 38L72 30Q64 24 65 20Q54 28 38 29Q27 36 24 48Z','#443a32')+
+        curls([[19,27,5],[22,19,7],[29,16,7],[36,14,8],[44,10,7],[51,12,7],[57,9,6],[63,12,6],[69,16,6],[74,20,5],[29,25,6],[39,21,7],[48,20,5]],'#342d28','#645347')+
+        line('M77 31L76 42M80 32L78 39','#897969',1.4,.8),
+    },
+    {
+      name:'Elena',shirt:'#79768d',shirtDark:'#585a72',trim:'#e7c598',skin:'#c99378',skinShade:'#9f715b',lip:'#a2615b',hair:'#554c45',earrings:true,mature:true,
+      face:'M21 40Q21 17 49 16Q76 17 79 39L76 65Q69 82 52 86Q31 84 24 68Z',
+      back:path('M13 87Q5 80 12 71Q6 66 13 58Q8 50 15 41Q15 20 28 13Q43 4 58 10Q79 8 84 29Q82 41 89 51Q95 59 88 66Q98 79 88 86Q81 94 67 88L29 90Q20 97 13 87Z','#57534f')+
+        line('M14 69Q22 63 18 56M14 84Q25 81 22 72M86 79Q91 74 84 67M83 45Q80 54 85 61','#9d9a90',2.1),
+      front:path('M16 54Q10 27 23 17Q37 5 50 9Q70 3 81 21Q88 35 81 50L77 51Q80 33 66 26Q60 24 57 17Q49 29 33 32Q21 40 19 55Z','#57524d')+
+        line('M20 35Q26 25 39 23Q49 19 54 13M24 26Q36 12 49 13M58 13Q68 14 73 20M64 20Q79 25 80 38','#b1aba0',2.2),
+    },
+  ];
+
+  function head(person) {
+    const {skin,skinShade,hair,lip} = person;
+    const art = [
+      person.back || '',
+      path('M36 73Q42 90 33 101L23 106Q43 116 58 110L78 104L65 98Q59 88 65 74Z',skin),
+      path('M37 79Q49 92 62 80L61 89Q55 98 39 98Z',skinShade),
+      oval(22,56,5.6,9.2,skin),oval(77,55,5.4,9,skin),
+      line('M20 54Q24 51 24 59M76 58Q76 51 80 53',skinShade,1.4),
+      path(person.face,skin,'stroke="'+skinShade+'" stroke-width=".9"'),
+      path('M22 43Q24 59 30 68Q37 80 49 84Q64 84 73 73Q66 84 53 87Q34 84 26 72Q23 66 22 59Z',skinShade,'opacity=".55"'),
+      person.beard || '',
+      line('M30 44Q36 40 43 43M56 42Q63 38 70 42',hair,2.6),
+      path('M29 51Q36 46 43 50Q38 56 31 53Z','#fff5e4'),
+      path('M55 50Q62 45 70 49Q65 55 58 53Z','#fff5e4'),
+      oval(36.7,50.9,2.55,2.9,'#3c302a'),oval(62.9,50.2,2.55,2.9,'#3c302a'),
+      oval(37.3,50.0,.74,.74,'#fff2d7'),oval(63.6,49.4,.74,.74,'#fff2d7'),
+      line('M29 51Q36 46 43 50M55 50Q62 45 70 49',hair,1.45),
+      line('M49 51Q49 56 46 61Q48 64 52 63',skinShade,1.6),
+      person.teeth
+        ? path('M36 70Q44 73 51 72Q59 72 66 67Q61 79 52 80Q42 80 36 70Z',lip)+path('M39 71Q53 76 64 69Q59 75 52 76Q44 76 39 71Z','#fff3df')
+        : line('M37 71Q50 79 64 69',lip,2.3)+line('M45 77Q51 79 57 76',lip,1.1,.7),
+      person.mature ? line('M28 56L32 58M66 55L70 53M32 66Q30 68 31 71M68 62Q70 65 69 68',skinShade,.85,.85) : '',
+      person.earrings ? line('M20 62Q16 64 20 68Q23 69 24 65M77 62Q81 63 78 67Q75 68 74 65','#c5a165',1.6) : '',
+      person.front,
+      person.glasses || '',
+    ];
+    return art.join('');
+  }
+  return faces.map(person => ({
+    name:person.name, shirt:person.shirt, shirtDark:person.shirtDark, trim:person.trim,
+    skin:person.skin, skinShade:person.skinShade, head:head(person),
+  }));
+})();
+
+;
+(() => {
+  const byId = id => document.getElementById(id);
+  const stage = byId('teacher-stage');
+  const opener = byId('open-teacher-stage');
+  const actor = byId('stage-actor');
+  const motionButton = byId('stage-motion');
+  const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const gestures = {
+    welcome: {pose: 'wave', action: 'waves hello', label: 'Today’s question'},
+    example: {pose: 'point', action: 'points to the worked example', label: 'Worked example'},
+    hint: {pose: 'point', action: 'points to the hint', label: 'A hint to try'},
+    correct: {pose: 'nod', action: 'nods in agreement', label: 'Feedback'},
+    question: {pose: 'listen', action: 'listens while you think', label: 'Your turn'}
+  };
+  let teacher;
+  let lastCue;
+  let lastGesture = 'welcome';
+  let movement = !motionPreference.matches;
+  let customMovement = false;
+
+  // Artwork and palette are bundled studio assets. Lesson text is assigned with textContent.
+  function drawTeacher(profile) {
+    actor.style.setProperty('--coat', profile.shirt);
+    actor.style.setProperty('--coat-shadow', profile.shirtDark);
+    actor.style.setProperty('--trim', profile.trim);
+    actor.style.setProperty('--skin', profile.skin);
+    actor.style.setProperty('--skin-shadow', profile.skinShade);
+    actor.innerHTML = `
+      <defs>
+        <linearGradient id="stage-sun" x2="0.9" y2="1">
+          <stop stop-color="#f3edcf"/><stop offset="1" stop-color="#ccdec9"/>
+        </linearGradient>
+        <linearGradient id="stage-coat" x1="0" y1="0" x2="1" y2="1">
+          <stop stop-color="var(--coat)"/><stop offset=".56" stop-color="var(--coat)"/><stop offset="1" stop-color="var(--coat-shadow)"/>
+        </linearGradient>
+      </defs>
+      <g opacity=".85">
+        <path d="M9 159V74a48 48 0 0 1 96 0v85" fill="url(#stage-sun)"/>
+        <path d="M14 159v-27q11-22 24-15 10-23 26-13 8-12 18-9l17 2v62" fill="#aec5a7"/>
+        <path d="M55 29v129m-44-75h87" fill="none" stroke="#f4f1dd" stroke-width="4"/>
+      </g>
+      <ellipse cx="107" cy="171" rx="66" ry="5" fill="#abc3aa" opacity=".55"/>
+      <path d="M80 100q9-6 20-7l20 2q15 2 23 14 8 14 9 53l-93 1q1-44 10-54z" fill="url(#stage-coat)"/>
+      <path d="M73 107q-10 8-15 24l-7 18q-3 9 4 12 8 3 14-8l13-22" fill="var(--coat-shadow)"/>
+      <path d="M60 151q15 1 31-4l3 9q-19 8-34 6-7 0-8-6 0-4 8-5" fill="var(--coat)"/>
+      <path d="M91 147q8-4 13-3l7 2q2 2 0 3l-9-1 10 4q2 2-1 3l-11-2q-4 2-8 2z" fill="var(--skin)"/>
+      <path d="M89 147l3-1 3 10-4 1z" fill="var(--trim)"/>
+      <path d="M97 96q8 9 20 0l6 4-12 14-17-15z" fill="var(--trim)"/>
+      <g transform="translate(65 13) scale(.84)">
+        <g class="stage-head">${profile.head}</g>
+      </g>
+      <path d="M92 97l14 11-8 7-8-14m27-4-9 11 7 6 8-13" fill="var(--coat-shadow)"/>
+      <path d="M108 111v30" stroke="var(--trim)" opacity=".48" stroke-width="1.2"/>
+      <g transform="translate(134 104)">
+        <g class="stage-upper">
+          <path d="M-7-3q8-9 15 0 3 8 2 18L8 33q-6 6-13 1L-8 9q-1-6 1-12z" fill="url(#stage-coat)"/>
+          <g transform="translate(2 30)">
+            <g class="stage-lower">
+              <path d="M-7-3q8-6 14 0l-1 28q-4 4-10 1z" fill="var(--coat)"/>
+              <path d="M-4 23q5 1 10-1l-.2 5q-5 2-10 0z" fill="var(--trim)"/>
+              <g transform="translate(1 27)">
+                <g class="stage-hand">
+                  <path class="stage-open-hand" d="M-4-1q4 1 8 0l2 7 5 4q3 3 1 5-1 1-3-1l-3-2-1 9q-.5 3-2 3-2 0-2-2l-.1-4-.7 6q-.5 3-2 2-1-.5-1-3l-.2-5-1 3q-1 2-2 1-1-.5-1-3l1-10z" fill="var(--skin)"/>
+                  <path class="stage-point-hand" d="M-4-1q4 1 8 0l2 6q3 1 4 4l-.4 4q-.4 2-3 1l-1 3q-1 2-3 1l-1-2L0 28q0 3-2 3-2 0-2-3l-.3-14q-2-4-1-8z" fill="var(--skin)"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <path d="M28 164q53-3 111-1l20 1-1 3H28z" fill="#ae8160"/>
+      <path d="M40 167h110l-3 6H43z" fill="#98755a"/>
+      <path d="M68 161l21-2 16 3-19 2z" fill="#f6f0d9"/>
+    `;
+  }
+
+  function selectTeacher(index) {
+    teacher = studioTeacherArt[index] || studioTeacherArt[0];
+    drawTeacher(teacher);
+    byId('stage-name').textContent = 'In class with ' + teacher.name;
+    updateGreeting();
+    opener.textContent = stage.hidden ? 'Meet ' + teacher.name : 'Hide teacher view';
+    if (!stage.hidden) perform('welcome');
+  }
+
+  function updateGreeting() {
+    const learner = window.studioNotebooks?.activeName() || '';
+    const title = byId('lesson-title').textContent.trim();
+    if (learner && title && byId('classroom').dataset.resumedLesson === title) {
+      byId('stage-greeting').textContent = 'Welcome back, ' + learner + '. Your notebook is open at “' + title + '”.';
+      return;
+    }
+    const hello = learner ? 'Hello, ' + learner + '.' : 'Hello there.';
+    byId('stage-greeting').textContent = title ? hello + ' Let’s explore “' + title + '” together.' : hello;
+  }
+
+  function syncMotion() {
+    actor.dataset.motion = movement ? 'on' : 'off';
+    motionButton.setAttribute('aria-pressed', String(movement));
+    motionButton.textContent = movement ? 'Movement on' : 'Movement off';
+  }
+
+  function perform(kind) {
+    lastGesture = kind;
+    const gesture = gestures[kind];
+    actor.dataset.playing = 'false';
+    actor.dataset.phase = gesture.pose;
+    if (movement) {
+      // Reset a finished or interrupted gesture so repeated cues can be replayed.
+      actor.getBoundingClientRect();
+      actor.dataset.playing = 'true';
+    }
+    byId('stage-action').textContent = teacher.name + ' ' + gesture.action + '.';
+  }
+
+  function activeCue() {
+    const title = byId('lesson-title').textContent;
+    if (lastCue?.title === title) return lastCue;
+    return {kind: 'welcome', cue: byId('lesson-question').textContent};
+  }
+
+  function board(cue) {
+    byId('stage-board-label').textContent = gestures[cue.kind].label;
+    byId('stage-cue').textContent = cue.cue;
+  }
+
+  function toggleStage() {
+    stage.hidden = !stage.hidden;
+    opener.setAttribute('aria-expanded', String(!stage.hidden));
+    opener.textContent = stage.hidden ? 'Meet ' + teacher.name : 'Hide teacher view';
+    if (stage.hidden) {
+      actor.dataset.playing = 'false';
+      return;
+    }
+    updateGreeting();
+    board(activeCue());
+    perform('welcome');
+  }
+  opener.addEventListener('click', toggleStage);
+  byId('stage-close').addEventListener('click', () => {
+    toggleStage();
+    opener.focus({preventScroll: true});
+  });
+  byId('stage-wave').addEventListener('click', () => perform('welcome'));
+  byId('stage-replay').addEventListener('click', () => perform(lastGesture));
+  motionButton.addEventListener('click', () => {
+    customMovement = true;
+    movement = !movement;
+    syncMotion();
+    perform(lastGesture);
+  });
+  motionPreference.addEventListener('change', () => {
+    if (customMovement) return;
+    movement = !motionPreference.matches;
+    syncMotion();
+    actor.dataset.playing = 'false';
+  });
+  document.addEventListener('studio:teacher', event => {
+    selectTeacher(event.detail.index);
+  });
+  document.addEventListener('studio:gesture', event => {
+    const { kind, cue } = event.detail;
+    if (!Object.hasOwn(gestures, kind) || typeof cue !== 'string' || !cue.trim()) return;
+    lastCue = {kind, cue, title: byId('lesson-title').textContent};
+    if (!stage.hidden) {
+      updateGreeting();
+      board(lastCue);
+      perform(kind);
+    }
+  });
+  window.addEventListener('studio:notebook-change', () => {
+    lastCue = undefined;
+    updateGreeting();
+    if (!stage.hidden) {
+      board(activeCue());
+      perform('welcome');
+    }
+  });
+  syncMotion();
+  selectTeacher(studioTeacherArt.findIndex(profile => profile.name === byId('teacher-name').textContent));
 })();
 </script>
   </body>

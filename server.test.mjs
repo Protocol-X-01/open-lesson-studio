@@ -90,6 +90,28 @@ test('a Primary evidence follow-up includes Mia’s authored example in the mock
   assert.match(payload.lesson.practicePrompts[0], /Mia/);
 });
 
+test('the chosen pace changes the teaching instruction while legacy requests keep the standard pace', async t => {
+  const { post, calls } = await setup(t);
+  const cases = [
+    [undefined, /then offer one small practice question/],
+    ['standard', /then offer one small practice question/],
+    ['guided', /Explain one small step.*Ask one brief question.*wait for the learner/],
+    ['practice', /Give a concise answer.*one new challenge.*wait for the learner/],
+  ];
+  let legacy;
+  for (const [pace, expected] of cases) {
+    const fields = pace ? { ...input, pace } : input;
+    assert.equal((await post(fields)).status, 200);
+    const messages = calls.at(-1).body.messages;
+    assert.match(messages[0].content, expected);
+    assert.deepEqual(JSON.parse(messages[1].content), {
+      subject: input.subject, teacher: input.teacher, question: input.question,
+    });
+    if (!pace) legacy = messages[0].content;
+    if (pace === 'standard') assert.equal(messages[0].content, legacy);
+  }
+});
+
 test('invalid origins, hosts, body types, fields, sizes and levels are rejected before any model call', async t => {
   const { origin, post, calls } = await setup(t);
   assert.equal((await post(input, { Origin: 'https://example.org' })).status, 403);
@@ -106,6 +128,10 @@ test('invalid origins, hosts, body types, fields, sizes and levels are rejected 
   assert.equal((await post('{')).status, 400);
   assert.equal((await post({ ...input, level: 'Any' })).status, 400);
   assert.equal((await post({ ...input, teacher: [] })).status, 400);
+  for (const pace of [null, 1, ['guided'], {}, 'unknown', 'constructor', '__proto__']) {
+    assert.equal((await post({ ...input, pace })).status, 400);
+  }
+  assert.equal((await post({ ...input, pace: 'guided', history: [] })).status, 400);
   assert.equal((await post({ ...input, question: 'x'.repeat(2401) })).status, 400);
   assert.equal((await post({ ...input, model: 'another' })).status, 400);
   assert.equal((await post('x'.repeat(18000))).status, 413);
@@ -144,4 +170,15 @@ test('a slow local model times out and returns a short error without the questio
   const message = await reply.text();
   assert.ok(!message.includes(input.question));
   assert.match(message, /in time/);
+});
+
+
+test('includes a single previous exchange only when the learner includes it', async t => {
+  const { post, calls } = await setup(t);
+  const previous = { question: 'How does a clock work?', answer: 'It counts regular changes.' };
+  assert.equal((await post({ ...input, question: 'Why?', previous })).status, 200);
+  assert.deepEqual(JSON.parse(calls.at(-1).body.messages[1].content).previous, previous);
+  for (const invalid of [null, [], { ...previous, nickname: 'someone' }, { ...previous, answer: 'a'.repeat(2401) }]) {
+    assert.equal((await post({ ...input, previous: invalid })).status, 400);
+  }
 });

@@ -10,6 +10,8 @@
   let checking = false;
   let enabled = false;
   let controller;
+  let previous;
+  const followup = byId('use-previous');
   form.hidden = true;
   const offline = 'You can use every written lesson and worksheet offline. For extra questions, open the classroom from its local AI server with a model installed.';
   status.textContent = offline;
@@ -30,13 +32,25 @@
     form.hidden = !enabled;
   }
   panel.addEventListener('toggle', refresh);
+  byId('study-to-tutor').addEventListener('click', () => {
+    const source = byId('study-query');
+    if (!source.value.trim()) { source.reportValidity(); return; }
+    question.value = source.value.trim();
+    panel.open = true;
+    if (enabled) question.focus();
+    else panel.querySelector('summary').focus();
+  });
   function resetQuestion() {
     controller?.abort();
     controller = undefined;
+    previous = undefined;
+    followup.checked = false;
+    byId('followup-option').hidden = true;
     question.value = '';
     answer.textContent = '';
     submit.disabled = false;
   }
+  window.addEventListener('studio:notebook-change', resetQuestion);
   byId('subject-picker').addEventListener('change', resetQuestion);
   byId('topics').addEventListener('click', resetQuestion);
   byId('level').addEventListener('change', resetQuestion);
@@ -52,12 +66,25 @@
     try {
       const response = await fetch('/api/tutor', {
         method: 'POST', headers: {'Content-Type': 'application/json'}, signal: current.signal,
-        body: JSON.stringify({question:input, subject:byId('subject-picker').value, level:byId('level').selectedOptions[0].text, teacher:byId('teacher-name').textContent})
+        body: JSON.stringify({
+          question: input,
+          subject: byId('subject-picker').value,
+          level: byId('level').selectedOptions[0].text,
+          teacher: byId('teacher-name').textContent,
+          pace: byId('pace')?.dataset.effectivePace || 'standard',
+          previous: followup.checked ? previous : undefined,
+        })
       });
       if (!response.ok) throw new Error('Unavailable');
       const result = await response.json();
       if (typeof result.answer !== 'string' || !result.answer.trim()) throw new Error('Empty reply');
-      if (controller === current) answer.textContent = 'Local AI teacher\n\n' + result.answer;
+      if (controller === current) {
+        answer.textContent = 'Local AI teacher\n\n' + result.answer;
+        previous = { question: input, answer: result.answer.slice(0, 2400) };
+        byId('followup-option').hidden = false;
+        followup.checked = false;
+        question.value = '';
+      }
     } catch {
       if (controller === current) answer.textContent = 'The model could not finish that answer. You can try again or continue with the written lesson.';
     } finally {

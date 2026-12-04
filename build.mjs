@@ -92,14 +92,14 @@ function requireToken(source, token) {
   }
 }
 
-export function renderPage({ template, styles, leavesStyles, app, leavesApp, worksheet, tutorClient = '', portraits, curriculum }) {
+export function renderPage({ template, styles, leavesStyles, profilesCss, stageCss, profiles, app, leavesApp, worksheet, studyQuestions, tutorClient = '', stageArt, stage, portraits, curriculum }) {
   validateCurriculum(curriculum);
   if (portraits.length <= 12 || portraits.toString('ascii', 0, 4) !== 'RIFF' ||
       portraits.toString('ascii', 8, 12) !== 'WEBP' || portraits.readUInt32LE(4) !== portraits.length - 8) {
     throw new Error('Portrait sheet must be a complete WebP file');
   }
-  const css = [styles, leavesStyles].join('\n');
-  const js = [app, leavesApp, worksheet, tutorClient].filter(Boolean).join('\n;\n');
+  const css = [styles, leavesStyles, profilesCss, stageCss].filter(Boolean).join('\n');
+  const js = [profiles, app, leavesApp, worksheet, studyQuestions, tutorClient, stageArt, stage].filter(Boolean).join('\n;\n');
   if (/<\/style\b/i.test(css) || /<\/script\b|<!--/i.test(js)) {
     throw new Error('Inline source contains an unsafe HTML delimiter');
   }
@@ -119,16 +119,20 @@ export function renderPage({ template, styles, leavesStyles, app, leavesApp, wor
 }
 
 export async function buildPage() {
-  const [template, styles, leavesStyles, app, leavesApp, worksheet, tutorClient, portraits, curriculum] = await Promise.all([
-    ...['template.html', 'styles.css', 'leaves.css', 'app.js', 'leaves.js', 'worksheet.js'].map(name => readFile(new URL(name, root), 'utf8')),
-    readFile(new URL('tutor-client.js', root), 'utf8').catch(error => {
-      if (error.code === 'ENOENT') return '';
-      throw error;
-    }),
+  const files = {
+    template: 'template.html', styles: 'styles.css', leavesStyles: 'leaves.css',
+    profilesCss: 'profiles.css', stageCss: 'teacher-stage.css', profiles: 'profiles.js',
+    app: 'app.js', leavesApp: 'leaves.js', worksheet: 'worksheet.js', studyQuestions: 'study-questions.js',
+    tutorClient: 'tutor-client.js', stageArt: 'teacher-stage-art.js', stage: 'teacher-stage.js',
+  };
+  const [sources, portraits, curriculum] = await Promise.all([
+    Promise.all(Object.entries(files).map(async ([key, filename]) => [
+      key, await readFile(new URL(filename, root), 'utf8'),
+    ])),
     readFile(new URL('assets/teachers.webp', root)),
     readCurriculum(),
   ]);
-  return renderPage({ template, styles, leavesStyles, app, leavesApp, worksheet, tutorClient, portraits, curriculum });
+  return renderPage({ ...Object.fromEntries(sources), portraits, curriculum });
 }
 
 if (process.argv[1] && pathToFileURL(resolve(process.argv[1])).href === import.meta.url) {

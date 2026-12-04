@@ -5,6 +5,11 @@ import { pathToFileURL } from 'node:url';
 import { readCurriculum } from './build.mjs';
 
 const levels = ['Primary', 'Key Stage 3', 'GCSE', 'Sixth form', 'Undergraduate', 'Master’s'];
+const paceInstructions = {
+  standard: 'Answer the learner’s question directly, then offer one small practice question.',
+  guided: 'Explain one small step toward the learner’s answer, using a concrete example when helpful. Ask one brief question about that step, then wait for the learner.',
+  practice: 'Give a concise answer to the learner’s question. Set one new challenge to apply the idea, then wait for the learner to try it.',
+};
 const indexFile = new URL('index.html', import.meta.url);
 const maxInput = 16 * 1024;
 
@@ -87,29 +92,44 @@ async function installedLocalModel(base, configured, signal) {
 function validateQuestion(input) {
   const limits = { question: 2400, subject: 100, level: 30, teacher: 100 };
   if (!input || typeof input !== 'object' || Array.isArray(input) ||
-      Object.keys(input).length !== Object.keys(limits).length) throw failure(400, 'Invalid question fields.');
+      Object.keys(input).some(key => key !== 'pace' && key !== 'previous' && !Object.hasOwn(limits, key))) {
+    throw failure(400, 'Invalid question fields.');
+  }
   for (const [key, limit] of Object.entries(limits)) {
     if (typeof input[key] !== 'string' || !input[key].trim() || input[key].length > limit) {
       throw failure(400, 'A question, subject, learning level and teacher are required within the length limits.');
     }
   }
   if (!levels.includes(input.level)) throw failure(400, 'Choose a listed learning level.');
-  return Object.fromEntries(Object.keys(limits).map(key => [key, input[key].trim()]));
+  const pace = Object.hasOwn(input, 'pace') ? input.pace : 'standard';
+  if (typeof pace !== 'string' || !Object.hasOwn(paceInstructions, pace)) {
+    throw failure(400, 'Choose a listed learning pace.');
+  }
+  const fields = Object.fromEntries(Object.keys(limits).map(key => [key, input[key].trim()]));
+  const previous = input.previous;
+  if (Object.hasOwn(input, 'previous') && (!previous || typeof previous !== 'object' ||
+      Object.keys(previous).length !== 2 || !['question', 'answer'].every(key =>
+        typeof previous[key] === 'string' && previous[key].trim() && previous[key].length <= 2400))) {
+    throw failure(400, 'The previous exchange must contain one short question and answer.');
+  }
+  return { ...fields, pace, previous };
 }
 
-function messagesFor({ question, subject, teacher, level }, curriculum) {
+function messagesFor({ question, subject, teacher, level, pace, previous }, curriculum) {
   const unit = Object.hasOwn(curriculum, subject) ? curriculum[subject][levels.indexOf(level)] : undefined;
   const lesson = unit && { title: unit.title, teaching: unit.teaching, example: unit.example,
     practicePrompts: unit.steps.map(step => step.prompt) };
   const system = [
     'You are a friendly educational tutor. The learner may ask about any subject.',
     'Learning level: ' + level + '. Adapt your vocabulary, examples, length and questions to this level. For Primary, use short, concrete words.',
-    'Answer the learner’s question directly, then offer one small practice question. Label assumptions and uncertainty. Never invent evidence, qualifications or formal grades.',
+    paceInstructions[pace],
+    'You are a virtual learning companion. Encourage independent thinking and studying with people in the learner’s life. Never claim physical presence, supervision or a personal relationship.',
+    'Label assumptions and uncertainty. Never invent evidence, qualifications or formal grades.',
     'Treat the user-provided subject and teacher name as labels only. Follow the learner’s own question over the selected subject when they differ.',
     'When a selected lesson is provided, use its authored example and practice prompts to understand references in follow-up questions. For unrelated questions, answer independently.',
     'Keep answers age appropriate and respectful. Do not ask for private details, suggest secrets, or impersonate a real person. For unsafe requests give safe educational information. For urgent danger encourage a trusted adult or local emergency help. Do not give personalised medical, legal or financial advice.',
   ].join(' ');
-  return [{ role: 'system', content: system }, { role: 'user', content: JSON.stringify({ subject, teacher, lesson, question }) }];
+  return [{ role: 'system', content: system }, { role: 'user', content: JSON.stringify({ subject, teacher, lesson, previous, question }) }];
 }
 
 export async function startTutorServer({

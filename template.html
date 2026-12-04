@@ -58,6 +58,7 @@
         </div>
         <details class="notebook" open>
           <summary>My notebook &amp; printing</summary>
+          <div id="learner-notebooks"></div>
           <p id="progress"></p>
           <div class="notebook-actions">
             <button type="button" id="save-progress">Save my place</button>
@@ -65,7 +66,7 @@
             <button type="button" id="print-lesson">Print this lesson</button>
             <button type="button" id="print-week">Print a study week</button>
           </div>
-          <small>Saves on this device when you choose.</small>
+          <p class="save-explanation">Choose Save my place to keep your progress and reflections.</p>
           <p id="save-status" role="status"></p>
         </details>
       </aside>
@@ -75,6 +76,7 @@
             <span class="eyebrow">Guided lesson</span>
             <h1 id="lesson-title"></h1>
             <p id="lesson-question"></p>
+            <button type="button" id="open-teacher-stage" aria-controls="teacher-stage" aria-expanded="false">Meet your teacher</button>
           </div>
           <div class="teacher-card">
             <span class="portrait" id="teacher-avatar" aria-hidden="true"></span>
@@ -86,22 +88,66 @@
             <button type="button" id="choose-teacher">Choose teacher</button>
           </div>
         </section>
-        <div class="lesson-body">
-          <section class="study-block" aria-labelledby="explore-title">
-            <h2 id="explore-title">Explore the idea</h2>
-            <p id="teaching"></p>
-            <div class="example">
-              <h3>Worked example</h3>
-              <p id="example"></p>
+        <section id="teacher-stage" aria-labelledby="stage-name" hidden>
+          <header class="stage-heading">
+            <div>
+              <span class="eyebrow">Illustrated virtual teacher</span>
+              <h2 id="stage-name"></h2>
+              <p id="stage-greeting"></p>
             </div>
-            <div id="plant-demo" hidden></div>
-          </section>
+            <button type="button" id="stage-close">Close classroom view</button>
+          </header>
+          <div class="stage-room">
+            <div class="stage-figure" aria-hidden="true">
+              <svg id="stage-actor" viewBox="0 0 224 182" focusable="false"></svg>
+            </div>
+            <div class="stage-board">
+              <span id="stage-board-label">On the board</span>
+              <p id="stage-cue"></p>
+            </div>
+          </div>
+          <div class="stage-controls">
+            <button type="button" id="stage-wave">Wave hello</button>
+            <button type="button" id="stage-replay">Replay gesture</button>
+            <button type="button" id="stage-motion" aria-pressed="true">Movement on</button>
+          </div>
+          <p id="stage-action" role="status"></p>
+        </section>
+        <div class="lesson-body">
+          <div class="pace-controls">
+            <div>
+              <label for="pace">My lesson pace</label>
+              <select id="pace" aria-describedby="pace-status">
+                <option value="auto" selected>Adapt as I go</option>
+                <option value="guided">Step by step</option>
+                <option value="practice">Practice first</option>
+                <option value="standard">Full lesson</option>
+              </select>
+            </div>
+            <p id="pace-status" role="status"></p>
+          </div>
+          <details id="study-intro" class="study-block" open>
+            <summary><h2 id="explore-title">Explore the idea</h2></summary>
+            <p id="teaching"></p>
+            <button type="button" id="pace-example" aria-controls="worked-example" hidden>Show worked example</button>
+            <div id="worked-example">
+              <div class="example">
+                <h3>Worked example</h3>
+                <p id="example"></p>
+              </div>
+              <div id="plant-demo" hidden></div>
+            </div>
+          </details>
           <section class="practice" aria-labelledby="step-label">
             <div class="exercise-head">
               <h2>Try it yourself</h2>
               <span class="step" id="step-label"></span>
             </div>
             <p id="prompt"></p>
+            <section id="pace-support" aria-labelledby="pace-support-title" hidden>
+              <h3 id="pace-support-title">Try this first</h3>
+              <p id="pace-support-text"></p>
+            </section>
             <div id="choices"></div>
             <button type="button" id="hint" class="quiet">Give me a hint</button>
             <div id="reflect-area" hidden>
@@ -114,13 +160,30 @@
             <p id="feedback" role="status"></p>
             <button type="button" class="primary" id="next">Continue</button>
           </section>
+          <section class="practice study-questions" aria-labelledby="study-question-title">
+            <h2 id="study-question-title">Ask a study question</h2>
+            <p>Explore the written lessons on this device, including subjects beyond your current lesson.</p>
+            <form id="study-question-form">
+              <label for="study-query">What would you like to know?</label>
+              <textarea id="study-query" rows="2" maxlength="1800" required></textarea>
+              <div class="question-actions">
+                <button class="primary" type="submit">Look in lessons</button>
+                <button id="keep-question" type="button">Keep this question</button>
+                <button id="study-to-tutor" type="button">Take this to the local AI teacher</button>
+              </div>
+            </form>
+            <p id="question-note" role="status"></p>
+            <button id="revisit-question" type="button" hidden></button>
+            <div id="study-result" role="status"></div>
+          </section>
           <details id="tutor-panel">
-            <summary>Ask the local AI teacher</summary>
+            <summary>Ask the local AI teacher · experimental</summary>
             <div class="tutor-body">
               <p id="tutor-status" role="status"></p>
               <form id="tutor-form">
                 <label for="tutor-question">Your question</label>
                 <textarea id="tutor-question" maxlength="1800" rows="3" placeholder="What else are you curious about?" required></textarea>
+                <label id="followup-option" hidden><input id="use-previous" type="checkbox"> Include my last question and its answer</label>
                 <button class="primary" type="submit" id="ask-tutor">Ask local AI</button>
               </form>
               <p id="tutor-answer" aria-live="polite"></p>

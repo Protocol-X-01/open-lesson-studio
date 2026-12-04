@@ -19,7 +19,14 @@
   const rubric = byId('rubric');
   const takeaway = byId('takeaway');
   const saveStatus = byId('save-status');
-  const storageKey = 'open-lesson-studio.progress.v1';
+  const notebooks = window.studioNotebooks;
+  const pace = byId('pace');
+  const exampleToggle = byId('pace-example');
+  const exampleBlock = byId('worked-example');
+  const intro = byId('study-intro');
+  const cleanChecks = new Map();
+  let lastLayout = '';
+  let keptQuestion = '';
   const lessons = new Map();
   const totalLessons = Object.values(curriculum).reduce((sum, units) => sum + units.length, 0);
   let topic = 'evidence';
@@ -35,7 +42,7 @@
     if (!lessons.has(key)) {
       lessons.set(key, {
         step: 0,
-        attempts: currentUnit().steps.map(() => ({ tried: new Set(), selected: null, message: '', solved: false })),
+        attempts: currentUnit().steps.map(() => ({ tried: new Set(), selected: null, message: '', solved: false, hintUsed: false })),
         reflection: '',
         rubricOpen: false,
         complete: false
@@ -43,6 +50,58 @@
     }
     return lessons.get(key);
   }
+
+  function gesture(kind, cue) {
+    document.dispatchEvent(new CustomEvent('studio:gesture', { detail: { kind, cue } }));
+  }
+
+  function showPace(unit, lesson) {
+    const attempt = lesson.attempts[lesson.step];
+    const needsSupport = attempt && (attempt.hintUsed || [...attempt.tried].filter(i => !unit.steps[lesson.step].choices[i].correct).length >= 2);
+    const fresh = lesson.step === 0 && attempt.tried.size === 0 && !attempt.hintUsed;
+    if (fresh) lesson.practiceStart = (cleanChecks.get(topic) || 0) >= 2;
+    let mode = pace.value;
+    let note;
+    if (mode === 'auto') {
+      mode = needsSupport ? 'guided' : lesson.practiceStart ? 'practice' : 'standard';
+      if (needsSupport) note = 'Here’s a smaller step for this question. Continue whenever you’re ready.';
+      else if (mode === 'practice') note = 'You solved two checks in this subject independently. Try the question first, or open the example.';
+      else note = 'Start with the idea and an example. You can take as long as you like.';
+    } else {
+      note = {
+        guided: 'Take one idea at a time. Open the example when you’re ready.',
+        practice: 'Start with the question. You can open the explanation at any time.',
+        standard: 'Read the idea and worked example together, then try the questions.'
+      }[mode];
+    }
+    pace.dataset.effectivePace = mode;
+    const status = byId('pace-status');
+    if (status.textContent !== note) status.textContent = note;
+    const layout = [topic, level, pace.value, mode].join('/');
+    if (layout !== lastLayout) {
+      intro.open = mode !== 'practice';
+      exampleToggle.hidden = mode !== 'guided';
+      exampleBlock.hidden = mode === 'guided' && !needsSupport;
+      exampleToggle.setAttribute('aria-expanded', String(!exampleBlock.hidden));
+      exampleToggle.textContent = exampleBlock.hidden ? 'Show worked example' : 'Hide worked example';
+      lastLayout = layout;
+    }
+    const supporting = Boolean(attempt && !attempt.solved && mode === 'guided');
+    byId('pace-support').hidden = !supporting;
+    byId('pace-support-text').textContent = supporting
+      ? (attempt.hintUsed ? unit.example : unit.steps[lesson.step].hint) : '';
+  }
+
+  pace.addEventListener('change', () => {
+    notebooks.markDirty();
+    showPace(currentUnit(), currentLesson());
+  });
+  exampleToggle.addEventListener('click', () => {
+    exampleBlock.hidden = !exampleBlock.hidden;
+    exampleToggle.setAttribute('aria-expanded', String(!exampleBlock.hidden));
+    exampleToggle.textContent = exampleBlock.hidden ? 'Show worked example' : 'Hide worked example';
+    if (!exampleBlock.hidden) gesture('example', currentUnit().example);
+  });
 
   function answerFeedback(answer) {
     return (answer.correct ? 'Correct. ' : 'Try again. ') + answer.feedback;
@@ -55,10 +114,12 @@
       records[key] = {
         title: curriculum[subject][index].title,
         step: lesson.step,
+        practiceStart: Boolean(lesson.practiceStart),
         attempts: lesson.attempts.map(attempt => ({
           tried: [...attempt.tried],
           selected: attempt.selected,
-          hint: attempt.message.startsWith('Hint. ')
+          hint: attempt.message.startsWith('Hint. '),
+          hintUsed: attempt.hintUsed
         })),
         reflection: lesson.reflection,
         rubricOpen: lesson.rubricOpen,
@@ -66,12 +127,14 @@
       };
     }
     try {
-      localStorage.setItem(storageKey, JSON.stringify({
-        version: 1, teacher: teacherNames[teacherIndex], topic, level, lessons: records
+      notebooks.save(JSON.stringify({
+        version: 1, teacher: teacherNames[teacherIndex], topic, level, pace: pace.value,
+        cleanChecks: Object.fromEntries(cleanChecks), keptQuestion, lessons: records
       }));
       saveStatus.textContent = 'Saved your place and written reflections in this browser.';
-    } catch {
-      saveStatus.textContent = 'This browser could not save your place. Your open lesson is still available.';
+    } catch (error) {
+      saveStatus.textContent = error.name === 'NotebookConflict' ? error.message
+        : 'This browser could not save your place. Your open lesson is still available.';
     }
   }
 
@@ -88,7 +151,7 @@
     let message = '';
     if (record.hint) message = 'Hint. ' + step.hint;
     else if (answer) message = answerFeedback(answer);
-    return { tried, selected, message, solved };
+    return { tried, selected, message, solved, hintUsed: record.hintUsed === true || record.hint };
   }
 
   function restoreLesson(record, unit) {
@@ -102,7 +165,7 @@
         || (i > record.step && (attempt.tried.size || attempt.message)))) return null;
     if (record.step < unit.steps.length && (record.complete || record.rubricOpen || record.reflection)) return null;
     return {
-      step: record.step, attempts, reflection: record.reflection,
+      step: record.step, attempts, practiceStart: record.practiceStart === true, reflection: record.reflection,
       rubricOpen: record.rubricOpen, complete: record.complete
     };
   }
@@ -110,7 +173,7 @@
   function resumeSavedProgress() {
     let raw;
     try {
-      raw = localStorage.getItem(storageKey);
+      raw = notebooks.read();
     } catch {
       saveStatus.textContent = 'This browser does not allow saved progress here. You can still use the lessons.';
       return;
@@ -129,7 +192,11 @@
       saveStatus.textContent = 'This saved place is incompatible. A new session is open.';
       return;
     }
+    if (['auto', 'standard', 'guided', 'practice'].includes(saved.pace)) pace.value = saved.pace;
+    if (typeof saved.keptQuestion === 'string' && saved.keptQuestion.length <= 1800) keptQuestion = saved.keptQuestion;
     for (const [subject, units] of Object.entries(curriculum)) {
+      const count = saved.cleanChecks?.[subject];
+      if (Number.isInteger(count) && count >= 0 && count <= 2) cleanChecks.set(subject, count);
       units.forEach((unit, index) => {
         const key = subject + '/' + index;
         const record = restoreLesson(saved.lessons[key], unit);
@@ -142,6 +209,7 @@
     }
     const index = teacherNames.indexOf(saved.teacher);
     if (index >= 0) selectTeacher(index);
+    if (lessons.has(topic + '/' + level)) byId('classroom').dataset.resumedLesson = currentUnit().title;
     saveStatus.textContent = lessons.size === Object.keys(saved.lessons).length
       ? 'Resumed your saved place. Choose Save my place again to keep further changes.'
       : 'Opened the saved lessons that still match this edition. Other entries were skipped.';
@@ -157,6 +225,7 @@
     byId('teacher-name').textContent = teacherNames[index];
     byId('teacher-line').textContent = 'Your virtual teacher';
     placePortrait(byId('teacher-avatar'), index);
+    document.dispatchEvent(new CustomEvent('studio:teacher', { detail: {index, name: teacherNames[index]} }));
     Array.from(teacherGrid.children).forEach((button, i) => {
       button.classList.toggle('is-active', i === index);
       button.setAttribute('aria-pressed', String(i === index));
@@ -176,6 +245,7 @@
     label.textContent = name;
     button.append(portrait, label);
     button.addEventListener('click', () => {
+      notebooks.markDirty();
       selectTeacher(index);
       teacherDialog.close();
     });
@@ -220,11 +290,17 @@
       button.textContent = answer.text;
       button.addEventListener('click', () => {
         if (attempt.solved) return;
+        notebooks.markDirty();
+        if (pace.dataset.effectivePace === 'guided') attempt.hintUsed = true;
+        const independent = answer.correct && !attempt.hintUsed && attempt.tried.size === 0;
+        cleanChecks.set(topic, independent ? Math.min(2, (cleanChecks.get(topic) || 0) + 1) : 0);
         attempt.tried.add(index);
         attempt.selected = index;
         attempt.solved = answer.correct;
         attempt.message = answerFeedback(answer);
         updateAnswers(step, attempt);
+        showPace(unit, lesson);
+        gesture(answer.correct ? 'correct' : 'hint', answer.feedback);
       });
       return button;
     });
@@ -269,6 +345,7 @@
     hint.hidden = reflecting;
     takeaway.hidden = !reflecting;
     rubric.hidden = !reflecting || !lesson.rubricOpen;
+    showPace(unit, lesson);
     if (!reflecting) {
       renderCheck(unit, lesson);
       return;
@@ -286,8 +363,10 @@
 
   function selectTopic(selected) {
     if (Object.hasOwn(curriculum, selected)) {
+      if (topic !== selected) notebooks.markDirty();
       topic = selected;
       renderLesson();
+      gesture('question', currentUnit().question);
     }
   }
   topics.forEach((button) => {
@@ -295,8 +374,10 @@
   });
   subjectPicker?.addEventListener('change', () => selectTopic(subjectPicker.value));
   levelSelect.addEventListener('change', () => {
+    notebooks.markDirty();
     level = Number(levelSelect.value);
     renderLesson();
+    gesture('question', currentUnit().question);
   });
   hint.addEventListener('click', () => {
     const unit = currentUnit();
@@ -304,15 +385,22 @@
     const step = unit.steps[lesson.step];
     const attempt = lesson.attempts[lesson.step];
     if (!step || attempt.solved) return;
+    notebooks.markDirty();
+    cleanChecks.set(topic, 0);
+    attempt.hintUsed = true;
     attempt.message = 'Hint. ' + step.hint;
     feedback.textContent = attempt.message;
+    showPace(unit, lesson);
+    gesture('hint', step.hint);
   });
   reflection.addEventListener('input', () => {
+    notebooks.markDirty();
     currentLesson().reflection = reflection.value;
   });
   showRubric.setAttribute('aria-controls', 'rubric');
   showRubric.addEventListener('click', () => {
     const lesson = currentLesson();
+    notebooks.markDirty();
     lesson.rubricOpen = !lesson.rubricOpen;
     updateRubric(currentUnit(), lesson);
   });
@@ -329,7 +417,10 @@
       if (lesson.complete) return;
       lesson.complete = true;
     }
+    notebooks.markDirty();
     renderLesson();
+    gesture(lesson.complete ? 'correct' : 'question', lesson.complete ? currentUnit().takeaway :
+      (currentUnit().steps[lesson.step]?.prompt || currentUnit().reflect));
     if (lesson.complete) byId('step-label').focus();
     else if (lesson.step < currentUnit().steps.length) prompt.focus();
     else byId('reflect-prompt').focus();
@@ -337,13 +428,55 @@
   byId('save-progress')?.addEventListener('click', saveProgress);
   byId('clear-progress')?.addEventListener('click', () => {
     try {
-      localStorage.removeItem(storageKey);
+      notebooks.clear();
       saveStatus.textContent = 'Cleared the saved copy from this browser. Your open lesson is still available.';
-    } catch {
-      saveStatus.textContent = 'This browser did not allow the saved copy to be cleared.';
+    } catch (error) {
+      saveStatus.textContent = error.name === 'NotebookConflict' ? error.message
+        : 'This browser did not allow the saved copy to be cleared.';
     }
   });
   byId('print-lesson')?.addEventListener('click', () => window.print());
-  if (saveStatus) resumeSavedProgress();
-  renderLesson();
+  const revisit = byId('revisit-question');
+  function showKeptQuestion() {
+    revisit.hidden = !keptQuestion;
+    revisit.textContent = keptQuestion ? 'Revisit: ' + keptQuestion : '';
+  }
+  byId('keep-question').addEventListener('click', () => {
+    const value = byId('study-query').value.trim();
+    if (!value) {
+      byId('study-query').reportValidity();
+      return;
+    }
+    keptQuestion = value.slice(0, 1800);
+    showKeptQuestion();
+    notebooks.markDirty();
+    byId('question-note').textContent = 'Added to this notebook. Use Save my place to keep it for next time.';
+  });
+  revisit.addEventListener('click', () => {
+    byId('study-query').value = keptQuestion;
+    byId('study-question-form').requestSubmit();
+    byId('study-query').focus();
+  });
+
+  function openNotebook() {
+    lessons.clear();
+    cleanChecks.clear();
+    topic = 'evidence';
+    level = 0;
+    pace.value = 'auto';
+    lastLayout = '';
+    keptQuestion = '';
+    saveStatus.textContent = '';
+    delete byId('classroom').dataset.resumedLesson;
+    byId('question-note').textContent = '';
+    byId('reflection').value = '';
+    document.querySelector('.bean-counter__reset')?.click();
+    selectTeacher(0);
+    resumeSavedProgress();
+    renderLesson();
+    showKeptQuestion();
+    notebooks.markClean();
+  }
+  window.addEventListener('studio:notebook-change', openNotebook);
+  openNotebook();
 })();
