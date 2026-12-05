@@ -138,7 +138,7 @@ Chews gives the clock a mouth-like action. It can suggest that time is being con
 <a name="course-ks3-lesson-2"></a>
 ### 2. Notice a structural turn
 
-In the studio poem, the longer descriptions give way to the three short words “The board goes blank.” The speaker then notices quiet.
+In the studio poem, the longer descriptions give way to the four short words “The board goes blank.” The speaker then notices quiet.
 
 **Try it**
 

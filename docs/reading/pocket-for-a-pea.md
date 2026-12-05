@@ -54,7 +54,7 @@ Pip avait cousu une poche sur son ours en peluche. Un petit pois y tenait tout j
 
 Sur le chemin du potager, le petit pois tomba. Pip regarda sous une botte et derrière le portail. Rien. Il y avait un tout petit trou dans la poche.
 
-Papi aida Pip à le repriser avec du fil jaune. L’ours y glissa un bouton à la place.
+Papi aida Pip à le repriser avec du fil jaune. L’ours portait un bouton à la place.
 
 Quelques semaines plus tard, Pip aperçut une petite pousse verte près du portail. Puis vint une fleur blanche. Puis une cosse ! Pip l’ouvrit. Six petits pois bien alignés ! Un pour la poche et cinq pour le potager.
 

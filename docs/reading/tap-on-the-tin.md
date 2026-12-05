@@ -55,7 +55,7 @@ Cae una gota más. ¡Ploc!<br>
 
 **Para conversar**
 
-¿Puedes dar golpecitos suaves para que termine la lluvia?
+¿Puedes dar golpecitos suaves para terminar la canción de la lluvia?
 
 <a name="fr"></a>
 ## Français · La boîte sous la pluie
@@ -75,7 +75,7 @@ C’était toi ou moi ?
 
 **Pour en discuter**
 
-Peux-tu tapoter tout doucement pour faire la fin de la pluie ?
+Peux-tu tapoter tout doucement pour terminer la chanson de la pluie ?
 
 <a name="ar"></a>
 ## العربية · نقر على العلبة
