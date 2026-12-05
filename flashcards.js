@@ -12,7 +12,7 @@
     picture('🐦','bird','pájaro','طائر','Listen for the two chirps. Trace their rise with a finger.',{sound:'chirp'}),
     picture('🐝','bee','abeja','نحلة','Hum softly together if you like. Is the buzz smooth or made of separate beats?',{sound:'buzz'}),
     picture('👏','clap','palmada','تصفيق','Make two gentle claps, then wait. Your child can answer in any way.',{sound:'clap'}),
-    picture('🕰️','clock','reloj','ساعة','Tap left, right, left, right as the clock ticks.',{sound:'tick'})
+    picture('🕰️','clock','reloj','ساعة','Tap left, right, left as the clock ticks.',{sound:'tick'})
   ];
   const animals = [
     picture('🐈','cat','gato','قط','Stroke an imaginary cat. Where are its whiskers?'),
@@ -77,7 +77,7 @@
     picture('😮','surprised','sorprendido','متفاجئ','Try saying “oh!” in a surprised voice.'),
     picture('😴','sleepy','con sueño','نعسان','Mime a yawn. We can ask someone how they feel.'),
     picture('🦘','jump','saltar','قفز','Make two fingers jump on the table.'),
-    picture('🙋','wave','saludar','تلويح','Say hello with a wave, a word or a smile.')
+    picture('👋','wave','saludar','تلويح','Say hello with a wave, a word or a smile.')
   ];
   const science = [
     picture('🌱','seedling','plántula','بادرة','A seedling is a young plant. Point to its first leaves. What changes could you look for tomorrow?'),
@@ -95,7 +95,7 @@
     picture('● ▲ ● ▲','circle and triangle','círculo y triángulo','دائرة ومثلث','Circle, triangle, circle, triangle. Which shape comes next? A circle starts the pair again.',{sequence:true}),
     picture('★ ★ ● ★ ★ ●','two stars and a circle','dos estrellas y un círculo','نجمتان ودائرة','Find the smallest repeated group. It has two stars and one circle.',{sequence:true}),
     picture('🍎 🍌 🍎 🍌','apple and banana','manzana y plátano','تفاحة وموزة','After the last banana, which fruit comes next? Repeat the pair aloud.',{sequence:true}),
-    picture('👏 👏 🥁 👏 👏 🥁','clap, clap, drum','palmada, palmada, tambor','صفقة، صفقة، طبل','Copy the pattern with two claps and one knee tap, then give your partner a turn.',{sequence:true})
+    picture('👏 👏 🥁 👏 👏 🥁','clap, clap, drum','palmada, palmada, tambor','تصفيق، تصفيق، طبل','Copy the pattern with two claps and one knee tap, then give your partner a turn.',{sequence:true})
   ];
   const phonics = [
     ['☀️','s','sun','sun, sock, sit','a long hiss'],['🌙','m','moon','moon, map, milk','a closed-mouth hum'],

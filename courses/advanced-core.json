@@ -217,7 +217,7 @@
       },
       {
         "title": "Recommend a data-collection decision",
-        "teach": "An audit finds that the two studied groups cover only 90% of the intended service population. The other 10% use a different interface and have no trial counterparts. The estimate for the represented 90% is −0.02. A success-probability difference lies between −1 and +1.",
+        "teach": "An audit finds that the two studied groups cover only 90% of the intended service population, so the lesson-1 target weights and the −0.02 estimate describe that covered share. The other 10% use a different interface and have no trial counterparts. A success-probability difference lies between −1 and +1.",
         "try": "Derive worst-case bounds for the full target effect using the represented group’s point estimate. Write a brief distinguishing these bounds from sampling uncertainty. Propose one credible way to reduce the most consequential uncertainty.",
         "check": "At the point estimate the full-population effect is 0.9(−0.02) + 0.1δ, giving [−0.118, 0.082]. These are partial-identification bounds under a range for δ, not a confidence interval; the represented estimate itself is uncertain. A persuasive brief identifies the overlap failure, proposes recruiting the missing group or justifies a narrower target, and states which results would change the rollout decision."
       }

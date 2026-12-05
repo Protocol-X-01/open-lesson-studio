@@ -29,7 +29,7 @@ Early years · Poem
 
 Key Stage 1 · Story
 
-“Pip had sewn a pocket on a toy bear. It was just big enough for a pea. “A useful pocket,” Pip said. The bear looked pleased.”
+“Pip had sewn a pocket on a toy bear. It was just big enough for a pea. ‘A useful pocket,’ Pip said. The bear looked pleased.”
 
 [English](reading/pocket-for-a-pea.md#en) · [Español](reading/pocket-for-a-pea.md#es) · [Français](reading/pocket-for-a-pea.md#fr) · [العربية](reading/pocket-for-a-pea.md#ar)
 

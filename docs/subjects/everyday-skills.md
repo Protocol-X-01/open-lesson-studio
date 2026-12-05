@@ -314,7 +314,7 @@ C. It is my best pencil.
 <details>
 <summary>Hint</summary>
 
-Could you follow the words with your eyes shut until you reach the desk?
+Could you find the desk just from the words, without anyone pointing?
 
 </details>
 

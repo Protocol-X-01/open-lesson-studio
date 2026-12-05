@@ -124,7 +124,7 @@ Variance = 0.2²(0.0025) + 0.8²(0.0016) = 0.001124. SE ≈ 0.03353. The approxi
 <a name="course-masters-lesson-3"></a>
 ### 3. Recommend a data-collection decision
 
-An audit finds that the two studied groups cover only 90% of the intended service population. The other 10% use a different interface and have no trial counterparts. The estimate for the represented 90% is −0.02. A success-probability difference lies between −1 and +1.
+An audit finds that the two studied groups cover only 90% of the intended service population, so the lesson-1 target weights and the −0.02 estimate describe that covered share. The other 10% use a different interface and have no trial counterparts. A success-probability difference lies between −1 and +1.
 
 **Try it**
 

@@ -77,7 +77,7 @@ Picture the cars after they stop. Which answer can you show by pointing?
 
 **A · Correct**  Yes. You can show your friend the line and where each car stopped.
 
-**B**  Maybe it did. The places where the cars stopped cannot tell you how hard the pushes were.
+**B**  Maybe it did. The stopping places alone cannot show which push was harder — the cars or the floor could differ too.
 
 **C**  You have seen one roll. What could you say about that roll?
 

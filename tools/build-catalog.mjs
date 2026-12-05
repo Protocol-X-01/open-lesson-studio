@@ -175,7 +175,7 @@ for (const book of books) {
   const excerpt = intro.length > 220 ? intro.slice(0, 220).replace(/\s+\S*$/, '') + '…' : intro;
   const editions = Object.keys(book.editions);
   reading.push(anchor(slug(book.id)) + '## ' + link(english.title, target), stageNames[book.stage] + ' · ' + prose(book.kind),
-    '“' + prose(excerpt) + '”', editions.map(code => link(languageNames[code] || code, target + '#' + code)).join(' · '));
+    '“' + prose(excerpt.replace(/“/g, '‘').replace(/”/g, '’')) + '”', editions.map(code => link(languageNames[code] || code, target + '#' + code)).join(' · '));
   const content = ['# ' + prose(english.title), '[Reading shelf](../reading.md) · [All subjects](../subjects.md)',
     'Open Lesson Studio original · ' + prose(book.kind) + ' · ' + stageNames[book.stage],
     editions.map(code => link(languageNames[code] || code, '#' + code)).join(' · ')];

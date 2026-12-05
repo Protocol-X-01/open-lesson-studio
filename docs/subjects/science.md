@@ -40,7 +40,7 @@ Look for where the water gathered each time. In a smooth tray it usually runs to
 <a name="course-early-lesson-2"></a>
 ### 2. Find a path on a leaf
 
-A grown-up holds up a large, broad leaf with a visible line down its middle. Turn it over together. Let the child predict where a little line from the middle might lead by looking or pointing.
+A grown-up holds up a large, broad leaf from a plant you know is safe to handle, with a visible line down its middle. Turn it over together. Let the child predict where a little line from the middle might lead by looking or pointing.
 
 **Try it**
 

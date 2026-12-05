@@ -18,7 +18,7 @@
         "prompt": "Two toy cars roll from the same line. The blue car stops farther away. What can you tell a friend?",
         "choices": [
           {"text": "The blue car went farther this time.", "feedback": "Yes. You can show your friend the line and where each car stopped.", "correct": true},
-          {"text": "The blue car got a bigger push.", "feedback": "Maybe it did. The places where the cars stopped cannot tell you how hard the pushes were.", "correct": false},
+          {"text": "The blue car got a bigger push.", "feedback": "Maybe it did. The stopping places alone cannot show which push was harder — the cars or the floor could differ too.", "correct": false},
           {"text": "The blue car will win every time.", "feedback": "You have seen one roll. What could you say about that roll?", "correct": false}
         ],
         "hint": "Picture the cars after they stop. Which answer can you show by pointing?"

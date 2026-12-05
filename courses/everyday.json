@@ -658,7 +658,7 @@
         "title": "Recover a missing denominator",
         "teach": "A headline says “Complaints up 50%.” Complaints rose from 20 to 30 while orders rose from 1,000 to 2,000.",
         "try": "Compare the complaint rate per 100 orders before and after. Write a sentence covering both measures.",
-        "check": "The rates are 2 and 1.5 per 100. Complaint counts rose by half while the proportion of orders with a complaint fell, assuming the same counting rule."
+        "check": "The rates are 2 and 1.5 per 100. Complaint counts rose by half while the complaint rate per 100 orders fell, assuming the same counting rule."
       },
       {
         "title": "Check a study's reach",

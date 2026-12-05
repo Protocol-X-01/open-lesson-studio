@@ -181,7 +181,7 @@ Compare the complaint rate per 100 orders before and after. Write a sentence cov
 <details>
 <summary>Check your thinking</summary>
 
-The rates are 2 and 1.5 per 100. Complaint counts rose by half while the proportion of orders with a complaint fell, assuming the same counting rule.
+The rates are 2 and 1.5 per 100. Complaint counts rose by half while the complaint rate per 100 orders fell, assuming the same counting rule.
 
 </details>
 
