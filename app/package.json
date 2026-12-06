@@ -1,0 +1,13 @@
+{
+  "name": "open-lesson-studio-app",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Native wrapper for the Open Lesson Studio offline classroom",
+  "scripts": {
+    "tauri": "tauri",
+    "stage": "node -e \"require('fs').mkdirSync('dist',{recursive:true});require('fs').copyFileSync('../index.html','dist/index.html')\""
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  }
+}
