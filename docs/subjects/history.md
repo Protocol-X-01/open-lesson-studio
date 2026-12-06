@@ -14,6 +14,8 @@
 
 [Open the pictured lesson · Key Stage 2 · Ask how a place changes evidence](#course-ks2-lesson-2)
 
+![History subject illustration](../images/subjects/history-art.svg)
+
 <a name="course-ks1"></a>
 ## Key Stage 1 · Put the past in order
 

@@ -10,6 +10,8 @@
 
 [Open the pictured lesson · GCSE / Key Stage 4 · Balance turning effects](#course-ks4-lesson-2)
 
+![Engineering subject illustration](../images/subjects/engineering-art.svg)
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Check a simple beam model
 

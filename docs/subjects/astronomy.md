@@ -10,6 +10,8 @@
 
 [Open the pictured lesson · GCSE / Key Stage 4 · Estimate a phase interval](#course-ks4-lesson-2)
 
+![Astronomy subject illustration](../images/subjects/astronomy-art.svg)
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Read an orbit from observations
 

@@ -10,6 +10,8 @@
 
 [Open the pictured lesson · GCSE / Key Stage 4 · Turn an idea into a measure](#course-ks4-lesson-1)
 
+![Sociology subject illustration](../images/subjects/sociology-art.svg)
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Investigate use of a public space
 

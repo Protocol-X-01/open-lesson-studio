@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="relationships and health illustration">
+<rect width="400" height="400" rx="28" fill="#FAF6EE"/>
+<circle cx="200" cy="200" r="150" fill="#DCE7DD"/>
+<path d="M200 250 c-22 -24 -54 -8 -46 16 c6 16 30 30 46 40 c16 -10 40 -24 46 -40 c8 -24 -24 -40 -46 -16 Z" fill="#C97B5A"/><path d="M132 176 c16 -20 40 -20 52 -2 M268 176 c-16 -20 -40 -20 -52 -2" stroke="#5F7F66" stroke-width="10" fill="none" stroke-linecap="round"/><circle cx="140" cy="150" r="16" fill="#7C9A82"/><circle cx="260" cy="150" r="16" fill="#7FA8C9"/>
+</svg>

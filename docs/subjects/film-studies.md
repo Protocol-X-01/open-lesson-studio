@@ -10,6 +10,8 @@
 
 [Open the pictured lesson · GCSE / Key Stage 4 · Choose a frame](#course-ks4-lesson-1)
 
+![Film studies subject illustration](../images/subjects/film-studies-art.svg)
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Create suspense through a cut
 

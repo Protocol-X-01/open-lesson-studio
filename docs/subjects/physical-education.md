@@ -13,6 +13,8 @@
 
 [Open the pictured lesson · Key Stage 2 · Count successful attempts](#course-ks2-lesson-2)
 
+![Physical education subject illustration](../images/subjects/physical-education-art.svg)
+
 <a name="course-ks1"></a>
 ## Key Stage 1 · Move, aim and make a pattern
 

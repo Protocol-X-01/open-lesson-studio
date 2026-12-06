@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="electronics illustration">
+<rect width="400" height="400" rx="28" fill="#FAF6EE"/>
+<circle cx="200" cy="200" r="150" fill="#DCE7DD"/>
+<rect x="120" y="176" width="52" height="34" rx="8" fill="#5F7F66"/><rect x="172" y="186" width="8" height="14" rx="3" fill="#5F7F66"/><circle cx="252" cy="160" r="26" fill="#E8C468"/><path d="M240 178 h24 v14 h-24 Z" fill="#5F7F66"/><g stroke="#C97B5A" stroke-width="7" fill="none"><path d="M180 193 h40 v-33 h6"/><path d="M252 192 v40 h-132 v-39"/></g><circle cx="200" cy="232" r="7" fill="#7FA8C9"/>
+</svg>

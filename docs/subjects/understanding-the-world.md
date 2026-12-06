@@ -10,6 +10,8 @@
 
 [Open the pictured lesson · Early years · Sort by what you see](#course-early-lesson-1)
 
+![Understanding the world subject illustration](../images/subjects/understanding-the-world-art.svg)
+
 <a name="course-early"></a>
 ## Early years · Look closely at everyday change
 

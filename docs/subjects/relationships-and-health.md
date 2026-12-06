@@ -13,6 +13,8 @@
 
 [Open the pictured lesson · Key Stage 2 · Respect a changed mind](#course-ks2-lesson-1)
 
+![Relationships and health subject illustration](../images/subjects/relationships-and-health-art.svg)
+
 <a name="course-ks1"></a>
 ## Key Stage 1 · Kind choices and asking for help
 

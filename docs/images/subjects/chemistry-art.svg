@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="chemistry illustration">
+<rect width="400" height="400" rx="28" fill="#FAF6EE"/>
+<circle cx="200" cy="200" r="150" fill="#DCE7DD"/>
+<path d="M168 132 h28 v44 l34 66 a14 14 0 0 1 -12 20 h-84 a14 14 0 0 1 -12 -20 l34 -66 Z" fill="#DCE8F0"/><path d="M150 214 h64 l16 30 a12 12 0 0 1 -11 18 h-84 a12 12 0 0 1 -11 -18 Z" fill="#7FA8C9"/><circle cx="182" cy="196" r="7" fill="#FFFFFF"/><circle cx="196" cy="178" r="5" fill="#FFFFFF"/><g fill="#C97B5A"><circle cx="268" cy="164" r="16"/><circle cx="296" cy="196" r="12"/><circle cx="262" cy="216" r="12"/></g><g stroke="#3E4A42" stroke-width="5"><path d="M268 164 L296 196 M268 164 L262 216 M296 196 L262 216"/></g>
+</svg>

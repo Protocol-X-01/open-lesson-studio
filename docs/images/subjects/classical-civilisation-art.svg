@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="classical civilisation illustration">
+<rect width="400" height="400" rx="28" fill="#FAF6EE"/>
+<circle cx="200" cy="200" r="150" fill="#DCE7DD"/>
+<rect x="176" y="150" width="48" height="118" rx="8" fill="#DCE7DD"/><rect x="164" y="136" width="72" height="16" rx="6" fill="#5F7F66"/><rect x="164" y="266" width="72" height="16" rx="6" fill="#5F7F66"/><g stroke="#7C9A82" stroke-width="6" fill="none"><path d="M120 250 c-16 -34 -8 -74 22 -96"/><path d="M280 250 c16 -34 8 -74 -22 -96"/></g><g fill="#7C9A82"><ellipse cx="120" cy="200" rx="10" ry="16"/><ellipse cx="280" cy="200" rx="10" ry="16"/></g>
+</svg>

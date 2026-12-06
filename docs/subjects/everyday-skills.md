@@ -15,6 +15,8 @@
 
 [Open the pictured lesson · Post-16 · Put each payment on its date](#course-post16-lesson-1)
 
+![Everyday skills subject illustration](../images/subjects/everyday-skills-art.svg)
+
 <a name="course-ks1"></a>
 ## Key Stage 1 · Shop, tell the time and leave a note
 

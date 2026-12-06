@@ -10,6 +10,8 @@
 
 [Open the pictured lesson · Early years · Choose a greeting](#course-early-lesson-1)
 
+![Personal, social and emotional development subject illustration](../images/subjects/personal-social-and-emotional-development-art.svg)
+
 <a name="course-early"></a>
 ## Early years · Play together with two toys
 

@@ -10,6 +10,8 @@
 
 [Open the pictured lesson · GCSE / Key Stage 4 · Read a stack of beds](#course-ks4-lesson-1)
 
+![Geology subject illustration](../images/subjects/geology-art.svg)
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Reconstruct the order of geological events
 

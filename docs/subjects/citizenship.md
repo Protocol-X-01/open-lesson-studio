@@ -13,6 +13,8 @@
 
 [Open the pictured lesson · Key Stage 2 · Represent a different view](#course-ks2-lesson-2)
 
+![Citizenship subject illustration](../images/subjects/citizenship-art.svg)
+
 <a name="course-ks1"></a>
 ## Key Stage 1 · Take part in a group
 

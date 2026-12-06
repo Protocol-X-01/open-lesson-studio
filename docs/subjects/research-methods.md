@@ -11,6 +11,8 @@
 
 [Open the pictured lesson · Master’s · Specify the target estimand](#course-masters-lesson-1)
 
+![Research methods subject illustration](../images/subjects/research-methods-art.svg)
+
 <a name="course-undergrad"></a>
 ## Undergraduate · Design a fair comparison for two reading guides
 

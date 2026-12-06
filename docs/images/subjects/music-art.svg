@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="music illustration">
+<rect width="400" height="400" rx="28" fill="#FAF6EE"/>
+<circle cx="200" cy="200" r="150" fill="#DCE7DD"/>
+<g fill="#5F7F66"><circle cx="150" cy="252" r="16"/><rect x="162" y="150" width="8" height="102"/><circle cx="230" cy="238" r="16"/><rect x="242" y="136" width="8" height="102"/></g><path d="M162 150 h88 v20 h-88 Z" fill="#5F7F66"/><g fill="#FFFFFF"><rect x="128" y="284" width="144" height="26" rx="6"/></g><g fill="#3E4A42"><rect x="146" y="284" width="10" height="16"/><rect x="170" y="284" width="10" height="16"/><rect x="206" y="284" width="10" height="16"/><rect x="230" y="284" width="10" height="16"/></g>
+</svg>

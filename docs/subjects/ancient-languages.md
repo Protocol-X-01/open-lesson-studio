@@ -10,6 +10,8 @@
 
 [Open the pictured lesson · GCSE / Key Stage 4 · Find the subject and object](#course-ks4-lesson-1)
 
+![Ancient languages subject illustration](../images/subjects/ancient-languages-art.svg)
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Read a short Latin scene
 

@@ -18,6 +18,8 @@
 
 [Open the pictured lesson · Key Stage 3 · Explain diffusion](#course-ks3-lesson-2)
 
+![Science subject illustration](../images/subjects/science-art.svg)
+
 <a name="course-early"></a>
 ## Early years · Watch water, leaves and clouds
 

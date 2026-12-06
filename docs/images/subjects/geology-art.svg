@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="geology illustration">
+<rect width="400" height="400" rx="28" fill="#FAF6EE"/>
+<circle cx="200" cy="200" r="150" fill="#DCE7DD"/>
+<path d="M124 268 h152 v-30 h-152 Z" fill="#C97B5A"/><path d="M124 238 h152 v-28 h-152 Z" fill="#E8C468"/><path d="M124 210 h152 v-26 h-152 Z" fill="#7C9A82"/><path d="M124 184 h152 v-24 h-152 Z" fill="#DCE7DD"/><path d="M236 132 l24 16 -8 30 -28 -6 Z" fill="#7FA8C9"/><rect x="140" y="120" width="12" height="56" rx="6" transform="rotate(28 140 120)" fill="#5F7F66"/><rect x="128" y="112" width="34" height="16" rx="6" transform="rotate(28 128 112)" fill="#3E4A42"/>
+</svg>

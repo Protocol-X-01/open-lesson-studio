@@ -10,6 +10,8 @@
 
 [Open the pictured lesson · GCSE / Key Stage 4 · Analyse a designed message](#course-ks4-lesson-1)
 
+![Media studies subject illustration](../images/subjects/media-studies-art.svg)
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Read a campaign across two formats
 

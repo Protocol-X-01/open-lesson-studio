@@ -10,6 +10,8 @@
 
 [Open the pictured lesson · GCSE / Key Stage 4 · Reduce an order effect](#course-ks4-lesson-2)
 
+![Psychology subject illustration](../images/subjects/psychology-art.svg)
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Plan an investigation of recall
 

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="psychology illustration">
+<rect width="400" height="400" rx="28" fill="#FAF6EE"/>
+<circle cx="200" cy="200" r="150" fill="#DCE7DD"/>
+<path d="M168 268 v-30 c-26 -12 -40 -36 -36 -64 c4 -34 34 -56 68 -52 c34 4 56 32 52 66 c-2 20 -12 34 -26 44 v36 Z" fill="#DCE7DD"/><path d="M188 160 a20 20 0 1 1 20 20 v16" stroke="#5F7F66" stroke-width="8" fill="none"/><circle cx="208" cy="212" r="6" fill="#5F7F66"/><circle cx="268" cy="140" r="14" fill="#E8C468"/><circle cx="292" cy="168" r="9" fill="#7FA8C9"/>
+</svg>

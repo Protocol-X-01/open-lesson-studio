@@ -13,6 +13,8 @@
 
 [Open the pictured lesson · Key Stage 3 · Notice two reports with one source](#course-ks3-lesson-2)
 
+![Finding information subject illustration](../images/subjects/finding-information-art.svg)
+
 <a name="course-ks1"></a>
 ## Key Stage 1 · Find a clue in a book or notice
 

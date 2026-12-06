@@ -14,6 +14,8 @@
 
 [Open the pictured lesson · Key Stage 2 · Set a measurable brief](#course-ks2-lesson-1)
 
+![Design and technology subject illustration](../images/subjects/design-and-technology-art.svg)
+
 <a name="course-ks1"></a>
 ## Key Stage 1 · Design a standing card
 

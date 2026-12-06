@@ -17,6 +17,8 @@
 
 [Open the pictured lesson · Key Stage 3 · Estimate discharge](#course-ks3-lesson-2)
 
+![Geography subject illustration](../images/subjects/geography-art.svg)
+
 <a name="course-ks1"></a>
 ## Key Stage 1 · Follow a map of a place
 

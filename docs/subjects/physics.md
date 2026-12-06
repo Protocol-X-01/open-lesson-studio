@@ -11,6 +11,8 @@
 
 [Open the pictured lesson · GCSE / Key Stage 4 · Calculate kinetic energy](#course-ks4-lesson-2)
 
+![Physics subject illustration](../images/subjects/physics-art.svg)
+
 <a name="course-early"></a>
 ## Early years · Play with light, rolling and sound
 

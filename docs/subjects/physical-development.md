@@ -10,6 +10,8 @@
 
 [Open the pictured lesson · Early years · Follow a winding road](#course-early-lesson-1)
 
+![Physical development subject illustration](../images/subjects/physical-development-art.svg)
+
 <a name="course-early"></a>
 ## Early years · Make a trail with your hands
 

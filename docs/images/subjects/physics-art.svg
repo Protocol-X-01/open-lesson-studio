@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="physics illustration">
+<rect width="400" height="400" rx="28" fill="#FAF6EE"/>
+<circle cx="200" cy="200" r="150" fill="#DCE7DD"/>
+<path d="M120 268 L268 268 L268 168 Z" fill="#DCE7DD"/><rect x="196" y="212" width="44" height="24" rx="6" transform="rotate(-34 196 212)" fill="#C97B5A"/><circle cx="204" cy="240" r="9" fill="#3E4A42"/><circle cx="232" cy="222" r="9" fill="#3E4A42"/><path d="M140 128 v60" stroke="#5F7F66" stroke-width="6"/><circle cx="140" cy="200" r="16" fill="#7FA8C9"/><path d="M112 128 h56" stroke="#5F7F66" stroke-width="8"/>
+</svg>

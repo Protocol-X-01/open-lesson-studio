@@ -14,6 +14,8 @@
 
 [Open the pictured lesson · Key Stage 2 · Turn a circle into a sphere](#course-ks2-lesson-2)
 
+![Art and design subject illustration](../images/subjects/art-and-design-art.svg)
+
 <a name="course-ks1"></a>
 ## Key Stage 1 · Tell a story with lines
 

@@ -18,6 +18,8 @@
 
 [Open the pictured lesson · Key Stage 2 · Compare two shares](#course-ks2-lesson-2)
 
+![Mathematics subject illustration](../images/subjects/mathematics-art.svg)
+
 <a name="course-early"></a>
 ## Early years · Set a picnic for toys
 

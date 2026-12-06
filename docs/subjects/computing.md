@@ -17,6 +17,8 @@
 
 [Open the pictured lesson · Key Stage 1 · Debug a route](#course-ks1-lesson-2)
 
+![Computing subject illustration](../images/subjects/computing-art.svg)
+
 <a name="course-ks1"></a>
 ## Key Stage 1 · Give a floor robot clear steps
 

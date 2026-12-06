@@ -13,6 +13,8 @@
 
 [Open the pictured lesson · Key Stage 1 · Fit words into beats](#course-ks1-lesson-2)
 
+![Music subject illustration](../images/subjects/music-art.svg)
+
 <a name="course-ks1"></a>
 ## Key Stage 1 · Make a four-beat phrase
 

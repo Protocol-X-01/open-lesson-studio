@@ -10,6 +10,8 @@
 
 [Open the pictured lesson · Early years · Spot the cover](#course-early-lesson-1)
 
+![Literacy subject illustration](../images/subjects/literacy-art.svg)
+
 <a name="course-early"></a>
 ## Early years · Read and make marks together
 

@@ -14,6 +14,8 @@
 
 [Open the pictured lesson · Key Stage 3 · Use evidence with care](#course-ks3-lesson-2)
 
+![English subject illustration](../images/subjects/english-art.svg)
+
 <a name="course-ks1"></a>
 ## Key Stage 1 · From sounds to a tiny story
 

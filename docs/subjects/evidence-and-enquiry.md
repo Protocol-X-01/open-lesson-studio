@@ -10,6 +10,8 @@
 
 [Open the pictured lesson · Primary · What can you see?](#guided-evidence-and-enquiry-primary)
 
+![Evidence and enquiry subject illustration](../images/subjects/evidence-and-enquiry-art.svg)
+
 <a name="guided-evidence-and-enquiry"></a>
 ## Guided lessons · Evidence and enquiry
 

@@ -10,6 +10,8 @@
 
 [Open the pictured lesson · GCSE / Key Stage 4 · Plan a visual turn](#course-ks4-lesson-2)
 
+![British Sign Language subject illustration](../images/subjects/british-sign-language-art.svg)
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Notice the visual structure of a signed conversation
 

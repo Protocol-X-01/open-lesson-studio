@@ -1,4 +1,5 @@
 import { access, mkdir, readFile, writeFile } from 'node:fs/promises';
+import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readCurriculum } from '../build.mjs';
@@ -117,10 +118,13 @@ for (const name of sorted) {
   const contents = subject.courses.map(course => '- ' + link(stageNames[course.stage] + ' · ' + course.title, '#course-' + course.stage));
   contents.push(...subject.guided.map(strand => '- ' + link('Guided lessons · ' + strand.name, '#guided-' + slug(strand.name))));
   const sample = subjectPreviews[slug(name)];
+  const art = existsSync(path.join(root, 'docs/images/subjects', slug(name) + '-art.svg'))
+    ? ['![' + prose(name + ' subject illustration') + '](../images/subjects/' + slug(name) + '-art.svg)'] : [];
   const preview = sample ? [
     '![' + prose(name + ' classroom activity: ' + sample.caption) + '](../images/subjects/' + slug(name) + '.webp)',
     link('Open the pictured lesson · ' + sample.caption, '#' + sample.lesson),
-  ] : [];
+    ...art,
+  ] : [...art];
   page('docs/' + subjectPath(name), ['# ' + prose(name), '[All subjects](../subjects.md) · [Reading shelf](../reading.md)',
     contents.join('\n'), ...preview,
     ...subject.courses.flatMap(courseSection), ...subject.guided.flatMap(guidedSection)]);

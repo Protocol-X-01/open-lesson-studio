@@ -10,6 +10,8 @@
 
 [Open the pictured lesson · GCSE / Key Stage 4 · Model a potential divider](#course-ks4-lesson-2)
 
+![Electronics subject illustration](../images/subjects/electronics-art.svg)
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Model a low-voltage sensor on paper
 

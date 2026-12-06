@@ -10,6 +10,8 @@
 
 [Open the pictured lesson · GCSE / Key Stage 4 · Choose three actions](#course-ks4-lesson-1)
 
+![Dance subject illustration](../images/subjects/dance-art.svg)
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Develop a movement motif
 

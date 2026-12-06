@@ -14,6 +14,8 @@
 
 [Open the pictured lesson · Key Stage 2 · Ask for one item](#course-ks2-lesson-1)
 
+![Languages subject illustration](../images/subjects/languages-art.svg)
+
 <a name="course-ks1"></a>
 ## Key Stage 1 · Say hello in Spanish
 

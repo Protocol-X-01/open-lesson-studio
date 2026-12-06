@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="citizenship illustration">
+<rect width="400" height="400" rx="28" fill="#FAF6EE"/>
+<circle cx="200" cy="200" r="150" fill="#DCE7DD"/>
+<g fill="#7C9A82"><circle cx="200" cy="140" r="18"/><path d="M178 200 a22 22 0 0 1 44 0 Z"/></g><g fill="#C97B5A"><circle cx="140" cy="180" r="16"/><path d="M120 234 a20 20 0 0 1 40 0 Z"/></g><g fill="#7FA8C9"><circle cx="260" cy="180" r="16"/><path d="M240 234 a20 20 0 0 1 40 0 Z"/></g><g fill="#E8C468"><circle cx="166" cy="240" r="14"/><path d="M148 288 a18 18 0 0 1 36 0 Z"/></g><g fill="#5F7F66"><circle cx="234" cy="240" r="14"/><path d="M216 288 a18 18 0 0 1 36 0 Z"/></g><circle cx="200" cy="212" r="30" fill="none" stroke="#3E4A42" stroke-width="5"/>
+</svg>

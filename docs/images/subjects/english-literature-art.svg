@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="english literature illustration">
+<rect width="400" height="400" rx="28" fill="#FAF6EE"/>
+<circle cx="200" cy="200" r="150" fill="#DCE7DD"/>
+<path d="M200 156 c-26 -16 -56 -20 -84 -12 v112 c28 -8 58 -4 84 12 c26 -16 56 -20 84 -12 v-112 c-28 -8 -58 -4 -84 12 Z" fill="#FFFFFF"/><path d="M200 156 v112" stroke="#5F7F66" stroke-width="6"/><path d="M132 176 c22 -6 44 -4 60 6 M132 196 c22 -6 44 -4 60 6 M208 182 c16 -10 38 -12 60 -6 M208 202 c16 -10 38 -12 60 -6" stroke="#7C9A82" stroke-width="5" fill="none"/><path d="M262 120 c16 22 12 44 -6 60" stroke="#C97B5A" stroke-width="8" fill="none"/><path d="M256 180 l-8 16 16 -4 Z" fill="#C97B5A"/>
+</svg>

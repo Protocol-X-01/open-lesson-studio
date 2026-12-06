@@ -10,6 +10,8 @@
 
 [Open the pictured lesson · Key Stage 3 · Find the missing reason](#guided-critical-reasoning-ks3)
 
+![Critical reasoning subject illustration](../images/subjects/critical-reasoning-art.svg)
+
 <a name="guided-critical-reasoning"></a>
 ## Guided lessons · Critical reasoning
 

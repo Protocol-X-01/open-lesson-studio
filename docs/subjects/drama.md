@@ -10,6 +10,8 @@
 
 [Open the pictured lesson · GCSE / Key Stage 4 · Change the distance](#course-ks4-lesson-2)
 
+![Drama subject illustration](../images/subjects/drama-art.svg)
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Stage a change in status
 

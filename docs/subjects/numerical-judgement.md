@@ -10,6 +10,8 @@
 
 [Open the pictured lesson · GCSE · Which share is larger?](#guided-numerical-judgement-ks4)
 
+![Numerical judgement subject illustration](../images/subjects/numerical-judgement-art.svg)
+
 <a name="guided-numerical-judgement"></a>
 ## Guided lessons · Numerical judgement
 

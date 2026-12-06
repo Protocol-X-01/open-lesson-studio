@@ -10,6 +10,8 @@
 
 [Open the pictured lesson · GCSE / Key Stage 4 · Compare two toppings](#course-ks4-lesson-2)
 
+![Food preparation and nutrition subject illustration](../images/subjects/food-preparation-and-nutrition-art.svg)
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Design a fruit crumble for a group
 

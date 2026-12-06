@@ -13,6 +13,8 @@
 
 [Open the pictured lesson · Key Stage 2 · Compare meaning and action](#course-ks2-lesson-2)
 
+![Religious education subject illustration](../images/subjects/religious-education-art.svg)
+
 <a name="course-ks1"></a>
 ## Key Stage 1 · Learn about a shared meal
 

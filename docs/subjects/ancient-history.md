@@ -10,6 +10,8 @@
 
 [Open the pictured lesson · GCSE / Key Stage 4 · Identify a source and its audience](#course-ks4-lesson-1)
 
+![Ancient history subject illustration](../images/subjects/ancient-history-art.svg)
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Read a letter from Vindolanda
 

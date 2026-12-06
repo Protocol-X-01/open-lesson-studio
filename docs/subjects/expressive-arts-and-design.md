@@ -10,6 +10,8 @@
 
 [Open the pictured lesson · Early years · Give rain a sound](#course-early-lesson-1)
 
+![Expressive arts and design subject illustration](../images/subjects/expressive-arts-and-design-art.svg)
+
 <a name="course-early"></a>
 ## Early years · Make a little performance
 

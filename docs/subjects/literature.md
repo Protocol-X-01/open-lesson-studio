@@ -14,6 +14,8 @@
 
 [Open the pictured lesson · Key Stage 3 · Notice a structural turn](#course-ks3-lesson-2)
 
+![Literature subject illustration](../images/subjects/literature-art.svg)
+
 <a name="course-ks1"></a>
 ## Key Stage 1 · Listen for story and sound
 

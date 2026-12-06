@@ -11,6 +11,8 @@
 
 [Open the pictured lesson · Master’s · Choose an editorial policy](#course-masters-lesson-2)
 
+![English literature subject illustration](../images/subjects/english-literature-art.svg)
+
 <a name="course-undergrad"></a>
 ## Undergraduate · Whose account are we hearing?
 

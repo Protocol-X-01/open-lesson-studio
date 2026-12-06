@@ -10,6 +10,8 @@
 
 [Open the pictured lesson · Early years · Where is Bear?](#course-early-lesson-1)
 
+![Communication and language subject illustration](../images/subjects/communication-and-language-art.svg)
+
 <a name="course-early"></a>
 ## Early years · Talk with a toy
 

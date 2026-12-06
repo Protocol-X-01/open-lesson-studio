@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="food preparation and nutrition illustration">
+<rect width="400" height="400" rx="28" fill="#FAF6EE"/>
+<circle cx="200" cy="200" r="150" fill="#DCE7DD"/>
+<path d="M124 208 h152 a76 44 0 0 1 -152 0 Z" fill="#C97B5A"/><path d="M116 208 h168" stroke="#5F7F66" stroke-width="8"/><circle cx="160" cy="182" r="16" fill="#7C9A82"/><circle cx="196" cy="172" r="16" fill="#E8C468"/><circle cx="232" cy="182" r="16" fill="#C97B5A"/><path d="M262 140 c14 16 14 34 0 48" stroke="#5F7F66" stroke-width="8" fill="none"/><rect x="128" y="262" width="144" height="14" rx="7" fill="#DCE7DD"/>
+</svg>
