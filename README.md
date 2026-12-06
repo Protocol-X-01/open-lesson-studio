@@ -19,4 +19,16 @@ Unzip the classroom and open the HTML file in a browser. It works without an acc
 | Virtual teachers | [See Samira wave](showcase/README.md#meet-the-teachers) · [Pace and learner notebooks](docs/classroom.md) |
 | Local AI and languages | [How to connect a model on your computer](docs/setup.md) |
 
+## A look inside
+
+| Early years | Shared reading |
+| --- | --- |
+| [![A cat flashcard with a spoken-word control and a prompt about whiskers](showcase/images/early-animals.png)](docs/classroom.md#early-years-and-shared-reading) | [![A family reading A Pocket for a Pea, pausing to predict before passing the reading turn](showcase/images/family-reading.png)](docs/reading/pocket-for-a-pea.md) |
+
+| GCSE science investigation | A master’s project |
+| --- | --- |
+| [![Repeated sugar-crystal dissolving times to interpret as mean and range](showcase/images/science-investigation.png)](docs/subjects/science.md#course-ks4) | [![A flood survey asking whose households are represented in the results](showcase/images/masters-flood-survey.png)](docs/subjects/geography.md#course-masters) |
+
+[![Choose one of eight illustrated teachers](showcase/images/choose-a-teacher.png)](docs/teachers.md)
+
 [Print a primary study week](examples/Primary-Home-Study-Week.pdf) · [Sources and teaching materials](SOURCES.md)
