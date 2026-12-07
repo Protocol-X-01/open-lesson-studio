@@ -44,15 +44,15 @@ For a child who is still learning to talk, try [early science with a grown-up](s
 | [Astronomy](subjects/astronomy.md) | [GCSE / Key Stage 4](subjects/astronomy.md#course-ks4) |
 | [Biology](subjects/biology.md) | [GCSE / Key Stage 4](subjects/biology.md#course-ks4) · [GCSE / Key Stage 4](subjects/biology.md#course-ks4-predict-inheritance-and-population-growth) · [Post-16](subjects/biology.md#course-post16) |
 | [Chemistry](subjects/chemistry.md) | [GCSE / Key Stage 4](subjects/chemistry.md#course-ks4) · [GCSE / Key Stage 4](subjects/chemistry.md#course-ks4-explain-rates-energy-and-equilibrium) · [Post-16](subjects/chemistry.md#course-post16) |
-| [Computing](subjects/computing.md) | [Key Stage 1](subjects/computing.md#course-ks1) · [Key Stage 2](subjects/computing.md#course-ks2) · [Key Stage 3](subjects/computing.md#course-ks3) · [GCSE / Key Stage 4](subjects/computing.md#course-ks4) · [GCSE / Key Stage 4](subjects/computing.md#course-ks4-trace-programs-and-represent-data) · [Post-16](subjects/computing.md#course-post16) · [Undergraduate](subjects/computing.md#course-undergrad) · [Master’s](subjects/computing.md#course-masters) · [Guided lessons · Computing](subjects/computing.md#guided-computing) |
+| [Computing](subjects/computing.md) | [Key Stage 1](subjects/computing.md#course-ks1) · [Key Stage 2](subjects/computing.md#course-ks2) · [Key Stage 3](subjects/computing.md#course-ks3) · [GCSE / Key Stage 4](subjects/computing.md#course-ks4) · [GCSE / Key Stage 4](subjects/computing.md#course-ks4-trace-programs-and-represent-data) · [Post-16](subjects/computing.md#course-post16) · [Post-16](subjects/computing.md#course-post16-reason-about-search-correctness) · [Undergraduate](subjects/computing.md#course-undergrad) · [Master’s](subjects/computing.md#course-masters) · [Guided lessons · Computing](subjects/computing.md#guided-computing) |
 | [Design and technology](subjects/design-and-technology.md) | [Key Stage 1](subjects/design-and-technology.md#course-ks1) · [Key Stage 2](subjects/design-and-technology.md#course-ks2) · [Key Stage 3](subjects/design-and-technology.md#course-ks3) · [GCSE / Key Stage 4](subjects/design-and-technology.md#course-ks4) · [Post-16](subjects/design-and-technology.md#course-post16) |
 | [Electronics](subjects/electronics.md) | [GCSE / Key Stage 4](subjects/electronics.md#course-ks4) |
 | [Engineering](subjects/engineering.md) | [GCSE / Key Stage 4](subjects/engineering.md#course-ks4) |
 | [Geology](subjects/geology.md) | [GCSE / Key Stage 4](subjects/geology.md#course-ks4) |
-| [Mathematics](subjects/mathematics.md) | [Early years](subjects/mathematics.md#course-early) · [Key Stage 1](subjects/mathematics.md#course-ks1) · [Key Stage 2](subjects/mathematics.md#course-ks2) · [Key Stage 3](subjects/mathematics.md#course-ks3) · [GCSE / Key Stage 4](subjects/mathematics.md#course-ks4) · [GCSE / Key Stage 4](subjects/mathematics.md#course-ks4-tackle-higher-tier-exam-questions) · [Post-16](subjects/mathematics.md#course-post16) · [Post-16](subjects/mathematics.md#course-post16-accumulate-change-with-an-integral) · [Post-16](subjects/mathematics.md#course-post16-prepare-for-the-sat-and-act-us) · [Undergraduate](subjects/mathematics.md#course-undergrad) · [Master’s](subjects/mathematics.md#course-masters) · [Guided lessons · Mathematics](subjects/mathematics.md#guided-mathematics) |
+| [Mathematics](subjects/mathematics.md) | [Early years](subjects/mathematics.md#course-early) · [Key Stage 1](subjects/mathematics.md#course-ks1) · [Key Stage 1](subjects/mathematics.md#course-ks1-make-ten-and-use-it) · [Key Stage 2](subjects/mathematics.md#course-ks2) · [Key Stage 2](subjects/mathematics.md#course-ks2-how-big-is-a-million) · [Key Stage 2](subjects/mathematics.md#course-ks2-share-one-whole) · [Key Stage 3](subjects/mathematics.md#course-ks3) · [Key Stage 3](subjects/mathematics.md#course-ks3-from-a-pattern-to-a-rule) · [GCSE / Key Stage 4](subjects/mathematics.md#course-ks4) · [GCSE / Key Stage 4](subjects/mathematics.md#course-ks4-orders-of-magnitude-and-estimates) · [GCSE / Key Stage 4](subjects/mathematics.md#course-ks4-compare-two-linear-prices) · [GCSE / Key Stage 4](subjects/mathematics.md#course-ks4-tackle-higher-tier-exam-questions) · [Post-16](subjects/mathematics.md#course-post16) · [Post-16](subjects/mathematics.md#course-post16-model-change-with-a-derivative) · [Post-16](subjects/mathematics.md#course-post16-accumulate-change-with-an-integral) · [Post-16](subjects/mathematics.md#course-post16-prepare-for-the-sat-and-act-us) · [Undergraduate](subjects/mathematics.md#course-undergrad) · [Master’s](subjects/mathematics.md#course-masters) · [Guided lessons · Mathematics](subjects/mathematics.md#guided-mathematics) |
 | [Numerical judgement](subjects/numerical-judgement.md) | [Guided lessons · Numerical judgement](subjects/numerical-judgement.md#guided-numerical-judgement) |
 | [Physics](subjects/physics.md) | [Early years](subjects/physics.md#course-early) · [GCSE / Key Stage 4](subjects/physics.md#course-ks4) · [GCSE / Key Stage 4](subjects/physics.md#course-ks4-solve-circuit-and-wave-problems) · [Post-16](subjects/physics.md#course-post16) |
-| [Science](subjects/science.md) | [Early years](subjects/science.md#course-early) · [Key Stage 1](subjects/science.md#course-ks1) · [Key Stage 2](subjects/science.md#course-ks2) · [Key Stage 3](subjects/science.md#course-ks3) · [GCSE / Key Stage 4](subjects/science.md#course-ks4) · [Post-16](subjects/science.md#course-post16) · [Undergraduate](subjects/science.md#course-undergrad) · [Master’s](subjects/science.md#course-masters) · [Guided lessons · Science](subjects/science.md#guided-science) |
+| [Science](subjects/science.md) | [Early years](subjects/science.md#course-early) · [Key Stage 1](subjects/science.md#course-ks1) · [Key Stage 2](subjects/science.md#course-ks2) · [Key Stage 3](subjects/science.md#course-ks3) · [GCSE / Key Stage 4](subjects/science.md#course-ks4) · [Post-16](subjects/science.md#course-post16) · [Post-16](subjects/science.md#course-post16-calibrate-an-instrument) · [Undergraduate](subjects/science.md#course-undergrad) · [Master’s](subjects/science.md#course-masters) · [Guided lessons · Science](subjects/science.md#guided-science) |
 | [Statistics](subjects/statistics.md) | [GCSE / Key Stage 4](subjects/statistics.md#course-ks4) |
 
 <a name="people-places-and-society"></a>
@@ -158,7 +158,8 @@ The live classroom offers a US English display option with approximate American 
 - [History · Put the past in order](subjects/history.md#course-ks1)
 - [Languages · Say hello in Spanish](subjects/languages.md#course-ks1)
 - [Literature · Listen for story and sound](subjects/literature.md#course-ks1)
-- [Mathematics · Make ten and use it](subjects/mathematics.md#course-ks1)
+- [Mathematics · Count to a thousand](subjects/mathematics.md#course-ks1)
+- [Mathematics · Make ten and use it](subjects/mathematics.md#course-ks1-make-ten-and-use-it)
 - [Music · Make a four-beat phrase](subjects/music.md#course-ks1)
 - [Physical education · Move, aim and make a pattern](subjects/physical-education.md#course-ks1)
 - [Relationships and health · Kind choices and asking for help](subjects/relationships-and-health.md#course-ks1)
@@ -179,7 +180,9 @@ The live classroom offers a US English display option with approximate American 
 - [History · Build a case from Sutton Hoo](subjects/history.md#course-ks2)
 - [Languages · Order a snack in Spanish](subjects/languages.md#course-ks2)
 - [Literature · Read between the lines of a scene](subjects/literature.md#course-ks2)
-- [Mathematics · Share one whole](subjects/mathematics.md#course-ks2)
+- [Mathematics · Millions, read and compared](subjects/mathematics.md#course-ks2)
+- [Mathematics · How big is a million?](subjects/mathematics.md#course-ks2-how-big-is-a-million)
+- [Mathematics · Share one whole](subjects/mathematics.md#course-ks2-share-one-whole)
 - [Music · Build a pattern in layers](subjects/music.md#course-ks2)
 - [Physical education · Make team practice fairer](subjects/physical-education.md#course-ks2)
 - [Physical education · Find and use space](subjects/physical-education.md#course-ks2-find-and-use-space)
@@ -201,7 +204,8 @@ The live classroom offers a US English display option with approximate American 
 - [History · Investigate early factory regulation](subjects/history.md#course-ks3)
 - [Languages · Describe a routine and change it](subjects/languages.md#course-ks3)
 - [Literature · Explore the turning point in a poem](subjects/literature.md#course-ks3)
-- [Mathematics · From a pattern to a rule](subjects/mathematics.md#course-ks3)
+- [Mathematics · Billions, trillions and beyond](subjects/mathematics.md#course-ks3)
+- [Mathematics · From a pattern to a rule](subjects/mathematics.md#course-ks3-from-a-pattern-to-a-rule)
 - [Music · Develop a melodic motif](subjects/music.md#course-ks3)
 - [Physical education · Read space and evaluate practice](subjects/physical-education.md#course-ks3)
 - [Physical education · Attack, defend, decide](subjects/physical-education.md#course-ks3-attack-defend-decide)
@@ -243,7 +247,9 @@ The live classroom offers a US English display option with approximate American 
 - [History · Evaluate an account of voting reform](subjects/history.md#course-ks4)
 - [Languages · Negotiate a change of plan in Spanish](subjects/languages.md#course-ks4)
 - [Literature · Interpret power in a dramatic exchange](subjects/literature.md#course-ks4)
-- [Mathematics · Compare two linear prices](subjects/mathematics.md#course-ks4)
+- [Mathematics · Standard form in calculations](subjects/mathematics.md#course-ks4)
+- [Mathematics · Orders of magnitude and estimates](subjects/mathematics.md#course-ks4-orders-of-magnitude-and-estimates)
+- [Mathematics · Compare two linear prices](subjects/mathematics.md#course-ks4-compare-two-linear-prices)
 - [Mathematics · Tackle higher-tier exam questions](subjects/mathematics.md#course-ks4-tackle-higher-tier-exam-questions)
 - [Media studies · Read a campaign across two formats](subjects/media-studies.md#course-ks4)
 - [Music · Compose and evaluate a variation](subjects/music.md#course-ks4)
@@ -266,7 +272,8 @@ The live classroom offers a US English display option with approximate American 
 - [Botany · Identify local trees](subjects/botany.md#course-post16)
 - [Chemistry · Quantify amount, energy and rate](subjects/chemistry.md#course-post16)
 - [Coaching · Plan a safe session](subjects/coaching.md#course-post16)
-- [Computing · Reason about search correctness](subjects/computing.md#course-post16)
+- [Computing · Bytes to petabytes](subjects/computing.md#course-post16)
+- [Computing · Reason about search correctness](subjects/computing.md#course-post16-reason-about-search-correctness)
 - [Creative writing · Voice and point of view](subjects/creative-writing.md#course-post16)
 - [Design and technology · Compare the whole life of a design](subjects/design-and-technology.md#course-post16)
 - [English literature · Form and argument in a studio sonnet](subjects/english-literature.md#course-post16)
@@ -274,14 +281,16 @@ The live classroom offers a US English display option with approximate American 
 - [Geography · Test a spatial comparison](subjects/geography.md#course-post16)
 - [History · Interpretations of the abolition of the British slave trade](subjects/history.md#course-post16)
 - [Literature · Compare the ethics of two narrative voices](subjects/literature.md#course-post16)
-- [Mathematics · Model change with a derivative](subjects/mathematics.md#course-post16)
+- [Mathematics · Named giants and combinatorial explosion](subjects/mathematics.md#course-post16)
+- [Mathematics · Model change with a derivative](subjects/mathematics.md#course-post16-model-change-with-a-derivative)
 - [Mathematics · Accumulate change with an integral](subjects/mathematics.md#course-post16-accumulate-change-with-an-integral)
 - [Mathematics · Prepare for the SAT and ACT (US)](subjects/mathematics.md#course-post16-prepare-for-the-sat-and-act-us)
 - [Photography · Edit honestly](subjects/photography.md#course-post16)
 - [Physical education · Coach a small-sided game](subjects/physical-education.md#course-post16)
 - [Physics · Model motion with forces and energy](subjects/physics.md#course-post16)
 - [Psychology · Stress and recovery](subjects/psychology.md#course-post16)
-- [Science · Calibrate an instrument](subjects/science.md#course-post16)
+- [Science · Astronomical and atomic numbers](subjects/science.md#course-post16)
+- [Science · Calibrate an instrument](subjects/science.md#course-post16-calibrate-an-instrument)
 
 <a name="stage-adult"></a>
 ### undefined

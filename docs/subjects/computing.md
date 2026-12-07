@@ -9,7 +9,8 @@
 - [Key Stage 3 · Represent pictures with bits](#course-ks3)
 - [GCSE / Key Stage 4 · Measure an algorithm’s work](#course-ks4)
 - [GCSE / Key Stage 4 · Trace programs and represent data](#course-ks4-trace-programs-and-represent-data)
-- [Post-16 · Reason about search correctness](#course-post16)
+- [Post-16 · Bytes to petabytes](#course-post16)
+- [Post-16 · Reason about search correctness](#course-post16-reason-about-search-correctness)
 - [Undergraduate · From time intervals to a tested algorithm](#course-undergrad)
 - [Master’s · When can a stream processor promise one effect?](#course-masters)
 - [Guided lessons · Computing](#guided-computing)
@@ -276,9 +277,60 @@ For A=0,B=1,C=0: A OR B = 1, NOT C = 1, so 1 AND 1 = 1. For A=1,B=1,C=1: A OR B 
 </details>
 
 <a name="course-post16"></a>
-## Post-16 · Reason about search correctness
+## Post-16 · Bytes to petabytes
 
 <a name="course-post16-lesson-1"></a>
+### 1. Decimal and binary prefixes
+
+Storage marketing uses decimal prefixes: kilobyte 10^3, megabyte 10^6, gigabyte 10^9, terabyte 10^12, petabyte 10^15 bytes. Operating systems often count in binary: kibibyte 2^10 = 1024, mebibyte 2^20, gibibyte 2^30, tebibyte 2^40. A '1 TB' drive holds 10^12 bytes, which is 931 GiB, so the OS shows less than the label and neither is lying. Reading the prefix correctly is the difference between a bug report and a shrug.
+
+**Try it**
+
+Compute how many GiB a 2 x 10^12 byte drive shows, and how many bytes a file labelled 4 GiB holds. Then explain the 7% gap in one sentence using 2^30 versus 10^9.
+
+<details>
+<summary>Check your thinking</summary>
+
+2 x 10^12 / 2^30 = 1862.6 GiB; 4 GiB = 4 x 2^30 = 4.295 x 10^9 bytes. The gap is (2^30 - 10^9)/10^9 = 7.4%, because binary prefixes grow by 1024 and decimal by 1000.
+
+</details>
+
+<a name="course-post16-lesson-2"></a>
+### 2. Estimate media sizes from rates
+
+Media size is rate times time: video at 25 megabits per second for two hours is 25 x 10^6 / 8 bytes per second times 7200 s = 2.25 x 10^10 bytes, about 22.5 GB. Audio at 128 kilobits per second for an hour is 5.76 x 10^7 bytes, about 58 MB. Bits versus bytes is the classic factor-of-eight error; always convert to bytes before comparing with storage.
+
+**Try it**
+
+Compute the size of a 90-minute film at 8 megabits per second and of a 3-minute song at 320 kilobits per second, in bytes and in GB/MB. Then state how many such songs fit on a 64 GB phone with 20 GB already used.
+
+<details>
+<summary>Check your thinking</summary>
+
+Film: 8 x 10^6 / 8 x 5400 = 5.4 x 10^9 bytes = 5.4 GB. Song: 320 x 10^3 / 8 x 180 = 7.2 x 10^6 bytes = 7.2 MB. Free space 44 x 10^9 / 7.2 x 10^6 = about 6100 songs.
+
+</details>
+
+<a name="course-post16-lesson-3"></a>
+### 3. Exponential growth in data and compute
+
+Data and compute grow multiplicatively, so linear intuition fails: doubling every two years means a thousand-fold in twenty years and a million-fold in forty. Chess positions, protein folds and training sets all explode this way. When a claim says 'data doubles every year', convert it to a power of two over the stated horizon before believing any storage plan built on today's numbers.
+
+**Try it**
+
+A dataset is 10^12 bytes today and doubles every 2 years. Compute its size in 10 years and in 30 years as powers of ten, and state how many 2 x 10^12 byte drives the 30-year size needs.
+
+<details>
+<summary>Check your thinking</summary>
+
+10 years = 5 doublings = 32 x 10^12 = 3.2 x 10^13 bytes; 30 years = 15 doublings = 32768 x 10^12 = 3.28 x 10^16 bytes, about 16 400 drives of 2 x 10^12 bytes. The million-fold intuition is confirmed: 2^15 is about 3.3 x 10^4, not a million; a million-fold needs 40 years (2^20).
+
+</details>
+
+<a name="course-post16-reason-about-search-correctness"></a>
+## Post-16 · Reason about search correctness
+
+<a name="course-post16-reason-about-search-correctness-lesson-1"></a>
 ### 1. State a search invariant
 
 For binary search using a half-open interval \[lo, hi), a useful invariant is that any remaining occurrence of the target lies in that interval. Initially \[0, n) covers the whole sorted array.
@@ -294,7 +346,7 @@ Keep \[3, 5). Every value at or below index two is smaller than 18. The new inte
 
 </details>
 
-<a name="course-post16-lesson-2"></a>
+<a name="course-post16-reason-about-search-correctness-lesson-2"></a>
 ### 2. Show progress towards termination
 
 When the middle value is below the target, set lo to mid + 1. Using lo = mid can leave the interval unchanged. For a one-element interval, mid can equal lo.
@@ -310,7 +362,7 @@ The middle value 7 is too small. Updating lo to mid leaves \[0, 1) unchanged. Up
 
 </details>
 
-<a name="course-post16-lesson-3"></a>
+<a name="course-post16-reason-about-search-correctness-lesson-3"></a>
 ### 3. Connect proof and cost
 
 When the current interval is halved at each unsuccessful comparison, the number of iterations grows logarithmically. Correctness still depends on having sorted input and valid bounds.

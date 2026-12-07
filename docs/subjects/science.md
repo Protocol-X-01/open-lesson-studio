@@ -9,7 +9,8 @@
 - [Key Stage 2 · Follow water as it changes](#course-ks2)
 - [Key Stage 3 · Build a particle explanation](#course-ks3)
 - [GCSE / Key Stage 4 · Read an investigation critically](#course-ks4)
-- [Post-16 · Calibrate an instrument](#course-post16)
+- [Post-16 · Astronomical and atomic numbers](#course-post16)
+- [Post-16 · Calibrate an instrument](#course-post16-calibrate-an-instrument)
 - [Undergraduate · Infer a physical law from light readings](#course-undergrad)
 - [Master’s · Design and audit a blocked materials experiment](#course-masters)
 - [Guided lessons · Science](#guided-science)
@@ -278,9 +279,60 @@ The small-crystal runs were faster in this trial. Repeat with the same stirring 
 </details>
 
 <a name="course-post16"></a>
-## Post-16 · Calibrate an instrument
+## Post-16 · Astronomical and atomic numbers
 
 <a name="course-post16-lesson-1"></a>
+### 1. Distances that need light-years
+
+A light-year is the distance light travels in a year: 9.46 x 10^15 m. The Sun is 1.50 x 10^11 m away (8.3 light-minutes), Proxima Centauri 4.25 light-years, the Milky Way about 10^5 light-years across, and the observable universe about 9 x 10^10 light-years in radius. Astronomers also use the parsec, 3.09 x 10^16 m or 3.26 light-years, defined by parallax of one arcsecond. Each unit exists because the metre stops being useful.
+
+**Try it**
+
+Convert the Sun's distance to light-minutes using c = 3.00 x 10^8 m/s, and Proxima's 4.25 light-years to metres and parsecs. State which unit you would use for a galaxy survey and why.
+
+<details>
+<summary>Check your thinking</summary>
+
+Sun: 1.50 x 10^11 / 3.00 x 10^8 = 500 s = 8.3 light-minutes. Proxima: 4.25 x 9.46 x 10^15 = 4.02 x 10^16 m = 1.30 pc. Galaxy surveys use megaparsecs because parsecs scale to inter-galactic distances without enormous exponents.
+
+</details>
+
+<a name="course-post16-lesson-2"></a>
+### 2. Counting atoms with the mole
+
+At the small end, counting atoms needs the mole: one mole is exactly 6.02214076 x 10^23 entities, the Avogadro constant. Twelve grams of carbon-12 contains one mole of atoms; 18 g of water contains one mole of molecules, about 18 mL. The mole is a counting bundle like 'dozen', chosen so that laboratory masses in grams map to particle counts. A teaspoon of water therefore holds about 10^23 molecules, more than all the stars in the observable universe (~10^22 to 10^24).
+
+**Try it**
+
+Compute molecules in 9 g of water and in 1 kg of water, and compare the 1 kg count with a stated estimate of stars in the observable universe (10^23). Show the mole mass you used and why 18 g per mole.
+
+<details>
+<summary>Check your thinking</summary>
+
+9 g = 0.5 mol = 3.01 x 10^23 molecules; 1 kg = 55.6 mol = 3.35 x 10^25 molecules, about 300 times the 10^23 star estimate. Molar mass 18 g/mol follows from 2 x 1 + 16 for H2O.
+
+</details>
+
+<a name="course-post16-lesson-3"></a>
+### 3. Powers of ten across the whole universe
+
+The observable universe spans about 10^26 m; a proton is about 10^-15 m; that is 41 orders of magnitude between the largest and smallest meaningful lengths. Physics notation lives on this ladder: nanometre 10^-9, micrometre 10^-6, millimetre 10^-3, kilometre 10^3, megametre 10^6, gigametre 10^9. Placing any quantity on the ladder tells you which branch of physics owns it and which instruments can see it.
+
+**Try it**
+
+Place these on the metre ladder with prefixes: a virus (10^-7 m), a cell (10^-5 m), a person (10^0 m), a mountain (10^4 m), Earth (10^7 m), the Sun's diameter (10^9 m). Then state how many orders of magnitude separate a virus from Earth.
+
+<details>
+<summary>Check your thinking</summary>
+
+100 nm, 10 micrometres, 1 m, 10 km, 10 Mm (Earth radius order; diameter 1.27 x 10^7 m), 1 Gm. Virus to Earth: 10^7 / 10^-7 = 10^14, fourteen orders of magnitude.
+
+</details>
+
+<a name="course-post16-calibrate-an-instrument"></a>
+## Post-16 · Calibrate an instrument
+
+<a name="course-post16-calibrate-an-instrument-lesson-1"></a>
 ### 1. Build a calibration line
 
 A model sensor gives 0.10 V at zero units of concentration and 0.50 V at 20 units. Assuming linearity, the slope is 0.020 V per unit and the intercept is 0.10 V.
@@ -296,7 +348,7 @@ Subtract the 0.10 V intercept, then divide 0.24 by 0.020. The estimate is 12 con
 
 </details>
 
-<a name="course-post16-lesson-2"></a>
+<a name="course-post16-calibrate-an-instrument-lesson-2"></a>
 ### 2. Use repeatability to qualify a result
 
 Repeat measurements of the same sample can produce a range even under similar conditions. A range describes observed scatter; it does not account for every source of error.
@@ -312,7 +364,7 @@ The endpoints correspond to 11.5 and 12.5 units. This interval describes those r
 
 </details>
 
-<a name="course-post16-lesson-3"></a>
+<a name="course-post16-calibrate-an-instrument-lesson-3"></a>
 ### 3. Check a calibration assumption
 
 A straight line fitted over zero to 20 units may curve outside that range. A reading from a known check sample tests the fitted relationship without relying on an unknown.

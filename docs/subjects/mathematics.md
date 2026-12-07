@@ -5,12 +5,19 @@
 [All subjects](../subjects.md) · [Reading shelf](../reading.md)
 
 - [Early years · Set a picnic for toys](#course-early)
-- [Key Stage 1 · Make ten and use it](#course-ks1)
-- [Key Stage 2 · Share one whole](#course-ks2)
-- [Key Stage 3 · From a pattern to a rule](#course-ks3)
-- [GCSE / Key Stage 4 · Compare two linear prices](#course-ks4)
+- [Key Stage 1 · Count to a thousand](#course-ks1)
+- [Key Stage 1 · Make ten and use it](#course-ks1-make-ten-and-use-it)
+- [Key Stage 2 · Millions, read and compared](#course-ks2)
+- [Key Stage 2 · How big is a million?](#course-ks2-how-big-is-a-million)
+- [Key Stage 2 · Share one whole](#course-ks2-share-one-whole)
+- [Key Stage 3 · Billions, trillions and beyond](#course-ks3)
+- [Key Stage 3 · From a pattern to a rule](#course-ks3-from-a-pattern-to-a-rule)
+- [GCSE / Key Stage 4 · Standard form in calculations](#course-ks4)
+- [GCSE / Key Stage 4 · Orders of magnitude and estimates](#course-ks4-orders-of-magnitude-and-estimates)
+- [GCSE / Key Stage 4 · Compare two linear prices](#course-ks4-compare-two-linear-prices)
 - [GCSE / Key Stage 4 · Tackle higher-tier exam questions](#course-ks4-tackle-higher-tier-exam-questions)
-- [Post-16 · Model change with a derivative](#course-post16)
+- [Post-16 · Named giants and combinatorial explosion](#course-post16)
+- [Post-16 · Model change with a derivative](#course-post16-model-change-with-a-derivative)
 - [Post-16 · Accumulate change with an integral](#course-post16-accumulate-change-with-an-integral)
 - [Post-16 · Prepare for the SAT and ACT (US)](#course-post16-prepare-for-the-sat-and-act-us)
 - [Undergraduate · Fit a line and interrogate its assumptions](#course-undergrad)
@@ -75,9 +82,60 @@ The next two are cup and spoon. In the child's own pattern, look for a repeating
 </details>
 
 <a name="course-ks1"></a>
-## Key Stage 1 · Make ten and use it
+## Key Stage 1 · Count to a thousand
 
 <a name="course-ks1-lesson-1"></a>
+### 1. Ten hundreds make a thousand
+
+Counting grows by bundles: ten ones make a ten, ten tens make a hundred, and ten hundreds make a thousand. A thousand is not just a big word; it is ten hundred-stacks, or a hundred ten-stacks. Base-ten blocks make it visible: ten flat hundred squares line up into a thousand cube. Every new place to the left is ten of the place before it, which is the whole engine of our number system.
+
+**Try it**
+
+Build or draw a thousand from hundred squares, ten rods and ones. Then count aloud from 900 in tens to 1000, and from 990 in ones, saying each bundle change as it happens.
+
+<details>
+<summary>Check your thinking</summary>
+
+Ten hundreds equal 1000, and counting 990, 991 ... 999, 1000 shows nine ones making the next ten and ten tens making the next hundred. The thousand cube holds exactly ten hundred flats.
+
+</details>
+
+<a name="course-ks1-lesson-2"></a>
+### 2. Read and write four-digit numbers
+
+A four-digit number names thousands, hundreds, tens and ones: 3 472 is three thousand, four hundred and seventy-two. The space or comma after the thousands is a reading aid, not a digit. Zero holds an empty place: 3 072 has no hundreds, and dropping the zero would change the number to 372. Writing the places in a grid keeps every digit honest.
+
+**Try it**
+
+Write 2 058, 4 600 and 1 999 in a thousands-hundreds-tens-ones grid, then say each aloud. Roll or pick four digits and make the largest and smallest number you can, including a zero in the middle.
+
+<details>
+<summary>Check your thinking</summary>
+
+2 058 reads two thousand and fifty-eight with zero hundreds; 4 600 reads four thousand six hundred with zero tens and ones. Largest and smallest arrangements place the biggest digit leftmost and smallest leftmost respectively.
+
+</details>
+
+<a name="course-ks1-lesson-3"></a>
+### 3. A thousand in real life
+
+A thousand is big enough to feel: a thousand steps is roughly seven hundred metres, a thousand paperclips fills a small jar, and a thousand days is nearly three years. Estimating with thousands means choosing a sensible bundle: count a hundred seeds, then imagine ten of those piles. Bundles turn an impossible count into a multiplication.
+
+**Try it**
+
+Estimate a thousand of something safe at home: count 100 grains of rice or 100 beads, then picture ten equal piles. Compare your pile's size with a jar or cup and check by filling it ten times.
+
+<details>
+<summary>Check your thinking</summary>
+
+Ten counted hundreds fill the container, confirming the estimate method; the answer names the bundle (100) and the multiplier (10), not a guessed total.
+
+</details>
+
+<a name="course-ks1-make-ten-and-use-it"></a>
+## Key Stage 1 · Make ten and use it
+
+<a name="course-ks1-make-ten-and-use-it-lesson-1"></a>
 ### 1. Fill the ten frame
 
 Draw two rows of five spaces. If six spaces are filled, four spaces are empty. Six and four are partners that make ten.
@@ -93,7 +151,7 @@ Three spaces are empty. Seven and three make ten.
 
 </details>
 
-<a name="course-ks1-lesson-2"></a>
+<a name="course-ks1-make-ten-and-use-it-lesson-2"></a>
 ### 2. Bridge across ten
 
 To add 8 + 5, split the five into two and three. Eight plus two fills the frame, and the three left over make thirteen.
@@ -109,7 +167,7 @@ Split four into one and three. Nine plus one is ten, then ten plus three is thir
 
 </details>
 
-<a name="course-ks1-lesson-3"></a>
+<a name="course-ks1-make-ten-and-use-it-lesson-3"></a>
 ### 3. Find the missing part
 
 If there are twelve buttons and nine are red, count up from nine to twelve. One step reaches ten and two more reach twelve. Three buttons are another colour.
@@ -126,9 +184,111 @@ Eight to ten takes two. Ten to fifteen takes five. Two and five make seven, so s
 </details>
 
 <a name="course-ks2"></a>
-## Key Stage 2 · Share one whole
+## Key Stage 2 · Millions, read and compared
 
 <a name="course-ks2-lesson-1"></a>
+### 1. The place-value ladder to millions
+
+Places continue in threes: ones, tens, hundreds; then thousands, ten thousands, hundred thousands; then millions. One million is a thousand thousands, written 1 000 000 with six zeros. Grouping digits in threes from the right lets you read any size: each group gets its family name. 45 678 901 is forty-five million, six hundred seventy-eight thousand, nine hundred and one.
+
+**Try it**
+
+Write 7 006 040 and 123 456 789 in grouped form and say them aloud. Then write 'nine million, eighty thousand and six' as digits, keeping every empty place as a zero.
+
+<details>
+<summary>Check your thinking</summary>
+
+7 006 040 reads seven million, six thousand and forty; 123 456 789 reads one hundred twenty-three million, four hundred fifty-six thousand, seven hundred eighty-nine. The written form is 9 080 006 with zeros holding the missing places.
+
+</details>
+
+<a name="course-ks2-lesson-2"></a>
+### 2. Compare and order large numbers
+
+Compare by places, not by how long a number looks: more digits means larger, and with equal digits compare left to right until they differ. So 999 999 is smaller than 1 000 000 even though it is all nines, and 2 010 000 beats 2 009 999 at the ten-thousands place. Ordering a set means repeating that leftmost-difference test, not guessing from the leading digit alone.
+
+**Try it**
+
+Order 999 999, 1 000 001, 1 000 010, 9 999 999 and 10 000 000 from smallest to largest. Then make two numbers with the same digits 1, 0, 0, 0, 0, 0, 0 whose difference is as small as possible.
+
+<details>
+<summary>Check your thinking</summary>
+
+Order: 999 999 &lt; 1 000 001 &lt; 1 000 010 &lt; 9 999 999 &lt; 10 000 000. The closest pair is 1 000 000 and 1 000 000? no: with those digits the closest distinct pair is 1 000 000 and ... only one arrangement exists with a leading 1 and six zeros, so use digits 1, 1, 0, 0, 0, 0, 0: 1 000 001 and 1 000 010 differ by 9; state your pair and difference explicitly.
+
+</details>
+
+<a name="course-ks2-lesson-3"></a>
+### 3. Round large numbers sensibly
+
+Rounding chooses the nearest bundle: to the nearest million, look at the hundred-thousands digit; 1 499 999 rounds to 1 million while 1 500 000 rounds to 2 million. Headlines round for sense, not precision: a crowd of 48 712 becomes 'about 50 thousand'. Always say what you rounded to, because 'about 50 thousand' and 'about 49 thousand' carry different claims.
+
+**Try it**
+
+Round 3 450 000, 3 500 000 and 3 449 999 to the nearest million and to the nearest hundred thousand. Write one headline sentence for each using 'about', naming the bundle.
+
+<details>
+<summary>Check your thinking</summary>
+
+To nearest million: 3 million, 4 million, 3 million. To nearest hundred thousand: 3 500 000, 3 500 000, 3 400 000. Each headline names its bundle, and the half-way case 3 500 000 rounds up by convention.
+
+</details>
+
+<a name="course-ks2-how-big-is-a-million"></a>
+## Key Stage 2 · How big is a million?
+
+<a name="course-ks2-how-big-is-a-million-lesson-1"></a>
+### 1. A million seconds is eleven days
+
+Large numbers become real when converted into time. A million seconds is about 11.6 days; a billion seconds is about 31.7 years; a trillion seconds is about 31 700 years, longer than recorded history. The same three words that sound like neighbours on a page are separated by human lifetimes in seconds. Converting units is how you feel the gap between the bundles.
+
+**Try it**
+
+Compute seconds in a day (86 400), then divide 1 000 000 by it to check the 11.6 days. Do the same for a billion using days per year (365.25) and state both answers with units.
+
+<details>
+<summary>Check your thinking</summary>
+
+1 000 000 / 86 400 = 11.57 days; 1 000 000 000 / 86 400 / 365.25 = 31.69 years. Both answers carry units, and the billion is about 2700 times the million, not 'a bit bigger'.
+
+</details>
+
+<a name="course-ks2-how-big-is-a-million-lesson-2"></a>
+### 2. A million things in front of you
+
+A million grains of rice fills roughly a bathtub; a million pencil dots at one per second takes eleven and a half days of non-stop drawing; a stadium of 100 000 people needs ten full stadiums to reach a million. Choosing a familiar container and counting a small sample turns 'a million' from a word into a picture you can argue with.
+
+**Try it**
+
+Count 100 grains of rice or 100 dots and measure their volume or area. Scale to a million by multiplying by 10 000, then name a container or space that size and check your scaling arithmetic.
+
+<details>
+<summary>Check your thinking</summary>
+
+Sample times 10 000 equals the million-scale measure, and the named container is plausible for that measure; the work shows the sample count, the multiplier and the unit conversion.
+
+</details>
+
+<a name="course-ks2-how-big-is-a-million-lesson-3"></a>
+### 3. Million, billion: not neighbours
+
+Each step on the short-scale ladder multiplies by a thousand, so a billion is a thousand millions and a trillion is a thousand billions. People hear 'million, billion, trillion' as a gentle sequence; the reality is three jumps of a thousand each. Drawing the ladder as repeated thousand-fold jumps, or as powers of ten with exponents 6, 9, 12, keeps the true distance visible.
+
+**Try it**
+
+Draw the ladder from thousand to trillion with each arrow labelled 'times 1000', and write the power of ten under each name. Then answer: how many millions fit in a trillion, and show the multiplication.
+
+<details>
+<summary>Check your thinking</summary>
+
+Ladder: 10^3, 10^6, 10^9, 10^12 with thousand-fold arrows; a trillion holds 1 000 000 millions because 10^12 / 10^6 = 10^6. The answer is a million millions, not a thousand.
+
+</details>
+
+<a name="course-ks2-share-one-whole"></a>
+## Key Stage 2 · Share one whole
+
+<a name="course-ks2-share-one-whole-lesson-1"></a>
 ### 1. Name equal parts
 
 A fraction counts equal parts of one whole. Fold a paper strip into four equal parts. Two of those parts together cover half the strip.
@@ -144,7 +304,7 @@ Shade four parts. Four eighths cover exactly half of the same whole strip.
 
 </details>
 
-<a name="course-ks2-lesson-2"></a>
+<a name="course-ks2-share-one-whole-lesson-2"></a>
 ### 2. Compare two shares
 
 Use equal-length strips to compare shares. One quarter is two eighths. Three eighths is therefore more than one quarter by one eighth.
@@ -160,7 +320,7 @@ Three quarters is six eighths. Six eighths exceeds five eighths by one eighth.
 
 </details>
 
-<a name="course-ks2-lesson-3"></a>
+<a name="course-ks2-share-one-whole-lesson-3"></a>
 ### 3. Scale a recipe
 
 A jug needs three quarters of a litre of water. For two jugs, add three quarters twice. Six quarters is one and a half litres.
@@ -177,9 +337,60 @@ Four lots of three eighths is twelve eighths. Eight eighths fill a litre, leavin
 </details>
 
 <a name="course-ks3"></a>
-## Key Stage 3 · From a pattern to a rule
+## Key Stage 3 · Billions, trillions and beyond
 
 <a name="course-ks3-lesson-1"></a>
+### 1. The short-scale naming ladder
+
+On the short scale used in modern English, each new name is a thousand times the last: million 10^6, billion 10^9, trillion 10^12, quadrillion 10^15, quintillion 10^18, sextillion 10^21, septillion 10^24, octillion 10^27, nonillion 10^30, decillion 10^33. The prefixes count thousands beyond the first: bi- means two thousand-groups, tri- three, and so on. Knowing the rule lets you name any power of ten that is a multiple of three without memorising a list.
+
+**Try it**
+
+Write 10^15, 10^21 and 10^33 in words and in digits with grouped threes. Then invent the name for 10^36 using the prefix rule and check it against the standard list (undecillion).
+
+<details>
+<summary>Check your thinking</summary>
+
+10^15 quadrillion, 10^21 sextillion, 10^33 decillion; 10^36 is undecillion because the prefix counts eleven thousand-groups beyond million. Digits show 15, 21 and 33 zeros grouped correctly.
+
+</details>
+
+<a name="course-ks3-lesson-2"></a>
+### 2. Long scale, old books and other languages
+
+Historically Britain used the long scale, where a billion meant a million millions (10^12) and a trillion meant 10^18; the UK officially switched to the short scale in 1974, and many European languages still use the long scale today. So a 'billion' in an old British book or a French newspaper may mean 10^12, a thousand times the modern English billion. Reading the date and language of a source is part of reading its numbers.
+
+**Try it**
+
+Take a sentence using 'billion' from an imagined 1900 British report and from a modern US report. Write both values in powers of ten, then state the factor between them and which convention each uses.
+
+<details>
+<summary>Check your thinking</summary>
+
+1900 British billion = 10^12 (long scale), modern US billion = 10^9 (short scale); factor 1000. The answer names both conventions and the switch date 1974 for the UK.
+
+</details>
+
+<a name="course-ks3-lesson-3"></a>
+### 3. Read, write and compare at any scale
+
+At any scale the same three skills apply: group digits in threes, name each group, and compare by exponent first then mantissa. 9.99 x 10^11 is still smaller than 1.0 x 10^12 despite the longer string of nines. When numbers arrive in mixed forms — words, digits, powers — convert everything to powers of ten before comparing, because that is the only form where size is obvious at a glance.
+
+**Try it**
+
+Convert 'three quadrillion', 2.5 x 10^15 and 999 999 999 999 999 to powers of ten, order them, and state the difference between the largest and smallest in standard form.
+
+<details>
+<summary>Check your thinking</summary>
+
+3 x 10^15, 2.5 x 10^15, 9.99999999999999 x 10^14; order smallest 9.99... x 10^14, then 2.5 x 10^15, then 3 x 10^15; difference 3 x 10^15 - 9.99999999999999 x 10^14 = 2.000000000000001 x 10^15, about 2 x 10^15.
+
+</details>
+
+<a name="course-ks3-from-a-pattern-to-a-rule"></a>
+## Key Stage 3 · From a pattern to a rule
+
+<a name="course-ks3-from-a-pattern-to-a-rule-lesson-1"></a>
 ### 1. Describe a growing pattern
 
 A pattern has 5, 8, 11 and 14 tiles in its first four rows. The increase of three tells us how to extend it. Row numbers start at one.
@@ -195,7 +406,7 @@ The fifth term is 22 and the sixth is 26. Each row adds four tiles.
 
 </details>
 
-<a name="course-ks3-lesson-2"></a>
+<a name="course-ks3-from-a-pattern-to-a-rule-lesson-2"></a>
 ### 2. Write the nth term
 
 For the 5, 8, 11 pattern, three times the row number gives 3, 6, 9. Add two each time. Row n therefore has 3n + 2 tiles.
@@ -211,7 +422,7 @@ The expression is 4n + 2. At row three, four times three plus two gives fourteen
 
 </details>
 
-<a name="course-ks3-lesson-3"></a>
+<a name="course-ks3-from-a-pattern-to-a-rule-lesson-3"></a>
 ### 3. Test membership
 
 To test whether 32 occurs in 3n + 2, solve 3n + 2 = 32. Subtract two then divide by three to get the whole-number row ten.
@@ -228,9 +439,111 @@ Subtracting two from 44 leaves 42. Dividing by four gives 10.5, which is not a w
 </details>
 
 <a name="course-ks4"></a>
-## GCSE / Key Stage 4 · Compare two linear prices
+## GCSE / Key Stage 4 · Standard form in calculations
 
 <a name="course-ks4-lesson-1"></a>
+### 1. Why standard form exists
+
+Standard form writes a number as a x 10^n with 1 &lt;= a &lt; 10, so size lives in the exponent and precision lives in the mantissa. It exists because zeros hide meaning: 0.0000000045 and 4500000000 are both unreadable at a glance, but 4.5 x 10^-9 and 4.5 x 10^9 are instantly comparable. Calculators show it as 4.5E9; the E is not a variable, it means 'times ten to the'.
+
+**Try it**
+
+Convert 0.0000000045, 4 500 000 000, 602 200 000 000 000 000 000 000 and 0.000 000 000 000 000 000 000 001 to standard form, then read each exponent aloud as an order of magnitude.
+
+<details>
+<summary>Check your thinking</summary>
+
+4.5 x 10^-9, 4.5 x 10^9, 6.022 x 10^23, 1 x 10^-24. Each mantissa lies in \[1, 10) and each exponent matches the decimal shift counted from the original number.
+
+</details>
+
+<a name="course-ks4-lesson-2"></a>
+### 2. Multiply, divide, add with care
+
+Multiplying adds exponents and multiplies mantissas: (3 x 10^4)(2 x 10^5) = 6 x 10^9. Dividing subtracts exponents: (6 x 10^9)/(2 x 10^3) = 3 x 10^6. Addition is the trap: you must align exponents first, so 3 x 10^4 + 2 x 10^5 = 0.3 x 10^5 + 2 x 10^5 = 2.3 x 10^5. After any operation, renormalise so the mantissa returns to \[1, 10).
+
+**Try it**
+
+Compute (4 x 10^7)(5 x 10^-3), (8 x 10^6)/(2 x 10^-2), and 7 x 10^5 + 6 x 10^4, renormalising each. Then explain in one sentence why adding exponents during addition would be wrong.
+
+<details>
+<summary>Check your thinking</summary>
+
+2 x 10^5, 4 x 10^8, 7.6 x 10^5. Adding exponents would multiply the numbers instead of summing them; addition needs a common power of ten, exactly like common denominators for fractions.
+
+</details>
+
+<a name="course-ks4-lesson-3"></a>
+### 3. Standard form with units and sanity checks
+
+Real quantities carry units, and standard form keeps them honest: a light-year is 9.46 x 10^15 m, a red blood cell is about 7 x 10^-6 m across. Before trusting a calculator answer, estimate the exponent by rounding mantissas to one digit; if the estimate and the display disagree by more than one power of ten, a key was mispressed. The exponent estimate is your safety net, not an optional extra.
+
+**Try it**
+
+Estimate then compute the number of seconds in 80 years (use 3.156 x 10^7 s per year) and the number of 7 x 10^-6 m cells laid end to end across 1 m. Compare estimate and computed exponent each time.
+
+<details>
+<summary>Check your thinking</summary>
+
+Seconds: about 2.5 x 10^9 (80 x 3.156 x 10^7 = 2.5248 x 10^9). Cells: about 1.4 x 10^5 (1 / 7 x 10^-6 = 1.42857 x 10^5). Estimates match computed exponents, confirming no miskeyed power.
+
+</details>
+
+<a name="course-ks4-orders-of-magnitude-and-estimates"></a>
+## GCSE / Key Stage 4 · Orders of magnitude and estimates
+
+<a name="course-ks4-orders-of-magnitude-and-estimates-lesson-1"></a>
+### 1. An order of magnitude is a factor of ten
+
+Two quantities differ by one order of magnitude when one is about ten times the other; 'within an order' means within a factor of ten either way. Fermi estimates aim for that accuracy, not digits: chain together assumptions you can defend, round each to one significant figure, and let the exponents do the work. A defensible wrong-by-three answer beats an undefensible exact-looking one.
+
+**Try it**
+
+Estimate the number of heartbeats in a human lifetime: state beats per minute, minutes per year and years, round each to one significant figure, and give the answer as a power of ten with your assumptions listed.
+
+<details>
+<summary>Check your thinking</summary>
+
+About 70/min x 5 x 10^5 min/yr x 80 yr = 2.8 x 10^9, so a few billion, order 10^9. Assumptions are listed and each rounded value is within a factor of two of reality.
+
+</details>
+
+<a name="course-ks4-orders-of-magnitude-and-estimates-lesson-2"></a>
+### 2. Sanity-check headlines and claims
+
+Large-number claims fail sanity checks constantly: 'a million pounds per second' is 3.15 x 10^13 per year, more than most national budgets; 'a billion grains of sand on one beach' is plausible, 'a billion beaches' grain-count on one beach' is not. Convert the claim into a familiar bundle, compare with a known quantity, and name the assumption that would have to be true for the claim to hold.
+
+**Try it**
+
+Sanity-check two claims: a person spending £1 000 every second for a year, and a library holding 10^12 books. Compute the yearly spend and compare the book count with world publishing output (about 10^6 new titles per year, order of magnitude).
+
+<details>
+<summary>Check your thinking</summary>
+
+Spend: 1000 x 3.156 x 10^7 = 3.156 x 10^10 pounds per year, tens of billions, implausible for a person. Books: 10^12 is a million years of world publishing at 10^6/yr, implausible for one library; both verdicts name the comparison quantity.
+
+</details>
+
+<a name="course-ks4-orders-of-magnitude-and-estimates-lesson-3"></a>
+### 3. Estimate with areas, volumes and rates
+
+Most Fermi problems reduce to area times density, volume times packing, or rate times time. A crowd estimate is area times people per square metre; a jar of sweets is volume times sweets per litre; a download is size divided by rate. Choosing the right decomposition is the skill; the arithmetic afterwards is one-significant-figure multiplication.
+
+**Try it**
+
+Estimate the number of people in a 100 m x 50 m field at 2 people per square metre, and the time to download 5 x 10^10 bytes at 2 x 10^7 bytes per second. Give both as orders of magnitude with the decomposition named.
+
+<details>
+<summary>Check your thinking</summary>
+
+Crowd: 5 x 10^3 m^2 x 2 = 1 x 10^4 people, order 10^4. Download: 5 x 10^10 / 2 x 10^7 = 2.5 x 10^3 s, about 42 minutes, order 10^3 seconds. Decompositions are area-times-density and size-divided-by-rate.
+
+</details>
+
+<a name="course-ks4-compare-two-linear-prices"></a>
+## GCSE / Key Stage 4 · Compare two linear prices
+
+<a name="course-ks4-compare-two-linear-prices-lesson-1"></a>
 ### 1. Build a cost model
 
 A bike hire costs £3 to start and £2 per hour. C = 3 + 2h gives the cost in pounds for h hours. The starting fee is the value at h = 0.
@@ -246,7 +559,7 @@ The second formula is C = 7 + h. At three hours the cost is £10.
 
 </details>
 
-<a name="course-ks4-lesson-2"></a>
+<a name="course-ks4-compare-two-linear-prices-lesson-2"></a>
 ### 2. Find a break-even point
 
 Two plans break even where their costs match. For fees 2 + 3h and 8 + h, the equation 2h = 6 gives h = 3. Both then cost £11.
@@ -262,7 +575,7 @@ Subtract h and then 3 to obtain h = 4. Both plans cost £11 at four hours.
 
 </details>
 
-<a name="course-ks4-lesson-3"></a>
+<a name="course-ks4-compare-two-linear-prices-lesson-3"></a>
 ### 3. Interpret the solution
 
 A crossing point alone does not say which plan is cheaper on either side. Substituting a time on each side checks that interpretation.
@@ -330,9 +643,60 @@ P(two green) = 4/10 × 3/9 = 12/90 = 2/15. P(one of each) = P(GY) + P(YG) = 4/10
 </details>
 
 <a name="course-post16"></a>
-## Post-16 · Model change with a derivative
+## Post-16 · Named giants and combinatorial explosion
 
 <a name="course-post16-lesson-1"></a>
+### 1. Factorials outrun exponentials
+
+Shuffling a 52-card deck has 52! outcomes, about 8.07 x 10^67; 100! is about 9.33 x 10^157. Factorials grow faster than any fixed-base exponential because each step multiplies by a growing number, not a constant. This is why brute-force search dies on permutations: adding one more item multiplies the work by the new count, so problems explode past any computer long before they look large.
+
+**Try it**
+
+Compute 10!, 20! and the ratio 20!/10! as powers of ten (use a calculator or Stirling's approximation). Then state how many times more work 21 items cost than 20, and 52 items than 51.
+
+<details>
+<summary>Check your thinking</summary>
+
+10! = 3.63 x 10^6, 20! = 2.43 x 10^18, ratio about 6.7 x 10^11. One more item costs a factor of 21 at 20 items and 52 at 51 items; the multiplier grows with the problem, which is the explosion.
+
+</details>
+
+<a name="course-post16-lesson-2"></a>
+### 2. Googol, googolplex and honest limits
+
+A googol is 10^100, already more than the estimated 10^80 atoms in the observable universe. A googolplex is 10^googol, a 1 followed by a googol zeros: writing its digits would need more space than the universe contains particles. Graham's number, from a Ramsey-theory proof, is so far beyond a googolplex that even the number of digits in it is unknowably large. Named giants are useful as boundaries: they mark where physical representation ends and pure notation begins.
+
+**Try it**
+
+Compare a googol with the atom estimate 10^80 as a ratio, and explain why a googolplex cannot be written out in full in this universe. Then state what kind of mathematical object Graham's number is (an upper bound in a proof), not a measured quantity.
+
+<details>
+<summary>Check your thinking</summary>
+
+Googol / 10^80 = 10^20, a hundred billion billion times the atoms. A googolplex needs 10^100 digit positions, vastly more than 10^80 particles to store them. Graham's number is a proof upper bound, defined by recursive notation, not by counting anything physical.
+
+</details>
+
+<a name="course-post16-lesson-3"></a>
+### 3. Large numbers as proof tools
+
+Mathematicians meet giants as bounds, not measurements: the Shannon number 10^120 estimates chess game-tree complexity; Skewes' number and TREE(3) arise where a theorem guarantees a threshold exists but cannot locate it small. Working with such numbers means manipulating their notation — towers, arrows, recursion — and comparing growth rates, because decimal expansion is meaningless at that scale. The skill is ordering functions by growth, not counting zeros.
+
+**Try it**
+
+Order these by growth as n increases: 2^n, n!, n^n, and a tower of ten 2s (fixed). Then explain why 10^120 (Shannon) is a complexity estimate rather than a count of played games, and what 'upper bound' guarantees in a proof.
+
+<details>
+<summary>Check your thinking</summary>
+
+For growing n: 2^n &lt; n! &lt; n^n; the fixed tower is a constant and eventually smallest. Shannon's 10^120 bounds possible game trees, not actual games; an upper bound guarantees the true value is at most that, which is enough for existence proofs even when far from tight.
+
+</details>
+
+<a name="course-post16-model-change-with-a-derivative"></a>
+## Post-16 · Model change with a derivative
+
+<a name="course-post16-model-change-with-a-derivative-lesson-1"></a>
 ### 1. Estimate a gradient
 
 If displacement is s(t) = t² metres, the average rate from 2 to 3 seconds is (9 − 4) / (3 − 2) = 5 m/s. This is the gradient of a chord.
@@ -348,7 +712,7 @@ Displacement changes from 4 to 4.41 m in 0.1 s, giving 4.1 m/s. A shorter interv
 
 </details>
 
-<a name="course-post16-lesson-2"></a>
+<a name="course-post16-model-change-with-a-derivative-lesson-2"></a>
 ### 2. Take a limit
 
 Starting at time t, the average rate over h seconds is ((t + h)² − t²) / h. For non-zero h this simplifies to 2t + h. Its limit as h tends to zero is 2t.
@@ -364,7 +728,7 @@ The quotient simplifies to 6t + 3h, tending to 6t. At two seconds the rate is 12
 
 </details>
 
-<a name="course-post16-lesson-3"></a>
+<a name="course-post16-model-change-with-a-derivative-lesson-3"></a>
 ### 3. Interpret a stationary point
 
 For height y = 12t − 2t², the derivative is 12 − 4t. A stationary point occurs at t = 3; the gradient changes from positive to negative there.
