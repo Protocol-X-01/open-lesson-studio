@@ -93,14 +93,14 @@ function requireToken(source, token) {
   }
 }
 
-export function renderPage({ template, styles, leavesStyles, profilesCss, stageCss, profiles, app, leavesApp, worksheet, studyQuestions, tutorClient = '', stageArt, stage, voicePlayer, lessonSpeech, earlyLessonAudio = {}, voices = {}, libraryUI, cardAudio, cardStyles, cards, portraits, curriculum, library = {courses: [], books: []} }) {
+export function renderPage({ template, styles, leavesStyles, profilesCss, stageCss, profiles, app, leavesApp, worksheet, studyQuestions, tutorClient = '', stageArt, stage, voicePlayer, lessonSpeech, earlyLessonAudio = {}, voices = {}, libraryUI, cardAudio, cardStyles, cards, portraits, curriculum, library = {courses: [], books: []}, locale = '' }) {
   validateCurriculum(curriculum);
   if (portraits.length <= 12 || portraits.toString('ascii', 0, 4) !== 'RIFF' ||
       portraits.toString('ascii', 8, 12) !== 'WEBP' || portraits.readUInt32LE(4) !== portraits.length - 8) {
     throw new Error('Portrait sheet must be a complete WebP file');
   }
   const css = [styles, leavesStyles, profilesCss, stageCss, cardStyles].filter(Boolean).join('\n');
-  const js = ['const schoolLibrary = ' + scriptLiteral(library) + ';', 'const studioTeacherIntroductions = schoolLibrary.teachers || {};',
+  const js = [locale, 'const schoolLibrary = ' + scriptLiteral(library) + ';', 'const studioTeacherIntroductions = schoolLibrary.teachers || {};',
     'const studioTeacherVoices = ' + scriptLiteral(voices) + ';', voicePlayer,
     'const studioEarlyLessonAudio = ' + scriptLiteral(earlyLessonAudio) + ';',
     profiles, cardAudio, cards, libraryUI, app, leavesApp, worksheet, studyQuestions, tutorClient, stageArt, stage, lessonSpeech].filter(Boolean).join('\n;\n');
@@ -128,6 +128,7 @@ export async function buildPage() {
     profilesCss: 'profiles.css', stageCss: 'teacher-stage.css', profiles: 'profiles.js',
     cardStyles: 'flashcards.css', cardAudio: 'first-card-audio.js', cards: 'flashcards.js', libraryUI: 'library.js', app: 'app.js', leavesApp: 'leaves.js', worksheet: 'worksheet.js', studyQuestions: 'study-questions.js',
     tutorClient: 'tutor-client.js', stageArt: 'teacher-stage-art.js', stage: 'teacher-stage.js', voicePlayer: 'teacher-voice.js', lessonSpeech: 'lesson-speech.js',
+    locale: 'locale.js',
   };
   const [sources, portraits, curriculum, library] = await Promise.all([
     Promise.all(Object.entries(files).map(async ([key, filename]) => [

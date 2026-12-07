@@ -8,12 +8,21 @@
   const stage = id('course-stage'), subject = id('course-subject');
   const shelf = id('story-select'), edition = id('story-language');
   const family = id('family-mode'), target = id('study-language');
+  const usToggle = id('us-locale');
+  const localize = window.studioLocale.localize;
+  const stageLabel = code => window.studioLocale.us ? (window.studioLocale.stageUS[code] || stageNames[code]) : stageNames[code];
   let steps, notes, done, currentStep, paragraph, swapped, guideIndex;
   let activeRequest;
   const dirty = () => window.studioNotebooks.markDirty();
-  for (const [code,name] of Object.entries(stageNames)) {
-    if (courses.some(item => item.stage === code)) stage.add(new Option(name,code));
+  function buildStageOptions() {
+    const wanted = stage.value;
+    stage.replaceChildren();
+    for (const code of Object.keys(stageNames)) {
+      if (courses.some(item => item.stage === code)) stage.add(new Option(stageLabel(code),code));
+    }
+    if (Array.from(stage.options).some(option => option.value === wanted)) stage.value = wanted;
   }
+  buildStageOptions();
   for (const book of books) shelf.add(new Option(book.editions.en.title,book.id));
   function currentCourse() { return courses.find(item => item.stage === stage.value && item.subject === subject.value); }
   function currentBook() { return books.find(item => item.id === shelf.value); }
@@ -54,20 +63,20 @@
     const courseKey = key(course);
     currentStep = steps[courseKey] || 0;
     const lesson = course.lessons[currentStep];
-    id('course-title').textContent = course.title;
+    id('course-title').textContent = localize(course.title);
     id('course-position').textContent = 'Lesson ' + (currentStep + 1) + ' of ' + course.lessons.length;
-    id('course-lesson-title').textContent = lesson.title;
+    id('course-lesson-title').textContent = localize(lesson.title);
     const shadowModel = id('shadow-model');
     shadowModel.hidden = lesson.model !== 'shadow';
     if (!shadowModel.hidden) showShadow(false);
     document.querySelector('label[for="course-response"]').textContent = course.stage === 'early' ? 'Grown-up’s notes (optional)' : 'Your notes or working';
-    id('course-teach').textContent = lesson.teach;
+    id('course-teach').textContent = localize(lesson.teach);
     const spoken = id('course-spoken-words');
     spoken.hidden = !lesson.spoken;
     spoken.open = false;
     spoken.querySelector('p').textContent = lesson.spoken || '';
-    id('course-task').textContent = lesson.try;
-    id('course-answer').textContent = lesson.check;
+    id('course-task').textContent = localize(lesson.try);
+    id('course-answer').textContent = localize(lesson.check);
     id('course-check').open = false;
     id('course-response').value = notes[courseKey + '/' + currentStep] || '';
     const metadata = id('course-overview');
@@ -77,7 +86,7 @@
       const heading = document.createElement('strong');
       heading.textContent = label;
       const line = document.createElement('p');
-      line.append(heading,document.createTextNode(' · ' + course[field]));
+      line.append(heading,document.createTextNode(' · ' + localize(course[field])));
       metadata.append(line);
     }
     const mask = done[courseKey] || 0;
@@ -85,7 +94,7 @@
       const button = document.createElement('button');
       button.type = 'button';
       const completed = Boolean(mask & (1 << i));
-      button.textContent = (completed ? '✓ ' : '') + (i + 1) + '. ' + part.title;
+      button.textContent = (completed ? '✓ ' : '') + (i + 1) + '. ' + localize(part.title);
       if (i === currentStep) button.setAttribute('aria-current','step');
       if (completed) button.setAttribute('aria-label', 'Completed: ' + part.title);
       button.addEventListener('click', () => { steps[courseKey] = i; dirty(); renderCourse(); });
@@ -116,18 +125,19 @@
     document.dispatchEvent(new Event('studio:story-change'));
     document.querySelector('[data-read-lesson="story"]').hidden = edition.value !== 'en';
     const book = currentBook(), text = book.editions[edition.value];
+    const loc = edition.value === 'en' ? localize : words => words;
     const parts = text.body.split(/\n\s*\n/);
     paragraph = Math.min(paragraph, parts.length - 1);
-    id('story-heading').textContent = text.title;
-    id('story-credit').textContent = 'Open Lesson Studio original · ' + book.kind + ' · ' + stageNames[book.stage];
+    id('story-heading').textContent = loc(text.title);
+    id('story-credit').textContent = 'Open Lesson Studio original · ' + book.kind + ' · ' + stageLabel(book.stage);
     id('story-reader').lang = edition.value;
     id('story-reader').dir = edition.value === 'ar' ? 'rtl' : 'ltr';
     const content = family.checked ? [parts[paragraph]] : parts;
     id('story-body').replaceChildren(...content.map(words => {
-      const p = document.createElement('p'); p.textContent = words; return p;
+      const p = document.createElement('p'); p.textContent = loc(words); return p;
     }));
     const finished = paragraph === parts.length - 1;
-    id('story-prompt').textContent = text.question;
+    id('story-prompt').textContent = loc(text.question);
     id('story-prompt').hidden = family.checked && !finished;
     id('story-turn').textContent = finished ? 'Last part. Talk about the question together.' :
       'Part ' + (paragraph + 1) + ' of ' + parts.length + '. Read aloud, then invite someone to guess what comes next.';
@@ -141,7 +151,7 @@
   }
   function snapshot() {
     return {stage:stage.value, subject:subject.value, steps, notes, done, book:shelf.value,
-      edition:edition.value, paragraph, family:family.checked, language:target.value.trim()};
+      edition:edition.value, paragraph, family:family.checked, language:target.value.trim(), us:window.studioLocale.us};
   }
   function restore(saved, fallback) {
     const data = saved && typeof saved === 'object' ? saved : {};
@@ -158,6 +168,8 @@
     }
     swapped = false;
     family.checked = data.family === true;
+    usToggle.checked = data.us === true;
+    window.studioLocale.setUS(data.us === true, true);
     target.value = typeof data.language === 'string' && data.language.length <= 64 ? data.language : '';
     setStage(data.stage || fallback, data.subject);
     shelf.value = books.some(book => book.id === data.book) ? data.book : (books.find(book => book.stage === stage.value) || books[0]).id;
@@ -204,6 +216,9 @@
     guideIndex++;
   });
   family.addEventListener('change', () => { dirty(); renderFamily(); renderBook(); });
+  usToggle.checked = window.studioLocale.us;
+  usToggle.addEventListener('change', () => { window.studioLocale.setUS(usToggle.checked); dirty(); });
+  document.addEventListener('studio:locale-change', () => { buildStageOptions(); renderCourse(); renderBook(); });
   id('course-swap').addEventListener('click', () => { swapped = !swapped; renderFamily(); });
   shelf.addEventListener('change', () => { contextChanged(); dirty(); paragraph=0; populateEditions(edition.value); renderBook(); });
   edition.addEventListener('change', () => { contextChanged(); dirty(); renderBook(); });

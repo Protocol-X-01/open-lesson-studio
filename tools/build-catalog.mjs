@@ -151,6 +151,7 @@ for (const [group, names] of subjectGroups) {
   index.push(['| Subject | Available courses and lessons |', '| --- | --- |', ...rows].join('\n'));
 }
 index.push(anchor('by-stage') + '## Browse by stage',
+  'The live classroom offers a US English display option with approximate American grade labels (Early years → Pre-K/K, KS1 → Grades 1–2, KS2 → Grades 3–5, KS3 → Middle school 6–8, KS4/GCSE → High school 9–12, Post-16 → Grades 11–12/AP/Diploma). Grade placement varies by state and district; see [SOURCES](../SOURCES.md).',
   stages.map(stage => link(stageNames[stage], '#stage-' + stage)).join(' · '));
 for (const stage of stages) {
   const available = courses.filter(course => course.stage === stage).sort((a, b) => compare(a.subject, b.subject));

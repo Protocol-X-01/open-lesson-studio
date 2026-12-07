@@ -106,6 +106,8 @@ For a child who is still learning to talk, try [early science with a grown-up](s
 <a name="by-stage"></a>
 ## Browse by stage
 
+The live classroom offers a US English display option with approximate American grade labels (Early years → Pre-K/K, KS1 → Grades 1–2, KS2 → Grades 3–5, KS3 → Middle school 6–8, KS4/GCSE → High school 9–12, Post-16 → Grades 11–12/AP/Diploma). Grade placement varies by state and district; see [SOURCES](../SOURCES.md).
+
 [Early years](#stage-early) · [Key Stage 1](#stage-ks1) · [Key Stage 2](#stage-ks2) · [Key Stage 3](#stage-ks3) · [GCSE / Key Stage 4](#stage-ks4) · [Post-16](#stage-post16) · [Undergraduate](#stage-undergrad) · [Master’s](#stage-masters)
 
 <a name="stage-early"></a>

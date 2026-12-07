@@ -175,6 +175,7 @@
   const word = get('word'), visual = get('picture'), reveal = get('reveal');
   const hear = get('speak'), patternButton = get('sound'), audioStatus = get('audio-status'), stopButton = get('stop');
   const langNames = {en:'English',es:'Spanish',ar:'Arabic',zh:'Chinese'};
+  const localize = window.studioLocale.localize;
   // Each stage starts with a suitable set while leaving all decks available to the family.
   const stageFirst = {baby:'sounds', toddler:'animals', reader:'phonics'};
   let index = 0;
@@ -284,9 +285,9 @@
     drawPicture(card);
     syncLabel();
     syncVoice();
-    get('prompt').textContent = card.prompt;
-    get('count').textContent = deck.title + ' · ' + (index+1) + ' of ' + deck.cards.length;
-    get('announcement').textContent = deck.title + ', card ' + (index+1) + ' of ' + deck.cards.length;
+    get('prompt').textContent = localize(card.prompt);
+    get('count').textContent = localize(deck.title) + ' · ' + (index+1) + ' of ' + deck.cards.length;
+    get('announcement').textContent = localize(deck.title) + ', card ' + (index+1) + ' of ' + deck.cards.length;
     patternButton.hidden = !card.sound;
     get('prev').disabled = index === 0;
     get('next').disabled = index === deck.cards.length-1;
@@ -299,7 +300,12 @@
     render();
   }
 
-  for (const [key,deck] of Object.entries(decks)) deckPicker.add(new Option(deck.title,key));
+  for (const [key,deck] of Object.entries(decks)) deckPicker.add(new Option(localize(deck.title),key));
+  document.addEventListener('studio:locale-change', () => {
+    const titles = Object.values(decks).map(deck => localize(deck.title));
+    Array.from(deckPicker.options).forEach((option, i) => { option.text = titles[i]; });
+    render();
+  });
   const link = document.querySelector('a[href="#first-cards"]');
   link?.addEventListener('click', () => { panel.open = true; });
   stage.addEventListener('change',() => setStage(stage.value));

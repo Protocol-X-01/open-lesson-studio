@@ -10,7 +10,7 @@
   compact.addEventListener('change', () => { notebook.open = !compact.matches; });
   function add(parent, tag, text, className) {
     const element = document.createElement(tag);
-    element.textContent = text;
+    element.textContent = window.studioLocale.localize(text);
     if (className) element.className = className;
     parent.append(element);
     return element;
