@@ -111,7 +111,14 @@
     stopReading();
     const output = scope === 'review' ? status : button?.closest('.hero') ? id('hero-speech-status') : id(scope + '-speech-status');
     if (!clip && !local) {
-      if (window.speechSynthesis) { readWithDeviceVoice(session, parts, output); return; }
+      if (window.speechSynthesis) {
+        const deviceSession = {scope, button, output, abort: new AbortController(), context: null, source: null};
+        playing = deviceSession;
+        ownAudio();
+        if (button) { button.lastElementChild.textContent = 'Stop reading'; button.setAttribute('aria-pressed', 'true'); }
+        readWithDeviceVoice(deviceSession, parts, output);
+        return;
+      }
       setupMessage(output, 'You can hear this in the voice classroom.'); return;
     }
     if (!AudioPlayer) { output.textContent = 'This browser cannot play classroom audio.'; return; }
