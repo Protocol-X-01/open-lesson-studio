@@ -3816,6 +3816,11 @@ const studioFirstCardAudio = {
         stage.dispatchEvent(new Event('change', {bubbles: true}));
         picker.value = entry.course.subject;
         picker.dispatchEvent(new Event('change', {bubbles: true}));
+        const coursePicker = byId('course-picker');
+        if (coursePicker) {
+          coursePicker.value = entry.course.id || entry.course.stage + '/' + entry.course.subject;
+          coursePicker.dispatchEvent(new Event('change', {bubbles: true}));
+        }
         byId('school-courses').open = true;
         const step = byId('course-steps').children[entry.index];
         if (step) step.click();
