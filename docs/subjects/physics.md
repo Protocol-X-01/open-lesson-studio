@@ -5,9 +5,17 @@
 [All subjects](../subjects.md) · [Reading shelf](../reading.md)
 
 - [Early years · Play with light, rolling and sound](#course-early)
-- [GCSE / Key Stage 4 · Track energy on a ramp](#course-ks4)
+- [Key Stage 3 · Forces, energy and waves as separate science](#course-ks3)
+- [GCSE / Key Stage 4 · GCSE physics: equations and required practicals](#course-ks4)
+- [GCSE / Key Stage 4 · Track energy on a ramp](#course-ks4-track-energy-on-a-ramp)
 - [GCSE / Key Stage 4 · Solve circuit and wave problems](#course-ks4-solve-circuit-and-wave-problems)
 - [Post-16 · Model motion with forces and energy](#course-post16)
+- [Undergraduate · Mechanics: Lagrangians, Hamiltonians and relativity](#course-undergrad)
+- [Undergraduate · Electromagnetism: Maxwell and waves](#course-undergrad-electromagnetism-maxwell-and-waves)
+- [Undergraduate · Quantum and statistical physics](#course-undergrad-quantum-and-statistical-physics)
+- [Master’s · Quantum field theory: fields, diagrams, renormalisation](#course-masters)
+- [Master’s · General relativity and cosmology](#course-masters-general-relativity-and-cosmology)
+- [Master’s · Condensed matter and particle physics frontiers](#course-masters-condensed-matter-and-particle-physics-frontiers)
 
 ![Physics classroom activity: GCSE / Key Stage 4 · Calculate kinetic energy](../images/subjects/physics.webp)
 
@@ -68,10 +76,112 @@ During the hum, you may feel a small vibration beneath your fingers. It stops wh
 
 </details>
 
+<a name="course-ks3"></a>
+## Key Stage 3 · Forces, energy and waves as separate science
+
+<a name="course-ks3-lesson-1"></a>
+### 1. Forces change motion, not maintain it
+
+Newton's first law overturns intuition: motion needs no force to continue, only to change. Resultant force sets acceleration (F = ma), and weight is mass times gravitational field strength (W = mg), a force distinct from mass. Friction and drag oppose relative motion; terminal velocity arrives when drag balances weight and acceleration reaches zero.
+
+**Try it**
+
+A 2 kg trolley feels 6 N forward and 2 N friction: compute acceleration. Then explain why a skydiver's speed stops increasing, using the two forces and the resultant.
+
+<details>
+<summary>Check your thinking</summary>
+
+Resultant 4 N, a = 2 m/s^2; at terminal velocity drag equals weight, resultant zero, so acceleration zero and speed constant.
+
+</details>
+
+<a name="course-ks3-lesson-2"></a>
+### 2. Energy stores and transfers
+
+Energy is accounted in stores (kinetic, gravitational, elastic, thermal, chemical) and moved by transfers (mechanical work, heating, radiation, electrical work). Conservation means the total never changes; 'lost' energy is dissipated to thermal stores, not destroyed. Efficiency is useful output over total input, and power is the rate of transfer, P = E/t.
+
+**Try it**
+
+A 0.5 kg ball falls 4 m: compute gravitational store change and speed at the bottom ignoring drag (g = 10 N/kg). Then state where the energy goes when it lands and stops, and compute the power of a 60 W lamp over 10 s.
+
+<details>
+<summary>Check your thinking</summary>
+
+mgh = 20 J; v = sqrt(2gh) = sqrt(80) = 8.9 m/s; on landing energy transfers to thermal and sound stores; E = Pt = 600 J.
+
+</details>
+
+<a name="course-ks3-lesson-3"></a>
+### 3. Waves carry energy, not matter
+
+A wave is a disturbance transferring energy without net matter transport: transverse oscillations perpendicular to travel (light, ripples), longitudinal parallel (sound). Speed, frequency and wavelength obey v = f lambda; frequency is set by the source and does not change across media, so wavelength and speed do. Reflection, refraction and diffraction follow from wave behaviour at boundaries.
+
+**Try it**
+
+A wave of 5 Hz travels at 20 m/s: compute wavelength, then its wavelength in a medium where speed is 10 m/s. Explain why the frequency stays 5 Hz and sketch what refraction does to direction when speed drops.
+
+<details>
+<summary>Check your thinking</summary>
+
+lambda = v/f = 4 m then 2 m; frequency is fixed by the source; slower medium bends the wave towards the normal when entering at an angle.
+
+</details>
+
 <a name="course-ks4"></a>
-## GCSE / Key Stage 4 · Track energy on a ramp
+## GCSE / Key Stage 4 · GCSE physics: equations and required practicals
 
 <a name="course-ks4-lesson-1"></a>
+### 1. Motion, forces and momentum
+
+Velocity-time graphs give acceleration as gradient and distance as area; stopping distance = thinking + braking, with braking growing as speed squared because kinetic energy does. Momentum p = mv is conserved in collisions; force equals rate of change of momentum, which is why crumple zones and airbags reduce force by extending time. Safety engineering is momentum mathematics.
+
+**Try it**
+
+A 1200 kg car at 20 m/s brakes to rest in 4 s: compute deceleration, braking force and distance. Then explain, with F = delta p / delta t, why doubling the collision time halves the average force.
+
+<details>
+<summary>Check your thinking</summary>
+
+a = -5 m/s^2, F = 6000 N, distance = area = 40 m; same delta p over 2t gives half the force, the crumple-zone principle.
+
+</details>
+
+<a name="course-ks4-lesson-2"></a>
+### 2. Electricity and the required practicals
+
+Current is charge flow rate (I = Q/t), voltage energy per charge (V = E/Q), resistance V/I. Series shares voltage, parallel shares current; power P = VI = I^2 R. Required practicals teach measurement discipline: I-V characteristics of a resistor, filament lamp and diode; resistance of a wire versus length; and specific heat capacity by electrical heating with insulation and stirring.
+
+**Try it**
+
+Predict the I-V shapes for resistor, filament lamp and diode, explaining each from physics. Then design the specific-heat practical: list measurements, the equation c = E/(m delta T), and two sources of error with fixes.
+
+<details>
+<summary>Check your thinking</summary>
+
+Resistor linear, lamp curves as heating raises resistance, diode conducts one way above threshold; errors include heat loss (insulate, lid) and uneven temperature (stir), and E = VIt measured over the heating interval.
+
+</details>
+
+<a name="course-ks4-lesson-3"></a>
+### 3. Waves, radiation and the atom
+
+The electromagnetic spectrum orders waves by frequency, all travelling at c in vacuum; ionising power rises with frequency (UV, X, gamma). Radioactivity is spontaneous nuclear decay: alpha (helium nucleus), beta (electron from neutron decay), gamma (photon), with half-life the time for half the nuclei to decay, a statistical law. Background radiation is natural and must be subtracted in measurements.
+
+**Try it**
+
+A source's count rate falls from 820 to 120 counts/s in 9 hours (background 20): compute the half-life. Then explain why alpha is stopped by paper but gamma needs lead, using ionising power and penetration.
+
+<details>
+<summary>Check your thinking</summary>
+
+Subtract background: 800 to 100 counts/s is three halvings (800, 400, 200, 100) in 9 hours, so half-life 3 hours. Alpha ionises strongly and loses energy over micrometres; gamma ionises weakly and needs dense shielding.
+
+</details>
+
+<a name="course-ks4-track-energy-on-a-ramp"></a>
+## GCSE / Key Stage 4 · Track energy on a ramp
+
+<a name="course-ks4-track-energy-on-a-ramp-lesson-1"></a>
 ### 1. Calculate height energy
 
 A gain in gravitational potential energy equals mass × gravitational field strength × vertical height. With g = 10 N/kg, lifting 2 kg through 3 m transfers 60 J.
@@ -87,7 +197,7 @@ Using g = 10 N/kg, find the gain for a 4 kg object lifted vertically through 1.5
 
 </details>
 
-<a name="course-ks4-lesson-2"></a>
+<a name="course-ks4-track-energy-on-a-ramp-lesson-2"></a>
 ### 2. Calculate kinetic energy
 
 Kinetic energy equals one half × mass × speed squared. A 2 kg trolley moving at 3 m/s has 9 J of kinetic energy.
@@ -103,7 +213,7 @@ One half × 2 × 6² = 36 J. Doubling the speed quadruples kinetic energy at the
 
 </details>
 
-<a name="course-ks4-lesson-3"></a>
+<a name="course-ks4-track-energy-on-a-ramp-lesson-3"></a>
 ### 3. Build an energy balance
 
 A trolley starting from rest loses 40 J from its gravitational store. If 30 J appears as extra kinetic energy, the remaining 10 J has been transferred elsewhere.
@@ -218,5 +328,311 @@ A motor lifts a 120 kg load through 3.0 m in 6.0 s. Calculate the useful power o
 <summary>Check your thinking</summary>
 
 E = 120 × 9.81 × 3.0 = 3531.6 J, so P = 3531.6 / 6.0 = 588.6 W. Efficiency = 588.6 / 800 × 100 ≈ 73.6%. The rest is lost mainly as heat and sound.
+
+</details>
+
+<a name="course-undergrad"></a>
+## Undergraduate · Mechanics: Lagrangians, Hamiltonians and relativity
+
+<a name="course-undergrad-lesson-1"></a>
+### 1. Least action and Euler-Lagrange
+
+The action S = integral L dt with L = T - V is stationary on physical paths; varying it gives the Euler-Lagrange equations d/dt (partial L / partial qdot) = partial L / partial q. Generalised coordinates make constraints disappear, and Noether's theorem turns each continuous symmetry into a conservation law: time translation gives energy, rotation gives angular momentum. Mechanics becomes geometry of the action.
+
+**Try it**
+
+Derive the Euler-Lagrange equation for a pendulum with L = (1/2) m l^2 thetadot^2 + m g l cos theta, and identify the conserved quantity from time-translation symmetry. Then write the Hamiltonian via Legendre transform and Hamilton's equations.
+
+<details>
+<summary>Check your thinking</summary>
+
+m l^2 thetaddot + m g l sin theta = 0; energy E = (1/2) m l^2 thetadot^2 - m g l cos theta conserved; H = p^2/(2 m l^2) - m g l cos theta with qdot = partial H/p, pdot = -partial H/q.
+
+</details>
+
+<a name="course-undergrad-lesson-2"></a>
+### 2. Special relativity: invariant interval
+
+The speed of light is frame-independent, so simultaneity is relative and the invariant is s^2 = c^2 t^2 - x^2. Lorentz transformations mix space and time with gamma = 1/sqrt(1 - v^2/c^2); time dilation and length contraction follow, and energy-momentum obeys E^2 = p^2 c^2 + m^2 c^4. Relativity is not an add-on to mechanics but its correct kinematics.
+
+**Try it**
+
+A muon with lifetime 2.2 microseconds (rest frame) travels at 0.99c: compute gamma and the lab-frame lifetime and distance. Then verify E^2 - p^2 c^2 = m^2 c^4 for a particle with given E and p, and explain why massless particles must move at c.
+
+<details>
+<summary>Check your thinking</summary>
+
+gamma = 7.09, lab lifetime 15.6 microseconds, distance ~4.6 km; the invariant checks numerically; m = 0 forces E = pc and v = c from the velocity relation v = pc^2/E.
+
+</details>
+
+<a name="course-undergrad-lesson-3"></a>
+### 3. Oscillations, coupled systems and normal modes
+
+Small oscillations linearise to M xddot = -K x; normal modes diagonalise the system into independent oscillators with eigenfrequencies sqrt(lambda). Coupling splits frequencies (avoided crossings), and driving near resonance amplifies response with phase lag crossing 90 degrees at resonance. Normal-mode analysis is the template for phonons, circuits and molecular vibrations.
+
+**Try it**
+
+Two equal masses coupled by springs (wall-mass-mass-wall, all k): find normal modes and frequencies. Then state the driven-oscillator amplitude and phase behaviour at resonance and why damping limits the peak.
+
+<details>
+<summary>Check your thinking</summary>
+
+In-phase mode omega = sqrt(k/m), out-of-phase sqrt(3k/m); amplitude peaks near omega_0 with phase lag pi/2 at resonance; damping sets peak height ~ 1/(2 beta omega_0).
+
+</details>
+
+<a name="course-undergrad-electromagnetism-maxwell-and-waves"></a>
+## Undergraduate · Electromagnetism: Maxwell and waves
+
+<a name="course-undergrad-electromagnetism-maxwell-and-waves-lesson-1"></a>
+### 1. Maxwell's equations as a complete statement
+
+Four equations govern all classical electromagnetism: Gauss for E and B, Faraday's induction, and Ampere-Maxwell with the displacement current. The displacement current is what makes the set consistent with charge conservation and predicts electromagnetic waves at c = 1/sqrt(mu0 epsilon0). Light is a solution of these equations, not a separate phenomenon.
+
+**Try it**
+
+Write the four equations in differential form and derive the wave equation for E in vacuum, extracting c. Then explain why the displacement current term is required by taking the divergence of Ampere's law with charge conservation.
+
+<details>
+<summary>Check your thinking</summary>
+
+div E = rho/epsilon0, div B = 0, curl E = -dB/dt, curl B = mu0 J + mu0 epsilon0 dE/dt; curl-curl gives nabla^2 E = mu0 epsilon0 d2E/dt2; without displacement current, divergence of Ampere contradicts continuity.
+
+</details>
+
+<a name="course-undergrad-electromagnetism-maxwell-and-waves-lesson-2"></a>
+### 2. Potentials, gauge and radiation
+
+Writing B = curl A and E = -grad phi - dA/dt solves two equations identically; gauge freedom (A -&gt; A + grad chi) leaves fields unchanged, and choosing Lorenz gauge decouples wave equations for the potentials. Accelerating charges radiate: the Larmor power scales as a^2, and radiation fields fall as 1/r while static fields fall faster. Gauge symmetry is the prototype of all modern field theory.
+
+**Try it**
+
+Show the gauge transformation leaves E and B invariant, then write the Lorenz-gauge wave equations with sources. Explain why a uniformly moving charge does not radiate but an oscillating dipole does, using the acceleration criterion.
+
+<details>
+<summary>Check your thinking</summary>
+
+curl grad chi = 0 and the phi shift cancels dA/dt change; box A = -mu0 J, box phi = -rho/epsilon0 in Lorenz gauge; radiation requires acceleration, present in oscillation, absent in uniform motion.
+
+</details>
+
+<a name="course-undergrad-electromagnetism-maxwell-and-waves-lesson-3"></a>
+### 3. Fields in matter and boundary conditions
+
+In matter, polarisation and magnetisation define D and H; boundary conditions follow from the integral equations: normal D jumps by free surface charge, tangential E continuous, normal B continuous, tangential H jumps by free surface current. These conditions give Fresnel coefficients, waveguide modes and capacitor design. Matter response is frequency-dependent, which is dispersion.
+
+**Try it**
+
+Derive the boundary condition on tangential E from Faraday's law around a thin loop, and on normal D from Gauss across a pillbox. Then apply them to normal incidence between two dielectrics to get the reflection amplitude ratio.
+
+<details>
+<summary>Check your thinking</summary>
+
+Loop integral of E gives continuity of tangential E; pillbox gives D2n - D1n = sigma_free; matching E and H at the interface yields r = (n1 - n2)/(n1 + n2) for the field amplitude.
+
+</details>
+
+<a name="course-undergrad-quantum-and-statistical-physics"></a>
+## Undergraduate · Quantum and statistical physics
+
+<a name="course-undergrad-quantum-and-statistical-physics-lesson-1"></a>
+### 1. States, observables and the Born rule
+
+States are rays in a Hilbert space; observables are self-adjoint operators whose spectra are possible outcomes, with probabilities from the Born rule. Time evolution is unitary via Schrodinger's equation; non-commuting observables obey uncertainty relations, sigma_x sigma_p &gt;= hbar/2 from \[x, p\] = i hbar. Measurement is not passive reading but interaction that updates the state.
+
+**Try it**
+
+For a spin-1/2 in state \|+x&gt;, compute probabilities of +/- hbar/2 measuring S_z. Then derive the harmonic oscillator spectrum E_n = hbar omega (n + 1/2) using ladder operators and the commutator \[a, a†\] = 1.
+
+<details>
+<summary>Check your thinking</summary>
+
+Equal 1/2 probabilities; a†a number operator with integer spectrum from positivity and ladder termination gives E_n; zero-point energy hbar omega/2 is forced by the commutator.
+
+</details>
+
+<a name="course-undergrad-quantum-and-statistical-physics-lesson-2"></a>
+### 2. Ensembles and the partition function
+
+Statistical mechanics derives thermodynamics from counting: microcanonical S = k ln Omega, canonical Z = sum exp(-beta E) with F = -kT ln Z, and grand canonical for variable particle number. Bose-Einstein and Fermi-Dirac distributions follow from quantum statistics; the classical limit recovers Maxwell-Boltzmann. Phase transitions appear as non-analyticities of free energy in the thermodynamic limit.
+
+**Try it**
+
+Compute Z, mean energy and heat capacity for a two-level system with gap epsilon, and sketch the Schottky anomaly. Then derive the Fermi-Dirac occupation from the grand canonical ensemble and state the T -&gt; 0 limit.
+
+<details>
+<summary>Check your thinking</summary>
+
+Z = 1 + exp(-beta epsilon), U = epsilon/(exp(beta epsilon) + 1), C peaks at kT ~ 0.42 epsilon; fermion occupation 1/(exp(beta(E - mu)) + 1) -&gt; step at mu as T -&gt; 0.
+
+</details>
+
+<a name="course-undergrad-quantum-and-statistical-physics-lesson-3"></a>
+### 3. Entanglement and what quantum theory denies
+
+Entangled states have no product decomposition; Bell inequalities bound local hidden-variable correlations, and experiments violate them, ruling out local realism. No-cloning and no-signalling constrain what entanglement can do: correlations without communication. Quantum information treats entanglement as a resource with quantifiable units (ebits), teleportation consuming one ebit plus two classical bits.
+
+**Try it**
+
+Write the CHSH inequality bound for local theories and the quantum Tsirelson bound, then compute the quantum value for a singlet with suitable measurement angles. Explain why teleportation does not signal faster than light.
+
+<details>
+<summary>Check your thinking</summary>
+
+Local \|S\| &lt;= 2, quantum &lt;= 2 sqrt(2); singlet with 45-degree settings achieves 2 sqrt(2); teleportation needs the classical bits to reconstruct the state, so no superluminal information.
+
+</details>
+
+<a name="course-masters"></a>
+## Master’s · Quantum field theory: fields, diagrams, renormalisation
+
+<a name="course-masters-lesson-1"></a>
+### 1. Fields as operators and the path integral
+
+QFT quantises fields: each mode is an oscillator, particles are excitations, and causality is enforced by commutators vanishing outside the light cone. The path integral sums exp(iS/hbar) over field configurations, making symmetries and perturbation theory manifest; propagators are two-point functions, and interactions expand into Feynman diagrams. Antiparticles and spin-statistics emerge from combining relativity with quantum mechanics.
+
+**Try it**
+
+Derive the scalar Feynman propagator as the time-ordered two-point function and show it satisfies (box + m^2) Delta = -delta. Then write the phi^4 interaction vertex factor and explain the symmetry factor of a one-loop tadpole.
+
+<details>
+<summary>Check your thinking</summary>
+
+Delta_F(x-y) = integral d^4p/(2pi)^4 i exp(-ip(x-y))/(p^2 - m^2 + i epsilon); vertex -i lambda; tadpole symmetry factor 1/2 from exchanging the two contracted legs.
+
+</details>
+
+<a name="course-masters-lesson-2"></a>
+### 2. Renormalisation: why infinities are informative
+
+Loop integrals diverge; renormalisation absorbs divergences into measured parameters, leaving finite predictions, and the renormalisation group describes how couplings run with scale. Asymptotic freedom in QCD and the Landau pole in QED are RG statements, not accidents. Effective field theory reframes renormalisability: every theory is valid below a cutoff, and higher-dimension operators encode unknown physics.
+
+**Try it**
+
+Compute the one-loop beta function sign for phi^4 in 4D and for QCD, stating which is asymptotically free. Then explain the EFT viewpoint: why a non-renormalisable interaction like Fermi's four-fermion term is perfectly predictive below its cutoff.
+
+<details>
+<summary>Check your thinking</summary>
+
+phi^4 beta positive (coupling grows in UV, Landau pole); QCD beta negative (asymptotic freedom); Fermi theory predicts low-energy weak processes with errors suppressed by (E/M_W)^2.
+
+</details>
+
+<a name="course-masters-lesson-3"></a>
+### 3. Gauge theory and the Standard Model structure
+
+Gauge invariance dictates interactions: promoting a global symmetry to local forces a connection field (the gauge boson) with covariant derivatives. The Standard Model is SU(3) x SU(2) x U(1) with chiral fermions; the Higgs mechanism gives masses while preserving gauge invariance of the Lagrangian, and anomaly cancellation constrains the fermion content. Symmetry, not particle lists, is the organising principle.
+
+**Try it**
+
+Show how local U(1) invariance of a Dirac field forces the covariant derivative D = partial + i e A and the Maxwell term. Then state why the Higgs vacuum expectation value gives W and Z masses but leaves the photon massless, and name one anomaly-cancellation condition.
+
+<details>
+<summary>Check your thinking</summary>
+
+Phase rotation local requires A transforming to cancel the derivative of chi; the vev breaks SU(2) x U(1) to U(1)_em, three Goldstones eaten by W+, W-, Z; sum of hypercharges over each generation vanishes.
+
+</details>
+
+<a name="course-masters-general-relativity-and-cosmology"></a>
+## Master’s · General relativity and cosmology
+
+<a name="course-masters-general-relativity-and-cosmology-lesson-1"></a>
+### 1. Curvature and the Einstein equation
+
+Gravity is spacetime geometry: free fall follows geodesics of the metric, and tidal effects are curvature (Riemann tensor). Einstein's equation G_mu nu = 8 pi G T_mu nu (c = 1) relates curvature to energy-momentum, with the Bianchi identity guaranteeing conservation. The equivalence principle is the local statement that gravity can be transformed away at a point, but curvature cannot.
+
+**Try it**
+
+Write the geodesic equation from extremising proper time, and explain why the Christoffel symbols are not tensors while Riemann is. Then state what the Bianchi identity implies for T_mu nu and why the cosmological constant term is allowed.
+
+<details>
+<summary>Check your thinking</summary>
+
+xddot^mu + Gamma^mu_{alpha beta} xdot^alpha xdot^beta = 0; Gamma transforms inhomogeneously, Riemann homogeneously; contracted Bianchi gives div G = 0 hence div T = 0; Lambda g_mu nu is divergence-free so permitted.
+
+</details>
+
+<a name="course-masters-general-relativity-and-cosmology-lesson-2"></a>
+### 2. Schwarzschild, black holes and gravitational waves
+
+The Schwarzschild solution describes vacuum outside a spherical mass: event horizon at r = 2GM/c^2, gravitational redshift, and light bending. Black hole thermodynamics assigns entropy proportional to horizon area and temperature to surface gravity; Hawking radiation makes that literal. Gravitational waves are transverse-traceless ripples carrying energy, detected by interferometers as strain ~10^-21.
+
+**Try it**
+
+Compute the Schwarzschild radius of a solar mass and of a 10^9 solar-mass black hole. Then explain why a freely falling observer sees nothing special at the horizon while a stationary observer's required acceleration diverges there.
+
+<details>
+<summary>Check your thinking</summary>
+
+r_s = 2GM/c^2 ~ 3 km per solar mass, so 3 km and 3 x 10^9 km (~20 AU); horizon is a coordinate singularity for static observers (acceleration -&gt; infinity) but regular in free-fall coordinates.
+
+</details>
+
+<a name="course-masters-general-relativity-and-cosmology-lesson-3"></a>
+### 3. Friedmann cosmology and the dark sector
+
+Homogeneity and isotropy give the FLRW metric and Friedmann equations: expansion rate ties to density, curvature and Lambda. Observations (CMB, supernovae, BAO) fit Lambda-CDM with roughly 5% baryons, 27% dark matter, 68% dark energy; inflation explains flatness and the perturbation spectrum. The dark sector is inferred gravitationally, and its microphysics remains open.
+
+**Try it**
+
+Write the first Friedmann equation and derive the critical density; compute it for H0 = 70 km/s/Mpc. Then state two independent evidence lines for dark matter and one for accelerated expansion, naming the observation each uses.
+
+<details>
+<summary>Check your thinking</summary>
+
+H^2 = (8 pi G/3) rho - k/a^2 + Lambda/3; rho_c = 3H^2/(8 pi G) ~ 9 x 10^-27 kg/m^3; dark matter: galaxy rotation curves and cluster lensing/CMB peaks; acceleration: Type Ia supernova distances.
+
+</details>
+
+<a name="course-masters-condensed-matter-and-particle-physics-frontiers"></a>
+## Master’s · Condensed matter and particle physics frontiers
+
+<a name="course-masters-condensed-matter-and-particle-physics-frontiers-lesson-1"></a>
+### 1. Bloch waves, bands and topology
+
+Periodic potentials give Bloch states psi = e^{ikx} u_k(x) and band structure; whether a material conducts depends on band filling and gaps. Topological phases are distinguished not by symmetry breaking but by invariants (Chern numbers), giving protected edge states robust to disorder. The quantum Hall effect's exact quantisation is a topological response, measured to parts in 10^9.
+
+**Try it**
+
+State Bloch's theorem and explain why a filled band carries no current. Then define the Chern number of a 2D band and connect it to the Hall conductance sigma_xy = n e^2/h, explaining robustness against disorder.
+
+<details>
+<summary>Check your thinking</summary>
+
+Periodic part u_k shares lattice periodicity; filled band has symmetric occupation and zero net velocity sum; Chern number integer integrates Berry curvature, edge states carry the quantised Hall current protected by the bulk gap.
+
+</details>
+
+<a name="course-masters-condensed-matter-and-particle-physics-frontiers-lesson-2"></a>
+### 2. Superconductivity and collective quantum states
+
+BCS pairs electrons via phonon-mediated attraction into a coherent condensate with an energy gap; flux quantisation and the Meissner effect follow from the macroscopic wavefunction. Type-II superconductors admit vortices, and high-Tc cuprates remain incompletely understood (pairing symmetry d-wave, pseudogap). Collective quantum behaviour at macroscopic scale is the theme, from superfluids to condensates.
+
+**Try it**
+
+Explain how an attractive interaction near the Fermi surface produces a bound pair (Cooper problem) and why the gap suppresses scattering. Then state the flux quantum value and why it involves 2e, and name one open question in cuprates.
+
+<details>
+<summary>Check your thinking</summary>
+
+Any weak attraction binds two electrons above the filled Fermi sea; the gap removes low-energy scattering states; Phi_0 = h/2e ~ 2.07 x 10^-15 Wb because pairs carry 2e; pseudogap origin remains debated.
+
+</details>
+
+<a name="course-masters-condensed-matter-and-particle-physics-frontiers-lesson-3"></a>
+### 3. Beyond the Standard Model: neutrinos and dark matter
+
+Neutrino oscillations prove non-zero masses, requiring physics beyond the minimal Standard Model (see-saw mechanisms are candidates). Dark matter candidates (WIMPs, axions, sterile neutrinos) are constrained by direct detection, colliders and cosmology; no confirmed non-gravitational signal exists. Baryogenesis and the strong CP problem (axion) show the SM is incomplete in several independent ways.
+
+**Try it**
+
+Write the two-flavour oscillation probability with delta m^2 and mixing angle, and compute the oscillation length for delta m^2 = 7.5 x 10^-5 eV^2 at E = 1 MeV. Then state why oscillations imply mass and name one see-saw idea.
+
+<details>
+<summary>Check your thinking</summary>
+
+P = sin^2(2 theta) sin^2(1.27 delta m^2 L/E) with L in km, E in GeV; L_osc ~ 4 pi E/delta m^2 ~ 33 km at 1 MeV; massless neutrinos would have degenerate phases and no oscillation; see-saw: heavy right-handed Majorana masses suppress light masses.
 
 </details>

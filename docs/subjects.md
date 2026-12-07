@@ -42,8 +42,8 @@ For a child who is still learning to talk, try [early science with a grown-up](s
 | Subject | Available courses and lessons |
 | --- | --- |
 | [Astronomy](subjects/astronomy.md) | [GCSE / Key Stage 4](subjects/astronomy.md#course-ks4) |
-| [Biology](subjects/biology.md) | [GCSE / Key Stage 4](subjects/biology.md#course-ks4) · [GCSE / Key Stage 4](subjects/biology.md#course-ks4-predict-inheritance-and-population-growth) · [Post-16](subjects/biology.md#course-post16) |
-| [Chemistry](subjects/chemistry.md) | [GCSE / Key Stage 4](subjects/chemistry.md#course-ks4) · [GCSE / Key Stage 4](subjects/chemistry.md#course-ks4-explain-rates-energy-and-equilibrium) · [Post-16](subjects/chemistry.md#course-post16) |
+| [Biology](subjects/biology.md) | [Key Stage 3](subjects/biology.md#course-ks3) · [GCSE / Key Stage 4](subjects/biology.md#course-ks4) · [GCSE / Key Stage 4](subjects/biology.md#course-ks4-measure-cells-and-explain-exchange) · [GCSE / Key Stage 4](subjects/biology.md#course-ks4-predict-inheritance-and-population-growth) · [Post-16](subjects/biology.md#course-post16) · [Undergraduate](subjects/biology.md#course-undergrad) · [Undergraduate](subjects/biology.md#course-undergrad-genetics-and-evolution-from-mendel-to-populations) · [Undergraduate](subjects/biology.md#course-undergrad-ecology-and-evolution-in-models) · [Master’s](subjects/biology.md#course-masters) · [Master’s](subjects/biology.md#course-masters-structural-and-systems-biology) · [Master’s](subjects/biology.md#course-masters-immunology-and-neuroscience-frontiers) |
+| [Chemistry](subjects/chemistry.md) | [Key Stage 3](subjects/chemistry.md#course-ks3) · [GCSE / Key Stage 4](subjects/chemistry.md#course-ks4) · [GCSE / Key Stage 4](subjects/chemistry.md#course-ks4-account-for-atoms-and-mass) · [GCSE / Key Stage 4](subjects/chemistry.md#course-ks4-explain-rates-energy-and-equilibrium) · [Post-16](subjects/chemistry.md#course-post16) · [Undergraduate](subjects/chemistry.md#course-undergrad) · [Undergraduate](subjects/chemistry.md#course-undergrad-quantum-chemistry-and-spectroscopy) · [Undergraduate](subjects/chemistry.md#course-undergrad-organic-mechanisms-electrons-in-motion) · [Master’s](subjects/chemistry.md#course-masters) · [Master’s](subjects/chemistry.md#course-masters-organometallic-chemistry-and-catalysis) · [Master’s](subjects/chemistry.md#course-masters-electrochemistry-and-materials-chemistry) |
 | [Computing](subjects/computing.md) | [Key Stage 1](subjects/computing.md#course-ks1) · [Key Stage 2](subjects/computing.md#course-ks2) · [Key Stage 3](subjects/computing.md#course-ks3) · [GCSE / Key Stage 4](subjects/computing.md#course-ks4) · [GCSE / Key Stage 4](subjects/computing.md#course-ks4-trace-programs-and-represent-data) · [Post-16](subjects/computing.md#course-post16) · [Post-16](subjects/computing.md#course-post16-reason-about-search-correctness) · [Undergraduate](subjects/computing.md#course-undergrad) · [Undergraduate](subjects/computing.md#course-undergrad-complexity-p-np-and-reductions) · [Undergraduate](subjects/computing.md#course-undergrad-computability-turing-machines-and-limits) · [Undergraduate](subjects/computing.md#course-undergrad-cryptography-from-rsa-to-zero-knowledge) · [Undergraduate](subjects/computing.md#course-undergrad-distributed-systems-consensus-and-consistency) · [Undergraduate](subjects/computing.md#course-undergrad-learning-theory-why-generalisation-is-possible) · [Undergraduate](subjects/computing.md#course-undergrad-quantum-computing-qubits-shor-and-grover) · [Master’s](subjects/computing.md#course-masters) · [Master’s](subjects/computing.md#course-masters-program-verification-hoare-logic-to-separation-logic) · [Master’s](subjects/computing.md#course-masters-type-theory-propositions-as-types) · [Master’s](subjects/computing.md#course-masters-advanced-complexity-pcp-interactive-proofs-lattice-crypto) · [Master’s](subjects/computing.md#course-masters-systems-research-kernels-networks-and-storage-at-scale) · [Master’s](subjects/computing.md#course-masters-programming-language-semantics-meaning-as-mathematics) · [Master’s](subjects/computing.md#course-masters-frontiers-p-vs-np-quantum-advantage-verified-everything) · [Guided lessons · Computing](subjects/computing.md#guided-computing) |
 | [Design and technology](subjects/design-and-technology.md) | [Key Stage 1](subjects/design-and-technology.md#course-ks1) · [Key Stage 2](subjects/design-and-technology.md#course-ks2) · [Key Stage 3](subjects/design-and-technology.md#course-ks3) · [GCSE / Key Stage 4](subjects/design-and-technology.md#course-ks4) · [Post-16](subjects/design-and-technology.md#course-post16) |
 | [Electronics](subjects/electronics.md) | [GCSE / Key Stage 4](subjects/electronics.md#course-ks4) |
@@ -51,7 +51,7 @@ For a child who is still learning to talk, try [early science with a grown-up](s
 | [Geology](subjects/geology.md) | [GCSE / Key Stage 4](subjects/geology.md#course-ks4) |
 | [Mathematics](subjects/mathematics.md) | [Early years](subjects/mathematics.md#course-early) · [Key Stage 1](subjects/mathematics.md#course-ks1) · [Key Stage 1](subjects/mathematics.md#course-ks1-make-ten-and-use-it) · [Key Stage 2](subjects/mathematics.md#course-ks2) · [Key Stage 2](subjects/mathematics.md#course-ks2-how-big-is-a-million) · [Key Stage 2](subjects/mathematics.md#course-ks2-share-one-whole) · [Key Stage 3](subjects/mathematics.md#course-ks3) · [Key Stage 3](subjects/mathematics.md#course-ks3-from-a-pattern-to-a-rule) · [GCSE / Key Stage 4](subjects/mathematics.md#course-ks4) · [GCSE / Key Stage 4](subjects/mathematics.md#course-ks4-orders-of-magnitude-and-estimates) · [GCSE / Key Stage 4](subjects/mathematics.md#course-ks4-compare-two-linear-prices) · [GCSE / Key Stage 4](subjects/mathematics.md#course-ks4-tackle-higher-tier-exam-questions) · [Post-16](subjects/mathematics.md#course-post16) · [Post-16](subjects/mathematics.md#course-post16-model-change-with-a-derivative) · [Post-16](subjects/mathematics.md#course-post16-accumulate-change-with-an-integral) · [Post-16](subjects/mathematics.md#course-post16-prepare-for-the-sat-and-act-us) · [Undergraduate](subjects/mathematics.md#course-undergrad) · [Undergraduate](subjects/mathematics.md#course-undergrad-real-analysis-limits-with-epsilon-and-delta) · [Undergraduate](subjects/mathematics.md#course-undergrad-groups-rings-and-fields) · [Undergraduate](subjects/mathematics.md#course-undergrad-linear-algebra-spectra-and-decompositions) · [Undergraduate](subjects/mathematics.md#course-undergrad-probability-from-measures-to-martingales) · [Undergraduate](subjects/mathematics.md#course-undergrad-topology-continuity-without-distance) · [Undergraduate](subjects/mathematics.md#course-undergrad-number-theory-primes-congruences-and-rsa) · [Master’s](subjects/mathematics.md#course-masters) · [Master’s](subjects/mathematics.md#course-masters-measure-theory-and-lebesgue-integration) · [Master’s](subjects/mathematics.md#course-masters-functional-analysis-spaces-and-operators) · [Master’s](subjects/mathematics.md#course-masters-pdes-weak-solutions-and-energy-methods) · [Master’s](subjects/mathematics.md#course-masters-stochastic-calculus-ito-and-martingale-representation) · [Master’s](subjects/mathematics.md#course-masters-algebraic-geometry-and-topology-structure-beneath-equations) · [Master’s](subjects/mathematics.md#course-masters-frontiers-open-problems-and-reading-research) · [Guided lessons · Mathematics](subjects/mathematics.md#guided-mathematics) |
 | [Numerical judgement](subjects/numerical-judgement.md) | [Guided lessons · Numerical judgement](subjects/numerical-judgement.md#guided-numerical-judgement) |
-| [Physics](subjects/physics.md) | [Early years](subjects/physics.md#course-early) · [GCSE / Key Stage 4](subjects/physics.md#course-ks4) · [GCSE / Key Stage 4](subjects/physics.md#course-ks4-solve-circuit-and-wave-problems) · [Post-16](subjects/physics.md#course-post16) |
+| [Physics](subjects/physics.md) | [Early years](subjects/physics.md#course-early) · [Key Stage 3](subjects/physics.md#course-ks3) · [GCSE / Key Stage 4](subjects/physics.md#course-ks4) · [GCSE / Key Stage 4](subjects/physics.md#course-ks4-track-energy-on-a-ramp) · [GCSE / Key Stage 4](subjects/physics.md#course-ks4-solve-circuit-and-wave-problems) · [Post-16](subjects/physics.md#course-post16) · [Undergraduate](subjects/physics.md#course-undergrad) · [Undergraduate](subjects/physics.md#course-undergrad-electromagnetism-maxwell-and-waves) · [Undergraduate](subjects/physics.md#course-undergrad-quantum-and-statistical-physics) · [Master’s](subjects/physics.md#course-masters) · [Master’s](subjects/physics.md#course-masters-general-relativity-and-cosmology) · [Master’s](subjects/physics.md#course-masters-condensed-matter-and-particle-physics-frontiers) |
 | [Science](subjects/science.md) | [Early years](subjects/science.md#course-early) · [Key Stage 1](subjects/science.md#course-ks1) · [Key Stage 2](subjects/science.md#course-ks2) · [Key Stage 3](subjects/science.md#course-ks3) · [GCSE / Key Stage 4](subjects/science.md#course-ks4) · [Post-16](subjects/science.md#course-post16) · [Post-16](subjects/science.md#course-post16-calibrate-an-instrument) · [Undergraduate](subjects/science.md#course-undergrad) · [Master’s](subjects/science.md#course-masters) · [Guided lessons · Science](subjects/science.md#guided-science) |
 | [Statistics](subjects/statistics.md) | [GCSE / Key Stage 4](subjects/statistics.md#course-ks4) |
 
@@ -194,6 +194,8 @@ The live classroom offers a US English display option with approximate American 
 ### Key Stage 3
 
 - [Art and design · Design a notice that can be read at a glance](subjects/art-and-design.md#course-ks3)
+- [Biology · Cells, systems and inheritance as separate science](subjects/biology.md#course-ks3)
+- [Chemistry · Particles, reactions and the periodic table](subjects/chemistry.md#course-ks3)
 - [Citizenship · Investigate a decision in your community](subjects/citizenship.md#course-ks3)
 - [Computing · Represent pictures with bits](subjects/computing.md#course-ks3)
 - [Design and technology · Design an accessible package](subjects/design-and-technology.md#course-ks3)
@@ -209,6 +211,7 @@ The live classroom offers a US English display option with approximate American 
 - [Music · Develop a melodic motif](subjects/music.md#course-ks3)
 - [Physical education · Read space and evaluate practice](subjects/physical-education.md#course-ks3)
 - [Physical education · Attack, defend, decide](subjects/physical-education.md#course-ks3-attack-defend-decide)
+- [Physics · Forces, energy and waves as separate science](subjects/physics.md#course-ks3)
 - [Relationships and health · Consent, online boundaries and seeking support](subjects/relationships-and-health.md#course-ks3)
 - [Religious education · Investigate silence in a community](subjects/religious-education.md#course-ks3)
 - [Science · Build a particle explanation](subjects/science.md#course-ks3)
@@ -221,11 +224,13 @@ The live classroom offers a US English display option with approximate American 
 - [Ancient languages · Read a short Latin scene](subjects/ancient-languages.md#course-ks4)
 - [Art and design · Develop a response to a design brief](subjects/art-and-design.md#course-ks4)
 - [Astronomy · Read an orbit from observations](subjects/astronomy.md#course-ks4)
-- [Biology · Measure cells and explain exchange](subjects/biology.md#course-ks4)
+- [Biology · GCSE biology: homeostasis, genetics and ecology](subjects/biology.md#course-ks4)
+- [Biology · Measure cells and explain exchange](subjects/biology.md#course-ks4-measure-cells-and-explain-exchange)
 - [Biology · Predict inheritance and population growth](subjects/biology.md#course-ks4-predict-inheritance-and-population-growth)
 - [British Sign Language · Notice the visual structure of a signed conversation](subjects/british-sign-language.md#course-ks4)
 - [Business · Evaluate a small trading idea](subjects/business.md#course-ks4)
-- [Chemistry · Account for atoms and mass](subjects/chemistry.md#course-ks4)
+- [Chemistry · GCSE chemistry: moles, rates and equilibrium](subjects/chemistry.md#course-ks4)
+- [Chemistry · Account for atoms and mass](subjects/chemistry.md#course-ks4-account-for-atoms-and-mass)
 - [Chemistry · Explain rates, energy and equilibrium](subjects/chemistry.md#course-ks4-explain-rates-energy-and-equilibrium)
 - [Citizenship · Scrutinise a public proposal](subjects/citizenship.md#course-ks4)
 - [Classical civilisation · Interpret an Athenian prize amphora](subjects/classical-civilisation.md#course-ks4)
@@ -255,7 +260,8 @@ The live classroom offers a US English display option with approximate American 
 - [Music · Compose and evaluate a variation](subjects/music.md#course-ks4)
 - [Physical education · Evaluate tactics and inclusive design](subjects/physical-education.md#course-ks4)
 - [Physical education · Read the game](subjects/physical-education.md#course-ks4-read-the-game)
-- [Physics · Track energy on a ramp](subjects/physics.md#course-ks4)
+- [Physics · GCSE physics: equations and required practicals](subjects/physics.md#course-ks4)
+- [Physics · Track energy on a ramp](subjects/physics.md#course-ks4-track-energy-on-a-ramp)
 - [Physics · Solve circuit and wave problems](subjects/physics.md#course-ks4-solve-circuit-and-wave-problems)
 - [Psychology · Plan an investigation of recall](subjects/psychology.md#course-ks4)
 - [Relationships and health · Make room for choice and reliable support](subjects/relationships-and-health.md#course-ks4)
@@ -335,6 +341,12 @@ The live classroom offers a US English display option with approximate American 
 <a name="stage-undergrad"></a>
 ### Undergraduate
 
+- [Biology · Molecular and cell biology: regulation and signalling](subjects/biology.md#course-undergrad)
+- [Biology · Genetics and evolution: from Mendel to populations](subjects/biology.md#course-undergrad-genetics-and-evolution-from-mendel-to-populations)
+- [Biology · Ecology and evolution in models](subjects/biology.md#course-undergrad-ecology-and-evolution-in-models)
+- [Chemistry · Physical chemistry: thermodynamics and kinetics](subjects/chemistry.md#course-undergrad)
+- [Chemistry · Quantum chemistry and spectroscopy](subjects/chemistry.md#course-undergrad-quantum-chemistry-and-spectroscopy)
+- [Chemistry · Organic mechanisms: electrons in motion](subjects/chemistry.md#course-undergrad-organic-mechanisms-electrons-in-motion)
 - [Computing · From time intervals to a tested algorithm](subjects/computing.md#course-undergrad)
 - [Computing · Complexity: P, NP and reductions](subjects/computing.md#course-undergrad-complexity-p-np-and-reductions)
 - [Computing · Computability: Turing machines and limits](subjects/computing.md#course-undergrad-computability-turing-machines-and-limits)
@@ -351,12 +363,21 @@ The live classroom offers a US English display option with approximate American 
 - [Mathematics · Probability: from measures to martingales](subjects/mathematics.md#course-undergrad-probability-from-measures-to-martingales)
 - [Mathematics · Topology: continuity without distance](subjects/mathematics.md#course-undergrad-topology-continuity-without-distance)
 - [Mathematics · Number theory: primes, congruences and RSA](subjects/mathematics.md#course-undergrad-number-theory-primes-congruences-and-rsa)
+- [Physics · Mechanics: Lagrangians, Hamiltonians and relativity](subjects/physics.md#course-undergrad)
+- [Physics · Electromagnetism: Maxwell and waves](subjects/physics.md#course-undergrad-electromagnetism-maxwell-and-waves)
+- [Physics · Quantum and statistical physics](subjects/physics.md#course-undergrad-quantum-and-statistical-physics)
 - [Research methods · Design a fair comparison for two reading guides](subjects/research-methods.md#course-undergrad)
 - [Science · Infer a physical law from light readings](subjects/science.md#course-undergrad)
 
 <a name="stage-masters"></a>
 ### Master’s
 
+- [Biology · Genomics and bioinformatics at scale](subjects/biology.md#course-masters)
+- [Biology · Structural and systems biology](subjects/biology.md#course-masters-structural-and-systems-biology)
+- [Biology · Immunology and neuroscience frontiers](subjects/biology.md#course-masters-immunology-and-neuroscience-frontiers)
+- [Chemistry · Computational chemistry: DFT and beyond](subjects/chemistry.md#course-masters)
+- [Chemistry · Organometallic chemistry and catalysis](subjects/chemistry.md#course-masters-organometallic-chemistry-and-catalysis)
+- [Chemistry · Electrochemistry and materials chemistry](subjects/chemistry.md#course-masters-electrochemistry-and-materials-chemistry)
 - [Computing · When can a stream processor promise one effect?](subjects/computing.md#course-masters)
 - [Computing · Program verification: Hoare logic to separation logic](subjects/computing.md#course-masters-program-verification-hoare-logic-to-separation-logic)
 - [Computing · Type theory: propositions as types](subjects/computing.md#course-masters-type-theory-propositions-as-types)
@@ -373,5 +394,8 @@ The live classroom offers a US English display option with approximate American 
 - [Mathematics · Stochastic calculus: Itô and martingale representation](subjects/mathematics.md#course-masters-stochastic-calculus-ito-and-martingale-representation)
 - [Mathematics · Algebraic geometry and topology: structure beneath equations](subjects/mathematics.md#course-masters-algebraic-geometry-and-topology-structure-beneath-equations)
 - [Mathematics · Frontiers: open problems and reading research](subjects/mathematics.md#course-masters-frontiers-open-problems-and-reading-research)
+- [Physics · Quantum field theory: fields, diagrams, renormalisation](subjects/physics.md#course-masters)
+- [Physics · General relativity and cosmology](subjects/physics.md#course-masters-general-relativity-and-cosmology)
+- [Physics · Condensed matter and particle physics frontiers](subjects/physics.md#course-masters-condensed-matter-and-particle-physics-frontiers)
 - [Research methods · Transport a treatment effect to a different population](subjects/research-methods.md#course-masters)
 - [Science · Design and audit a blocked materials experiment](subjects/science.md#course-masters)

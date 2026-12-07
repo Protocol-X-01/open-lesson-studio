@@ -4,9 +4,17 @@
 
 [All subjects](../subjects.md) · [Reading shelf](../reading.md)
 
-- [GCSE / Key Stage 4 · Account for atoms and mass](#course-ks4)
+- [Key Stage 3 · Particles, reactions and the periodic table](#course-ks3)
+- [GCSE / Key Stage 4 · GCSE chemistry: moles, rates and equilibrium](#course-ks4)
+- [GCSE / Key Stage 4 · Account for atoms and mass](#course-ks4-account-for-atoms-and-mass)
 - [GCSE / Key Stage 4 · Explain rates, energy and equilibrium](#course-ks4-explain-rates-energy-and-equilibrium)
 - [Post-16 · Quantify amount, energy and rate](#course-post16)
+- [Undergraduate · Physical chemistry: thermodynamics and kinetics](#course-undergrad)
+- [Undergraduate · Quantum chemistry and spectroscopy](#course-undergrad-quantum-chemistry-and-spectroscopy)
+- [Undergraduate · Organic mechanisms: electrons in motion](#course-undergrad-organic-mechanisms-electrons-in-motion)
+- [Master’s · Computational chemistry: DFT and beyond](#course-masters)
+- [Master’s · Organometallic chemistry and catalysis](#course-masters-organometallic-chemistry-and-catalysis)
+- [Master’s · Electrochemistry and materials chemistry](#course-masters-electrochemistry-and-materials-chemistry)
 
 ![Chemistry classroom activity: GCSE / Key Stage 4 · Balance an equation](../images/subjects/chemistry.webp)
 
@@ -14,10 +22,112 @@
 
 ![Chemistry subject illustration](../images/subjects/chemistry-art.svg)
 
+<a name="course-ks3"></a>
+## Key Stage 3 · Particles, reactions and the periodic table
+
+<a name="course-ks3-lesson-1"></a>
+### 1. Atoms, elements and the table's logic
+
+An element is defined by proton number; isotopes differ in neutrons, ions in electrons. The periodic table orders by proton number and groups by outer-shell electrons, which is why group 1 metals all form +1 ions and group 7 all form -1. Periods repeat because shells fill; the table is a map of electron structure, not a list to memorise.
+
+**Try it**
+
+For sodium (11) and chlorine (17): write electron configurations, group and period, and the ion each forms. Then explain why argon (18) is unreactive using its outer shell, and predict the formula of sodium chloride from the ions.
+
+<details>
+<summary>Check your thinking</summary>
+
+Na 2,8,1 group 1 period 3 forms Na+; Cl 2,8,7 group 7 period 3 forms Cl-; Ar 2,8,8 full outer shell; charges balance 1:1 giving NaCl.
+
+</details>
+
+<a name="course-ks3-lesson-2"></a>
+### 2. Reactions rearrange atoms; mass is conserved
+
+A chemical reaction breaks and forms bonds, rearranging the same atoms: equations must balance, and mass is conserved because atoms are neither created nor destroyed. Acids release H+ in water, alkalis OH-; neutralisation forms water and a salt. Combustion, precipitation and displacement are patterns you can predict from reactivity and solubility rules.
+
+**Try it**
+
+Balance CH4 + O2 -&gt; CO2 + H2O and compute the mass of CO2 from 8 g of methane (C=12, H=1, O=16). Then write the neutralisation of HCl with NaOH and explain why the total mass in a sealed flask does not change.
+
+<details>
+<summary>Check your thinking</summary>
+
+CH4 + 2 O2 -&gt; CO2 + 2 H2O; 8 g CH4 = 0.5 mol gives 0.5 mol CO2 = 22 g; HCl + NaOH -&gt; NaCl + H2O; sealed system keeps every atom, so mass unchanged.
+
+</details>
+
+<a name="course-ks3-lesson-3"></a>
+### 3. Separation and purity
+
+Mixtures separate by physical differences: filtration (particle size), distillation (boiling point), chromatography (solubility and adsorption), crystallisation (solubility versus temperature). A pure substance has a sharp melting point; mixtures melt over a range and lower. Choosing a method means naming the property difference it exploits.
+
+**Try it**
+
+Choose methods to separate sand from salt water, then salt from the water, then two dyes in ink. For each, name the property exploited. Then explain how a melting-point range tells you a sample is impure.
+
+<details>
+<summary>Check your thinking</summary>
+
+Filtration (size), evaporation/crystallisation (solubility/volatility), chromatography (differential adsorption); impurities disrupt the lattice, broadening and depressing the melting range.
+
+</details>
+
 <a name="course-ks4"></a>
-## GCSE / Key Stage 4 · Account for atoms and mass
+## GCSE / Key Stage 4 · GCSE chemistry: moles, rates and equilibrium
 
 <a name="course-ks4-lesson-1"></a>
+### 1. The mole: counting by weighing
+
+One mole is 6.02 x 10^23 entities; moles = mass / molar mass, and solutions use concentration = moles / volume. Equations give mole ratios, so reacting masses and titration calculations are proportion problems. Limiting reagent decides yield: the reactant that runs out first caps the product, and percentage yield compares actual with theoretical.
+
+**Try it**
+
+25.0 cm^3 of 0.100 mol/dm^3 NaOH neutralises 20.0 cm^3 of HCl: compute the HCl concentration. Then find the limiting reagent and theoretical mass of MgO from 2.4 g Mg and 1.6 g O2 (Mg=24, O=16).
+
+<details>
+<summary>Check your thinking</summary>
+
+n(NaOH) = 0.0025 mol = n(HCl), c = 0.0025/0.020 = 0.125 mol/dm^3; n(Mg) = 0.1, n(O2) = 0.05 needs 0.1 Mg exactly: both stoichiometric (2 Mg + O2 -&gt; 2 MgO), theoretical MgO 0.1 mol = 4.0 g.
+
+</details>
+
+<a name="course-ks4-lesson-2"></a>
+### 2. Rates, collision theory and catalysis
+
+Rate depends on collision frequency and the fraction exceeding activation energy: concentration, pressure, surface area and temperature raise one or both; catalysts provide a lower-energy pathway without being consumed. Maxwell-Boltzmann distributions show why a small temperature rise greatly increases the energetic fraction. Required practicals: rate versus concentration (thiosulfate cross, or gas volume) and versus temperature.
+
+**Try it**
+
+Explain, with collision theory and the distribution curve, why +10 degrees roughly doubles many rates while doubling concentration doubles them exactly. Then design a fair test of surface area on marble-chip reaction rate, naming controls.
+
+<details>
+<summary>Check your thinking</summary>
+
+Temperature shifts the exponential tail (fraction above Ea), concentration scales collision count linearly; fair test keeps acid concentration/volume and temperature constant, varies chip size, measures gas volume per time.
+
+</details>
+
+<a name="course-ks4-lesson-3"></a>
+### 3. Equilibrium, Le Chatelier and the Haber trade-off
+
+Reversible reactions reach dynamic equilibrium: forward and reverse rates equal, concentrations constant. Le Chatelier predicts shifts: pressure favours fewer gas moles, temperature favours the endothermic direction. Haber (N2 + 3 H2 &lt;-&gt; 2 NH3, exothermic) trades yield against rate: moderate temperature with catalyst and high pressure, recycling unreacted gas. Industrial conditions are optimisation, not maximum yield.
+
+**Try it**
+
+Predict the effect of raising pressure and raising temperature on NH3 yield, then explain why industry uses ~450 degrees despite lower equilibrium yield. Compute atom economy of the Haber reaction and explain why it is 100%.
+
+<details>
+<summary>Check your thinking</summary>
+
+Pressure up shifts right (4 -&gt; 2 moles); temperature up shifts left (exothermic forward); 450 degrees balances rate and catalyst activity against yield; all reactant atoms end in the single product, atom economy 100%.
+
+</details>
+
+<a name="course-ks4-account-for-atoms-and-mass"></a>
+## GCSE / Key Stage 4 · Account for atoms and mass
+
+<a name="course-ks4-account-for-atoms-and-mass-lesson-1"></a>
 ### 1. Balance an equation
 
 In 2H₂ + O₂ → 2H₂O, each side contains four hydrogen atoms and two oxygen atoms. Change the numbers in front of formulae to balance atoms while keeping substances the same.
@@ -33,7 +143,7 @@ Balance Mg + O₂ → MgO by changing only the numbers in front.
 
 </details>
 
-<a name="course-ks4-lesson-2"></a>
+<a name="course-ks4-account-for-atoms-and-mass-lesson-2"></a>
 ### 2. Use relative formula mass
 
 Add relative atomic masses according to the formula. Using Mg = 24 and O = 16, MgO has relative formula mass 40. A mole of MgO therefore has mass 40 g using these rounded values.
@@ -49,7 +159,7 @@ CO₂ has relative formula mass 12 + 16 + 16 = 44. Half a mole has mass 22 g.
 
 </details>
 
-<a name="course-ks4-lesson-3"></a>
+<a name="course-ks4-account-for-atoms-and-mass-lesson-3"></a>
 ### 3. Use the mole ratio
 
 The balanced magnesium equation gives two moles of MgO for two moles of Mg. The mole ratio is one to one if oxygen is in excess and reaction is complete.
@@ -164,5 +274,311 @@ When \[A\] rises from 0.10 to 0.30 mol dm⁻³ the rate rises from 0.002 to 0.01
 <summary>Check your thinking</summary>
 
 Tripling \[A\] multiplies the rate by 9 = 3², so the order is 2. k = 0.002 / 0.10² = 0.20 mol⁻¹ dm³ s⁻¹. Checking: 0.20 × 0.30² = 0.018, as observed.
+
+</details>
+
+<a name="course-undergrad"></a>
+## Undergraduate · Physical chemistry: thermodynamics and kinetics
+
+<a name="course-undergrad-lesson-1"></a>
+### 1. Free energy decides direction
+
+At constant T and p, spontaneity is delta G = delta H - T delta S &lt; 0; G combines the system's entropy with the surroundings' via enthalpy. Equilibrium is delta G = 0, and delta G = -RT ln K links thermodynamics to composition. Temperature can flip spontaneity when delta H and delta S share a sign, which is why some reactions run only hot or only cold.
+
+**Try it**
+
+For a reaction with delta H = +50 kJ/mol and delta S = +100 J/mol K, compute delta G at 298 K and 600 K and the crossover temperature. Then compute K at 298 K from delta G and interpret its size.
+
+<details>
+<summary>Check your thinking</summary>
+
+delta G(298) = 50 - 29.8 = +20.2 kJ/mol (non-spontaneous); delta G(600) = 50 - 60 = -10 kJ/mol; crossover T = 500 K; K = exp(-20200/(8.314*298)) ~ 2.9 x 10^-4, reactant-favoured.
+
+</details>
+
+<a name="course-undergrad-lesson-2"></a>
+### 2. Kinetics: rate laws, Arrhenius, mechanisms
+
+Rate laws are experimental: order need not match stoichiometry. Arrhenius k = A exp(-Ea/RT) gives Ea from ln k versus 1/T slope; mechanisms propose elementary steps whose rate-determining step must reproduce the observed law. Steady-state and pre-equilibrium approximations derive laws from mechanisms, and catalysis appears as a changed pathway with lower Ea.
+
+**Try it**
+
+Given k at 300 K and 310 K (say 1.0 x 10^-3 and 2.0 x 10^-3 s^-1), compute Ea. Then propose a two-step mechanism with a fast pre-equilibrium giving rate = k\[A\]\[B\], and show the derivation.
+
+<details>
+<summary>Check your thinking</summary>
+
+Ea = R ln 2 / (1/300 - 1/310) = 8.314*0.693/(1.075 x 10^-4) ~ 53.6 kJ/mol; A + B &lt;-&gt; I fast, I -&gt; P slow gives rate = k2 K \[A\]\[B\], matching observed second order.
+
+</details>
+
+<a name="course-undergrad-lesson-3"></a>
+### 3. Electrochemistry: Nernst and cells
+
+Cell potential relates to free energy: delta G = -nFE, and Nernst E = E0 - (RT/nF) ln Q adjusts for composition. Standard potentials tabulate reduction tendencies; the more positive couple reduces. Concentration cells show potential arising purely from entropy of mixing, and overpotential explains why real electrolysis needs more than the thermodynamic voltage.
+
+**Try it**
+
+Compute E at 298 K for a Zn/Cu cell with \[Zn2+\] = 0.1 M and \[Cu2+\] = 0.001 M (E0 = 1.10 V, n = 2). Then explain why a concentration cell with identical electrodes has E0 = 0 but non-zero E, and what drives it.
+
+<details>
+<summary>Check your thinking</summary>
+
+Q = \[Zn2+\]/\[Cu2+\] = 100; E = 1.10 - (0.0257/2) ln 100 = 1.10 - 0.0592 = 1.04 V; concentration cell E = -(RT/nF) ln Q with Q != 1, driven by equalising concentrations (entropy).
+
+</details>
+
+<a name="course-undergrad-quantum-chemistry-and-spectroscopy"></a>
+## Undergraduate · Quantum chemistry and spectroscopy
+
+<a name="course-undergrad-quantum-chemistry-and-spectroscopy-lesson-1"></a>
+### 1. From particle in a box to orbitals
+
+Quantised energies emerge from boundary conditions: the box gives E_n proportional to n^2, the hydrogen atom gives shells and subshells from the Coulomb potential. Many-electron atoms need approximations (shielding, Hartree-Fock) because electron repulsion prevents exact solution. The variational principle guarantees any trial wavefunction's energy is an upper bound, which is how computational chemistry improves systematically.
+
+**Try it**
+
+Compute the first two levels of an electron in a 1 nm box and the wavelength of the 1-&gt;2 transition. Then state the variational principle and why Hartree-Fock energies are upper bounds to the true ground state.
+
+<details>
+<summary>Check your thinking</summary>
+
+E_n = n^2 h^2/(8 m L^2): E1 = 6.02 x 10^-20 J, E2 = 2.41 x 10^-19 J; delta E = 1.81 x 10^-19 J gives lambda = hc/delta E ~ 1.1 micrometres; variational: &lt;psi\|H\|psi&gt;/&lt;psi\|psi&gt; &gt;= E0, HF is a trial determinant.
+
+</details>
+
+<a name="course-undergrad-quantum-chemistry-and-spectroscopy-lesson-2"></a>
+### 2. Bonding: MO theory and why O2 is paramagnetic
+
+Molecular orbitals form by combining atomic orbitals; filling them by energy explains bond order and magnetism. O2's two degenerate pi* orbitals take one electron each (Hund), making it paramagnetic, a fact Lewis structures miss. Bond order = (bonding - antibonding)/2 predicts stability trends across diatomics, and HOMO-LUMO gaps govern colour and reactivity.
+
+**Try it**
+
+Write the MO configuration of O2 and compute bond order and unpaired electrons; compare N2 and F2 bond orders. Then explain why the HOMO-LUMO gap shrinking across a conjugated series shifts absorption to longer wavelength.
+
+<details>
+<summary>Check your thinking</summary>
+
+O2: (sigma2s)^2 (sigma*2s)^2 (sigma2p)^2 (pi2p)^4 (pi*2p)^2, bond order 2, two unpaired; N2 bond order 3, F2 1; smaller gap means lower-energy photon absorbed, red shift.
+
+</details>
+
+<a name="course-undergrad-quantum-chemistry-and-spectroscopy-lesson-3"></a>
+### 3. Spectroscopy: reading molecules with light
+
+Beer-Lambert A = epsilon c l quantifies absorption; IR probes vibrational modes (selection rule: changing dipole), NMR probes nuclear spin environments (chemical shift, n+1 coupling), MS gives mass and fragmentation. Each technique answers a different structural question, and combined they identify unknowns: MS formula, IR groups, NMR skeleton.
+
+**Try it**
+
+An unknown C3H6O shows IR ~1715 cm^-1, NMR singlet at 2.1 ppm (6H), MS M+ = 58. Identify it and justify each piece. Then predict the NMR splitting of ethanol's CH2 and CH3 and explain the n+1 rule's origin.
+
+<details>
+<summary>Check your thinking</summary>
+
+Acetone: carbonyl IR, equivalent methyls singlet 6H, mass 58; ethanol CH2 quartet (3 neighbours), CH3 triplet (2 neighbours); coupling arises from spin states of neighbouring nuclei splitting levels.
+
+</details>
+
+<a name="course-undergrad-organic-mechanisms-electrons-in-motion"></a>
+## Undergraduate · Organic mechanisms: electrons in motion
+
+<a name="course-undergrad-organic-mechanisms-electrons-in-motion-lesson-1"></a>
+### 1. Arrow pushing and the SN1/SN2 divide
+
+Curly arrows move electron pairs from source to sink; mechanisms are hypotheses tested by kinetics and stereochemistry. SN2 is concerted, second-order, with inversion; SN1 is stepwise via a carbocation, first-order, with racemisation. Substrate, nucleophile, solvent and leaving group decide which pathway wins, and the rate law is the experimental referee.
+
+**Try it**
+
+Predict mechanism and stereochemical outcome for (R)-2-bromobutane with NaCN in DMSO versus in water/ethanol with no strong nucleophile. Then write the rate laws and explain how each experiment distinguishes the pathways.
+
+<details>
+<summary>Check your thinking</summary>
+
+DMSO/CN-: SN2, inversion to (S)-nitrile, rate = k\[RBr\]\[CN-\]; polar protic ionising: SN1, racemic alcohol/ether, rate = k\[RBr\]; kinetics and stereochemistry together identify the pathway.
+
+</details>
+
+<a name="course-undergrad-organic-mechanisms-electrons-in-motion-lesson-2"></a>
+### 2. Carbonyl chemistry: addition and substitution
+
+The carbonyl carbon is electrophilic; nucleophiles add (aldehydes/ketones) or add-then-eliminate (acyl derivatives). Reactivity of acyl derivatives follows leaving-group ability and resonance donation: acid chloride &gt; anhydride &gt; ester &gt; amide. Enolates turn carbonyls into nucleophiles (aldol, Claisen), building C-C bonds, the core of synthesis.
+
+**Try it**
+
+Order acetyl chloride, acetic anhydride, ethyl acetate and acetamide by electrophilicity and justify with resonance and leaving groups. Then draw the aldol addition of acetaldehyde enolate to acetaldehyde and identify the new bond.
+
+<details>
+<summary>Check your thinking</summary>
+
+Cl &gt; anhydride &gt; ester &gt; amide: nitrogen donates strongly by resonance, stabilising the carbonyl; chloride is a weak base and excellent leaving group; aldol forms a C-C bond between alpha carbon and carbonyl carbon giving 3-hydroxybutanal.
+
+</details>
+
+<a name="course-undergrad-organic-mechanisms-electrons-in-motion-lesson-3"></a>
+### 3. Aromaticity, substitution and synthesis planning
+
+Huckel's 4n+2 pi electrons in a planar cyclic conjugated system gives aromatic stabilisation; benzene substitutes rather than adds to keep it. Electrophilic aromatic substitution proceeds via a sigma complex; substituents direct ortho/para (donors) or meta (withdrawers) by stabilising or destabilising that intermediate. Retrosynthesis works backwards from target bonds to available starting materials.
+
+**Try it**
+
+Explain why nitration of toluene gives ortho/para while nitrobenzene gives meta, using sigma-complex resonance structures. Then retrosynthesise 4-nitroacetophenone from benzene in three steps with correct order and justification.
+
+<details>
+<summary>Check your thinking</summary>
+
+Methyl stabilises ortho/para sigma complexes by hyperconjugation; nitro destabilises ortho/para, leaving meta least bad. Valid route: Friedel-Crafts ethylation (excess benzene limits polyalkylation), nitration para to the o/p-directing ethyl, then benzylic oxidation of CH2CH3 to COCH3. Acylating first fails: acyl is a meta director, and Friedel-Crafts will not run on a strongly deactivated nitro ring.
+
+</details>
+
+<a name="course-masters"></a>
+## Master’s · Computational chemistry: DFT and beyond
+
+<a name="course-masters-lesson-1"></a>
+### 1. Hohenberg-Kohn and Kohn-Sham
+
+Hohenberg-Kohn proves the ground-state density determines everything, and that the true density minimises an energy functional. Kohn-Sham maps the interacting system to non-interacting electrons in an effective potential, hiding all many-body complexity in the exchange-correlation functional. DFT's accuracy is therefore the accuracy of that approximation: LDA, GGA, hybrids, and double-hybrids trade cost against error.
+
+**Try it**
+
+State both HK theorems and write the Kohn-Sham equations, identifying the XC term. Then explain why exact XC would make DFT exact, and name one systematic failure of semi-local functionals (self-interaction, dispersion) with a fix.
+
+<details>
+<summary>Check your thinking</summary>
+
+HK1: density determines external potential and hence all properties; HK2: variational principle for E\[n\]; KS: \[-1/2 nabla^2 + v_eff\] phi_i = epsilon_i phi_i with v_eff = v_ext + Hartree + v_xc; self-interaction error fixed by hybrids/range-separation, dispersion by -D corrections.
+
+</details>
+
+<a name="course-masters-lesson-2"></a>
+### 2. Basis sets, convergence and error bars
+
+Computed energies depend on basis set and functional; convergence studies (basis extrapolation, functional spread) are the error bars of computational chemistry. BSSE contaminates interaction energies (counterpoise correction), and geometry optimisation needs frequency checks to confirm minima versus transition states. A number without convergence evidence is a guess with decimals.
+
+**Try it**
+
+Design a convergence study for a hydrogen-bond dimer: basis series, counterpoise correction, functional spread. Then explain how one imaginary frequency identifies a transition state and what IRC computation confirms.
+
+<details>
+<summary>Check your thinking</summary>
+
+cc-pVnZ series extrapolated, counterpoise removes BSSE, several functionals give spread; TS has exactly one imaginary mode along the reaction coordinate; IRC connects it to the two minima.
+
+</details>
+
+<a name="course-masters-lesson-3"></a>
+### 3. Beyond DFT: wavefunction methods and machine learning
+
+Coupled cluster CCSD(T) is the gold standard for single-reference systems, with systematic improvability; multireference cases (bond breaking, transition metals) need CASSCF/NEVPT2. Machine-learned potentials now reproduce DFT or CC accuracy at force-field cost, trained on curated datasets, but extrapolation outside training space remains the risk. Method choice is a statement about the electronic structure, not fashion.
+
+**Try it**
+
+Explain why CCSD(T) fails for stretched H2 or diradicals and which multireference method suits them. Then state what an ML potential inherits from its training data and one validation you would demand before trusting it on a new reaction.
+
+<details>
+<summary>Check your thinking</summary>
+
+Single-reference expansion breaks when several determinants are near-degenerate; CASSCF/NEVPT2 handles static correlation; ML inherits training accuracy and biases, so validate against high-level calculations on held-out reaction paths outside the training set.
+
+</details>
+
+<a name="course-masters-organometallic-chemistry-and-catalysis"></a>
+## Master’s · Organometallic chemistry and catalysis
+
+<a name="course-masters-organometallic-chemistry-and-catalysis-lesson-1"></a>
+### 1. Electron counting and elementary steps
+
+The 18-electron rule guides stability of transition-metal complexes; catalytic cycles compose elementary steps: oxidative addition, migratory insertion, beta-hydride elimination, reductive elimination. Each step changes oxidation state and coordination number predictably, so cycles can be drawn and checked by electron bookkeeping. Ligand design tunes rates and selectivity by sterics and electronics.
+
+**Try it**
+
+Count electrons in Pd(PPh3)4 and in the Pd(II) intermediate after oxidative addition of PhBr. Then draw the Suzuki cycle steps and identify which step forms the C-C bond and which regenerates Pd(0).
+
+<details>
+<summary>Check your thinking</summary>
+
+Pd(0) d10 + 4x2 = 18; oxidative addition gives Pd(II) d8 + Ph + Br + 2 PPh3 = 16; C-C bond forms in reductive elimination; Pd(0) regenerated there; transmetalation brings the boronate partner.
+
+</details>
+
+<a name="course-masters-organometallic-chemistry-and-catalysis-lesson-2"></a>
+### 2. Asymmetric catalysis and selectivity
+
+Enantioselective catalysis creates chirality from achiral inputs via a chiral catalyst environment; selectivity is a difference of activation free energies (delta delta G), so 99% ee corresponds to only ~11 kJ/mol at room temperature. Understanding the selectivity-determining transition state, not the product, is how catalysts are improved. Kinetic resolution and dynamic kinetic resolution extend the toolbox.
+
+**Try it**
+
+Compute the delta delta G needed for 90% ee and 99% ee at 298 K using ee = tanh(delta delta G / 2RT). Then explain why lowering temperature often raises ee, and what dynamic kinetic resolution adds over plain kinetic resolution.
+
+<details>
+<summary>Check your thinking</summary>
+
+ee 0.9 -&gt; delta delta G = 2RT atanh(0.9) ~ 7.3 kJ/mol; ee 0.99 ~ 13.1 kJ/mol; lower T amplifies the same energy difference in the ratio; DKR racemises the slow enantiomer in situ, allowing &gt;50% yield of one enantiomer.
+
+</details>
+
+<a name="course-masters-organometallic-chemistry-and-catalysis-lesson-3"></a>
+### 3. Heterogeneous and electro-catalysis at surfaces
+
+Surface catalysis follows adsorption, reaction, desorption; Sabatier's principle says binding must be neither too strong nor too weak, giving volcano plots. Scaling relations between adsorbate energies limit single-site catalysts, and breaking them (confinement, promoters, single-atom sites) is the design frontier. Electro-catalysis adds potential as a variable: overpotential measures the kinetic tax beyond thermodynamics.
+
+**Try it**
+
+Explain the volcano plot for hydrogen evolution using delta G_H* near zero as optimal. Then state what scaling relations between O* and OH* binding imply for oxygen-evolution overpotential, and name one strategy to break the constraint.
+
+<details>
+<summary>Check your thinking</summary>
+
+Too weak: no adsorption; too strong: poisoned surface; optimum delta G_H* ~ 0; O*/OH* scaling fixes a minimum ~0.3-0.4 V overpotential; strategies: bifunctional sites, strain, single-atom alloys, confined interfaces.
+
+</details>
+
+<a name="course-masters-electrochemistry-and-materials-chemistry"></a>
+## Master’s · Electrochemistry and materials chemistry
+
+<a name="course-masters-electrochemistry-and-materials-chemistry-lesson-1"></a>
+### 1. Batteries: intercalation, interfaces, degradation
+
+Li-ion cells shuttle Li+ between intercalation hosts; voltage is the difference of chemical potentials, capacity the moles of shuttled lithium. The solid-electrolyte interphase (SEI) passivates the anode but consumes lithium; degradation modes (SEI growth, plating, particle cracking) set cycle life. Solid-state electrolytes promise safety and energy density but face interface resistance and dendrites.
+
+**Try it**
+
+Compute the theoretical capacity of LiFePO4 (M = 157.8 g/mol, one electron) in mAh/g and its energy density at 3.45 V. Then explain why fast charging at low temperature risks lithium plating, using kinetics versus intercalation rates.
+
+<details>
+<summary>Check your thinking</summary>
+
+Capacity = F/(3.6 M) = 26.8 Ah/mol / 0.1578 kg/mol ~ 170 mAh/g; energy ~ 586 Wh/kg; cold slows intercalation kinetics so Li+ reduces to metal at the anode surface instead of inserting.
+
+</details>
+
+<a name="course-masters-electrochemistry-and-materials-chemistry-lesson-2"></a>
+### 2. Polymers: architecture decides properties
+
+Step-growth builds molecular weight slowly (Carothers: high conversion needed), chain-growth builds it instantly per chain; dispersity records the distribution. Glass transition, crystallinity and crosslinking set mechanical behaviour: Tg is a kinetic freezing of segmental motion, not a phase transition in the Ehrenfest sense. Block copolymers self-assemble into ordered nanostructures by immiscibility plus connectivity.
+
+**Try it**
+
+Using Carothers, compute number-average degree of polymerisation at 99% and 99.9% conversion for a stoichiometric step-growth. Then explain why a block copolymer microphase-separates but a blend macrophase-separates, and name one morphology.
+
+<details>
+<summary>Check your thinking</summary>
+
+Xn = 1/(1-p): 100 at 0.99, 1000 at 0.999; connectivity prevents macroscopic separation, forcing nanoscale domains; lamellae, cylinders or spheres depending on volume fraction.
+
+</details>
+
+<a name="course-masters-electrochemistry-and-materials-chemistry-lesson-3"></a>
+### 3. Porous and quantum materials by design
+
+MOFs and zeolites offer tunable pores for separation and catalysis; reticular chemistry builds them from nodes and linkers like molecular Lego. Quantum dots confine carriers in all three dimensions, making band gap size-tunable (emission colour by diameter), with surface traps controlling yield. Designing materials means choosing structure at the scale that controls the property.
+
+**Try it**
+
+Explain why a 3 nm CdSe dot emits blue-green while a 6 nm dot emits red, using confinement energy scaling ~1/R^2. Then state two characterisation methods that prove MOF porosity and one that proves dot size distribution.
+
+<details>
+<summary>Check your thinking</summary>
+
+Confinement raises gap as size shrinks (particle-in-a-box scaling), shifting emission blue; porosity: gas sorption isotherms (BET area) and PXRD; size: TEM plus SAXS or UV-vis exciton peak width.
 
 </details>

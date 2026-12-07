@@ -4,9 +4,17 @@
 
 [All subjects](../subjects.md) · [Reading shelf](../reading.md)
 
-- [GCSE / Key Stage 4 · Measure cells and explain exchange](#course-ks4)
+- [Key Stage 3 · Cells, systems and inheritance as separate science](#course-ks3)
+- [GCSE / Key Stage 4 · GCSE biology: homeostasis, genetics and ecology](#course-ks4)
+- [GCSE / Key Stage 4 · Measure cells and explain exchange](#course-ks4-measure-cells-and-explain-exchange)
 - [GCSE / Key Stage 4 · Predict inheritance and population growth](#course-ks4-predict-inheritance-and-population-growth)
 - [Post-16 · Model inheritance in a population](#course-post16)
+- [Undergraduate · Molecular and cell biology: regulation and signalling](#course-undergrad)
+- [Undergraduate · Genetics and evolution: from Mendel to populations](#course-undergrad-genetics-and-evolution-from-mendel-to-populations)
+- [Undergraduate · Ecology and evolution in models](#course-undergrad-ecology-and-evolution-in-models)
+- [Master’s · Genomics and bioinformatics at scale](#course-masters)
+- [Master’s · Structural and systems biology](#course-masters-structural-and-systems-biology)
+- [Master’s · Immunology and neuroscience frontiers](#course-masters-immunology-and-neuroscience-frontiers)
 
 ![Biology classroom activity: GCSE / Key Stage 4 · Compare surface and volume](../images/subjects/biology.webp)
 
@@ -14,10 +22,112 @@
 
 ![Biology subject illustration](../images/subjects/biology-art.svg)
 
+<a name="course-ks3"></a>
+## Key Stage 3 · Cells, systems and inheritance as separate science
+
+<a name="course-ks3-lesson-1"></a>
+### 1. Cells are the unit of life
+
+All organisms are made of cells; plant cells add cell wall, chloroplasts and a permanent vacuole to the animal toolkit. Specialised cells match structure to function: red blood cells lose nuclei to carry more haemoglobin, root hair cells extend surface for uptake. Microscopy magnification = image / actual, and resolution limits what light can show.
+
+**Try it**
+
+List three differences between plant and animal cells and explain each function. Then compute the actual size of a cell drawn 40 mm at x400 magnification, and name one structure light microscopy cannot resolve.
+
+<details>
+<summary>Check your thinking</summary>
+
+Wall (support), chloroplasts (photosynthesis), permanent vacuole (turgor); actual = 40/400 = 0.1 mm = 100 micrometres; ribosomes or membrane detail need electron microscopy.
+
+</details>
+
+<a name="course-ks3-lesson-2"></a>
+### 2. Systems move and control materials
+
+Diffusion, osmosis and active transport move substances down or against gradients; osmosis is water across a partially permeable membrane from dilute to concentrated solution. The circulatory system is a double pump with exchange surfaces (capillaries, alveoli, villi) built thin, wide and moist. Enzymes are biological catalysts with active sites sensitive to temperature and pH.
+
+**Try it**
+
+Predict what happens to a plant cell in strong salt solution and to a red blood cell in pure water, naming the process. Then explain why alveoli and villi share three design features and how each speeds exchange.
+
+<details>
+<summary>Check your thinking</summary>
+
+Plant cell plasmolyses (water out by osmosis); red cell lyses (water in); thin wall, large surface, good supply maintain gradients and short diffusion paths.
+
+</details>
+
+<a name="course-ks3-lesson-3"></a>
+### 3. Inheritance: genes, chromosomes and variation
+
+DNA carries genes on chromosomes; humans have 23 pairs, and meiosis halves the number so fertilisation restores it. Alleles are versions of a gene; dominant alleles mask recessive ones in heterozygotes. Variation comes from mutation, meiosis (independent assortment, crossing over) and sexual reproduction, and Punnett squares predict probabilities, not guarantees.
+
+**Try it**
+
+Cross two heterozygous parents (Aa x Aa): give genotype and phenotype ratios and the probability of two recessive children in a row. Then explain why meiosis plus fertilisation produces more variation than mitosis.
+
+<details>
+<summary>Check your thinking</summary>
+
+1 AA : 2 Aa : 1 aa, 3 dominant : 1 recessive; two recessive = 1/4 x 1/4 = 1/16; meiosis shuffles alleles and combines two parents' genomes, mitosis copies.
+
+</details>
+
 <a name="course-ks4"></a>
-## GCSE / Key Stage 4 · Measure cells and explain exchange
+## GCSE / Key Stage 4 · GCSE biology: homeostasis, genetics and ecology
 
 <a name="course-ks4-lesson-1"></a>
+### 1. Homeostasis and negative feedback
+
+Internal conditions are held near set points by negative feedback: receptors detect deviation, coordinators compare, effectors reverse it. Blood glucose is controlled by insulin (lowering) and glucagon (raising); temperature by vasodilation/constriction and sweating/shivering. Type 1 diabetes is failed insulin production; type 2 is reduced response, and both are managed, not cured, by matching intake and activity.
+
+**Try it**
+
+Trace the feedback loop after a sugary drink: receptor, coordinator, effector, response. Then explain why a person with untreated type 1 diabetes loses glucose in urine and feels thirsty, using kidney threshold and osmosis.
+
+<details>
+<summary>Check your thinking</summary>
+
+Pancreas beta cells detect rise, insulin released, liver/muscle take up glucose and store glycogen; above renal threshold glucose stays in filtrate, water follows osmotically, causing polyuria and thirst.
+
+</details>
+
+<a name="course-ks4-lesson-2"></a>
+### 2. DNA, protein synthesis and genetic engineering
+
+A gene's base sequence codes a protein via transcription (mRNA) and translation (ribosomes, tRNA, triplet code). The code is universal and degenerate, which is why human genes work in bacteria. Genetic engineering cuts with restriction enzymes, joins with ligase, and uses vectors; PCR amplifies DNA, and gel electrophoresis separates fragments by size.
+
+**Try it**
+
+Transcribe and translate the template strand TAC GGA TTT (give mRNA and amino acids using a codon table: AUG Met, CCU Pro, AAA Lys). Then explain why the same human insulin gene produces insulin in E. coli, and one reason it might not fold correctly.
+
+<details>
+<summary>Check your thinking</summary>
+
+mRNA AUG CCU AAA -&gt; Met-Pro-Lys; universal code and shared machinery allow expression; bacteria lack post-translational processing and chaperones of human cells, so folding/disulphides may fail.
+
+</details>
+
+<a name="course-ks4-lesson-3"></a>
+### 3. Ecology: sampling, cycles and human impact
+
+Populations are estimated by quadrats and transects with random sampling to avoid bias; mark-release-recapture uses Lincoln index. Carbon and nitrogen cycle through photosynthesis, respiration, decomposition and fixation; biodiversity is measured with indices, not counts alone. Human impacts (habitat loss, pollution, climate) are quantified with indicator species and long-term datasets.
+
+**Try it**
+
+In a mark-recapture study 40 are marked, then 50 caught of which 10 marked: estimate population and state two assumptions. Then explain why random quadrat placement matters and how a transect differs in purpose.
+
+<details>
+<summary>Check your thinking</summary>
+
+N = 40 x 50 / 10 = 200; assumptions: marks persist and mix, no births/deaths/migration between samples; random placement avoids chooser bias; transects study change along a gradient, not density alone.
+
+</details>
+
+<a name="course-ks4-measure-cells-and-explain-exchange"></a>
+## GCSE / Key Stage 4 · Measure cells and explain exchange
+
+<a name="course-ks4-measure-cells-and-explain-exchange-lesson-1"></a>
 ### 1. Calculate magnification
 
 Magnification equals image size divided by actual size in matching units. A 20 mm image of a 0.05 mm cell is magnified 400 times.
@@ -33,7 +143,7 @@ Divide 18 by 300 to get 0.06 mm. Multiply by 1,000 to convert this to 60 microme
 
 </details>
 
-<a name="course-ks4-lesson-2"></a>
+<a name="course-ks4-measure-cells-and-explain-exchange-lesson-2"></a>
 ### 2. Compare surface and volume
 
 Model cells as cubes. A cube of side 1 has a surface area of 6 and volume of 1. A cube of side 2 has a surface area of 24 and volume of 8.
@@ -49,7 +159,7 @@ The ratios are 6 to 1 and 3 to 1 in the same units. The smaller cube has more su
 
 </details>
 
-<a name="course-ks4-lesson-3"></a>
+<a name="course-ks4-measure-cells-and-explain-exchange-lesson-3"></a>
 ### 3. Connect structure with function
 
 A root hair is a long extension of a plant cell. It gives the cell extra surface in contact with soil water. The cube model helps explain why contact area matters.
@@ -164,5 +274,311 @@ Using the same expected counts (90, 30, 30, 10), calculate χ² for observed cou
 <summary>Check your thinking</summary>
 
 χ² = 25/90 + 25/30 + 4/30 + 4/10 ≈ 0.278 + 0.833 + 0.133 + 0.400 = 1.64. Since 1.64 &lt; 7.82 the difference is not significant; the data are consistent with 9 : 3 : 3 : 1.
+
+</details>
+
+<a name="course-undergrad"></a>
+## Undergraduate · Molecular and cell biology: regulation and signalling
+
+<a name="course-undergrad-lesson-1"></a>
+### 1. Gene regulation from operons to enhancers
+
+Expression is controlled at every step: prokaryotic operons (lac inducible, trp repressible) switch transcription by metabolite-sensing repressors; eukaryotes add chromatin state, enhancers looping to promoters, and combinatorial transcription factors. Epigenetic marks (DNA methylation, histone modifications) persist through division without changing sequence. Regulation, not gene content, explains cell-type diversity.
+
+**Try it**
+
+Explain lac operon behaviour with glucose present and lactose absent versus both present, naming CAP/cAMP and repressor states. Then describe how an enhancer 50 kb away can act on a promoter, and one experiment (3C/Hi-C) that proves looping.
+
+<details>
+<summary>Check your thinking</summary>
+
+Glucose present: low cAMP, CAP inactive, weak transcription even if lactose removes repressor; both present: repressor off but CAP off, low level; looping via cohesin/mediator brings enhancer-bound factors to promoter; 3C detects ligation of spatially close fragments.
+
+</details>
+
+<a name="course-undergrad-lesson-2"></a>
+### 2. Membranes, transport and signalling cascades
+
+The fluid mosaic membrane gates transport: channels and carriers for facilitated diffusion, pumps for active transport, vesicles for bulk. GPCR cascades amplify: one receptor activates many G proteins, each effector makes many second messengers (cAMP, IP3/Ca2+), and kinases phosphorylate targets. Amplification plus feedback gives sensitivity, adaptation and switch-like responses.
+
+**Try it**
+
+Trace adrenaline signalling in liver from receptor to glycogen breakdown, naming G protein, effector, second messenger and kinase cascade. Then compute the amplification if each step multiplies by 10 across four steps, and explain how phosphodiesterase terminates the signal.
+
+<details>
+<summary>Check your thinking</summary>
+
+Beta-adrenergic GPCR -&gt; Gs -&gt; adenylyl cyclase -&gt; cAMP -&gt; PKA -&gt; phosphorylase kinase -&gt; glycogen phosphorylase; 10^4 = 10 000-fold; PDE hydrolyses cAMP to 5'-AMP, resetting the cascade.
+
+</details>
+
+<a name="course-undergrad-lesson-3"></a>
+### 3. Cell cycle, checkpoints and cancer
+
+Cyclin-CDK complexes drive cycle phases; checkpoints (G1/S, G2/M, spindle) verify DNA integrity and attachment via sensors like p53 and the APC/C. Cancer accumulates mutations in oncogenes (gain of function) and tumour suppressors (loss of function, two-hit hypothesis), evading apoptosis and checkpoints. Telomerase reactivation and genomic instability are hallmarks, not single causes.
+
+**Try it**
+
+Explain how p53 responds to double-strand breaks (ATM/CHK2, p21, arrest or apoptosis) and why losing p53 permits damaged cells to divide. Then state the two-hit hypothesis with retinoblastoma as example and why inherited cases present earlier.
+
+<details>
+<summary>Check your thinking</summary>
+
+Damage activates ATM/CHK2 which stabilise p53; p21 inhibits cyclin-CDK arresting G1; severe damage triggers apoptosis; Rb needs both alleles lost; inherited carriers start with one hit, so fewer somatic events and earlier onset.
+
+</details>
+
+<a name="course-undergrad-genetics-and-evolution-from-mendel-to-populations"></a>
+## Undergraduate · Genetics and evolution: from Mendel to populations
+
+<a name="course-undergrad-genetics-and-evolution-from-mendel-to-populations-lesson-1"></a>
+### 1. Linkage, mapping and recombination
+
+Genes on one chromosome violate independent assortment; recombination frequency measures map distance (1% = 1 cM), additive over short intervals but saturating at 50% for unlinked loci. Three-point crosses order genes and detect double crossovers; interference measures crossover suppression nearby. Modern maps combine linkage with physical and sequence data.
+
+**Try it**
+
+In a testcross, parental classes 420+430, single-crossover classes 45+40 and 50+55, double-crossover 5+5 (total 1050): compute the two interval distances, order the genes, and compute interference if expected doubles = 0.09 x 0.10 x 1050.
+
+<details>
+<summary>Check your thinking</summary>
+
+Intervals: (45+40+10)/1050 = 9.0 cM and (50+55+10)/1050 = 10.95 cM; middle gene is the one switching in doubles; expected doubles 9.45, observed 10, coefficient of coincidence 1.06, interference ~ -0.06 (none/slight negative).
+
+</details>
+
+<a name="course-undergrad-genetics-and-evolution-from-mendel-to-populations-lesson-2"></a>
+### 2. Hardy-Weinberg and the forces that break it
+
+In an ideal population allele and genotype frequencies stay constant: p^2 + 2pq + q^2. Selection, drift, mutation, migration and non-random mating each break it in characteristic ways; drift's strength scales as 1/(2Ne), so small populations lose variation fast. Hardy-Weinberg is a null model: deviation is evidence of a force, and identifying which is the analysis.
+
+**Try it**
+
+A recessive disease affects 1 in 10 000: compute q, p and carrier frequency. Then explain why carrier frequency stays high even with strong selection against affected homozygotes, and compute the per-generation change in q under complete selection against aa (s=1) starting q=0.01.
+
+<details>
+<summary>Check your thinking</summary>
+
+q = 0.01, p = 0.99, carriers 2pq = 0.0198 (~1 in 50); selection hides alleles in heterozygotes; delta q = -s q^2 (1-q)/(1 - s q^2) = -0.000099/0.9999 ~ -9.9 x 10^-5 per generation, slow because most copies are in carriers.
+
+</details>
+
+<a name="course-undergrad-genetics-and-evolution-from-mendel-to-populations-lesson-3"></a>
+### 3. Phylogenetics and the molecular clock
+
+Trees are hypotheses built from shared derived characters; maximum likelihood and Bayesian methods score trees under substitution models, with bootstrap or posterior support. Molecular clocks date splits using calibrated rates, but rates vary across lineages (relaxed clocks). Neutral theory predicts most substitutions are drift of neutral mutations, giving the clock its approximate tick.
+
+**Try it**
+
+Explain why synonymous sites usually evolve faster than nonsynonymous, and what dN/dS &gt; 1 indicates. Then describe one calibration source for a molecular clock and why a strict clock can misdate a fast-evolving lineage.
+
+<details>
+<summary>Check your thinking</summary>
+
+Synonymous changes mostly neutral, nonsynonymous often deleterious and removed; dN/dS &gt; 1 signals positive selection; fossils or biogeographic events calibrate; rate variation violates strict clock, relaxed models allow branch-specific rates.
+
+</details>
+
+<a name="course-undergrad-ecology-and-evolution-in-models"></a>
+## Undergraduate · Ecology and evolution in models
+
+<a name="course-undergrad-ecology-and-evolution-in-models-lesson-1"></a>
+### 1. Population growth and regulation
+
+Exponential growth dN/dt = rN assumes unlimited resources; logistic dN/dt = rN(1 - N/K) adds density dependence, with K the carrying capacity. Time lags produce overshoot and cycles; Allee effects make small populations grow slower or decline. Density-dependent factors (competition, disease) regulate, density-independent (weather) perturb.
+
+**Try it**
+
+For r = 0.1/yr, K = 1000, compute growth at N = 100, 500, 900 and state where growth peaks. Then explain how a one-year time lag can generate cycles, and give one Allee-effect mechanism.
+
+<details>
+<summary>Check your thinking</summary>
+
+dN/dt = 9, 25, 9 respectively; peak at N = K/2 = 500; lagged feedback overshoots K then crashes, oscillating; Allee: mate limitation or cooperative defence fails at low density.
+
+</details>
+
+<a name="course-undergrad-ecology-and-evolution-in-models-lesson-2"></a>
+### 2. Species interactions and community structure
+
+Lotka-Volterra competition predicts exclusion or coexistence depending on carrying capacities and competition coefficients; predator-prey models cycle with phase lag. Keystone species shape communities disproportionate to abundance; trophic cascades propagate effects across levels. Stability is not simplicity: diversity can buffer function (insurance hypothesis) while food-web structure sets resilience.
+
+**Try it**
+
+State the coexistence condition for two competing species in Lotka-Volterra terms (intra- vs interspecific competition). Then explain the sea otter-urchin-kelp cascade and why removing otters collapses kelp forests.
+
+<details>
+<summary>Check your thinking</summary>
+
+Coexistence when each species limits itself more than it limits the other (K1/alpha12 &gt; K2 and K2/alpha21 &gt; K1); otters eat urchins, urchins graze kelp; otter removal releases urchins, overgrazing removes kelp habitat.
+
+</details>
+
+<a name="course-undergrad-ecology-and-evolution-in-models-lesson-3"></a>
+### 3. Life histories, selection and trade-offs
+
+Organisms allocate limited resources among growth, reproduction and survival; trade-offs (many small offspring vs few large) are optimisation under constraint. r/K selection is a heuristic; modern life-history theory uses age-specific schedules and reproductive value. Senescence evolves because selection weakens with age (mutation accumulation, antagonistic pleiotropy), not because organisms 'wear out' purposefully.
+
+**Try it**
+
+Explain why a gene with early benefit and late cost can spread (antagonistic pleiotropy), using selection strength versus age. Then compare semelparity and iteroparity with one example each and the environmental condition favouring semelparity.
+
+<details>
+<summary>Check your thinking</summary>
+
+Early effects face strong selection (many future reproductions at stake), late effects weak; salmon semelparous, humans iteroparous; semelparity favoured when adult survival between bouts is low or a single big effort maximises fitness.
+
+</details>
+
+<a name="course-masters"></a>
+## Master’s · Genomics and bioinformatics at scale
+
+<a name="course-masters-lesson-1"></a>
+### 1. Assembly, alignment and variant calling
+
+Short reads assemble via de Bruijn graphs; repeats collapse unless long reads or paired ends span them. Alignment (BWA, minimap2) maps reads to references with quality scores; variant callers distinguish true variants from sequencing error using base qualities, depth and strand balance. Reference bias and structural variants remain hard, which is why pangenomes are emerging.
+
+**Try it**
+
+Explain why a 5 kb repeat cannot be resolved by 150 bp reads alone and what data would resolve it. Then list three filters a variant caller uses to reject false positives and why strand bias indicates artefact.
+
+<details>
+<summary>Check your thinking</summary>
+
+Reads shorter than the repeat cannot place unique flanks; long reads (ONT/PacBio) or Hi-C span it; filters: depth, base quality, strand balance; true variants appear on both strands, artefacts often one.
+
+</details>
+
+<a name="course-masters-lesson-2"></a>
+### 2. GWAS, multiple testing and causality
+
+GWAS tests millions of variants against a trait; significance thresholds (5 x 10^-8) control family-wise error, and FDR controls expected false discoveries. Population structure confounds (principal components or mixed models correct); association is not causation, so fine-mapping, functional assays and Mendelian randomisation triangulate. Polygenic scores aggregate small effects but transfer poorly across ancestries.
+
+**Try it**
+
+Compute the Bonferroni threshold for 1 million independent tests at alpha 0.05 and explain why GWAS uses 5 x 10^-8 instead. Then describe one confounder in GWAS and its correction, and why PRS portability fails across populations.
+
+<details>
+<summary>Check your thinking</summary>
+
+0.05/10^6 = 5 x 10^-8 exactly the convention (effective independent tests ~1M); structure confounds allele-trait associations, corrected by PCs/mixed models; LD and allele-frequency differences break PRS transfer.
+
+</details>
+
+<a name="course-masters-lesson-3"></a>
+### 3. Single-cell and spatial omics
+
+Single-cell RNA-seq profiles thousands of cells individually, revealing rare types and trajectories; dropout and batch effects demand careful normalisation and integration. Clustering and trajectory inference are hypotheses, validated by markers and perturbation. Spatial methods add coordinates, linking expression to tissue architecture, and multimodal assays (ATAC, protein) join regulation to state.
+
+**Try it**
+
+Explain what dropout is in scRNA-seq and one method that mitigates it (imputation or pooling). Then describe how batch integration (Harmony, scVI) works in principle and one validation that a 'new cell type' is real, not artefact.
+
+<details>
+<summary>Check your thinking</summary>
+
+Dropout: zero counts for expressed genes due to low capture; pooling/pseudobulk or model-based imputation mitigates; integration aligns shared biology while removing batch axes; validation: independent markers, spatial localisation, functional perturbation.
+
+</details>
+
+<a name="course-masters-structural-and-systems-biology"></a>
+## Master’s · Structural and systems biology
+
+<a name="course-masters-structural-and-systems-biology-lesson-1"></a>
+### 1. Structures: crystallography, cryo-EM, prediction
+
+X-ray crystallography solves the phase problem (molecular replacement, anomalous scattering) to map electron density; cryo-EM averages thousands of particle images to near-atomic resolution without crystals, revolutionising large complexes. AlphaFold predicts structures from sequence with remarkable accuracy, but prediction is a hypothesis: ligands, conformations and dynamics still need experiment.
+
+**Try it**
+
+Explain why diffraction gives amplitudes but not phases, and one phasing method. Then state what resolution (e.g. 3 Angstrom) means for model building, and one limitation of predicted structures for drug design.
+
+<details>
+<summary>Check your thinking</summary>
+
+Detectors record intensities (\|F\|^2), phases lost; MR uses a homologous model, SAD uses anomalous scatterers; 3 Angstrom shows backbone and large side chains, not waters or fine rotamers; predictions may miss ligand-induced conformations and protonation.
+
+</details>
+
+<a name="course-masters-structural-and-systems-biology-lesson-2"></a>
+### 2. Systems biology: networks, feedback, robustness
+
+Cellular behaviour emerges from networks: ODE models of signalling and metabolism capture feedback, bistability and oscillations (p53-Mdm2, circadian clocks). Flux balance analysis optimises metabolic fluxes under stoichiometric constraints without kinetics. Robustness arises from redundancy and feedback; fragility appears where single points carry load, which is why drug targets are chosen by network position.
+
+**Try it**
+
+Write the p53-Mdm2 negative-feedback ODE sketch and explain how delay plus nonlinearity yields oscillations after damage. Then state FBA's objective and constraints, and why it cannot predict transient dynamics.
+
+<details>
+<summary>Check your thinking</summary>
+
+dp53/dt = synthesis - degradation(Mdm2); dMdm2/dt = p53-driven synthesis - decay; delayed negative feedback with ultrasensitivity oscillates; FBA maximises biomass subject to S v = 0 and uptake bounds; steady-state only, no kinetics or time.
+
+</details>
+
+<a name="course-masters-structural-and-systems-biology-lesson-3"></a>
+### 3. Synthetic biology: design, build, test, learn
+
+Synthetic biology engineers circuits (toggle switches, oscillators), genomes (minimal cells, recoded codons) and pathways (artefact production in yeast). Design-build-test-learn cycles use automation and models; context dependence (host burden, retroactivity) breaks modular assumptions, so insulation devices and characterisation matter. Biosafety and biosecurity are design constraints, not afterthoughts.
+
+**Try it**
+
+Explain the genetic toggle switch (two mutually repressing promoters) and why it is bistable. Then name one cause of context dependence in a synthetic circuit and one mitigation, and state a biosafety containment strategy for an engineered organism.
+
+<details>
+<summary>Check your thinking</summary>
+
+Mutual repression gives two stable states, switched by transient inducer; burden/retroactivity or resource competition breaks modularity, mitigated by insulation/feedback controllers; containment: auxotrophy, kill switches, physical containment.
+
+</details>
+
+<a name="course-masters-immunology-and-neuroscience-frontiers"></a>
+## Master’s · Immunology and neuroscience frontiers
+
+<a name="course-masters-immunology-and-neuroscience-frontiers-lesson-1"></a>
+### 1. Immune recognition: V(D)J, MHC, checkpoints
+
+Adaptive immunity generates receptor diversity by V(D)J recombination and junctional randomness, then selects against self (central tolerance). MHC presents peptides to T cells; CD8 kills infected cells, CD4 helps. Checkpoint molecules (CTLA-4, PD-1) brake responses; tumours exploit them, and checkpoint blockade releases the brake, with autoimmunity as the price. Vaccines train memory without disease.
+
+**Try it**
+
+Explain how V(D)J recombination plus junctional diversity yields &gt;10^11 specificities from a few hundred gene segments. Then describe why PD-1 blockade can cause autoimmune side effects and what that reveals about peripheral tolerance.
+
+<details>
+<summary>Check your thinking</summary>
+
+Combinatorial joining of V, D, J segments plus N/P nucleotide addition multiplies possibilities; PD-1 normally restrains self-reactive clones in tissues; blocking it unleashes them, showing tolerance is active and ongoing.
+
+</details>
+
+<a name="course-masters-immunology-and-neuroscience-frontiers-lesson-2"></a>
+### 2. Neurons: Hodgkin-Huxley to plasticity
+
+The action potential is a regenerative ion-channel event: Hodgkin-Huxley equations model voltage-gated Na+ activation/inactivation and K+ activation, reproducing threshold, refractoriness and propagation. Synapses change strength by activity (LTP/LTD via NMDA-receptor Ca2+ and kinase/phosphatase balance), the cellular basis of learning. Connectomics maps wiring, but function needs dynamics, not just graphs.
+
+**Try it**
+
+Explain the roles of Na+ activation, Na+ inactivation and K+ activation in spike shape and refractory period. Then describe how NMDA receptors act as coincidence detectors for LTP induction, naming the ions and downstream kinases.
+
+<details>
+<summary>Check your thinking</summary>
+
+Fast Na+ activation depolarises, inactivation terminates and causes absolute refractoriness, delayed K+ repolarises and causes relative refractoriness; NMDA needs glutamate plus depolarisation to expel Mg2+, admits Ca2+, activating CaMKII for LTP.
+
+</details>
+
+<a name="course-masters-immunology-and-neuroscience-frontiers-lesson-3"></a>
+### 3. Open frontiers: microbiome, ageing, brain-wide maps
+
+The microbiome influences immunity and metabolism, but causality requires gnotobiotic experiments, not correlation. Ageing research tests hallmarks (senescence, epigenetic drift, proteostasis) with interventions like senolytics and rapamycin in models; human translation is unproven. Brain-wide activity maps (Neuropixels, light-sheet) plus behaviour demand new theory linking scales. Each frontier is defined by what would count as evidence.
+
+**Try it**
+
+Design one gnotobiotic experiment testing whether a microbiome difference causes a metabolic phenotype, naming controls. Then state one ageing hallmark intervention with model evidence and the specific human evidence still missing.
+
+<details>
+<summary>Check your thinking</summary>
+
+Colonise germ-free mice with donor versus control microbiota, identical diet/genetics, measure phenotype; faecal transfer reproducibility; senolytics clear senescent cells and extend healthspan in mice; human randomised outcome data absent.
 
 </details>
