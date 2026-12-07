@@ -110,6 +110,10 @@ For a child who is still learning to talk, try [early science with a grown-up](s
 | Subject | Available courses and lessons |
 | --- | --- |
 | [Coaching](subjects/coaching.md) | [Post-16](subjects/coaching.md#course-post16) · [undefined](subjects/coaching.md#course-adult) · [undefined](subjects/coaching.md#course-adult-include-every-player) |
+| [Crafts](subjects/crafts.md) | [undefined](subjects/crafts.md#course-adult) · [undefined](subjects/crafts.md#course-adult-weave-a-paper-basket) · [undefined](subjects/crafts.md#course-adult-make-a-card-worth-keeping) |
+| [DIY and home maintenance](subjects/diy-and-home-maintenance.md) | [undefined](subjects/diy-and-home-maintenance.md#course-adult) · [undefined](subjects/diy-and-home-maintenance.md#course-adult-hang-a-shelf-safely) · [undefined](subjects/diy-and-home-maintenance.md#course-adult-paint-a-room-well) |
+| [Sewing and textiles](subjects/sewing-and-textiles.md) | [undefined](subjects/sewing-and-textiles.md#course-adult) · [undefined](subjects/sewing-and-textiles.md#course-adult-run-a-straight-seam) · [undefined](subjects/sewing-and-textiles.md#course-adult-read-a-pattern) |
+| [Woodwork](subjects/woodwork.md) | [undefined](subjects/woodwork.md#course-adult) · [undefined](subjects/woodwork.md#course-adult-a-joint-that-holds) · [undefined](subjects/woodwork.md#course-adult-finish-and-protect) |
 
 <a name="by-stage"></a>
 ## Browse by stage
@@ -272,6 +276,18 @@ The live classroom offers a US English display option with approximate American 
 
 - [Coaching · Watch, listen, feedback](subjects/coaching.md#course-adult)
 - [Coaching · Include every player](subjects/coaching.md#course-adult-include-every-player)
+- [Crafts · Clay pinch pots](subjects/crafts.md#course-adult)
+- [Crafts · Weave a paper basket](subjects/crafts.md#course-adult-weave-a-paper-basket)
+- [Crafts · Make a card worth keeping](subjects/crafts.md#course-adult-make-a-card-worth-keeping)
+- [DIY and home maintenance · Fix a dripping tap](subjects/diy-and-home-maintenance.md#course-adult)
+- [DIY and home maintenance · Hang a shelf safely](subjects/diy-and-home-maintenance.md#course-adult-hang-a-shelf-safely)
+- [DIY and home maintenance · Paint a room well](subjects/diy-and-home-maintenance.md#course-adult-paint-a-room-well)
+- [Sewing and textiles · Mend a tear](subjects/sewing-and-textiles.md#course-adult)
+- [Sewing and textiles · Run a straight seam](subjects/sewing-and-textiles.md#course-adult-run-a-straight-seam)
+- [Sewing and textiles · Read a pattern](subjects/sewing-and-textiles.md#course-adult-read-a-pattern)
+- [Woodwork · Measure, mark, cut](subjects/woodwork.md#course-adult)
+- [Woodwork · A joint that holds](subjects/woodwork.md#course-adult-a-joint-that-holds)
+- [Woodwork · Finish and protect](subjects/woodwork.md#course-adult-finish-and-protect)
 
 <a name="stage-undergrad"></a>
 ### Undergraduate

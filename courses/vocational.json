@@ -206,5 +206,317 @@
         "check": "Both responses follow procedure, record facts, and the disclosure path includes no promise of secrecy and same-day reporting to the designated lead."
       }
     ]
+  },
+  {
+    "id": "diy-adult-tap",
+    "subject": "DIY and home maintenance",
+    "stage": "adult",
+    "title": "Fix a dripping tap",
+    "lessons": [
+      {
+        "title": "Isolate water and power first",
+        "teach": "Every wet repair starts at the isolation valve, usually under the sink or at the stopcock. Close it, open the tap to drain the pipe, and plug the waste so small parts cannot escape. If any electrical socket or appliance is near the work area, switch off that circuit at the consumer unit. Isolation is the whole safety case in one habit.",
+        "try": "Locate your home's stopcock and the isolation valve under one sink. Close the sink valve, open the tap and confirm the flow stops, then reopen and check for leaks at the valve.",
+        "check": "Flow stops with the valve closed and resumes cleanly when reopened, with no drip at the valve gland. You can point to the stopcock from memory."
+      },
+      {
+        "title": "Diagnose before you dismantle",
+        "teach": "A drip from the spout with the tap off usually means a worn washer or ceramic cartridge; a leak around the handle means a gland seal or O-ring. Note exactly where water appears before taking anything apart, photograph each stage, and lay parts in order. Diagnosis decides which fifty-pence part you actually need.",
+        "try": "Describe a real or imagined drip: where it appears, when it appears, and whether hot, cold or both. Choose the likely part and list the tools to reach it.",
+        "check": "Spout drip with tap off maps to washer or cartridge; handle leak maps to gland or O-ring. The tool list includes a spanner or screwdriver sized to the actual fitting, not an adjustable hammer."
+      },
+      {
+        "title": "Replace, reassemble, test",
+        "teach": "Fit the exact replacement washer or cartridge, clean the seat of grit, and reassemble in reverse order without over-tightening: snug plus a quarter turn, not force. Reopen the isolation valve slowly, then run the tap and watch every joint for a full minute with dry tissue paper, which shows weeps your eye misses.",
+        "try": "Write the reassembly order for your tap from your photos, then perform a dry-tissue test plan: which joints, how long, and what counts as a fail.",
+        "check": "The order reverses dismantling exactly, and the test covers every disturbed joint for at least a minute with tissue. Over-tightening is named as a cause of new leaks."
+      }
+    ]
+  },
+  {
+    "id": "diy-adult-shelf",
+    "subject": "DIY and home maintenance",
+    "stage": "adult",
+    "title": "Hang a shelf safely",
+    "lessons": [
+      {
+        "title": "Find what is behind the wall",
+        "teach": "Fixings hold in structure, not in plaster. Use a detector to locate studs, pipes and cables, and remember the safe zones: cables run vertically and horizontally from sockets and switches. In masonry, drill into the brick or block, not the mortar joint. A shelf's strength is decided before the first hole.",
+        "try": "Scan one wall with a detector or by tapping and measuring from sockets. Mark stud positions and the no-drill zones around two outlets, and photograph the marks.",
+        "check": "Marks avoid cable zones and fixings land in studs or solid masonry, not hollow plaster alone. You can explain why mortar joints are weak fixings."
+      },
+      {
+        "title": "Match fixing to load and wall",
+        "teach": "Light loads on plasterboard need proper cavity fixings; heavy loads need studs or masonry anchors. Read the fixing's rated load and divide by a safety factor of at least four for shelves holding books or crockery. The bracket spacing must match the shelf's stiffness, or the board sags between brackets.",
+        "try": "Choose fixings for a 60 cm shelf holding 15 kg of books on your wall type. State the rated load per fixing, the safety factor and the bracket spacing.",
+        "check": "Total rated load divided by four exceeds 15 kg, brackets sit at stud or anchor positions, and spacing is no wider than the shelf thickness supports."
+      },
+      {
+        "title": "Level, drill, dust and verify",
+        "teach": "Mark with a spirit level, not by eye; drill pilot holes with the bit sized to the fixing, and control dust at the source with a vacuum nozzle or a folded paper catch. After fixing, load the shelf gradually and check level again: a shelf that tilts under load is telling you a fixing is moving.",
+        "try": "Write your drilling plan: bit size, depth stop, dust control and the load test sequence. Include what you will do if a hole crumbles or hits something unexpected.",
+        "check": "Bit size matches the fixing, depth is stopped, dust is captured, and the stop rule for unexpected resistance is to withdraw and re-scan, never to force."
+      }
+    ]
+  },
+  {
+    "id": "diy-adult-paint",
+    "subject": "DIY and home maintenance",
+    "stage": "adult",
+    "title": "Paint a room well",
+    "lessons": [
+      {
+        "title": "Preparation is the paint job",
+        "teach": "Paint shows every flaw beneath it. Wash sugar-soap residue off, fill and sand cracks, seal stains, and mask edges cleanly. Ventilate while sanding old paint, and treat pre-1970s paint as potentially lead-bearing: wet-sand, never dry-sand or heat-gun it. Preparation takes most of the time and saves all of the regret.",
+        "try": "Inspect one wall: list every flaw, its fix, and the order of work. State your ventilation and dust plan, and how you will handle paint of unknown age.",
+        "check": "The order is clean, fill, sand, seal, mask; unknown-age paint gets wet methods and no heat; ventilation and dust capture are named concretely."
+      },
+      {
+        "title": "Cut in, then roll in sections",
+        "teach": "Cut in edges with a brush in one-metre sections, then roll the field while the cut-in is still wet to avoid lap marks. Load the roller evenly, work in W patterns, and finish each section with light vertical strokes. Keep a wet edge: stopping mid-wall and restarting dry is how stripes happen.",
+        "try": "Plan one wall as sections with a wet-edge route: where you start, where each section joins, and how you will keep cut-in and roller work overlapping wet.",
+        "check": "Sections join wet-to-wet, the route avoids trapping yourself, and finish strokes run one direction. Lap marks are explained as dry-edge joins."
+      },
+      {
+        "title": "Coats, curing and cleanup",
+        "teach": "Two thin coats beat one thick one: thick paint sags, skins over and stays soft. Respect recoat times on the tin, and remember paint cures for days after it feels dry, so avoid washing or leaning on it. Clean brushes and rollers properly and store them sealed; dispose of wash water and rags according to local rules, never down a storm drain.",
+        "try": "Write your coat schedule with recoat intervals from a real tin, plus a curing caution list and a cleanup and disposal plan for your area.",
+        "check": "Two thin coats with stated intervals, a multi-day curing caution, and disposal that keeps paint out of storm drains and follows local guidance."
+      }
+    ]
+  },
+  {
+    "id": "crafts-adult-clay",
+    "subject": "Crafts",
+    "stage": "adult",
+    "title": "Clay pinch pots",
+    "lessons": [
+      {
+        "title": "One ball, two thumbs",
+        "teach": "A pinch pot starts as a smooth ball of clay held in one palm. Press both thumbs into the centre, then pinch and turn, thinning the wall evenly as the pot opens. Even thickness matters more than symmetry: thick patches crack in drying, thin patches slump in firing.",
+        "try": "Make one pinch pot from a single ball, turning a quarter turn between pinches. Measure wall thickness at rim and base by feel and even out the thick spots.",
+        "check": "The wall is roughly even from base to rim, the rim is level enough to stand a coin on, and there are no cracks at the rim edge."
+      },
+      {
+        "title": "Join with score and slip",
+        "teach": "Clay only bonds to clay when both surfaces are scored and wetted with slip, then pressed and blended. Adding a handle or foot without scoring looks fine wet and falls off dry. Every join is a small weld: roughen, wet, press, blend, and compress the seam.",
+        "try": "Add a small handle or foot to your pot using score and slip, then blend the seam inside and out. Let it reach leather-hard and flex it gently to test the join.",
+        "check": "The join survives gentle flexing at leather-hard with no hairline crack at the seam, and both surfaces were scored and slipped before pressing."
+      },
+      {
+        "title": "Dry slow, fire honest",
+        "teach": "Clay shrinks as it dries and again as it fires; fast drying traps stress and cracks pots. Dry loosely covered for days, turning pieces so edges and bases dry together. Know your clay body and its firing range, and label work so a kiln operator never guesses. Trapped air and moisture are the two explosions to design out.",
+        "try": "Write a drying schedule for your pot over five days, and a label with clay body, cone or temperature range, and maker. Name the two failure causes your schedule prevents.",
+        "check": "The schedule slows edge drying and turns the piece, the label states body and range, and trapped air and moisture are named as the explosion risks."
+      }
+    ]
+  },
+  {
+    "id": "crafts-adult-weave",
+    "subject": "Crafts",
+    "stage": "adult",
+    "title": "Weave a paper basket",
+    "lessons": [
+      {
+        "title": "Warp, weft and tension",
+        "teach": "Weaving is two systems: the warp held under tension and the weft passed over and under. Paper strips forgive mistakes but punish uneven tension: loose warps make wavy walls, tight warps tear. Set the warp straight and even first; the pattern is the easy part.",
+        "try": "Cut eight warp strips and six weft strips of equal width. Tape the warp to a board at even spacing and weave three rows of plain over-under, keeping each row pressed flat.",
+        "check": "Warp spacing is even, rows sit flat without gaps, and the over-under order alternates correctly row by row."
+      },
+      {
+        "title": "Corners and walls",
+        "teach": "To raise walls, fold the warp up at the base edge and weave a locking row, then continue upward with the weft spiralling or rowing. Corners need an extra warp or a folded gusset or they gap. Shape follows structure: decide the corner method before the walls rise, not after.",
+        "try": "Fold your base into a shallow tray and weave two wall rows, choosing and naming a corner method. Photograph the corners from inside and outside.",
+        "check": "Corners hold without gaps using your named method, and wall rows stay level around the whole perimeter."
+      },
+      {
+        "title": "Finish the rim",
+        "teach": "A basket lives or dies at its rim: fold warp ends back into the weave and lock them under two rows, or bind the rim with a folded strip glued inside. A raw cut edge unravels with handling; a locked rim turns a exercise into an object that survives being used.",
+        "try": "Finish your basket's rim by folding and locking each warp end, then load it with three light objects and carry it across the room.",
+        "check": "No warp end pulls free under a gentle tug, and the loaded carry leaves the rim shape unchanged."
+      }
+    ]
+  },
+  {
+    "id": "crafts-adult-card",
+    "subject": "Crafts",
+    "stage": "adult",
+    "title": "Make a card worth keeping",
+    "lessons": [
+      {
+        "title": "One idea, one focal point",
+        "teach": "A handmade card reads instantly when it has one focal point and a quiet rest of the surface. Choose a single image or word, place it off-centre using a simple third, and leave margin. Decoration added everywhere cancels itself; restraint is the craft.",
+        "try": "Sketch three layouts for one occasion, each with a single focal point in a different position. Choose one and name why the other two read weaker.",
+        "check": "The chosen layout has one focal point, deliberate margin, and your reason names competition or clutter in the rejected layouts."
+      },
+      {
+        "title": "Paper, folds and layers",
+        "teach": "Score before folding so card stock bends without cracking, and grain direction matters: fold with the grain for a clean spine. Layer papers with a glue stick in thin even films, weighting while dry, because wet glue curls paper and shows through thin stock.",
+        "try": "Score and fold a card blank, then layer two papers and one cut shape. Weight the layers while drying and inspect the spine and surfaces for cracks and curls.",
+        "check": "The spine folds clean without cracking, layers lie flat after weighting, and no glue shine shows through the top paper."
+      },
+      {
+        "title": "Words that belong to you",
+        "teach": "The message carries the card: one specific memory or wish beats a generic greeting. Write it in your own hand, practise the line once on scrap, and keep lettering size consistent with a light pencil guide erased after. Specificity is what makes a card kept for years.",
+        "try": "Write three candidate messages for your recipient, choose the most specific one, and letter it onto the card with a guide line. Read it aloud to check it sounds like you.",
+        "check": "The message names a real shared detail, lettering is even and guided, and reading aloud confirms your own voice rather than a shop greeting."
+      }
+    ]
+  },
+  {
+    "id": "woodwork-adult-measure",
+    "subject": "Woodwork",
+    "stage": "adult",
+    "title": "Measure, mark, cut",
+    "lessons": [
+      {
+        "title": "Measure twice from one face",
+        "teach": "Accuracy comes from reference faces, not from careful eyes. Mark one face and one edge as true, then take every measurement from them with a square and a marking knife or sharp pencil. A knife line gives the saw a physical start; a fuzzy pencil line gives it a choice.",
+        "try": "Mark a 200 mm length on a scrap board from a trued face, using a square and knife. Check the mark against a rule from both ends and explain any difference.",
+        "check": "Both ends agree within a millimetre, the line is knifed or sharply pencilled, and all marks reference the same face and edge."
+      },
+      {
+        "title": "Saw to the waste side",
+        "teach": "The kerf removes material, so cut on the waste side of the line and leave the line on the keep piece. Start with light strokes guided by a thumb knuckle clear of the teeth, let the saw's weight do the work, and support the offcut so it cannot tear out at the end of the cut.",
+        "try": "Cut your marked scrap to length, keeping the line on the keep piece. Measure the finished piece and inspect the end for tear-out, then name what caused any you see.",
+        "check": "Finished length is at or a hair over the mark, never under, and tear-out is absent or explained by unsupported offcut or dull teeth."
+      },
+      {
+        "title": "Square, flat, straight",
+        "teach": "Three checks govern every part: square across, flat along, straight in width. Use a square against the reference face, wind the piece by eye along its length, and check edges with a straightedge. Correcting in that order stops you chasing errors that a earlier true face would have prevented.",
+        "try": "Check your cut piece for square, flat and straight, record each result, and plane or sand only the face that fails, rechecking all three after each correction.",
+        "check": "All three checks pass or the remaining failure is named with a plan; corrections were made one face at a time with rechecks, not all at once."
+      }
+    ]
+  },
+  {
+    "id": "woodwork-adult-joint",
+    "subject": "Woodwork",
+    "stage": "adult",
+    "title": "A joint that holds",
+    "lessons": [
+      {
+        "title": "Glue surface, not glue volume",
+        "teach": "A glued joint holds by long-grain contact, not by a thick glue line. End grain glues poorly, so design joints that mate long grain to long grain: a lap, a housing, a mortise. Thin even glue on both faces, clamped with squeeze-out beads, is stronger than a gap filled with glue.",
+        "try": "Cut a simple half-lap joint in two scraps so long grain meets long grain. Dry-fit and name every gap you see, then correct the fit before any glue.",
+        "check": "The dry fit closes with hand pressure and shows no gap at the mating faces; gaps were corrected by trimming, not by planning to fill them with glue."
+      },
+      {
+        "title": "Clamp with cauls and check",
+        "teach": "Clamps pull a joint together but can also rack it out of square. Use cauls to spread pressure, check square while the glue is wet, and alternate pressure across the joint so it closes evenly. Squeeze-out tells you coverage was enough; a starved joint shows none.",
+        "try": "Glue and clamp your lap with cauls, check square in two directions while wet, and photograph the squeeze-out. After cure, try to flex the joint by hand.",
+        "check": "The cured joint is square in both directions and survives hand flexing with no movement, and squeeze-out was present along the whole glue line."
+      },
+      {
+        "title": "Reinforce where it matters",
+        "teach": "Glue alone is enough for many joints, but racking loads ask for mechanical help: a dowel, a screw in a pilot hole, or a pegged tenon. Pilot holes prevent splitting; screw length should engage two-thirds of the receiving piece without poking through. Reinforcement is designed, not added in panic.",
+        "try": "Choose one reinforcement for your joint, state the load it resists, and drill pilot holes sized to the screw's root diameter. Fit it and re-test flexing.",
+        "check": "The reinforcement names a real load path, pilot holes match root diameter, and the screw engages deeply without breakout on the far face."
+      }
+    ]
+  },
+  {
+    "id": "woodwork-adult-finish",
+    "subject": "Woodwork",
+    "stage": "adult",
+    "title": "Finish and protect",
+    "lessons": [
+      {
+        "title": "Sand through the grits",
+        "teach": "Sanding is a sequence, not a effort: each grit removes the scratches of the previous one. Skipping grits leaves deep scratches that finish amplifies. Sand with the grain, clear dust between grits, and stop at the grit the finish specifies; oil finishes often want a higher final grit than film finishes.",
+        "try": "Sand a scrap through 80, 120 and 180, clearing dust between each. Rake a light across the surface at each stage and note when scratches from the previous grit disappear.",
+        "check": "Each stage's scratch pattern replaces the previous one under raking light, and dust was removed between grits rather than ground into the surface."
+      },
+      {
+        "title": "Choose finish by use",
+        "teach": "Finish follows use: oil for feel and easy repair on handled objects, film-forming varnish for water and wear on tables, wax for decoration only. Read the recoat window and the cure time, and ventilate for solvent finishes. A beautiful finish on the wrong object fails in a month.",
+        "try": "Choose a finish for three objects: a chopping board, a desk, a decorative box. Name the product type, why it suits the use, and its ventilation and cure needs.",
+        "check": "The board gets a food-safe oil, the desk a wear-resistant film, the box wax or oil; each choice names use, ventilation and cure honestly."
+      },
+      {
+        "title": "Apply thin, cure patient",
+        "teach": "Thin coats cure hard; thick coats stay soft and wrinkle. Apply with the grain, tip off runs immediately, and respect recoat windows; between coats, de-nib lightly rather than sanding through. Dispose of oil-soaked rags safely: spread them flat to dry or submerge in water, because bunched oily rags can self-heat and ignite.",
+        "try": "Apply two thin coats to your scrap with a de-nib between, and write your rag disposal plan. Inspect the cured surface for runs, wrinkles and dust nibs.",
+        "check": "The surface is even without runs or wrinkles, and the rag plan prevents self-heating by flattening or submerging rather than binning bunched rags."
+      }
+    ]
+  },
+  {
+    "id": "sewing-adult-mend",
+    "subject": "Sewing and textiles",
+    "stage": "adult",
+    "title": "Mend a tear",
+    "lessons": [
+      {
+        "title": "Read the fabric first",
+        "teach": "Mending starts with the cloth: woven fabrics hold darning and patches, knits need stretch-compatible stitches, and frayed edges need stabilising before any repair. Match thread weight and fibre to the garment, and press the area flat so you mend the shape the garment actually wears.",
+        "try": "Inspect a torn or worn garment: name fibre and structure, choose a mend method and thread, and press the area. Photograph the damage before and after pressing.",
+        "check": "Method matches structure, such as a stretch stitch for knits, thread matches weight and fibre, and the pressed area lies flat without distortion."
+      },
+      {
+        "title": "Darn or patch with intent",
+        "teach": "A darn rebuilds missing threads by weaving new ones across the hole, anchored well beyond the damage; a patch covers from behind or above with edges turned or bonded. Either way, anchor into sound fabric by at least a centimetre, because a mend held only by weak edges tears again at the border.",
+        "try": "Mend one hole by darning or patching, anchoring a centimetre into sound fabric. Keep stitch tension even so the mend lies flat rather than puckering.",
+        "check": "The mend anchors into sound fabric all round, lies flat without pucker, and survives a gentle stretch or tug in the wear direction."
+      },
+      {
+        "title": "Finish so it lasts wear",
+        "teach": "Secure thread ends inside the mend, trim bulk, and press again. Test the mend through the movement the garment actually makes: sit, reach, bend. A mend that survives handling but fails in wear was tested for the wrong thing; finish for the life it will live.",
+        "try": "Finish your mend, then perform three wear movements and inspect after each. Record any pucker, pull or gap and correct it before calling the mend done.",
+        "check": "Three wear movements leave the mend flat and secure, ends are buried, and any failure found in testing was corrected and retested."
+      }
+    ]
+  },
+  {
+    "id": "sewing-adult-seam",
+    "subject": "Sewing and textiles",
+    "stage": "adult",
+    "title": "Run a straight seam",
+    "lessons": [
+      {
+        "title": "Needle, thread, tension",
+        "teach": "A machine seam fails most often from mismatched needle and thread or wrong tension, not from bad hands. Use a needle type and size for the fabric, matched thread in needle and bobbin, and test tension on a double scrap: balanced stitches lock in the middle of the layers, loops on one side name the culprit.",
+        "try": "Set up for your fabric, sew a 10 cm test seam on double scrap, and inspect both faces. Adjust tension one step at a time until stitches lock mid-layer.",
+        "check": "The test seam shows no loops on either face and stitches lock between layers; adjustments were single-step and retested, not guessed in bulk."
+      },
+      {
+        "title": "Guide, don't force",
+        "teach": "Straight seams come from guiding the fabric edge against a seam guide or marked line while the feed dogs move it; hands steer, never pull. Start and stop with a backstitch or lock stitch, and keep seam allowance constant by watching the guide, not the needle.",
+        "try": "Sew three 15 cm seams on scrap: one freehand, one against a guide, one against a marked line. Measure seam allowance at five points on each and compare variance.",
+        "check": "The guided or marked seam shows the smallest allowance variance, and starts and stops are locked against unravelling."
+      },
+      {
+        "title": "Press as you go",
+        "teach": "Pressing is half of sewing: press each seam flat as sewn to set the stitches, then open or to one side as the pattern asks, using the right heat for the fibre and a clapper or tailor's ham where curves need shape. Unpressed seams bulk, twist and show; pressed seams lie like bought clothes.",
+        "try": "Press your best test seam: set flat, then open, with heat matched to fibre. Compare it side by side with an unpressed seam and photograph the difference.",
+        "check": "The pressed seam lies flat with crisp edges and no shine or scorch, and the comparison shows why pressing changes the garment's hang."
+      }
+    ]
+  },
+  {
+    "id": "sewing-adult-pattern",
+    "subject": "Sewing and textiles",
+    "stage": "adult",
+    "title": "Read a pattern",
+    "lessons": [
+      {
+        "title": "Symbols, grain and cut list",
+        "teach": "A pattern is a contract: grainline arrows parallel the selvedge, notches match pieces, and fold lines cut on folded fabric. Read the whole instruction sheet before cutting, make the cut list, and lay pieces to respect grain and nap. Cutting errors cannot be sewn away.",
+        "try": "Take one simple pattern: list every piece with its grain, fold and nap direction, and lay them on paper or fabric to check fit before cutting anything.",
+        "check": "Every piece's grainline is parallel to selvedge, fold pieces sit on the fold, nap runs one way, and the layout fits with no piece rotated off grain."
+      },
+      {
+        "title": "Match notches and ease",
+        "teach": "Notches and dots are alignment marks: match them pin by pin before sewing, and distribute ease evenly between marks rather than stretching one edge to fit. Sleeves and curves carry deliberate ease; forcing them flat creates twists that no pressing fixes.",
+        "try": "Pin one curved or eased seam matching every notch, distribute ease by eye between pins, and sew a test. Inspect for twists or pucker at the marks.",
+        "check": "All notches meet, ease is distributed without gathers where none are wanted, and the test seam hangs without twist."
+      },
+      {
+        "title": "Fit before you finish",
+        "teach": "Baste or pin the garment and try it on before final seams: check balance, length and movement, and mark adjustments on the body, not on the flat table. Small fitting changes now save unpicking later; finishing first and fitting last is the expensive order.",
+        "try": "Baste your test garment, try it on, and mark two adjustments with pins or chalk while wearing it. Transfer the marks to the pattern pieces for next time.",
+        "check": "Adjustments were marked on the body in wear, transferred to the pattern, and the retest shows the intended improvement in balance or movement."
+      }
+    ]
   }
 ]
