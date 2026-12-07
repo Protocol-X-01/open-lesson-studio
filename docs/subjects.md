@@ -66,7 +66,7 @@ For a child who is still learning to talk, try [early science with a grown-up](s
 | [Economics](subjects/economics.md) | [GCSE / Key Stage 4](subjects/economics.md#course-ks4) |
 | [Geography](subjects/geography.md) | [Key Stage 1](subjects/geography.md#course-ks1) · [Key Stage 2](subjects/geography.md#course-ks2) · [Key Stage 3](subjects/geography.md#course-ks3) · [GCSE / Key Stage 4](subjects/geography.md#course-ks4) · [Post-16](subjects/geography.md#course-post16) · [Undergraduate](subjects/geography.md#course-undergrad) · [Master’s](subjects/geography.md#course-masters) · [Guided lessons · Geography](subjects/geography.md#guided-geography) |
 | [History](subjects/history.md) | [Key Stage 1](subjects/history.md#course-ks1) · [Key Stage 2](subjects/history.md#course-ks2) · [Key Stage 3](subjects/history.md#course-ks3) · [GCSE / Key Stage 4](subjects/history.md#course-ks4) · [Post-16](subjects/history.md#course-post16) · [Guided lessons · History](subjects/history.md#guided-history) |
-| [Psychology](subjects/psychology.md) | [GCSE / Key Stage 4](subjects/psychology.md#course-ks4) |
+| [Psychology](subjects/psychology.md) | [GCSE / Key Stage 4](subjects/psychology.md#course-ks4) · [Post-16](subjects/psychology.md#course-post16) · [undefined](subjects/psychology.md#course-adult) · [undefined](subjects/psychology.md#course-adult-habits-and-change) |
 | [Religious education](subjects/religious-education.md) | [Key Stage 1](subjects/religious-education.md#course-ks1) · [Key Stage 2](subjects/religious-education.md#course-ks2) · [Key Stage 3](subjects/religious-education.md#course-ks3) · [GCSE / Key Stage 4](subjects/religious-education.md#course-ks4) |
 | [Sociology](subjects/sociology.md) | [GCSE / Key Stage 4](subjects/sociology.md#course-ks4) |
 | [US history and government](subjects/us-history-and-government.md) | [Key Stage 3](subjects/us-history-and-government.md#course-ks3) · [GCSE / Key Stage 4](subjects/us-history-and-government.md#course-ks4) |
@@ -113,8 +113,12 @@ For a child who is still learning to talk, try [early science with a grown-up](s
 | [Coaching](subjects/coaching.md) | [Post-16](subjects/coaching.md#course-post16) · [undefined](subjects/coaching.md#course-adult) · [undefined](subjects/coaching.md#course-adult-include-every-player) |
 | [Cooking](subjects/cooking.md) | [undefined](subjects/cooking.md#course-adult) · [undefined](subjects/cooking.md#course-adult-knife-skills-and-safety) · [undefined](subjects/cooking.md#course-adult-read-a-label) |
 | [Crafts](subjects/crafts.md) | [undefined](subjects/crafts.md#course-adult) · [undefined](subjects/crafts.md#course-adult-weave-a-paper-basket) · [undefined](subjects/crafts.md#course-adult-make-a-card-worth-keeping) |
+| [Creative writing](subjects/creative-writing.md) | [Post-16](subjects/creative-writing.md#course-post16) · [undefined](subjects/creative-writing.md#course-adult) · [undefined](subjects/creative-writing.md#course-adult-write-a-scene-that-moves) |
+| [Digital skills](subjects/digital-skills.md) | [undefined](subjects/digital-skills.md#course-adult) · [undefined](subjects/digital-skills.md#course-adult-spot-a-scam) |
 | [DIY and home maintenance](subjects/diy-and-home-maintenance.md) | [undefined](subjects/diy-and-home-maintenance.md#course-adult) · [undefined](subjects/diy-and-home-maintenance.md#course-adult-hang-a-shelf-safely) · [undefined](subjects/diy-and-home-maintenance.md#course-adult-paint-a-room-well) |
+| [First aid](subjects/first-aid.md) | [undefined](subjects/first-aid.md#course-adult) · [undefined](subjects/first-aid.md#course-adult-cpr-and-aed-basics) · [undefined](subjects/first-aid.md#course-adult-bleeding-and-burns) |
 | [Gardening](subjects/gardening.md) | [undefined](subjects/gardening.md#course-adult) · [undefined](subjects/gardening.md#course-adult-soil-water-light) · [undefined](subjects/gardening.md#course-adult-prune-without-harm) |
+| [Personal finance](subjects/personal-finance.md) | [undefined](subjects/personal-finance.md#course-adult) · [undefined](subjects/personal-finance.md#course-adult-debt-and-interest) · [undefined](subjects/personal-finance.md#course-adult-save-and-protect) |
 | [Photography](subjects/photography.md) | [Post-16](subjects/photography.md#course-post16) · [undefined](subjects/photography.md#course-adult) · [undefined](subjects/photography.md#course-adult-compose-with-intent) |
 | [Sewing and textiles](subjects/sewing-and-textiles.md) | [undefined](subjects/sewing-and-textiles.md#course-adult) · [undefined](subjects/sewing-and-textiles.md#course-adult-run-a-straight-seam) · [undefined](subjects/sewing-and-textiles.md#course-adult-read-a-pattern) |
 | [Woodwork](subjects/woodwork.md) | [undefined](subjects/woodwork.md#course-adult) · [undefined](subjects/woodwork.md#course-adult-a-joint-that-holds) · [undefined](subjects/woodwork.md#course-adult-finish-and-protect) |
@@ -263,6 +267,7 @@ The live classroom offers a US English display option with approximate American 
 - [Chemistry · Quantify amount, energy and rate](subjects/chemistry.md#course-post16)
 - [Coaching · Plan a safe session](subjects/coaching.md#course-post16)
 - [Computing · Reason about search correctness](subjects/computing.md#course-post16)
+- [Creative writing · Voice and point of view](subjects/creative-writing.md#course-post16)
 - [Design and technology · Compare the whole life of a design](subjects/design-and-technology.md#course-post16)
 - [English literature · Form and argument in a studio sonnet](subjects/english-literature.md#course-post16)
 - [Everyday skills · Make and check a cash-flow calendar](subjects/everyday-skills.md#course-post16)
@@ -275,6 +280,7 @@ The live classroom offers a US English display option with approximate American 
 - [Photography · Edit honestly](subjects/photography.md#course-post16)
 - [Physical education · Coach a small-sided game](subjects/physical-education.md#course-post16)
 - [Physics · Model motion with forces and energy](subjects/physics.md#course-post16)
+- [Psychology · Stress and recovery](subjects/psychology.md#course-post16)
 - [Science · Calibrate an instrument](subjects/science.md#course-post16)
 
 <a name="stage-adult"></a>
@@ -290,14 +296,26 @@ The live classroom offers a US English display option with approximate American 
 - [Crafts · Clay pinch pots](subjects/crafts.md#course-adult)
 - [Crafts · Weave a paper basket](subjects/crafts.md#course-adult-weave-a-paper-basket)
 - [Crafts · Make a card worth keeping](subjects/crafts.md#course-adult-make-a-card-worth-keeping)
+- [Creative writing · Find a true story](subjects/creative-writing.md#course-adult)
+- [Creative writing · Write a scene that moves](subjects/creative-writing.md#course-adult-write-a-scene-that-moves)
+- [Digital skills · Stay safe online](subjects/digital-skills.md#course-adult)
+- [Digital skills · Spot a scam](subjects/digital-skills.md#course-adult-spot-a-scam)
 - [DIY and home maintenance · Fix a dripping tap](subjects/diy-and-home-maintenance.md#course-adult)
 - [DIY and home maintenance · Hang a shelf safely](subjects/diy-and-home-maintenance.md#course-adult-hang-a-shelf-safely)
 - [DIY and home maintenance · Paint a room well](subjects/diy-and-home-maintenance.md#course-adult-paint-a-room-well)
+- [First aid · Respond to an emergency](subjects/first-aid.md#course-adult)
+- [First aid · CPR and AED basics](subjects/first-aid.md#course-adult-cpr-and-aed-basics)
+- [First aid · Bleeding and burns](subjects/first-aid.md#course-adult-bleeding-and-burns)
 - [Gardening · Grow food in small spaces](subjects/gardening.md#course-adult)
 - [Gardening · Soil, water, light](subjects/gardening.md#course-adult-soil-water-light)
 - [Gardening · Prune without harm](subjects/gardening.md#course-adult-prune-without-harm)
+- [Personal finance · Budget on real income](subjects/personal-finance.md#course-adult)
+- [Personal finance · Debt and interest](subjects/personal-finance.md#course-adult-debt-and-interest)
+- [Personal finance · Save and protect](subjects/personal-finance.md#course-adult-save-and-protect)
 - [Photography · Light and exposure](subjects/photography.md#course-adult)
 - [Photography · Compose with intent](subjects/photography.md#course-adult-compose-with-intent)
+- [Psychology · Memory that works](subjects/psychology.md#course-adult)
+- [Psychology · Habits and change](subjects/psychology.md#course-adult-habits-and-change)
 - [Sewing and textiles · Mend a tear](subjects/sewing-and-textiles.md#course-adult)
 - [Sewing and textiles · Run a straight seam](subjects/sewing-and-textiles.md#course-adult-run-a-straight-seam)
 - [Sewing and textiles · Read a pattern](subjects/sewing-and-textiles.md#course-adult-read-a-pattern)

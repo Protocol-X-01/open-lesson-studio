@@ -5,6 +5,9 @@
 [All subjects](../subjects.md) · [Reading shelf](../reading.md)
 
 - [GCSE / Key Stage 4 · Plan an investigation of recall](#course-ks4)
+- [Post-16 · Stress and recovery](#course-post16)
+- [undefined · Memory that works](#course-adult)
+- [undefined · Habits and change](#course-adult-habits-and-change)
 
 ![Psychology classroom activity: GCSE / Key Stage 4 · Reduce an order effect](../images/subjects/psychology.webp)
 
@@ -60,5 +63,158 @@ State the observed difference and give two things you would want before claiming
 <summary>Check your thinking</summary>
 
 The observed mean difference is one word in favour of quiet. Score variation, paired differences, sample selection or replication could help judge its reliability and scope.
+
+</details>
+
+<a name="course-post16"></a>
+## Post-16 · Stress and recovery
+
+<a name="course-post16-lesson-1"></a>
+### 1. Load, appraisal, response
+
+Stress is a transaction: a demand appraised against perceived resources triggers body and mind responses. The same demand can challenge or threaten depending on appraisal and support. Interventions work at three points: reduce load, change appraisal, or build resources; knowing which you are targeting prevents vague self-help.
+
+**Try it**
+
+Map one current stressor: demand, your appraisal, resources you perceive, and body signals. Choose one intervention point and name a specific action at it.
+
+<details>
+<summary>Check your thinking</summary>
+
+The map separates demand from appraisal, and the action targets exactly one of load, appraisal or resources with an observable step.
+
+</details>
+
+<a name="course-post16-lesson-2"></a>
+### 2. Recovery is a skill
+
+Recovery means psychological detachment, relaxation, mastery and control during off-time; scrolling often provides none. Schedule short daily detachment and one weekly mastery activity, and protect sleep as the base recovery process. Recovery is not laziness; it is the maintenance window that makes load sustainable.
+
+**Try it**
+
+Audit one week of off-time against the four recovery experiences, then schedule two daily detachment blocks and one weekly mastery activity with phone boundaries.
+
+<details>
+<summary>Check your thinking</summary>
+
+The audit names which experiences are missing, and the schedule includes detachment, mastery and sleep protection with concrete boundaries.
+
+</details>
+
+<a name="course-post16-lesson-3"></a>
+### 3. When to seek support
+
+Self-management has limits: persistent low mood, anxiety that blocks daily life, sleep collapse or thoughts of self-harm warrant professional support, and asking early is strength, not failure. Know your routes: primary care, counselling services, and crisis lines. These lessons are education, not therapy or diagnosis.
+
+**Try it**
+
+List three real support routes available to you with contact details, and write your personal threshold sentence for when you would use them. Share the list with one trusted person.
+
+<details>
+<summary>Check your thinking</summary>
+
+Three routes are real and reachable with contacts, the threshold sentence is specific, and a trusted person has the list.
+
+</details>
+
+<a name="course-adult"></a>
+## undefined · Memory that works
+
+<a name="course-adult-lesson-1"></a>
+### 1. Retrieval beats rereading
+
+Memory strengthens when you pull information out, not when you push it in again: closed-book recall, self-quizzing and teaching aloud beat rereading and highlighting, which feel fluent but build little. The effort of retrieval is the mechanism, so desirable difficulty is a feature, not a bug.
+
+**Try it**
+
+Study one page of material twice: once by rereading, once by closed-book recall with checks. Test both after two days and record which retained more.
+
+<details>
+<summary>Check your thinking</summary>
+
+The two-day test shows a measurable difference favouring retrieval, and your note names effortful recall as the mechanism, not time spent.
+
+</details>
+
+<a name="course-adult-lesson-2"></a>
+### 2. Space and interleave
+
+Spacing repetitions across days beats massing them in one session, and interleaving related topics beats blocking one topic at a time, because discrimination is part of knowing. Schedule reviews at expanding intervals and mix problem types; the session feels harder and the retention is stronger.
+
+**Try it**
+
+Build a two-week review schedule for one skill or subject with expanding intervals and interleaved topics, then run the first three sessions and log difficulty versus recall.
+
+<details>
+<summary>Check your thinking</summary>
+
+Intervals expand across days, topics interleave within sessions, and logs show higher difficulty with equal or better recall than blocked practice.
+
+</details>
+
+<a name="course-adult-lesson-3"></a>
+### 3. Sleep, cues and context
+
+Consolidation happens in sleep, so cutting sleep cuts memory; protect it before adding study hours. Context and state act as cues: recreate exam-like conditions in practice, and attach material to places, stories or images when lists resist. Elaboration gives retrieval more routes home.
+
+**Try it**
+
+Design one study block with a sleep-protected schedule, a context-matched practice test, and one elaborative encoding, such as a story linking five items. Test recall a day later.
+
+<details>
+<summary>Check your thinking</summary>
+
+The plan protects sleep duration, practice matches test conditions, and the elaboration creates multiple retrieval routes evidenced by next-day recall.
+
+</details>
+
+<a name="course-adult-habits-and-change"></a>
+## undefined · Habits and change
+
+<a name="course-adult-habits-and-change-lesson-1"></a>
+### 1. Cue, routine, reward
+
+Habits run on loops: a cue triggers a routine that delivers a reward. To change a habit, keep the cue and reward but substitute the routine; to build one, attach it to an existing cue and make the first version absurdly small. Willpower is a finite budget; design spends less of it.
+
+**Try it**
+
+Map one unwanted habit's cue, routine and reward, then design a substitute routine delivering the same reward. Map one new habit onto an existing daily cue at two-minute size.
+
+<details>
+<summary>Check your thinking</summary>
+
+Both maps name observable cues and rewards, the substitute preserves the reward, and the new habit's first version takes under two minutes.
+
+</details>
+
+<a name="course-adult-habits-and-change-lesson-2"></a>
+### 2. Implementation intentions
+
+Vague goals fail at decision points; if-then plans pre-decide them: if it is 7am and I finish coffee, then I put on running shoes. Specifying when, where and the first action removes negotiation. Add a coping if-then for the predictable obstacle, because plans without failure paths break at the first miss.
+
+**Try it**
+
+Write three if-then plans for one goal, including one coping plan for your most predictable obstacle, and place a cue for each in the environment.
+
+<details>
+<summary>Check your thinking</summary>
+
+Each plan names time, place and first action, the coping plan addresses a real obstacle, and environmental cues exist for all three.
+
+</details>
+
+<a name="course-adult-habits-and-change-lesson-3"></a>
+### 3. Slips, identity and review
+
+A slip is data, not identity: analyse the cue that caught you and adjust the design, rather than concluding you are undisciplined. Identity-based framing, becoming a person who does this, sustains change better than outcome chasing. Review weekly with compassion and one concrete design change.
+
+**Try it**
+
+After one week of your plan, write a slip analysis naming the cue and one design change, plus one identity sentence describing the person you are becoming. Schedule the weekly review.
+
+<details>
+<summary>Check your thinking</summary>
+
+The analysis names a cue and a design change rather than self-blame, the identity sentence is behaviour-based, and a recurring review is scheduled.
 
 </details>

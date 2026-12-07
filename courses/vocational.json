@@ -830,5 +830,369 @@
         "check": "The rule distinguishes correction from content change, and the shared image carries the disclosure your rule demands, or a stated reason it needs none."
       }
     ]
+  },
+  {
+    "id": "writing-adult-true",
+    "subject": "Creative writing",
+    "stage": "adult",
+    "title": "Find a true story",
+    "lessons": [
+      {
+        "title": "Mine the specific memory",
+        "teach": "True stories live in specifics, not summaries: the smell of a particular kitchen, the exact words of a argument's turning point. List ten memories that still carry a physical detail, then choose one where something changed for you. The change is the story; the detail is the evidence.",
+        "try": "List ten memories with one sensory detail each. Circle the one with a clear before-and-after change, and write that change in a single sentence.",
+        "check": "The chosen memory has a stated change and at least one concrete sensory detail, and the one-sentence version names what shifted, not just what happened."
+      },
+      {
+        "title": "Scene, not report",
+        "teach": "A report tells what happened; a scene lets a reader stand there. Build one scene with place, time, bodies in space, and dialogue that does something: asks, refuses, conceals. Cut every sentence that explains the feeling instead of showing the behaviour that carries it.",
+        "try": "Write your memory as one 300-word scene with at least two lines of dialogue that pursue a want. Then delete every feeling-explaining sentence and replace one with a behaviour.",
+        "check": "The scene has place, time and bodies; dialogue pursues a want; and the revision replaced explanation with observable behaviour."
+      },
+      {
+        "title": "Truth, memory and fairness",
+        "teach": "Memoir is truth as remembered, not a transcript: you may compress time and reconstruct dialogue, but you may not invent facts that change blame or virtue. Real people deserve fairness: consider changing identifying details, and say in a note what you compressed or reconstructed. Honesty about method is part of the craft.",
+        "try": "Write a three-line method note for your scene: what is verbatim, what is compressed, what is reconstructed. Decide one identifying detail to change for fairness and apply it.",
+        "check": "The note separates the three categories honestly, and the changed detail protects a real person without altering the story's truth or blame."
+      }
+    ]
+  },
+  {
+    "id": "writing-adult-scene",
+    "subject": "Creative writing",
+    "stage": "adult",
+    "title": "Write a scene that moves",
+    "lessons": [
+      {
+        "title": "Want, obstacle, turn",
+        "teach": "A scene moves when a character wants something concrete, meets an obstacle, and ends at a turn: a decision, a reveal, a reversal. Without a turn the scene is a mood; with one, the reader leans forward. State the want in one verb phrase before writing a word.",
+        "try": "Outline one scene as want, obstacle, turn in three lines, then draft it in 400 words ending exactly at the turn, not after it.",
+        "check": "The want is a verb phrase, the obstacle genuinely blocks it, and the draft's last line is the turn with no trailing explanation."
+      },
+      {
+        "title": "Subtext in dialogue",
+        "teach": "People rarely say what they mean: they ask for the salt when they want attention. Subtext is the gap between line and want. Write dialogue where each speaker pursues a hidden agenda, and let objects, pauses and deflections carry it; then check a reader can infer the agenda without being told.",
+        "try": "Write ten lines of dialogue where two speakers want different things and neither states it. Give it to a reader and ask what each speaker wanted; compare with your intent.",
+        "check": "The reader infers both hidden wants correctly from lines, pauses or objects, without any narrator explanation of motive."
+      },
+      {
+        "title": "Cut to the bone",
+        "teach": "Revision is subtraction with a purpose: cut filter words (saw, felt, noticed), cut throat-clearing first paragraphs, cut adverbs that prop weak verbs, and cut any line that repeats what the scene already showed. Read aloud; the ear finds what the eye forgives.",
+        "try": "Revise your scene by cutting at least fifteen percent of words without losing any event. Read the cut version aloud and mark one rhythm fix you hear.",
+        "check": "Word count fell by fifteen percent or more with all events intact, filter words and propped verbs are gone, and the aloud pass produced one concrete rhythm fix."
+      }
+    ]
+  },
+  {
+    "id": "writing-post16-voice",
+    "subject": "Creative writing",
+    "stage": "post16",
+    "title": "Voice and point of view",
+    "lessons": [
+      {
+        "title": "Who tells it, and from where",
+        "teach": "Point of view is a contract: first person limits knowledge to one mind, close third limits to one mind per scene, omniscient may roam but must signal moves. Distance varies too: deep interiority versus camera-eye. Choose the contract that makes your story's secrets possible, then keep it.",
+        "try": "Write one paragraph of the same event in first person, close third and omniscient. Name what each version can and cannot know, and choose one for your story with a reason.",
+        "check": "Each version respects its knowledge limits, and the choice names a specific secret or effect that the chosen view enables."
+      },
+      {
+        "title": "Voice is diction plus rhythm",
+        "teach": "A narrator's voice is word choice plus sentence rhythm plus what they notice. A bureaucratic narrator counts and qualifies; a hungry one smells and grabs. Build a voice by listing its favourite verbs, its sentence lengths, and its blind spots, then write a page that could only be theirs.",
+        "try": "Define a narrator with five favourite verbs, two sentence habits and one blind spot. Write 200 words of them describing a bus stop, then check a reader can name the blind spot.",
+        "check": "The page uses the defined verbs and rhythms, and the reader identifies the blind spot from what the narrator fails to notice."
+      },
+      {
+        "title": "Consistency and deliberate breaks",
+        "teach": "Voice and view break accidentally through head-hopping and register slips; they break deliberately for effect, signalled by structure. Audit a draft for unearned knowledge and register jumps, fix the accidental ones, and keep only breaks you can justify in one sentence.",
+        "try": "Audit one page of your draft: mark every knowledge slip and register jump, fix the accidental ones, and write a one-sentence justification for any deliberate break you keep.",
+        "check": "All accidental slips are fixed, and each kept break has a one-sentence artistic justification tied to effect, not convenience."
+      }
+    ]
+  },
+  {
+    "id": "firstaid-adult-respond",
+    "subject": "First aid",
+    "stage": "adult",
+    "title": "Respond to an emergency",
+    "lessons": [
+      {
+        "title": "Safe, check, call",
+        "teach": "First aid order never changes: make the scene safe for you, check response by speaking and touching shoulders, and call your local emergency number early, putting the phone on speaker. An injured rescuer helps nobody. These lessons support, never replace, a certified practical course.",
+        "try": "Rehearse the sequence aloud on a imagined collapse at a roadside: name your safety action, your response check, and exactly what you will say to the dispatcher.",
+        "check": "Safety precedes contact, the response check uses voice and shoulder touch, and the dispatcher message includes location, condition and number of casualties."
+      },
+      {
+        "title": "Breathing and the recovery position",
+        "teach": "Open the airway with head-tilt chin-lift and look, listen and feel for normal breathing for up to ten seconds. Agonal gasps are not breathing. If breathing normally but unresponsive, place them in the recovery position to keep the airway open, and recheck breathing every minute.",
+        "try": "Practice the airway opening and breathing check on a cushion or volunteer, then place a volunteer or pillow in the recovery position with the mouth downward. Time your recheck habit.",
+        "check": "The check lasts up to ten seconds and names gasps as abnormal, and the recovery position keeps the head tilted with the mouth draining downward."
+      },
+      {
+        "title": "Handover that helps",
+        "teach": "When professionals arrive, hand over in thirty seconds: what happened, what you found, what you did, and times. Stay available, follow their instructions, and look after yourself and bystanders afterwards; incident stress is real and debriefing helps.",
+        "try": "Write a thirty-second handover script for your imagined incident with the four elements and two timestamps, then deliver it aloud against a clock.",
+        "check": "The script fits thirty seconds, carries mechanism, findings, actions and times, and your plan includes bystander care and your own debrief."
+      }
+    ]
+  },
+  {
+    "id": "firstaid-adult-cpr",
+    "subject": "First aid",
+    "stage": "adult",
+    "title": "CPR and AED basics",
+    "lessons": [
+      {
+        "title": "Push hard, push fast",
+        "teach": "For an adult in cardiac arrest: centre of the chest, heel of one hand with the other locked on top, arms straight, push 5 to 6 cm deep at 100 to 120 per minute, allowing full recoil. If trained and willing, give 30 compressions to 2 breaths; if not, continuous compressions still save lives. Swap rescuers every two minutes to keep quality.",
+        "try": "Practice the hand position, depth and rate on a firm cushion or manikin if available, counting aloud to a 110-per-minute beat for two minutes. Note where your rate or depth drifted.",
+        "check": "Position is centre-chest with locked hands and straight arms, rate stays in 100-120, and you name recoil and rescuer swaps as quality factors. This is practice, not certification."
+      },
+      {
+        "title": "AED: follow the voice",
+        "teach": "An AED is designed for untrained use: power on, bare the chest, apply pads as pictured, stand clear for analysis, and deliver a shock only if advised, ensuring nobody touches the person. Resume compressions immediately after the shock or after a no-shock advice, and follow the device's prompts throughout.",
+        "try": "Walk through an AED trainer or a narrated simulation: list the pad positions, the two stand-clear moments, and what you do immediately after a shock.",
+        "check": "Pad positions match the diagram, stand-clear happens for analysis and shock, and compressions resume immediately afterwards without pause for reassessment."
+      },
+      {
+        "title": "Children, choking and limits",
+        "teach": "Child and infant CPR differs in depth, hand technique and ratio, and choking needs back blows and abdominal thrusts appropriate to age. Know your limits: these lessons give orientation only. Book a certified course with manikins and instructor feedback, and refresh it as your local body recommends.",
+        "try": "Look up one certified first-aid course near you with CPR and AED content, note its duration, cost and refresh interval, and write down the differences you must learn for children.",
+        "check": "A real local course is identified with details, and your note lists child depth and technique differences plus choking steps as topics to learn practically."
+      }
+    ]
+  },
+  {
+    "id": "firstaid-adult-bleeding",
+    "subject": "First aid",
+    "stage": "adult",
+    "title": "Bleeding and burns",
+    "lessons": [
+      {
+        "title": "Pressure stops bleeding",
+        "teach": "For severe bleeding, press firmly on the wound with a clean dressing or cloth, keep pressing, and add layers without removing the first. Elevate if possible and call emergency help for spurting or soaking blood. A tourniquet is for life-threatening limb bleeding when pressure fails, placed high and tight, with the time written down.",
+        "try": "Practice sustained direct pressure on a volunteer's forearm with a dressing for two full minutes without peeking, and rehearse the tourniquet decision rule and time note aloud.",
+        "check": "Pressure was continuous and firm for two minutes, layers add rather than replace, and the tourniquet rule names life-threatening limb bleeding plus a written time."
+      },
+      {
+        "title": "Cool burns, protect skin",
+        "teach": "Cool a burn under cool running water for twenty minutes, remove rings and tight items before swelling, and cover loosely with cling film or a non-stick dressing. Never ice, butter or burst blisters. Chemical burns need prolonged flushing; electrical burns need emergency assessment even when the skin looks minor.",
+        "try": "Time a twenty-minute cool on a imagined scald while listing what you remove and what you cover with, then name the three burn types that need emergency care regardless of appearance.",
+        "check": "Cooling is twenty minutes running water, covering is loose and non-stick, and chemical, electrical and large or deep burns are named for emergency care."
+      },
+      {
+        "title": "Shock, sprains and aftercare",
+        "teach": "Shock after injury or blood loss shows as pale, cold, clammy skin and fast weak pulse: lay the person down, keep them warm, and call help; do not give food or drink. For sprains use protection, optimal loading, ice, compression and elevation in the first days, and watch for signs that need imaging or review.",
+        "try": "Write a one-page home aftercare sheet for a minor sprain and a separate shock response card, each with red-flag signs that mean seek care now.",
+        "check": "The shock card includes lay-flat, warmth and no food or drink, and both sheets list concrete red flags such as numbness, deformity or worsening pain."
+      }
+    ]
+  },
+  {
+    "id": "finance-adult-budget",
+    "subject": "Personal finance",
+    "stage": "adult",
+    "title": "Budget on real income",
+    "lessons": [
+      {
+        "title": "Track before you plan",
+        "teach": "A budget built on guesses fails in week two. Track every spend for two weeks, categorise honestly including small leaks, then compare with your remembered spending. The gap between memory and record is where your plan must start, not where your shame lives.",
+        "try": "Track fourteen days of spending in any app or notebook, categorise into needs, wants and leaks, and write the three biggest differences from what you expected.",
+        "check": "Fourteen days are complete with categories, and the three differences are specific amounts, not vague feelings about overspending."
+      },
+      {
+        "title": "Pay yourself and the bills first",
+        "teach": "Order matters: on payday, move fixed bills and a small saving out first, then spend what remains guilt-free. Even a tiny automatic saving builds the habit and a buffer; automation beats willpower because it removes the decision. Adjust the split when income changes, not when mood changes.",
+        "try": "Write your payday order with real amounts: bills, saving, then discretionary. Set one automatic transfer, however small, and name the date you will review the split.",
+        "check": "The order puts bills and saving before discretionary spend, an automatic transfer exists or is scheduled, and a review date is named."
+      },
+      {
+        "title": "Buffer, then goals",
+        "teach": "A one-month expense buffer turns emergencies into inconveniences; build it before aggressive goals. After that, rank goals by deadline and cost, and give each a monthly amount that fits the buffer-protected plan. A plan with no slack breaks at the first car repair; slack is a line item, not a failure.",
+        "try": "Compute your one-month buffer target from tracked spending, then list two goals with deadlines and monthly amounts, including a named slack line.",
+        "check": "Buffer equals one tracked month of expenses, goal amounts fit after buffer contributions, and slack appears as an explicit line with an amount."
+      }
+    ]
+  },
+  {
+    "id": "finance-adult-debt",
+    "subject": "Personal finance",
+    "stage": "adult",
+    "title": "Debt and interest",
+    "lessons": [
+      {
+        "title": "APR is the price tag",
+        "teach": "Interest is the rent on money: APR lets you compare debts and savings on one number, including fees. Minimum payments are designed to keep you renting longest; paying only the minimum on a high-APR card can take decades. Always compare the total cost, not the monthly comfort.",
+        "try": "Take one real or example debt: compute the monthly interest at its APR, and compare total cost of minimum-only versus a fixed higher payment using a calculator.",
+        "check": "Monthly interest matches principal times APR over twelve, and the comparison shows years and total interest for both payment paths."
+      },
+      {
+        "title": "Avalanche or snowball",
+        "teach": "Avalanche pays highest APR first and saves the most money; snowball pays smallest balance first and buys motivation. Both beat spreading payments thin. Choose by honest self-knowledge: if quick wins keep you going, snowball's extra cost is a fee for persistence, and that can be worth it.",
+        "try": "List your debts with balances and APRs, order them both ways, and compute the interest difference over a year. Choose one method and write why it fits you.",
+        "check": "Both orders are correct, the interest difference is computed, and the choice names a behavioural or mathematical reason honestly."
+      },
+      {
+        "title": "Borrow only with an exit",
+        "teach": "Before any new debt, write the exit: which income or asset repays it, by when, and what happens if that fails. Payday loans and rent-to-own carry effective rates far above their advertised comfort; read the total payable, not the weekly figure. If you cannot write the exit, do not sign.",
+        "try": "Evaluate one credit offer you have seen: compute total payable versus cash price, state an exit plan with dates, and name the failure fallback.",
+        "check": "Total payable is computed and compared, the exit names income and date, and the fallback is concrete, such as pause and renegotiate, not hope."
+      }
+    ]
+  },
+  {
+    "id": "finance-adult-protect",
+    "subject": "Personal finance",
+    "stage": "adult",
+    "title": "Save and protect",
+    "lessons": [
+      {
+        "title": "Emergency fund mechanics",
+        "teach": "An emergency fund lives in instant-access, protected savings, separate from spending so it is not accidentally consumed. Know your deposit protection limit per institution in your country and stay within it. Its job is liquidity and safety, not growth; chasing yield with it defeats its purpose.",
+        "try": "Choose an account for your buffer: name its access time, protection scheme and limit, and set the automatic transfer that fills it. Check the limit against your target.",
+        "check": "Access is instant or near, the protection scheme and limit are named correctly for your country, and the target sits within one institution's limit."
+      },
+      {
+        "title": "Insurance against ruin, not inconvenience",
+        "teach": "Insure what would ruin you: health, liability, home, income; self-insure what would merely annoy you. Read exclusions and excesses before price, because a cheap policy that excludes your actual risk is not insurance. Review cover at life changes, not at renewal autopilot.",
+        "try": "List your three ruin-level risks and check current cover for each, naming one exclusion or excess you did not know. Decide one cover change or one deliberate self-insurance.",
+        "check": "Ruin-level risks are genuinely catastrophic, cover checks cite real policy wording, and the decision names a price or exclusion reason."
+      },
+      {
+        "title": "Pensions and long horizons",
+        "teach": "Long-horizon saving benefits from employer matching first, tax advantages second, and diversified low-cost funds third; time in market beats timing. Understand fees as a percentage drag compounded over decades, and check your pension's default fund matches your horizon and risk tolerance.",
+        "try": "Find your pension or retirement account's fee percentage and default fund, compute the fee drag on a example balance over twenty years, and check employer matching is fully captured.",
+        "check": "Fee drag is computed with compounding, matching is confirmed or a gap named, and the default fund's horizon match is stated with a reason."
+      }
+    ]
+  },
+  {
+    "id": "digital-adult-safe",
+    "subject": "Digital skills",
+    "stage": "adult",
+    "title": "Stay safe online",
+    "lessons": [
+      {
+        "title": "Passwords and second factors",
+        "teach": "Reuse is the breach multiplier: one leaked password opens every account sharing it. Use a password manager to generate unique long passwords, and add a second factor everywhere it exists, preferring an authenticator app or hardware key over SMS where available. The manager's master passphrase is the one secret to memorise well.",
+        "try": "Install or open a password manager, move three reused passwords to unique generated ones, and enable an authenticator-app second factor on your email account.",
+        "check": "Three accounts now have unique stored passwords, email has app-based two-factor, and your master passphrase is long, unique and not written beside the device."
+      },
+      {
+        "title": "Updates and backups",
+        "teach": "Updates close known holes; delaying them is choosing to stay exploitable. Enable automatic updates for system and browser. Back up by the 3-2-1 rule: three copies, two media, one off-site, and test a restore quarterly, because an untested backup is a hope, not a copy.",
+        "try": "Check auto-update status on your main devices, list your current copies against 3-2-1, and perform one real restore of a single file from backup.",
+        "check": "Auto-updates are on or a dated plan exists, the copy list names media and off-site location, and the restore succeeded with the file opened."
+      },
+      {
+        "title": "Permissions and privacy hygiene",
+        "teach": "Apps ask for more than they need: audit location, contacts, microphone and camera permissions quarterly and revoke what is unused. Review connected third-party accounts and revoke stale ones. Search your own name and old accounts, and close or delete what you no longer use; dead accounts are unguarded doors.",
+        "try": "Audit one phone or computer: revoke three unnecessary permissions, revoke two stale connected apps, and list two dead accounts to close with their deletion paths.",
+        "check": "Three permissions and two connections were revoked with reasons, and dead-account closure names the actual deletion route, not just logging out."
+      }
+    ]
+  },
+  {
+    "id": "digital-adult-scam",
+    "subject": "Digital skills",
+    "stage": "adult",
+    "title": "Spot a scam",
+    "lessons": [
+      {
+        "title": "Urgency is the tell",
+        "teach": "Scams manufacture urgency and authority to bypass your checking: act now, keep it secret, pay by gift card or transfer. Legitimate bodies accept verification delays. The defence is a pause rule: any unexpected request for money or codes waits until you verify through a number or address you found yourself, not one they supplied.",
+        "try": "Write your personal pause rule in one sentence, then apply it to two real or example messages: name the urgency cue and the independent verification channel you would use.",
+        "check": "The rule mandates independent verification, and both examples name a specific urgency or secrecy cue plus a channel you sourced yourself."
+      },
+      {
+        "title": "Links, attachments and lookalikes",
+        "teach": "Phishing hides in lookalike domains, shortened links and unexpected attachments. Hover or long-press to see the true destination, type known addresses yourself, and treat unexpected invoices or delivery notices as untrusted until checked in the official app. Macros and remote-access tools are never a support requirement from a cold caller.",
+        "try": "Inspect three suspicious or example messages: reveal true link targets, name the lookalike trick in each, and state the safe path you would take instead.",
+        "check": "True targets are revealed for each link, tricks are named precisely, such as substituted letters or subdomains, and safe paths use self-typed official addresses."
+      },
+      {
+        "title": "If it happens: speed and reports",
+        "teach": "After a scam, minutes matter: contact your bank to stop or recall payments, change exposed credentials from a clean device, and report to your national fraud body and the platform involved. Preserve messages and receipts as evidence, and warn people who might receive the same lure; shame delays reports and helps scammers.",
+        "try": "Write a one-page incident card: bank contact, credential change order, report destinations for your country, and evidence to preserve. Rehearse the first two calls aloud.",
+        "check": "The card names real contacts for your country, orders bank-first then credentials from a clean device, and lists evidence plus a warn-others step."
+      }
+    ]
+  },
+  {
+    "id": "psychology-adult-memory",
+    "subject": "Psychology",
+    "stage": "adult",
+    "title": "Memory that works",
+    "lessons": [
+      {
+        "title": "Retrieval beats rereading",
+        "teach": "Memory strengthens when you pull information out, not when you push it in again: closed-book recall, self-quizzing and teaching aloud beat rereading and highlighting, which feel fluent but build little. The effort of retrieval is the mechanism, so desirable difficulty is a feature, not a bug.",
+        "try": "Study one page of material twice: once by rereading, once by closed-book recall with checks. Test both after two days and record which retained more.",
+        "check": "The two-day test shows a measurable difference favouring retrieval, and your note names effortful recall as the mechanism, not time spent."
+      },
+      {
+        "title": "Space and interleave",
+        "teach": "Spacing repetitions across days beats massing them in one session, and interleaving related topics beats blocking one topic at a time, because discrimination is part of knowing. Schedule reviews at expanding intervals and mix problem types; the session feels harder and the retention is stronger.",
+        "try": "Build a two-week review schedule for one skill or subject with expanding intervals and interleaved topics, then run the first three sessions and log difficulty versus recall.",
+        "check": "Intervals expand across days, topics interleave within sessions, and logs show higher difficulty with equal or better recall than blocked practice."
+      },
+      {
+        "title": "Sleep, cues and context",
+        "teach": "Consolidation happens in sleep, so cutting sleep cuts memory; protect it before adding study hours. Context and state act as cues: recreate exam-like conditions in practice, and attach material to places, stories or images when lists resist. Elaboration gives retrieval more routes home.",
+        "try": "Design one study block with a sleep-protected schedule, a context-matched practice test, and one elaborative encoding, such as a story linking five items. Test recall a day later.",
+        "check": "The plan protects sleep duration, practice matches test conditions, and the elaboration creates multiple retrieval routes evidenced by next-day recall."
+      }
+    ]
+  },
+  {
+    "id": "psychology-adult-habits",
+    "subject": "Psychology",
+    "stage": "adult",
+    "title": "Habits and change",
+    "lessons": [
+      {
+        "title": "Cue, routine, reward",
+        "teach": "Habits run on loops: a cue triggers a routine that delivers a reward. To change a habit, keep the cue and reward but substitute the routine; to build one, attach it to an existing cue and make the first version absurdly small. Willpower is a finite budget; design spends less of it.",
+        "try": "Map one unwanted habit's cue, routine and reward, then design a substitute routine delivering the same reward. Map one new habit onto an existing daily cue at two-minute size.",
+        "check": "Both maps name observable cues and rewards, the substitute preserves the reward, and the new habit's first version takes under two minutes."
+      },
+      {
+        "title": "Implementation intentions",
+        "teach": "Vague goals fail at decision points; if-then plans pre-decide them: if it is 7am and I finish coffee, then I put on running shoes. Specifying when, where and the first action removes negotiation. Add a coping if-then for the predictable obstacle, because plans without failure paths break at the first miss.",
+        "try": "Write three if-then plans for one goal, including one coping plan for your most predictable obstacle, and place a cue for each in the environment.",
+        "check": "Each plan names time, place and first action, the coping plan addresses a real obstacle, and environmental cues exist for all three."
+      },
+      {
+        "title": "Slips, identity and review",
+        "teach": "A slip is data, not identity: analyse the cue that caught you and adjust the design, rather than concluding you are undisciplined. Identity-based framing, becoming a person who does this, sustains change better than outcome chasing. Review weekly with compassion and one concrete design change.",
+        "try": "After one week of your plan, write a slip analysis naming the cue and one design change, plus one identity sentence describing the person you are becoming. Schedule the weekly review.",
+        "check": "The analysis names a cue and a design change rather than self-blame, the identity sentence is behaviour-based, and a recurring review is scheduled."
+      }
+    ]
+  },
+  {
+    "id": "psychology-post16-stress",
+    "subject": "Psychology",
+    "stage": "post16",
+    "title": "Stress and recovery",
+    "lessons": [
+      {
+        "title": "Load, appraisal, response",
+        "teach": "Stress is a transaction: a demand appraised against perceived resources triggers body and mind responses. The same demand can challenge or threaten depending on appraisal and support. Interventions work at three points: reduce load, change appraisal, or build resources; knowing which you are targeting prevents vague self-help.",
+        "try": "Map one current stressor: demand, your appraisal, resources you perceive, and body signals. Choose one intervention point and name a specific action at it.",
+        "check": "The map separates demand from appraisal, and the action targets exactly one of load, appraisal or resources with an observable step."
+      },
+      {
+        "title": "Recovery is a skill",
+        "teach": "Recovery means psychological detachment, relaxation, mastery and control during off-time; scrolling often provides none. Schedule short daily detachment and one weekly mastery activity, and protect sleep as the base recovery process. Recovery is not laziness; it is the maintenance window that makes load sustainable.",
+        "try": "Audit one week of off-time against the four recovery experiences, then schedule two daily detachment blocks and one weekly mastery activity with phone boundaries.",
+        "check": "The audit names which experiences are missing, and the schedule includes detachment, mastery and sleep protection with concrete boundaries."
+      },
+      {
+        "title": "When to seek support",
+        "teach": "Self-management has limits: persistent low mood, anxiety that blocks daily life, sleep collapse or thoughts of self-harm warrant professional support, and asking early is strength, not failure. Know your routes: primary care, counselling services, and crisis lines. These lessons are education, not therapy or diagnosis.",
+        "try": "List three real support routes available to you with contact details, and write your personal threshold sentence for when you would use them. Share the list with one trusted person.",
+        "check": "Three routes are real and reachable with contacts, the threshold sentence is specific, and a trusted person has the list."
+      }
+    ]
   }
 ]
