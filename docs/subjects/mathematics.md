@@ -21,7 +21,19 @@
 - [Post-16 · Accumulate change with an integral](#course-post16-accumulate-change-with-an-integral)
 - [Post-16 · Prepare for the SAT and ACT (US)](#course-post16-prepare-for-the-sat-and-act-us)
 - [Undergraduate · Fit a line and interrogate its assumptions](#course-undergrad)
+- [Undergraduate · Real analysis: limits with epsilon and delta](#course-undergrad-real-analysis-limits-with-epsilon-and-delta)
+- [Undergraduate · Groups, rings and fields](#course-undergrad-groups-rings-and-fields)
+- [Undergraduate · Linear algebra: spectra and decompositions](#course-undergrad-linear-algebra-spectra-and-decompositions)
+- [Undergraduate · Probability: from measures to martingales](#course-undergrad-probability-from-measures-to-martingales)
+- [Undergraduate · Topology: continuity without distance](#course-undergrad-topology-continuity-without-distance)
+- [Undergraduate · Number theory: primes, congruences and RSA](#course-undergrad-number-theory-primes-congruences-and-rsa)
 - [Master’s · Inverse problems when a sensor nearly loses a direction](#course-masters)
+- [Master’s · Measure theory and Lebesgue integration](#course-masters-measure-theory-and-lebesgue-integration)
+- [Master’s · Functional analysis: spaces and operators](#course-masters-functional-analysis-spaces-and-operators)
+- [Master’s · PDEs: weak solutions and energy methods](#course-masters-pdes-weak-solutions-and-energy-methods)
+- [Master’s · Stochastic calculus: Itô and martingale representation](#course-masters-stochastic-calculus-ito-and-martingale-representation)
+- [Master’s · Algebraic geometry and topology: structure beneath equations](#course-masters-algebraic-geometry-and-topology-structure-beneath-equations)
+- [Master’s · Frontiers: open problems and reading research](#course-masters-frontiers-open-problems-and-reading-research)
 - [Guided lessons · Mathematics](#guided-mathematics)
 
 ![Mathematics classroom activity: Key Stage 2 · Compare two shares](../images/subjects/mathematics.webp)
@@ -909,6 +921,312 @@ For (0,1), (1,1), (2,7), the line is y = 3x. At x = 1 the two predictions are 2 
 
 </details>
 
+<a name="course-undergrad-real-analysis-limits-with-epsilon-and-delta"></a>
+## Undergraduate · Real analysis: limits with epsilon and delta
+
+<a name="course-undergrad-real-analysis-limits-with-epsilon-and-delta-lesson-1"></a>
+### 1. Completeness is the axiom that does work
+
+The rationals have limits missing: a sequence of rationals can approach sqrt(2) and converge nowhere in Q. Completeness of R, every non-empty bounded-above set has a least upper bound, is what guarantees the limit exists. From supremum alone follow the monotone convergence theorem, the nested-interval property and Bolzano-Weierstrass. Analysis is the study of what completeness buys you.
+
+**Try it**
+
+Prove that a bounded monotone sequence converges, using the supremum of its set of values as the candidate limit and an epsilon argument. Then give a bounded sequence in Q with no limit in Q and identify the missing supremum in R.
+
+<details>
+<summary>Check your thinking</summary>
+
+The proof shows \|a_n - sup\| &lt; epsilon eventually by the defining property of sup; the Q example, such as decimal truncations of sqrt(2), has supremum sqrt(2) in R but none in Q.
+
+</details>
+
+<a name="course-undergrad-real-analysis-limits-with-epsilon-and-delta-lesson-2"></a>
+### 2. Continuity, uniform continuity, compactness
+
+Continuity at a point lets delta depend on the point; uniform continuity forces one delta for the whole domain. On a compact domain the two coincide: continuous implies uniformly continuous, and the image of compact is compact, giving the extreme value theorem. Heine-Borel characterises compact subsets of R^n as exactly the closed and bounded ones, which fails in infinite dimensions.
+
+**Try it**
+
+Show f(x) = 1/x is continuous but not uniformly continuous on (0,1) by exhibiting epsilon and points arbitrarily close with images far apart. Then prove continuous-on-\[0,1\] implies uniformly continuous using a finite subcover of the delta-balls.
+
+<details>
+<summary>Check your thinking</summary>
+
+The counterexample uses x, y near 0 with \|x-y\| small but \|1/x - 1/y\| large; the compact proof extracts a finite subcover and takes half the minimum delta, exactly the standard argument.
+
+</details>
+
+<a name="course-undergrad-real-analysis-limits-with-epsilon-and-delta-lesson-3"></a>
+### 3. Cauchy sequences and constructing the reals
+
+A Cauchy sequence demands its own terms eventually cluster, without naming a limit; in a complete space that is equivalent to convergence. The reals can be built as equivalence classes of Cauchy rationals, or as Dedekind cuts, and both constructions satisfy the supremum axiom. Knowing the construction tells you which properties are definitional and which are theorems.
+
+**Try it**
+
+Prove every convergent sequence is Cauchy, and that a Cauchy sequence with a convergent subsequence converges to the same limit. Then state why the second fact plus Bolzano-Weierstrass gives completeness of R from the nested-interval property.
+
+<details>
+<summary>Check your thinking</summary>
+
+Both proofs use the triangle inequality with epsilon/2; the synthesis notes boundedness gives a convergent subsequence, and Cauchy plus one convergent subsequence forces the whole sequence.
+
+</details>
+
+<a name="course-undergrad-groups-rings-and-fields"></a>
+## Undergraduate · Groups, rings and fields
+
+<a name="course-undergrad-groups-rings-and-fields-lesson-1"></a>
+### 1. Groups and Lagrange's theorem
+
+A group is a set with an associative product, identity and inverses; symmetry is the motivating example. Cosets of a subgroup partition the group into equal-sized pieces, so the subgroup's order divides the group's order: Lagrange's theorem. Hence an element's order divides the group order, and a group of prime order is cyclic. Structure theorems start by counting.
+
+**Try it**
+
+List the cosets of {0, 2, 4} in Z/6 and verify equal sizes. Then prove a group of order 7 has no non-trivial proper subgroup, and exhibit all groups of order 4 up to isomorphism.
+
+<details>
+<summary>Check your thinking</summary>
+
+Two cosets of size 3; order 7 prime forces subgroup orders 1 or 7; order 4 gives Z/4 and the Klein four-group, distinguished by element orders.
+
+</details>
+
+<a name="course-undergrad-groups-rings-and-fields-lesson-2"></a>
+### 2. Rings, ideals and quotients
+
+A ring adds a second operation distributing over the first; ideals are the subsets that absorb multiplication, exactly the kernels of ring homomorphisms. Quotienting by an ideal collapses it to zero and produces a new ring: Z/nZ is Z modulo nZ. Fields are rings where every non-zero element is invertible, equivalently rings with only the trivial ideals.
+
+**Try it**
+
+Show nZ is an ideal of Z and that Z/nZ is a field exactly when n is prime. Then find the kernel of the evaluation map R\[x\] -&gt; R at x = 2 and identify the quotient ring.
+
+<details>
+<summary>Check your thinking</summary>
+
+Primality gives inverses via Bezout; composites give zero divisors. The kernel is (x-2) and the quotient is R by the first isomorphism theorem.
+
+</details>
+
+<a name="course-undergrad-groups-rings-and-fields-lesson-3"></a>
+### 3. Field extensions and why the quintic resists
+
+Adjoining roots builds field extensions, and the degree of the extension measures how much was added. Galois theory matches intermediate fields to subgroups of the symmetry group of the roots; a polynomial is solvable by radicals exactly when its Galois group is a solvable group. The general quintic has symmetric group S5, which is not solvable, so no radical formula exists: Abel-Ruffini, explained structurally.
+
+**Try it**
+
+Compute the degree of Q(sqrt(2), sqrt(3)) over Q and list its intermediate fields. Then state the Galois correspondence for x^3 - 2 over Q and explain which subgroup property decides radical solvability.
+
+<details>
+<summary>Check your thinking</summary>
+
+Degree 4 with intermediate fields Q(sqrt(2)), Q(sqrt(3)), Q(sqrt(6)); the cubic's Galois group is S3, solvable, so radicals suffice; solvability of the group, not degree alone, is the criterion.
+
+</details>
+
+<a name="course-undergrad-linear-algebra-spectra-and-decompositions"></a>
+## Undergraduate · Linear algebra: spectra and decompositions
+
+<a name="course-undergrad-linear-algebra-spectra-and-decompositions-lesson-1"></a>
+### 1. Eigenvalues and the spectral theorem
+
+An eigenvector is a direction the operator only stretches. Real symmetric matrices are orthogonally diagonalisable: the spectral theorem gives an orthonormal eigenbasis with real eigenvalues, which is why quadratic forms, covariance matrices and vibration modes all reduce to axes. In infinite dimensions the analogue holds for compact self-adjoint operators, with eigenvalues accumulating only at zero.
+
+**Try it**
+
+Diagonalise \[\[2,1\],\[1,2\]\] orthogonally and verify A = Q lambda Q^T. Then explain why a non-symmetric matrix can fail to have an eigenbasis, giving a 2x2 example with a repeated eigenvalue and one eigenvector.
+
+<details>
+<summary>Check your thinking</summary>
+
+Eigenvalues 3 and 1 with orthonormal eigenvectors (1,1)/sqrt(2) and (1,-1)/sqrt(2); the shear \[\[1,1\],\[0,1\]\] has eigenvalue 1 twice but a one-dimensional eigenspace.
+
+</details>
+
+<a name="course-undergrad-linear-algebra-spectra-and-decompositions-lesson-2"></a>
+### 2. SVD: every matrix has axes
+
+The singular value decomposition writes any real m-by-n matrix as U Sigma V^T with orthogonal U, V and non-negative diagonal Sigma: every linear map is rotate, stretch along axes, rotate. Singular values are square roots of eigenvalues of A^T A, and the best rank-k approximation in operator or Frobenius norm is the truncated SVD (Eckart-Young). This is the mathematics behind compression, PCA and recommender systems.
+
+**Try it**
+
+Compute the SVD of \[\[3,0\],\[0,2\]\] and of \[\[1,1\],\[0,0\]\], then state the best rank-1 approximation of the second and its error in Frobenius norm. Explain why truncation is optimal, citing the theorem.
+
+<details>
+<summary>Check your thinking</summary>
+
+First SVD is already diagonal with singular values 3, 2; second has singular values sqrt(2), 0 and best rank-1 is itself with error 0; a non-trivial example such as \[\[1,1\],\[1,1\]\] gives singular values 2, 0 and rank-1 error 0 as well, so use \[\[2,1\],\[1,2\]\]: singular values 3, 1, rank-1 error 1.
+
+</details>
+
+<a name="course-undergrad-linear-algebra-spectra-and-decompositions-lesson-3"></a>
+### 3. Conditioning: when answers are fragile
+
+The condition number sigma_max / sigma_min measures how much a matrix amplifies relative input error; near-singular matrices make solved systems unreliable regardless of algorithm. Rank-nullity, dim ker + dim im = n, tells you what is lost when rank drops. Numerical linear algebra is the study of doing exact mathematics in inexact arithmetic, and conditioning is its central diagnostic.
+
+**Try it**
+
+Compute the condition number of \[\[1,1\],\[1,1+1e-8\]\] and solve Ax = b for b = (2, 2+1e-8) and a perturbed b; compare solution changes with the condition number's prediction. State rank-nullity for a 3x5 matrix of rank 2.
+
+<details>
+<summary>Check your thinking</summary>
+
+Condition number about 4e8; tiny b perturbations swing x enormously, matching the bound; nullity 3 and image dimension 2 sum to 5.
+
+</details>
+
+<a name="course-undergrad-probability-from-measures-to-martingales"></a>
+## Undergraduate · Probability: from measures to martingales
+
+<a name="course-undergrad-probability-from-measures-to-martingales-lesson-1"></a>
+### 1. Probability is measure with total mass one
+
+A probability space is a set, a sigma-algebra of events, and a countably additive measure of total mass one; random variables are measurable functions and expectation is their integral. This framing makes limit theorems statements about integrals: monotone and dominated convergence become tools for swapping limits and expectations. Sigma-algebras encode information, which is why conditioning is projection onto a sub-sigma-algebra.
+
+**Try it**
+
+Verify that the Borel sigma-algebra on \[0,1\] with Lebesgue measure is a probability space, and write E\[X\] for X(omega) = omega as an integral. Then explain why 'the information at time n' is modelled as a sigma-algebra rather than a number.
+
+<details>
+<summary>Check your thinking</summary>
+
+Countable additivity and mass one hold; E\[X\] = integral_0^1 omega d omega = 1/2; a sigma-algebra lists exactly which events are distinguishable, capturing information as resolvability.
+
+</details>
+
+<a name="course-undergrad-probability-from-measures-to-martingales-lesson-2"></a>
+### 2. Limit theorems with their hypotheses
+
+The strong law says sample means converge almost surely to the expectation for i.i.d. integrable variables; the central limit theorem says scaled fluctuations converge in distribution to a normal when variance is finite. Neither holds without its hypotheses: heavy tails with infinite variance give stable-law limits instead. Knowing the failure cases is what separates using theorems from trusting slogans.
+
+**Try it**
+
+State the CLT precisely for i.i.d. X_i with mean mu and variance sigma^2, and give a distribution where it fails (Cauchy). Simulate or reason about sample means of Cauchy variables and explain why they do not concentrate.
+
+<details>
+<summary>Check your thinking</summary>
+
+sqrt(n)(mean - mu)/sigma converges in distribution to N(0,1); Cauchy sample means are again Cauchy for every n, so no concentration, because the variance hypothesis fails.
+
+</details>
+
+<a name="course-undergrad-probability-from-measures-to-martingales-lesson-3"></a>
+### 3. Martingales and optional stopping
+
+A martingale is a fair game: the conditional expectation of the next value, given the past, is the present value. Martingale convergence and optional stopping theorems turn fairness into powerful bounds, but optional stopping needs hypotheses: bounded stopping time, or bounded increments plus integrability of the stopping time. The doubling strategy in a fair casino 'wins' only by violating those hypotheses with unbounded stakes.
+
+**Try it**
+
+Show simple symmetric random walk is a martingale, and state the optional stopping theorem with bounded stopping time. Then explain precisely which hypothesis the martingale betting strategy breaks and why its expected gain is still zero at any bounded horizon.
+
+<details>
+<summary>Check your thinking</summary>
+
+E\[S_{n+1} \| F_n\] = S_n; optional stopping gives E\[M_T\] = E\[M_0\] for bounded T; doubling needs unbounded stakes and unbounded time, so the theorem's hypotheses fail and no contradiction arises.
+
+</details>
+
+<a name="course-undergrad-topology-continuity-without-distance"></a>
+## Undergraduate · Topology: continuity without distance
+
+<a name="course-undergrad-topology-continuity-without-distance-lesson-1"></a>
+### 1. Open sets are the primitive
+
+A topology lists which subsets are open, closed under arbitrary unions and finite intersections; continuity becomes 'preimages of open sets are open', with no metric needed. Bases generate topologies economically: intervals generate the usual topology on R. Different topologies on the same set give different mathematics, which is the point of the abstraction.
+
+**Try it**
+
+Verify the usual topology on R satisfies the axioms, and show the Zariski-style cofinite topology on an infinite set also does. Then prove a function is continuous in the open-set sense exactly when it is epsilon-delta continuous for metric spaces.
+
+<details>
+<summary>Check your thinking</summary>
+
+Unions and finite intersections of open intervals are open; cofinite sets satisfy the axioms because complements turn unions into intersections; the equivalence proof translates balls to open sets both ways.
+
+</details>
+
+<a name="course-undergrad-topology-continuity-without-distance-lesson-2"></a>
+### 2. Compactness and connectedness as invariants
+
+Compactness (every open cover has a finite subcover) and connectedness (no split into two disjoint non-empty opens) survive continuous maps, so they distinguish spaces: \[0,1\] is compact and connected, (0,1) is connected but not compact, and a two-point discrete space is neither connected nor homeomorphic to an interval. Invariants are how topology proves spaces are different without coordinates.
+
+**Try it**
+
+Prove the continuous image of a compact space is compact, and use it to show there is no continuous surjection from \[0,1\] onto a discrete two-point space. Then show (0,1) is not compact by exhibiting an open cover with no finite subcover.
+
+<details>
+<summary>Check your thinking</summary>
+
+Pull back a cover, extract finite subcover, push forward; a surjection onto discrete two points would split \[0,1\] into two disjoint non-empty opens, contradicting connectedness; the cover (1/n, 1-1/n) has no finite subcover.
+
+</details>
+
+<a name="course-undergrad-topology-continuity-without-distance-lesson-3"></a>
+### 3. Loops and the fundamental group
+
+The fundamental group records loops up to continuous deformation, with concatenation as product. The circle's group is Z, counting winding; a simply connected space has trivial group. Because continuous maps induce group homomorphisms, algebra detects topology: a retraction of the disc onto its circle would give an impossible homomorphism, proving Brouwer's fixed-point theorem in dimension two.
+
+**Try it**
+
+Compute the fundamental group of the circle and of the figure-eight (free group on two generators, state it). Then explain the retraction argument: why a continuous map disc -&gt; circle fixing the circle cannot exist, using the induced homomorphism on pi_1.
+
+<details>
+<summary>Check your thinking</summary>
+
+pi_1(S^1) = Z; figure-eight is F2; a retraction would make the inclusion-induced map Z -&gt; 0 -&gt; Z the identity, impossible since it factors through the trivial group.
+
+</details>
+
+<a name="course-undergrad-number-theory-primes-congruences-and-rsa"></a>
+## Undergraduate · Number theory: primes, congruences and RSA
+
+<a name="course-undergrad-number-theory-primes-congruences-and-rsa-lesson-1"></a>
+### 1. Congruences and Euler's theorem
+
+Working modulo n turns integers into a finite ring; units are the classes coprime to n, forming a group of order phi(n). Euler's theorem, a^phi(n) = 1 mod n for coprime a, follows from Lagrange applied to that group, with Fermat's little theorem as the prime case. The Chinese remainder theorem decomposes Z/nZ into prime-power pieces, which is how computations stay small.
+
+**Try it**
+
+Compute 7^222 mod 10 using Euler's theorem, and solve x = 2 mod 3, x = 3 mod 5 with the Chinese remainder theorem. State phi(10) and why 7 is a unit mod 10.
+
+<details>
+<summary>Check your thinking</summary>
+
+phi(10) = 4, 222 = 4*55 + 2, so 7^222 = 7^2 = 49 = 9 mod 10; CRT gives x = 8 mod 15; gcd(7,10) = 1 makes 7 a unit.
+
+</details>
+
+<a name="course-undergrad-number-theory-primes-congruences-and-rsa-lesson-2"></a>
+### 2. RSA: correctness and where hardness lives
+
+RSA picks n = pq and exponents e, d with ed = 1 mod phi(n); encryption m^e and decryption m^d recover m because ed = 1 + k phi(n) and Euler's theorem handles coprime m, with the CRT covering the rest. Security rests on factoring n being hard, not on the exponent arithmetic being secret. Knowing the correctness proof tells you exactly which assumptions a break would violate.
+
+**Try it**
+
+With p = 5, q = 11, e = 3, compute n, phi(n), d and encrypt/decrypt m = 7 by hand. Then verify the edge case m = 5 (not coprime to n) still decrypts correctly, and explain via CRT.
+
+<details>
+<summary>Check your thinking</summary>
+
+n = 55, phi = 40, d = 27 since 3*27 = 81 = 1 mod 40; 7^3 = 343 = 13 mod 55; 13^27 mod 55 = 7; m = 5 works because modulo 5 both sides are 0 and modulo 11 Euler applies, CRT reassembles.
+
+</details>
+
+<a name="course-undergrad-number-theory-primes-congruences-and-rsa-lesson-3"></a>
+### 3. How primes thin out
+
+Euclid's proof shows infinitely many primes; the prime number theorem quantifies their density: pi(x) ~ x / ln x, so near x the chance a random integer is prime is about 1 / ln x. The Riemann hypothesis, that all non-trivial zeros of the zeta function have real part one half, is equivalent to the sharpest error bound for that approximation. Distribution of primes is where analysis and arithmetic meet.
+
+**Try it**
+
+Use the prime number theorem to estimate primes below 10^6 and below 10^9, and compare with the known values 78 498 and 50 847 534. Then state what the Riemann hypothesis would improve about the estimate, in one precise sentence.
+
+<details>
+<summary>Check your thinking</summary>
+
+10^6 / ln 10^6 = 72 382 and 10^9 / ln 10^9 = 48 254 942, both undercounts of the right order; RH gives error O(sqrt(x) ln x) for pi(x) versus the weaker unconditional bounds.
+
+</details>
+
 <a name="course-masters"></a>
 ## Master’s · Inverse problems when a sensor nearly loses a direction
 
@@ -969,6 +1287,312 @@ Compare the feasible intervals for x₂ on both designs. Write a memo recommendi
 <summary>Check your thinking</summary>
 
 Old feasible interval: \[0.01, 0.03\]/0.01 = \[1, 3\]. New: \[0.19, 0.21\]/0.10 = \[1.9, 2.1\]. The redesigned raw estimate meets the stated bound here. Ridge can reduce random-error gain but introduces bias and cannot guarantee the same bound under these assumptions. A defensible memo assesses gain-calibration error, saturation or changed noise under real operating conditions, and specifies a measurement to test its chosen risk.
+
+</details>
+
+<a name="course-masters-measure-theory-and-lebesgue-integration"></a>
+## Master’s · Measure theory and Lebesgue integration
+
+<a name="course-masters-measure-theory-and-lebesgue-integration-lesson-1"></a>
+### 1. Why Riemann is not enough
+
+The indicator of the rationals in \[0,1\] is nowhere continuous, hence not Riemann integrable, yet as a Lebesgue integral it is zero because Q is null. Lebesgue integration partitions the range instead of the domain, summing value times measure of level set, which makes limits and integrals commute under mild hypotheses. Completeness of L^p spaces then gives analysis a Banach-space setting Riemann never had.
+
+**Try it**
+
+Show the rationals in \[0,1\] have measure zero by covering them with intervals of total length epsilon. Then compute the Lebesgue integral of the Dirichlet function and explain why L^1 completeness matters for taking limits of functions.
+
+<details>
+<summary>Check your thinking</summary>
+
+Enumerate rationals, cover q_n by length epsilon/2^n, total epsilon; the integral is 0 since the function is 0 almost everywhere; completeness lets Cauchy sequences of functions converge to a function in the space.
+
+</details>
+
+<a name="course-masters-measure-theory-and-lebesgue-integration-lesson-2"></a>
+### 2. The convergence theorems and their hypotheses
+
+Monotone convergence allows swapping limit and integral for increasing non-negative sequences; Fatou gives an inequality without monotonicity; dominated convergence allows the swap when an integrable envelope bounds the sequence almost everywhere. Each hypothesis is load-bearing: moving spikes of height n and width 1/n converge pointwise to zero but keep integral one, violating domination.
+
+**Try it**
+
+State all three theorems precisely, then analyse f_n = n on (0, 1/n) and 0 elsewhere: pointwise limit, integrals, and which theorem's hypothesis fails. Construct a case where monotone convergence applies but dominated convergence does not.
+
+<details>
+<summary>Check your thinking</summary>
+
+f_n -&gt; 0 pointwise, integrals all 1, no integrable envelope exists so DCT fails; an increasing sequence with unbounded supremum integral (e.g. f_n = n on (0,1)) uses MCT with infinite limit where no dominating function exists.
+
+</details>
+
+<a name="course-masters-measure-theory-and-lebesgue-integration-lesson-3"></a>
+### 3. Product measures, Fubini and Tonelli
+
+On product spaces, Tonelli says non-negative measurable functions integrate in either order; Fubini says integrable functions do too, with equality. Without integrability the iterated integrals can differ, so checking the hypothesis is part of the computation, not bureaucracy. These theorems are the licence behind swapping sums and integrals throughout probability and PDE.
+
+**Try it**
+
+State Tonelli and Fubini with hypotheses, then evaluate integral over \[0,1\]^2 of (x^2 - y^2)/(x^2 + y^2)^2 iterated both ways to see the failure when integrability is absent (or cite the standard counterexample and verify its iterated values).
+
+<details>
+<summary>Check your thinking</summary>
+
+Tonelli: non-negative measurable, either order equal possibly infinite; Fubini: integrable on product, both orders equal finite; the standard counterexample gives iterated values +pi/4 and -pi/4, showing non-integrability.
+
+</details>
+
+<a name="course-masters-functional-analysis-spaces-and-operators"></a>
+## Master’s · Functional analysis: spaces and operators
+
+<a name="course-masters-functional-analysis-spaces-and-operators-lesson-1"></a>
+### 1. Banach and Hilbert spaces
+
+A Banach space is a complete normed vector space; a Hilbert space adds an inner product, giving geometry: orthogonality, projections, orthonormal bases. L^p and ell^p are Banach for 1 &lt;= p &lt;= infinity, Hilbert only at p = 2; C\[0,1\] with sup norm is Banach but not Hilbert. Infinite dimensions break finite-dimensional intuitions: the closed unit ball is never compact.
+
+**Try it**
+
+Show ell^2 is Hilbert with the standard inner product and that the shift operator is an isometry without being surjective. Then prove the closed unit ball of an infinite-dimensional Hilbert space is not compact using an orthonormal sequence.
+
+<details>
+<summary>Check your thinking</summary>
+
+Shift preserves norms and misses e_1; orthonormal vectors stay distance sqrt(2) apart, so no convergent subsequence exists inside the ball, contradicting compactness.
+
+</details>
+
+<a name="course-masters-functional-analysis-spaces-and-operators-lesson-2"></a>
+### 2. The three big theorems
+
+Hahn-Banach extends bounded functionals from subspaces without increasing norm; the uniform boundedness principle turns pointwise bounds into uniform bounds on Banach spaces; the open mapping and closed graph theorems make bounded bijections isomorphisms and closed operators bounded. All three depend on completeness via Baire category, which is why they fail in incomplete normed spaces.
+
+**Try it**
+
+State Hahn-Banach for real normed spaces and use it to show every non-zero vector has a norming functional of norm one. Then explain why uniform boundedness needs the domain to be Banach, citing the Baire category step.
+
+<details>
+<summary>Check your thinking</summary>
+
+Extension preserves the norm; define f on span(x) by f(tx) = t\|\|x\|\|, norm one, extend; uniform boundedness applies Baire to the closed sets where the family is bounded, requiring completeness.
+
+</details>
+
+<a name="course-masters-functional-analysis-spaces-and-operators-lesson-3"></a>
+### 3. Compact operators and the spectral theorem
+
+A compact operator maps bounded sets to relatively compact ones; integral operators with square-integrable kernels are the canonical example. The spectral theorem for compact self-adjoint operators gives an orthonormal eigenbasis with real eigenvalues tending to zero, the infinite-dimensional analogue of symmetric-matrix diagonalisation. Fredholm theory then solves (I - K)x = y with a finite-dimensional obstruction.
+
+**Try it**
+
+Show a finite-rank bounded operator is compact, and that the diagonal operator on ell^2 with entries 1/n is compact and self-adjoint with eigenvalues 1/n. State the Fredholm alternative for compact K.
+
+<details>
+<summary>Check your thinking</summary>
+
+Finite rank maps bounded sets into bounded subsets of a finite-dimensional space, hence relatively compact; diagonal 1/n is norm-limit of finite-rank truncations, hence compact; either (I-K)x=y is uniquely solvable for all y or the homogeneous equation has non-trivial solutions.
+
+</details>
+
+<a name="course-masters-pdes-weak-solutions-and-energy-methods"></a>
+## Master’s · PDEs: weak solutions and energy methods
+
+<a name="course-masters-pdes-weak-solutions-and-energy-methods-lesson-1"></a>
+### 1. Weak formulations and Sobolev spaces
+
+Classical solutions demand derivatives that nature may not provide; multiplying by test functions and integrating by parts moves derivatives onto smooth tests, defining weak solutions in Sobolev spaces H^1 of L^2 functions with L^2 weak derivatives. Sobolev embeddings say how much continuity or integrability H^1 buys in each dimension. Weak solutions are the right notion because energy, not pointwise smoothness, is what physics controls.
+
+**Try it**
+
+Derive the weak form of -u'' = f on (0,1) with u(0)=u(1)=0, identifying the bilinear form and test space. Then state the Sobolev embedding H^1(R^n) into L^p for n &gt; 2 and the critical exponent.
+
+<details>
+<summary>Check your thinking</summary>
+
+Integral u' v' = integral f v for all v in H^1_0; the form is bounded and coercive on H^1_0; embedding holds for 2 &lt;= p &lt;= 2n/(n-2), critical exponent 2n/(n-2).
+
+</details>
+
+<a name="course-masters-pdes-weak-solutions-and-energy-methods-lesson-2"></a>
+### 2. Lax-Milgram and energy estimates
+
+Lax-Milgram guarantees a unique weak solution when the bilinear form is bounded and coercive on a Hilbert space: coercivity is the inequality that makes energy control the norm. Energy estimates, testing with the solution itself, give stability bounds that pass to limits and prove uniqueness. This is the workhorse existence theory for elliptic and parabolic problems.
+
+**Try it**
+
+Verify boundedness and coercivity of the Dirichlet form on H^1_0 using Poincare's inequality, then apply Lax-Milgram to conclude existence and uniqueness for -u'' + u = f. Derive the energy estimate \|\|u\|\|_{H^1} &lt;= C \|\|f\|\|_{L^2}.
+
+<details>
+<summary>Check your thinking</summary>
+
+Poincare gives \|\|v\|\|_{L^2} &lt;= C\|\|v'\|\|_{L^2}, so the form dominates the H^1 norm; Lax-Milgram applies; testing with u gives \|\|u'\|\|^2 + \|\|u\|\|^2 = (f,u) &lt;= \|\|f\|\| \|\|u\|\|, yielding the bound.
+
+</details>
+
+<a name="course-masters-pdes-weak-solutions-and-energy-methods-lesson-3"></a>
+### 3. Where existence is still open
+
+For three-dimensional Navier-Stokes, global smooth solutions from smooth data are not known: the Millennium problem asks whether blow-up can occur. Weak Leray-Hopf solutions exist globally but their regularity and uniqueness are open; the obstruction is that energy controls one derivative fewer than the nonlinearity needs in three dimensions. Knowing precisely which estimate fails is the frontier, not a vague 'it is hard'.
+
+**Try it**
+
+State the Navier-Stokes Millennium problem precisely, and explain the scaling-critical gap: which Sobolev norm the energy controls and which the nonlinearity requires in 3D. Then name one partial regularity result (Caffarelli-Kohn-Nirenberg) and what it bounds.
+
+<details>
+<summary>Check your thinking</summary>
+
+Problem: global smooth existence or finite-time blow-up for 3D incompressible Navier-Stokes; energy gives L^2 of gradient (H^1) while scaling-critical control needs H^{1/2}-type norms in 3D; CKN bounds the singular set's one-dimensional parabolic Hausdorff measure to zero.
+
+</details>
+
+<a name="course-masters-stochastic-calculus-ito-and-martingale-representation"></a>
+## Master’s · Stochastic calculus: Itô and martingale representation
+
+<a name="course-masters-stochastic-calculus-ito-and-martingale-representation-lesson-1"></a>
+### 1. Brownian motion and quadratic variation
+
+Brownian motion has continuous paths, independent Gaussian increments and quadratic variation \[B\]_t = t: summed squared increments converge to t, not zero, which is why ordinary calculus fails. Paths are almost surely nowhere differentiable, so integrals against B must be defined as L^2 limits of simple predictable processes, the Itô integral. The isometry E\[(integral H dB)^2\] = E integral H^2 dt is the construction's backbone.
+
+**Try it**
+
+Compute the quadratic variation of B on \[0,t\] along dyadic partitions in L^2, and explain why the same sum for a smooth function tends to zero. Then state the Itô isometry and use it to compute E\[(integral_0^1 B_s dB_s)^2\].
+
+<details>
+<summary>Check your thinking</summary>
+
+Sum of squared increments has mean t and variance -&gt; 0; smooth paths give sums -&gt; 0; isometry gives E integral_0^1 B_s^2 ds = integral_0^1 s ds = 1/2.
+
+</details>
+
+<a name="course-masters-stochastic-calculus-ito-and-martingale-representation-lesson-2"></a>
+### 2. Itô's formula and why the half appears
+
+Itô's formula adds a second-order term: df(B_t) = f'(B_t) dB_t + (1/2) f''(B_t) dt, because (dB)^2 = dt in quadratic variation. Applying it to f(x) = x^2 gives B_t^2 = 2 integral B dB + t, rearranging to the Itô integral of B. The correction term is the entire difference between stochastic and ordinary calculus, and it is what makes geometric Brownian motion drift the way it does.
+
+**Try it**
+
+Apply Itô's formula to f(x) = x^2 and f(x) = exp(x) to derive integral_0^t B_s dB_s = (B_t^2 - t)/2 and the exponential martingale exp(B_t - t/2). Verify the latter is a martingale by computing its expectation at time t.
+
+<details>
+<summary>Check your thinking</summary>
+
+d(B^2) = 2B dB + dt gives the identity; d exp(B) = exp(B) dB + (1/2) exp(B) dt, so exp(B_t - t/2) has zero drift and expectation 1, the exponential martingale.
+
+</details>
+
+<a name="course-masters-stochastic-calculus-ito-and-martingale-representation-lesson-3"></a>
+### 3. Girsanov, representation and pricing
+
+Girsanov's theorem changes measure to remove drift: under an equivalent measure defined by an exponential martingale, a drifted Brownian motion becomes standard, provided Novikov's condition holds. Martingale representation in the Brownian filtration says every martingale is an Itô integral, which is why complete markets hedge perfectly. Black-Scholes is these two facts applied: change to the risk-neutral measure, represent the claim, read off the hedge.
+
+**Try it**
+
+State Girsanov with Novikov's condition, then derive the Black-Scholes PDE by hedging: hold delta = partial V / partial S shares and apply Itô to V(S_t, t), choosing delta to cancel the dB term. Identify the resulting PDE and its terminal condition.
+
+<details>
+<summary>Check your thinking</summary>
+
+Novikov: E exp((1/2) integral theta^2 dt) finite; the hedge cancels diffusion leaving V_t + (1/2) sigma^2 S^2 V_SS + r S V_S - r V = 0 with V(S,T) = payoff; the risk-neutral drift r replaces mu.
+
+</details>
+
+<a name="course-masters-algebraic-geometry-and-topology-structure-beneath-equations"></a>
+## Master’s · Algebraic geometry and topology: structure beneath equations
+
+<a name="course-masters-algebraic-geometry-and-topology-structure-beneath-equations-lesson-1"></a>
+### 1. Varieties, Zariski topology and schemes
+
+Solution sets of polynomial equations are varieties; the Zariski topology declares them closed, making it coarse but algebraically natural. Affine varieties correspond to radical ideals (Nullstellensatz), and schemes generalise by gluing spectra of rings, carrying nilpotent 'infinitesimal' information that varieties forget. The shift from points to rings is what lets geometry work over any base, including finite fields.
+
+**Try it**
+
+Describe the Zariski-closed sets of the affine line over an algebraically closed field and verify the topology axioms. Then state the Nullstellensatz correspondence and explain what Spec Z adds beyond the prime numbers as points.
+
+<details>
+<summary>Check your thinking</summary>
+
+Closed sets are finite sets and the whole line; arbitrary intersections and finite unions of finite sets behave correctly; radical ideals ↔ varieties; Spec Z includes generic point (0) and nilpotent-free structure sheaf data, gluing localisations.
+
+</details>
+
+<a name="course-masters-algebraic-geometry-and-topology-structure-beneath-equations-lesson-2"></a>
+### 2. Homology: counting holes algebraically
+
+Singular homology assigns groups H_n to a space by quotienting cycles by boundaries; H_0 counts path components, H_1 records abelianised loops, higher H_n record higher holes. Euler characteristic is the alternating sum of Betti numbers and equals the alternating sum of cells in any CW structure, a computable invariant. Homology is functorial: continuous maps induce homomorphisms, turning geometry into algebra.
+
+**Try it**
+
+Compute H_0, H_1, H_2 of the torus and of the 2-sphere, and their Euler characteristics. Then verify chi via a CW decomposition of each and explain why chi is a homotopy invariant.
+
+<details>
+<summary>Check your thinking</summary>
+
+Torus: Z, Z^2, Z with chi 0; sphere: Z, 0, Z with chi 2; CW counts 1-2+1 = 0 and 1-0+1 = 2 match; homology groups are homotopy invariant hence so is their alternating sum.
+
+</details>
+
+<a name="course-masters-algebraic-geometry-and-topology-structure-beneath-equations-lesson-3"></a>
+### 3. Categories, functors and Yoneda
+
+A category has objects and composable arrows; functors map categories preserving composition, and natural transformations compare functors componentwise with commuting squares. The Yoneda lemma says an object is completely determined by its network of maps into it: natural transformations from Hom(A, -) to F correspond to elements of F(A). This is the precise sense in which structure is relational, and it unifies the invariants above.
+
+**Try it**
+
+Verify that pi_1 and H_1 are functors from pointed spaces to groups, and that abelianisation is a natural transformation pi_1 -&gt; H_1. Then state Yoneda and use it to show two objects with naturally isomorphic Hom-functors are isomorphic.
+
+<details>
+<summary>Check your thinking</summary>
+
+Continuous maps induce group homomorphisms respecting composition and identities; abelianisation commutes with induced maps; Yoneda gives Hom(A,-) ≅ Hom(B,-) natural implies A ≅ B by tracking the identity arrow.
+
+</details>
+
+<a name="course-masters-frontiers-open-problems-and-reading-research"></a>
+## Master’s · Frontiers: open problems and reading research
+
+<a name="course-masters-frontiers-open-problems-and-reading-research-lesson-1"></a>
+### 1. The Millennium problems, stated precisely
+
+Riemann: non-trivial zeta zeros lie on Re(s) = 1/2. P vs NP: does every quickly checkable problem have a quick solution? Navier-Stokes: global smooth 3D solutions or blow-up? Birch-Swinnerton-Dyer: rank of an elliptic curve equals order of vanishing of its L-function at 1? Hodge: are Hodge classes rational combinations of algebraic cycles? Yang-Mills: does a quantum Yang-Mills theory with mass gap exist? Each is a precise statement, not a slogan, and each has partial results that define current technique.
+
+**Try it**
+
+Choose two Millennium problems and write their exact conjectural statements with all quantifiers, then name one major partial result for each (e.g. zero-density estimates for RH; Connes' approach or parity barriers for BSD). Explain why the partial result does not settle the conjecture.
+
+<details>
+<summary>Check your thinking</summary>
+
+Statements carry correct quantifiers and objects; partial results are real and named; the gap explanation identifies the missing uniformity, parity, or existence step rather than saying 'more work needed'.
+
+</details>
+
+<a name="course-masters-frontiers-open-problems-and-reading-research-lesson-2"></a>
+### 2. Anatomy of a research paper
+
+A mathematics paper is a dependency graph: definitions, lemmas, theorems, with proofs as edges. Reading research means reading statements first, mapping dependencies, then verifying the load-bearing lemma yourself; skipping verification of the key step is how mistakes propagate into your own work. Seminars and arXiv versions are where errors surface, and reproducing a result independently is the standard of understanding.
+
+**Try it**
+
+Take one recent arXiv paper in your area: list its main theorem, the three lemmas it depends on, and verify one lemma's proof line by line. Write a one-paragraph summary stating exactly what is new versus prior work.
+
+<details>
+<summary>Check your thinking</summary>
+
+The dependency list matches the paper's structure; the verified lemma's proof is checked with no gaps; the summary distinguishes new contribution from known results with citations.
+
+</details>
+
+<a name="course-masters-frontiers-open-problems-and-reading-research-lesson-3"></a>
+### 3. Working at the frontier honestly
+
+Frontier work means tolerating months of failed approaches while keeping a log of what was tried and why it failed; conjecture formation is disciplined guesswork tested against small cases and known barriers. Obstructions matter: parity barriers in sieve theory, natural proofs in complexity, and relativisation tell you which methods cannot succeed. Knowing the barriers saves years and is itself research literacy.
+
+**Try it**
+
+For one open problem of your choice, list two known method barriers and explain in one sentence each why they block naive approaches. Then propose a small-case experiment you could run this week to test a conjecture related to it.
+
+<details>
+<summary>Check your thinking</summary>
+
+Barriers are real and correctly attributed; the experiment is concrete, computable this week, and its possible outcomes would actually discriminate between conjectures.
 
 </details>
 
