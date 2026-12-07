@@ -42,8 +42,8 @@ For a child who is still learning to talk, try [early science with a grown-up](s
 | Subject | Available courses and lessons |
 | --- | --- |
 | [Astronomy](subjects/astronomy.md) | [GCSE / Key Stage 4](subjects/astronomy.md#course-ks4) |
-| [Biology](subjects/biology.md) | [GCSE / Key Stage 4](subjects/biology.md#course-ks4) |
-| [Chemistry](subjects/chemistry.md) | [GCSE / Key Stage 4](subjects/chemistry.md#course-ks4) |
+| [Biology](subjects/biology.md) | [GCSE / Key Stage 4](subjects/biology.md#course-ks4) · [Post-16](subjects/biology.md#course-post16) |
+| [Chemistry](subjects/chemistry.md) | [GCSE / Key Stage 4](subjects/chemistry.md#course-ks4) · [Post-16](subjects/chemistry.md#course-post16) |
 | [Computing](subjects/computing.md) | [Key Stage 1](subjects/computing.md#course-ks1) · [Key Stage 2](subjects/computing.md#course-ks2) · [Key Stage 3](subjects/computing.md#course-ks3) · [GCSE / Key Stage 4](subjects/computing.md#course-ks4) · [Post-16](subjects/computing.md#course-post16) · [Undergraduate](subjects/computing.md#course-undergrad) · [Master’s](subjects/computing.md#course-masters) · [Guided lessons · Computing](subjects/computing.md#guided-computing) |
 | [Design and technology](subjects/design-and-technology.md) | [Key Stage 1](subjects/design-and-technology.md#course-ks1) · [Key Stage 2](subjects/design-and-technology.md#course-ks2) · [Key Stage 3](subjects/design-and-technology.md#course-ks3) · [GCSE / Key Stage 4](subjects/design-and-technology.md#course-ks4) · [Post-16](subjects/design-and-technology.md#course-post16) |
 | [Electronics](subjects/electronics.md) | [GCSE / Key Stage 4](subjects/electronics.md#course-ks4) |
@@ -51,7 +51,7 @@ For a child who is still learning to talk, try [early science with a grown-up](s
 | [Geology](subjects/geology.md) | [GCSE / Key Stage 4](subjects/geology.md#course-ks4) |
 | [Mathematics](subjects/mathematics.md) | [Early years](subjects/mathematics.md#course-early) · [Key Stage 1](subjects/mathematics.md#course-ks1) · [Key Stage 2](subjects/mathematics.md#course-ks2) · [Key Stage 3](subjects/mathematics.md#course-ks3) · [GCSE / Key Stage 4](subjects/mathematics.md#course-ks4) · [Post-16](subjects/mathematics.md#course-post16) · [Undergraduate](subjects/mathematics.md#course-undergrad) · [Master’s](subjects/mathematics.md#course-masters) · [Guided lessons · Mathematics](subjects/mathematics.md#guided-mathematics) |
 | [Numerical judgement](subjects/numerical-judgement.md) | [Guided lessons · Numerical judgement](subjects/numerical-judgement.md#guided-numerical-judgement) |
-| [Physics](subjects/physics.md) | [Early years](subjects/physics.md#course-early) · [GCSE / Key Stage 4](subjects/physics.md#course-ks4) |
+| [Physics](subjects/physics.md) | [Early years](subjects/physics.md#course-early) · [GCSE / Key Stage 4](subjects/physics.md#course-ks4) · [Post-16](subjects/physics.md#course-post16) |
 | [Science](subjects/science.md) | [Early years](subjects/science.md#course-early) · [Key Stage 1](subjects/science.md#course-ks1) · [Key Stage 2](subjects/science.md#course-ks2) · [Key Stage 3](subjects/science.md#course-ks3) · [GCSE / Key Stage 4](subjects/science.md#course-ks4) · [Post-16](subjects/science.md#course-post16) · [Undergraduate](subjects/science.md#course-undergrad) · [Master’s](subjects/science.md#course-masters) · [Guided lessons · Science](subjects/science.md#guided-science) |
 | [Statistics](subjects/statistics.md) | [GCSE / Key Stage 4](subjects/statistics.md#course-ks4) |
 
@@ -231,12 +231,15 @@ The live classroom offers a US English display option with approximate American 
 <a name="stage-post16"></a>
 ### Post-16
 
+- [Biology · Model inheritance in a population](subjects/biology.md#course-post16)
+- [Chemistry · Quantify amount, energy and rate](subjects/chemistry.md#course-post16)
 - [Computing · Reason about search correctness](subjects/computing.md#course-post16)
 - [Design and technology · Compare the whole life of a design](subjects/design-and-technology.md#course-post16)
 - [Everyday skills · Make and check a cash-flow calendar](subjects/everyday-skills.md#course-post16)
 - [Geography · Test a spatial comparison](subjects/geography.md#course-post16)
 - [Literature · Compare the ethics of two narrative voices](subjects/literature.md#course-post16)
 - [Mathematics · Model change with a derivative](subjects/mathematics.md#course-post16)
+- [Physics · Model motion with forces and energy](subjects/physics.md#course-post16)
 - [Science · Calibrate an instrument](subjects/science.md#course-post16)
 
 <a name="stage-undergrad"></a>

@@ -5,6 +5,7 @@
 [All subjects](../subjects.md) · [Reading shelf](../reading.md)
 
 - [GCSE / Key Stage 4 · Measure cells and explain exchange](#course-ks4)
+- [Post-16 · Model inheritance in a population](#course-post16)
 
 ![Biology classroom activity: GCSE / Key Stage 4 · Compare surface and volume](../images/subjects/biology.webp)
 
@@ -60,5 +61,56 @@ Describe how a root hair can increase uptake surface without making the whole ro
 <summary>Check your thinking</summary>
 
 A long, thin extension adds surface in contact with soil. A cube lacks the root hair shape and does not represent membranes or transport processes.
+
+</details>
+
+<a name="course-post16"></a>
+## Post-16 · Model inheritance in a population
+
+<a name="course-post16-lesson-1"></a>
+### 1. Predict a dihybrid ratio
+
+A dihybrid cross tracks two genes at once. For pea plants RrYy × RrYy, where R (round) and Y (yellow) are dominant, the four phenotype classes appear in the ratio 9 round yellow : 3 round green : 3 wrinkled yellow : 1 wrinkled green. With 160 offspring the expected counts are 90, 30, 30 and 10. This mirrors AP Biology's heredity and natural-selection units.
+
+**Try it**
+
+In a cross AaBb × AaBb with independent assortment, 320 offspring are counted. Find the expected number in each of the four phenotype classes.
+
+<details>
+<summary>Check your thinking</summary>
+
+The ratio is 9 : 3 : 3 : 1, so each sixteenth is 20. The expected counts are 180, 60, 60 and 20. Independent assortment lets the two genes be combined this way.
+
+</details>
+
+<a name="course-post16-lesson-2"></a>
+### 2. Apply Hardy–Weinberg equilibrium
+
+For a gene with two alleles, let p be the frequency of the dominant allele and q the recessive, with p + q = 1. In a large, randomly mating population with no selection, mutation or migration, genotype frequencies are p² + 2pq + q² = 1. If 16% show the recessive phenotype then q² = 0.16, so q = 0.4 and p = 0.6.
+
+**Try it**
+
+In a population 9% show a recessive condition. Assuming Hardy–Weinberg equilibrium, find q, p and the percentage of carriers (heterozygotes).
+
+<details>
+<summary>Check your thinking</summary>
+
+q² = 0.09 gives q = 0.3 and p = 0.7. Carriers are 2pq = 2 × 0.7 × 0.3 = 0.42, so 42% are carriers. The equilibrium assumptions must hold for this estimate.
+
+</details>
+
+<a name="course-post16-lesson-3"></a>
+### 3. Test a ratio with chi-squared
+
+The chi-squared statistic χ² = Σ (observed − expected)² / expected measures how far counts stray from a predicted ratio. For a 9 : 3 : 3 : 1 prediction with 160 offspring, expected counts are 90, 30, 30, 10. Observed 88, 32, 28, 12 give χ² = 4/90 + 4/30 + 4/30 + 4/10 ≈ 0.71.
+
+**Try it**
+
+Using the same expected counts (90, 30, 30, 10), calculate χ² for observed counts 95, 25, 32, 8. With 3 degrees of freedom the critical value at p = 0.05 is 7.82; is the difference significant?
+
+<details>
+<summary>Check your thinking</summary>
+
+χ² = 25/90 + 25/30 + 4/30 + 4/10 ≈ 0.278 + 0.833 + 0.133 + 0.400 = 1.64. Since 1.64 &lt; 7.82 the difference is not significant; the data are consistent with 9 : 3 : 3 : 1.
 
 </details>

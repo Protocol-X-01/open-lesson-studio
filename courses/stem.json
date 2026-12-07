@@ -823,5 +823,80 @@
         "check": "At 2 kΩ the lower share is two thirds, giving 4 V. At 0.5 kΩ the lower share is one third, giving 2 V. The brighter condition has the lower output."
       }
     ]
+  },
+  {
+    "subject": "Biology",
+    "stage": "post16",
+    "title": "Model inheritance in a population",
+    "lessons": [
+      {
+        "title": "Predict a dihybrid ratio",
+        "teach": "A dihybrid cross tracks two genes at once. For pea plants RrYy × RrYy, where R (round) and Y (yellow) are dominant, the four phenotype classes appear in the ratio 9 round yellow : 3 round green : 3 wrinkled yellow : 1 wrinkled green. With 160 offspring the expected counts are 90, 30, 30 and 10. This mirrors AP Biology's heredity and natural-selection units.",
+        "try": "In a cross AaBb × AaBb with independent assortment, 320 offspring are counted. Find the expected number in each of the four phenotype classes.",
+        "check": "The ratio is 9 : 3 : 3 : 1, so each sixteenth is 20. The expected counts are 180, 60, 60 and 20. Independent assortment lets the two genes be combined this way."
+      },
+      {
+        "title": "Apply Hardy–Weinberg equilibrium",
+        "teach": "For a gene with two alleles, let p be the frequency of the dominant allele and q the recessive, with p + q = 1. In a large, randomly mating population with no selection, mutation or migration, genotype frequencies are p² + 2pq + q² = 1. If 16% show the recessive phenotype then q² = 0.16, so q = 0.4 and p = 0.6.",
+        "try": "In a population 9% show a recessive condition. Assuming Hardy–Weinberg equilibrium, find q, p and the percentage of carriers (heterozygotes).",
+        "check": "q² = 0.09 gives q = 0.3 and p = 0.7. Carriers are 2pq = 2 × 0.7 × 0.3 = 0.42, so 42% are carriers. The equilibrium assumptions must hold for this estimate."
+      },
+      {
+        "title": "Test a ratio with chi-squared",
+        "teach": "The chi-squared statistic χ² = Σ (observed − expected)² / expected measures how far counts stray from a predicted ratio. For a 9 : 3 : 3 : 1 prediction with 160 offspring, expected counts are 90, 30, 30, 10. Observed 88, 32, 28, 12 give χ² = 4/90 + 4/30 + 4/30 + 4/10 ≈ 0.71.",
+        "try": "Using the same expected counts (90, 30, 30, 10), calculate χ² for observed counts 95, 25, 32, 8. With 3 degrees of freedom the critical value at p = 0.05 is 7.82; is the difference significant?",
+        "check": "χ² = 25/90 + 25/30 + 4/30 + 4/10 ≈ 0.278 + 0.833 + 0.133 + 0.400 = 1.64. Since 1.64 < 7.82 the difference is not significant; the data are consistent with 9 : 3 : 3 : 1."
+      }
+    ]
+  },
+  {
+    "subject": "Chemistry",
+    "stage": "post16",
+    "title": "Quantify amount, energy and rate",
+    "lessons": [
+      {
+        "title": "Calculate a theoretical and percentage yield",
+        "teach": "When calcium carbonate decomposes, CaCO₃ → CaO + CO₂. The relative formula masses are 100 for CaCO₃ and 56 for CaO, so 10.0 g of CaCO₃ is 0.100 mol and could give 0.100 mol × 56 = 5.60 g of CaO. Percentage yield compares the actual mass with this theoretical maximum. This stoichiometry matches AP Chemistry's chemical-reactions unit.",
+        "try": "Heating 25.0 g of CaCO₃ produces 11.2 g of CaO. Calculate the theoretical yield and the percentage yield.",
+        "check": "25.0 g is 0.250 mol, giving a theoretical 0.250 × 56 = 14.0 g of CaO. The percentage yield is 11.2 / 14.0 × 100 = 80.0%. A yield below 100% can reflect incomplete reaction or loss on transfer."
+      },
+      {
+        "title": "Calculate an enthalpy change",
+        "teach": "In a simple calorimetry experiment the heat released is q = m c ΔT, using the mass of water m, its specific heat capacity c = 4.18 J g⁻¹ K⁻¹ and the temperature rise ΔT. For 100 g of water rising 10.0 °C, q = 100 × 4.18 × 10.0 = 4180 J = 4.18 kJ. If 0.0200 mol of fuel burned, the molar enthalpy change is ΔH = −q / n = −209 kJ mol⁻¹. Such combustion is teacher-led, with eye protection and a heatproof mat.",
+        "try": "Burning 0.0500 mol of a fuel warms 200 g of water by 15.0 °C. Calculate q in kJ and ΔH in kJ mol⁻¹, assuming no heat loss.",
+        "check": "q = 200 × 4.18 × 15.0 = 12540 J = 12.54 kJ. ΔH = −12.54 / 0.0500 = −250.8 kJ mol⁻¹, about −251 kJ mol⁻¹. The negative sign shows the reaction is exothermic."
+      },
+      {
+        "title": "Deduce a rate equation",
+        "teach": "The rate equation rate = k[A]ᵐ links rate to concentration, where m is the order in A. Doubling [A] and seeing the rate quadruple means m = 2. From rate = 0.002 mol dm⁻³ s⁻¹ at [A] = 0.10 mol dm⁻³, k = 0.002 / 0.10² = 0.20 mol⁻¹ dm³ s⁻¹. Kinetics of this kind is covered in AP Chemistry's kinetics unit.",
+        "try": "When [A] rises from 0.10 to 0.30 mol dm⁻³ the rate rises from 0.002 to 0.018 mol dm⁻³ s⁻¹. Find the order in A and the value of k with its units.",
+        "check": "Tripling [A] multiplies the rate by 9 = 3², so the order is 2. k = 0.002 / 0.10² = 0.20 mol⁻¹ dm³ s⁻¹. Checking: 0.20 × 0.30² = 0.018, as observed."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "stage": "post16",
+    "title": "Model motion with forces and energy",
+    "lessons": [
+      {
+        "title": "Use the constant-acceleration equations",
+        "teach": "For uniform acceleration the equations v = u + at and s = ut + ½at² connect velocity, displacement and time. A ball thrown upward at 19.62 m/s decelerates at g = 9.81 m/s², so it reaches its highest point after t = 19.62 / 9.81 = 2.00 s, rising s = 19.62 × 2.00 − ½ × 9.81 × 2.00² = 19.62 m. This algebra-based mechanics mirrors AP Physics 1.",
+        "try": "A stone is dropped from rest and falls for 3.00 s. Taking g = 9.81 m/s² and ignoring air resistance, find its speed and the distance fallen.",
+        "check": "v = 0 + 9.81 × 3.00 = 29.43 m/s and s = ½ × 9.81 × 3.00² = 44.145 m, about 44.1 m. Both follow from u = 0."
+      },
+      {
+        "title": "Apply Newton's laws and momentum",
+        "teach": "Newton's second law gives F = ma, and momentum p = mv is conserved in a collision with no external force. A 2.0 kg trolley moving at 3.0 m/s couples to a stationary 1.0 kg trolley; the combined 3.0 kg moves at v = (2.0 × 3.0) / 3.0 = 2.0 m/s. Kinetic energy falls from 9.0 J to 6.0 J, so 3.0 J is dissipated.",
+        "try": "A 1500 kg car at 20 m/s collides and sticks to a stationary 500 kg car. Find their common speed and the kinetic energy lost.",
+        "check": "Momentum 1500 × 20 = 30000 kg m/s is shared by 2000 kg, giving 15 m/s. Kinetic energy falls from ½ × 1500 × 20² = 300000 J to ½ × 2000 × 15² = 225000 J, a loss of 75000 J (75 kJ)."
+      },
+      {
+        "title": "Relate work, energy and power",
+        "teach": "Work done against gravity is E = mgh, and power is the rate of transfer P = E / t. Lifting a 50 kg load through 4.0 m needs E = 50 × 9.81 × 4.0 = 1962 J; doing it in 8.0 s requires P = 1962 / 8.0 = 245 W. Efficiency is useful output power divided by input power.",
+        "try": "A motor lifts a 120 kg load through 3.0 m in 6.0 s. Calculate the useful power output. If the motor draws 800 W, find its efficiency.",
+        "check": "E = 120 × 9.81 × 3.0 = 3531.6 J, so P = 3531.6 / 6.0 = 588.6 W. Efficiency = 588.6 / 800 × 100 ≈ 73.6%. The rest is lost mainly as heat and sound."
+      }
+    ]
   }
 ]

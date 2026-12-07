@@ -6,6 +6,7 @@
 
 - [Early years · Play with light, rolling and sound](#course-early)
 - [GCSE / Key Stage 4 · Track energy on a ramp](#course-ks4)
+- [Post-16 · Model motion with forces and energy](#course-post16)
 
 ![Physics classroom activity: GCSE / Key Stage 4 · Calculate kinetic energy](../images/subjects/physics.webp)
 
@@ -114,5 +115,56 @@ A different trolley loses 60 J of gravitational energy and gains 45 J of kinetic
 <summary>Check your thinking</summary>
 
 The difference is 15 J. Friction can transfer energy to the thermal stores of the trolley and track. The energy total is still conserved when the surroundings are included.
+
+</details>
+
+<a name="course-post16"></a>
+## Post-16 · Model motion with forces and energy
+
+<a name="course-post16-lesson-1"></a>
+### 1. Use the constant-acceleration equations
+
+For uniform acceleration the equations v = u + at and s = ut + ½at² connect velocity, displacement and time. A ball thrown upward at 19.62 m/s decelerates at g = 9.81 m/s², so it reaches its highest point after t = 19.62 / 9.81 = 2.00 s, rising s = 19.62 × 2.00 − ½ × 9.81 × 2.00² = 19.62 m. This algebra-based mechanics mirrors AP Physics 1.
+
+**Try it**
+
+A stone is dropped from rest and falls for 3.00 s. Taking g = 9.81 m/s² and ignoring air resistance, find its speed and the distance fallen.
+
+<details>
+<summary>Check your thinking</summary>
+
+v = 0 + 9.81 × 3.00 = 29.43 m/s and s = ½ × 9.81 × 3.00² = 44.145 m, about 44.1 m. Both follow from u = 0.
+
+</details>
+
+<a name="course-post16-lesson-2"></a>
+### 2. Apply Newton's laws and momentum
+
+Newton's second law gives F = ma, and momentum p = mv is conserved in a collision with no external force. A 2.0 kg trolley moving at 3.0 m/s couples to a stationary 1.0 kg trolley; the combined 3.0 kg moves at v = (2.0 × 3.0) / 3.0 = 2.0 m/s. Kinetic energy falls from 9.0 J to 6.0 J, so 3.0 J is dissipated.
+
+**Try it**
+
+A 1500 kg car at 20 m/s collides and sticks to a stationary 500 kg car. Find their common speed and the kinetic energy lost.
+
+<details>
+<summary>Check your thinking</summary>
+
+Momentum 1500 × 20 = 30000 kg m/s is shared by 2000 kg, giving 15 m/s. Kinetic energy falls from ½ × 1500 × 20² = 300000 J to ½ × 2000 × 15² = 225000 J, a loss of 75000 J (75 kJ).
+
+</details>
+
+<a name="course-post16-lesson-3"></a>
+### 3. Relate work, energy and power
+
+Work done against gravity is E = mgh, and power is the rate of transfer P = E / t. Lifting a 50 kg load through 4.0 m needs E = 50 × 9.81 × 4.0 = 1962 J; doing it in 8.0 s requires P = 1962 / 8.0 = 245 W. Efficiency is useful output power divided by input power.
+
+**Try it**
+
+A motor lifts a 120 kg load through 3.0 m in 6.0 s. Calculate the useful power output. If the motor draws 800 W, find its efficiency.
+
+<details>
+<summary>Check your thinking</summary>
+
+E = 120 × 9.81 × 3.0 = 3531.6 J, so P = 3531.6 / 6.0 = 588.6 W. Efficiency = 588.6 / 800 × 100 ≈ 73.6%. The rest is lost mainly as heat and sound.
 
 </details>

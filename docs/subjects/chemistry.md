@@ -5,6 +5,7 @@
 [All subjects](../subjects.md) · [Reading shelf](../reading.md)
 
 - [GCSE / Key Stage 4 · Account for atoms and mass](#course-ks4)
+- [Post-16 · Quantify amount, energy and rate](#course-post16)
 
 ![Chemistry classroom activity: GCSE / Key Stage 4 · Balance an equation](../images/subjects/chemistry.webp)
 
@@ -60,5 +61,56 @@ On paper, find the mass of MgO corresponding to 12 g of Mg under these assumptio
 <summary>Check your thinking</summary>
 
 Twelve grams of Mg is half a mole, producing half a mole of MgO or 20 g. The other 8 g is oxygen incorporated into the product.
+
+</details>
+
+<a name="course-post16"></a>
+## Post-16 · Quantify amount, energy and rate
+
+<a name="course-post16-lesson-1"></a>
+### 1. Calculate a theoretical and percentage yield
+
+When calcium carbonate decomposes, CaCO₃ → CaO + CO₂. The relative formula masses are 100 for CaCO₃ and 56 for CaO, so 10.0 g of CaCO₃ is 0.100 mol and could give 0.100 mol × 56 = 5.60 g of CaO. Percentage yield compares the actual mass with this theoretical maximum. This stoichiometry matches AP Chemistry's chemical-reactions unit.
+
+**Try it**
+
+Heating 25.0 g of CaCO₃ produces 11.2 g of CaO. Calculate the theoretical yield and the percentage yield.
+
+<details>
+<summary>Check your thinking</summary>
+
+25.0 g is 0.250 mol, giving a theoretical 0.250 × 56 = 14.0 g of CaO. The percentage yield is 11.2 / 14.0 × 100 = 80.0%. A yield below 100% can reflect incomplete reaction or loss on transfer.
+
+</details>
+
+<a name="course-post16-lesson-2"></a>
+### 2. Calculate an enthalpy change
+
+In a simple calorimetry experiment the heat released is q = m c ΔT, using the mass of water m, its specific heat capacity c = 4.18 J g⁻¹ K⁻¹ and the temperature rise ΔT. For 100 g of water rising 10.0 °C, q = 100 × 4.18 × 10.0 = 4180 J = 4.18 kJ. If 0.0200 mol of fuel burned, the molar enthalpy change is ΔH = −q / n = −209 kJ mol⁻¹. Such combustion is teacher-led, with eye protection and a heatproof mat.
+
+**Try it**
+
+Burning 0.0500 mol of a fuel warms 200 g of water by 15.0 °C. Calculate q in kJ and ΔH in kJ mol⁻¹, assuming no heat loss.
+
+<details>
+<summary>Check your thinking</summary>
+
+q = 200 × 4.18 × 15.0 = 12540 J = 12.54 kJ. ΔH = −12.54 / 0.0500 = −250.8 kJ mol⁻¹, about −251 kJ mol⁻¹. The negative sign shows the reaction is exothermic.
+
+</details>
+
+<a name="course-post16-lesson-3"></a>
+### 3. Deduce a rate equation
+
+The rate equation rate = k\[A\]ᵐ links rate to concentration, where m is the order in A. Doubling \[A\] and seeing the rate quadruple means m = 2. From rate = 0.002 mol dm⁻³ s⁻¹ at \[A\] = 0.10 mol dm⁻³, k = 0.002 / 0.10² = 0.20 mol⁻¹ dm³ s⁻¹. Kinetics of this kind is covered in AP Chemistry's kinetics unit.
+
+**Try it**
+
+When \[A\] rises from 0.10 to 0.30 mol dm⁻³ the rate rises from 0.002 to 0.018 mol dm⁻³ s⁻¹. Find the order in A and the value of k with its units.
+
+<details>
+<summary>Check your thinking</summary>
+
+Tripling \[A\] multiplies the rate by 9 = 3², so the order is 2. k = 0.002 / 0.10² = 0.20 mol⁻¹ dm³ s⁻¹. Checking: 0.20 × 0.30² = 0.018, as observed.
 
 </details>
