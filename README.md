@@ -8,7 +8,7 @@ An offline classroom for families and independent learners, from first sounds an
 
 **[Download the offline classroom](examples/Open-Lesson-Studio-offline.zip?raw=1)** · [Download the PDF slides](showcase/Open-Lesson-Studio.pdf?raw=1) · [Download the PowerPoint](showcase/Open-Lesson-Studio.pptx?raw=1)
 
-Unzip the classroom and open the HTML file in a browser. It works without an account or an internet connection.
+Unzip the classroom and open the HTML file in a browser. It works without an account or an internet connection. Lesson read-aloud voices ship with the site and the apps; where a device offers its own voice, that is used as a fallback.
 
 | Explore | Start here |
 | --- | --- |
