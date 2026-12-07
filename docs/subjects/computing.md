@@ -12,7 +12,19 @@
 - [Post-16 · Bytes to petabytes](#course-post16)
 - [Post-16 · Reason about search correctness](#course-post16-reason-about-search-correctness)
 - [Undergraduate · From time intervals to a tested algorithm](#course-undergrad)
+- [Undergraduate · Complexity: P, NP and reductions](#course-undergrad-complexity-p-np-and-reductions)
+- [Undergraduate · Computability: Turing machines and limits](#course-undergrad-computability-turing-machines-and-limits)
+- [Undergraduate · Cryptography: from RSA to zero knowledge](#course-undergrad-cryptography-from-rsa-to-zero-knowledge)
+- [Undergraduate · Distributed systems: consensus and consistency](#course-undergrad-distributed-systems-consensus-and-consistency)
+- [Undergraduate · Learning theory: why generalisation is possible](#course-undergrad-learning-theory-why-generalisation-is-possible)
+- [Undergraduate · Quantum computing: qubits, Shor and Grover](#course-undergrad-quantum-computing-qubits-shor-and-grover)
 - [Master’s · When can a stream processor promise one effect?](#course-masters)
+- [Master’s · Program verification: Hoare logic to separation logic](#course-masters-program-verification-hoare-logic-to-separation-logic)
+- [Master’s · Type theory: propositions as types](#course-masters-type-theory-propositions-as-types)
+- [Master’s · Advanced complexity: PCP, interactive proofs, lattice crypto](#course-masters-advanced-complexity-pcp-interactive-proofs-lattice-crypto)
+- [Master’s · Systems research: kernels, networks and storage at scale](#course-masters-systems-research-kernels-networks-and-storage-at-scale)
+- [Master’s · Programming language semantics: meaning as mathematics](#course-masters-programming-language-semantics-meaning-as-mathematics)
+- [Master’s · Frontiers: P vs NP, quantum advantage, verified everything](#course-masters-frontiers-p-vs-np-quantum-advantage-verified-everything)
 - [Guided lessons · Computing](#guided-computing)
 
 ![Computing classroom activity: Key Stage 1 · Debug a route](../images/subjects/computing.webp)
@@ -441,6 +453,312 @@ One consistent contract returns an empty list for no bookings, discards \[x,x) a
 
 </details>
 
+<a name="course-undergrad-complexity-p-np-and-reductions"></a>
+## Undergraduate · Complexity: P, NP and reductions
+
+<a name="course-undergrad-complexity-p-np-and-reductions-lesson-1"></a>
+### 1. Decision problems and polynomial time
+
+Complexity theory classifies decision problems by resources: P is solvable in polynomial time, NP is verifiable in polynomial time given a certificate. The distinction is about worst-case asymptotics, not constant factors, which is why polynomial-time algorithms with huge exponents can be impractical yet theoretically easy. Reductions are the morphisms of this world: a polynomial-time reduction transfers hardness from one problem to another.
+
+**Try it**
+
+Show that CLIQUE reduces to INDEPENDENT SET via graph complementation, and that both are in NP by exhibiting certificates. Then explain why a polynomial-time algorithm for either would place all of NP in P.
+
+<details>
+<summary>Check your thinking</summary>
+
+Complement maps k-cliques to k-independent sets bijectively; certificates are the vertex sets, checkable in polynomial time; NP-completeness of one transfers via reductions to every NP problem.
+
+</details>
+
+<a name="course-undergrad-complexity-p-np-and-reductions-lesson-2"></a>
+### 2. NP-completeness: Cook-Levin and after
+
+Cook-Levin shows SAT is NP-complete by encoding a Turing machine's accepting computation as a Boolean formula: tableau variables, local consistency clauses. Every NP problem then reduces to SAT, and thousands of natural problems follow by reduction chains (3-SAT, CLIQUE, VERTEX-COVER, SUBSET-SUM). NP-completeness is evidence of intractability, not a proof: it says 'as hard as everything checkable', conditional on P != NP.
+
+**Try it**
+
+Outline the Cook-Levin tableau construction: variables, window clauses, start/accept conditions. Then reduce 3-SAT to CLIQUE explicitly on a small formula and verify the equivalence.
+
+<details>
+<summary>Check your thinking</summary>
+
+Tableau cells encode tape, state, head; clauses enforce legal transitions; the CLIQUE construction makes one vertex per literal per clause with edges for non-conflicting literals across clauses; a k-clique equals a satisfying assignment.
+
+</details>
+
+<a name="course-undergrad-complexity-p-np-and-reductions-lesson-3"></a>
+### 3. Coping: approximation, randomisation, parameters
+
+Hardness does not end computation: approximation algorithms guarantee ratios (2-approx for vertex cover via maximal matching), randomisation gives expected guarantees, and parameterised complexity isolates the exponential part into a parameter k (vertex cover in O(2^k n)). Average-case and smoothed analysis explain why simplex and SAT solvers work in practice despite worst-case hardness.
+
+**Try it**
+
+Prove the maximal-matching vertex cover is a 2-approximation, and give the bounded-search-tree algorithm for vertex cover parameterised by k with its recurrence. State what smoothed analysis adds to the worst-case picture.
+
+<details>
+<summary>Check your thinking</summary>
+
+Every matching edge needs at least one endpoint in any cover, and the matching endpoints form a cover of size 2\|M\| &lt;= 2 OPT; branching on an edge gives T(k) = 2T(k-1) + O(n), O(2^k n); smoothed analysis bounds expected runtime under slight perturbations.
+
+</details>
+
+<a name="course-undergrad-computability-turing-machines-and-limits"></a>
+## Undergraduate · Computability: Turing machines and limits
+
+<a name="course-undergrad-computability-turing-machines-and-limits-lesson-1"></a>
+### 1. The halting problem by diagonalisation
+
+Assume a decider H(P, x) for halting; build D that on input P halts iff H(P, P) says 'loops', then run D(D): contradiction either way. The argument is Cantor's diagonal in computational clothing, and it shows the limits are structural, not engineering. Universal machines exist, but no machine can decide all semantic questions about machines.
+
+**Try it**
+
+Write the diagonal machine D precisely and derive both contradictions. Then show that the set of halting (machine, input) pairs is recursively enumerable but not decidable, by exhibiting the semi-decision procedure.
+
+<details>
+<summary>Check your thinking</summary>
+
+D(D) halts iff H(D,D) = loops iff D(D) loops, contradiction; simulate P on x and accept if it halting gives r.e.; decidability would decide the complement too, impossible.
+
+</details>
+
+<a name="course-undergrad-computability-turing-machines-and-limits-lesson-2"></a>
+### 2. Rice's theorem and semantic properties
+
+Rice's theorem: every non-trivial semantic property of the partial function a machine computes is undecidable. 'Does it halt on empty input', 'does it compute a constant function', 'is it a virus' all fall; syntactic properties ('does the code contain 10 states') do not. The theorem tells you which program-analysis questions can never have perfect general answers, shaping what verification tools attempt.
+
+**Try it**
+
+State Rice's theorem with 'non-trivial' and 'semantic' defined, then classify: (a) computes the zero function, (b) has an even number of states, (c) halts on all inputs. Prove (a) undecidable by reduction from halting.
+
+<details>
+<summary>Check your thinking</summary>
+
+(a) and (c) semantic non-trivial hence undecidable; (b) syntactic decidable; reduction: from (M, x) build M' that on any input simulates M(x) then outputs 0; M' computes zero iff M(x) halts.
+
+</details>
+
+<a name="course-undergrad-computability-turing-machines-and-limits-lesson-3"></a>
+### 3. Church-Turing, oracles and relative computability
+
+The Church-Turing thesis identifies effective calculability with Turing computability; it is a thesis about physics and notation, not a theorem. Oracle machines relativise computation: with a halting oracle you can decide more, and the arithmetical hierarchy stratifies definability. Diagonalisation relativises too, which is why oracle results cannot settle P vs NP: the barriers are themselves computability facts.
+
+**Try it**
+
+Define the arithmetical hierarchy's first two levels with quantifier patterns, and place HALT and TOT (halts on all inputs) in it. Then explain the Baker-Gill-Solovay oracle result and why it blocks relativising proofs of P vs NP.
+
+<details>
+<summary>Check your thinking</summary>
+
+Sigma_1 = existential computable predicate (HALT), Pi_2 = forall-exists (TOT); oracles A, B exist with P^A = NP^A and P^B != NP^B, so any proof holding relative to all oracles cannot resolve the question.
+
+</details>
+
+<a name="course-undergrad-cryptography-from-rsa-to-zero-knowledge"></a>
+## Undergraduate · Cryptography: from RSA to zero knowledge
+
+<a name="course-undergrad-cryptography-from-rsa-to-zero-knowledge-lesson-1"></a>
+### 1. One-way functions and public keys
+
+Modern cryptography rests on one-way functions: easy to compute, hard to invert on average. Factoring and discrete log are the classic candidates; Diffie-Hellman turns a hard inverse problem into shared secrets over a public channel. Security definitions are game-based: an adversary's advantage must be negligible, not merely 'no known attack'.
+
+**Try it**
+
+Run Diffie-Hellman with p = 23, g = 5, private a = 6, b = 15: compute public values and the shared secret. Then state the computational DH assumption precisely and why eavesdropping does not break it.
+
+<details>
+<summary>Check your thinking</summary>
+
+A = 5^6 mod 23 = 8, B = 5^15 mod 23 = 19, shared = 19^6 mod 23 = 8^15 mod 23 = 2; CDH says computing g^{ab} from (g, g^a, g^b) is hard; the transcript reveals only public values.
+
+</details>
+
+<a name="course-undergrad-cryptography-from-rsa-to-zero-knowledge-lesson-2"></a>
+### 2. Hashes, commitments and signatures
+
+Cryptographic hashes give collision resistance and preimage resistance; commitments bind a value while hiding it (hash with randomness), enabling fair coin flips and auctions. Signatures bind a message to a key: RSA-PSS and ECDSA/EdDSA differ in maths but share the EUF-CMA security goal. Randomness failures, not maths failures, cause most real breaks (reused ECDSA nonces leak keys).
+
+**Try it**
+
+Design a commitment-based coin flip between two parties and explain which hash property prevents each cheat. Then show algebraically how two ECDSA signatures with the same nonce on different messages reveal the private key.
+
+<details>
+<summary>Check your thinking</summary>
+
+Binding needs collision resistance, hiding needs preimage/second-preimage with random salt; equal nonce gives s1 - s2 = k^{-1}(h1 - h2), so k = (h1 - h2)/(s1 - s2), then x = (s1 k - h1)/r.
+
+</details>
+
+<a name="course-undergrad-cryptography-from-rsa-to-zero-knowledge-lesson-3"></a>
+### 3. Zero knowledge: proving without revealing
+
+A zero-knowledge proof convinces a verifier of a statement while revealing nothing else: completeness, soundness, and a simulator that reproduces the verifier's view without the witness. Schnorr's protocol proves knowledge of a discrete log in three moves; Fiat-Shamir makes it non-interactive with a hash. ZK underpins privacy-preserving credentials and verifiable computation, and its security is simulation-based, not intuition-based.
+
+**Try it**
+
+Write Schnorr's three moves (commit t = g^r, challenge c, response s = r + c x) and verify g^s = t y^c. Then explain the special-soundness extractor: two accepting transcripts with same t and different c yield x.
+
+<details>
+<summary>Check your thinking</summary>
+
+Verification holds by exponent arithmetic; extracting x = (s1 - s2)/(c1 - c2) from two transcripts proves knowledge soundness; the simulator picks c, s first and sets t = g^s y^{-c}, reproducing the view.
+
+</details>
+
+<a name="course-undergrad-distributed-systems-consensus-and-consistency"></a>
+## Undergraduate · Distributed systems: consensus and consistency
+
+<a name="course-undergrad-distributed-systems-consensus-and-consistency-lesson-1"></a>
+### 1. FLP and why consensus needs assumptions
+
+FLP impossibility: no deterministic protocol solves consensus in an asynchronous system with even one crash fault, because a scheduler can always keep the system undecided. Real systems escape by adding assumptions: partial synchrony, randomisation, or failure detectors. Understanding which assumption your system makes is the difference between a correct design and a lucky one.
+
+**Try it**
+
+State FLP with its model assumptions, then explain how Paxos/Raft escape it (partial synchrony for liveness, safety always). Give a concrete execution where an asynchronous scheduler delays decision indefinitely in a bivalent configuration.
+
+<details>
+<summary>Check your thinking</summary>
+
+FLP: async, deterministic, one crash; Raft guarantees safety in async but liveness only with eventual synchrony; the bivalent argument keeps stepping to configurations where both decisions remain possible.
+
+</details>
+
+<a name="course-undergrad-distributed-systems-consensus-and-consistency-lesson-2"></a>
+### 2. Raft: terms, logs and leader election
+
+Raft decomposes consensus into leader election, log replication and safety: terms number epochs, a candidate needs a majority, and the Log Matching Property plus the election restriction ensure committed entries survive leader changes. A commit requires majority replication in the current term; followers truncate conflicting suffixes. The protocol's invariants, not its code, are what you verify.
+
+**Try it**
+
+Trace a 5-node Raft cluster: leader fails after replicating entry e to 2 followers; a candidate with stale log requests votes. Explain which nodes refuse and why, citing the election restriction, then show how e can still commit later.
+
+<details>
+<summary>Check your thinking</summary>
+
+Nodes whose logs are more up-to-date refuse the stale candidate (last term/index comparison); e commits once a leader with e reaches majority in its term; committed entries are present in all future leaders by the election restriction.
+
+</details>
+
+<a name="course-undergrad-distributed-systems-consensus-and-consistency-lesson-3"></a>
+### 3. Consistency models and CAP precisely
+
+Linearizability makes operations appear atomic at some point between invocation and response; sequential consistency is weaker; eventual consistency weaker still. CAP says under a network partition you must choose between linearizability and total availability, not 'choose two of three' in general. CRDTs sidestep coordination by making merges commutative, idempotent and associative, guaranteeing strong eventual consistency.
+
+**Try it**
+
+Give a execution that is sequentially consistent but not linearizable, with real-time ordering violated. Then state CAP's precise claim and explain why a CRDT counter converges without coordination, naming the merge properties.
+
+<details>
+<summary>Check your thinking</summary>
+
+Two concurrent writes observed in different orders by different readers with real-time constraints broken gives SC-not-L; CAP: partition forces C-or-A; CRDT merge is commutative, associative, idempotent so replicas converge to the least upper bound.
+
+</details>
+
+<a name="course-undergrad-learning-theory-why-generalisation-is-possible"></a>
+## Undergraduate · Learning theory: why generalisation is possible
+
+<a name="course-undergrad-learning-theory-why-generalisation-is-possible-lesson-1"></a>
+### 1. PAC learning and VC dimension
+
+PAC learning asks for hypotheses that are approximately correct with high probability, uniformly over distributions. Finite VC dimension characterises PAC learnability for binary classes: sample complexity scales with VC dim, not with the size of the hypothesis space. Infinite VC classes (e.g. sin(tx) thresholds) are not PAC learnable, which is why capacity control matters.
+
+**Try it**
+
+Compute the VC dimension of intervals on R and of axis-aligned rectangles in R^2, shattering explicit point sets. Then state the sample-complexity bound's dependence on VC dim, epsilon and delta.
+
+<details>
+<summary>Check your thinking</summary>
+
+Intervals VC 2 (shatter 2 points, not 3); rectangles VC 4; m = O((d log(1/epsilon) + log(1/delta))/epsilon) for realisable ERM, d = VC dim.
+
+</details>
+
+<a name="course-undergrad-learning-theory-why-generalisation-is-possible-lesson-2"></a>
+### 2. Bias, variance, regularisation
+
+Expected error decomposes into bias squared, variance and irreducible noise; flexible models trade bias for variance. Regularisation (ridge, lasso, early stopping) constrains capacity, and the kernel trick computes inner products in feature space without leaving the original dimension, subject to Mercer's condition. Double descent shows the classical U-curve can bend again past the interpolation threshold in modern over-parameterised models.
+
+**Try it**
+
+Derive the bias-variance decomposition for squared loss with fixed design, then show ridge regression's solution (X^T X + lambda I)^{-1} X^T y and explain lambda's effect on the decomposition. State what double descent claims and where it is observed.
+
+<details>
+<summary>Check your thinking</summary>
+
+Decomposition follows by adding and subtracting E\[f_hat\]; ridge shrinks coefficients along small singular values, raising bias lowering variance; double descent: test error peaks at interpolation then decreases again, observed in deep nets and random features.
+
+</details>
+
+<a name="course-undergrad-learning-theory-why-generalisation-is-possible-lesson-3"></a>
+### 3. Generalisation in deep learning: open questions
+
+Deep nets generalise despite memorising random labels, defeating classical capacity bounds; explanations involve implicit regularisation of SGD, norm-based bounds, and the neural tangent kernel in wide limits. Which explanation is correct in practice remains open, and benchmarks like grokking show training dynamics matter as much as architecture. Theory here is live research, not settled curriculum.
+
+**Try it**
+
+Summarise the Zhang et al. random-label experiment and what it rules out. Then compare two generalisation explanations (implicit SGD bias vs NTK) and name one empirical phenomenon each struggles to explain.
+
+<details>
+<summary>Check your thinking</summary>
+
+Random labels fit perfectly yet real labels generalise, ruling out pure capacity accounts; NTK explains wide-net training but not feature learning; implicit-bias accounts struggle with grokking timescales and architecture dependence.
+
+</details>
+
+<a name="course-undergrad-quantum-computing-qubits-shor-and-grover"></a>
+## Undergraduate · Quantum computing: qubits, Shor and Grover
+
+<a name="course-undergrad-quantum-computing-qubits-shor-and-grover-lesson-1"></a>
+### 1. Qubits, gates and interference
+
+A qubit is a unit vector in C^2; n qubits live in a 2^n-dimensional space, but measurement yields only n bits, so speedups must come from interference, not parallel readout. Gates are unitary: Hadamard creates superposition, CNOT entangles, and algorithms arrange amplitudes so wrong answers cancel. The circuit model is linear algebra with a measurement rule.
+
+**Try it**
+
+Apply H then CNOT to \|00&gt; and write the Bell state; compute measurement probabilities. Then explain why 'quantum computers try all answers at once' is wrong, using the measurement rule.
+
+<details>
+<summary>Check your thinking</summary>
+
+(\|00&gt; + \|11&gt;)/sqrt(2), outcomes 00 and 11 each 1/2; measurement collapses to one branch, so algorithms must interfere amplitudes before measuring, not read all branches.
+
+</details>
+
+<a name="course-undergrad-quantum-computing-qubits-shor-and-grover-lesson-2"></a>
+### 2. Shor and Grover: what speedup means
+
+Shor factors integers in polynomial time by reducing factoring to period-finding and solving it with the quantum Fourier transform; Grover searches unstructured space in O(sqrt N) queries, provably optimal. Neither puts NP-complete problems in BQP as far as anyone knows: BQP's relation to NP is open, and quantum speedups are structure-specific, not universal.
+
+**Try it**
+
+Outline Shor's reduction: pick a coprime to N, find period r of a^x mod N, then gcd(a^{r/2} +/- 1, N) gives factors with good probability. State Grover's query complexity and the BBBV lower bound, and explain why Grover does not break NP-completeness.
+
+<details>
+<summary>Check your thinking</summary>
+
+Period finding via QFT over the exponent register; gcd step yields non-trivial factors when r even and a^{r/2} != -1 mod N; Grover Theta(sqrt N) optimal; sqrt speedup on exponential search stays exponential.
+
+</details>
+
+<a name="course-undergrad-quantum-computing-qubits-shor-and-grover-lesson-3"></a>
+### 3. Noise, error correction and thresholds
+
+Physical qubits decohere; quantum error correction encodes logical qubits redundantly (surface codes) without cloning states, using syndrome measurements. The threshold theorem says below a physical error rate, fault-tolerant computation is possible with polylogarithmic overhead. Current devices are pre-threshold or at-threshold; claiming advantage requires comparing against the best classical algorithms, not strawmen.
+
+**Try it**
+
+Explain why the no-cloning theorem does not prevent quantum error correction, describing syndrome extraction on a 3-qubit bit-flip code. Then state the threshold theorem's claim and what 'advantage' must be benchmarked against.
+
+<details>
+<summary>Check your thinking</summary>
+
+Syndromes measure parity without revealing amplitudes, so correction preserves superposition; below threshold, logical error rate falls exponentially with code distance; advantage claims compare against best known classical simulation or algorithm.
+
+</details>
+
 <a name="course-masters"></a>
 ## Master’s · When can a stream processor promise one effect?
 
@@ -501,6 +819,312 @@ In a design review, calculate the backlog and its drain time while arrivals cont
 <summary>Check your thinking</summary>
 
 The initial backlog is 90,000 events. Net drain is 600 per second, so recovery takes 150 seconds under the stated rates. At 1,900 arrivals the backlog grows by 100 per second. Compare durable effects by unique event ID to an independently generated input ledger, including duplicate deliveries; crash before and after commit and between out-of-order completions. A missing or duplicated effect after replay reaches quiescence rejects the claim under test. A finite experiment cannot prove every interleaving or a broker’s retention beyond its tested horizon.
+
+</details>
+
+<a name="course-masters-program-verification-hoare-logic-to-separation-logic"></a>
+## Master’s · Program verification: Hoare logic to separation logic
+
+<a name="course-masters-program-verification-hoare-logic-to-separation-logic-lesson-1"></a>
+### 1. Hoare logic and loop invariants
+
+A Hoare triple {P} C {Q} asserts partial correctness: from P, if C terminates it ends in Q. The loop rule needs an invariant preserved by each iteration, plus a variant for termination; weakest preconditions compute the exact P for a given Q. Verification is proof construction, and the invariant is where all the intelligence lives.
+
+**Try it**
+
+Prove {x = n, n &gt;= 0} while (x &gt; 0) { x := x - 1; y := y + 1 } {y = n} by giving invariant and variant. Then compute wp of 'x := x + 1' for postcondition x &gt; 5 and explain the assignment axiom's substitution direction.
+
+<details>
+<summary>Check your thinking</summary>
+
+Invariant x + y = n and x &gt;= 0, variant x; wp = x + 1 &gt; 5 i.e. x &gt; 4; the axiom substitutes the expression into the postcondition, backwards.
+
+</details>
+
+<a name="course-masters-program-verification-hoare-logic-to-separation-logic-lesson-2"></a>
+### 2. Separation logic and the frame rule
+
+Separation logic adds separating conjunction P * Q: the heap splits into disjoint parts satisfying each. The frame rule, {P} C {Q} implies {P * R} C {Q * R} when C does not touch R's footprint, gives local reasoning: verify a function on its own footprint and compose freely. Concurrent separation logic extends this to shared-state concurrency with permissions.
+
+**Try it**
+
+State the frame rule with its side condition, then verify a linked-list reverse on the list segment predicate, showing how the frame rule lets a caller keep unrelated heap facts. Explain why ordinary Hoare logic struggles with aliasing here.
+
+<details>
+<summary>Check your thinking</summary>
+
+Frame side condition: C modifies no free variable/heap location of R; list reversal preserves the segment predicate with reversed order; Hoare logic needs global aliasing axioms, separation logic makes disjointness syntactic.
+
+</details>
+
+<a name="course-masters-program-verification-hoare-logic-to-separation-logic-lesson-3"></a>
+### 3. Model checking, TLA+ and verified systems
+
+Model checking exhaustively explores finite state spaces against temporal properties (CTL/LTL), with abstraction and symmetry to fight explosion; TLA+ specifies systems as state machines and checks invariants with TLC. Verified systems go further: seL4's refinement proof and CompCert's semantics-preservation theorem are machine-checked. The trade is coverage versus effort: checking finds bugs, proof eliminates classes of them.
+
+**Try it**
+
+Specify a two-process mutex in TLA+ style (states, next-state relation, invariant MutualExclusion) and describe how TLC would find a violation if a step omitted the lock check. Then state what CompCert's correctness theorem guarantees and what it does not (source semantics, not hardware).
+
+<details>
+<summary>Check your thinking</summary>
+
+Invariant: not both in critical section; TLC explores reachable states and reports a counterexample trace; CompCert proves observable behaviour preservation from Cminor/Clights semantics to assembly, assuming hardware correctness.
+
+</details>
+
+<a name="course-masters-type-theory-propositions-as-types"></a>
+## Master’s · Type theory: propositions as types
+
+<a name="course-masters-type-theory-propositions-as-types-lesson-1"></a>
+### 1. Curry-Howard and the lambda calculus
+
+Under Curry-Howard, types are propositions and programs are proofs: implication is function space, conjunction product, disjunction sum. Simply typed lambda calculus is strongly normalising, mirroring consistency of intuitionistic propositional logic. Adding polymorphism (System F) corresponds to second-order logic, and the correspondence turns type-checking into proof-checking.
+
+**Try it**
+
+Give the type and term for modus ponens and for conjunction commutativity, then show a closed term of type ((A -&gt; B) -&gt; A) -&gt; A (Peirce's law) is impossible in the simply typed calculus, explaining via normalisation/consistency.
+
+<details>
+<summary>Check your thinking</summary>
+
+apply : (A -&gt; B) -&gt; A -&gt; B; swap : A * B -&gt; B * A; Peirce's law is classically valid but not intuitionistically provable, and STLC inhabitation matches intuitionistic provability.
+
+</details>
+
+<a name="course-masters-type-theory-propositions-as-types-lesson-2"></a>
+### 2. Dependent types: Pi, Sigma and proof assistants
+
+Dependent types let types mention values: Pi x:A. B(x) is universal quantification, Sigma x:A. B(x) is existence with a witness. In Coq/Lean/Agda, a theorem is a type and its proof a term; tactics are proof-search programs. Vector types indexed by length make out-of-bounds access untypeable, moving bugs from runtime to compile time.
+
+**Try it**
+
+Write the dependent type of 'append' for length-indexed vectors, showing how the result length is computed in the type. Then state what a proof of forall n, n + 0 = n looks like as a term (induction/recursion) and which tactic constructs it.
+
+<details>
+<summary>Check your thinking</summary>
+
+append : Pi n m. Vec A n -&gt; Vec A m -&gt; Vec A (n + m); the proof is a recursive term over n using refl and congruence, built by induction; type-checking validates the proof.
+
+</details>
+
+<a name="course-masters-type-theory-propositions-as-types-lesson-3"></a>
+### 3. Univalence and homotopy type theory
+
+Homotopy type theory reads types as spaces and equalities as paths; the univalence axiom says equivalent types are identical, making 'isomorphic structures interchangeable' a theorem rather than a convention. Higher inductive types define spaces by points and paths (the circle as a point plus a loop). HoTT is both a foundation and a practical library design, implemented in Cubical Agda.
+
+**Try it**
+
+State univalence precisely (equivalence ≃ identity via ua), then explain how the circle's higher-inductive definition gives its loop space and why transport along ua lets you move proofs between equivalent structures.
+
+<details>
+<summary>Check your thinking</summary>
+
+ua : (A ≃ B) -&gt; (A = B); circle = base point + loop constructor; transport along ua maps structures and proofs across equivalences, formalising 'without loss of generality'.
+
+</details>
+
+<a name="course-masters-advanced-complexity-pcp-interactive-proofs-lattice-crypto"></a>
+## Master’s · Advanced complexity: PCP, interactive proofs, lattice crypto
+
+<a name="course-masters-advanced-complexity-pcp-interactive-proofs-lattice-crypto-lesson-1"></a>
+### 1. The PCP theorem and hardness of approximation
+
+PCP says NP = PCP(O(log n), O(1)): every NP proof can be rewritten so a verifier reads constantly many bits, using logarithmic randomness, and catches lies with constant probability. This is the engine behind hardness of approximation: gap-producing reductions turn PCP verifiers into inapproximability results (MAX-3SAT beyond 7/8, CLIQUE beyond n^{1-epsilon}).
+
+**Try it**
+
+State the PCP theorem with its parameters, then explain the gap-intuition: how a verifier's constant soundness error becomes a constant gap between YES and NO instances of an optimisation problem. Name one tight inapproximability result it yields.
+
+<details>
+<summary>Check your thinking</summary>
+
+NP = PCP(log n, 1); gap reduction maps proofs to assignments where satisfying most clauses corresponds to accepting; MAX-3SAT hard to approximate beyond 7/8 + epsilon (Håstad), matching the random-assignment ratio.
+
+</details>
+
+<a name="course-masters-advanced-complexity-pcp-interactive-proofs-lattice-crypto-lesson-2"></a>
+### 2. Interactive proofs: IP = PSPACE and zero knowledge formalised
+
+Interaction plus randomness lets a polynomial-time verifier check PSPACE statements (IP = PSPACE), via arithmetisation and the sum-check protocol. Zero knowledge is defined by simulation: the verifier's view is reproducible without the witness. These results show proof systems are a resource theory, and they underpin modern succinct arguments (SNARKs) used in verifiable computation.
+
+**Try it**
+
+Outline the sum-check protocol for a multivariate polynomial sum over the Boolean hypercube, and explain how arithmetisation turns TQBF into such a sum. Then state the simulation definition of ZK and why it implies witness indistinguishability.
+
+<details>
+<summary>Check your thinking</summary>
+
+Sum-check reduces one variable per round with low-degree tests; TQBF arithmetises quantifiers as products/sums; simulator reproduces the view without witness, so anything learnable from the proof was learnable without it.
+
+</details>
+
+<a name="course-masters-advanced-complexity-pcp-interactive-proofs-lattice-crypto-lesson-3"></a>
+### 3. Lattices and post-quantum foundations
+
+Learning With Errors asks to recover a secret from noisy linear equations; Regev's reduction ties its hardness to worst-case lattice problems (GapSVP), giving average-case security from worst-case assumptions. Lattice schemes (ML-KEM/Kyber, ML-DSA/Dilithium) survive Shor because no quantum polynomial algorithm for lattice problems is known. Security now rests on structured assumptions whose concrete hardness is actively estimated.
+
+**Try it**
+
+Write an LWE sample (a, b = &lt;a, s&gt; + e mod q) and explain why small e makes inversion hard while keeping decryption correct. Then state Regev's worst-case-to-average-case reduction's direction and why it matters for confidence.
+
+<details>
+<summary>Check your thinking</summary>
+
+Without e, linear algebra solves s; with e, the problem is lattice-distance-hard; decryption rounds away e; Regev reduces worst-case GapSVP to average-case LWE, so breaking random instances breaks worst-case lattices.
+
+</details>
+
+<a name="course-masters-systems-research-kernels-networks-and-storage-at-scale"></a>
+## Master’s · Systems research: kernels, networks and storage at scale
+
+<a name="course-masters-systems-research-kernels-networks-and-storage-at-scale-lesson-1"></a>
+### 1. Kernel bypass and the cost of copies
+
+At microsecond scales, kernel crossings, copies and interrupts dominate: DPDK and RDMA move packets and memory directly between user space and NICs, trading safety and portability for latency. Understanding the cost model — copies, context switches, cache misses, TLB shoots — is what lets you choose between kernel networking and bypass honestly.
+
+**Try it**
+
+List the per-packet costs in kernel networking (syscall, copy, softirq, scheduler) and which RDMA/DPDK removes. Then explain one safety or operational cost bypass introduces, and when kernel networking remains the right choice.
+
+<details>
+<summary>Check your thinking</summary>
+
+Bypass removes copies and kernel crossings via polled user-space drivers and zero-copy DMA; costs include lost kernel tooling, isolation and CPU pinning; general-purpose workloads with modest rates stay in-kernel.
+
+</details>
+
+<a name="course-masters-systems-research-kernels-networks-and-storage-at-scale-lesson-2"></a>
+### 2. Time, consensus and global databases
+
+Spanner's TrueTime bounds clock uncertainty with GPS and atomic clocks, turning external consistency into a commit-wait problem: wait out the uncertainty interval and timestamps order correctly across datacentres. Consensus at scale (Paxos groups per shard) plus bounded time gives globally consistent transactions; the design shows physics entering distributed-systems correctness.
+
+**Try it**
+
+Explain commit-wait: why a transaction must wait until its timestamp is certainly in the past before committing, and how TrueTime's epsilon bounds the wait. Then compare with a design using logical clocks only, naming what external consistency loses.
+
+<details>
+<summary>Check your thinking</summary>
+
+Waiting TT.now().earliest &gt; commit timestamp guarantees real-time ordering; epsilon ~ milliseconds bounds latency; logical clocks give causal but not real-time order, so external consistency fails across independent clients.
+
+</details>
+
+<a name="course-masters-systems-research-kernels-networks-and-storage-at-scale-lesson-3"></a>
+### 3. Tail latency, erasure coding and verified infrastructure
+
+Fan-out amplifies tails: a request touching 100 servers sees the max of 100 latencies, so p99 per server becomes p99-of-max for the user; hedged requests and tied queues fight it. Storage uses erasure coding (k data + m parity fragments tolerate m losses) instead of triple replication for cost. Verified infrastructure (seL4, CompCert, IronFleet) shows machine-checked correctness is achievable for real systems, at engineering cost.
+
+**Try it**
+
+Compute the probability a 100-server fan-out exceeds t if each server exceeds t with probability 0.01, and explain hedged requests' effect. Then state an (k=10, m=4) erasure code's storage overhead versus 3-way replication and its failure tolerance.
+
+<details>
+<summary>Check your thinking</summary>
+
+1 - 0.99^100 = 63% chance of at least one slow server; hedging sends a second request after a delay and takes the first answer; 14/10 = 1.4x overhead versus 3x, tolerating 4 fragment losses versus 2 replica losses.
+
+</details>
+
+<a name="course-masters-programming-language-semantics-meaning-as-mathematics"></a>
+## Master’s · Programming language semantics: meaning as mathematics
+
+<a name="course-masters-programming-language-semantics-meaning-as-mathematics-lesson-1"></a>
+### 1. Operational, denotational, axiomatic
+
+Operational semantics defines meaning by evaluation steps (small-step or big-step); denotational semantics maps programs to mathematical objects compositionally; axiomatic semantics gives proof rules. The three must agree: adequacy and full abstraction relate denotations to observable behaviour. Choosing a semantics is choosing which questions your language design can answer.
+
+**Try it**
+
+Give small-step rules for a lambda calculus with call-by-value, then a denotational semantics in domains for the same language, and state what adequacy claims between them. Explain why full abstraction is harder (PCF's parallel-or example).
+
+<details>
+<summary>Check your thinking</summary>
+
+CBV beta-reduces only when argument is a value; denotations are continuous functions on domains; adequacy: denotation bottom iff no termination; PCF's denotational model distinguishes programs observationally equal without parallel-or, breaking full abstraction.
+
+</details>
+
+<a name="course-masters-programming-language-semantics-meaning-as-mathematics-lesson-2"></a>
+### 2. Type soundness: progress and preservation
+
+A type system is sound if well-typed programs never get stuck: progress (a well-typed term is a value or steps) and preservation (steps preserve types). The proof is structural induction over typing derivations, and it is the template for every modern type-system paper. Extensions (subtyping, polymorphism, effects) each require re-proving the two lemmas with new canonical-forms arguments.
+
+**Try it**
+
+Prove progress and preservation for STLC with functions and products, stating the canonical-forms lemma you need. Then explain which lemma breaks if you add a naive 'any' type with unchecked casts, and what runtime check restores soundness.
+
+<details>
+<summary>Check your thinking</summary>
+
+Canonical forms: values of function type are lambdas, of product type pairs; induction on typing gives both lemmas; unchecked casts break preservation, so casts must check at runtime (or be erased only where provably safe).
+
+</details>
+
+<a name="course-masters-programming-language-semantics-meaning-as-mathematics-lesson-3"></a>
+### 3. Compiler correctness and SSA
+
+CompCert proves each compilation pass preserves observable semantics, composing to a whole-compiler theorem; the trusted base shrinks to the semantics and the proof assistant. SSA form makes dataflow explicit (phi nodes at joins), enabling optimisations whose correctness is itself provable via simulation relations. Verified compilation turns 'the compiler probably did the right thing' into a theorem with stated assumptions.
+
+**Try it**
+
+Describe a simulation relation between source and target states for one optimisation (constant folding), and state the forward-simulation theorem that lifts it to whole-program behaviour preservation. Then explain why SSA phi nodes are needed at control-flow joins.
+
+<details>
+<summary>Check your thinking</summary>
+
+Simulation: each source step matches zero or more target steps preserving observables; forward simulation plus determinacy gives behaviour preservation; phi nodes select the value per incoming edge, making definitions unique at joins.
+
+</details>
+
+<a name="course-masters-frontiers-p-vs-np-quantum-advantage-verified-everything"></a>
+## Master’s · Frontiers: P vs NP, quantum advantage, verified everything
+
+<a name="course-masters-frontiers-p-vs-np-quantum-advantage-verified-everything-lesson-1"></a>
+### 1. P vs NP and the three barriers
+
+P vs NP asks whether verification shortcuts exist for all search. Three barriers explain decades of failure: relativisation (oracle worlds disagree), natural proofs (common circuit-lower-bound techniques would break crypto), and algebrisation (arithmetisation extends relativisation). Any successful approach must be non-relativising, non-naturalising and non-algebrising — a severe design constraint, not a vague difficulty.
+
+**Try it**
+
+State each barrier with its authors and the technique it blocks, then classify two proposed approaches (e.g. geometric complexity theory, circuit lower bounds via matrix rigidity) against the barriers. Explain why GCT was hoped to evade natural proofs.
+
+<details>
+<summary>Check your thinking</summary>
+
+Baker-Gill-Solovay relativisation; Razborov-Rudich natural proofs; Aaronson-Wigderson algebrisation; GCT uses representation-theoretic obstructions that are not 'natural' in the technical sense, though its programme has itself hit obstacles.
+
+</details>
+
+<a name="course-masters-frontiers-p-vs-np-quantum-advantage-verified-everything-lesson-2"></a>
+### 2. Quantum advantage: claims and benchmarks
+
+Advantage claims (random-circuit sampling, boson sampling) compare against classical simulation, and classical algorithms keep improving: tensor-network and spoofing results have repeatedly narrowed claimed gaps. Honest benchmarking states the classical baseline, the noise model, and whether the task is useful or merely hard. The frontier is as much about verification of claims as about hardware.
+
+**Try it**
+
+Take one published advantage claim and identify its classical baseline, the verification method used, and one subsequent classical improvement. Then state what would make the claim robust: cross-entropy benchmarking limits and why useful advantage needs a problem with verifiable outputs.
+
+<details>
+<summary>Check your thinking</summary>
+
+Baseline named (e.g. Schrödinger-Feynman or tensor networks); verification via XEB or heavy-output generation; later classical simulators reduced the gap; robust claims need verifiable, useful tasks, not sampling alone.
+
+</details>
+
+<a name="course-masters-frontiers-p-vs-np-quantum-advantage-verified-everything-lesson-3"></a>
+### 3. Reading systems and theory papers; reproducibility
+
+Research computing splits into theory (definitions, theorems, barriers) and systems (design, implementation, evaluation); reading each means different checks: proofs versus benchmarks, assumptions versus workloads. Reproducibility artifacts, open benchmarks and negative results are part of the science; a paper without an artifact or with unstated workloads is a claim, not evidence. Your own work should ship code, data and failure cases.
+
+**Try it**
+
+Choose one recent systems paper and one theory paper; list for each the load-bearing assumption, the evaluation or proof step you would re-run, and what artifact you would demand. Write your own reproducibility checklist for a project you plan.
+
+<details>
+<summary>Check your thinking</summary>
+
+Systems: workload realism, baseline fairness, tail metrics; theory: hypothesis necessity, barrier evasion; checklist includes code, seeds, data versions, hardware, negative results and failure cases.
 
 </details>
 

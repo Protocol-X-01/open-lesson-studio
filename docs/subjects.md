@@ -44,7 +44,7 @@ For a child who is still learning to talk, try [early science with a grown-up](s
 | [Astronomy](subjects/astronomy.md) | [GCSE / Key Stage 4](subjects/astronomy.md#course-ks4) |
 | [Biology](subjects/biology.md) | [GCSE / Key Stage 4](subjects/biology.md#course-ks4) · [GCSE / Key Stage 4](subjects/biology.md#course-ks4-predict-inheritance-and-population-growth) · [Post-16](subjects/biology.md#course-post16) |
 | [Chemistry](subjects/chemistry.md) | [GCSE / Key Stage 4](subjects/chemistry.md#course-ks4) · [GCSE / Key Stage 4](subjects/chemistry.md#course-ks4-explain-rates-energy-and-equilibrium) · [Post-16](subjects/chemistry.md#course-post16) |
-| [Computing](subjects/computing.md) | [Key Stage 1](subjects/computing.md#course-ks1) · [Key Stage 2](subjects/computing.md#course-ks2) · [Key Stage 3](subjects/computing.md#course-ks3) · [GCSE / Key Stage 4](subjects/computing.md#course-ks4) · [GCSE / Key Stage 4](subjects/computing.md#course-ks4-trace-programs-and-represent-data) · [Post-16](subjects/computing.md#course-post16) · [Post-16](subjects/computing.md#course-post16-reason-about-search-correctness) · [Undergraduate](subjects/computing.md#course-undergrad) · [Master’s](subjects/computing.md#course-masters) · [Guided lessons · Computing](subjects/computing.md#guided-computing) |
+| [Computing](subjects/computing.md) | [Key Stage 1](subjects/computing.md#course-ks1) · [Key Stage 2](subjects/computing.md#course-ks2) · [Key Stage 3](subjects/computing.md#course-ks3) · [GCSE / Key Stage 4](subjects/computing.md#course-ks4) · [GCSE / Key Stage 4](subjects/computing.md#course-ks4-trace-programs-and-represent-data) · [Post-16](subjects/computing.md#course-post16) · [Post-16](subjects/computing.md#course-post16-reason-about-search-correctness) · [Undergraduate](subjects/computing.md#course-undergrad) · [Undergraduate](subjects/computing.md#course-undergrad-complexity-p-np-and-reductions) · [Undergraduate](subjects/computing.md#course-undergrad-computability-turing-machines-and-limits) · [Undergraduate](subjects/computing.md#course-undergrad-cryptography-from-rsa-to-zero-knowledge) · [Undergraduate](subjects/computing.md#course-undergrad-distributed-systems-consensus-and-consistency) · [Undergraduate](subjects/computing.md#course-undergrad-learning-theory-why-generalisation-is-possible) · [Undergraduate](subjects/computing.md#course-undergrad-quantum-computing-qubits-shor-and-grover) · [Master’s](subjects/computing.md#course-masters) · [Master’s](subjects/computing.md#course-masters-program-verification-hoare-logic-to-separation-logic) · [Master’s](subjects/computing.md#course-masters-type-theory-propositions-as-types) · [Master’s](subjects/computing.md#course-masters-advanced-complexity-pcp-interactive-proofs-lattice-crypto) · [Master’s](subjects/computing.md#course-masters-systems-research-kernels-networks-and-storage-at-scale) · [Master’s](subjects/computing.md#course-masters-programming-language-semantics-meaning-as-mathematics) · [Master’s](subjects/computing.md#course-masters-frontiers-p-vs-np-quantum-advantage-verified-everything) · [Guided lessons · Computing](subjects/computing.md#guided-computing) |
 | [Design and technology](subjects/design-and-technology.md) | [Key Stage 1](subjects/design-and-technology.md#course-ks1) · [Key Stage 2](subjects/design-and-technology.md#course-ks2) · [Key Stage 3](subjects/design-and-technology.md#course-ks3) · [GCSE / Key Stage 4](subjects/design-and-technology.md#course-ks4) · [Post-16](subjects/design-and-technology.md#course-post16) |
 | [Electronics](subjects/electronics.md) | [GCSE / Key Stage 4](subjects/electronics.md#course-ks4) |
 | [Engineering](subjects/engineering.md) | [GCSE / Key Stage 4](subjects/engineering.md#course-ks4) |
@@ -336,6 +336,12 @@ The live classroom offers a US English display option with approximate American 
 ### Undergraduate
 
 - [Computing · From time intervals to a tested algorithm](subjects/computing.md#course-undergrad)
+- [Computing · Complexity: P, NP and reductions](subjects/computing.md#course-undergrad-complexity-p-np-and-reductions)
+- [Computing · Computability: Turing machines and limits](subjects/computing.md#course-undergrad-computability-turing-machines-and-limits)
+- [Computing · Cryptography: from RSA to zero knowledge](subjects/computing.md#course-undergrad-cryptography-from-rsa-to-zero-knowledge)
+- [Computing · Distributed systems: consensus and consistency](subjects/computing.md#course-undergrad-distributed-systems-consensus-and-consistency)
+- [Computing · Learning theory: why generalisation is possible](subjects/computing.md#course-undergrad-learning-theory-why-generalisation-is-possible)
+- [Computing · Quantum computing: qubits, Shor and Grover](subjects/computing.md#course-undergrad-quantum-computing-qubits-shor-and-grover)
 - [English literature · Whose account are we hearing?](subjects/english-literature.md#course-undergrad)
 - [Geography · Map access beyond straight-line distance](subjects/geography.md#course-undergrad)
 - [Mathematics · Fit a line and interrogate its assumptions](subjects/mathematics.md#course-undergrad)
@@ -352,6 +358,12 @@ The live classroom offers a US English display option with approximate American 
 ### Master’s
 
 - [Computing · When can a stream processor promise one effect?](subjects/computing.md#course-masters)
+- [Computing · Program verification: Hoare logic to separation logic](subjects/computing.md#course-masters-program-verification-hoare-logic-to-separation-logic)
+- [Computing · Type theory: propositions as types](subjects/computing.md#course-masters-type-theory-propositions-as-types)
+- [Computing · Advanced complexity: PCP, interactive proofs, lattice crypto](subjects/computing.md#course-masters-advanced-complexity-pcp-interactive-proofs-lattice-crypto)
+- [Computing · Systems research: kernels, networks and storage at scale](subjects/computing.md#course-masters-systems-research-kernels-networks-and-storage-at-scale)
+- [Computing · Programming language semantics: meaning as mathematics](subjects/computing.md#course-masters-programming-language-semantics-meaning-as-mathematics)
+- [Computing · Frontiers: P vs NP, quantum advantage, verified everything](subjects/computing.md#course-masters-frontiers-p-vs-np-quantum-advantage-verified-everything)
 - [English literature · Edit a text whose witnesses disagree](subjects/english-literature.md#course-masters)
 - [Geography · Whose street is represented in a flood survey?](subjects/geography.md#course-masters)
 - [Mathematics · Inverse problems when a sensor nearly loses a direction](subjects/mathematics.md#course-masters)
