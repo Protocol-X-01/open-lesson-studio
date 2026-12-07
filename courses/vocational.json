@@ -518,5 +518,317 @@
         "check": "Adjustments were marked on the body in wear, transferred to the pattern, and the retest shows the intended improvement in balance or movement."
       }
     ]
+  },
+  {
+    "id": "gardening-adult-small",
+    "subject": "Gardening",
+    "stage": "adult",
+    "title": "Grow food in small spaces",
+    "lessons": [
+      {
+        "title": "Light audit before planting",
+        "teach": "Containers follow sun, not wishes. Track a balcony or windowsill for a day: fruiting crops need six or more hours of direct light, leafy crops manage three to four, and herbs vary. Match the crop to the light you actually have, and rotate pots as the season shifts the sun.",
+        "try": "Log light hourly for one day in your growing spot, then choose three crops that fit the total. Name one crop you will not grow there and why.",
+        "check": "The log shows real hours, chosen crops match them, and the rejected crop's light need exceeds what the spot receives."
+      },
+      {
+        "title": "Containers, compost and water",
+        "teach": "A container is a small reservoir: drainage holes prevent drowned roots, fresh potting compost holds air and water, and mulch slows evaporation. Water deeply until it runs from the base, then let the top few centimetres dry before repeating; daily sprinkles grow shallow, thirsty roots.",
+        "try": "Set up one container with drainage, compost and mulch. Water to run-off, then check moisture daily at finger depth for a week and record when you water again.",
+        "check": "Watering follows the dry-top rule rather than the calendar, run-off occurred at each deep watering, and the plant shows no yellowing from waterlogging."
+      },
+      {
+        "title": "Succession and harvest",
+        "teach": "Small spaces stay productive by succession: sow a few seeds every two weeks instead of a whole packet at once, and harvest leaves and fruits young and often to signal more production. Cut-and-come-again salads and pick-and-pick beans turn one pot into a season of food.",
+        "try": "Plan a eight-week succession for one crop with sow dates and harvest windows, then sow the first batch and label it with date and expected first harvest.",
+        "check": "Sow dates are spaced so harvests overlap without gluts, and the label carries date and window; the first harvest follows the cut-and-come-again rule where applicable."
+      }
+    ]
+  },
+  {
+    "id": "gardening-adult-soil",
+    "subject": "Gardening",
+    "stage": "adult",
+    "title": "Soil, water, light",
+    "lessons": [
+      {
+        "title": "Read your soil by hand",
+        "teach": "Squeeze a moist handful: sand crumbles, clay holds a shiny ribbon, loam holds then breaks. Texture sets water and air behaviour; structure, the crumb arrangement, sets root passage. You cannot change texture cheaply, but organic matter improves structure in every soil type.",
+        "try": "Do the ribbon test on your soil or a sample, name the texture, and write one structural improvement you will make this season with organic matter.",
+        "check": "Texture matches the ribbon behaviour, and the improvement targets structure, such as mulch or compost, rather than pretending to change sand into clay."
+      },
+      {
+        "title": "Water where roots live",
+        "teach": "Frequent light watering trains roots to the surface where heat kills them; deep, less frequent watering drives roots down. Water at the base, not the leaves, to cut disease, and mulch to hold moisture. A hose timer or a simple finger test beats habit every time.",
+        "try": "Compare two pots or beds for two weeks: one light daily sprinkle, one deep twice-weekly base watering with mulch. Record wilt, growth and water used.",
+        "check": "The deep-watered plants show steadier growth and less wilt with less total water, and watering was at the base, not overhead."
+      },
+      {
+        "title": "Feed the soil, not just the plant",
+        "teach": "Synthetic feed feeds the plant now; organic matter feeds the soil life that feeds plants for years. Compost, well-rotted manure and leaf mould build structure and hold nutrients; fresh manure burns roots and ties up nitrogen as it decomposes. Rotate heavy feeders and legumes to balance demand.",
+        "try": "Write a one-year feeding plan for one bed: what organic matter goes on when, which crop follows which, and where a supplemental feed is genuinely needed.",
+        "check": "The plan uses rotted material at sane rates, rotates heavy feeders with legumes or rest, and names a specific deficiency signal for any supplemental feed."
+      }
+    ]
+  },
+  {
+    "id": "gardening-adult-prune",
+    "subject": "Gardening",
+    "stage": "adult",
+    "title": "Prune without harm",
+    "lessons": [
+      {
+        "title": "Know why before you cut",
+        "teach": "Pruning has three honest reasons: remove dead, damaged or diseased wood; shape for structure and light; and manage fruiting wood on species that need it. Cutting without a reason removes flower buds and stresses the plant. Identify the species and its flowering habit first: spring bloomers prune after flowering, summer bloomers before growth.",
+        "try": "Identify one woody plant you own or pass, name its flowering season and one pruning reason, and state the correct pruning window.",
+        "check": "The window matches the flowering habit, and the reason is one of the three honest ones, not habit or tidiness alone."
+      },
+      {
+        "title": "Cut to the collar, clean tools",
+        "teach": "A removal cut goes just outside the branch collar, the swollen ring at the base, which seals the wound; flush cuts and stubs both decay. Angle cuts shed water away from buds. Clean blades between plants, especially after disease, with methylated spirits or a bleach solution, and sharpen so cuts are slices not crushes.",
+        "try": "Make three practice cuts on prunings: a collar removal, an angled bud cut, and a wrong flush cut for comparison. Photograph the collar and name what seals each wound.",
+        "check": "The collar cut leaves the ring intact, the bud cut angles away above a outward bud, and tools were cleaned between plants in your plan."
+      },
+      {
+        "title": "Less is more, and safety",
+        "teach": "Never remove more than a quarter of live crown in one year; heavy topping starves roots and sprouts weak water shoots. Work from stable ground, never a ladder with a saw in hand, and treat any limb near power lines as a job for the utility's crew, not for you. Restraint and respect are pruning skills.",
+        "try": "Audit a planned prune: estimate the live crown percentage you will remove, list your stable access, and flag any limb within reach of lines or structures as a professional job.",
+        "check": "Removal stays under a quarter, access is stable and two-handed-free where needed, and line-adjacent limbs are delegated, not attempted."
+      }
+    ]
+  },
+  {
+    "id": "botany-adult-structure",
+    "subject": "Botany",
+    "stage": "adult",
+    "title": "Read a plant's structure",
+    "lessons": [
+      {
+        "title": "Root, stem, leaf, flower",
+        "teach": "Every vascular plant is four systems doing four jobs: roots anchor and absorb, stems transport and support, leaves capture light and exchange gas, flowers reproduce. Learning to name each part on a real plant turns a green blur into a machine you can reason about.",
+        "try": "Take one whole weed or herb with root intact. Label root, stem, leaf, node, internode and any flower or bud, and state each part's job in one line.",
+        "check": "All six labels sit on the correct structures, including node versus internode, and each job line matches transport, support, capture or reproduction."
+      },
+      {
+        "title": "Leaves tell the strategy",
+        "teach": "Leaf form is a strategy: broad thin leaves maximise light in shade, needles and scales cut water loss, succulents store it, and hairs or wax reflect heat. Venation hints at lineage: parallel veins usually monocots, netted veins usually eudicots. Read the leaf and you can guess the habitat.",
+        "try": "Collect three leaves from different plants. For each, name form, venation and the habitat strategy it suggests, then check your guess against where the plant actually grows.",
+        "check": "Form and venation are named correctly, and at least two habitat guesses match the real growing conditions, with misses explained honestly."
+      },
+      {
+        "title": "Flowers and fruit as evidence",
+        "teach": "Flower parts count and arrangement separate families: petal number, symmetry, stamen fusion. Fruit type records the ovary's fate: berry, capsule, nut, drupe. These are the characters keys use, so observing them precisely is the entry ticket to identification rather than guesswork.",
+        "try": "Dissect one flower with a pin: count sepals, petals, stamens, and note symmetry and ovary position. Sketch and label it, then name one family character you observed.",
+        "check": "Counts and symmetry are recorded from the actual flower, the sketch labels match, and the family character is one you truly saw, not one you assumed."
+      }
+    ]
+  },
+  {
+    "id": "botany-post16-trees",
+    "subject": "Botany",
+    "stage": "post16",
+    "title": "Identify local trees",
+    "lessons": [
+      {
+        "title": "Keys, not guesses",
+        "teach": "Identification is a decision path: opposite or alternate leaves, simple or compound, margin and venation, then buds, bark and fruit. A dichotomous key forces observable choices at each step; a photo app gives a guess with no reasoning. Use the key first and the app as a cross-check.",
+        "try": "Key out one tree with a written or online dichotomous key, recording every choice and the character you observed for it. Cross-check with a photo app and note agreement or conflict.",
+        "check": "Every key step cites an observed character, and any conflict with the app is resolved by re-observing, not by preferring the app."
+      },
+      {
+        "title": "Winter characters",
+        "teach": "Leaves fall but identity remains: bud arrangement and shape, leaf scars, bark pattern, lenticels and persistent fruit carry the same information in winter. Learning twig characters makes you a year-round observer and separates look-alikes such as ash and maple by opposite versus alternate buds.",
+        "try": "Photograph and sketch one twig in bud: arrangement, shape, colour, scars. Key it using winter characters only, then confirm against a summer leaf photo of the same tree.",
+        "check": "The winter key result matches the summer confirmation, and the sketch shows arrangement and scars clearly enough for another person to repeat the key."
+      },
+      {
+        "title": "Record and verify",
+        "teach": "A record is evidence: species, location, date, habitat, photographs of the characters used, and your confidence. Submitting to a local recording scheme with vouchers or photos lets verifiers correct you, which is how amateur observation becomes science rather than anecdote.",
+        "try": "Write one full record for your identified tree, including the character photos and a confidence note, and find the local or national recording scheme that would accept it.",
+        "check": "The record carries all fields plus character photos, confidence is stated honestly, and the named scheme actually accepts tree records from your area."
+      }
+    ]
+  },
+  {
+    "id": "botany-adult-seeds",
+    "subject": "Botany",
+    "stage": "adult",
+    "title": "Seeds and dispersal",
+    "lessons": [
+      {
+        "title": "Seed as a packed survival kit",
+        "teach": "A seed is an embryo with food and a coat: cotyledons store or absorb food, the radicle becomes root, the plumule becomes shoot, and the coat controls water entry. Dormancy is a timing device, broken by cold, scarification, light or fire depending on species, matching germination to a survivable season.",
+        "try": "Soak and open one large seed, such as a bean. Label coat, cotyledons, radicle and plumule, and name the dormancy break its species needs in the wild.",
+        "check": "All four parts are labelled on the real seed, and the dormancy mechanism matches the species, such as cold stratification for many temperate trees."
+      },
+      {
+        "title": "Dispersal syndromes",
+        "teach": "Seed shape predicts travel: wings and plumes for wind, hooks and barbs for fur, fleshy fruit for gut passage, buoyant coats for water, and ballistic pods for self-launch. Reading the syndrome tells you where a plant can reach next, which explains invasion patterns and garden weeds alike.",
+        "try": "Collect five seeds or fruits and assign each a dispersal syndrome with the visible evidence. Predict one place each could reach from your street and justify it.",
+        "check": "Each syndrome cites a real structure, and predictions follow from it, such as hooks reaching a dog-walk route rather than a distant field."
+      },
+      {
+        "title": "Test germination honestly",
+        "teach": "A germination test is a small experiment: counted seeds, damp paper, controlled temperature, daily counts, and a stated percentage at a fixed day. Compare treatments, such as cold-stratified versus not, with equal counts and the same conditions otherwise, so the difference means something.",
+        "try": "Run a ten-seed versus ten-seed germination test with one treatment difference. Count daily for a week and report percentages at day seven with your conditions stated.",
+        "check": "Counts and conditions are recorded daily, percentages are computed from the stated denominators, and the conclusion respects the small sample size."
+      }
+    ]
+  },
+  {
+    "id": "cooking-adult-week",
+    "subject": "Cooking",
+    "stage": "adult",
+    "title": "Cook a balanced week",
+    "lessons": [
+      {
+        "title": "Plan from what you have",
+        "teach": "A week of cooking starts with an inventory, not a recipe: list protein, vegetables, grains and flavour bases already in the cupboard, then plan meals that use them before buying more. Balance across the week, not each plate: vary protein sources, include vegetables at most meals, and keep one flexible leftovers night.",
+        "try": "Inventory your kitchen and plan five dinners using at least two existing items each, with one leftovers night. Write the shopping list of only what is missing.",
+        "check": "Every dinner uses existing stock, the list contains only gaps, and the week varies protein and includes vegetables at four or more meals."
+      },
+      {
+        "title": "Batch the slow, quick the fresh",
+        "teach": "Time is the real constraint: batch-cook grains, beans and sauces once, then assemble quick fresh meals around them. Cooked rice and beans keep three to four days chilled or months frozen; cool fast in shallow containers and reheat once, piping hot throughout, to stay on the safe side of bacterial growth.",
+        "try": "Batch one grain and one protein or bean on a free hour, portion and label with dates, then assemble two different ten-minute meals from them during the week.",
+        "check": "Portions are cooled shallow and fast, labelled, and used within four days or frozen; reheats reach piping hot throughout and happen once only."
+      },
+      {
+        "title": "Season, taste, adjust",
+        "teach": "Recipes are maps; tasting is navigation. Salt amplifies, acid brightens, fat rounds, heat wakes, and a pinch of sugar balances excess acid. Taste at each stage and adjust one element at a time, writing what you changed so the dish becomes yours and repeatable.",
+        "try": "Cook one simple soup or sauce and adjust it in three single-element steps, tasting and noting after each. Record the final balance in your own words.",
+        "check": "Each step changed one element with a tasted reason, and the note records a repeatable balance rather than a vague 'season to taste'."
+      }
+    ]
+  },
+  {
+    "id": "cooking-adult-knife",
+    "subject": "Cooking",
+    "stage": "adult",
+    "title": "Knife skills and safety",
+    "lessons": [
+      {
+        "title": "Grip, claw and board",
+        "teach": "Control comes from grip and guide: pinch the blade between thumb and forefinger, curl the guiding hand into a claw with knuckles forward of fingertips, and stabilise the board with a damp cloth. A sharp knife is safer than a dull one because it needs less force and slips less.",
+        "try": "Set up board, grip and claw, then slice one onion or potato into even pieces at a slow, deliberate pace. Check piece evenness and that no fingertip passed the knuckle line.",
+        "check": "Pieces are roughly even, the claw kept fingertips behind knuckles throughout, and the board did not shift during cutting."
+      },
+      {
+        "title": "Cuts that cook evenly",
+        "teach": "Even size is even cooking: a fine dice for quick sautes, a larger dice for stews, batons for roasting. Cut flat faces first so pieces sit stable, then slice, then dice; stable food is safe food. Match the cut to the cooking time so nothing burns while waiting for the thick piece.",
+        "try": "Produce three cuts from one vegetable: fine dice, medium dice and batons, each from a stable flat face. Time a saute of the fine dice and note doneness spread.",
+        "check": "Each cut is uniform within itself, started from a flat stable face, and the saute shows even doneness across the fine dice."
+      },
+      {
+        "title": "Cross-contamination and care",
+        "teach": "Separate raw meat boards from ready-to-eat boards, wash hands and tools between tasks, and never put cooked food back on a raw-meat plate. Wash knives by hand immediately, dry them, and store edge-protected; a knife in a soapy sink is a hidden blade waiting for a hand.",
+        "try": "Write your kitchen's cross-contamination rules for one meal involving raw chicken and a salad, including board order, hand washes and plate swaps, then audit your knife storage.",
+        "check": "The rule set separates raw and ready paths with named wash points and plate swaps, and knife storage protects edges and hides no blade in water."
+      }
+    ]
+  },
+  {
+    "id": "cooking-adult-label",
+    "subject": "Cooking",
+    "stage": "adult",
+    "title": "Read a label",
+    "lessons": [
+      {
+        "title": "Serving size is the trick",
+        "teach": "Every number on a nutrition panel is per stated serving, and servings per pack are often optimistic. Multiply to the amount you actually eat before comparing products; a 'low sugar' yoghurt eaten as three servings is not low sugar. Compare per 100 g for product-to-product honesty.",
+        "try": "Take two similar products and your real portion size. Compute energy, sugar and salt for your portion of each, then rank them per 100 g and per portion.",
+        "check": "Portion maths uses your real amount, and the ranking can differ between per-100 g and per-portion views with the difference explained."
+      },
+      {
+        "title": "Ingredient order and names",
+        "teach": "Ingredients list by weight descending, so the first three tell you what the product mostly is. Sugar hides under many names, and 'whole grain' claims need the word whole at the front of the grain ingredient. Additives are not automatically bad, but their position tells you how much is there.",
+        "try": "Read three packaged foods: name the top three ingredients, count the sugar aliases, and check any whole-grain claim against the actual ingredient wording.",
+        "check": "Top-three lists match the label order, sugar aliases are counted across names, and a whole-grain claim is verified or flagged as marketing."
+      },
+      {
+        "title": "Dates, storage and waste",
+        "teach": "Use-by is safety on perishables; best-before is quality on stable foods. Storage instructions are part of the date's validity: a chilled chain broken at the shop or in your car shortens real life. Plan first-in-first-out at home and freeze before use-by, not after, to cut waste safely.",
+        "try": "Audit your fridge and cupboard: list items by date type, flag anything stored against its label instruction, and set a first-in-first-out order plus two freeze-before-date candidates.",
+        "check": "Use-by and best-before are distinguished correctly, storage breaches are flagged, and freezing is scheduled before use-by dates, not after."
+      }
+    ]
+  },
+  {
+    "id": "photography-adult-light",
+    "subject": "Photography",
+    "stage": "adult",
+    "title": "Light and exposure",
+    "lessons": [
+      {
+        "title": "Three controls, one balance",
+        "teach": "Exposure is aperture, shutter and ISO trading against each other: aperture sets depth of field, shutter sets motion blur, ISO sets noise. Doubling one stop of light lets you halve another. Decide which visual effect matters first, then balance the other two around it.",
+        "try": "Photograph one scene three ways: shallow depth, frozen motion, and low-noise, keeping exposure equivalent by compensating stops. Note the settings for each.",
+        "check": "All three frames are similarly exposed, each prioritises its named effect, and the stop compensation between settings is arithmetically consistent."
+      },
+      {
+        "title": "Read the light's direction",
+        "teach": "Direction shapes subject: front light flattens, side light models texture, back light rims and silhouettes. Quality matters too: small sources give hard edges, large diffuse sources give soft wraps. Move yourself or the subject before reaching for flash; the sun is a free studio light.",
+        "try": "Portray one object or person under front, side and back light at the same exposure. Name what each direction reveals or hides, and choose the best for your intent.",
+        "check": "The three frames differ visibly in modelling and mood, and your choice names a revealed texture or shape that matches your stated intent."
+      },
+      {
+        "title": "Meter for the important tone",
+        "teach": "Camera meters average a scene toward middle grey, so snow goes grey and black cats go grey. Meter or expose-compensate for the tone that must be right: plus compensation for bright scenes, minus for dark ones, or spot-meter the face. Check the histogram for clipped highlights you cannot recover.",
+        "try": "Shoot a bright and a dark scene with default metering, then with compensation or spot metering. Compare histograms and name which clipping you avoided.",
+        "check": "Compensated frames hold the important tone, histograms show reduced clipping, and you can state the direction of compensation for each scene type."
+      }
+    ]
+  },
+  {
+    "id": "photography-adult-compose",
+    "subject": "Photography",
+    "stage": "adult",
+    "title": "Compose with intent",
+    "lessons": [
+      {
+        "title": "Subtract before you add",
+        "teach": "Composition is mostly removal: step closer, change angle, wait for a cleaner background, or crop later. Every element in frame competes for attention; if it does not serve the subject, it taxes it. Ask what the picture is about in one sentence, then delete everything that contradicts it.",
+        "try": "Take one snapshot, then make three improved frames by subtraction only: closer, lower or higher angle, cleaner background. Write the one-sentence subject for each.",
+        "check": "Each improvement removed or avoided a distraction without adding props, and the one-sentence subject is clearer in the later frames."
+      },
+      {
+        "title": "Lines, layers, balance",
+        "teach": "Leading lines guide the eye to the subject; foreground, middle and background layers give depth; visual weight balances across the frame like a scale. Rules of thirds are a starting grid, not a law: place the subject where the lines and weights agree, then break the grid on purpose.",
+        "try": "Compose one scene using a leading line and three layers, then a second frame balancing two unequal weights off-centre. Sketch the weight diagram for each.",
+        "check": "The line genuinely terminates at the subject, three distinct depth layers exist, and the weight diagram explains the off-centre balance."
+      },
+      {
+        "title": "Moment and patience",
+        "teach": "In living scenes the moment is the composition: a gesture, a glance, a gap in traffic. Pre-focus and pre-frame, then wait; burst mode is a net, not a strategy. Anticipation beats reaction, so study the rhythm of the scene before raising the camera.",
+        "try": "Choose a living scene, predict one recurring moment, pre-frame for it, and capture five attempts. Select the best and name what the waiting bought you.",
+        "check": "The selected frame shows the predicted moment cleanly, and your note names a specific gain from anticipation, such as a clean background gap or a gesture peak."
+      }
+    ]
+  },
+  {
+    "id": "photography-post16-edit",
+    "subject": "Photography",
+    "stage": "post16",
+    "title": "Edit honestly",
+    "lessons": [
+      {
+        "title": "Global before local",
+        "teach": "Edit in order: exposure and white balance first, then tone curve, then colour, then local adjustments, then crop and sharpen last. Global fixes change what local work needs; sharpening before cropping wastes it. Keep a non-destructive workflow so every step stays reversible and reviewable.",
+        "try": "Edit one raw or jpeg through the ordered pipeline in any editor, keeping layers or history. Export two versions: your edit and a global-only edit, and compare.",
+        "check": "The pipeline order is respected, the workflow is non-destructive, and the comparison shows what local work added beyond global correction."
+      },
+      {
+        "title": "Colour with a reference",
+        "teach": "Screens lie and eyes adapt: calibrate or at least reference a known grey and a known skin tone, and judge colour against them, not against memory. Saturation is a spice: raise it until you notice it, then back off a third. Consistent colour is a discipline, not a filter.",
+        "try": "Edit two images of the same scene under different light to a consistent look using a grey or skin reference. Show the reference crops side by side as evidence.",
+        "check": "The reference tones match across the two edits within visible tolerance, and saturation was backed off from the first noticeable level."
+      },
+      {
+        "title": "Disclosure and trust",
+        "teach": "Editing crosses from craft to deception when it changes factual content: adding or removing objects, altering bodies, compositing scenes presented as real. Journalistic and documentary work discloses manipulation; artistic work may invent but should not pass as record. State your own rule before you publish.",
+        "try": "Write your personal editing disclosure rule in three lines, then apply it to one edited image you plan to share, adding a caption or note where the rule requires.",
+        "check": "The rule distinguishes correction from content change, and the shared image carries the disclosure your rule demands, or a stated reason it needs none."
+      }
+    ]
   }
 ]

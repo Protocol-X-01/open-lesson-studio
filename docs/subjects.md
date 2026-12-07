@@ -109,9 +109,13 @@ For a child who is still learning to talk, try [early science with a grown-up](s
 
 | Subject | Available courses and lessons |
 | --- | --- |
+| [Botany](subjects/botany.md) | [Post-16](subjects/botany.md#course-post16) · [undefined](subjects/botany.md#course-adult) · [undefined](subjects/botany.md#course-adult-seeds-and-dispersal) |
 | [Coaching](subjects/coaching.md) | [Post-16](subjects/coaching.md#course-post16) · [undefined](subjects/coaching.md#course-adult) · [undefined](subjects/coaching.md#course-adult-include-every-player) |
+| [Cooking](subjects/cooking.md) | [undefined](subjects/cooking.md#course-adult) · [undefined](subjects/cooking.md#course-adult-knife-skills-and-safety) · [undefined](subjects/cooking.md#course-adult-read-a-label) |
 | [Crafts](subjects/crafts.md) | [undefined](subjects/crafts.md#course-adult) · [undefined](subjects/crafts.md#course-adult-weave-a-paper-basket) · [undefined](subjects/crafts.md#course-adult-make-a-card-worth-keeping) |
 | [DIY and home maintenance](subjects/diy-and-home-maintenance.md) | [undefined](subjects/diy-and-home-maintenance.md#course-adult) · [undefined](subjects/diy-and-home-maintenance.md#course-adult-hang-a-shelf-safely) · [undefined](subjects/diy-and-home-maintenance.md#course-adult-paint-a-room-well) |
+| [Gardening](subjects/gardening.md) | [undefined](subjects/gardening.md#course-adult) · [undefined](subjects/gardening.md#course-adult-soil-water-light) · [undefined](subjects/gardening.md#course-adult-prune-without-harm) |
+| [Photography](subjects/photography.md) | [Post-16](subjects/photography.md#course-post16) · [undefined](subjects/photography.md#course-adult) · [undefined](subjects/photography.md#course-adult-compose-with-intent) |
 | [Sewing and textiles](subjects/sewing-and-textiles.md) | [undefined](subjects/sewing-and-textiles.md#course-adult) · [undefined](subjects/sewing-and-textiles.md#course-adult-run-a-straight-seam) · [undefined](subjects/sewing-and-textiles.md#course-adult-read-a-pattern) |
 | [Woodwork](subjects/woodwork.md) | [undefined](subjects/woodwork.md#course-adult) · [undefined](subjects/woodwork.md#course-adult-a-joint-that-holds) · [undefined](subjects/woodwork.md#course-adult-finish-and-protect) |
 
@@ -255,6 +259,7 @@ The live classroom offers a US English display option with approximate American 
 ### Post-16
 
 - [Biology · Model inheritance in a population](subjects/biology.md#course-post16)
+- [Botany · Identify local trees](subjects/botany.md#course-post16)
 - [Chemistry · Quantify amount, energy and rate](subjects/chemistry.md#course-post16)
 - [Coaching · Plan a safe session](subjects/coaching.md#course-post16)
 - [Computing · Reason about search correctness](subjects/computing.md#course-post16)
@@ -267,6 +272,7 @@ The live classroom offers a US English display option with approximate American 
 - [Mathematics · Model change with a derivative](subjects/mathematics.md#course-post16)
 - [Mathematics · Accumulate change with an integral](subjects/mathematics.md#course-post16-accumulate-change-with-an-integral)
 - [Mathematics · Prepare for the SAT and ACT (US)](subjects/mathematics.md#course-post16-prepare-for-the-sat-and-act-us)
+- [Photography · Edit honestly](subjects/photography.md#course-post16)
 - [Physical education · Coach a small-sided game](subjects/physical-education.md#course-post16)
 - [Physics · Model motion with forces and energy](subjects/physics.md#course-post16)
 - [Science · Calibrate an instrument](subjects/science.md#course-post16)
@@ -274,14 +280,24 @@ The live classroom offers a US English display option with approximate American 
 <a name="stage-adult"></a>
 ### undefined
 
+- [Botany · Read a plant's structure](subjects/botany.md#course-adult)
+- [Botany · Seeds and dispersal](subjects/botany.md#course-adult-seeds-and-dispersal)
 - [Coaching · Watch, listen, feedback](subjects/coaching.md#course-adult)
 - [Coaching · Include every player](subjects/coaching.md#course-adult-include-every-player)
+- [Cooking · Cook a balanced week](subjects/cooking.md#course-adult)
+- [Cooking · Knife skills and safety](subjects/cooking.md#course-adult-knife-skills-and-safety)
+- [Cooking · Read a label](subjects/cooking.md#course-adult-read-a-label)
 - [Crafts · Clay pinch pots](subjects/crafts.md#course-adult)
 - [Crafts · Weave a paper basket](subjects/crafts.md#course-adult-weave-a-paper-basket)
 - [Crafts · Make a card worth keeping](subjects/crafts.md#course-adult-make-a-card-worth-keeping)
 - [DIY and home maintenance · Fix a dripping tap](subjects/diy-and-home-maintenance.md#course-adult)
 - [DIY and home maintenance · Hang a shelf safely](subjects/diy-and-home-maintenance.md#course-adult-hang-a-shelf-safely)
 - [DIY and home maintenance · Paint a room well](subjects/diy-and-home-maintenance.md#course-adult-paint-a-room-well)
+- [Gardening · Grow food in small spaces](subjects/gardening.md#course-adult)
+- [Gardening · Soil, water, light](subjects/gardening.md#course-adult-soil-water-light)
+- [Gardening · Prune without harm](subjects/gardening.md#course-adult-prune-without-harm)
+- [Photography · Light and exposure](subjects/photography.md#course-adult)
+- [Photography · Compose with intent](subjects/photography.md#course-adult-compose-with-intent)
 - [Sewing and textiles · Mend a tear](subjects/sewing-and-textiles.md#course-adult)
 - [Sewing and textiles · Run a straight seam](subjects/sewing-and-textiles.md#course-adult-run-a-straight-seam)
 - [Sewing and textiles · Read a pattern](subjects/sewing-and-textiles.md#course-adult-read-a-pattern)
