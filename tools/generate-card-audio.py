@@ -1,4 +1,4 @@
-"""Regenerate the bundled English, Spanish and Mandarin MP3 word recordings with local eSpeak and FFmpeg.
+"""Regenerate the bundled English, Spanish, Mandarin, Hindi, Brazilian Portuguese, Italian and Japanese MP3 word recordings with local eSpeak and FFmpeg.
 
 Pass language codes (en es zh) to regenerate only those languages; clips for the
 other languages already in first-card-audio.js are preserved byte-for-byte. With
@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 decks = json.loads(subprocess.check_output(
     ['node', '-p', "JSON.stringify(require('./flashcards.js'))"], cwd=ROOT
 ))
-voices = {'en': 'en-gb', 'es': 'es', 'zh': 'cmn'}
+voices = {'en': 'en-gb', 'es': 'es', 'zh': 'cmn', 'hi': 'hi', 'pt-BR': 'pt-br', 'it': 'it', 'ja': 'ja'}
 selected = [arg for arg in sys.argv[1:] if arg in voices] or list(voices)
 words = sorted({
     (language, card['words'][language])
