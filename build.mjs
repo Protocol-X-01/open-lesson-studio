@@ -93,7 +93,7 @@ function requireToken(source, token) {
   }
 }
 
-export function renderPage({ template, styles, leavesStyles, profilesCss, stageCss, profiles, app, leavesApp, worksheet, studyQuestions, tutorClient = '', stageArt, stage, voicePlayer, lessonSpeech, earlyLessonAudio = {}, voices = {}, libraryUI, cardAudio, cardStyles, cards, portraits, curriculum, library = {courses: [], books: []}, locale = '' }) {
+export function renderPage({ template, styles, leavesStyles, profilesCss, stageCss, profiles, app, leavesApp, worksheet, studyQuestions, tutorClient = '', stageArt, stage, voicePlayer, lessonSpeech, earlyLessonAudio = {}, lessonVoiceFiles = {}, voices = {}, libraryUI, cardAudio, cardStyles, cards, portraits, curriculum, library = {courses: [], books: []}, locale = '' }) {
   validateCurriculum(curriculum);
   if (portraits.length <= 12 || portraits.toString('ascii', 0, 4) !== 'RIFF' ||
       portraits.toString('ascii', 8, 12) !== 'WEBP' || portraits.readUInt32LE(4) !== portraits.length - 8) {
@@ -103,6 +103,7 @@ export function renderPage({ template, styles, leavesStyles, profilesCss, stageC
   const js = [locale, 'const schoolLibrary = ' + scriptLiteral(library) + ';', 'const studioTeacherIntroductions = schoolLibrary.teachers || {};',
     'const studioTeacherVoices = ' + scriptLiteral(voices) + ';', voicePlayer,
     'const studioEarlyLessonAudio = ' + scriptLiteral(earlyLessonAudio) + ';',
+    'const studioLessonVoiceFiles = ' + scriptLiteral(lessonVoiceFiles) + ';',
     profiles, cardAudio, cards, libraryUI, app, leavesApp, worksheet, studyQuestions, tutorClient, stageArt, stage, lessonSpeech].filter(Boolean).join('\n;\n');
   if (/<\/style\b/i.test(css) || /<\/script\b|<!--/i.test(js)) {
     throw new Error('Inline source contains an unsafe HTML delimiter');
@@ -154,7 +155,14 @@ export async function buildPage() {
       ));
     }
   }
-  return renderPage({ ...Object.fromEntries(sources), portraits, curriculum, library, voices, earlyLessonAudio });
+  const lessonVoiceFiles = {};
+  const voiceDir = new URL('assets/lesson-voices/', root);
+  try {
+    for (const name of (await readdir(voiceDir)).filter(n => n.endsWith('.mp3')).sort()) {
+      lessonVoiceFiles[name.slice(0, -4)] = 'assets/lesson-voices/' + name;
+    }
+  } catch {}
+  return renderPage({ ...Object.fromEntries(sources), portraits, curriculum, library, voices, earlyLessonAudio, lessonVoiceFiles });
 }
 
 if (process.argv[1] && pathToFileURL(resolve(process.argv[1])).href === import.meta.url) {

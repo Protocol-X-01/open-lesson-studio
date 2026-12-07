@@ -67,6 +67,7 @@
     session.abort.abort();
     if (session.source) { try { session.source.stop(); } catch {} }
     session.context?.close().catch(() => {});
+    if (session.device) window.speechSynthesis?.cancel();
     if (session.button) {
       session.button.lastElementChild.textContent = labels.get(session.button);
       session.button.setAttribute('aria-pressed', 'false');
@@ -87,11 +88,32 @@
       source.start();
     });
   }
+  function readWithDeviceVoice(session, parts, output) {
+    const synth = window.speechSynthesis;
+    session.device = true;
+    const texts = parts.filter(Boolean);
+    let i = 0;
+    const next = () => {
+      if (playing !== session) return;
+      if (i >= texts.length) { stopReading(); output.textContent = 'Finished reading.'; return; }
+      const utterance = new SpeechSynthesisUtterance(texts[i++]);
+      utterance.lang = 'en-GB';
+      utterance.onend = next;
+      utterance.onerror = next;
+      output.textContent = 'Reading with this device’s voice.';
+      synth.speak(utterance);
+    };
+    session.abort.signal.addEventListener('abort', () => synth.cancel(), {once: true});
+    next();
+  }
   async function read(scope, button, parts, clip = '', feedback = false) {
     if (!feedback && button && playing?.button === button) { stopReading(); return; }
     stopReading();
     const output = scope === 'review' ? status : button?.closest('.hero') ? id('hero-speech-status') : id(scope + '-speech-status');
-    if (!clip && !local) { setupMessage(output, 'You can hear this in the voice classroom.'); return; }
+    if (!clip && !local) {
+      if (window.speechSynthesis) { readWithDeviceVoice(session, parts, output); return; }
+      setupMessage(output, 'You can hear this in the voice classroom.'); return;
+    }
     if (!AudioPlayer) { output.textContent = 'This browser cannot play classroom audio.'; return; }
     ownAudio();
     const session = {scope, button, output, abort:new AbortController(), context:null, source:null};
@@ -106,8 +128,12 @@
       const passages = clip ? [clip] : chunks(parts);
       for (const passage of passages) {
         let bytes;
-        if (clip) {
+        if (clip.startsWith('data:')) {
           bytes = Uint8Array.from(atob(clip.slice(clip.indexOf(',') + 1)), c => c.charCodeAt(0)).buffer;
+        } else if (clip) {
+          const response = await fetch(clip, {signal: session.abort.signal});
+          if (!response.ok) throw new Error('The classroom voice file is missing.');
+          bytes = await response.arrayBuffer();
         } else {
           const response = await fetch('/api/speech/speak', {method:'POST', headers:{'Content-Type':'application/json'},
             body:JSON.stringify({teacher, text:passage}), signal:session.abort.signal, cache:'no-store', redirect:'error'});
@@ -131,10 +157,22 @@
     const kind = button.dataset.readLesson;
     const scope = kind.startsWith('course') ? 'course' : kind === 'story' ? 'story' : 'guided';
     const path = kind === 'course' ? window.studioLibrary.tutorContext().subject.slice('course/'.length) : '';
-    const clip = studioEarlyLessonAudio[path]?.[words('teacher-name')];
+    const clip = studioEarlyLessonAudio[path]?.[words('teacher-name')] || bundledClip(kind, path);
     if (scope === 'guided') readFeedback = local && playing?.button !== button;
     read(scope, button, scriptFor(kind), clip);
   }));
+  const slugKey = value => value.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  function bundledClip(kind, path) {
+    if (kind === 'course' && path) {
+      const cut = path.lastIndexOf('/');
+      const key = 'c__' + slugKey(path.slice(0, cut)) + '__' + path.slice(cut + 1);
+      return studioLessonVoiceFiles[key] || '';
+    }
+    if (kind === 'guided') {
+      return studioLessonVoiceFiles['u__' + id('subject-picker').value + '__' + id('level').value] || '';
+    }
+    return '';
+  }
 
   function releaseMic(session) {
     clearTimeout(session.timer);

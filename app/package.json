@@ -5,7 +5,7 @@
   "description": "Native wrapper for the Open Lesson Studio offline classroom",
   "scripts": {
     "tauri": "tauri",
-    "stage": "node -e \"require('fs').mkdirSync('dist',{recursive:true});require('fs').copyFileSync('../index.html','dist/index.html')\""
+    "stage": "node -e \"const fs=require('fs');fs.mkdirSync('dist/assets/lesson-voices',{recursive:true});fs.copyFileSync('../index.html','dist/index.html');for(const f of fs.existsSync('../assets/lesson-voices')?fs.readdirSync('../assets/lesson-voices'):[])fs.copyFileSync('../assets/lesson-voices/'+f,'dist/assets/lesson-voices/'+f)\""
   },
   "devDependencies": {
     "@tauri-apps/cli": "^2"
