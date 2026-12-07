@@ -6,7 +6,7 @@ Choose a subject to read its complete lessons on GitHub. Each course has three a
 
 [Project home](../README.md) · [Stories in nine languages](reading.md) · [Browse by stage](#by-stage)
 
-[Early development](#early-development) · [English, literature and languages](#english-literature-and-languages) · [Mathematics, science and technology](#mathematics-science-and-technology) · [People, places and society](#people-places-and-society) · [Arts and performance](#arts-and-performance) · [Everyday life and wellbeing](#everyday-life-and-wellbeing) · [Thinking and research](#thinking-and-research)
+[Early development](#early-development) · [English, literature and languages](#english-literature-and-languages) · [Mathematics, science and technology](#mathematics-science-and-technology) · [People, places and society](#people-places-and-society) · [Arts and performance](#arts-and-performance) · [Everyday life and wellbeing](#everyday-life-and-wellbeing) · [Thinking and research](#thinking-and-research) · [Further subjects](#further-subjects)
 
 For a child who is still learning to talk, try [early science with a grown-up](subjects/science.md#course-early) or [play with light, movement and sound](subjects/physics.md#course-early). Pointing, listening and watching are ways to join in.
 
@@ -91,7 +91,7 @@ For a child who is still learning to talk, try [early science with a grown-up](s
 | [Business](subjects/business.md) | [GCSE / Key Stage 4](subjects/business.md#course-ks4) |
 | [Everyday skills](subjects/everyday-skills.md) | [Key Stage 1](subjects/everyday-skills.md#course-ks1) · [Key Stage 2](subjects/everyday-skills.md#course-ks2) · [Key Stage 3](subjects/everyday-skills.md#course-ks3) · [GCSE / Key Stage 4](subjects/everyday-skills.md#course-ks4) · [Post-16](subjects/everyday-skills.md#course-post16) · [Guided lessons · Practical skills](subjects/everyday-skills.md#guided-practical-skills) |
 | [Food preparation and nutrition](subjects/food-preparation-and-nutrition.md) | [GCSE / Key Stage 4](subjects/food-preparation-and-nutrition.md#course-ks4) |
-| [Physical education](subjects/physical-education.md) | [Key Stage 1](subjects/physical-education.md#course-ks1) · [Key Stage 2](subjects/physical-education.md#course-ks2) · [Key Stage 3](subjects/physical-education.md#course-ks3) · [GCSE / Key Stage 4](subjects/physical-education.md#course-ks4) |
+| [Physical education](subjects/physical-education.md) | [Early years](subjects/physical-education.md#course-early) · [Key Stage 1](subjects/physical-education.md#course-ks1) · [Key Stage 2](subjects/physical-education.md#course-ks2) · [Key Stage 2](subjects/physical-education.md#course-ks2-find-and-use-space) · [Key Stage 3](subjects/physical-education.md#course-ks3) · [Key Stage 3](subjects/physical-education.md#course-ks3-attack-defend-decide) · [GCSE / Key Stage 4](subjects/physical-education.md#course-ks4) · [GCSE / Key Stage 4](subjects/physical-education.md#course-ks4-read-the-game) · [Post-16](subjects/physical-education.md#course-post16) |
 | [Relationships and health](subjects/relationships-and-health.md) | [Key Stage 1](subjects/relationships-and-health.md#course-ks1) · [Key Stage 2](subjects/relationships-and-health.md#course-ks2) · [Key Stage 3](subjects/relationships-and-health.md#course-ks3) · [GCSE / Key Stage 4](subjects/relationships-and-health.md#course-ks4) |
 
 <a name="thinking-and-research"></a>
@@ -104,12 +104,19 @@ For a child who is still learning to talk, try [early science with a grown-up](s
 | [Finding information](subjects/finding-information.md) | [Key Stage 1](subjects/finding-information.md#course-ks1) · [Key Stage 2](subjects/finding-information.md#course-ks2) · [Key Stage 3](subjects/finding-information.md#course-ks3) · [GCSE / Key Stage 4](subjects/finding-information.md#course-ks4) |
 | [Research methods](subjects/research-methods.md) | [Undergraduate](subjects/research-methods.md#course-undergrad) · [Master’s](subjects/research-methods.md#course-masters) |
 
+<a name="further-subjects"></a>
+## Further subjects
+
+| Subject | Available courses and lessons |
+| --- | --- |
+| [Coaching](subjects/coaching.md) | [Post-16](subjects/coaching.md#course-post16) · [undefined](subjects/coaching.md#course-adult) · [undefined](subjects/coaching.md#course-adult-include-every-player) |
+
 <a name="by-stage"></a>
 ## Browse by stage
 
 The live classroom offers a US English display option with approximate American grade labels (Early years → Pre-K/K, KS1 → Grades 1–2, KS2 → Grades 3–5, KS3 → Middle school 6–8, KS4/GCSE → High school 9–12, Post-16 → Grades 11–12/AP/Diploma). Grade placement varies by state and district; see [SOURCES](../SOURCES.md).
 
-[Early years](#stage-early) · [Key Stage 1](#stage-ks1) · [Key Stage 2](#stage-ks2) · [Key Stage 3](#stage-ks3) · [GCSE / Key Stage 4](#stage-ks4) · [Post-16](#stage-post16) · [Undergraduate](#stage-undergrad) · [Master’s](#stage-masters)
+[Early years](#stage-early) · [Key Stage 1](#stage-ks1) · [Key Stage 2](#stage-ks2) · [Key Stage 3](#stage-ks3) · [GCSE / Key Stage 4](#stage-ks4) · [Post-16](#stage-post16) · [undefined](#stage-adult) · [Undergraduate](#stage-undergrad) · [Master’s](#stage-masters)
 
 <a name="stage-early"></a>
 ### Early years
@@ -120,6 +127,7 @@ The live classroom offers a US English display option with approximate American 
 - [Mathematics · Set a picnic for toys](subjects/mathematics.md#course-early)
 - [Personal, social and emotional development · Play together with two toys](subjects/personal-social-and-emotional-development.md#course-early)
 - [Physical development · Make a trail with your hands](subjects/physical-development.md#course-early)
+- [Physical education · Play move games together](subjects/physical-education.md#course-early)
 - [Physics · Play with light, rolling and sound](subjects/physics.md#course-early)
 - [Science · Watch water, leaves and clouds](subjects/science.md#course-early)
 - [Understanding the world · Look closely at everyday change](subjects/understanding-the-world.md#course-early)
@@ -162,6 +170,7 @@ The live classroom offers a US English display option with approximate American 
 - [Mathematics · Share one whole](subjects/mathematics.md#course-ks2)
 - [Music · Build a pattern in layers](subjects/music.md#course-ks2)
 - [Physical education · Make team practice fairer](subjects/physical-education.md#course-ks2)
+- [Physical education · Find and use space](subjects/physical-education.md#course-ks2-find-and-use-space)
 - [Relationships and health · Boundaries, friendship and everyday wellbeing](subjects/relationships-and-health.md#course-ks2)
 - [Religious education · Compare ways to celebrate a welcome](subjects/religious-education.md#course-ks2)
 - [Science · Follow water as it changes](subjects/science.md#course-ks2)
@@ -183,6 +192,7 @@ The live classroom offers a US English display option with approximate American 
 - [Mathematics · From a pattern to a rule](subjects/mathematics.md#course-ks3)
 - [Music · Develop a melodic motif](subjects/music.md#course-ks3)
 - [Physical education · Read space and evaluate practice](subjects/physical-education.md#course-ks3)
+- [Physical education · Attack, defend, decide](subjects/physical-education.md#course-ks3-attack-defend-decide)
 - [Relationships and health · Consent, online boundaries and seeking support](subjects/relationships-and-health.md#course-ks3)
 - [Religious education · Investigate silence in a community](subjects/religious-education.md#course-ks3)
 - [Science · Build a particle explanation](subjects/science.md#course-ks3)
@@ -226,6 +236,7 @@ The live classroom offers a US English display option with approximate American 
 - [Media studies · Read a campaign across two formats](subjects/media-studies.md#course-ks4)
 - [Music · Compose and evaluate a variation](subjects/music.md#course-ks4)
 - [Physical education · Evaluate tactics and inclusive design](subjects/physical-education.md#course-ks4)
+- [Physical education · Read the game](subjects/physical-education.md#course-ks4-read-the-game)
 - [Physics · Track energy on a ramp](subjects/physics.md#course-ks4)
 - [Physics · Solve circuit and wave problems](subjects/physics.md#course-ks4-solve-circuit-and-wave-problems)
 - [Psychology · Plan an investigation of recall](subjects/psychology.md#course-ks4)
@@ -241,6 +252,7 @@ The live classroom offers a US English display option with approximate American 
 
 - [Biology · Model inheritance in a population](subjects/biology.md#course-post16)
 - [Chemistry · Quantify amount, energy and rate](subjects/chemistry.md#course-post16)
+- [Coaching · Plan a safe session](subjects/coaching.md#course-post16)
 - [Computing · Reason about search correctness](subjects/computing.md#course-post16)
 - [Design and technology · Compare the whole life of a design](subjects/design-and-technology.md#course-post16)
 - [English literature · Form and argument in a studio sonnet](subjects/english-literature.md#course-post16)
@@ -251,8 +263,15 @@ The live classroom offers a US English display option with approximate American 
 - [Mathematics · Model change with a derivative](subjects/mathematics.md#course-post16)
 - [Mathematics · Accumulate change with an integral](subjects/mathematics.md#course-post16-accumulate-change-with-an-integral)
 - [Mathematics · Prepare for the SAT and ACT (US)](subjects/mathematics.md#course-post16-prepare-for-the-sat-and-act-us)
+- [Physical education · Coach a small-sided game](subjects/physical-education.md#course-post16)
 - [Physics · Model motion with forces and energy](subjects/physics.md#course-post16)
 - [Science · Calibrate an instrument](subjects/science.md#course-post16)
+
+<a name="stage-adult"></a>
+### undefined
+
+- [Coaching · Watch, listen, feedback](subjects/coaching.md#course-adult)
+- [Coaching · Include every player](subjects/coaching.md#course-adult-include-every-player)
 
 <a name="stage-undergrad"></a>
 ### Undergraduate

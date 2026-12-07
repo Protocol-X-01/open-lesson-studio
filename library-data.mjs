@@ -1,7 +1,7 @@
 import { readFile, readdir } from 'node:fs/promises';
 
 const root = new URL('./', import.meta.url);
-export const stages = ['early', 'ks1', 'ks2', 'ks3', 'ks4', 'post16', 'undergrad', 'masters'];
+export const stages = ['early', 'ks1', 'ks2', 'ks3', 'ks4', 'post16', 'adult', 'undergrad', 'masters'];
 
 // A course is identified by its explicit id when present, otherwise by the legacy
 // stage/subject key. Existing courses keep the legacy key so saved notebooks resolve

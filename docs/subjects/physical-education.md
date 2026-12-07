@@ -4,16 +4,72 @@
 
 [All subjects](../subjects.md) · [Reading shelf](../reading.md)
 
+- [Early years · Play move games together](#course-early)
 - [Key Stage 1 · Move, aim and make a pattern](#course-ks1)
 - [Key Stage 2 · Make team practice fairer](#course-ks2)
+- [Key Stage 2 · Find and use space](#course-ks2-find-and-use-space)
 - [Key Stage 3 · Read space and evaluate practice](#course-ks3)
+- [Key Stage 3 · Attack, defend, decide](#course-ks3-attack-defend-decide)
 - [GCSE / Key Stage 4 · Evaluate tactics and inclusive design](#course-ks4)
+- [GCSE / Key Stage 4 · Read the game](#course-ks4-read-the-game)
+- [Post-16 · Coach a small-sided game](#course-post16)
 
 ![Physical education classroom activity: Key Stage 2 · Count successful attempts](../images/subjects/physical-education.webp)
 
 [Open the pictured lesson · Key Stage 2 · Count successful attempts](#course-ks2-lesson-2)
 
 ![Physical education subject illustration](../images/subjects/physical-education-art.svg)
+
+<a name="course-early"></a>
+## Early years · Play move games together
+
+<a name="course-early-lesson-1"></a>
+### 1. Move like animals
+
+Play is how young children learn to move. Stomp like an elephant, tiptoe like a mouse, hop like a rabbit. A grown-up calls the animal and everyone moves that way, then freezes when the call stops. There is no winner: the game is listening, moving and stopping safely.
+
+**Try it**
+
+Play three animals with a child. Add a freeze signal, such as a clap, and let the child choose the next animal to call.
+
+<details>
+<summary>Check your thinking</summary>
+
+The child stomps, tiptoes and hops, and freezes on the signal. Ask which animal was hardest to move like, and accept any answer with a reason.
+
+</details>
+
+<a name="course-early-lesson-2"></a>
+### 2. Roll, stop and share
+
+A soft ball rolled along the floor is easier to catch than one thrown in the air. Sit opposite a child with legs apart and roll the ball to their hands. Rolling back and forth teaches timing, gentle hands and taking turns, which matter more at this age than speed or scoring.
+
+**Try it**
+
+Roll a soft ball back and forth ten times, counting each return together. Then try rolling to a target, such as a cushion, and cheer every attempt.
+
+<details>
+<summary>Check your thinking</summary>
+
+The child stops the ball with two hands and rolls it back. If the ball escapes, that is part of the game: chase it together and try again.
+
+</details>
+
+<a name="course-early-lesson-3"></a>
+### 3. Parachute and scarf waves
+
+Big slow movements build balance and shoulder strength. Wave a scarf or a light sheet up and down, make it float, then let it fall and catch it. Moving together with a shared object teaches children to watch others and match their timing, the first seed of team play.
+
+**Try it**
+
+Wave a scarf high, low and in circles, naming each move. Finish by letting it float down and catching it before it touches the floor.
+
+<details>
+<summary>Check your thinking</summary>
+
+The child matches your wave size and catches the falling scarf at least once. Praise the watching and waiting, not just the catch.
+
+</details>
 
 <a name="course-ks1"></a>
 ## Key Stage 1 · Move, aim and make a pattern
@@ -117,6 +173,57 @@ One answer is to rotate who starts each round. Count whether each player actuall
 
 </details>
 
+<a name="course-ks2-find-and-use-space"></a>
+## Key Stage 2 · Find and use space
+
+<a name="course-ks2-find-and-use-space-lesson-1"></a>
+### 1. Space is a teammate
+
+In any invasion game, the player with the ball needs options. Moving into empty space gives them a passing lane; crowding the ball closes it. Teach children to ask two questions before every move: where is the space, and where is my defender? Strategy begins with seeing the pitch, not just the ball.
+
+**Try it**
+
+Play 3-versus-1 keep-ball in a small grid. After each round, ask the three attackers which move opened a passing lane and which closed one.
+
+<details>
+<summary>Check your thinking</summary>
+
+Attackers spread to offer at least two passing options instead of clustering. A correct answer names moving away from the defender into empty space.
+
+</details>
+
+<a name="course-ks2-find-and-use-space-lesson-2"></a>
+### 2. Pass, move, support
+
+A pass is only half of a combination. After passing, move immediately to a new angle so the receiver can pass back or forward. Standing still after a pass turns a two-player advantage into a one-player problem. This pass-and-move habit is the simplest real tactic in team sport.
+
+**Try it**
+
+In pairs, pass and move to a cone five metres away before receiving again. Progress to a 2-versus-1 game where a goal only counts after both players touch the ball.
+
+<details>
+<summary>Check your thinking</summary>
+
+After passing, the player moves to a new supporting angle rather than watching. The 2-versus-1 goal follows a pass-and-move, not a solo dribble.
+
+</details>
+
+<a name="course-ks2-find-and-use-space-lesson-3"></a>
+### 3. Defend the goal, not the ball
+
+Young defenders chase the ball and leave the goal open. A better rule: stay between the ball and the goal, close enough to pressure but balanced enough to turn. Defending is a position choice first and a tackle second, which also makes play safer and fairer.
+
+**Try it**
+
+Play 1-versus-1 to a small goal. Give the defender one rule only: keep the goal behind you. Swap roles and compare how many shots each player allowed.
+
+<details>
+<summary>Check your thinking</summary>
+
+The defender positions goal-side of the attacker instead of lunging at the ball. Fewer goals conceded with the rule than without is the evidence.
+
+</details>
+
 <a name="course-ks3"></a>
 ## Key Stage 3 · Read space and evaluate practice
 
@@ -168,6 +275,57 @@ For example, “Move to the unoccupied side before I pass.” A partner can chec
 
 </details>
 
+<a name="course-ks3-attack-defend-decide"></a>
+## Key Stage 3 · Attack, defend, decide
+
+<a name="course-ks3-attack-defend-decide-lesson-1"></a>
+### 1. Width and depth
+
+An attack stretches a defence two ways: width pulls defenders apart sideways, depth pushes them back. A team that holds both creates gaps between defenders; a team that bunched together lets one defender guard three attackers. Shape is a decision every player makes on every pass.
+
+**Try it**
+
+Play 4-versus-4 in a wide grid. Freeze play twice and ask each team to point at their widest gap and their deepest runner, then restart and use it.
+
+<details>
+<summary>Check your thinking</summary>
+
+After the freeze, attackers reposition to hold width and depth, and a goal or clear chance follows a pass into the gap they named.
+
+</details>
+
+<a name="course-ks3-attack-defend-decide-lesson-2"></a>
+### 2. Press together or hold
+
+Defending teams choose when to press and when to hold. Pressing together wins the ball high but leaves space behind; holding stays compact and concedes territory but protects the goal. The trigger matters: a bad touch or a backwards pass is a signal to press, a settled defence is a signal to hold.
+
+**Try it**
+
+Play 5-versus-5 with one rule: the defending team may press only after a backwards pass. Afterwards, compare chances conceded while pressing and while holding.
+
+<details>
+<summary>Check your thinking</summary>
+
+The defence presses as a unit on the trigger and drops together otherwise. A correct reflection explains the space left behind a press.
+
+</details>
+
+<a name="course-ks3-attack-defend-decide-lesson-3"></a>
+### 3. Decide under pressure
+
+Good decisions are simple rules applied fast: if pressed, pass to support; if free, drive at space; if outnumbered, keep the ball and wait. Teaching children to name their rule before playing turns panic into choice, and reviewing choices afterwards turns experience into understanding.
+
+**Try it**
+
+Play small-sided games with a two-second touch limit. After each game, players name one decision they made and which rule it followed, then replay one moment differently.
+
+<details>
+<summary>Check your thinking</summary>
+
+Players can state a decision rule and apply it under the touch limit. The review names a real moment from the game, not a general intention.
+
+</details>
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Evaluate tactics and inclusive design
 
@@ -216,5 +374,107 @@ Describe an adaptation and one observation that would show the original tactical
 <summary>Check your thinking</summary>
 
 For example, move counters a limited number of spaces and block one passing line. Players still choose where to create a second route.
+
+</details>
+
+<a name="course-ks4-read-the-game"></a>
+## GCSE / Key Stage 4 · Read the game
+
+<a name="course-ks4-read-the-game-lesson-1"></a>
+### 1. Scan before you receive
+
+Elite players look away from the ball before it arrives: a glance over the shoulder shows pressure, space and teammates. Scanning turns the first touch into a planned action instead of a reaction. It is trainable: check, receive, play, and the habit survives under fatigue.
+
+**Try it**
+
+In a possession game, award a bonus point when a player scans visibly before receiving and then plays away from pressure. Count scans per player over three rounds.
+
+<details>
+<summary>Check your thinking</summary>
+
+Scan counts rise across rounds and bonus points follow scans that led to a successful turn or pass, not random glances.
+
+</details>
+
+<a name="course-ks4-read-the-game-lesson-2"></a>
+### 2. Overloads and switches
+
+An overload puts more attackers than defenders in one zone; a switch moves the ball quickly to the opposite side where the defence has not shifted. Both exploit the same truth: defenders cannot be everywhere, and ball speed beats running speed. Recognising which moment to use is tactical literacy.
+
+**Try it**
+
+Play 6-versus-4 with zones. The attacking team scores double by switching play to the far zone after drawing defenders in. Log which switches worked and why.
+
+<details>
+<summary>Check your thinking</summary>
+
+Double points come from switches that arrived before the defence shifted. A correct explanation names defender movement, not just pass distance.
+
+</details>
+
+<a name="course-ks4-read-the-game-lesson-3"></a>
+### 3. Game sense in review
+
+Analysis is part of performance: clip or note three moments, label the decision, and propose one alternative. Reviewing with evidence separates luck from skill and gives a team a shared language for improvement, which is exactly what coaching staff do at every level.
+
+**Try it**
+
+Record or note three moments from a small-sided game. For each, write the decision, the cue that triggered it, and one better alternative, then test one alternative in the next game.
+
+<details>
+<summary>Check your thinking</summary>
+
+Each moment has a decision, a cue and a plausible alternative. The retest shows whether the alternative changed the outcome, honestly reported.
+
+</details>
+
+<a name="course-post16"></a>
+## Post-16 · Coach a small-sided game
+
+<a name="course-post16-lesson-1"></a>
+### 1. Design the game, not the lecture
+
+Players learn tactics from games that repeat the problem. To teach passing under pressure, shrink the space and add a defender; to teach width, widen the pitch and reward switches. A session plan is a sequence of such games, each with one clear focus and a progression.
+
+**Try it**
+
+Write a 40-minute session for one tactical focus: warm-up game, main game with a constraint, progression, and a cool-down reflection. Name the constraint and what it forces.
+
+<details>
+<summary>Check your thinking</summary>
+
+Each game repeats the focus problem and the constraint visibly forces the intended behaviour, such as a touch limit forcing earlier passing.
+
+</details>
+
+<a name="course-post16-lesson-2"></a>
+### 2. Safety, space and equipment
+
+Before any session: check the surface for hazards, mark boundaries clear of walls and kit, match equipment to age and ability, and agree stop signals. Most youth sport injuries are preventable through setup, not through luck. A coach owns the environment before owning the tactics.
+
+**Try it**
+
+Audit a real or imagined pitch: list five hazards and the fix for each, then write the stop signal and the first-aid position for your session.
+
+<details>
+<summary>Check your thinking</summary>
+
+Five concrete hazards with fixes, a named stop signal and a first-aid position. Fixes remove or isolate the hazard rather than merely warning about it.
+
+</details>
+
+<a name="course-post16-lesson-3"></a>
+### 3. Feedback that changes play
+
+Feedback works when it is specific, timely and actionable: name the moment, the cue and the alternative, then let the player retry immediately. Praise effort and decisions, not just outcomes, and ask questions before telling so players learn to read the game themselves.
+
+**Try it**
+
+Coach one game using only question-first feedback for ten minutes, then one intervention with a named moment, cue and alternative. Note what changed in the next repetition.
+
+<details>
+<summary>Check your thinking</summary>
+
+Interventions name a real moment and an alternative, and the retry shows a visible change. Questions preceded at least half of the feedback.
 
 </details>

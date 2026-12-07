@@ -1,0 +1,210 @@
+[
+  {
+    "id": "pe-early-fun",
+    "subject": "Physical education",
+    "stage": "early",
+    "title": "Play move games together",
+    "lessons": [
+      {
+        "title": "Move like animals",
+        "teach": "Play is how young children learn to move. Stomp like an elephant, tiptoe like a mouse, hop like a rabbit. A grown-up calls the animal and everyone moves that way, then freezes when the call stops. There is no winner: the game is listening, moving and stopping safely.",
+        "try": "Play three animals with a child. Add a freeze signal, such as a clap, and let the child choose the next animal to call.",
+        "check": "The child stomps, tiptoes and hops, and freezes on the signal. Ask which animal was hardest to move like, and accept any answer with a reason."
+      },
+      {
+        "title": "Roll, stop and share",
+        "teach": "A soft ball rolled along the floor is easier to catch than one thrown in the air. Sit opposite a child with legs apart and roll the ball to their hands. Rolling back and forth teaches timing, gentle hands and taking turns, which matter more at this age than speed or scoring.",
+        "try": "Roll a soft ball back and forth ten times, counting each return together. Then try rolling to a target, such as a cushion, and cheer every attempt.",
+        "check": "The child stops the ball with two hands and rolls it back. If the ball escapes, that is part of the game: chase it together and try again."
+      },
+      {
+        "title": "Parachute and scarf waves",
+        "teach": "Big slow movements build balance and shoulder strength. Wave a scarf or a light sheet up and down, make it float, then let it fall and catch it. Moving together with a shared object teaches children to watch others and match their timing, the first seed of team play.",
+        "try": "Wave a scarf high, low and in circles, naming each move. Finish by letting it float down and catching it before it touches the floor.",
+        "check": "The child matches your wave size and catches the falling scarf at least once. Praise the watching and waiting, not just the catch."
+      }
+    ]
+  },
+  {
+    "id": "pe-ks2-space",
+    "subject": "Physical education",
+    "stage": "ks2",
+    "title": "Find and use space",
+    "lessons": [
+      {
+        "title": "Space is a teammate",
+        "teach": "In any invasion game, the player with the ball needs options. Moving into empty space gives them a passing lane; crowding the ball closes it. Teach children to ask two questions before every move: where is the space, and where is my defender? Strategy begins with seeing the pitch, not just the ball.",
+        "try": "Play 3-versus-1 keep-ball in a small grid. After each round, ask the three attackers which move opened a passing lane and which closed one.",
+        "check": "Attackers spread to offer at least two passing options instead of clustering. A correct answer names moving away from the defender into empty space."
+      },
+      {
+        "title": "Pass, move, support",
+        "teach": "A pass is only half of a combination. After passing, move immediately to a new angle so the receiver can pass back or forward. Standing still after a pass turns a two-player advantage into a one-player problem. This pass-and-move habit is the simplest real tactic in team sport.",
+        "try": "In pairs, pass and move to a cone five metres away before receiving again. Progress to a 2-versus-1 game where a goal only counts after both players touch the ball.",
+        "check": "After passing, the player moves to a new supporting angle rather than watching. The 2-versus-1 goal follows a pass-and-move, not a solo dribble."
+      },
+      {
+        "title": "Defend the goal, not the ball",
+        "teach": "Young defenders chase the ball and leave the goal open. A better rule: stay between the ball and the goal, close enough to pressure but balanced enough to turn. Defending is a position choice first and a tackle second, which also makes play safer and fairer.",
+        "try": "Play 1-versus-1 to a small goal. Give the defender one rule only: keep the goal behind you. Swap roles and compare how many shots each player allowed.",
+        "check": "The defender positions goal-side of the attacker instead of lunging at the ball. Fewer goals conceded with the rule than without is the evidence."
+      }
+    ]
+  },
+  {
+    "id": "pe-ks3-attack",
+    "subject": "Physical education",
+    "stage": "ks3",
+    "title": "Attack, defend, decide",
+    "lessons": [
+      {
+        "title": "Width and depth",
+        "teach": "An attack stretches a defence two ways: width pulls defenders apart sideways, depth pushes them back. A team that holds both creates gaps between defenders; a team that bunched together lets one defender guard three attackers. Shape is a decision every player makes on every pass.",
+        "try": "Play 4-versus-4 in a wide grid. Freeze play twice and ask each team to point at their widest gap and their deepest runner, then restart and use it.",
+        "check": "After the freeze, attackers reposition to hold width and depth, and a goal or clear chance follows a pass into the gap they named."
+      },
+      {
+        "title": "Press together or hold",
+        "teach": "Defending teams choose when to press and when to hold. Pressing together wins the ball high but leaves space behind; holding stays compact and concedes territory but protects the goal. The trigger matters: a bad touch or a backwards pass is a signal to press, a settled defence is a signal to hold.",
+        "try": "Play 5-versus-5 with one rule: the defending team may press only after a backwards pass. Afterwards, compare chances conceded while pressing and while holding.",
+        "check": "The defence presses as a unit on the trigger and drops together otherwise. A correct reflection explains the space left behind a press."
+      },
+      {
+        "title": "Decide under pressure",
+        "teach": "Good decisions are simple rules applied fast: if pressed, pass to support; if free, drive at space; if outnumbered, keep the ball and wait. Teaching children to name their rule before playing turns panic into choice, and reviewing choices afterwards turns experience into understanding.",
+        "try": "Play small-sided games with a two-second touch limit. After each game, players name one decision they made and which rule it followed, then replay one moment differently.",
+        "check": "Players can state a decision rule and apply it under the touch limit. The review names a real moment from the game, not a general intention."
+      }
+    ]
+  },
+  {
+    "id": "pe-ks4-tactics",
+    "subject": "Physical education",
+    "stage": "ks4",
+    "title": "Read the game",
+    "lessons": [
+      {
+        "title": "Scan before you receive",
+        "teach": "Elite players look away from the ball before it arrives: a glance over the shoulder shows pressure, space and teammates. Scanning turns the first touch into a planned action instead of a reaction. It is trainable: check, receive, play, and the habit survives under fatigue.",
+        "try": "In a possession game, award a bonus point when a player scans visibly before receiving and then plays away from pressure. Count scans per player over three rounds.",
+        "check": "Scan counts rise across rounds and bonus points follow scans that led to a successful turn or pass, not random glances."
+      },
+      {
+        "title": "Overloads and switches",
+        "teach": "An overload puts more attackers than defenders in one zone; a switch moves the ball quickly to the opposite side where the defence has not shifted. Both exploit the same truth: defenders cannot be everywhere, and ball speed beats running speed. Recognising which moment to use is tactical literacy.",
+        "try": "Play 6-versus-4 with zones. The attacking team scores double by switching play to the far zone after drawing defenders in. Log which switches worked and why.",
+        "check": "Double points come from switches that arrived before the defence shifted. A correct explanation names defender movement, not just pass distance."
+      },
+      {
+        "title": "Game sense in review",
+        "teach": "Analysis is part of performance: clip or note three moments, label the decision, and propose one alternative. Reviewing with evidence separates luck from skill and gives a team a shared language for improvement, which is exactly what coaching staff do at every level.",
+        "try": "Record or note three moments from a small-sided game. For each, write the decision, the cue that triggered it, and one better alternative, then test one alternative in the next game.",
+        "check": "Each moment has a decision, a cue and a plausible alternative. The retest shows whether the alternative changed the outcome, honestly reported."
+      }
+    ]
+  },
+  {
+    "id": "pe-post16-coach",
+    "subject": "Physical education",
+    "stage": "post16",
+    "title": "Coach a small-sided game",
+    "lessons": [
+      {
+        "title": "Design the game, not the lecture",
+        "teach": "Players learn tactics from games that repeat the problem. To teach passing under pressure, shrink the space and add a defender; to teach width, widen the pitch and reward switches. A session plan is a sequence of such games, each with one clear focus and a progression.",
+        "try": "Write a 40-minute session for one tactical focus: warm-up game, main game with a constraint, progression, and a cool-down reflection. Name the constraint and what it forces.",
+        "check": "Each game repeats the focus problem and the constraint visibly forces the intended behaviour, such as a touch limit forcing earlier passing."
+      },
+      {
+        "title": "Safety, space and equipment",
+        "teach": "Before any session: check the surface for hazards, mark boundaries clear of walls and kit, match equipment to age and ability, and agree stop signals. Most youth sport injuries are preventable through setup, not through luck. A coach owns the environment before owning the tactics.",
+        "try": "Audit a real or imagined pitch: list five hazards and the fix for each, then write the stop signal and the first-aid position for your session.",
+        "check": "Five concrete hazards with fixes, a named stop signal and a first-aid position. Fixes remove or isolate the hazard rather than merely warning about it."
+      },
+      {
+        "title": "Feedback that changes play",
+        "teach": "Feedback works when it is specific, timely and actionable: name the moment, the cue and the alternative, then let the player retry immediately. Praise effort and decisions, not just outcomes, and ask questions before telling so players learn to read the game themselves.",
+        "try": "Coach one game using only question-first feedback for ten minutes, then one intervention with a named moment, cue and alternative. Note what changed in the next repetition.",
+        "check": "Interventions name a real moment and an alternative, and the retry shows a visible change. Questions preceded at least half of the feedback."
+      }
+    ]
+  },
+  {
+    "id": "coaching-post16-plan",
+    "subject": "Coaching",
+    "stage": "post16",
+    "title": "Plan a safe session",
+    "lessons": [
+      {
+        "title": "Know your group first",
+        "teach": "A session plan starts with the people: age, experience, additional needs, medical notes and consent. Safeguarding rules require appropriate ratios, checked adults and never one adult alone with a child. Planning around the group is both ethics and effectiveness.",
+        "try": "Draft a group profile for an imagined club: ages, numbers, two additional needs and one medical note. State your adult ratios and how each need changes one activity.",
+        "check": "Ratios match the age group, and each need has a concrete activity change, such as a quieter station or a seated role, not a vague intention."
+      },
+      {
+        "title": "Progression and regression",
+        "teach": "Every activity needs an easier and a harder version ready before the session: smaller space, slower ball, extra support for regression; tighter constraints, faster ball, fewer touches for progression. Coaching is moving players between versions, not delivering one version to everyone.",
+        "try": "Take one game from your plan and write two regressions and two progressions, each changing exactly one variable. Name the signal that tells you to switch a player.",
+        "check": "Each version changes one variable and the switch signal is observable, such as three successful repetitions or repeated loss of the ball."
+      },
+      {
+        "title": "Review and record",
+        "teach": "After a session, record attendance, incidents, what worked and one change for next time. Records protect players and coaches and turn experience into a improving programme. A honest note about a failed activity is more valuable than a polished success story.",
+        "try": "Write a post-session record for your planned session, including one thing that failed and the specific change you will test next time.",
+        "check": "The record includes attendance, incidents (or none), one success and one failure with a testable change, written in plain factual language."
+      }
+    ]
+  },
+  {
+    "id": "coaching-adult-feedback",
+    "subject": "Coaching",
+    "stage": "adult",
+    "title": "Watch, listen, feedback",
+    "lessons": [
+      {
+        "title": "Observe before you speak",
+        "teach": "Adult learners bring experience and self-direction. Watch a full repetition before commenting, note one pattern rather than ten faults, and ask the learner what they noticed first. Feedback lands when it connects to their own perception, not when it interrupts it.",
+        "try": "Coach a friend in any skill for ten minutes: observe two repetitions silently, ask one question, then offer one specific change. Record their response and the next repetition.",
+        "check": "The question came before the advice, the advice named one observable pattern, and the next repetition shows an attempt at the change."
+      },
+      {
+        "title": "Feed forward, not backwards",
+        "teach": "Backwards feedback lists what went wrong; feed forward names the next action: on the next repetition, start your weight over the back foot. Future-focused instructions are shorter, kinder and easier to execute, and they keep adult confidence intact.",
+        "try": "Rewrite three backwards comments you have given or heard as feed-forward instructions, each one sentence naming a next action. Test one with a learner.",
+        "check": "Each rewrite names a concrete next action in one sentence, and the tested instruction was attempted without clarification questions."
+      },
+      {
+        "title": "Agree the goal together",
+        "teach": "Adults commit to goals they helped set. Open a coaching relationship by asking what success looks like for them, agree one measurable milestone, and review it together. Autonomy is not a luxury in adult learning; it is the engine of persistence.",
+        "try": "Hold a ten-minute goal conversation with a learner: their outcome, one measurable milestone, and a review date. Write the agreement in their words, not yours.",
+        "check": "The milestone is measurable and dated, and the written agreement uses the learner's own phrasing for the outcome."
+      }
+    ]
+  },
+  {
+    "id": "coaching-adult-include",
+    "subject": "Coaching",
+    "stage": "adult",
+    "title": "Include every player",
+    "lessons": [
+      {
+        "title": "Design for the margins",
+        "teach": "Inclusive sessions are designed for the people most likely to be excluded: disabled participants, beginners, those returning after injury, people without kit or confidence. Change the task, the space or the equipment rather than the person, and the whole group usually benefits.",
+        "try": "Redesign one activity three ways: seated or standing options, a quieter parallel station, and a no-kit version. State who each version brings in.",
+        "check": "Each version removes a specific barrier and names who it includes, and the core skill remains the same across versions."
+      },
+      {
+        "title": "Language and belonging",
+        "teach": "Belonging is built in small moments: names used correctly, mistakes normalised, praise for effort and cooperation, and zero tolerance for mockery. A coach's language sets the climate; players repeat what they hear, so audit your own phrases for a session.",
+        "try": "Note every phrase you use in one session, then mark each as belonging-building or belonging-breaking. Replace two breaking phrases and test them next session.",
+        "check": "The audit is honest and includes at least one breaking phrase; replacements are specific and were used in the next session."
+      },
+      {
+        "title": "Handle conflict and disclosure",
+        "teach": "Conflict and disclosure will happen. Separate players calmly, listen to each account privately, follow your organisation's safeguarding procedure, and record facts not opinions. If a participant discloses harm, listen, reassure, do not promise secrecy, and report to the designated lead the same day.",
+        "try": "Write your step-by-step response to two scenarios: a fight at training, and a disclosure of harm at home. Name the procedure and the person you report to.",
+        "check": "Both responses follow procedure, record facts, and the disclosure path includes no promise of secrecy and same-day reporting to the designated lead."
+      }
+    ]
+  }
+]

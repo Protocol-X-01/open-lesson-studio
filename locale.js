@@ -10,7 +10,7 @@
   };
   const stageUS = {
     early: 'Pre-K / Kindergarten', ks1: 'Grades 1–2', ks2: 'Grades 3–5', ks3: 'Middle school (6–8)',
-    ks4: 'High school (9–12)', post16: 'Grades 11–12 · AP · Diploma', undergrad: 'Undergraduate', masters: 'Master’s'
+    ks4: 'High school (9–12)', post16: 'Grades 11–12 · AP · Diploma', adult: 'Adult & community', undergrad: 'Undergraduate', masters: 'Master’s'
   };
   const pattern = new RegExp('\\b(' + Object.keys(spelling).sort((a, b) => b.length - a.length).join('|') + ')\\b', 'gi');
   let us = false;
