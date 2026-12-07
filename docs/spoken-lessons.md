@@ -10,7 +10,7 @@ Choose a teacher and hear them teach in the same voice you heard in their greeti
 4. Choose **Speak an answer** and **Start microphone**. Allow microphone access in the browser. Speak, then choose **Finish speaking**. The microphone also stops after 40 seconds.
 5. Press **Hear my answer** to hear your teacher read back the words they understood. You can change a word, try again or cancel. **Use my answer** submits your choice or adds the words to your notes. In a multiple-choice question, saying “option two” works too.
 
-The installed classroom can read guided lessons, course activities, self-checks and English stories aloud. This edition listens in English. After setup, listening and speaking both work offline. You can also tap an answer or type it.
+The installed classroom can read guided lessons, course activities, self-checks and English stories aloud. This edition listens in many languages: the multilingual speech model detects the language you speak, so spoken answers work beyond English. After setup, listening and speaking both work offline. You can also tap an answer or type it.
 
 ## What the classroom keeps
 

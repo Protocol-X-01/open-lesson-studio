@@ -1,6 +1,6 @@
 # Open Lesson Studio
 
-An offline classroom for families and independent learners, from first sounds and counting to master’s-level projects. Everything through GCSE is free. The current university courses are free too.
+An offline classroom for families and independent learners, from first sounds and counting to master’s-level projects. Everything through diploma level — GCSE, A-level and the US high school diploma — is free. The current university courses are free too.
 
 **[▶ Open the live classroom](https://protocol-x-01.github.io/open-lesson-studio/)** · [Open the classroom showcase](showcase/README.md) · [🔊 Hear the teachers](showcase/README.md#hear-the-teachers) · [Teach and answer out loud](docs/spoken-lessons.md) · [Browse every subject](docs/subjects.md)
 
