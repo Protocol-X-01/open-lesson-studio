@@ -2,11 +2,11 @@
 
 An offline classroom for families and independent learners, from first sounds and counting to master’s-level projects. Everything through GCSE is free. The current university courses are free too.
 
-**[▶ Open the live classroom](https://protocol-x-01.github.io/open-lesson-studio/)** · [Open the classroom showcase](showcase/README.md) · [🔊 Hear the teachers](showcase/README.md#hear-the-teachers) · [Teach and answer out loud](docs/spoken-lessons.md) · [Browse every subject](docs/subjects.md)
+**[▶ Open the live classroom](https://protocol-x-01.github.io/open-lesson-studio/)** · [Open the classroom showcase](showcase/README.md) · [🔊 Hear the teachers](showcase/README.md#hear-the-teachers) · [Teach and answer out loud](docs/spoken-lessons.md) · [Browse every subject](docs/subjects.md) · [Privacy](privacy.html)
 
 [![Open Lesson Studio classroom showcase](showcase/cover.jpg)](showcase/README.md)
 
-**[Download the offline classroom](examples/Open-Lesson-Studio-offline.zip?raw=1)** · [Download the PDF slides](showcase/Open-Lesson-Studio.pdf?raw=1) · [Download the PowerPoint](showcase/Open-Lesson-Studio.pptx?raw=1)
+**[Download the offline classroom](examples/Open-Lesson-Studio-offline.zip?raw=1)** · [Download the PDF slides](showcase/Open-Lesson-Studio.pdf?raw=1) · [Download the PowerPoint](showcase/Open-Lesson-Studio.pptx?raw=1) · [Native apps for Windows, Linux and Android](https://github.com/Protocol-X-01/open-lesson-studio/releases/tag/v1.0.0)
 
 Unzip the classroom and open the HTML file in a browser. It works without an account or an internet connection.
 
