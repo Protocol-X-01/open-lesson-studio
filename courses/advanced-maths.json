@@ -66,8 +66,8 @@
       {
         "title": "SVD: every matrix has axes",
         "teach": "The singular value decomposition writes any real m-by-n matrix as U Sigma V^T with orthogonal U, V and non-negative diagonal Sigma: every linear map is rotate, stretch along axes, rotate. Singular values are square roots of eigenvalues of A^T A, and the best rank-k approximation in operator or Frobenius norm is the truncated SVD (Eckart-Young). This is the mathematics behind compression, PCA and recommender systems.",
-        "try": "Compute the SVD of [[3,0],[0,2]] and of [[1,1],[0,0]], then state the best rank-1 approximation of the second and its error in Frobenius norm. Explain why truncation is optimal, citing the theorem.",
-        "check": "First SVD is already diagonal with singular values 3, 2; second has singular values sqrt(2), 0 and best rank-1 is itself with error 0; a non-trivial example such as [[1,1],[1,1]] gives singular values 2, 0 and rank-1 error 0 as well, so use [[2,1],[1,2]]: singular values 3, 1, rank-1 error 1."
+        "try": "Compute the SVD of [[3,0],[0,2]] and of [[2,1],[1,2]], then state the best rank-1 approximation of the second and its error in Frobenius norm. Explain why truncation is optimal, citing the theorem.",
+        "check": "First SVD is already diagonal with singular values 3, 2; second has singular values 3 and 1 with eigenvectors (1,1)/sqrt(2) and (1,-1)/sqrt(2); best rank-1 is (3/2)[[1,1],[1,1]] with Frobenius error 1, the discarded singular value, by Eckart-Young."
       },
       {
         "title": "Conditioning: when answers are fragile",
