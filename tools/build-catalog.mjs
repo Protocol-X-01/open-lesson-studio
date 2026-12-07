@@ -23,7 +23,7 @@ const guidedNames = {
   languages: ['Spanish', 'Languages'], life: ['Practical skills', 'Everyday skills'],
   maths: ['Mathematics'], numbers: ['Numerical judgement'], reasoning: ['Critical reasoning'], science: ['Science'],
 };
-const languageNames = { en: 'English', es: 'Español', fr: 'Français', ar: 'العربية' };
+const languageNames = { en: 'English', es: 'Español', fr: 'Français', ar: 'العربية', zh: '中文', hi: 'हिन्दी', pt: 'Português', it: 'Italiano', ja: '日本語' };
 const groups = {
   'Early development': ['Communication and language', 'Expressive arts and design', 'Literacy', 'Personal, social and emotional development', 'Physical development', 'Understanding the world'],
   'English, literature and languages': ['English', 'English literature', 'Literature', 'Languages', 'Ancient languages', 'British Sign Language'],

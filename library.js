@@ -2,7 +2,7 @@
   'use strict';
   const id = name => document.getElementById(name);
   const stageNames = {early:'Early years',ks1:'Key Stage 1',ks2:'Key Stage 2',ks3:'Key Stage 3',ks4:'GCSE / Key Stage 4',post16:'Post-16',undergrad:'Undergraduate',masters:'Master’s'};
-  const languages = {en:'English', es:'Español', fr:'Français', ar:'العربية'};
+  const languages = {en:'English', es:'Español', fr:'Français', ar:'العربية', zh:'中文', hi:'हिन्दी', pt:'Português', it:'Italiano', ja:'日本語'};
   const {courses, books} = schoolLibrary;
   const key = item => item.stage + '/' + item.subject;
   const stage = id('course-stage'), subject = id('course-subject');

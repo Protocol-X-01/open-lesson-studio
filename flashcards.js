@@ -1,8 +1,25 @@
 (() => {
   'use strict';
 
+  // Mandarin card words (v1.1), keyed by the exact English word. Phonics cards keep zh empty:
+  // English beginning sounds teach English decoding and Chinese has no alphabet. Native review pending.
+  const zhWords = {
+    'hello':'你好','stop':'停','more':'还要','up':'上','down':'下','open':'打开',
+    'bell':'铃','drum':'鼓','rain':'雨','shaker':'沙锤','bird':'鸟','bee':'蜜蜂','clap':'拍手','clock':'时钟',
+    'cat':'猫','dog':'狗','cow':'奶牛','sheep':'绵羊','duck':'鸭子','elephant':'大象','rabbit':'兔子','fish':'鱼','butterfly':'蝴蝶','turtle':'乌龟',
+    'red':'红色','yellow':'黄色','blue':'蓝色','green':'绿色','orange':'橙色','purple':'紫色','black':'黑色','white':'白色',
+    'circle':'圆形','square':'正方形','triangle':'三角形','rectangle':'长方形','star':'星形','heart':'心形',
+    'zero':'零','one':'一','two':'二','three':'三','four':'四','five':'五','six':'六','seven':'七','eight':'八','nine':'九','ten':'十',
+    'circle and triangle':'圆形和三角形','two stars and a circle':'两个星形和一个圆形','apple and banana':'苹果和香蕉','clap, clap, drum':'拍手，拍手，鼓',
+    'hand':'手','nose':'鼻子','ear':'耳朵','foot':'脚','sock':'袜子','hat':'帽子',
+    'apple':'苹果','banana':'香蕉','carrot':'胡萝卜','bread':'面包','bowl':'碗','spoon':'勺子',
+    'help':'帮忙','wash':'洗','brush':'刷牙','read':'读书','tidy':'收拾','rest':'休息',
+    'happy':'开心','sad':'难过','surprised':'惊讶','sleepy':'困','jump':'跳','wave':'挥手',
+    'seedling':'幼苗','leaf':'叶子','sunlight':'阳光','water':'水','ice':'冰','cloud':'云','wood':'木头','rock':'石头','snail':'蜗牛','wind':'风'
+  };
   function picture(image, en, es, ar, prompt, extras = {}) {
-    return {image, words: {en, es, ar}, prompt, ...extras};
+    const zh = extras.letters ? '' : (zhWords[en] || '');
+    return {image, words: {en, es, ar, zh}, prompt, ...extras};
   }
   const sounds = [
     picture('🔔','bell','campana','جرس','Ring out the pattern with your voice. Pause and give your child a turn.',{sound:'bell'}),
@@ -139,7 +156,7 @@
         <option value="baby">Baby with a grown-up</option><option value="toddler">Toddler</option><option value="reader">Early reader</option>
       </select></label>
       <label>Card set<select id="first-card-deck"></select></label>
-      <label>Word language<select id="first-card-language"><option value="en">English</option><option value="es">Español</option><option value="ar">العربية</option></select></label>
+      <label>Word language<select id="first-card-language"><option value="en">English</option><option value="es">Español</option><option value="ar">العربية</option><option value="zh">中文</option></select></label>
     </div>
     <div class="cards-picture" id="first-card-face">
       <p id="first-card-count"></p>
@@ -157,7 +174,7 @@
   const stage = get('stage'), deckPicker = get('deck'), language = get('language');
   const word = get('word'), visual = get('picture'), reveal = get('reveal');
   const hear = get('speak'), patternButton = get('sound'), audioStatus = get('audio-status'), stopButton = get('stop');
-  const langNames = {en:'English',es:'Spanish',ar:'Arabic'};
+  const langNames = {en:'English',es:'Spanish',ar:'Arabic',zh:'Chinese'};
   // Each stage starts with a suitable set while leaving all decks available to the family.
   const stageFirst = {baby:'sounds', toddler:'animals', reader:'phonics'};
   let index = 0;
