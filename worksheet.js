@@ -37,7 +37,7 @@
         add(block,'h2','Your task');
         add(block,'p',unit.try);
         add(block,'h2','Your working');
-        const response = notes[course.stage + '/' + course.subject + '/' + i];
+        const response = notes[(course.id || course.stage + '/' + course.subject) + '/' + i];
         if (response) add(block,'p',response);
         add(block,'div','','writing-space');
       }

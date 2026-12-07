@@ -9,7 +9,10 @@
 - [Key Stage 2 · Share one whole](#course-ks2)
 - [Key Stage 3 · From a pattern to a rule](#course-ks3)
 - [GCSE / Key Stage 4 · Compare two linear prices](#course-ks4)
+- [GCSE / Key Stage 4 · Tackle higher-tier exam questions](#course-ks4-tackle-higher-tier-exam-questions)
 - [Post-16 · Model change with a derivative](#course-post16)
+- [Post-16 · Accumulate change with an integral](#course-post16-accumulate-change-with-an-integral)
+- [Post-16 · Prepare for the SAT and ACT (US)](#course-post16-prepare-for-the-sat-and-act-us)
 - [Undergraduate · Fit a line and interrogate its assumptions](#course-undergrad)
 - [Master’s · Inverse problems when a sensor nearly loses a direction](#course-masters)
 - [Guided lessons · Mathematics](#guided-mathematics)
@@ -275,6 +278,57 @@ At two hours the first costs £7 and the second £9. At six hours they cost £15
 
 </details>
 
+<a name="course-ks4-tackle-higher-tier-exam-questions"></a>
+## GCSE / Key Stage 4 · Tackle higher-tier exam questions
+
+<a name="course-ks4-tackle-higher-tier-exam-questions-lesson-1"></a>
+### 1. Solve a linear–quadratic pair
+
+To solve a linear equation with a quadratic, substitute the linear expression into the quadratic. For y = x + 1 and x² + y² = 25, substitution gives x² + (x + 1)² = 25, so 2x² + 2x − 24 = 0, or x² + x − 12 = 0. Factorising, (x + 4)(x − 3) = 0, giving x = 3 or x = −4. This is a standard higher-tier skill across AQA, Edexcel and OCR.
+
+**Try it**
+
+Solve y = x − 2 together with x² + y² = 10. Give both solution pairs.
+
+<details>
+<summary>Check your thinking</summary>
+
+Substituting gives x² + (x − 2)² = 10, so 2x² − 4x − 6 = 0, or x² − 2x − 3 = 0. Factorising (x − 3)(x + 1) = 0 gives x = 3, y = 1 or x = −1, y = −3. Both satisfy x² + y² = 10.
+
+</details>
+
+<a name="course-ks4-tackle-higher-tier-exam-questions-lesson-2"></a>
+### 2. Use the sine and cosine rules
+
+For a triangle with sides a, b, c opposite angles A, B, C, the cosine rule is a² = b² + c² − 2bc cos A and the area is ½bc sin A. With b = 7, c = 8 and A = 60°, a² = 49 + 64 − 2 × 7 × 8 × 0.5 = 57, so a = √57 ≈ 7.55, and the area is ½ × 7 × 8 × sin 60° = 14√3 ≈ 24.2 square units.
+
+**Try it**
+
+A triangle has sides 6 cm and 8 cm with an included angle of 30°. Find the third side and the area, giving answers to 3 significant figures.
+
+<details>
+<summary>Check your thinking</summary>
+
+a² = 36 + 64 − 2 × 6 × 8 × cos 30° = 100 − 83.14 = 16.86, so a ≈ 4.11 cm. Area = ½ × 6 × 8 × sin 30° = 12.0 cm². The cosine rule finds the side; ½bc sin A finds the area.
+
+</details>
+
+<a name="course-ks4-tackle-higher-tier-exam-questions-lesson-3"></a>
+### 3. Calculate probabilities without replacement
+
+When items are not replaced, the second probability depends on the first. A bag holds 5 red and 3 blue counters; P(two reds) = 5/8 × 4/7 = 20/56 = 5/14. A tree diagram keeps the branches clear, and the probabilities on each pair of branches multiply.
+
+**Try it**
+
+A bag holds 4 green and 6 yellow beads. Two are drawn without replacement. Find the probability that both are green, and the probability of one of each colour.
+
+<details>
+<summary>Check your thinking</summary>
+
+P(two green) = 4/10 × 3/9 = 12/90 = 2/15. P(one of each) = P(GY) + P(YG) = 4/10 × 6/9 + 6/10 × 4/9 = 24/90 + 24/90 = 48/90 = 8/15. The three outcomes (GG, one each, YY) sum to 1.
+
+</details>
+
 <a name="course-post16"></a>
 ## Post-16 · Model change with a derivative
 
@@ -323,6 +377,108 @@ For y = 8t − t², find the time and height at the stationary point. Explain wh
 <summary>Check your thinking</summary>
 
 The derivative 8 − 2t vanishes at t = 4. Then y = 16. The gradient is positive before four and negative after, so height is maximal there.
+
+</details>
+
+<a name="course-post16-accumulate-change-with-an-integral"></a>
+## Post-16 · Accumulate change with an integral
+
+<a name="course-post16-accumulate-change-with-an-integral-lesson-1"></a>
+### 1. Reverse a derivative
+
+Integration reverses differentiation. The power rule gives ∫xⁿ dx = xⁿ⁺¹/(n + 1) + C for n ≠ −1, where C is an arbitrary constant. So ∫(6x² + 4x) dx = 2x³ + 2x² + C; differentiating returns 6x² + 4x. Antiderivatives of this kind are the start of AP Calculus AB.
+
+**Try it**
+
+Find ∫(3x² − 2x + 5) dx, and check your answer by differentiating it.
+
+<details>
+<summary>Check your thinking</summary>
+
+∫(3x² − 2x + 5) dx = x³ − x² + 5x + C. Differentiating gives 3x² − 2x + 5, confirming the result. The constant C is needed because any constant differentiates to zero.
+
+</details>
+
+<a name="course-post16-accumulate-change-with-an-integral-lesson-2"></a>
+### 2. Evaluate a definite integral
+
+The definite integral ∫ₐᵇ f(x) dx = F(b) − F(a), where F is any antiderivative; this is the Fundamental Theorem of Calculus. It gives the signed area under the curve. For example ∫₁³ 2x dx = \[x²\]₁³ = 9 − 1 = 8, matching the trapezium area ½(2 + 6) × 2 = 8.
+
+**Try it**
+
+Evaluate ∫₀² 3x² dx and interpret it as an area.
+
+<details>
+<summary>Check your thinking</summary>
+
+∫₀² 3x² dx = \[x³\]₀² = 8 − 0 = 8. Since 3x² ≥ 0 on \[0, 2\], this is the area under the curve, 8 square units.
+
+</details>
+
+<a name="course-post16-accumulate-change-with-an-integral-lesson-3"></a>
+### 3. Find a volume of revolution
+
+Rotating y = f(x) about the x-axis from a to b sweeps a solid of volume V = π∫ₐᵇ y² dx (the disk method). For y = x from 0 to 3, V = π∫₀³ x² dx = π\[x³/3\]₀³ = 9π ≈ 28.3 cubic units, which agrees with the cone formula ⅓πr²h = ⅓π × 9 × 3 = 9π. Disk-method volumes appear in AP Calculus AB; BC extends integration further.
+
+**Try it**
+
+The line y = 2x from x = 0 to x = 2 is rotated about the x-axis. Find the volume of the solid, leaving π in your answer, and check it against the cone formula.
+
+<details>
+<summary>Check your thinking</summary>
+
+V = π∫₀² (2x)² dx = π∫₀² 4x² dx = π\[4x³/3\]₀² = 32π/3 ≈ 33.5 cubic units. The cone has r = 4 and h = 2, so ⅓π × 16 × 2 = 32π/3, confirming the answer.
+
+</details>
+
+<a name="course-post16-prepare-for-the-sat-and-act-us"></a>
+## Post-16 · Prepare for the SAT and ACT (US)
+
+<a name="course-post16-prepare-for-the-sat-and-act-us-lesson-1"></a>
+### 1. Solve linear systems in context
+
+The SAT's Heart of Algebra section tests linear equations and systems in real US contexts. A taxi charges $3.00 to start plus $2.50 per mile, so cost C = 3 + 2.5m. With $28.00, 2.5m = 25 gives m = 10 miles. The ACT covers the same algebra under its elementary and intermediate algebra categories.
+
+**Try it**
+
+A rideshare charges a $4.00 base fare plus $1.75 per mile. You have $25.00. Write the cost equation and find the greatest whole number of miles you can travel.
+
+<details>
+<summary>Check your thinking</summary>
+
+C = 4 + 1.75m. Setting 4 + 1.75m ≤ 25 gives 1.75m ≤ 21, so m ≤ 12. The greatest whole number of miles is 12, costing 4 + 1.75 × 12 = $25.00 exactly.
+
+</details>
+
+<a name="course-post16-prepare-for-the-sat-and-act-us-lesson-2"></a>
+### 2. Analyze percentages and averages
+
+The SAT's Problem Solving and Data Analysis section uses percentages, ratios and statistics. Percent change is (new − old) / old × 100: a jacket falling from $80 to $60 is a 20/80 × 100 = 25% decrease. The mean of 72, 85, 90, 68 and 80 is 395 / 5 = 79. The ACT tests the same ideas in its data-analysis questions.
+
+**Try it**
+
+A phone plan rises from $50 to $65 per month. Find the percent increase. Then find the mean and median of the five test scores 88, 72, 95, 80, 85.
+
+<details>
+<summary>Check your thinking</summary>
+
+Percent increase = (65 − 50) / 50 × 100 = 15/50 × 100 = 30%. Ordered scores: 72, 80, 85, 88, 95; the median is 85 and the mean is 420 / 5 = 84. Mean and median can differ when data are skewed.
+
+</details>
+
+<a name="course-post16-prepare-for-the-sat-and-act-us-lesson-3"></a>
+### 3. Work with quadratics and functions
+
+The SAT's Passport to Advanced Math section covers quadratics and functions. The equation x² − 5x + 6 = 0 factors as (x − 2)(x − 3) = 0, giving roots x = 2 and x = 3; the vertex is at x = 2.5, y = −0.25. The ACT adds plane geometry and trigonometry, while AP courses such as AP Calculus AB/BC are separate subject-specific exams rather than admissions tests.
+
+**Try it**
+
+Solve x² − 7x + 12 = 0 and find the coordinates of the vertex of y = x² − 7x + 12. State whether the vertex is a minimum or a maximum.
+
+<details>
+<summary>Check your thinking</summary>
+
+Factoring (x − 3)(x − 4) = 0 gives roots x = 3 and x = 4. The vertex is at x = 3.5, y = 3.5² − 7 × 3.5 + 12 = 12.25 − 24.5 + 12 = −0.25, so (3.5, −0.25). Since the x² coefficient is positive, it is a minimum.
 
 </details>
 

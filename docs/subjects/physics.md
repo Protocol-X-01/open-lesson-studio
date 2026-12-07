@@ -6,6 +6,7 @@
 
 - [Early years · Play with light, rolling and sound](#course-early)
 - [GCSE / Key Stage 4 · Track energy on a ramp](#course-ks4)
+- [GCSE / Key Stage 4 · Solve circuit and wave problems](#course-ks4-solve-circuit-and-wave-problems)
 - [Post-16 · Model motion with forces and energy](#course-post16)
 
 ![Physics classroom activity: GCSE / Key Stage 4 · Calculate kinetic energy](../images/subjects/physics.webp)
@@ -115,6 +116,57 @@ A different trolley loses 60 J of gravitational energy and gains 45 J of kinetic
 <summary>Check your thinking</summary>
 
 The difference is 15 J. Friction can transfer energy to the thermal stores of the trolley and track. The energy total is still conserved when the surroundings are included.
+
+</details>
+
+<a name="course-ks4-solve-circuit-and-wave-problems"></a>
+## GCSE / Key Stage 4 · Solve circuit and wave problems
+
+<a name="course-ks4-solve-circuit-and-wave-problems-lesson-1"></a>
+### 1. Analyse series and parallel circuits
+
+Ohm's law is V = IR. In series, resistances add (R = R₁ + R₂) and the current is the same everywhere; in parallel, 1/R = 1/R₁ + 1/R₂ and the voltage across each branch is the same. For 4 Ω and 6 Ω in series across 12 V, R = 10 Ω and I = 12 / 10 = 1.2 A.
+
+**Try it**
+
+Two resistors, 6 Ω and 3 Ω, are connected in parallel across a 12 V supply. Find the combined resistance and the total current from the supply.
+
+<details>
+<summary>Check your thinking</summary>
+
+1/R = 1/6 + 1/3 = 1/6 + 2/6 = 3/6, so R = 2 Ω. Total current I = 12 / 2 = 6 A. The parallel combination is less than either resistor, and the branch currents (2 A and 4 A) add to 6 A.
+
+</details>
+
+<a name="course-ks4-solve-circuit-and-wave-problems-lesson-2"></a>
+### 2. Calculate electrical power and cost
+
+Electrical power is P = VI = I²R, and energy transferred is E = Pt. In kilowatt-hours, E (kWh) = power (kW) × time (h). A 2 kW heater run for 3 h uses 6 kWh; at 30p per kWh that costs 6 × 30 = 180p = £1.80. The kilowatt-hour is the unit on electricity bills.
+
+**Try it**
+
+A 1.5 kW appliance runs for 4 hours. Calculate the energy in kWh and the cost at 25p per kWh. Also find its current on a 230 V supply.
+
+<details>
+<summary>Check your thinking</summary>
+
+E = 1.5 × 4 = 6 kWh; cost = 6 × 25 = 150p = £1.50. Current I = P / V = 1500 / 230 ≈ 6.52 A. Power in watts is used with volts to find current.
+
+</details>
+
+<a name="course-ks4-solve-circuit-and-wave-problems-lesson-3"></a>
+### 3. Use the wave equation
+
+Wave speed, frequency and wavelength are linked by v = fλ. For a water wave of frequency 2 Hz and wavelength 0.5 m, v = 2 × 0.5 = 1 m/s. All electromagnetic waves travel at 3 × 10⁸ m/s in a vacuum, so a 100 MHz radio wave has λ = 3 × 10⁸ / 1 × 10⁸ = 3 m.
+
+**Try it**
+
+A sound wave has frequency 500 Hz and wavelength 0.68 m. Find its speed. A different electromagnetic wave has wavelength 0.02 m; find its frequency.
+
+<details>
+<summary>Check your thinking</summary>
+
+Sound: v = 500 × 0.68 = 340 m/s, a typical speed of sound in air. EM wave: f = v / λ = 3 × 10⁸ / 0.02 = 1.5 × 10¹⁰ Hz (15 GHz). The same equation works for all waves.
 
 </details>
 

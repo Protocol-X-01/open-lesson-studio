@@ -8,6 +8,7 @@
 - [Key Stage 2 · Program a score counter](#course-ks2)
 - [Key Stage 3 · Represent pictures with bits](#course-ks3)
 - [GCSE / Key Stage 4 · Measure an algorithm’s work](#course-ks4)
+- [GCSE / Key Stage 4 · Trace programs and represent data](#course-ks4-trace-programs-and-represent-data)
 - [Post-16 · Reason about search correctness](#course-post16)
 - [Undergraduate · From time intervals to a tested algorithm](#course-undergrad)
 - [Master’s · When can a stream processor promise one effect?](#course-masters)
@@ -220,6 +221,57 @@ A small guest list arrives unsorted and will be searched once. A catalogue stays
 <summary>Check your thinking</summary>
 
 Linear search is a reasonable choice for the single small list. Binary search takes advantage of the catalogue’s maintained order to inspect fewer items on repeated searches.
+
+</details>
+
+<a name="course-ks4-trace-programs-and-represent-data"></a>
+## GCSE / Key Stage 4 · Trace programs and represent data
+
+<a name="course-ks4-trace-programs-and-represent-data-lesson-1"></a>
+### 1. Complete a trace table
+
+A trace table records variable values as a program runs, line by line. For a loop that sets total = 0 then adds each integer from 1 to 5, total takes the values 1, 3, 6, 10, 15. Tracing by hand is a reliable way to spot logic errors and is examined across AQA, OCR and Edexcel GCSE Computer Science.
+
+**Try it**
+
+Trace this pseudocode and give the final value of total: total = 0; for i = 1 to 4: total = total + i * i. Show total after each iteration.
+
+<details>
+<summary>Check your thinking</summary>
+
+i = 1: total = 1; i = 2: total = 1 + 4 = 5; i = 3: total = 5 + 9 = 14; i = 4: total = 14 + 16 = 30. The final value is 30, the sum of the first four square numbers.
+
+</details>
+
+<a name="course-ks4-trace-programs-and-represent-data-lesson-2"></a>
+### 2. Convert between number bases
+
+Binary is base 2 and hexadecimal is base 16. The binary number 101101 is 32 + 8 + 4 + 1 = 45 in denary; the hex number 2F is 2 × 16 + 15 = 47. Each hex digit maps to four binary bits, so 2F = 0010 1111. File sizes use bits and bytes: an 800 × 600 image at 24 bits per pixel needs 800 × 600 × 24 = 11,520,000 bits = 1,440,000 bytes (1.44 MB, taking 1 MB = 1,000,000 bytes).
+
+**Try it**
+
+Convert the binary number 110110 to denary and to hexadecimal. Then calculate the file size in bytes of a 1024 × 768 image at 8 bits per pixel.
+
+<details>
+<summary>Check your thinking</summary>
+
+110110 = 32 + 16 + 4 + 2 = 54 in denary; 54 = 3 × 16 + 6, so 36 in hex (0011 0110). Image size = 1024 × 768 × 8 bits = 6,291,456 bits = 786,432 bytes (768 KiB, since 1024 × 768 = 786,432 pixels at 1 byte each).
+
+</details>
+
+<a name="course-ks4-trace-programs-and-represent-data-lesson-3"></a>
+### 3. Evaluate a logic circuit
+
+Logic gates combine binary inputs: AND outputs 1 only if both inputs are 1; OR outputs 1 if at least one is 1; NOT inverts. For inputs A = 1, B = 0, C = 0, the expression (A AND B) OR (NOT C) is (1 AND 0) OR (NOT 0) = 0 OR 1 = 1. Truth tables list every input combination.
+
+**Try it**
+
+Evaluate (A OR B) AND (NOT C) for A = 0, B = 1, C = 0, and for A = 1, B = 1, C = 1. Show the intermediate gate outputs.
+
+<details>
+<summary>Check your thinking</summary>
+
+For A=0,B=1,C=0: A OR B = 1, NOT C = 1, so 1 AND 1 = 1. For A=1,B=1,C=1: A OR B = 1, NOT C = 0, so 1 AND 0 = 0. The output is 1 only when at least one of A,B is 1 and C is 0.
 
 </details>
 

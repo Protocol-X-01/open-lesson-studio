@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { createServer, request } from 'node:http';
 import { test } from 'node:test';
 import { ollamaAddress, startTutorServer } from './serve.mjs';
-import { readLibrary } from './library-data.mjs';
+import { readLibrary, courseKey } from './library-data.mjs';
 import { createSpeechWorker } from './speech-worker.mjs';
 
 const input = {
@@ -314,9 +314,9 @@ test('translation resolves only authored story and selected lesson passages from
   const { translate, calls } = await setup(t, { chatReply: {message: {content: response}} });
   const selections = [
     [{kind: 'story', book: book.id, language: 'Français'}, [book.editions.en.title, book.editions.en.body, book.editions.en.question]],
-    [{kind: 'course', stage: course.stage, subject: course.subject, step: 1, includeAnswer: false, language: 'Français'},
+    [{kind: 'course', stage: course.stage, subject: course.subject, course: courseKey(course), step: 1, includeAnswer: false, language: 'Français'},
       [lesson.title, lesson.teach, lesson.try]],
-    [{kind: 'course', stage: course.stage, subject: course.subject, step: 1, includeAnswer: true, language: 'Français'},
+    [{kind: 'course', stage: course.stage, subject: course.subject, course: courseKey(course), step: 1, includeAnswer: true, language: 'Français'},
       [lesson.title, lesson.teach, lesson.try, lesson.check]],
   ];
   for (const [selection, paragraphs] of selections) {
@@ -333,13 +333,13 @@ test('translation resolves only authored story and selected lesson passages from
 
 test('invalid or untrusted translation requests never reach the model', async t => {
   const { origin, translate, calls } = await setup(t);
-  const course = {kind: 'course', stage: 'ks1', subject: 'Everyday skills', step: 0, includeAnswer: false, language: 'Deutsch'};
+  const course = {kind: 'course', stage: 'ks2', subject: 'Everyday skills', course: 'ks2/Everyday skills', step: 0, includeAnswer: false, language: 'Deutsch'};
   const book = {kind: 'story', book: (await readLibrary()).books[0].id, language: '日本語'};
   for (const invalid of [
     null, [], {kind: 'text', text: 'my own document', language: 'German'},
     {...book, source: 'untrusted user material'}, {...book, book: '../../private'}, {...book, language: 'x'.repeat(65)},
-    {...course, subject: ['Everyday skills']}, {...course, stage: 'other'}, {...course, step: 3},
-    {...course, step: '1'}, {...course, includeAnswer: 'false'}, {...course, includeAnswer: undefined},
+    {...course, course: 'ks2/DoesNotExist'}, {...course, course: ['ks2/Everyday skills']}, {...course, course: '../../private'},
+    {...course, step: 3}, {...course, step: '1'}, {...course, includeAnswer: 'false'}, {...course, includeAnswer: undefined},
     {...book, notes: ['learner notebook']}, {...book, ageBand: '11to13'},
   ]) {
     assert.equal((await translate(invalid)).status, 400);
@@ -371,4 +371,20 @@ test('discussing a graduate course sends its selected task and leaves learner wo
   assert.equal(actual.lesson.teaching, course.lessons[2].teach);
   assert.equal(Object.hasOwn(actual.lesson,'check'), false);
   assert.equal((await post({...query,subject: 'course/masters/Mathematics/5'})).status, 400);
+});
+
+test('tutor and translation resolve an additional course by its unique id', async t => {
+  const { post, translate, calls } = await setup(t, { chatReply: {message: {content: 'ok'}} });
+  const { courses } = await readLibrary();
+  const extra = courses.find(c => c.id === 'ks4/Mathematics/tackle-higher-tier-exam-questions');
+  assert.ok(extra, 'the additional ks4 Mathematics course exists');
+  const query = { ...input, subject: 'course/' + extra.id + '/0', level: 'GCSE', question: 'How do I start?' };
+  assert.equal((await post(query)).status, 200);
+  const actual = JSON.parse(calls.at(-1).body.messages[1].content);
+  assert.equal(actual.lesson.course, extra.title);
+  assert.deepEqual(actual.lesson.practicePrompts, [extra.lessons[0].try]);
+  const res = await translate({kind: 'course', stage: extra.stage, subject: extra.subject, course: extra.id, step: 0, includeAnswer: false, language: 'Français'});
+  assert.equal(res.status, 200);
+  const sent = JSON.parse(calls.at(-1).body.messages[1].content);
+  assert.ok(sent.source.includes(extra.lessons[0].teach), 'translation uses the additional course passage');
 });

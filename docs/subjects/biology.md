@@ -5,6 +5,7 @@
 [All subjects](../subjects.md) · [Reading shelf](../reading.md)
 
 - [GCSE / Key Stage 4 · Measure cells and explain exchange](#course-ks4)
+- [GCSE / Key Stage 4 · Predict inheritance and population growth](#course-ks4-predict-inheritance-and-population-growth)
 - [Post-16 · Model inheritance in a population](#course-post16)
 
 ![Biology classroom activity: GCSE / Key Stage 4 · Compare surface and volume](../images/subjects/biology.webp)
@@ -61,6 +62,57 @@ Describe how a root hair can increase uptake surface without making the whole ro
 <summary>Check your thinking</summary>
 
 A long, thin extension adds surface in contact with soil. A cube lacks the root hair shape and does not represent membranes or transport processes.
+
+</details>
+
+<a name="course-ks4-predict-inheritance-and-population-growth"></a>
+## GCSE / Key Stage 4 · Predict inheritance and population growth
+
+<a name="course-ks4-predict-inheritance-and-population-growth-lesson-1"></a>
+### 1. Use a Punnett square
+
+A monohybrid cross between two heterozygotes (Aa × Aa) gives genotypes AA, Aa, Aa, aa — a 3 : 1 ratio of dominant to recessive phenotype. If a recessive condition such as cystic fibrosis needs two recessive alleles, two carrier parents have a 1 in 4 (25%) chance of an affected child. This is core GCSE genetics across AQA, Edexcel and OCR.
+
+**Try it**
+
+Two parents are both carriers (Ff) for a recessive condition. Use a Punnett square to find the probability of an affected child and the probability of a carrier child.
+
+<details>
+<summary>Check your thinking</summary>
+
+The cross Ff × Ff gives FF, Ff, Ff, ff. The affected (ff) probability is 1/4 = 25%. Carriers (Ff) are 2/4 = 50%. Each pregnancy is independent, so these probabilities do not change with earlier children.
+
+</details>
+
+<a name="course-ks4-predict-inheritance-and-population-growth-lesson-2"></a>
+### 2. Read a pedigree for a recessive condition
+
+A pedigree chart tracks a condition through generations. For a recessive allele, unaffected parents can have an affected child only if both are carriers. Squares are male, circles female; shaded symbols show the condition. Two carrier parents again give a 25% chance per child, and an unaffected child of carriers has a 2/3 chance of being a carrier.
+
+**Try it**
+
+In a pedigree, two unaffected parents have a child with a recessive condition. What must the parents' genotypes be? If they have another unaffected child, what is the probability that child is a carrier?
+
+<details>
+<summary>Check your thinking</summary>
+
+Both parents must be heterozygous carriers (Aa). Among unaffected offspring the genotypes are AA, Aa, Aa, so the probability of being a carrier is 2/3. The affected aa child is excluded once we know the child is unaffected.
+
+</details>
+
+<a name="course-ks4-predict-inheritance-and-population-growth-lesson-3"></a>
+### 3. Model bacterial growth
+
+Bacteria reproduce by binary fission, doubling each generation. Starting from one cell that divides every 20 minutes, after 2 hours (6 divisions) there are 2⁶ = 64 cells. This exponential growth is why infections can spread quickly, and it links to GCSE maths skills on powers.
+
+**Try it**
+
+A culture starts with 100 bacteria that double every 30 minutes. How many are present after 3 hours? Show the number of divisions.
+
+<details>
+<summary>Check your thinking</summary>
+
+3 hours is 180 minutes, so 180 / 30 = 6 divisions. The population is 100 × 2⁶ = 100 × 64 = 6400 bacteria. Growth is exponential, not linear.
 
 </details>
 

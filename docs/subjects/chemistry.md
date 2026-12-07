@@ -5,6 +5,7 @@
 [All subjects](../subjects.md) · [Reading shelf](../reading.md)
 
 - [GCSE / Key Stage 4 · Account for atoms and mass](#course-ks4)
+- [GCSE / Key Stage 4 · Explain rates, energy and equilibrium](#course-ks4-explain-rates-energy-and-equilibrium)
 - [Post-16 · Quantify amount, energy and rate](#course-post16)
 
 ![Chemistry classroom activity: GCSE / Key Stage 4 · Balance an equation](../images/subjects/chemistry.webp)
@@ -61,6 +62,57 @@ On paper, find the mass of MgO corresponding to 12 g of Mg under these assumptio
 <summary>Check your thinking</summary>
 
 Twelve grams of Mg is half a mole, producing half a mole of MgO or 20 g. The other 8 g is oxygen incorporated into the product.
+
+</details>
+
+<a name="course-ks4-explain-rates-energy-and-equilibrium"></a>
+## GCSE / Key Stage 4 · Explain rates, energy and equilibrium
+
+<a name="course-ks4-explain-rates-energy-and-equilibrium-lesson-1"></a>
+### 1. Explain changes in reaction rate
+
+Reactions happen when particles collide with enough energy (the activation energy). Increasing temperature, concentration, pressure (for gases) or surface area raises the collision frequency or energy, speeding the reaction; a catalyst lowers the activation energy. Mean rate can be found as quantity of product / time, e.g. 50 cm³ of gas in 25 s gives 2 cm³/s.
+
+**Try it**
+
+A reaction produces 60 cm³ of gas in the first 30 s and 90 cm³ in total after 60 s. Calculate the mean rate over the first 30 s and over the whole 60 s, and explain why the rate falls.
+
+<details>
+<summary>Check your thinking</summary>
+
+First 30 s: 60 / 30 = 2 cm³/s. Whole 60 s: 90 / 60 = 1.5 cm³/s. The rate falls as reactants are used up, so collisions become less frequent.
+
+</details>
+
+<a name="course-ks4-explain-rates-energy-and-equilibrium-lesson-2"></a>
+### 2. Calculate an energy change from bonds
+
+Breaking bonds absorbs energy and making bonds releases it. For H₂ + Cl₂ → 2HCl, bonds broken are H–H (436) and Cl–Cl (242), totalling 678 kJ/mol; bonds made are 2 × H–Cl (431) = 862 kJ/mol. The energy change is 678 − 862 = −184 kJ/mol, so the reaction is exothermic.
+
+**Try it**
+
+For N₂ + 3H₂ → 2NH₃, use bond energies N≡N 945, H–H 436 and N–H 391 kJ/mol to calculate the energy change and state whether it is exothermic or endothermic.
+
+<details>
+<summary>Check your thinking</summary>
+
+Broken: 945 + 3 × 436 = 945 + 1308 = 2253 kJ/mol. Made: 2 × 3 × 391 = 6 × 391 = 2346 kJ/mol. Change = 2253 − 2346 = −93 kJ/mol, exothermic. This is the Haber process, run at about 450 °C and 200 atm with an iron catalyst.
+
+</details>
+
+<a name="course-ks4-explain-rates-energy-and-equilibrium-lesson-3"></a>
+### 3. Predict shifts in equilibrium
+
+In a reversible reaction at dynamic equilibrium, forward and reverse rates are equal. Le Chatelier's principle says the system opposes a change: raising temperature favours the endothermic direction, raising pressure favours the side with fewer gas molecules. For N₂ + 3H₂ ⇌ 2NH₃ (exothermic forward), high pressure raises yield but low temperature would slow the rate, so a compromise is used.
+
+**Try it**
+
+For the exothermic reaction 2SO₂ + O₂ ⇌ 2SO₃, predict the effect on the yield of SO₃ of (a) increasing pressure and (b) increasing temperature. Explain each.
+
+<details>
+<summary>Check your thinking</summary>
+
+(a) Increasing pressure shifts to the side with fewer gas molecules (3 → 2), raising SO₃ yield. (b) Increasing temperature favours the endothermic (reverse) direction, lowering SO₃ yield. A catalyst speeds attainment of equilibrium but does not change the yield.
 
 </details>
 

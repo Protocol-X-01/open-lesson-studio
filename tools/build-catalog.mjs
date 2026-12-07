@@ -3,7 +3,7 @@ import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readCurriculum } from '../build.mjs';
-import { readLibrary, stages } from '../library-data.mjs';
+import { readLibrary, stages, courseKey } from '../library-data.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const checkOnly = process.argv.includes('--check');
@@ -78,13 +78,28 @@ const subjectGroups = Object.entries(groups).map(([name, names]) => [name, sorte
 const ungrouped = sorted.filter(subject => !subjectGroups.some(([, names]) => names.includes(subject)));
 if (ungrouped.length) subjectGroups.push(['Further subjects', ungrouped]);
 
+// Preserve the published v1.0 anchors: the first course of each stage in a subject
+// guide keeps #course-<stage>; additional courses at the same stage get a titled anchor.
+const courseAnchors = new Map();
+for (const name of sorted) {
+  const list = subjects.get(name).courses;
+  list.sort((a, b) => stages.indexOf(a.stage) - stages.indexOf(b.stage));
+  const usedStages = new Set();
+  for (const course of list) {
+    const base = usedStages.has(course.stage) ? 'course-' + course.stage + '-' + slug(course.title) : 'course-' + course.stage;
+    usedStages.add(course.stage);
+    courseAnchors.set(courseKey(course), base);
+  }
+}
+
 function courseSection(course) {
-  const content = [anchor('course-' + course.stage) + '## ' + stageNames[course.stage] + ' · ' + prose(course.title)];
+  const base = courseAnchors.get(courseKey(course));
+  const content = [anchor(base) + '## ' + stageNames[course.stage] + ' · ' + prose(course.title)];
   for (const [key, label] of [['prerequisites', 'Before you begin'], ['outcomes', 'What you will learn'], ['capstone', 'Final project']]) {
     if (course[key]) content.push('**' + label + '**', prose(course[key]));
   }
   for (const [index, lesson] of course.lessons.entries()) {
-    const lessonId = 'course-' + course.stage + '-lesson-' + (index + 1);
+    const lessonId = base + '-lesson-' + (index + 1);
     content.push(anchor(lessonId) + '### ' + (index + 1) + '. ' + prose(lesson.title), prose(lesson.teach));
     const example = examples.find(item => item.subject === course.subject && item.lesson === lessonId);
     if (example) content.push('![' + prose(example.alt) + '](../images/examples/' + example.file + '.png)');
@@ -115,7 +130,7 @@ function guidedSection(strand) {
 for (const name of sorted) {
   const subject = subjects.get(name);
   subject.courses.sort((a, b) => stages.indexOf(a.stage) - stages.indexOf(b.stage));
-  const contents = subject.courses.map(course => '- ' + link(stageNames[course.stage] + ' · ' + course.title, '#course-' + course.stage));
+  const contents = subject.courses.map(course => '- ' + link(stageNames[course.stage] + ' · ' + course.title, '#' + courseAnchors.get(courseKey(course))));
   contents.push(...subject.guided.map(strand => '- ' + link('Guided lessons · ' + strand.name, '#guided-' + slug(strand.name))));
   const sample = subjectPreviews[slug(name)];
   const art = existsSync(path.join(root, 'docs/images/subjects', slug(name) + '-art.svg'))
@@ -144,7 +159,7 @@ for (const [group, names] of subjectGroups) {
   const rows = names.map(name => {
     const { courses, guided } = subjects.get(name);
     const target = subjectPath(name);
-    const stageLinks = courses.map(course => link(stageNames[course.stage], target + '#course-' + course.stage));
+    const stageLinks = courses.map(course => link(stageNames[course.stage], target + '#' + courseAnchors.get(courseKey(course))));
     for (const strand of guided) stageLinks.push(link('Guided lessons · ' + strand.name, target + '#guided-' + slug(strand.name)));
     return '| ' + link(name, target) + ' | ' + stageLinks.join(' · ') + ' |';
   });
@@ -157,7 +172,7 @@ for (const stage of stages) {
   const available = courses.filter(course => course.stage === stage).sort((a, b) => compare(a.subject, b.subject));
   if (!available.length) continue;
   index.push(anchor('stage-' + stage) + '### ' + stageNames[stage],
-    available.map(course => '- ' + link(course.subject + ' · ' + course.title, subjectPath(course.subject) + '#course-' + stage)).join('\n'));
+    available.map(course => '- ' + link(course.subject + ' · ' + course.title, subjectPath(course.subject) + '#' + courseAnchors.get(courseKey(course)))).join('\n'));
 }
 page('docs/subjects.md', index);
 
