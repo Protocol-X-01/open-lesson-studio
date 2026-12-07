@@ -6,7 +6,7 @@
 
 Open Lesson Studio original · Poem · Early years
 
-[English](#en) · [Español](#es) · [Français](#fr) · [العربية](#ar)
+[English](#en) · [Español](#es) · [Français](#fr) · [العربية](#ar) · [中文](#zh) · [हिन्दी](#hi) · [Português (Brasil)](#pt-BR) · [Italiano](#it) · [日本語](#ja)
 
 ![Two raindrops fall towards a silver tin.](../images/reading/tap-on-the-tin.jpg)
 
@@ -96,3 +96,103 @@ Peux-tu tapoter tout doucement pour terminer la chanson de la pluie ?
 **للنقاش معًا**
 
 كيف تنقر بأصابعك نقرة خفيفة في نهاية أغنية المطر؟
+
+<a name="zh"></a>
+## 中文 · 敲敲小铁罐
+
+嗒，嗒。一滴雨，<br>
+落在倒扣的铁罐上。
+
+滴答，滴答。两滴雨。<br>
+歌儿可以开始啦。
+
+雨点敲罐盖，<br>
+雨点敲我的鞋。
+
+太阳出来了。<br>
+最后一滴。啪嗒！<br>
+是我，还是你？
+
+**一起聊聊**
+
+你能轻轻敲出雨点歌的结尾吗？
+
+<a name="hi"></a>
+## हिन्दी · टिन पर टप-टप
+
+टप, टप। एक बूँद<br>
+उलटी रखी टिन पर।
+
+टिप, टप। दो बूँदें।<br>
+गाना अब शुरू हो सकता है।
+
+ढक्कन पर बारिश,<br>
+मेरे जूते पर बारिश।
+
+फिर सूरज निकलता है।<br>
+आख़िरी बूँद। टप!<br>
+मैंने टप की या तुमने?
+
+**साथ बात करें**
+
+क्या तुम धीरे से टप-टप करके बारिश के गाने का अंत कर सकते हो?
+
+<a name="pt-BR"></a>
+## Português (Brasil) · Toc, toc na lata
+
+Toc, toc. Uma gota<br>
+na lata virada para baixo.
+
+Plim, plom. Duas gotas.<br>
+A canção pode começar.
+
+Chuva na tampa,<br>
+chuva no meu sapato.
+
+Aí o sol aparece.<br>
+Uma última gota. Ploc!<br>
+Fui eu ou foi você?
+
+**Para conversar**
+
+Você pode dar batidinhas bem quietinhas para terminar a canção da chuva?
+
+<a name="it"></a>
+## Italiano · Toc toc sul barattolo
+
+Toc, toc. Una goccia<br>
+sul barattolo capovolto.
+
+Plin, plon. Due gocce.<br>
+La canzone può cominciare.
+
+Pioggia sul coperchio,<br>
+pioggia sulla mia scarpa.
+
+Poi esce il sole.<br>
+Un'ultima goccia. Ploc!<br>
+L'ho fatta io o l'hai fatta tu?
+
+**Per parlarne**
+
+Puoi dare colpetti piano piano per finire la canzone della pioggia?
+
+<a name="ja"></a>
+## 日本語 · かんを トントン
+
+トン、トン。ひとつぶ。<br>
+さかさまの かんに。
+
+ピチャ、ポチャ。につぶ。<br>
+うたが はじまるよ。
+
+ふたに あめ、<br>
+くつに あめ。
+
+たいようが でてきた。<br>
+さいごの ひとつぶ。ポチャン！<br>
+わたし？それとも きみ？
+
+**いっしょに はなそう**
+
+あめの うたの おわりを、やさしく トントン できる？

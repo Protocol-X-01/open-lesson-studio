@@ -22,7 +22,7 @@ Early years · Poem
 
 “Tap, tap. One drop on the upside-down tin.”
 
-[English](reading/tap-on-the-tin.md#en) · [Español](reading/tap-on-the-tin.md#es) · [Français](reading/tap-on-the-tin.md#fr) · [العربية](reading/tap-on-the-tin.md#ar)
+[English](reading/tap-on-the-tin.md#en) · [Español](reading/tap-on-the-tin.md#es) · [Français](reading/tap-on-the-tin.md#fr) · [العربية](reading/tap-on-the-tin.md#ar) · [中文](reading/tap-on-the-tin.md#zh) · [हिन्दी](reading/tap-on-the-tin.md#hi) · [Português (Brasil)](reading/tap-on-the-tin.md#pt-BR) · [Italiano](reading/tap-on-the-tin.md#it) · [日本語](reading/tap-on-the-tin.md#ja)
 
 <a name="pocket-for-a-pea"></a>
 ## [A Pocket for a Pea](reading/pocket-for-a-pea.md)
@@ -31,7 +31,7 @@ Key Stage 1 · Story
 
 “Pip had sewn a pocket on a toy bear. It was just big enough for a pea. ‘A useful pocket,’ Pip said. The bear looked pleased.”
 
-[English](reading/pocket-for-a-pea.md#en) · [Español](reading/pocket-for-a-pea.md#es) · [Français](reading/pocket-for-a-pea.md#fr) · [العربية](reading/pocket-for-a-pea.md#ar)
+[English](reading/pocket-for-a-pea.md#en) · [Español](reading/pocket-for-a-pea.md#es) · [Français](reading/pocket-for-a-pea.md#fr) · [العربية](reading/pocket-for-a-pea.md#ar) · [中文](reading/pocket-for-a-pea.md#zh) · [हिन्दी](reading/pocket-for-a-pea.md#hi) · [Português (Brasil)](reading/pocket-for-a-pea.md#pt-BR) · [Italiano](reading/pocket-for-a-pea.md#it) · [日本語](reading/pocket-for-a-pea.md#ja)
 
 <a name="the-upside-down-choir"></a>
 ## [The Upside-Down Choir](reading/the-upside-down-choir.md)
@@ -40,7 +40,7 @@ Key Stage 2 · Story
 
 “When the hall roof began to leak, Hadi put a saucepan under each drip. One pan sang ting. A deep pot said bong. The crack in the skylight filled a biscuit tin with a nervous little rattle.”
 
-[English](reading/the-upside-down-choir.md#en) · [Español](reading/the-upside-down-choir.md#es) · [Français](reading/the-upside-down-choir.md#fr) · [العربية](reading/the-upside-down-choir.md#ar)
+[English](reading/the-upside-down-choir.md#en) · [Español](reading/the-upside-down-choir.md#es) · [Français](reading/the-upside-down-choir.md#fr) · [العربية](reading/the-upside-down-choir.md#ar) · [中文](reading/the-upside-down-choir.md#zh) · [हिन्दी](reading/the-upside-down-choir.md#hi) · [Português (Brasil)](reading/the-upside-down-choir.md#pt-BR) · [Italiano](reading/the-upside-down-choir.md#it) · [日本語](reading/the-upside-down-choir.md#ja)
 
 <a name="a-map-without-north"></a>
 ## [A Map Without North](reading/a-map-without-north.md)
@@ -49,7 +49,7 @@ Key Stage 3 · Story
 
 “The council had printed a beautiful map of our estate. Every path had a name. For my aunt, who found her way by sound, it was about as useful as a neatly folded napkin.”
 
-[English](reading/a-map-without-north.md#en) · [Español](reading/a-map-without-north.md#es) · [Français](reading/a-map-without-north.md#fr) · [العربية](reading/a-map-without-north.md#ar)
+[English](reading/a-map-without-north.md#en) · [Español](reading/a-map-without-north.md#es) · [Français](reading/a-map-without-north.md#fr) · [العربية](reading/a-map-without-north.md#ar) · [中文](reading/a-map-without-north.md#zh) · [हिन्दी](reading/a-map-without-north.md#hi) · [Português (Brasil)](reading/a-map-without-north.md#pt-BR) · [Italiano](reading/a-map-without-north.md#it) · [日本語](reading/a-map-without-north.md#ja)
 
 <a name="the-missing-name"></a>
 ## [The Missing Name](reading/the-missing-name.md)
@@ -58,7 +58,7 @@ GCSE / Key Stage 4 · Story
 
 “By Friday the mural had a silver river, three improbable herons and a queue of people wanting their names in the corner. Jo had painted the river. I had worked on the lettering. Nobody mentioned the caretaker who had…”
 
-[English](reading/the-missing-name.md#en) · [Español](reading/the-missing-name.md#es) · [Français](reading/the-missing-name.md#fr) · [العربية](reading/the-missing-name.md#ar)
+[English](reading/the-missing-name.md#en) · [Español](reading/the-missing-name.md#es) · [Français](reading/the-missing-name.md#fr) · [العربية](reading/the-missing-name.md#ar) · [中文](reading/the-missing-name.md#zh) · [हिन्दी](reading/the-missing-name.md#hi) · [Português (Brasil)](reading/the-missing-name.md#pt-BR) · [Italiano](reading/the-missing-name.md#it) · [日本語](reading/the-missing-name.md#ja)
 
 <a name="room-for-an-answer"></a>
 ## [Room for an Answer](reading/room-for-an-answer.md)
@@ -67,4 +67,4 @@ Post-16 · Story
 
 “My last job at the newspaper was to fit the letters page into the space left by a furniture advertisement. Four centimetres had to go. The easiest cut was a short letter from a woman who had planted a pear tree outside…”
 
-[English](reading/room-for-an-answer.md#en) · [Español](reading/room-for-an-answer.md#es) · [Français](reading/room-for-an-answer.md#fr) · [العربية](reading/room-for-an-answer.md#ar)
+[English](reading/room-for-an-answer.md#en) · [Español](reading/room-for-an-answer.md#es) · [Français](reading/room-for-an-answer.md#fr) · [العربية](reading/room-for-an-answer.md#ar) · [中文](reading/room-for-an-answer.md#zh) · [हिन्दी](reading/room-for-an-answer.md#hi) · [Português (Brasil)](reading/room-for-an-answer.md#pt-BR) · [Italiano](reading/room-for-an-answer.md#it) · [日本語](reading/room-for-an-answer.md#ja)

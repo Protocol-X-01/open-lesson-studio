@@ -29,6 +29,6 @@ A US English display option relabels the same stages for American schooling and 
 
 The BSL introduction examines visual communication and regional variation. The British Deaf Association offers Deaf-led material for further study. [Behind the Signs](https://bda.org.uk/behind-the-signs/)
 
-The six reading-shelf titles, their discussion prompts and the four language editions are original to Open Lesson Studio. The short literary passages used for close reading and editorial comparison were written for these lessons. Third-party sources are linked for context; their books and illustrations have not been copied into the library.
+The six reading-shelf titles, their discussion prompts and the nine language editions are original to Open Lesson Studio. The short literary passages used for close reading and editorial comparison were written for these lessons. Third-party sources are linked for context; their books and illustrations have not been copied into the library.
 
 The illustrated virtual teachers and working classroom appear in the presentation. The physical home humanoid scene is concept artwork.

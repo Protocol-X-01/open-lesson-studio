@@ -6,7 +6,7 @@
 
 Open Lesson Studio original · Story · Post-16
 
-[English](#en) · [Español](#es) · [Français](#fr) · [العربية](#ar)
+[English](#en) · [Español](#es) · [Français](#fr) · [العربية](#ar) · [中文](#zh) · [हिन्दी](#hi) · [Português (Brasil)](#pt-BR) · [Italiano](#it) · [日本語](#ja)
 
 ![A drawing of a pear and two brown seeds peek out of an envelope.](../images/reading/room-for-an-answer.jpg)
 
@@ -68,3 +68,68 @@ Comment la dernière phrase change-t-elle le sens du travail de la personne qui 
 **للنقاش معًا**
 
 كيف تغيّر الجملة الأخيرة معنى عمل محرّر الرسائل؟
+
+<a name="zh"></a>
+## 中文 · 给回答留一点空间
+
+我在报社的最后一项工作，是把读者来信版塞进家具广告剩下的版面里。必须删掉四厘米。最容易下手的，是一位女士的短信：她在旧诊所门前种了一棵梨树。信里没有投诉，也没有建议。最后一行问的是：可曾有人尝过那果子？
+
+我把光标移到第一个字。然后我把其他信又读了一遍。有两位作者各花了一整句话，预先感谢我们刊登他们的信。第三位把“我个人认为”说了两遍。到午夜，梨树装得下了。
+
+三个星期后，编辑部收到一个信封，上面只写着“读者来信”。里面是一张画：一只梨，从中间切开，画下面用胶带粘着两粒扁扁的棕色种子。没有一个字，是我删得动的。
+
+**一起聊聊**
+
+最后一句话如何改变了编辑这份工作的意义？
+
+<a name="hi"></a>
+## हिन्दी · जवाब के लिए जगह
+
+अख़बार में मेरा आख़िरी काम था पाठकों के पत्रों के पन्ने को फ़र्नीचर के विज्ञापन की बची हुई जगह में फ़िट करना। चार सेंटीमीटर कम करने थे। सबसे आसान कटौती थी उस औरत की छोटी-सी चिट्ठी, जिसने पुराने क्लिनिक के बाहर नाशपाती का एक पेड़ लगाया था। उसमें न कोई शिकायत थी, न कोई सुझाव। आख़िरी पंक्ति में उसने पूछा था कि फल किसने चखा है, अगर किसी ने चखा हो।
+
+मैंने कर्सर को पहले शब्द पर रखा। फिर मैंने बाक़ी चिट्ठियाँ दोबारा पढ़ीं। दो लेखकों ने एक-एक पूरी पंक्ति हमें पहले से धन्यवाद देने में लगा दी थी कि हम उनकी चिट्ठी छापेंगे। तीसरे ने "मेरी निजी राय में" दो बार कहा था। आधी रात तक नाशपाती का पेड़ समा गया।
+
+तीन हफ़्ते बाद दफ़्तर में एक लिफ़ाफ़ा आया, जिस पर सिर्फ़ "पाठकों के पत्र" लिखा था। अंदर नाशपाती का एक चित्र था, बीच से कटी हुई, और उसके नीचे दो चपटे भूरे बीज टेप से चिपके थे। एक भी शब्द ऐसा नहीं था जो काटा जा सके।
+
+**साथ बात करें**
+
+आख़िरी वाक्य संपादक के काम का अर्थ कैसे बदल देता है?
+
+<a name="pt-BR"></a>
+## Português (Brasil) · Espaço para uma resposta
+
+Minha última tarefa no jornal foi fazer a página de cartas caber no espaço deixado por um anúncio de móveis. Era preciso cortar quatro centímetros. O corte mais fácil era a carta curta de uma mulher que tinha plantado uma pereira em frente ao antigo posto de saúde. Não havia reclamação nem proposta. A última linha perguntava quem, se é que alguém, tinha provado a fruta.
+
+Levei o cursor até a primeira palavra. Depois reli as outras cartas. Dois autores tinham gastado uma frase inteira cada um para nos agradecer antecipadamente por publicá-los. Um terceiro tinha escrito "em minha opinião pessoal" duas vezes. À meia-noite, a pereira coube.
+
+Três semanas depois chegou à redação um envelope endereçado apenas a "Cartas". Dentro havia o desenho de uma pera partida ao meio e, embaixo, duas sementes marrons e achatadas presas com fita adesiva. Não havia uma única palavra que eu pudesse cortar.
+
+**Para conversar**
+
+Como a última frase muda o sentido do trabalho de quem edita as cartas?
+
+<a name="it"></a>
+## Italiano · Spazio per una risposta
+
+Il mio ultimo lavoro al giornale fu far stare la pagina delle lettere nello spazio lasciato da una pubblicità di mobili. Bisognava tagliare quattro centimetri. Il taglio più facile era la breve lettera di una donna che aveva piantato un pero davanti al vecchio ambulatorio. Non conteneva lamentele né proposte. L'ultima riga chiedeva chi, se mai qualcuno, avesse assaggiato il frutto.
+
+Portai il cursore sulla prima parola. Poi rilessi le altre lettere. Due autori avevano dedicato una frase intera ciascuno a ringraziarci in anticipo per averli pubblicati. Un terzo aveva scritto «in mia personale opinione» due volte. A mezzanotte il pero ci stava.
+
+Tre settimane dopo arrivò in redazione una busta indirizzata semplicemente a «Lettere». Dentro c'era il disegno di una pera tagliata a metà e, sotto, due semi piatti e marroni fissati con lo scotch. Non c'era una sola parola che potessi tagliare.
+
+**Per parlarne**
+
+Come cambia l'ultima frase il senso del lavoro di chi cura la pagina delle lettere?
+
+<a name="ja"></a>
+## 日本語 · 答えのための余白
+
+新聞社での私の最後の仕事は、家具の広告が占めたあとに残ったスペースに投書欄を収めることだった。四センチ削らなければならなかった。いちばん切りやすいのは、古い診療所の前に梨の木を植えた女性からの短い手紙だった。苦情も提案もなかった。最後の一行は、もし誰かあの果実を味わったことがあるなら、それは誰なのか、と尋ねていた。
+
+私はカーソルを最初の単語に合わせた。それから、ほかの手紙を読み直した。二人の投稿者は、掲載への前礼として、それぞれ丸一文を費やしていた。三人目は「私個人の意見では」を二度書いていた。真夜中までに、梨の木は収まった。
+
+三週間後、編集部に一通の封筒が届いた。宛名はただ「投書」とだけあった。中には、縦半分に切られた梨の絵と、その下にテープで留められた二粒の平たい茶色の種が入っていた。私に切れる言葉は、もう一つもなかった。
+
+**いっしょに はなそう**
+
+最後の一文は、編集者の仕事の意味をどう変えるか。

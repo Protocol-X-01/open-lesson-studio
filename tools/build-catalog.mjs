@@ -23,12 +23,12 @@ const guidedNames = {
   languages: ['Spanish', 'Languages'], life: ['Practical skills', 'Everyday skills'],
   maths: ['Mathematics'], numbers: ['Numerical judgement'], reasoning: ['Critical reasoning'], science: ['Science'],
 };
-const languageNames = { en: 'English', es: 'Español', fr: 'Français', ar: 'العربية', zh: '中文', hi: 'हिन्दी', pt: 'Português', it: 'Italiano', ja: '日本語' };
+const languageNames = { en: 'English', es: 'Español', fr: 'Français', ar: 'العربية', zh: '中文', hi: 'हिन्दी', 'pt-BR': 'Português (Brasil)', it: 'Italiano', ja: '日本語' };
 const groups = {
   'Early development': ['Communication and language', 'Expressive arts and design', 'Literacy', 'Personal, social and emotional development', 'Physical development', 'Understanding the world'],
   'English, literature and languages': ['English', 'English literature', 'Literature', 'Languages', 'Ancient languages', 'British Sign Language'],
   'Mathematics, science and technology': ['Mathematics', 'Numerical judgement', 'Statistics', 'Science', 'Biology', 'Chemistry', 'Physics', 'Astronomy', 'Geology', 'Computing', 'Design and technology', 'Electronics', 'Engineering'],
-  'People, places and society': ['Ancient history', 'Citizenship', 'Classical civilisation', 'Economics', 'Geography', 'History', 'Psychology', 'Religious education', 'Sociology'],
+  'People, places and society': ['Ancient history', 'Citizenship', 'Classical civilisation', 'Economics', 'Geography', 'History', 'Psychology', 'Religious education', 'Sociology', 'US history and government'],
   'Arts and performance': ['Art and design', 'Dance', 'Drama', 'Film studies', 'Media studies', 'Music'],
   'Everyday life and wellbeing': ['Business', 'Everyday skills', 'Food preparation and nutrition', 'Physical education', 'Relationships and health'],
   'Thinking and research': ['Critical reasoning', 'Evidence and enquiry', 'Finding information', 'Research methods'],
@@ -147,7 +147,7 @@ for (const name of sorted) {
 
 const index = ['# Subjects and learning stages',
   'Choose a subject to read its complete lessons on GitHub. Each course has three activities and a worked answer or self-check. The guided lessons also include hints and feedback for every answer choice.',
-  '[Project home](../README.md) · [Stories in four languages](reading.md) · [Browse by stage](#by-stage)',
+  '[Project home](../README.md) · [Stories in nine languages](reading.md) · [Browse by stage](#by-stage)',
   subjectGroups.filter(([, names]) => names.length).map(([name]) => link(name, '#' + slug(name))).join(' · ')];
 index.push('For a child who is still learning to talk, try ' + link('early science with a grown-up', 'subjects/science.md#course-early') +
   ' or ' + link('play with light, movement and sound', 'subjects/physics.md#course-early') + '. Pointing, listening and watching are ways to join in.');
@@ -208,7 +208,7 @@ for (const book of books) {
   for (const [code, edition] of Object.entries(book.editions)) {
     const body = prose(edition.body).split(/\n\s*\n/).map(paragraph => paragraph.replaceAll('\n', '<br>\n'));
     content.push(anchor(code) + '## ' + (languageNames[code] || code) + ' · ' + prose(edition.title), ...body,
-      '**' + ({ en: 'Talk together', es: 'Para conversar', fr: 'Pour en discuter', ar: 'للنقاش معًا' }[code] || 'Discussion') + '**', prose(edition.question));
+      '**' + ({ en: 'Talk together', es: 'Para conversar', fr: 'Pour en discuter', ar: 'للنقاش معًا', zh: '一起聊聊', hi: 'साथ बात करें', 'pt-BR': 'Para conversar', it: 'Per parlarne', ja: 'いっしょに はなそう' }[code] || 'Discussion') + '**', prose(edition.question));
   }
   page('docs/' + target, content);
 }

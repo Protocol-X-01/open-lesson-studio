@@ -998,5 +998,105 @@
         "check": "A strong reading links “I let him wait” to deliberate control, contrasts it with the external account of folding, and distinguishes a speaker’s power to tell from proof of motive or of the clerk’s thoughts."
       }
     ]
+  },
+  {
+    "subject": "US history and government",
+    "stage": "ks3",
+    "title": "How the US Constitution shares power",
+    "lessons": [
+      {
+        "title": "Why a new Constitution?",
+        "teach": "Under the Articles of Confederation, ratified in 1781, the national government could not levy taxes directly or regulate trade between the states. Delegates met in Philadelphia in 1787 and signed a new Constitution on 17 September 1787. After nine of the thirteen states ratified it, the new government began operating in 1789.",
+        "try": "Large states wanted seats in Congress by population; small states wanted equal seats. Explain the compromise the convention agreed, and why both chambers must pass a bill.",
+        "check": "The Connecticut (Great) Compromise created two chambers: the House of Representatives, with seats by population, and the Senate, with two senators per state. A bill needs both chambers, so neither large nor small states can dominate alone."
+      },
+      {
+        "title": "Three branches, three jobs",
+        "teach": "The Constitution divides the national government into three branches. Article I gives Congress — the House of Representatives and the Senate — the power to make laws. Article II makes the President responsible for carrying out laws. Article III establishes the Supreme Court and lets Congress create lower courts, which interpret laws.",
+        "try": "Sort these jobs into the three branches: writing a law; vetoing a law; deciding whether a law conflicts with the Constitution; commanding the armed forces; confirming a judge.",
+        "check": "Congress writes laws and the Senate confirms judges; the President can veto laws and commands the armed forces; the courts decide whether laws conflict with the Constitution. The framers separated these jobs so no single person or group could hold all power."
+      },
+      {
+        "title": "The Bill of Rights",
+        "teach": "Some states would not ratify without guarantees of individual rights. James Madison drafted amendments drawing on state declarations and proposals; ten were ratified on 15 December 1791 and are known as the Bill of Rights. The First Amendment protects freedom of religion, speech, press, assembly and petition.",
+        "try": "A newspaper publishes an article criticising the President. Which First Amendment freedom is most directly involved, and why would the framers protect it?",
+        "check": "Freedom of the press. Protecting criticism of government lets citizens hold leaders accountable. The amendment restricts what Congress may legislate about these freedoms."
+      }
+    ]
+  },
+  {
+    "subject": "US history and government",
+    "stage": "ks4",
+    "title": "Checks and balances, and the long fight for rights",
+    "lessons": [
+      {
+        "title": "Checks and balances in action",
+        "teach": "Each branch can limit the others. Congress passes bills; the President may veto them; Congress may override a veto with a two-thirds vote in both chambers. The Senate confirms treaties and major appointments. The House may impeach a federal official and the Senate holds the trial. In Marbury v. Madison (1803) the Supreme Court established judicial review: courts may strike down laws that conflict with the Constitution.",
+        "try": "Trace a bill: Congress passes it and the President vetoes it. What must happen for it to become law anyway? Name one check the President holds over Congress and one the courts hold over both.",
+        "check": "Two-thirds of both the House and the Senate must vote to override the veto. The President's veto checks Congress; judicial review lets the courts strike down laws that conflict with the Constitution."
+      },
+      {
+        "title": "The civil rights movement",
+        "teach": "After Reconstruction, segregation laws known as Jim Crow enforced racial separation in much of the South, upheld by Plessy v. Ferguson (1896). In Brown v. Board of Education (1954) the Supreme Court ruled that segregated public schools were unconstitutional. Rosa Parks' arrest on 1 December 1955 sparked the Montgomery bus boycott of 1955–56. The March on Washington (28 August 1963), the Civil Rights Act (1964) and the Voting Rights Act (1965) followed years of organised protest, lawsuits and local organising.",
+        "try": "Put these in order: Brown v. Board, the Montgomery bus boycott, Plessy v. Ferguson, the Voting Rights Act. Then explain how court cases and protest worked together rather than as alternatives.",
+        "check": "Plessy (1896), Brown (1954), Montgomery (1955–56), Voting Rights Act (1965). Litigation changed what the Constitution was held to require; protest and organising built the public pressure that moved legislatures and enforcement. Each fed the other."
+      },
+      {
+        "title": "Amendments: changing the Constitution",
+        "teach": "Article V sets a demanding amendment process: a two-thirds vote in both chambers of Congress, then ratification by three-fourths of the states. The 13th Amendment (1865) abolished slavery; the 14th (1868) guaranteed citizenship and equal protection; the 15th (1870) barred denying the vote by race; the 19th (1920) barred denying it by sex.",
+        "try": "In 1920 there were 48 states. Calculate how many had to ratify the 19th Amendment; Tennessee became that state in August 1920. Why might the framers have made amendment so difficult?",
+        "check": "Three-fourths of 48 is 36 states. A demanding process means amendments need broad, lasting consensus across the country rather than a simple majority, protecting the Constitution from rapid swings while still allowing change."
+      }
+    ]
+  },
+  {
+    "subject": "English literature",
+    "stage": "post16",
+    "title": "Form and argument in a studio sonnet",
+    "lessons": [
+      {
+        "title": "Map the sonnet's structure",
+        "teach": "Studio-original sonnet 'Departures': 'The station clock devours the afternoon, / and every minute dwindles to a debt; / we stand and watch the hands and call it soon, / as if the waiting could be cancelled yet. / A pigeon walks the platform's yellow edge, / a cleaner leans her ladder on the wall; / the tannoy crackles out a careful pledge, / then takes it back, and nothing moves at all. / But then the stranger offers half her seat, / a student moves his bag without a word; / the clock goes on, indifferent to the street, / and waiting ends, though not a wheel has stirred. / The clock can count the minutes to an end, / but cannot price the ones we chose to spend.' A Shakespearean sonnet has fourteen lines of iambic pentameter: three quatrains and a closing couplet, rhyming ABAB CDCD EFEF GG.",
+        "try": "Mark the rhyme scheme and find the volta (the turn). Which words signal it, and what changes in the poem's argument at that point?",
+        "check": "The rhyme is ABAB CDCD EFEF GG. The volta falls at line 9, signalled by 'But then': the argument shifts from time as loss and debt to time shared with others. The couplet completes the shift by refusing the opening's economic language — the clock 'cannot price' chosen time."
+      },
+      {
+        "title": "Test two critical readings",
+        "teach": "Reading A calls the poem consolation: the kindness is small and the clock remains 'indifferent', so the ending comforts rather than resolves. Reading B calls it revaluation: the couplet's 'cannot price' overturns the debt metaphor of line 2, so the poem redefines what time is worth. Both readings must account for the same words.",
+        "try": "Choose one reading and defend it with two precise quotations. Then identify the strongest detail the other reading would use against you.",
+        "check": "For B: 'dwindles to a debt' sets up an economy that the couplet refuses ('cannot price'), and 'without a word' shows value created without transaction. A's best counter is 'indifferent to the street': the clock's power is unchanged, so the revaluation may be private consolation rather than victory. A strong answer weighs both."
+      },
+      {
+        "title": "Judge whether the form earns the ending",
+        "teach": "Critics disagree about closure in sonnets: a couplet can feel like earned resolution or like a forced tidy-up. Here the train never arrives — 'not a wheel has stirred' — yet the poem ends in a confident couplet. Judgement at this level evaluates how form shapes meaning, not just what the poem says.",
+        "try": "Write a paragraph judging whether the ending is earned. Include one formal feature (metre, rhyme, the volta or the couplet), one counterargument and a qualification.",
+        "check": "A defensible judgement might argue that the regular metre and closing couplet enact the poem's claim: shared time has its own order even when the timetable fails, and the unresolved delay keeps the consolation honest rather than triumphant. The counterargument — that a neat couplet papers over a real loss of time — must be answered, for example by noting that the couplet claims only the value of chosen time, not the recovery of lost time."
+      }
+    ]
+  },
+  {
+    "subject": "History",
+    "stage": "post16",
+    "title": "Interpretations of the abolition of the British slave trade",
+    "lessons": [
+      {
+        "title": "Separate event from interpretation",
+        "teach": "The Slave Trade Act of 1807 abolished the slave trade in the British Empire; the Slavery Abolition Act of 1833 later abolished slavery in most British colonies. Why abolition came in 1807 is contested. Interpretation A emphasises the campaign: the abolition society founded in 1787, Olaudah Equiano's 1789 narrative, mass petitioning and the sugar boycott of the early 1790s, and William Wilberforce's parliamentary leadership. Interpretation B, associated with Eric Williams's Capitalism and Slavery (1944), emphasises economics: the declining profitability of the British Caribbean sugar colonies made abolition easier.",
+        "try": "Sort these statements into event, evidence and interpretation: 'The 1807 Act passed'; 'Thousands of petitions reached Parliament'; 'Economic decline made abolition possible'.",
+        "check": "'The 1807 Act passed' is a dated event. Petition counts are evidence, and must themselves be checked against records. 'Economic decline made abolition possible' is an interpretation: a claim about causes that evidence can support or weaken."
+      },
+      {
+        "title": "Test an interpretation against evidence",
+        "teach": "Seymour Drescher's Econocide (1977) challenged the decline thesis, arguing that the British slave-based sugar economy remained profitable and expanding around the time of abolition. Historians also weigh the scale of petitioning in 1787–92, the sugar boycott, and the political shifts of 1806–07 that brought abolitionists into government. An interpretation is tested by what it explains — and by what it struggles to explain.",
+        "try": "For each interpretation, name one piece of evidence that supports it and one that strains it. What would you need to know about the sugar economy's profits to judge Interpretation B?",
+        "check": "A is supported by the documented campaign and petitions, but strains to explain why decades of campaigning succeeded only in 1807. B is supported by evidence of shifting imperial priorities, yet Drescher's profit data strain its decline premise. Judging B needs reliable profit series for the sugar colonies around 1807, and agreement about which regions and years count."
+      },
+      {
+        "title": "Write a historiographical judgement",
+        "teach": "Judgement at this level weighs interpretations rather than simply listing facts. A strong answer explains what each interpretation accounts for — timing, agency, economics — where its evidence is weakest, and why historians disagree, not just which side is 'right'. Historiography changes as new evidence and new questions appear.",
+        "try": "Write a paragraph judging how far the economic interpretation explains 1807. Use at least one named historian, one piece of evidence and one acknowledged limit.",
+        "check": "A defensible judgement might argue that economic change shaped what was possible, but that the campaign and parliamentary politics explain the timing: Williams (1944) foregrounds economics, Drescher (1977) contests the decline premise, and the petitioning and boycott show organised public pressure. The limit: profit data are contested, and no single factor settles a multi-causal event. Other conclusions can earn full credit with comparable evidence and an explicit limit."
+      }
+    ]
   }
 ]

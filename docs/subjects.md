@@ -4,7 +4,7 @@
 
 Choose a subject to read its complete lessons on GitHub. Each course has three activities and a worked answer or self-check. The guided lessons also include hints and feedback for every answer choice.
 
-[Project home](../README.md) · [Stories in four languages](reading.md) · [Browse by stage](#by-stage)
+[Project home](../README.md) · [Stories in nine languages](reading.md) · [Browse by stage](#by-stage)
 
 [Early development](#early-development) · [English, literature and languages](#english-literature-and-languages) · [Mathematics, science and technology](#mathematics-science-and-technology) · [People, places and society](#people-places-and-society) · [Arts and performance](#arts-and-performance) · [Everyday life and wellbeing](#everyday-life-and-wellbeing) · [Thinking and research](#thinking-and-research)
 
@@ -32,7 +32,7 @@ For a child who is still learning to talk, try [early science with a grown-up](s
 | [Ancient languages](subjects/ancient-languages.md) | [GCSE / Key Stage 4](subjects/ancient-languages.md#course-ks4) |
 | [British Sign Language](subjects/british-sign-language.md) | [GCSE / Key Stage 4](subjects/british-sign-language.md#course-ks4) |
 | [English](subjects/english.md) | [Key Stage 1](subjects/english.md#course-ks1) · [Key Stage 2](subjects/english.md#course-ks2) · [Key Stage 3](subjects/english.md#course-ks3) · [GCSE / Key Stage 4](subjects/english.md#course-ks4) · [Guided lessons · English](subjects/english.md#guided-english) |
-| [English literature](subjects/english-literature.md) | [Undergraduate](subjects/english-literature.md#course-undergrad) · [Master’s](subjects/english-literature.md#course-masters) |
+| [English literature](subjects/english-literature.md) | [Post-16](subjects/english-literature.md#course-post16) · [Undergraduate](subjects/english-literature.md#course-undergrad) · [Master’s](subjects/english-literature.md#course-masters) |
 | [Languages](subjects/languages.md) | [Key Stage 1](subjects/languages.md#course-ks1) · [Key Stage 2](subjects/languages.md#course-ks2) · [Key Stage 3](subjects/languages.md#course-ks3) · [GCSE / Key Stage 4](subjects/languages.md#course-ks4) · [Guided lessons · Spanish](subjects/languages.md#guided-spanish) |
 | [Literature](subjects/literature.md) | [Key Stage 1](subjects/literature.md#course-ks1) · [Key Stage 2](subjects/literature.md#course-ks2) · [Key Stage 3](subjects/literature.md#course-ks3) · [GCSE / Key Stage 4](subjects/literature.md#course-ks4) · [Post-16](subjects/literature.md#course-post16) |
 
@@ -65,10 +65,11 @@ For a child who is still learning to talk, try [early science with a grown-up](s
 | [Classical civilisation](subjects/classical-civilisation.md) | [GCSE / Key Stage 4](subjects/classical-civilisation.md#course-ks4) |
 | [Economics](subjects/economics.md) | [GCSE / Key Stage 4](subjects/economics.md#course-ks4) |
 | [Geography](subjects/geography.md) | [Key Stage 1](subjects/geography.md#course-ks1) · [Key Stage 2](subjects/geography.md#course-ks2) · [Key Stage 3](subjects/geography.md#course-ks3) · [GCSE / Key Stage 4](subjects/geography.md#course-ks4) · [Post-16](subjects/geography.md#course-post16) · [Undergraduate](subjects/geography.md#course-undergrad) · [Master’s](subjects/geography.md#course-masters) · [Guided lessons · Geography](subjects/geography.md#guided-geography) |
-| [History](subjects/history.md) | [Key Stage 1](subjects/history.md#course-ks1) · [Key Stage 2](subjects/history.md#course-ks2) · [Key Stage 3](subjects/history.md#course-ks3) · [GCSE / Key Stage 4](subjects/history.md#course-ks4) · [Guided lessons · History](subjects/history.md#guided-history) |
+| [History](subjects/history.md) | [Key Stage 1](subjects/history.md#course-ks1) · [Key Stage 2](subjects/history.md#course-ks2) · [Key Stage 3](subjects/history.md#course-ks3) · [GCSE / Key Stage 4](subjects/history.md#course-ks4) · [Post-16](subjects/history.md#course-post16) · [Guided lessons · History](subjects/history.md#guided-history) |
 | [Psychology](subjects/psychology.md) | [GCSE / Key Stage 4](subjects/psychology.md#course-ks4) |
 | [Religious education](subjects/religious-education.md) | [Key Stage 1](subjects/religious-education.md#course-ks1) · [Key Stage 2](subjects/religious-education.md#course-ks2) · [Key Stage 3](subjects/religious-education.md#course-ks3) · [GCSE / Key Stage 4](subjects/religious-education.md#course-ks4) |
 | [Sociology](subjects/sociology.md) | [GCSE / Key Stage 4](subjects/sociology.md#course-ks4) |
+| [US history and government](subjects/us-history-and-government.md) | [Key Stage 3](subjects/us-history-and-government.md#course-ks3) · [GCSE / Key Stage 4](subjects/us-history-and-government.md#course-ks4) |
 
 <a name="arts-and-performance"></a>
 ## Arts and performance
@@ -185,6 +186,7 @@ The live classroom offers a US English display option with approximate American 
 - [Relationships and health · Consent, online boundaries and seeking support](subjects/relationships-and-health.md#course-ks3)
 - [Religious education · Investigate silence in a community](subjects/religious-education.md#course-ks3)
 - [Science · Build a particle explanation](subjects/science.md#course-ks3)
+- [US history and government · How the US Constitution shares power](subjects/us-history-and-government.md#course-ks3)
 
 <a name="stage-ks4"></a>
 ### GCSE / Key Stage 4
@@ -232,6 +234,7 @@ The live classroom offers a US English display option with approximate American 
 - [Science · Read an investigation critically](subjects/science.md#course-ks4)
 - [Sociology · Investigate use of a public space](subjects/sociology.md#course-ks4)
 - [Statistics · Estimate a proportion from a sample](subjects/statistics.md#course-ks4)
+- [US history and government · Checks and balances, and the long fight for rights](subjects/us-history-and-government.md#course-ks4)
 
 <a name="stage-post16"></a>
 ### Post-16
@@ -240,8 +243,10 @@ The live classroom offers a US English display option with approximate American 
 - [Chemistry · Quantify amount, energy and rate](subjects/chemistry.md#course-post16)
 - [Computing · Reason about search correctness](subjects/computing.md#course-post16)
 - [Design and technology · Compare the whole life of a design](subjects/design-and-technology.md#course-post16)
+- [English literature · Form and argument in a studio sonnet](subjects/english-literature.md#course-post16)
 - [Everyday skills · Make and check a cash-flow calendar](subjects/everyday-skills.md#course-post16)
 - [Geography · Test a spatial comparison](subjects/geography.md#course-post16)
+- [History · Interpretations of the abolition of the British slave trade](subjects/history.md#course-post16)
 - [Literature · Compare the ethics of two narrative voices](subjects/literature.md#course-post16)
 - [Mathematics · Model change with a derivative](subjects/mathematics.md#course-post16)
 - [Mathematics · Accumulate change with an integral](subjects/mathematics.md#course-post16-accumulate-change-with-an-integral)
