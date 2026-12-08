@@ -1,8 +1,8 @@
 [
   {
-    "id": "maths-ks1-thousand",
+    "id": "maths-ks2-thousand",
     "subject": "Mathematics",
-    "stage": "ks1",
+    "stage": "ks2",
     "title": "Count to a thousand",
     "lessons": [
       {
@@ -40,8 +40,8 @@
       {
         "title": "Compare and order large numbers",
         "teach": "Compare by places, not by how long a number looks: more digits means larger, and with equal digits compare left to right until they differ. So 999 999 is smaller than 1 000 000 even though it is all nines, and 2 010 000 beats 2 009 999 at the ten-thousands place. Ordering a set means repeating that leftmost-difference test, not guessing from the leading digit alone.",
-        "try": "Order 999 999, 1 000 001, 1 000 010, 9 999 999 and 10 000 000 from smallest to largest. Then make two numbers with the same digits 1, 0, 0, 0, 0, 0, 0 whose difference is as small as possible.",
-        "check": "Order: 999 999 < 1 000 001 < 1 000 010 < 9 999 999 < 10 000 000. The closest pair is 1 000 000 and 1 000 000? no: with those digits the closest distinct pair is 1 000 000 and ... only one arrangement exists with a leading 1 and six zeros, so use digits 1, 1, 0, 0, 0, 0, 0: 1 000 001 and 1 000 010 differ by 9; state your pair and difference explicitly."
+        "try": "Order 999 999, 1 000 001, 1 000 010, 9 999 999 and 10 000 000 from smallest to largest. Then make two different numbers with the same digits 1, 1, 0, 0, 0, 0, 0 whose difference is as small as possible.",
+        "check": "Order: 999 999 < 1 000 001 < 1 000 010 < 9 999 999 < 10 000 000. With digits 1, 1, 0, 0, 0, 0, 0 the closest distinct pair is 1 000 001 and 1 000 010, differing by 9. State your pair and difference explicitly."
       },
       {
         "title": "Round large numbers sensibly",
@@ -61,11 +61,11 @@
         "title": "A million seconds is eleven days",
         "teach": "Large numbers become real when converted into time. A million seconds is about 11.6 days; a billion seconds is about 31.7 years; a trillion seconds is about 31 700 years, longer than recorded history. The same three words that sound like neighbours on a page are separated by human lifetimes in seconds. Converting units is how you feel the gap between the bundles.",
         "try": "Compute seconds in a day (86 400), then divide 1 000 000 by it to check the 11.6 days. Do the same for a billion using days per year (365.25) and state both answers with units.",
-        "check": "1 000 000 / 86 400 = 11.57 days; 1 000 000 000 / 86 400 / 365.25 = 31.69 years. Both answers carry units, and the billion is about 2700 times the million, not 'a bit bigger'."
+        "check": "1 000 000 / 86 400 = 11.57 days; 1 000 000 000 / 86 400 / 365.25 = 31.69 years. Both answers carry units, and the billion is a thousand times the million, not 'a bit bigger'."
       },
       {
         "title": "A million things in front of you",
-        "teach": "A million grains of rice fills roughly a bathtub; a million pencil dots at one per second takes eleven and a half days of non-stop drawing; a stadium of 100 000 people needs ten full stadiums to reach a million. Choosing a familiar container and counting a small sample turns 'a million' from a word into a picture you can argue with.",
+        "teach": "A million grains of rice fills roughly a large bucket; a million pencil dots at one per second takes eleven and a half days of non-stop drawing; a stadium of 100 000 people needs ten full stadiums to reach a million. Choosing a familiar container and counting a small sample turns 'a million' from a word into a picture you can argue with.",
         "try": "Count 100 grains of rice or 100 dots and measure their volume or area. Scale to a million by multiplying by 10 000, then name a container or space that size and check your scaling arithmetic.",
         "check": "Sample times 10 000 equals the million-scale measure, and the named container is plausible for that measure; the work shows the sample count, the multiplier and the unit conversion."
       },

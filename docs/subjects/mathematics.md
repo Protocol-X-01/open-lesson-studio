@@ -5,9 +5,9 @@
 [All subjects](../subjects.md) · [Reading shelf](../reading.md)
 
 - [Early years · Set a picnic for toys](#course-early)
-- [Key Stage 1 · Count to a thousand](#course-ks1)
-- [Key Stage 1 · Make ten and use it](#course-ks1-make-ten-and-use-it)
-- [Key Stage 2 · Millions, read and compared](#course-ks2)
+- [Key Stage 1 · Make ten and use it](#course-ks1)
+- [Key Stage 2 · Count to a thousand](#course-ks2)
+- [Key Stage 2 · Millions, read and compared](#course-ks2-millions-read-and-compared)
 - [Key Stage 2 · How big is a million?](#course-ks2-how-big-is-a-million)
 - [Key Stage 2 · Share one whole](#course-ks2-share-one-whole)
 - [Key Stage 3 · Billions, trillions and beyond](#course-ks3)
@@ -94,60 +94,9 @@ The next two are cup and spoon. In the child's own pattern, look for a repeating
 </details>
 
 <a name="course-ks1"></a>
-## Key Stage 1 · Count to a thousand
-
-<a name="course-ks1-lesson-1"></a>
-### 1. Ten hundreds make a thousand
-
-Counting grows by bundles: ten ones make a ten, ten tens make a hundred, and ten hundreds make a thousand. A thousand is not just a big word; it is ten hundred-stacks, or a hundred ten-stacks. Base-ten blocks make it visible: ten flat hundred squares line up into a thousand cube. Every new place to the left is ten of the place before it, which is the whole engine of our number system.
-
-**Try it**
-
-Build or draw a thousand from hundred squares, ten rods and ones. Then count aloud from 900 in tens to 1000, and from 990 in ones, saying each bundle change as it happens.
-
-<details>
-<summary>Check your thinking</summary>
-
-Ten hundreds equal 1000, and counting 990, 991 ... 999, 1000 shows nine ones making the next ten and ten tens making the next hundred. The thousand cube holds exactly ten hundred flats.
-
-</details>
-
-<a name="course-ks1-lesson-2"></a>
-### 2. Read and write four-digit numbers
-
-A four-digit number names thousands, hundreds, tens and ones: 3 472 is three thousand, four hundred and seventy-two. The space or comma after the thousands is a reading aid, not a digit. Zero holds an empty place: 3 072 has no hundreds, and dropping the zero would change the number to 372. Writing the places in a grid keeps every digit honest.
-
-**Try it**
-
-Write 2 058, 4 600 and 1 999 in a thousands-hundreds-tens-ones grid, then say each aloud. Roll or pick four digits and make the largest and smallest number you can, including a zero in the middle.
-
-<details>
-<summary>Check your thinking</summary>
-
-2 058 reads two thousand and fifty-eight with zero hundreds; 4 600 reads four thousand six hundred with zero tens and ones. Largest and smallest arrangements place the biggest digit leftmost and smallest leftmost respectively.
-
-</details>
-
-<a name="course-ks1-lesson-3"></a>
-### 3. A thousand in real life
-
-A thousand is big enough to feel: a thousand steps is roughly seven hundred metres, a thousand paperclips fills a small jar, and a thousand days is nearly three years. Estimating with thousands means choosing a sensible bundle: count a hundred seeds, then imagine ten of those piles. Bundles turn an impossible count into a multiplication.
-
-**Try it**
-
-Estimate a thousand of something safe at home: count 100 grains of rice or 100 beads, then picture ten equal piles. Compare your pile's size with a jar or cup and check by filling it ten times.
-
-<details>
-<summary>Check your thinking</summary>
-
-Ten counted hundreds fill the container, confirming the estimate method; the answer names the bundle (100) and the multiplier (10), not a guessed total.
-
-</details>
-
-<a name="course-ks1-make-ten-and-use-it"></a>
 ## Key Stage 1 · Make ten and use it
 
-<a name="course-ks1-make-ten-and-use-it-lesson-1"></a>
+<a name="course-ks1-lesson-1"></a>
 ### 1. Fill the ten frame
 
 Draw two rows of five spaces. If six spaces are filled, four spaces are empty. Six and four are partners that make ten.
@@ -163,7 +112,7 @@ Three spaces are empty. Seven and three make ten.
 
 </details>
 
-<a name="course-ks1-make-ten-and-use-it-lesson-2"></a>
+<a name="course-ks1-lesson-2"></a>
 ### 2. Bridge across ten
 
 To add 8 + 5, split the five into two and three. Eight plus two fills the frame, and the three left over make thirteen.
@@ -179,7 +128,7 @@ Split four into one and three. Nine plus one is ten, then ten plus three is thir
 
 </details>
 
-<a name="course-ks1-make-ten-and-use-it-lesson-3"></a>
+<a name="course-ks1-lesson-3"></a>
 ### 3. Find the missing part
 
 If there are twelve buttons and nine are red, count up from nine to twelve. One step reaches ten and two more reach twelve. Three buttons are another colour.
@@ -196,9 +145,60 @@ Eight to ten takes two. Ten to fifteen takes five. Two and five make seven, so s
 </details>
 
 <a name="course-ks2"></a>
-## Key Stage 2 · Millions, read and compared
+## Key Stage 2 · Count to a thousand
 
 <a name="course-ks2-lesson-1"></a>
+### 1. Ten hundreds make a thousand
+
+Counting grows by bundles: ten ones make a ten, ten tens make a hundred, and ten hundreds make a thousand. A thousand is not just a big word; it is ten hundred-stacks, or a hundred ten-stacks. Base-ten blocks make it visible: ten flat hundred squares line up into a thousand cube. Every new place to the left is ten of the place before it, which is the whole engine of our number system.
+
+**Try it**
+
+Build or draw a thousand from hundred squares, ten rods and ones. Then count aloud from 900 in tens to 1000, and from 990 in ones, saying each bundle change as it happens.
+
+<details>
+<summary>Check your thinking</summary>
+
+Ten hundreds equal 1000, and counting 990, 991 ... 999, 1000 shows nine ones making the next ten and ten tens making the next hundred. The thousand cube holds exactly ten hundred flats.
+
+</details>
+
+<a name="course-ks2-lesson-2"></a>
+### 2. Read and write four-digit numbers
+
+A four-digit number names thousands, hundreds, tens and ones: 3 472 is three thousand, four hundred and seventy-two. The space or comma after the thousands is a reading aid, not a digit. Zero holds an empty place: 3 072 has no hundreds, and dropping the zero would change the number to 372. Writing the places in a grid keeps every digit honest.
+
+**Try it**
+
+Write 2 058, 4 600 and 1 999 in a thousands-hundreds-tens-ones grid, then say each aloud. Roll or pick four digits and make the largest and smallest number you can, including a zero in the middle.
+
+<details>
+<summary>Check your thinking</summary>
+
+2 058 reads two thousand and fifty-eight with zero hundreds; 4 600 reads four thousand six hundred with zero tens and ones. Largest and smallest arrangements place the biggest digit leftmost and smallest leftmost respectively.
+
+</details>
+
+<a name="course-ks2-lesson-3"></a>
+### 3. A thousand in real life
+
+A thousand is big enough to feel: a thousand steps is roughly seven hundred metres, a thousand paperclips fills a small jar, and a thousand days is nearly three years. Estimating with thousands means choosing a sensible bundle: count a hundred seeds, then imagine ten of those piles. Bundles turn an impossible count into a multiplication.
+
+**Try it**
+
+Estimate a thousand of something safe at home: count 100 grains of rice or 100 beads, then picture ten equal piles. Compare your pile's size with a jar or cup and check by filling it ten times.
+
+<details>
+<summary>Check your thinking</summary>
+
+Ten counted hundreds fill the container, confirming the estimate method; the answer names the bundle (100) and the multiplier (10), not a guessed total.
+
+</details>
+
+<a name="course-ks2-millions-read-and-compared"></a>
+## Key Stage 2 · Millions, read and compared
+
+<a name="course-ks2-millions-read-and-compared-lesson-1"></a>
 ### 1. The place-value ladder to millions
 
 Places continue in threes: ones, tens, hundreds; then thousands, ten thousands, hundred thousands; then millions. One million is a thousand thousands, written 1 000 000 with six zeros. Grouping digits in threes from the right lets you read any size: each group gets its family name. 45 678 901 is forty-five million, six hundred seventy-eight thousand, nine hundred and one.
@@ -214,23 +214,23 @@ Write 7 006 040 and 123 456 789 in grouped form and say them aloud. Then write '
 
 </details>
 
-<a name="course-ks2-lesson-2"></a>
+<a name="course-ks2-millions-read-and-compared-lesson-2"></a>
 ### 2. Compare and order large numbers
 
 Compare by places, not by how long a number looks: more digits means larger, and with equal digits compare left to right until they differ. So 999 999 is smaller than 1 000 000 even though it is all nines, and 2 010 000 beats 2 009 999 at the ten-thousands place. Ordering a set means repeating that leftmost-difference test, not guessing from the leading digit alone.
 
 **Try it**
 
-Order 999 999, 1 000 001, 1 000 010, 9 999 999 and 10 000 000 from smallest to largest. Then make two numbers with the same digits 1, 0, 0, 0, 0, 0, 0 whose difference is as small as possible.
+Order 999 999, 1 000 001, 1 000 010, 9 999 999 and 10 000 000 from smallest to largest. Then make two different numbers with the same digits 1, 1, 0, 0, 0, 0, 0 whose difference is as small as possible.
 
 <details>
 <summary>Check your thinking</summary>
 
-Order: 999 999 &lt; 1 000 001 &lt; 1 000 010 &lt; 9 999 999 &lt; 10 000 000. The closest pair is 1 000 000 and 1 000 000? no: with those digits the closest distinct pair is 1 000 000 and ... only one arrangement exists with a leading 1 and six zeros, so use digits 1, 1, 0, 0, 0, 0, 0: 1 000 001 and 1 000 010 differ by 9; state your pair and difference explicitly.
+Order: 999 999 &lt; 1 000 001 &lt; 1 000 010 &lt; 9 999 999 &lt; 10 000 000. With digits 1, 1, 0, 0, 0, 0, 0 the closest distinct pair is 1 000 001 and 1 000 010, differing by 9. State your pair and difference explicitly.
 
 </details>
 
-<a name="course-ks2-lesson-3"></a>
+<a name="course-ks2-millions-read-and-compared-lesson-3"></a>
 ### 3. Round large numbers sensibly
 
 Rounding chooses the nearest bundle: to the nearest million, look at the hundred-thousands digit; 1 499 999 rounds to 1 million while 1 500 000 rounds to 2 million. Headlines round for sense, not precision: a crowd of 48 712 becomes 'about 50 thousand'. Always say what you rounded to, because 'about 50 thousand' and 'about 49 thousand' carry different claims.
@@ -261,14 +261,14 @@ Compute seconds in a day (86 400), then divide 1 000 000 by it to check the 11.6
 <details>
 <summary>Check your thinking</summary>
 
-1 000 000 / 86 400 = 11.57 days; 1 000 000 000 / 86 400 / 365.25 = 31.69 years. Both answers carry units, and the billion is about 2700 times the million, not 'a bit bigger'.
+1 000 000 / 86 400 = 11.57 days; 1 000 000 000 / 86 400 / 365.25 = 31.69 years. Both answers carry units, and the billion is a thousand times the million, not 'a bit bigger'.
 
 </details>
 
 <a name="course-ks2-how-big-is-a-million-lesson-2"></a>
 ### 2. A million things in front of you
 
-A million grains of rice fills roughly a bathtub; a million pencil dots at one per second takes eleven and a half days of non-stop drawing; a stadium of 100 000 people needs ten full stadiums to reach a million. Choosing a familiar container and counting a small sample turns 'a million' from a word into a picture you can argue with.
+A million grains of rice fills roughly a large bucket; a million pencil dots at one per second takes eleven and a half days of non-stop drawing; a stadium of 100 000 people needs ten full stadiums to reach a million. Choosing a familiar container and counting a small sample turns 'a million' from a word into a picture you can argue with.
 
 **Try it**
 
