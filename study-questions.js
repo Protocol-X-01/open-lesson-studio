@@ -108,7 +108,7 @@
         if (step) step.click();
         const lesson = byId('course-lesson');
         lesson.setAttribute('tabindex', '-1');
-        lesson.scrollIntoView({block: 'start', behavior: 'smooth'});
+        lesson.scrollIntoView({block: 'start'});
         lesson.focus({preventScroll: true});
       });
       return;
