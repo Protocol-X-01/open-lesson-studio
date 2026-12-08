@@ -290,6 +290,10 @@ aside h3 {
   color: #dfebdd;
 }
 
+.hero [data-read-lesson] {
+  color: var(--forest);
+}
+
 .teacher-card {
   display: grid;
   grid-template-columns: 1fr;
