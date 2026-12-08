@@ -14,10 +14,11 @@ jobs:
         with:
           node-version: 22
       - uses: dtolnay/rust-toolchain@stable
-      - name: Stage classroom frontend
-        run: node -e "require('fs').mkdirSync('app/dist',{recursive:true});require('fs').copyFileSync('index.html','app/dist/index.html')"
       - name: Install app dependencies
         run: npm ci
+        working-directory: app
+      - name: Stage classroom frontend and voices
+        run: npm run stage
         working-directory: app
       - name: Build Windows installer
         run: npx tauri build --bundles nsis
