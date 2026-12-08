@@ -6,7 +6,7 @@
 
 Open Lesson Studio original · Story · Key Stage 1
 
-[English](#en) · [Español](#es) · [Français](#fr) · [العربية](#ar)
+[English](#en) · [Español](#es) · [Français](#fr) · [العربية](#ar) · [中文](#zh) · [हिन्दी](#hi) · [Português (Brasil)](#pt-BR) · [Italiano](#it) · [日本語](#ja)
 
 ![A toy bear carries a pea in a small stitched pocket.](../images/reading/pocket-for-a-pea.jpg)
 
@@ -76,3 +76,78 @@ Quelques semaines plus tard, Pip aperçut une petite pousse verte près du porta
 **للنقاش معًا**
 
 متى بدأت تخمّن أين سقطت حبّة البازلاء؟
+
+<a name="zh"></a>
+## 中文 · 豌豆的小口袋
+
+皮普给玩具熊缝了一个口袋。口袋不大不小，刚好装下一颗豌豆。“好实用的口袋。”皮普说。小熊看起来很高兴。
+
+去花园的路上，豌豆滑了出去。皮普在靴子底下找，在大门后面找。豌豆不见了。口袋上有一个小洞。
+
+爷爷用黄线帮他补好了小洞。小熊的口袋里改放了一颗纽扣。
+
+几个星期后，皮普在大门边看见一根细细的、卷卷的绿芽。后来开出一朵白花。再后来，结了一个豆荚！皮普打开它。六颗豌豆排成一排。一颗给口袋，五颗给花园。
+
+**一起聊聊**
+
+你最早是什么时候猜到，那颗不见的豌豆去了哪里？
+
+<a name="hi"></a>
+## हिन्दी · मटर के दाने के लिए एक जेब
+
+पिप ने अपने खिलौने भालू पर एक जेब सी थी। वह ठीक एक मटर के दाने जितनी बड़ी थी। "कितनी काम की जेब है", पिप ने कहा। भालू खुश दिख रहा था।
+
+बगीचे जाते रास्ते में मटर का दाना फिसलकर गिर गया। पिप ने एक बूट के नीचे देखा, फिर गेट के पीछे। दाना नहीं मिला। जेब में एक छोटा-सा छेद था।
+
+दादाजी ने पीले धागे से छेद सीने में मदद की। अब भालू की जेब में मटर की जगह एक बटन रहता था।
+
+हफ़्तों बाद पिप को गेट के पास एक पतली, मुड़ी हुई हरी कोंपल दिखी। फिर एक सफ़ेद फूल आया। फिर एक फली! पिप ने उसे खोला। छह मटर के दाने एक कतार में थे। एक जेब के लिए और पाँच बगीचे के लिए।
+
+**साथ बात करें**
+
+तुम्हें पहली बार कब लगा कि खोया हुआ मटर का दाना कहाँ जा गिरा होगा?
+
+<a name="pt-BR"></a>
+## Português (Brasil) · Um bolso para uma ervilha
+
+Pip tinha costurado um bolso no seu ursinho de pelúcia. O bolso era do tamanho certo de guardar uma ervilha. "Um bolso bem útil", disse Pip. O urso parecia contente.
+
+No caminho para a horta, a ervilha escorregou para fora. Pip procurou debaixo de uma bota e atrás do portão. Nada. Havia um buraquinho no bolso.
+
+O vovô ajudou a remendar o buraco com linha amarela. Agora o ursinho levava um botão no lugar da ervilha.
+
+Semanas depois, Pip viu um brotinho verde enrolado junto ao portão. Depois veio uma flor branca. Depois, uma vagem! Pip abriu a vagem. Seis ervilhas estavam enfileiradas. Uma para o bolso e cinco para a horta.
+
+**Para conversar**
+
+Quando você desconfiou pela primeira vez para onde a ervilha tinha ido?
+
+<a name="it"></a>
+## Italiano · Una tasca per un pisello
+
+Pip aveva cucito una tasca sul suo orsacchiotto. Era grande giusto per contenere un pisello. «Una tasca proprio utile», disse Pip. L'orso sembrava contento.
+
+Lungo la strada verso l'orto, il pisello scivolò fuori. Pip guardò sotto uno stivale e dietro il cancello. Niente. C'era un buchino nella tasca.
+
+Il nonno aiutò Pip a rammendare il buco con un filo giallo. Adesso l'orsacchiotto portava un bottone al posto del pisello.
+
+Settimane dopo, Pip vide un ricciolo verde sottile accanto al cancello. Poi spuntò un fiore bianco. Poi un baccello! Pip lo aprì. Dentro c'erano sei piselli in fila. Uno per la tasca e cinque per l'orto.
+
+**Per parlarne**
+
+Quando hai iniziato a sospettare dove fosse finito il pisello?
+
+<a name="ja"></a>
+## 日本語 · えんどうまめの ポケット
+
+ピップは、ぬいぐるみの くまに ポケットを ぬいつけました。ポケットは えんどうまめが ひとつ ちょうど はいる 大きさ。「べんりな ポケットだね」と ピップは いいました。くまは うれしそうでした。
+
+はたけへ いく とちゅうで、えんどうまめが すべりおちました。ピップは ながぐつの したや もんの うしろを さがしました。でも ありません。ポケットに ちいさな あなが あいていたのです。
+
+おじいちゃんが きいろい いとで あなを つくろってくれました。くまの ポケットには、えんどうまめの かわりに ボタンが はいりました。
+
+なんしゅうかんか たった あと、ピップは もんの そばに ほそくて まるまった みどりの めを みつけました。つぎに しろい はなが さきました。そのあと、さやが できました！ピップが さやを あけると、えんどうまめが ろっこ ならんで いました。ひとつは ポケットへ、いつつは はたけへ。
+
+**いっしょに はなそう**
+
+えんどうまめが どこへ いったか、さいしょに そうぞうしたのは いつ？

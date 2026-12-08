@@ -10,7 +10,7 @@
   compact.addEventListener('change', () => { notebook.open = !compact.matches; });
   function add(parent, tag, text, className) {
     const element = document.createElement(tag);
-    element.textContent = text;
+    element.textContent = window.studioLocale.localize(text);
     if (className) element.className = className;
     parent.append(element);
     return element;
@@ -37,7 +37,7 @@
         add(block,'h2','Your task');
         add(block,'p',unit.try);
         add(block,'h2','Your working');
-        const response = notes[course.stage + '/' + course.subject + '/' + i];
+        const response = notes[(course.id || course.stage + '/' + course.subject) + '/' + i];
         if (response) add(block,'p',response);
         add(block,'div','','writing-space');
       }

@@ -1,7 +1,12 @@
 import { readFile, readdir } from 'node:fs/promises';
 
 const root = new URL('./', import.meta.url);
-export const stages = ['early', 'ks1', 'ks2', 'ks3', 'ks4', 'post16', 'undergrad', 'masters'];
+export const stages = ['early', 'ks1', 'ks2', 'ks3', 'ks4', 'post16', 'adult', 'undergrad', 'masters'];
+
+// A course is identified by its explicit id when present, otherwise by the legacy
+// stage/subject key. Existing courses keep the legacy key so saved notebooks resolve
+// unchanged; additional courses at the same stage/subject carry a unique id.
+export const courseKey = course => course.id || (course.stage + '/' + course.subject);
 
 function requireText(value, where) {
   if (typeof value !== 'string' || !value.trim()) throw new Error('Missing text in ' + where);
@@ -18,8 +23,9 @@ export async function readLibrary() {
   }
   const seen = new Set();
   for (const course of courses) {
-    const id = course.stage + '/' + course.subject;
+    const id = courseKey(course);
     if (!stages.includes(course.stage) || seen.has(id) || course.lessons?.length !== 3) throw new Error('Invalid course: ' + id);
+    if (course.id !== undefined && (typeof course.id !== 'string' || !/^[A-Za-z0-9][A-Za-z0-9/_-]*$/.test(course.id))) throw new Error('Invalid course id: ' + course.id);
     seen.add(id);
     for (const field of ['subject','title']) requireText(course[field], id);
     for (const lesson of course.lessons) {

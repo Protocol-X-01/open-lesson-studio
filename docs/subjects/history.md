@@ -8,6 +8,7 @@
 - [Key Stage 2 · Build a case from Sutton Hoo](#course-ks2)
 - [Key Stage 3 · Investigate early factory regulation](#course-ks3)
 - [GCSE / Key Stage 4 · Evaluate an account of voting reform](#course-ks4)
+- [Post-16 · Interpretations of the abolition of the British slave trade](#course-post16)
 - [Guided lessons · History](#guided-history)
 
 ![History classroom activity: Key Stage 2 · Ask how a place changes evidence](../images/subjects/history.webp)
@@ -217,6 +218,57 @@ Write a short judgement on “1918 completed equal parliamentary voting rights f
 <summary>Check your thinking</summary>
 
 A defensible judgement treats 1918 as a major extension while identifying the unequal age and qualifications. It explains why 1928 changes the judgement about equal terms.
+
+</details>
+
+<a name="course-post16"></a>
+## Post-16 · Interpretations of the abolition of the British slave trade
+
+<a name="course-post16-lesson-1"></a>
+### 1. Separate event from interpretation
+
+The Slave Trade Act of 1807 abolished the slave trade in the British Empire; the Slavery Abolition Act of 1833 later abolished slavery in most British colonies. Why abolition came in 1807 is contested. Interpretation A emphasises the campaign: the abolition society founded in 1787, Olaudah Equiano's 1789 narrative, mass petitioning and the sugar boycott of the early 1790s, and William Wilberforce's parliamentary leadership. Interpretation B, associated with Eric Williams's Capitalism and Slavery (1944), emphasises economics: the declining profitability of the British Caribbean sugar colonies made abolition easier.
+
+**Try it**
+
+Sort these statements into event, evidence and interpretation: 'The 1807 Act passed'; 'Thousands of petitions reached Parliament'; 'Economic decline made abolition possible'.
+
+<details>
+<summary>Check your thinking</summary>
+
+'The 1807 Act passed' is a dated event. Petition counts are evidence, and must themselves be checked against records. 'Economic decline made abolition possible' is an interpretation: a claim about causes that evidence can support or weaken.
+
+</details>
+
+<a name="course-post16-lesson-2"></a>
+### 2. Test an interpretation against evidence
+
+Seymour Drescher's Econocide (1977) challenged the decline thesis, arguing that the British slave-based sugar economy remained profitable and expanding around the time of abolition. Historians also weigh the scale of petitioning in 1787–92, the sugar boycott, and the political shifts of 1806–07 that brought abolitionists into government. An interpretation is tested by what it explains — and by what it struggles to explain.
+
+**Try it**
+
+For each interpretation, name one piece of evidence that supports it and one that strains it. What would you need to know about the sugar economy's profits to judge Interpretation B?
+
+<details>
+<summary>Check your thinking</summary>
+
+A is supported by the documented campaign and petitions, but strains to explain why decades of campaigning succeeded only in 1807. B is supported by evidence of shifting imperial priorities, yet Drescher's profit data strain its decline premise. Judging B needs reliable profit series for the sugar colonies around 1807, and agreement about which regions and years count.
+
+</details>
+
+<a name="course-post16-lesson-3"></a>
+### 3. Write a historiographical judgement
+
+Judgement at this level weighs interpretations rather than simply listing facts. A strong answer explains what each interpretation accounts for — timing, agency, economics — where its evidence is weakest, and why historians disagree, not just which side is 'right'. Historiography changes as new evidence and new questions appear.
+
+**Try it**
+
+Write a paragraph judging how far the economic interpretation explains 1807. Use at least one named historian, one piece of evidence and one acknowledged limit.
+
+<details>
+<summary>Check your thinking</summary>
+
+A defensible judgement might argue that economic change shaped what was possible, but that the campaign and parliamentary politics explain the timing: Williams (1944) foregrounds economics, Drescher (1977) contests the decline premise, and the petitioning and boycott show organised public pressure. The limit: profit data are contested, and no single factor settles a multi-causal event. Other conclusions can earn full credit with comparable evidence and an explicit limit.
 
 </details>
 

@@ -3,7 +3,7 @@ import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readCurriculum } from '../build.mjs';
-import { readLibrary, stages } from '../library-data.mjs';
+import { readLibrary, stages, courseKey } from '../library-data.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const checkOnly = process.argv.includes('--check');
@@ -23,12 +23,12 @@ const guidedNames = {
   languages: ['Spanish', 'Languages'], life: ['Practical skills', 'Everyday skills'],
   maths: ['Mathematics'], numbers: ['Numerical judgement'], reasoning: ['Critical reasoning'], science: ['Science'],
 };
-const languageNames = { en: 'English', es: 'Español', fr: 'Français', ar: 'العربية' };
+const languageNames = { en: 'English', es: 'Español', fr: 'Français', ar: 'العربية', zh: '中文', hi: 'हिन्दी', 'pt-BR': 'Português (Brasil)', it: 'Italiano', ja: '日本語' };
 const groups = {
   'Early development': ['Communication and language', 'Expressive arts and design', 'Literacy', 'Personal, social and emotional development', 'Physical development', 'Understanding the world'],
   'English, literature and languages': ['English', 'English literature', 'Literature', 'Languages', 'Ancient languages', 'British Sign Language'],
   'Mathematics, science and technology': ['Mathematics', 'Numerical judgement', 'Statistics', 'Science', 'Biology', 'Chemistry', 'Physics', 'Astronomy', 'Geology', 'Computing', 'Design and technology', 'Electronics', 'Engineering'],
-  'People, places and society': ['Ancient history', 'Citizenship', 'Classical civilisation', 'Economics', 'Geography', 'History', 'Psychology', 'Religious education', 'Sociology'],
+  'People, places and society': ['Ancient history', 'Citizenship', 'Classical civilisation', 'Economics', 'Geography', 'History', 'Psychology', 'Religious education', 'Sociology', 'US history and government'],
   'Arts and performance': ['Art and design', 'Dance', 'Drama', 'Film studies', 'Media studies', 'Music'],
   'Everyday life and wellbeing': ['Business', 'Everyday skills', 'Food preparation and nutrition', 'Physical education', 'Relationships and health'],
   'Thinking and research': ['Critical reasoning', 'Evidence and enquiry', 'Finding information', 'Research methods'],
@@ -78,13 +78,28 @@ const subjectGroups = Object.entries(groups).map(([name, names]) => [name, sorte
 const ungrouped = sorted.filter(subject => !subjectGroups.some(([, names]) => names.includes(subject)));
 if (ungrouped.length) subjectGroups.push(['Further subjects', ungrouped]);
 
+// Preserve the published v1.0 anchors: the first course of each stage in a subject
+// guide keeps #course-<stage>; additional courses at the same stage get a titled anchor.
+const courseAnchors = new Map();
+for (const name of sorted) {
+  const list = subjects.get(name).courses;
+  list.sort((a, b) => stages.indexOf(a.stage) - stages.indexOf(b.stage));
+  const usedStages = new Set();
+  for (const course of list) {
+    const base = usedStages.has(course.stage) ? 'course-' + course.stage + '-' + slug(course.title) : 'course-' + course.stage;
+    usedStages.add(course.stage);
+    courseAnchors.set(courseKey(course), base);
+  }
+}
+
 function courseSection(course) {
-  const content = [anchor('course-' + course.stage) + '## ' + stageNames[course.stage] + ' · ' + prose(course.title)];
+  const base = courseAnchors.get(courseKey(course));
+  const content = [anchor(base) + '## ' + stageNames[course.stage] + ' · ' + prose(course.title)];
   for (const [key, label] of [['prerequisites', 'Before you begin'], ['outcomes', 'What you will learn'], ['capstone', 'Final project']]) {
     if (course[key]) content.push('**' + label + '**', prose(course[key]));
   }
   for (const [index, lesson] of course.lessons.entries()) {
-    const lessonId = 'course-' + course.stage + '-lesson-' + (index + 1);
+    const lessonId = base + '-lesson-' + (index + 1);
     content.push(anchor(lessonId) + '### ' + (index + 1) + '. ' + prose(lesson.title), prose(lesson.teach));
     const example = examples.find(item => item.subject === course.subject && item.lesson === lessonId);
     if (example) content.push('![' + prose(example.alt) + '](../images/examples/' + example.file + '.png)');
@@ -115,7 +130,7 @@ function guidedSection(strand) {
 for (const name of sorted) {
   const subject = subjects.get(name);
   subject.courses.sort((a, b) => stages.indexOf(a.stage) - stages.indexOf(b.stage));
-  const contents = subject.courses.map(course => '- ' + link(stageNames[course.stage] + ' · ' + course.title, '#course-' + course.stage));
+  const contents = subject.courses.map(course => '- ' + link(stageNames[course.stage] + ' · ' + course.title, '#' + courseAnchors.get(courseKey(course))));
   contents.push(...subject.guided.map(strand => '- ' + link('Guided lessons · ' + strand.name, '#guided-' + slug(strand.name))));
   const sample = subjectPreviews[slug(name)];
   const art = existsSync(path.join(root, 'docs/images/subjects', slug(name) + '-art.svg'))
@@ -132,7 +147,7 @@ for (const name of sorted) {
 
 const index = ['# Subjects and learning stages',
   'Choose a subject to read its complete lessons on GitHub. Each course has three activities and a worked answer or self-check. The guided lessons also include hints and feedback for every answer choice.',
-  '[Project home](../README.md) · [Stories in four languages](reading.md) · [Browse by stage](#by-stage)',
+  '[Project home](../README.md) · [Stories in nine languages](reading.md) · [Browse by stage](#by-stage)',
   subjectGroups.filter(([, names]) => names.length).map(([name]) => link(name, '#' + slug(name))).join(' · ')];
 index.push('For a child who is still learning to talk, try ' + link('early science with a grown-up', 'subjects/science.md#course-early') +
   ' or ' + link('play with light, movement and sound', 'subjects/physics.md#course-early') + '. Pointing, listening and watching are ways to join in.');
@@ -144,19 +159,20 @@ for (const [group, names] of subjectGroups) {
   const rows = names.map(name => {
     const { courses, guided } = subjects.get(name);
     const target = subjectPath(name);
-    const stageLinks = courses.map(course => link(stageNames[course.stage], target + '#course-' + course.stage));
+    const stageLinks = courses.map(course => link(stageNames[course.stage], target + '#' + courseAnchors.get(courseKey(course))));
     for (const strand of guided) stageLinks.push(link('Guided lessons · ' + strand.name, target + '#guided-' + slug(strand.name)));
     return '| ' + link(name, target) + ' | ' + stageLinks.join(' · ') + ' |';
   });
   index.push(['| Subject | Available courses and lessons |', '| --- | --- |', ...rows].join('\n'));
 }
 index.push(anchor('by-stage') + '## Browse by stage',
+  'The live classroom offers a US English display option with approximate American grade labels (Early years → Pre-K/K, KS1 → Grades 1–2, KS2 → Grades 3–5, KS3 → Middle school 6–8, KS4/GCSE → High school 9–12, Post-16 → Grades 11–12/AP/Diploma). Grade placement varies by state and district; see [SOURCES](../SOURCES.md).',
   stages.map(stage => link(stageNames[stage], '#stage-' + stage)).join(' · '));
 for (const stage of stages) {
   const available = courses.filter(course => course.stage === stage).sort((a, b) => compare(a.subject, b.subject));
   if (!available.length) continue;
   index.push(anchor('stage-' + stage) + '### ' + stageNames[stage],
-    available.map(course => '- ' + link(course.subject + ' · ' + course.title, subjectPath(course.subject) + '#course-' + stage)).join('\n'));
+    available.map(course => '- ' + link(course.subject + ' · ' + course.title, subjectPath(course.subject) + '#' + courseAnchors.get(courseKey(course)))).join('\n'));
 }
 page('docs/subjects.md', index);
 
@@ -192,7 +208,7 @@ for (const book of books) {
   for (const [code, edition] of Object.entries(book.editions)) {
     const body = prose(edition.body).split(/\n\s*\n/).map(paragraph => paragraph.replaceAll('\n', '<br>\n'));
     content.push(anchor(code) + '## ' + (languageNames[code] || code) + ' · ' + prose(edition.title), ...body,
-      '**' + ({ en: 'Talk together', es: 'Para conversar', fr: 'Pour en discuter', ar: 'للنقاش معًا' }[code] || 'Discussion') + '**', prose(edition.question));
+      '**' + ({ en: 'Talk together', es: 'Para conversar', fr: 'Pour en discuter', ar: 'للنقاش معًا', zh: '一起聊聊', hi: 'साथ बात करें', 'pt-BR': 'Para conversar', it: 'Per parlarne', ja: 'いっしょに はなそう' }[code] || 'Discussion') + '**', prose(edition.question));
   }
   page('docs/' + target, content);
 }

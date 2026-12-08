@@ -6,7 +6,7 @@
 
 Open Lesson Studio original · Story · Key Stage 3
 
-[English](#en) · [Español](#es) · [Français](#fr) · [العربية](#ar)
+[English](#en) · [Español](#es) · [Français](#fr) · [العربية](#ar) · [中文](#zh) · [हिन्दी](#hi) · [Português (Brasil)](#pt-BR) · [Italiano](#it) · [日本語](#ja)
 
 ![A sprig of rosemary rests across an unfolded street map.](../images/reading/a-map-without-north.jpg)
 
@@ -76,3 +76,78 @@ Pourquoi reste-t-il un espace vide sur la deuxième carte ?
 **للنقاش معًا**
 
 لماذا تُركت مساحة فارغة في الخريطة الثانية؟
+
+<a name="zh"></a>
+## 中文 · 没有北方的地图
+
+区议会给我们小区印了一张漂亮的地图。每条小路都有名字。可对我的阿姨来说——她靠声音认路——这张地图的用处，跟一块叠得整整齐齐的餐巾差不多。
+
+我试着画一张更好的。面包店的排风扇。球场的围栏。咔嗒作响的排水沟盖。“挺好，”她说，“可是星期天面包店睡觉。”我擦掉了自己最得意的那支箭头。
+
+星期天，我们又走了一遍那条路。她指给我一段人行道，踩上去脚感不一样。我指给她一条近路，雨后闻得到迷迭香的味道。我们留出一块空白给夏天——那时候，学校的大门会安静下来。
+
+在公交车站，阿姨把纸折成四折。“我们画完了吗？”我问。她把铅笔递给我。一个新的声音正从街角拐过来。
+
+**一起聊聊**
+
+为什么“我”在第二张地图上留了一块空白？
+
+<a name="hi"></a>
+## हिन्दी · बिना उत्तर दिशा का नक्शा
+
+नगर परिषद ने हमारी कॉलोनी का एक सुंदर नक्शा छापा था। हर रास्ते का एक नाम था। मेरी मौसी के लिए, जो आवाज़ों से रास्ता पहचानती थीं, वह नक्शा उतना ही काम का था जितनी करीने से तही हुई एक नैपकिन।
+
+मैंने उससे बेहतर नक्शा बनाने की कोशिश की। बेकरी का पंखा। फ़ुटबॉल के मैदान की बाड़। खड़खड़ाती नाली की जाली। "बहुत प्यारा", उन्होंने कहा, "लेकिन रविवार को बेकरी सोती है"। मैंने वह तीर मिटा दिया जिस पर मुझे सबसे ज़्यादा नाज़ था।
+
+रविवार को हम वही रास्ता फिर चले। उन्होंने मुझे वह हिस्सा दिखाया जहाँ पैरों के नीचे फुटपाथ का स्पर्श बदल जाता था। मैंने उन्हें एक छोटा रास्ता दिखाया जहाँ बारिश के बाद गुलमेंहदी की महक आती थी। हमने गर्मियों के लिए एक खाली जगह छोड़ी, जब स्कूल का गेट शांत रहेगा।
+
+बस स्टॉप पर मौसी ने काग़ज़ को चार तह में मोड़ा। "क्या हमारा नक्शा पूरा हो गया?" मैंने पूछा। उन्होंने मुझे पेंसिल पकड़ा दी। एक नई आवाज़ कोने से मुड़कर आ रही थी।
+
+**साथ बात करें**
+
+दूसरे नक्शे में खाली जगह क्यों छोड़ी गई?
+
+<a name="pt-BR"></a>
+## Português (Brasil) · Um mapa sem norte
+
+A prefeitura tinha imprimido um mapa bonito do nosso conjunto habitacional. Cada caminho tinha um nome. Para a minha tia, que se guiava pelos sons, o mapa era mais ou menos tão útil quanto um guardanapo bem dobrado.
+
+Tentei desenhar um mapa melhor. Ventilador da padaria. Cerca do campo de futebol. Bueiro que chacoalha. "Bonito", ela disse, "mas domingo a padaria dorme". Apaguei a seta de que eu mais me orgulhava.
+
+No domingo, refizemos o caminho. Ela me mostrou um trecho em que a calçada mudava de textura sob os pés. Mostrei a ela um atalho que cheirava a alecrim depois da chuva. Deixamos um espaço para o verão, quando o portão da escola ficaria em silêncio.
+
+No ponto de ônibus, minha tia dobrou o papel em quatro. "Já terminamos?", perguntei. Ela me entregou o lápis. Um som novo estava virando a esquina.
+
+**Para conversar**
+
+Por que o narrador deixa um espaço em branco no segundo mapa?
+
+<a name="it"></a>
+## Italiano · Una mappa senza nord
+
+Il comune aveva stampato una bella mappa del nostro quartiere popolare. Ogni sentiero aveva un nome. Per mia zia, che si orientava con i suoni, era più o meno utile quanto un tovagliolo piegato con cura.
+
+Provai a disegnarne una migliore. La ventola del forno. La recinzione del campo da calcio. Il tombino che sbatte. «Bella», disse, «ma la domenica il forno dorme». Cancellai la freccia che era il mio orgoglio.
+
+La domenica ripercorremmo la strada. Mi mostrò un tratto in cui il marciapiede cambiava consistenza sotto i piedi. Le mostrai una scorciatoia che sapeva di rosmarino dopo la pioggia. Lasciammo uno spazio per l'estate, quando il cancello della scuola sarebbe stato silenzioso.
+
+Alla fermata dell'autobus mia zia piegò il foglio in quattro. «Abbiamo finito?» chiesi. Mi porse la matita. Un suono nuovo stava girando l'angolo.
+
+**Per parlarne**
+
+Perché chi racconta lascia uno spazio vuoto nella seconda mappa?
+
+<a name="ja"></a>
+## 日本語 · 北のない地図
+
+市役所が、私たちの団地のすてきな地図を印刷してくれました。どの小道にも名前がありました。でも、音で道を覚えている叔母にとっては、きちんとたたんだナプキンと同じくらい役に立つものでした。
+
+私はもっといい地図をかこうとしました。パン屋の換気扇。サッカー場のフェンス。カタカタ鳴る排水溝。「すてきね」と叔母は言いました。「でも、日曜日はパン屋さんもねむるのよ」。私は、いちばんじまんの矢印をけしました。
+
+日曜日、私たちはもう一度その道を歩きました。叔母は、足の下で歩道の感触が変わる場所を教えてくれました。私は、雨のあとにローズマリーの香りがする近道を教えました。私たちは、夏のための空白をあけておきました。学校の門がしずかになる季節のために。
+
+バス停で、叔母は紙を四つに折りました。「もうできた？」と私はききました。叔母は私にえんぴつをわたしました。新しい音が、かどを曲がってやってくるところでした。
+
+**いっしょに はなそう**
+
+語り手は、なぜ二枚目の地図に空白をあけたのですか？

@@ -4,6 +4,7 @@
 
 [All subjects](../subjects.md) · [Reading shelf](../reading.md)
 
+- [Post-16 · Form and argument in a studio sonnet](#course-post16)
 - [Undergraduate · Whose account are we hearing?](#course-undergrad)
 - [Master’s · Edit a text whose witnesses disagree](#course-masters)
 
@@ -12,6 +13,57 @@
 [Open the pictured lesson · Master’s · Choose an editorial policy](#course-masters-lesson-2)
 
 ![English literature subject illustration](../images/subjects/english-literature-art.svg)
+
+<a name="course-post16"></a>
+## Post-16 · Form and argument in a studio sonnet
+
+<a name="course-post16-lesson-1"></a>
+### 1. Map the sonnet's structure
+
+Studio-original sonnet 'Departures': 'The station clock devours the afternoon, / and every minute dwindles to a debt; / we stand and watch the hands and call it soon, / as if the waiting could be cancelled yet. / A pigeon walks the platform's yellow edge, / a cleaner leans her ladder on the wall; / the tannoy crackles out a careful pledge, / then takes it back, and nothing moves at all. / But then the stranger offers half her seat, / a student moves his bag without a word; / the clock goes on, indifferent to the street, / and waiting ends, though not a wheel has stirred. / The clock can count the minutes to an end, / but cannot price the ones we chose to spend.' A Shakespearean sonnet has fourteen lines of iambic pentameter: three quatrains and a closing couplet, rhyming ABAB CDCD EFEF GG.
+
+**Try it**
+
+Mark the rhyme scheme and find the volta (the turn). Which words signal it, and what changes in the poem's argument at that point?
+
+<details>
+<summary>Check your thinking</summary>
+
+The rhyme is ABAB CDCD EFEF GG. The volta falls at line 9, signalled by 'But then': the argument shifts from time as loss and debt to time shared with others. The couplet completes the shift by refusing the opening's economic language — the clock 'cannot price' chosen time.
+
+</details>
+
+<a name="course-post16-lesson-2"></a>
+### 2. Test two critical readings
+
+Reading A calls the poem consolation: the kindness is small and the clock remains 'indifferent', so the ending comforts rather than resolves. Reading B calls it revaluation: the couplet's 'cannot price' overturns the debt metaphor of line 2, so the poem redefines what time is worth. Both readings must account for the same words.
+
+**Try it**
+
+Choose one reading and defend it with two precise quotations. Then identify the strongest detail the other reading would use against you.
+
+<details>
+<summary>Check your thinking</summary>
+
+For B: 'dwindles to a debt' sets up an economy that the couplet refuses ('cannot price'), and 'without a word' shows value created without transaction. A's best counter is 'indifferent to the street': the clock's power is unchanged, so the revaluation may be private consolation rather than victory. A strong answer weighs both.
+
+</details>
+
+<a name="course-post16-lesson-3"></a>
+### 3. Judge whether the form earns the ending
+
+Critics disagree about closure in sonnets: a couplet can feel like earned resolution or like a forced tidy-up. Here the train never arrives — 'not a wheel has stirred' — yet the poem ends in a confident couplet. Judgement at this level evaluates how form shapes meaning, not just what the poem says.
+
+**Try it**
+
+Write a paragraph judging whether the ending is earned. Include one formal feature (metre, rhyme, the volta or the couplet), one counterargument and a qualification.
+
+<details>
+<summary>Check your thinking</summary>
+
+A defensible judgement might argue that the regular metre and closing couplet enact the poem's claim: shared time has its own order even when the timetable fails, and the unresolved delay keeps the consolation honest rather than triumphant. The counterargument — that a neat couplet papers over a real loss of time — must be answered, for example by noting that the couplet claims only the value of chosen time, not the recovery of lost time.
+
+</details>
 
 <a name="course-undergrad"></a>
 ## Undergraduate · Whose account are we hearing?

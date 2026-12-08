@@ -138,7 +138,7 @@ class Speech:
         if not np.any(samples):
             raise NoSpeech()
         segments, _ = self.listener.transcribe(
-            samples, language="en", beam_size=3, temperature=0, condition_on_previous_text=False,
+            samples, language=None, beam_size=3, temperature=0, condition_on_previous_text=False,
             vad_filter=True, vad_parameters={"threshold": 0.35, "min_speech_duration_ms": 100,
                                              "min_silence_duration_ms": 350, "speech_pad_ms": 220},
         )

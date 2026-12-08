@@ -129,6 +129,7 @@
         </section>
         <div class="lesson-body">
           <label class="family-mode"><input type="checkbox" id="family-mode"> Learn together <small>Read and take turns with a parent, carer or sibling.</small></label>
+          <label class="family-mode locale-mode"><input type="checkbox" id="us-locale"> US English <small>Show US grade labels and spellings. The lessons stay the same.</small></label>
           <details id="first-cards" class="practice">
             <summary>First sounds &amp; flashcards</summary>
           </details>
@@ -138,6 +139,7 @@
             <div class="library-choices">
               <div><label for="course-stage">School stage</label><select id="course-stage"></select></div>
               <div><label for="course-subject">Subject</label><select id="course-subject"></select></div>
+              <div id="course-picker-wrap" hidden><label for="course-picker">Course</label><select id="course-picker"></select></div>
             </div>
             <h3 id="course-title"></h3><div id="course-overview"></div><p id="course-count"></p>
             <div id="course-steps" aria-label="Course lessons"></div>

@@ -165,7 +165,7 @@ function languageName(value) {
 function translationMessages(input, library) {
   if (!input || typeof input !== 'object' || Array.isArray(input)) throw failure(400, 'Invalid translation request.');
   const keys = input.kind === 'story' ? ['kind', 'book', 'language'] :
-    input.kind === 'course' ? ['kind', 'stage', 'subject', 'step', 'includeAnswer', 'language'] : [];
+    input.kind === 'course' ? ['kind', 'stage', 'subject', 'course', 'step', 'includeAnswer', 'language'] : [];
   if (!keys.length || Object.keys(input).length !== keys.length || !keys.every(key => Object.hasOwn(input, key))) {
     throw failure(400, 'Supply a library selection and a written language.');
   }
@@ -177,7 +177,7 @@ function translationMessages(input, library) {
     const {title, body, question} = book.editions.en;
     source = [title, body, question].join('\n\n');
   } else {
-    const course = library.courses.find(item => item.stage === input.stage && item.subject === input.subject);
+    const course = library.courses.find(item => (item.id || item.stage + '/' + item.subject) === input.course);
     if (!course || !Number.isInteger(input.step) || input.step < 0 || input.step >= course.lessons.length ||
         typeof input.includeAnswer !== 'boolean') throw failure(400, 'Choose a valid course and lesson.');
     const {title, teach, try: activity, check} = course.lessons[input.step];
@@ -223,9 +223,11 @@ function messagesFor({ question, subject, teacher, level, pace, previous, langua
   let lesson = unit && { title: unit.title, teaching: unit.teaching, example: unit.example,
     practicePrompts: unit.steps.map(step => step.prompt) };
   if (subject.startsWith('course/')) {
-    const [, stage, courseSubject, lessonNumber, ...extra] = subject.split('/');
-    const course = library.courses.find(item => item.stage === stage && item.subject === courseSubject);
-    if (!course || extra.length || !/^[0-2]$/.test(lessonNumber || '')) throw failure(400, 'Choose a lesson in the course library.');
+    const rest = subject.slice('course/'.length);
+    const slash = rest.lastIndexOf('/');
+    const courseId = rest.slice(0, slash), lessonNumber = rest.slice(slash + 1);
+    const course = library.courses.find(item => (item.id || item.stage + '/' + item.subject) === courseId);
+    if (!course || slash < 1 || !/^[0-2]$/.test(lessonNumber || '')) throw failure(400, 'Choose a lesson in the course library.');
     const selected = course.lessons[Number(lessonNumber)];
     lesson = { title: selected.title, teaching: selected.teach, practicePrompts: [selected.try], course: course.title };
   }

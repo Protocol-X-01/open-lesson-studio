@@ -6,7 +6,7 @@
 
 Open Lesson Studio original · Story · Key Stage 2
 
-[English](#en) · [Español](#es) · [Français](#fr) · [العربية](#ar)
+[English](#en) · [Español](#es) · [Français](#fr) · [العربية](#ar) · [中文](#zh) · [हिन्दी](#hi) · [Português (Brasil)](#pt-BR) · [Italiano](#it) · [日本語](#ja)
 
 ![Wooden spoons lean against two pots ready to play.](../images/reading/the-upside-down-choir.jpg)
 
@@ -68,3 +68,68 @@ Entre la première et la dernière fois où la boîte fait de la musique, qu’e
 **للنقاش معًا**
 
 ماذا تغيّر بين أوّل مرّة عزفت فيها علبة البسكويت وآخر مرّة؟
+
+<a name="zh"></a>
+## 中文 · 倒过来的合唱团
+
+礼堂的屋顶开始漏水时，哈迪在每一处漏水下面放了一只锅。一只锅唱出“叮”。一口深锅应着“咚”。天窗裂缝漏下的雨点，把一只饼干罐敲得怯生生地咔嗒响。
+
+合唱团没有干爽的地方排练。“我们可以和屋顶一起唱。”哈迪提议。指挥举起一根手指。叮。她放下手指。咚。唱到第三节时，大家都笑了，谁的袜子也没湿。
+
+音乐会那晚，屋顶已经修好了。哈迪却想念那轻柔、不齐整的节拍。这时，前排有人敲了敲一只饼干罐。指挥把它倒扣过来，递给哈迪两把勺子，然后等着。这一次，轮到屋顶听他们唱了。
+
+**一起聊聊**
+
+饼干罐第一次和最后一次发出音乐时，有什么不一样？
+
+<a name="hi"></a>
+## हिन्दी · उलटे बरतनों का कोरस
+
+जब हॉल की छत से पानी टपकने लगा, हादी ने हर टपकती जगह के नीचे एक-एक बरतन रख दिया। एक पतीला गाता — टिन। एक गहरा बरतन जवाब देता — डोंग। रोशनदान की दरार से गिरती बूँदें एक बिस्कुट के डिब्बे में घबराई-सी खड़खड़ाहट भर देती थीं।
+
+कोरस के पास अभ्यास के लिए कोई सूखी जगह नहीं थी। "हम छत के साथ गा सकते हैं", हादी ने सुझाव दिया। संचालिका ने एक उँगली उठाई। टिन। उन्होंने उँगली नीचे की। डोंग। तीसरे अंतरे तक सब हँस रहे थे और किसी के मोज़े गीले नहीं हुए।
+
+संगीत-समारोह की रात छत ठीक हो चुकी थी। हादी को वह धीमी, बेतरतीब ताल खल रही थी। तभी सामने की पंक्ति में किसी ने एक बिस्कुट के डिब्बे पर टप-टप की। संचालिका ने डिब्बा उलटा कर दिया, हादी को दो चम्मच दिए और रुक गईं। इस बार छत उनकी सुन रही थी।
+
+**साथ बात करें**
+
+बिस्कुट का डिब्बा जब पहली बार और जब आख़िरी बार बजता है, तो क्या बदल जाता है?
+
+<a name="pt-BR"></a>
+## Português (Brasil) · O coro das panelas
+
+Quando o teto do salão começou a gotejar, Hadi colocou uma panela embaixo de cada goteira. Uma panela cantava tim. Uma panela funda respondia bum. A rachadura na claraboia enchia uma lata de biscoitos de um chacoalhar nervoso e miudinho.
+
+O coral não tinha nenhum lugar seco para ensaiar. "A gente podia cantar com o teto", sugeriu Hadi. A regente levantou um dedo. Tim. Ela abaixou o dedo. Bum. Na terceira estrofe, todo mundo ria e ninguém estava com as meias molhadas.
+
+Na noite do concerto, o teto já tinha sido consertado. Hadi sentia falta daquele ritmo suave e desarrumado. Então alguém na primeira fila deu umas batidinhas numa lata de biscoitos. A regente virou a lata de cabeça para baixo, entregou duas colheres a Hadi e esperou. Desta vez, o teto é que escutou o coral.
+
+**Para conversar**
+
+O que muda entre a primeira e a última vez que a lata de biscoitos faz música?
+
+<a name="it"></a>
+## Italiano · Il coro delle pentole
+
+Quando il tetto della sala cominciò a perdere acqua, Hadi mise una casseruola sotto ogni goccia. Una casseruola cantava tin. Una pentola profonda rispondeva bon. La crepa nel lucernario riempiva una scatola di biscotti di un ticchettio nervoso e leggero.
+
+Il coro non aveva un posto asciutto dove provare. «Potremmo cantare con il tetto», propose Hadi. La direttrice alzò un dito. Tin. Lo abbassò. Bon. Alla terza strofa ridevano tutti e nessuno aveva le calze bagnate.
+
+La sera del concerto il tetto era stato riparato. A Hadi mancava quel ritmo morbido e disordinato. Poi qualcuno in prima fila diede un colpetto a una scatola di biscotti. La direttrice la capovolse, mise in mano a Hadi due cucchiai e aspettò. Questa volta fu il tetto ad ascoltare loro.
+
+**Per parlarne**
+
+Che cosa cambia tra la prima e l'ultima volta in cui la scatola di biscotti fa musica?
+
+<a name="ja"></a>
+## 日本語 · さかさまコーラス
+
+ホールの屋根から雨もりがはじまると、ハディは雨だれのしたに一つずつ鍋を置きました。ある鍋は「ティン」と歌いました。深い鍋は「ボン」と答えました。天窓のひびから落ちるしずくが、ビスケットの缶を、おびえたように小さくカタカタ鳴らしました。
+
+コーラスには、れんしゅうできるかわいた場所がありませんでした。「屋根といっしょに歌おう」とハディは言いました。指揮者が指を上げます。ティン。指を下げます。ボン。三番の歌詞までには、みんな笑っていて、だれもくつしたをぬらしませんでした。
+
+コンサートの夜、屋根はなおっていました。ハディは、あのやわらかくて不ぞろいなリズムがなつかしくなりました。すると、いちばん前の列のだれかが、ビスケットの缶をコンコンとたたきました。指揮者はその缶をさかさまにして、ハディにスプーンを二本わたし、まちました。こんどは、屋根がみんなの歌をきくばんでした。
+
+**いっしょに はなそう**
+
+ビスケットの缶がさいしょに音楽をかなでたときと、さいごにかなでたときとで、なにがちがう？

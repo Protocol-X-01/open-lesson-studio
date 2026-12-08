@@ -2,6 +2,8 @@
   'use strict';
 
   const byId = (id) => document.getElementById(id);
+  const localize = window.studioLocale.localize;
+  document.addEventListener('studio:locale-change', () => renderLesson());
   const teacherNames = ['Maya', 'Daniel', 'Anika', 'Robin', 'Samira', 'Rafael', 'Alex', 'Elena'];
   const teacherDialog = byId('teacher-dialog');
   const teacherPicker = byId('choose-teacher');
@@ -291,7 +293,7 @@
       button.setAttribute('aria-pressed', String(index === attempt.selected));
       button.setAttribute('aria-disabled', String(attempt.solved));
     });
-    feedback.textContent = attempt.message;
+    feedback.textContent = localize(attempt.message);
     hint.disabled = attempt.solved;
     next.disabled = !attempt.solved;
   }
@@ -299,12 +301,12 @@
   function renderCheck(unit, lesson) {
     const step = unit.steps[lesson.step];
     const attempt = lesson.attempts[lesson.step];
-    prompt.textContent = step.prompt;
+    prompt.textContent = localize(step.prompt);
     const buttons = step.choices.map((answer, index) => {
       const button = document.createElement('button');
       button.type = 'button';
       button.className = 'choice';
-      button.textContent = answer.text;
+      button.textContent = localize(answer.text);
       button.addEventListener('click', () => {
         if (attempt.solved) return;
         notebooks.markDirty();
@@ -333,7 +335,7 @@
     rubric.hidden = !lesson.rubricOpen;
     rubric.replaceChildren(...unit.rubric.map((point) => {
       const item = document.createElement('li');
-      item.textContent = point;
+      item.textContent = localize(point);
       return item;
     }));
   }
@@ -350,10 +352,10 @@
       button.classList.toggle('is-active', active);
       button.setAttribute('aria-pressed', String(active));
     });
-    byId('lesson-title').textContent = unit.title;
-    byId('lesson-question').textContent = unit.question;
-    byId('teaching').textContent = unit.teaching;
-    byId('example').textContent = unit.example;
+    byId('lesson-title').textContent = localize(unit.title);
+    byId('lesson-question').textContent = localize(unit.question);
+    byId('teaching').textContent = localize(unit.teaching);
+    byId('example').textContent = localize(unit.example);
     byId('plant-demo').hidden = topic !== 'evidence' || level !== 0;
     const finished = Array.from(lessons.values()).filter((record) => record.complete).length;
     byId('progress').textContent = finished + ' of ' + totalLessons + ' lessons complete';
@@ -370,10 +372,10 @@
     }
 
     byId('step-label').textContent = lesson.complete ? 'Lesson complete' : 'Teach it back';
-    byId('reflect-prompt').textContent = unit.reflect;
+    byId('reflect-prompt').textContent = localize(unit.reflect);
     reflection.value = lesson.reflection;
     updateRubric(unit, lesson);
-    takeaway.textContent = unit.takeaway;
+    takeaway.textContent = localize(unit.takeaway);
     feedback.textContent = lesson.complete ? 'Lesson complete. Choose a topic or level to continue.' : '';
     next.textContent = lesson.complete ? 'Lesson complete' : 'Finish lesson';
     next.disabled = lesson.complete;
@@ -407,7 +409,7 @@
     cleanChecks.set(topic, 0);
     attempt.hintUsed = true;
     attempt.message = 'Hint. ' + step.hint;
-    feedback.textContent = attempt.message;
+    feedback.textContent = localize(attempt.message);
     showPace(unit, lesson);
     gesture('hint', step.hint);
   });

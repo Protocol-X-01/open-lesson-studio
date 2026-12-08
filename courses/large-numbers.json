@@ -1,0 +1,236 @@
+[
+  {
+    "id": "maths-ks2-thousand",
+    "subject": "Mathematics",
+    "stage": "ks2",
+    "title": "Count to a thousand",
+    "lessons": [
+      {
+        "title": "Ten hundreds make a thousand",
+        "teach": "Counting grows by bundles: ten ones make a ten, ten tens make a hundred, and ten hundreds make a thousand. A thousand is not just a big word; it is ten hundred-stacks, or a hundred ten-stacks. Base-ten blocks make it visible: ten flat hundred squares line up into a thousand cube. Every new place to the left is ten of the place before it, which is the whole engine of our number system.",
+        "try": "Build or draw a thousand from hundred squares, ten rods and ones. Then count aloud from 900 in tens to 1000, and from 990 in ones, saying each bundle change as it happens.",
+        "check": "Ten hundreds equal 1000, and counting 990, 991 ... 999, 1000 shows nine ones making the next ten and ten tens making the next hundred. The thousand cube holds exactly ten hundred flats."
+      },
+      {
+        "title": "Read and write four-digit numbers",
+        "teach": "A four-digit number names thousands, hundreds, tens and ones: 3 472 is three thousand, four hundred and seventy-two. The space or comma after the thousands is a reading aid, not a digit. Zero holds an empty place: 3 072 has no hundreds, and dropping the zero would change the number to 372. Writing the places in a grid keeps every digit honest.",
+        "try": "Write 2 058, 4 600 and 1 999 in a thousands-hundreds-tens-ones grid, then say each aloud. Roll or pick four digits and make the largest and smallest number you can, including a zero in the middle.",
+        "check": "2 058 reads two thousand and fifty-eight with zero hundreds; 4 600 reads four thousand six hundred with zero tens and ones. Largest and smallest arrangements place the biggest digit leftmost and smallest leftmost respectively."
+      },
+      {
+        "title": "A thousand in real life",
+        "teach": "A thousand is big enough to feel: a thousand steps is roughly seven hundred metres, a thousand paperclips fills a small jar, and a thousand days is nearly three years. Estimating with thousands means choosing a sensible bundle: count a hundred seeds, then imagine ten of those piles. Bundles turn an impossible count into a multiplication.",
+        "try": "Estimate a thousand of something safe at home: count 100 grains of rice or 100 beads, then picture ten equal piles. Compare your pile's size with a jar or cup and check by filling it ten times.",
+        "check": "Ten counted hundreds fill the container, confirming the estimate method; the answer names the bundle (100) and the multiplier (10), not a guessed total."
+      }
+    ]
+  },
+  {
+    "id": "maths-ks2-million",
+    "subject": "Mathematics",
+    "stage": "ks2",
+    "title": "Millions, read and compared",
+    "lessons": [
+      {
+        "title": "The place-value ladder to millions",
+        "teach": "Places continue in threes: ones, tens, hundreds; then thousands, ten thousands, hundred thousands; then millions. One million is a thousand thousands, written 1 000 000 with six zeros. Grouping digits in threes from the right lets you read any size: each group gets its family name. 45 678 901 is forty-five million, six hundred seventy-eight thousand, nine hundred and one.",
+        "try": "Write 7 006 040 and 123 456 789 in grouped form and say them aloud. Then write 'nine million, eighty thousand and six' as digits, keeping every empty place as a zero.",
+        "check": "7 006 040 reads seven million, six thousand and forty; 123 456 789 reads one hundred twenty-three million, four hundred fifty-six thousand, seven hundred eighty-nine. The written form is 9 080 006 with zeros holding the missing places."
+      },
+      {
+        "title": "Compare and order large numbers",
+        "teach": "Compare by places, not by how long a number looks: more digits means larger, and with equal digits compare left to right until they differ. So 999 999 is smaller than 1 000 000 even though it is all nines, and 2 010 000 beats 2 009 999 at the ten-thousands place. Ordering a set means repeating that leftmost-difference test, not guessing from the leading digit alone.",
+        "try": "Order 999 999, 1 000 001, 1 000 010, 9 999 999 and 10 000 000 from smallest to largest. Then make two different numbers with the same digits 1, 1, 0, 0, 0, 0, 0 whose difference is as small as possible.",
+        "check": "Order: 999 999 < 1 000 001 < 1 000 010 < 9 999 999 < 10 000 000. With digits 1, 1, 0, 0, 0, 0, 0 the closest distinct pair is 1 000 001 and 1 000 010, differing by 9. State your pair and difference explicitly."
+      },
+      {
+        "title": "Round large numbers sensibly",
+        "teach": "Rounding chooses the nearest bundle: to the nearest million, look at the hundred-thousands digit; 1 499 999 rounds to 1 million while 1 500 000 rounds to 2 million. Headlines round for sense, not precision: a crowd of 48 712 becomes 'about 50 thousand'. Always say what you rounded to, because 'about 50 thousand' and 'about 49 thousand' carry different claims.",
+        "try": "Round 3 450 000, 3 500 000 and 3 449 999 to the nearest million and to the nearest hundred thousand. Write one headline sentence for each using 'about', naming the bundle.",
+        "check": "To nearest million: 3 million, 4 million, 3 million. To nearest hundred thousand: 3 500 000, 3 500 000, 3 400 000. Each headline names its bundle, and the half-way case 3 500 000 rounds up by convention."
+      }
+    ]
+  },
+  {
+    "id": "maths-ks2-million-feel",
+    "subject": "Mathematics",
+    "stage": "ks2",
+    "title": "How big is a million?",
+    "lessons": [
+      {
+        "title": "A million seconds is eleven days",
+        "teach": "Large numbers become real when converted into time. A million seconds is about 11.6 days; a billion seconds is about 31.7 years; a trillion seconds is about 31 700 years, longer than recorded history. The same three words that sound like neighbours on a page are separated by human lifetimes in seconds. Converting units is how you feel the gap between the bundles.",
+        "try": "Compute seconds in a day (86 400), then divide 1 000 000 by it to check the 11.6 days. Do the same for a billion using days per year (365.25) and state both answers with units.",
+        "check": "1 000 000 / 86 400 = 11.57 days; 1 000 000 000 / 86 400 / 365.25 = 31.69 years. Both answers carry units, and the billion is a thousand times the million, not 'a bit bigger'."
+      },
+      {
+        "title": "A million things in front of you",
+        "teach": "A million grains of rice fills roughly a large bucket; a million pencil dots at one per second takes eleven and a half days of non-stop drawing; a stadium of 100 000 people needs ten full stadiums to reach a million. Choosing a familiar container and counting a small sample turns 'a million' from a word into a picture you can argue with.",
+        "try": "Count 100 grains of rice or 100 dots and measure their volume or area. Scale to a million by multiplying by 10 000, then name a container or space that size and check your scaling arithmetic.",
+        "check": "Sample times 10 000 equals the million-scale measure, and the named container is plausible for that measure; the work shows the sample count, the multiplier and the unit conversion."
+      },
+      {
+        "title": "Million, billion: not neighbours",
+        "teach": "Each step on the short-scale ladder multiplies by a thousand, so a billion is a thousand millions and a trillion is a thousand billions. People hear 'million, billion, trillion' as a gentle sequence; the reality is three jumps of a thousand each. Drawing the ladder as repeated thousand-fold jumps, or as powers of ten with exponents 6, 9, 12, keeps the true distance visible.",
+        "try": "Draw the ladder from thousand to trillion with each arrow labelled 'times 1000', and write the power of ten under each name. Then answer: how many millions fit in a trillion, and show the multiplication.",
+        "check": "Ladder: 10^3, 10^6, 10^9, 10^12 with thousand-fold arrows; a trillion holds 1 000 000 millions because 10^12 / 10^6 = 10^6. The answer is a million millions, not a thousand."
+      }
+    ]
+  },
+  {
+    "id": "maths-ks3-scale",
+    "subject": "Mathematics",
+    "stage": "ks3",
+    "title": "Billions, trillions and beyond",
+    "lessons": [
+      {
+        "title": "The short-scale naming ladder",
+        "teach": "On the short scale used in modern English, each new name is a thousand times the last: million 10^6, billion 10^9, trillion 10^12, quadrillion 10^15, quintillion 10^18, sextillion 10^21, septillion 10^24, octillion 10^27, nonillion 10^30, decillion 10^33. The prefixes count thousands beyond the first: bi- means two thousand-groups, tri- three, and so on. Knowing the rule lets you name any power of ten that is a multiple of three without memorising a list.",
+        "try": "Write 10^15, 10^21 and 10^33 in words and in digits with grouped threes. Then invent the name for 10^36 using the prefix rule and check it against the standard list (undecillion).",
+        "check": "10^15 quadrillion, 10^21 sextillion, 10^33 decillion; 10^36 is undecillion because the prefix counts eleven thousand-groups beyond million. Digits show 15, 21 and 33 zeros grouped correctly."
+      },
+      {
+        "title": "Long scale, old books and other languages",
+        "teach": "Historically Britain used the long scale, where a billion meant a million millions (10^12) and a trillion meant 10^18; the UK officially switched to the short scale in 1974, and many European languages still use the long scale today. So a 'billion' in an old British book or a French newspaper may mean 10^12, a thousand times the modern English billion. Reading the date and language of a source is part of reading its numbers.",
+        "try": "Take a sentence using 'billion' from an imagined 1900 British report and from a modern US report. Write both values in powers of ten, then state the factor between them and which convention each uses.",
+        "check": "1900 British billion = 10^12 (long scale), modern US billion = 10^9 (short scale); factor 1000. The answer names both conventions and the switch date 1974 for the UK."
+      },
+      {
+        "title": "Read, write and compare at any scale",
+        "teach": "At any scale the same three skills apply: group digits in threes, name each group, and compare by exponent first then mantissa. 9.99 x 10^11 is still smaller than 1.0 x 10^12 despite the longer string of nines. When numbers arrive in mixed forms — words, digits, powers — convert everything to powers of ten before comparing, because that is the only form where size is obvious at a glance.",
+        "try": "Convert 'three quadrillion', 2.5 x 10^15 and 999 999 999 999 999 to powers of ten, order them, and state the difference between the largest and smallest in standard form.",
+        "check": "3 x 10^15, 2.5 x 10^15, 9.99999999999999 x 10^14; order smallest 9.99... x 10^14, then 2.5 x 10^15, then 3 x 10^15; difference 3 x 10^15 - 9.99999999999999 x 10^14 = 2.000000000000001 x 10^15, about 2 x 10^15."
+      }
+    ]
+  },
+  {
+    "id": "maths-ks4-standard",
+    "subject": "Mathematics",
+    "stage": "ks4",
+    "title": "Standard form in calculations",
+    "lessons": [
+      {
+        "title": "Why standard form exists",
+        "teach": "Standard form writes a number as a x 10^n with 1 <= a < 10, so size lives in the exponent and precision lives in the mantissa. It exists because zeros hide meaning: 0.0000000045 and 4500000000 are both unreadable at a glance, but 4.5 x 10^-9 and 4.5 x 10^9 are instantly comparable. Calculators show it as 4.5E9; the E is not a variable, it means 'times ten to the'.",
+        "try": "Convert 0.0000000045, 4 500 000 000, 602 200 000 000 000 000 000 000 and 0.000 000 000 000 000 000 000 001 to standard form, then read each exponent aloud as an order of magnitude.",
+        "check": "4.5 x 10^-9, 4.5 x 10^9, 6.022 x 10^23, 1 x 10^-24. Each mantissa lies in [1, 10) and each exponent matches the decimal shift counted from the original number."
+      },
+      {
+        "title": "Multiply, divide, add with care",
+        "teach": "Multiplying adds exponents and multiplies mantissas: (3 x 10^4)(2 x 10^5) = 6 x 10^9. Dividing subtracts exponents: (6 x 10^9)/(2 x 10^3) = 3 x 10^6. Addition is the trap: you must align exponents first, so 3 x 10^4 + 2 x 10^5 = 0.3 x 10^5 + 2 x 10^5 = 2.3 x 10^5. After any operation, renormalise so the mantissa returns to [1, 10).",
+        "try": "Compute (4 x 10^7)(5 x 10^-3), (8 x 10^6)/(2 x 10^-2), and 7 x 10^5 + 6 x 10^4, renormalising each. Then explain in one sentence why adding exponents during addition would be wrong.",
+        "check": "2 x 10^5, 4 x 10^8, 7.6 x 10^5. Adding exponents would multiply the numbers instead of summing them; addition needs a common power of ten, exactly like common denominators for fractions."
+      },
+      {
+        "title": "Standard form with units and sanity checks",
+        "teach": "Real quantities carry units, and standard form keeps them honest: a light-year is 9.46 x 10^15 m, a red blood cell is about 7 x 10^-6 m across. Before trusting a calculator answer, estimate the exponent by rounding mantissas to one digit; if the estimate and the display disagree by more than one power of ten, a key was mispressed. The exponent estimate is your safety net, not an optional extra.",
+        "try": "Estimate then compute the number of seconds in 80 years (use 3.156 x 10^7 s per year) and the number of 7 x 10^-6 m cells laid end to end across 1 m. Compare estimate and computed exponent each time.",
+        "check": "Seconds: about 2.5 x 10^9 (80 x 3.156 x 10^7 = 2.5248 x 10^9). Cells: about 1.4 x 10^5 (1 / 7 x 10^-6 = 1.42857 x 10^5). Estimates match computed exponents, confirming no miskeyed power."
+      }
+    ]
+  },
+  {
+    "id": "maths-ks4-fermi",
+    "subject": "Mathematics",
+    "stage": "ks4",
+    "title": "Orders of magnitude and estimates",
+    "lessons": [
+      {
+        "title": "An order of magnitude is a factor of ten",
+        "teach": "Two quantities differ by one order of magnitude when one is about ten times the other; 'within an order' means within a factor of ten either way. Fermi estimates aim for that accuracy, not digits: chain together assumptions you can defend, round each to one significant figure, and let the exponents do the work. A defensible wrong-by-three answer beats an undefensible exact-looking one.",
+        "try": "Estimate the number of heartbeats in a human lifetime: state beats per minute, minutes per year and years, round each to one significant figure, and give the answer as a power of ten with your assumptions listed.",
+        "check": "About 70/min x 5 x 10^5 min/yr x 80 yr = 2.8 x 10^9, so a few billion, order 10^9. Assumptions are listed and each rounded value is within a factor of two of reality."
+      },
+      {
+        "title": "Sanity-check headlines and claims",
+        "teach": "Large-number claims fail sanity checks constantly: 'a million pounds per second' is 3.15 x 10^13 per year, more than most national budgets; 'a billion grains of sand on one beach' is plausible, 'a billion beaches' grain-count on one beach' is not. Convert the claim into a familiar bundle, compare with a known quantity, and name the assumption that would have to be true for the claim to hold.",
+        "try": "Sanity-check two claims: a person spending £1 000 every second for a year, and a library holding 10^12 books. Compute the yearly spend and compare the book count with world publishing output (about 10^6 new titles per year, order of magnitude).",
+        "check": "Spend: 1000 x 3.156 x 10^7 = 3.156 x 10^10 pounds per year, tens of billions, implausible for a person. Books: 10^12 is a million years of world publishing at 10^6/yr, implausible for one library; both verdicts name the comparison quantity."
+      },
+      {
+        "title": "Estimate with areas, volumes and rates",
+        "teach": "Most Fermi problems reduce to area times density, volume times packing, or rate times time. A crowd estimate is area times people per square metre; a jar of sweets is volume times sweets per litre; a download is size divided by rate. Choosing the right decomposition is the skill; the arithmetic afterwards is one-significant-figure multiplication.",
+        "try": "Estimate the number of people in a 100 m x 50 m field at 2 people per square metre, and the time to download 5 x 10^10 bytes at 2 x 10^7 bytes per second. Give both as orders of magnitude with the decomposition named.",
+        "check": "Crowd: 5 x 10^3 m^2 x 2 = 1 x 10^4 people, order 10^4. Download: 5 x 10^10 / 2 x 10^7 = 2.5 x 10^3 s, about 42 minutes, order 10^3 seconds. Decompositions are area-times-density and size-divided-by-rate."
+      }
+    ]
+  },
+  {
+    "id": "sci-post16-cosmic",
+    "subject": "Science",
+    "stage": "post16",
+    "title": "Astronomical and atomic numbers",
+    "lessons": [
+      {
+        "title": "Distances that need light-years",
+        "teach": "A light-year is the distance light travels in a year: 9.46 x 10^15 m. The Sun is 1.50 x 10^11 m away (8.3 light-minutes), Proxima Centauri 4.25 light-years, the Milky Way about 10^5 light-years across, and the observable universe about 9 x 10^10 light-years in radius. Astronomers also use the parsec, 3.09 x 10^16 m or 3.26 light-years, defined by parallax of one arcsecond. Each unit exists because the metre stops being useful.",
+        "try": "Convert the Sun's distance to light-minutes using c = 3.00 x 10^8 m/s, and Proxima's 4.25 light-years to metres and parsecs. State which unit you would use for a galaxy survey and why.",
+        "check": "Sun: 1.50 x 10^11 / 3.00 x 10^8 = 500 s = 8.3 light-minutes. Proxima: 4.25 x 9.46 x 10^15 = 4.02 x 10^16 m = 1.30 pc. Galaxy surveys use megaparsecs because parsecs scale to inter-galactic distances without enormous exponents."
+      },
+      {
+        "title": "Counting atoms with the mole",
+        "teach": "At the small end, counting atoms needs the mole: one mole is exactly 6.02214076 x 10^23 entities, the Avogadro constant. Twelve grams of carbon-12 contains one mole of atoms; 18 g of water contains one mole of molecules, about 18 mL. The mole is a counting bundle like 'dozen', chosen so that laboratory masses in grams map to particle counts. A teaspoon of water therefore holds about 10^23 molecules, more than all the stars in the observable universe (~10^22 to 10^24).",
+        "try": "Compute molecules in 9 g of water and in 1 kg of water, and compare the 1 kg count with a stated estimate of stars in the observable universe (10^23). Show the mole mass you used and why 18 g per mole.",
+        "check": "9 g = 0.5 mol = 3.01 x 10^23 molecules; 1 kg = 55.6 mol = 3.35 x 10^25 molecules, about 300 times the 10^23 star estimate. Molar mass 18 g/mol follows from 2 x 1 + 16 for H2O."
+      },
+      {
+        "title": "Powers of ten across the whole universe",
+        "teach": "The observable universe spans about 10^26 m; a proton is about 10^-15 m; that is 41 orders of magnitude between the largest and smallest meaningful lengths. Physics notation lives on this ladder: nanometre 10^-9, micrometre 10^-6, millimetre 10^-3, kilometre 10^3, megametre 10^6, gigametre 10^9. Placing any quantity on the ladder tells you which branch of physics owns it and which instruments can see it.",
+        "try": "Place these on the metre ladder with prefixes: a virus (10^-7 m), a cell (10^-5 m), a person (10^0 m), a mountain (10^4 m), Earth (10^7 m), the Sun's diameter (10^9 m). Then state how many orders of magnitude separate a virus from Earth.",
+        "check": "100 nm, 10 micrometres, 1 m, 10 km, 10 Mm (Earth radius order; diameter 1.27 x 10^7 m), 1 Gm. Virus to Earth: 10^7 / 10^-7 = 10^14, fourteen orders of magnitude."
+      }
+    ]
+  },
+  {
+    "id": "comp-post16-data",
+    "subject": "Computing",
+    "stage": "post16",
+    "title": "Bytes to petabytes",
+    "lessons": [
+      {
+        "title": "Decimal and binary prefixes",
+        "teach": "Storage marketing uses decimal prefixes: kilobyte 10^3, megabyte 10^6, gigabyte 10^9, terabyte 10^12, petabyte 10^15 bytes. Operating systems often count in binary: kibibyte 2^10 = 1024, mebibyte 2^20, gibibyte 2^30, tebibyte 2^40. A '1 TB' drive holds 10^12 bytes, which is 931 GiB, so the OS shows less than the label and neither is lying. Reading the prefix correctly is the difference between a bug report and a shrug.",
+        "try": "Compute how many GiB a 2 x 10^12 byte drive shows, and how many bytes a file labelled 4 GiB holds. Then explain the 7% gap in one sentence using 2^30 versus 10^9.",
+        "check": "2 x 10^12 / 2^30 = 1862.6 GiB; 4 GiB = 4 x 2^30 = 4.295 x 10^9 bytes. The gap is (2^30 - 10^9)/10^9 = 7.4%, because binary prefixes grow by 1024 and decimal by 1000."
+      },
+      {
+        "title": "Estimate media sizes from rates",
+        "teach": "Media size is rate times time: video at 25 megabits per second for two hours is 25 x 10^6 / 8 bytes per second times 7200 s = 2.25 x 10^10 bytes, about 22.5 GB. Audio at 128 kilobits per second for an hour is 5.76 x 10^7 bytes, about 58 MB. Bits versus bytes is the classic factor-of-eight error; always convert to bytes before comparing with storage.",
+        "try": "Compute the size of a 90-minute film at 8 megabits per second and of a 3-minute song at 320 kilobits per second, in bytes and in GB/MB. Then state how many such songs fit on a 64 GB phone with 20 GB already used.",
+        "check": "Film: 8 x 10^6 / 8 x 5400 = 5.4 x 10^9 bytes = 5.4 GB. Song: 320 x 10^3 / 8 x 180 = 7.2 x 10^6 bytes = 7.2 MB. Free space 44 x 10^9 / 7.2 x 10^6 = about 6100 songs."
+      },
+      {
+        "title": "Exponential growth in data and compute",
+        "teach": "Data and compute grow multiplicatively, so linear intuition fails: doubling every two years means a thousand-fold in twenty years and a million-fold in forty. Chess positions, protein folds and training sets all explode this way. When a claim says 'data doubles every year', convert it to a power of two over the stated horizon before believing any storage plan built on today's numbers.",
+        "try": "A dataset is 10^12 bytes today and doubles every 2 years. Compute its size in 10 years and in 30 years as powers of ten, and state how many 2 x 10^12 byte drives the 30-year size needs.",
+        "check": "10 years = 5 doublings = 32 x 10^12 = 3.2 x 10^13 bytes; 30 years = 15 doublings = 32768 x 10^12 = 3.28 x 10^16 bytes, about 16 400 drives of 2 x 10^12 bytes. The million-fold intuition is confirmed: 2^15 is about 3.3 x 10^4, not a million; a million-fold needs 40 years (2^20)."
+      }
+    ]
+  },
+  {
+    "id": "maths-post16-giants",
+    "subject": "Mathematics",
+    "stage": "post16",
+    "title": "Named giants and combinatorial explosion",
+    "lessons": [
+      {
+        "title": "Factorials outrun exponentials",
+        "teach": "Shuffling a 52-card deck has 52! outcomes, about 8.07 x 10^67; 100! is about 9.33 x 10^157. Factorials grow faster than any fixed-base exponential because each step multiplies by a growing number, not a constant. This is why brute-force search dies on permutations: adding one more item multiplies the work by the new count, so problems explode past any computer long before they look large.",
+        "try": "Compute 10!, 20! and the ratio 20!/10! as powers of ten (use a calculator or Stirling's approximation). Then state how many times more work 21 items cost than 20, and 52 items than 51.",
+        "check": "10! = 3.63 x 10^6, 20! = 2.43 x 10^18, ratio about 6.7 x 10^11. One more item costs a factor of 21 at 20 items and 52 at 51 items; the multiplier grows with the problem, which is the explosion."
+      },
+      {
+        "title": "Googol, googolplex and honest limits",
+        "teach": "A googol is 10^100, already more than the estimated 10^80 atoms in the observable universe. A googolplex is 10^googol, a 1 followed by a googol zeros: writing its digits would need more space than the universe contains particles. Graham's number, from a Ramsey-theory proof, is so far beyond a googolplex that even the number of digits in it is unknowably large. Named giants are useful as boundaries: they mark where physical representation ends and pure notation begins.",
+        "try": "Compare a googol with the atom estimate 10^80 as a ratio, and explain why a googolplex cannot be written out in full in this universe. Then state what kind of mathematical object Graham's number is (an upper bound in a proof), not a measured quantity.",
+        "check": "Googol / 10^80 = 10^20, a hundred billion billion times the atoms. A googolplex needs 10^100 digit positions, vastly more than 10^80 particles to store them. Graham's number is a proof upper bound, defined by recursive notation, not by counting anything physical."
+      },
+      {
+        "title": "Large numbers as proof tools",
+        "teach": "Mathematicians meet giants as bounds, not measurements: the Shannon number 10^120 estimates chess game-tree complexity; Skewes' number and TREE(3) arise where a theorem guarantees a threshold exists but cannot locate it small. Working with such numbers means manipulating their notation — towers, arrows, recursion — and comparing growth rates, because decimal expansion is meaningless at that scale. The skill is ordering functions by growth, not counting zeros.",
+        "try": "Order these by growth as n increases: 2^n, n!, n^n, and a tower of ten 2s (fixed). Then explain why 10^120 (Shannon) is a complexity estimate rather than a count of played games, and what 'upper bound' guarantees in a proof.",
+        "check": "For growing n: 2^n < n! < n^n; the fixed tower is a constant and eventually smallest. Shannon's 10^120 bounds possible game trees, not actual games; an upper bound guarantees the true value is at most that, which is enough for existence proofs even when far from tight."
+      }
+    ]
+  }
+]

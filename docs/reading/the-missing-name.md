@@ -6,7 +6,7 @@
 
 Open Lesson Studio original · Story · GCSE / Key Stage 4
 
-[English](#en) · [Español](#es) · [Français](#fr) · [العربية](#ar)
+[English](#en) · [Español](#es) · [Français](#fr) · [العربية](#ar) · [中文](#zh) · [हिन्दी](#hi) · [Português (Brasil)](#pt-BR) · [Italiano](#it) · [日本語](#ja)
 
 ![A painted heron stands by a silver river with a tiny snail at the edge of the water.](../images/reading/the-missing-name.jpg)
 
@@ -76,3 +76,78 @@ Comment la gardienne choisit-elle de laisser sa trace sur la fresque ?
 **للنقاش معًا**
 
 كيف اختارت عاملة الصيانة أن تترك أثراً لها في الجدارية؟
+
+<a name="zh"></a>
+## 中文 · 缺席的名字
+
+到星期五，壁画上已经有了一条银色的河、三只不太像真的鹭，还有一队想把自己名字写在角落的人。河是乔画的。我负责写字。没有人提起那位管理员——是她把墙上积了四个冬天的旧漆一层层刮掉的。
+
+我把她的名字添在了最下面。她发现我正在补最后一个字母。“你本该先问我一声。”她说。我恨不得那条河把我一起带走。
+
+她回来时带着一块砂纸。我们一起把那个名字磨掉了。我以为她会转身走开。她却拿起最细的那支画笔，在一只鹭的脚边，画了一只不超过拇指指甲盖大的蜗牛。
+
+揭幕那天，人们不停地弯下腰去看。没有人需要告诉他们该往哪儿看。
+
+**一起聊聊**
+
+管理员选择以怎样的方式，留在完成的壁画里？
+
+<a name="hi"></a>
+## हिन्दी · छूटा हुआ नाम
+
+शुक्रवार तक भित्ति-चित्र पर एक चाँदी-सी नदी, तीन असंभव-से बगुले और कोने में अपना नाम चाहने वालों की कतार थी। नदी जो ने बनाई थी। अक्षरों का काम मैंने किया था। किसी ने उस देखरेख करने वालीं का ज़िक्र नहीं किया, जिन्होंने दीवार से चार सर्दियों की पुरानी रंगत खुरचकर हटाई थी।
+
+मैंने उनका नाम सबसे नीचे जोड़ दिया। उन्होंने मुझे आख़िरी अक्षर को ठीक करते हुए पकड़ लिया। "तुम मुझसे पूछ सकते थे", उन्होंने कहा। मेरी इच्छा हुई कि नदी मुझे अपने साथ बहा ले जाए।
+
+वह वापस आईं तो हाथ में रेगमाल का एक टुकड़ा था। हम दोनों ने मिलकर वह नाम घिसकर मिटा दिया। मुझे लगा वह चली जाएँगी। लेकिन उन्होंने सबसे पतली कूची उठाई और एक बगुले के पैर के नीचे एक घोंघा बना दिया — अंगूठे के नाखून से भी छोटा।
+
+उद्घाटन के दिन लोग बार-बार झुककर देखते रहे। किसी को बताने की ज़रूरत नहीं पड़ी कि कहाँ देखना है।
+
+**साथ बात करें**
+
+देखरेख करने वालीं ने तैयार भित्ति-चित्र में अपनी मौजूदगी दर्ज कराने का कौन-सा तरीका चुना?
+
+<a name="pt-BR"></a>
+## Português (Brasil) · O nome que faltava
+
+Na sexta-feira, o mural já tinha um rio prateado, três garças improváveis e uma fila de gente querendo o próprio nome num canto. Jo tinha pintado o rio. Eu tinha ficado com as letras. Ninguém mencionou a zeladora que tinha raspado da parede quatro invernos de tinta velha.
+
+Acrescentei o nome dela na parte de baixo. Ela me encontrou retocando a última letra. "Você podia ter perguntado", disse. Eu queria que o rio me levasse junto.
+
+Ela voltou com um quadrado de lixa. Juntos, apagamos o nome lixando. Achei que ela fosse embora. Em vez disso, pegou o pincel mais fino e pintou, debaixo da pata de uma garça, um caracol não maior que a unha de um polegar.
+
+Na inauguração, as pessoas não paravam de se abaixar. Ninguém precisou dizer onde olhar.
+
+**Para conversar**
+
+Como a zeladora escolhe estar presente no mural terminado?
+
+<a name="it"></a>
+## Italiano · Il nome mancante
+
+Venerdì il murale aveva già un fiume d'argento, tre aironi improbabili e una fila di persone che volevano il proprio nome in un angolo. Jo aveva dipinto il fiume. Io avevo lavorato sulle lettere. Nessuno aveva nominato la custode che aveva raschiato via dal muro quattro inverni di vecchia vernice.
+
+Aggiunsi il suo nome in fondo. Mi trovò mentre ritoccavo l'ultima lettera. «Avresti potuto chiedermelo», disse. Avrei voluto che il fiume mi portasse via con sé.
+
+Tornò con un quadrato di carta vetrata. Insieme levigammo via il nome. Mi aspettavo che se ne andasse. Invece prese il pennello più sottile e dipinse, sotto la zampa di un airone, una chiocciola non più grande dell'unghia di un pollice.
+
+All'inaugurazione la gente continuava a chinarsi. Nessuno dovette dire dove guardare.
+
+**Per parlarne**
+
+In che modo la custode sceglie di essere presente nel murale finito?
+
+<a name="ja"></a>
+## 日本語 · 消えた名前
+
+金曜日には、壁画には銀色の川と、ありえないような三羽のサギと、隅に自分の名前を入れてほしい人の列ができていました。川を描いたのはジョー。私は文字を担当しました。壁から四つの冬ぶんの古いペンキをこそげ落とした管理人のことは、だれも口にしませんでしたが。
+
+私はその人の名前をいちばん下に書き足しました。最後の文字を手なおししているところを、本人に見つかってしまいました。「ひと言きいてくれてもよかったのに」と彼女は言いました。川が私をさらってってくれればいいのに、と思いました。
+
+彼女は紙やすりを一枚持って戻ってきました。二人でその名前をこすり消しました。そのまま立ち去るのかと思ったら、彼女はいちばん細い筆を取り上げ、サギの足もとに、親指の爪ほどもないカタツムリを描きました。
+
+お披露目の日、人々はしきりに身をかがめてのぞき込みました。どこを見ればいいのか、だれも教えてあげる必要はありませんでした。
+
+**いっしょに はなそう**
+
+管理人は、完成した壁画の中に、どんなふうに自分の居場所を残すことを選んだのですか？

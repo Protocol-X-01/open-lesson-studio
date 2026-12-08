@@ -21,24 +21,24 @@ VOICES = {
 }
 
 ASR_FILES = {
-    "config.json": "14b1b421a90349bc551b881461426b561a874049cb9e4c4864f2ca384f6a7cc5",
-    "model.bin": "1a5afae06a4db91c975c9a9d78be5cc110ee4ea022ad57d55492e4550e936b2a",
-    "tokenizer.json": "929c5252409436dce1b38a75d1abbcb5e132d170d8e324e4e04ed915fa2d22df",
-    "vocabulary.txt": "ff77588746d3a2595d32ab5b69ffd7b95ce2441ac57533cb66fc3eb575a115cf",
+    "config.json": "a73a28cdfe1c43ccc7202fa333d1f89c202477271407ae9a7f19afa52039cac8",
+    "model.bin": "dcb76c6586fc06cbdac6dd21f14cfd129cc4cdd9dce19bf4ffa62e59cbe6e6d1",
+    "tokenizer.json": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+    "vocabulary.txt": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
 }
 
 MODEL_BYTES = {
     "kokoro-v1.0.int8.onnx": 92_361_271,
     "voices-v1.0.bin": 28_214_398,
-    "config.json": 2_317,
-    "model.bin": 75_537_502,
-    "tokenizer.json": 2_128_466,
-    "vocabulary.txt": 422_309,
+    "config.json": 2_249,
+    "model.bin": 75_538_270,
+    "tokenizer.json": 2_203_239,
+    "vocabulary.txt": 459_861,
 }
 
 KOKORO_RELEASE = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
-WHISPER_REVISION = "0d3d19a32d3338f10357c0889762bd8d64bbdeba"
-WHISPER_RELEASE = "https://huggingface.co/Systran/faster-whisper-tiny.en/resolve/" + WHISPER_REVISION + "/"
+WHISPER_REVISION = "d90ca5fe260221311c53c58e660288d3deb8d356"
+WHISPER_RELEASE = "https://huggingface.co/Systran/faster-whisper-tiny/resolve/" + WHISPER_REVISION + "/"
 
 
 def use_local_dictionaries():

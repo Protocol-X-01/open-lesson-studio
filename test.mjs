@@ -4,7 +4,7 @@ import { test } from 'node:test';
 import { Script } from 'node:vm';
 import { buildPage, readCurriculum, renderPage, scriptLiteral, validateCurriculum } from './build.mjs';
 
-import { readLibrary } from './library-data.mjs';
+import { readLibrary, courseKey } from './library-data.mjs';
 
 const root = new URL('./', import.meta.url);
 const [curriculum, portraits] = await Promise.all([
@@ -32,6 +32,33 @@ test('every subject file is included with six complete units and two checks per 
   const units = Object.values(curriculum).flat();
   assert.equal(units.length, names.length * 6);
   assert.equal(units.flatMap(unit => unit.steps).length, units.length * 2);
+});
+
+test('multiple courses at one stage/subject keep unique ids and preserve legacy notebook keys', async () => {
+  const { courses } = await readLibrary();
+  const keys = courses.map(courseKey);
+  assert.equal(new Set(keys).size, keys.length, 'course keys must be unique');
+  const ks4Math = courses.filter(c => c.stage === 'ks4' && c.subject === 'Mathematics');
+  assert.ok(ks4Math.length >= 2, 'ks4 Mathematics now has multiple courses');
+  const legacy = ks4Math.find(c => courseKey(c) === 'ks4/Mathematics');
+  assert.ok(legacy && !legacy.id, 'the original course keeps the legacy stage/subject key');
+  assert.equal(legacy.title, 'Compare two linear prices');
+  // A pre-v1.1 notebook keyed by stage/subject resolves losslessly to the original course.
+  const preV11 = { steps: { 'ks4/Mathematics': 1 }, done: { 'ks4/Mathematics': 3 }, notes: { 'ks4/Mathematics/0': 'saved working' } };
+  const k = courseKey(legacy);
+  assert.equal(preV11.steps[k], 1);
+  assert.equal(preV11.done[k], 3);
+  assert.equal(preV11.notes[k + '/0'], 'saved working');
+  const extra = ks4Math.find(c => c.id);
+  assert.ok(extra && courseKey(extra) !== 'ks4/Mathematics');
+  assert.equal(preV11.notes[courseKey(extra) + '/0'], undefined, 'the extra course does not inherit legacy working');
+});
+
+test('catalog keeps published #course-stage anchors and adds titled anchors for extra courses', async () => {
+  const math = await readFile(new URL('docs/subjects/mathematics.md', root), 'utf8');
+  assert.ok(math.includes('<a name="course-ks4"></a>'), 'legacy ks4 anchor preserved');
+  assert.ok(math.includes('<a name="course-ks4-lesson-1"></a>'), 'legacy lesson anchor preserved');
+  assert.ok(math.includes('<a name="course-ks4-tackle-higher-tier-exam-questions"></a>'), 'extra course anchor present');
 });
 
 test('a delayed audio failure cannot interrupt the next teacher’s greeting', async () => {

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="botany illustration">
+<rect width="400" height="400" rx="28" fill="#FAF6EE"/>
+<circle cx="200" cy="200" r="150" fill="#DCE7DD"/>
+<path d="M160 268 c-40 -60 -20 -120 40 -140 c40 60 20 120 -40 140 Z" fill="#DCE7DD" stroke="#5F7F66" stroke-width="6"/><path d="M162 262 c10 -50 20 -84 34 -124 M176 210 l-24 -14 M186 178 l24 -16" stroke="#5F7F66" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="252" cy="222" r="26" fill="none" stroke="#C97B5A" stroke-width="8"/><path d="M270 240 l26 26" stroke="#C97B5A" stroke-width="10" stroke-linecap="round"/>
+</svg>

@@ -1,6 +1,6 @@
 # Open Lesson Studio
 
-An offline classroom for families and independent learners, from first sounds and counting to master’s-level projects. Everything through GCSE is free. The current university courses are free too.
+An offline classroom for families and independent learners, from first sounds and counting to master’s-level projects. Everything through diploma level — GCSE, A-level and the US high school diploma — is free. The current university courses are free too.
 
 **[▶ Open the live classroom](https://protocol-x-01.github.io/open-lesson-studio/)** · [Open the classroom showcase](showcase/README.md) · [🔊 Hear the teachers](showcase/README.md#hear-the-teachers) · [Teach and answer out loud](docs/spoken-lessons.md) · [Browse every subject](docs/subjects.md) · [Privacy](privacy.html)
 
@@ -14,7 +14,8 @@ Unzip the classroom and open the HTML file in a browser. It works without an acc
 | --- | --- |
 | Subjects and stages | [Browse the subject directory](docs/subjects.md) |
 | Family learning | [First sounds and shared reading](docs/classroom.md#early-years-and-shared-reading) · [First science experiments](docs/subjects/science.md#course-early) · [Physics through play](docs/subjects/physics.md#course-early) |
-| Stories and literature | [Six original books in four languages](docs/reading.md) |
+| Stories and literature | [Six original books in nine languages](docs/reading.md) |
+| Adult & community | [DIY, crafts, woodwork, sewing, gardening, botany, cooking, photography, writing, first aid, money and digital skills](docs/subjects.md#stage-adult) |
 | University study | [Browse master’s courses and projects](docs/subjects.md#stage-masters) · [Sample master’s maths workbook](examples/Masters-Mathematics-Workbook.pdf) |
 | Virtual teachers | [See Samira wave](showcase/README.md#meet-the-teachers) · [Pace and learner notebooks](docs/classroom.md) |
 | Local AI and languages | [How to connect a model on your computer](docs/setup.md) |

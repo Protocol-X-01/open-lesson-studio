@@ -823,5 +823,262 @@
         "check": "At 2 kΩ the lower share is two thirds, giving 4 V. At 0.5 kΩ the lower share is one third, giving 2 V. The brighter condition has the lower output."
       }
     ]
+  },
+  {
+    "subject": "Biology",
+    "stage": "post16",
+    "title": "Model inheritance in a population",
+    "lessons": [
+      {
+        "title": "Predict a dihybrid ratio",
+        "teach": "A dihybrid cross tracks two genes at once. For pea plants RrYy × RrYy, where R (round) and Y (yellow) are dominant, the four phenotype classes appear in the ratio 9 round yellow : 3 round green : 3 wrinkled yellow : 1 wrinkled green. With 160 offspring the expected counts are 90, 30, 30 and 10. This mirrors AP Biology's heredity and natural-selection units.",
+        "try": "In a cross AaBb × AaBb with independent assortment, 320 offspring are counted. Find the expected number in each of the four phenotype classes.",
+        "check": "The ratio is 9 : 3 : 3 : 1, so each sixteenth is 20. The expected counts are 180, 60, 60 and 20. Independent assortment lets the two genes be combined this way."
+      },
+      {
+        "title": "Apply Hardy–Weinberg equilibrium",
+        "teach": "For a gene with two alleles, let p be the frequency of the dominant allele and q the recessive, with p + q = 1. In a large, randomly mating population with no selection, mutation or migration, genotype frequencies are p² + 2pq + q² = 1. If 16% show the recessive phenotype then q² = 0.16, so q = 0.4 and p = 0.6.",
+        "try": "In a population 9% show a recessive condition. Assuming Hardy–Weinberg equilibrium, find q, p and the percentage of carriers (heterozygotes).",
+        "check": "q² = 0.09 gives q = 0.3 and p = 0.7. Carriers are 2pq = 2 × 0.7 × 0.3 = 0.42, so 42% are carriers. The equilibrium assumptions must hold for this estimate."
+      },
+      {
+        "title": "Test a ratio with chi-squared",
+        "teach": "The chi-squared statistic χ² = Σ (observed − expected)² / expected measures how far counts stray from a predicted ratio. For a 9 : 3 : 3 : 1 prediction with 160 offspring, expected counts are 90, 30, 30, 10. Observed 88, 32, 28, 12 give χ² = 4/90 + 4/30 + 4/30 + 4/10 ≈ 0.71.",
+        "try": "Using the same expected counts (90, 30, 30, 10), calculate χ² for observed counts 95, 25, 32, 8. With 3 degrees of freedom the critical value at p = 0.05 is 7.82; is the difference significant?",
+        "check": "χ² = 25/90 + 25/30 + 4/30 + 4/10 ≈ 0.278 + 0.833 + 0.133 + 0.400 = 1.64. Since 1.64 < 7.82 the difference is not significant; the data are consistent with 9 : 3 : 3 : 1."
+      }
+    ]
+  },
+  {
+    "subject": "Chemistry",
+    "stage": "post16",
+    "title": "Quantify amount, energy and rate",
+    "lessons": [
+      {
+        "title": "Calculate a theoretical and percentage yield",
+        "teach": "When calcium carbonate decomposes, CaCO₃ → CaO + CO₂. The relative formula masses are 100 for CaCO₃ and 56 for CaO, so 10.0 g of CaCO₃ is 0.100 mol and could give 0.100 mol × 56 = 5.60 g of CaO. Percentage yield compares the actual mass with this theoretical maximum. This stoichiometry matches AP Chemistry's chemical-reactions unit.",
+        "try": "Heating 25.0 g of CaCO₃ produces 11.2 g of CaO. Calculate the theoretical yield and the percentage yield.",
+        "check": "25.0 g is 0.250 mol, giving a theoretical 0.250 × 56 = 14.0 g of CaO. The percentage yield is 11.2 / 14.0 × 100 = 80.0%. A yield below 100% can reflect incomplete reaction or loss on transfer."
+      },
+      {
+        "title": "Calculate an enthalpy change",
+        "teach": "In a simple calorimetry experiment the heat released is q = m c ΔT, using the mass of water m, its specific heat capacity c = 4.18 J g⁻¹ K⁻¹ and the temperature rise ΔT. For 100 g of water rising 10.0 °C, q = 100 × 4.18 × 10.0 = 4180 J = 4.18 kJ. If 0.0200 mol of fuel burned, the molar enthalpy change is ΔH = −q / n = −209 kJ mol⁻¹. Such combustion is teacher-led, with eye protection and a heatproof mat.",
+        "try": "Burning 0.0500 mol of a fuel warms 200 g of water by 15.0 °C. Calculate q in kJ and ΔH in kJ mol⁻¹, assuming no heat loss.",
+        "check": "q = 200 × 4.18 × 15.0 = 12540 J = 12.54 kJ. ΔH = −12.54 / 0.0500 = −250.8 kJ mol⁻¹, about −251 kJ mol⁻¹. The negative sign shows the reaction is exothermic."
+      },
+      {
+        "title": "Deduce a rate equation",
+        "teach": "The rate equation rate = k[A]ᵐ links rate to concentration, where m is the order in A. Doubling [A] and seeing the rate quadruple means m = 2. From rate = 0.002 mol dm⁻³ s⁻¹ at [A] = 0.10 mol dm⁻³, k = 0.002 / 0.10² = 0.20 mol⁻¹ dm³ s⁻¹. Kinetics of this kind is covered in AP Chemistry's kinetics unit.",
+        "try": "When [A] rises from 0.10 to 0.30 mol dm⁻³ the rate rises from 0.002 to 0.018 mol dm⁻³ s⁻¹. Find the order in A and the value of k with its units.",
+        "check": "Tripling [A] multiplies the rate by 9 = 3², so the order is 2. k = 0.002 / 0.10² = 0.20 mol⁻¹ dm³ s⁻¹. Checking: 0.20 × 0.30² = 0.018, as observed."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "stage": "post16",
+    "title": "Model motion with forces and energy",
+    "lessons": [
+      {
+        "title": "Use the constant-acceleration equations",
+        "teach": "For uniform acceleration the equations v = u + at and s = ut + ½at² connect velocity, displacement and time. A ball thrown upward at 19.62 m/s decelerates at g = 9.81 m/s², so it reaches its highest point after t = 19.62 / 9.81 = 2.00 s, rising s = 19.62 × 2.00 − ½ × 9.81 × 2.00² = 19.62 m. This algebra-based mechanics mirrors AP Physics 1.",
+        "try": "A stone is dropped from rest and falls for 3.00 s. Taking g = 9.81 m/s² and ignoring air resistance, find its speed and the distance fallen.",
+        "check": "v = 0 + 9.81 × 3.00 = 29.43 m/s and s = ½ × 9.81 × 3.00² = 44.145 m, about 44.1 m. Both follow from u = 0."
+      },
+      {
+        "title": "Apply Newton's laws and momentum",
+        "teach": "Newton's second law gives F = ma, and momentum p = mv is conserved in a collision with no external force. A 2.0 kg trolley moving at 3.0 m/s couples to a stationary 1.0 kg trolley; the combined 3.0 kg moves at v = (2.0 × 3.0) / 3.0 = 2.0 m/s. Kinetic energy falls from 9.0 J to 6.0 J, so 3.0 J is dissipated.",
+        "try": "A 1500 kg car at 20 m/s collides and sticks to a stationary 500 kg car. Find their common speed and the kinetic energy lost.",
+        "check": "Momentum 1500 × 20 = 30000 kg m/s is shared by 2000 kg, giving 15 m/s. Kinetic energy falls from ½ × 1500 × 20² = 300000 J to ½ × 2000 × 15² = 225000 J, a loss of 75000 J (75 kJ)."
+      },
+      {
+        "title": "Relate work, energy and power",
+        "teach": "Work done against gravity is E = mgh, and power is the rate of transfer P = E / t. Lifting a 50 kg load through 4.0 m needs E = 50 × 9.81 × 4.0 = 1962 J; doing it in 8.0 s requires P = 1962 / 8.0 = 245 W. Efficiency is useful output power divided by input power.",
+        "try": "A motor lifts a 120 kg load through 3.0 m in 6.0 s. Calculate the useful power output. If the motor draws 800 W, find its efficiency.",
+        "check": "E = 120 × 9.81 × 3.0 = 3531.6 J, so P = 3531.6 / 6.0 = 588.6 W. Efficiency = 588.6 / 800 × 100 ≈ 73.6%. The rest is lost mainly as heat and sound."
+      }
+    ]
+  },
+  {
+    "subject": "Mathematics",
+    "stage": "post16",
+    "title": "Accumulate change with an integral",
+    "lessons": [
+      {
+        "title": "Reverse a derivative",
+        "teach": "Integration reverses differentiation. The power rule gives ∫xⁿ dx = xⁿ⁺¹/(n + 1) + C for n ≠ −1, where C is an arbitrary constant. So ∫(6x² + 4x) dx = 2x³ + 2x² + C; differentiating returns 6x² + 4x. Antiderivatives of this kind are the start of AP Calculus AB.",
+        "try": "Find ∫(3x² − 2x + 5) dx, and check your answer by differentiating it.",
+        "check": "∫(3x² − 2x + 5) dx = x³ − x² + 5x + C. Differentiating gives 3x² − 2x + 5, confirming the result. The constant C is needed because any constant differentiates to zero."
+      },
+      {
+        "title": "Evaluate a definite integral",
+        "teach": "The definite integral ∫ₐᵇ f(x) dx = F(b) − F(a), where F is any antiderivative; this is the Fundamental Theorem of Calculus. It gives the signed area under the curve. For example ∫₁³ 2x dx = [x²]₁³ = 9 − 1 = 8, matching the trapezium area ½(2 + 6) × 2 = 8.",
+        "try": "Evaluate ∫₀² 3x² dx and interpret it as an area.",
+        "check": "∫₀² 3x² dx = [x³]₀² = 8 − 0 = 8. Since 3x² ≥ 0 on [0, 2], this is the area under the curve, 8 square units."
+      },
+      {
+        "title": "Find a volume of revolution",
+        "teach": "Rotating y = f(x) about the x-axis from a to b sweeps a solid of volume V = π∫ₐᵇ y² dx (the disk method). For y = x from 0 to 3, V = π∫₀³ x² dx = π[x³/3]₀³ = 9π ≈ 28.3 cubic units, which agrees with the cone formula ⅓πr²h = ⅓π × 9 × 3 = 9π. Disk-method volumes appear in AP Calculus AB; BC extends integration further.",
+        "try": "The line y = 2x from x = 0 to x = 2 is rotated about the x-axis. Find the volume of the solid, leaving π in your answer, and check it against the cone formula.",
+        "check": "V = π∫₀² (2x)² dx = π∫₀² 4x² dx = π[4x³/3]₀² = 32π/3 ≈ 33.5 cubic units. The cone has r = 4 and h = 2, so ⅓π × 16 × 2 = 32π/3, confirming the answer."
+      }
+    ],
+    "id": "post16/Mathematics/accumulate-change-with-an-integral"
+  },
+  {
+    "subject": "Mathematics",
+    "stage": "ks4",
+    "title": "Tackle higher-tier exam questions",
+    "lessons": [
+      {
+        "title": "Solve a linear–quadratic pair",
+        "teach": "To solve a linear equation with a quadratic, substitute the linear expression into the quadratic. For y = x + 1 and x² + y² = 25, substitution gives x² + (x + 1)² = 25, so 2x² + 2x − 24 = 0, or x² + x − 12 = 0. Factorising, (x + 4)(x − 3) = 0, giving x = 3 or x = −4. This is a standard higher-tier skill across AQA, Edexcel and OCR.",
+        "try": "Solve y = x − 2 together with x² + y² = 10. Give both solution pairs.",
+        "check": "Substituting gives x² + (x − 2)² = 10, so 2x² − 4x − 6 = 0, or x² − 2x − 3 = 0. Factorising (x − 3)(x + 1) = 0 gives x = 3, y = 1 or x = −1, y = −3. Both satisfy x² + y² = 10."
+      },
+      {
+        "title": "Use the sine and cosine rules",
+        "teach": "For a triangle with sides a, b, c opposite angles A, B, C, the cosine rule is a² = b² + c² − 2bc cos A and the area is ½bc sin A. With b = 7, c = 8 and A = 60°, a² = 49 + 64 − 2 × 7 × 8 × 0.5 = 57, so a = √57 ≈ 7.55, and the area is ½ × 7 × 8 × sin 60° = 14√3 ≈ 24.2 square units.",
+        "try": "A triangle has sides 6 cm and 8 cm with an included angle of 30°. Find the third side and the area, giving answers to 3 significant figures.",
+        "check": "a² = 36 + 64 − 2 × 6 × 8 × cos 30° = 100 − 83.14 = 16.86, so a ≈ 4.11 cm. Area = ½ × 6 × 8 × sin 30° = 12.0 cm². The cosine rule finds the side; ½bc sin A finds the area."
+      },
+      {
+        "title": "Calculate probabilities without replacement",
+        "teach": "When items are not replaced, the second probability depends on the first. A bag holds 5 red and 3 blue counters; P(two reds) = 5/8 × 4/7 = 20/56 = 5/14. A tree diagram keeps the branches clear, and the probabilities on each pair of branches multiply.",
+        "try": "A bag holds 4 green and 6 yellow beads. Two are drawn without replacement. Find the probability that both are green, and the probability of one of each colour.",
+        "check": "P(two green) = 4/10 × 3/9 = 12/90 = 2/15. P(one of each) = P(GY) + P(YG) = 4/10 × 6/9 + 6/10 × 4/9 = 24/90 + 24/90 = 48/90 = 8/15. The three outcomes (GG, one each, YY) sum to 1."
+      }
+    ],
+    "id": "ks4/Mathematics/tackle-higher-tier-exam-questions"
+  },
+  {
+    "subject": "Biology",
+    "stage": "ks4",
+    "title": "Predict inheritance and population growth",
+    "lessons": [
+      {
+        "title": "Use a Punnett square",
+        "teach": "A monohybrid cross between two heterozygotes (Aa × Aa) gives genotypes AA, Aa, Aa, aa — a 3 : 1 ratio of dominant to recessive phenotype. If a recessive condition such as cystic fibrosis needs two recessive alleles, two carrier parents have a 1 in 4 (25%) chance of an affected child. This is core GCSE genetics across AQA, Edexcel and OCR.",
+        "try": "Two parents are both carriers (Ff) for a recessive condition. Use a Punnett square to find the probability of an affected child and the probability of a carrier child.",
+        "check": "The cross Ff × Ff gives FF, Ff, Ff, ff. The affected (ff) probability is 1/4 = 25%. Carriers (Ff) are 2/4 = 50%. Each pregnancy is independent, so these probabilities do not change with earlier children."
+      },
+      {
+        "title": "Read a pedigree for a recessive condition",
+        "teach": "A pedigree chart tracks a condition through generations. For a recessive allele, unaffected parents can have an affected child only if both are carriers. Squares are male, circles female; shaded symbols show the condition. Two carrier parents again give a 25% chance per child, and an unaffected child of carriers has a 2/3 chance of being a carrier.",
+        "try": "In a pedigree, two unaffected parents have a child with a recessive condition. What must the parents' genotypes be? If they have another unaffected child, what is the probability that child is a carrier?",
+        "check": "Both parents must be heterozygous carriers (Aa). Among unaffected offspring the genotypes are AA, Aa, Aa, so the probability of being a carrier is 2/3. The affected aa child is excluded once we know the child is unaffected."
+      },
+      {
+        "title": "Model bacterial growth",
+        "teach": "Bacteria reproduce by binary fission, doubling each generation. Starting from one cell that divides every 20 minutes, after 2 hours (6 divisions) there are 2⁶ = 64 cells. This exponential growth is why infections can spread quickly, and it links to GCSE maths skills on powers.",
+        "try": "A culture starts with 100 bacteria that double every 30 minutes. How many are present after 3 hours? Show the number of divisions.",
+        "check": "3 hours is 180 minutes, so 180 / 30 = 6 divisions. The population is 100 × 2⁶ = 100 × 64 = 6400 bacteria. Growth is exponential, not linear."
+      }
+    ],
+    "id": "ks4/Biology/predict-inheritance-and-population-growth"
+  },
+  {
+    "subject": "Chemistry",
+    "stage": "ks4",
+    "title": "Explain rates, energy and equilibrium",
+    "lessons": [
+      {
+        "title": "Explain changes in reaction rate",
+        "teach": "Reactions happen when particles collide with enough energy (the activation energy). Increasing temperature, concentration, pressure (for gases) or surface area raises the collision frequency or energy, speeding the reaction; a catalyst lowers the activation energy. Mean rate can be found as quantity of product / time, e.g. 50 cm³ of gas in 25 s gives 2 cm³/s.",
+        "try": "A reaction produces 60 cm³ of gas in the first 30 s and 90 cm³ in total after 60 s. Calculate the mean rate over the first 30 s and over the whole 60 s, and explain why the rate falls.",
+        "check": "First 30 s: 60 / 30 = 2 cm³/s. Whole 60 s: 90 / 60 = 1.5 cm³/s. The rate falls as reactants are used up, so collisions become less frequent."
+      },
+      {
+        "title": "Calculate an energy change from bonds",
+        "teach": "Breaking bonds absorbs energy and making bonds releases it. For H₂ + Cl₂ → 2HCl, bonds broken are H–H (436) and Cl–Cl (242), totalling 678 kJ/mol; bonds made are 2 × H–Cl (431) = 862 kJ/mol. The energy change is 678 − 862 = −184 kJ/mol, so the reaction is exothermic.",
+        "try": "For N₂ + 3H₂ → 2NH₃, use bond energies N≡N 945, H–H 436 and N–H 391 kJ/mol to calculate the energy change and state whether it is exothermic or endothermic.",
+        "check": "Broken: 945 + 3 × 436 = 945 + 1308 = 2253 kJ/mol. Made: 2 × 3 × 391 = 6 × 391 = 2346 kJ/mol. Change = 2253 − 2346 = −93 kJ/mol, exothermic. This is the Haber process, run at about 450 °C and 200 atm with an iron catalyst."
+      },
+      {
+        "title": "Predict shifts in equilibrium",
+        "teach": "In a reversible reaction at dynamic equilibrium, forward and reverse rates are equal. Le Chatelier's principle says the system opposes a change: raising temperature favours the endothermic direction, raising pressure favours the side with fewer gas molecules. For N₂ + 3H₂ ⇌ 2NH₃ (exothermic forward), high pressure raises yield but low temperature would slow the rate, so a compromise is used.",
+        "try": "For the exothermic reaction 2SO₂ + O₂ ⇌ 2SO₃, predict the effect on the yield of SO₃ of (a) increasing pressure and (b) increasing temperature. Explain each.",
+        "check": "(a) Increasing pressure shifts to the side with fewer gas molecules (3 → 2), raising SO₃ yield. (b) Increasing temperature favours the endothermic (reverse) direction, lowering SO₃ yield. A catalyst speeds attainment of equilibrium but does not change the yield."
+      }
+    ],
+    "id": "ks4/Chemistry/explain-rates-energy-and-equilibrium"
+  },
+  {
+    "subject": "Physics",
+    "stage": "ks4",
+    "title": "Solve circuit and wave problems",
+    "lessons": [
+      {
+        "title": "Analyse series and parallel circuits",
+        "teach": "Ohm's law is V = IR. In series, resistances add (R = R₁ + R₂) and the current is the same everywhere; in parallel, 1/R = 1/R₁ + 1/R₂ and the voltage across each branch is the same. For 4 Ω and 6 Ω in series across 12 V, R = 10 Ω and I = 12 / 10 = 1.2 A.",
+        "try": "Two resistors, 6 Ω and 3 Ω, are connected in parallel across a 12 V supply. Find the combined resistance and the total current from the supply.",
+        "check": "1/R = 1/6 + 1/3 = 1/6 + 2/6 = 3/6, so R = 2 Ω. Total current I = 12 / 2 = 6 A. The parallel combination is less than either resistor, and the branch currents (2 A and 4 A) add to 6 A."
+      },
+      {
+        "title": "Calculate electrical power and cost",
+        "teach": "Electrical power is P = VI = I²R, and energy transferred is E = Pt. In kilowatt-hours, E (kWh) = power (kW) × time (h). A 2 kW heater run for 3 h uses 6 kWh; at 30p per kWh that costs 6 × 30 = 180p = £1.80. The kilowatt-hour is the unit on electricity bills.",
+        "try": "A 1.5 kW appliance runs for 4 hours. Calculate the energy in kWh and the cost at 25p per kWh. Also find its current on a 230 V supply.",
+        "check": "E = 1.5 × 4 = 6 kWh; cost = 6 × 25 = 150p = £1.50. Current I = P / V = 1500 / 230 ≈ 6.52 A. Power in watts is used with volts to find current."
+      },
+      {
+        "title": "Use the wave equation",
+        "teach": "Wave speed, frequency and wavelength are linked by v = fλ. For a water wave of frequency 2 Hz and wavelength 0.5 m, v = 2 × 0.5 = 1 m/s. All electromagnetic waves travel at 3 × 10⁸ m/s in a vacuum, so a 100 MHz radio wave has λ = 3 × 10⁸ / 1 × 10⁸ = 3 m.",
+        "try": "A sound wave has frequency 500 Hz and wavelength 0.68 m. Find its speed. A different electromagnetic wave has wavelength 0.02 m; find its frequency.",
+        "check": "Sound: v = 500 × 0.68 = 340 m/s, a typical speed of sound in air. EM wave: f = v / λ = 3 × 10⁸ / 0.02 = 1.5 × 10¹⁰ Hz (15 GHz). The same equation works for all waves."
+      }
+    ],
+    "id": "ks4/Physics/solve-circuit-and-wave-problems"
+  },
+  {
+    "subject": "Computing",
+    "stage": "ks4",
+    "title": "Trace programs and represent data",
+    "lessons": [
+      {
+        "title": "Complete a trace table",
+        "teach": "A trace table records variable values as a program runs, line by line. For a loop that sets total = 0 then adds each integer from 1 to 5, total takes the values 1, 3, 6, 10, 15. Tracing by hand is a reliable way to spot logic errors and is examined across AQA, OCR and Edexcel GCSE Computer Science.",
+        "try": "Trace this pseudocode and give the final value of total: total = 0; for i = 1 to 4: total = total + i * i. Show total after each iteration.",
+        "check": "i = 1: total = 1; i = 2: total = 1 + 4 = 5; i = 3: total = 5 + 9 = 14; i = 4: total = 14 + 16 = 30. The final value is 30, the sum of the first four square numbers."
+      },
+      {
+        "title": "Convert between number bases",
+        "teach": "Binary is base 2 and hexadecimal is base 16. The binary number 101101 is 32 + 8 + 4 + 1 = 45 in denary; the hex number 2F is 2 × 16 + 15 = 47. Each hex digit maps to four binary bits, so 2F = 0010 1111. File sizes use bits and bytes: an 800 × 600 image at 24 bits per pixel needs 800 × 600 × 24 = 11,520,000 bits = 1,440,000 bytes (1.44 MB, taking 1 MB = 1,000,000 bytes).",
+        "try": "Convert the binary number 110110 to denary and to hexadecimal. Then calculate the file size in bytes of a 1024 × 768 image at 8 bits per pixel.",
+        "check": "110110 = 32 + 16 + 4 + 2 = 54 in denary; 54 = 3 × 16 + 6, so 36 in hex (0011 0110). Image size = 1024 × 768 × 8 bits = 6,291,456 bits = 786,432 bytes (768 KiB, since 1024 × 768 = 786,432 pixels at 1 byte each)."
+      },
+      {
+        "title": "Evaluate a logic circuit",
+        "teach": "Logic gates combine binary inputs: AND outputs 1 only if both inputs are 1; OR outputs 1 if at least one is 1; NOT inverts. For inputs A = 1, B = 0, C = 0, the expression (A AND B) OR (NOT C) is (1 AND 0) OR (NOT 0) = 0 OR 1 = 1. Truth tables list every input combination.",
+        "try": "Evaluate (A OR B) AND (NOT C) for A = 0, B = 1, C = 0, and for A = 1, B = 1, C = 1. Show the intermediate gate outputs.",
+        "check": "For A=0,B=1,C=0: A OR B = 1, NOT C = 1, so 1 AND 1 = 1. For A=1,B=1,C=1: A OR B = 1, NOT C = 0, so 1 AND 0 = 0. The output is 1 only when at least one of A,B is 1 and C is 0."
+      }
+    ],
+    "id": "ks4/Computing/trace-programs-and-represent-data"
+  },
+  {
+    "subject": "Mathematics",
+    "stage": "post16",
+    "title": "Prepare for the SAT and ACT (US)",
+    "lessons": [
+      {
+        "title": "Solve linear systems in context",
+        "teach": "The SAT's Heart of Algebra section tests linear equations and systems in real US contexts. A taxi charges $3.00 to start plus $2.50 per mile, so cost C = 3 + 2.5m. With $28.00, 2.5m = 25 gives m = 10 miles. The ACT covers the same algebra under its elementary and intermediate algebra categories.",
+        "try": "A rideshare charges a $4.00 base fare plus $1.75 per mile. You have $25.00. Write the cost equation and find the greatest whole number of miles you can travel.",
+        "check": "C = 4 + 1.75m. Setting 4 + 1.75m ≤ 25 gives 1.75m ≤ 21, so m ≤ 12. The greatest whole number of miles is 12, costing 4 + 1.75 × 12 = $25.00 exactly."
+      },
+      {
+        "title": "Analyze percentages and averages",
+        "teach": "The SAT's Problem Solving and Data Analysis section uses percentages, ratios and statistics. Percent change is (new − old) / old × 100: a jacket falling from $80 to $60 is a 20/80 × 100 = 25% decrease. The mean of 72, 85, 90, 68 and 80 is 395 / 5 = 79. The ACT tests the same ideas in its data-analysis questions.",
+        "try": "A phone plan rises from $50 to $65 per month. Find the percent increase. Then find the mean and median of the five test scores 88, 72, 95, 80, 85.",
+        "check": "Percent increase = (65 − 50) / 50 × 100 = 15/50 × 100 = 30%. Ordered scores: 72, 80, 85, 88, 95; the median is 85 and the mean is 420 / 5 = 84. Mean and median can differ when data are skewed."
+      },
+      {
+        "title": "Work with quadratics and functions",
+        "teach": "The SAT's Passport to Advanced Math section covers quadratics and functions. The equation x² − 5x + 6 = 0 factors as (x − 2)(x − 3) = 0, giving roots x = 2 and x = 3; the vertex is at x = 2.5, y = −0.25. The ACT adds plane geometry and trigonometry, while AP courses such as AP Calculus AB/BC are separate subject-specific exams rather than admissions tests.",
+        "try": "Solve x² − 7x + 12 = 0 and find the coordinates of the vertex of y = x² − 7x + 12. State whether the vertex is a minimum or a maximum.",
+        "check": "Factoring (x − 3)(x − 4) = 0 gives roots x = 3 and x = 4. The vertex is at x = 3.5, y = 3.5² − 7 × 3.5 + 12 = 12.25 − 24.5 + 12 = −0.25, so (3.5, −0.25). Since the x² coefficient is positive, it is a minimum."
+      }
+    ],
+    "id": "post16/Mathematics/prepare-for-the-sat-and-act-us"
   }
 ]

@@ -30,7 +30,7 @@ jobs:
         run: |
           mkdir -p _site
           cp index.html _site/index.html
-          cp privacy.html _site/privacy.html
+          if [ -f privacy.html ]; then cp privacy.html _site/privacy.html; fi
           if [ -d assets/lesson-voices ]; then mkdir -p _site/assets; cp -r assets/lesson-voices _site/assets/; fi
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

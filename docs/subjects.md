@@ -4,9 +4,9 @@
 
 Choose a subject to read its complete lessons on GitHub. Each course has three activities and a worked answer or self-check. The guided lessons also include hints and feedback for every answer choice.
 
-[Project home](../README.md) · [Stories in four languages](reading.md) · [Browse by stage](#by-stage)
+[Project home](../README.md) · [Stories in nine languages](reading.md) · [Browse by stage](#by-stage)
 
-[Early development](#early-development) · [English, literature and languages](#english-literature-and-languages) · [Mathematics, science and technology](#mathematics-science-and-technology) · [People, places and society](#people-places-and-society) · [Arts and performance](#arts-and-performance) · [Everyday life and wellbeing](#everyday-life-and-wellbeing) · [Thinking and research](#thinking-and-research)
+[Early development](#early-development) · [English, literature and languages](#english-literature-and-languages) · [Mathematics, science and technology](#mathematics-science-and-technology) · [People, places and society](#people-places-and-society) · [Arts and performance](#arts-and-performance) · [Everyday life and wellbeing](#everyday-life-and-wellbeing) · [Thinking and research](#thinking-and-research) · [Further subjects](#further-subjects)
 
 For a child who is still learning to talk, try [early science with a grown-up](subjects/science.md#course-early) or [play with light, movement and sound](subjects/physics.md#course-early). Pointing, listening and watching are ways to join in.
 
@@ -32,7 +32,7 @@ For a child who is still learning to talk, try [early science with a grown-up](s
 | [Ancient languages](subjects/ancient-languages.md) | [GCSE / Key Stage 4](subjects/ancient-languages.md#course-ks4) |
 | [British Sign Language](subjects/british-sign-language.md) | [GCSE / Key Stage 4](subjects/british-sign-language.md#course-ks4) |
 | [English](subjects/english.md) | [Key Stage 1](subjects/english.md#course-ks1) · [Key Stage 2](subjects/english.md#course-ks2) · [Key Stage 3](subjects/english.md#course-ks3) · [GCSE / Key Stage 4](subjects/english.md#course-ks4) · [Guided lessons · English](subjects/english.md#guided-english) |
-| [English literature](subjects/english-literature.md) | [Undergraduate](subjects/english-literature.md#course-undergrad) · [Master’s](subjects/english-literature.md#course-masters) |
+| [English literature](subjects/english-literature.md) | [Post-16](subjects/english-literature.md#course-post16) · [Undergraduate](subjects/english-literature.md#course-undergrad) · [Master’s](subjects/english-literature.md#course-masters) |
 | [Languages](subjects/languages.md) | [Key Stage 1](subjects/languages.md#course-ks1) · [Key Stage 2](subjects/languages.md#course-ks2) · [Key Stage 3](subjects/languages.md#course-ks3) · [GCSE / Key Stage 4](subjects/languages.md#course-ks4) · [Guided lessons · Spanish](subjects/languages.md#guided-spanish) |
 | [Literature](subjects/literature.md) | [Key Stage 1](subjects/literature.md#course-ks1) · [Key Stage 2](subjects/literature.md#course-ks2) · [Key Stage 3](subjects/literature.md#course-ks3) · [GCSE / Key Stage 4](subjects/literature.md#course-ks4) · [Post-16](subjects/literature.md#course-post16) |
 
@@ -42,17 +42,17 @@ For a child who is still learning to talk, try [early science with a grown-up](s
 | Subject | Available courses and lessons |
 | --- | --- |
 | [Astronomy](subjects/astronomy.md) | [GCSE / Key Stage 4](subjects/astronomy.md#course-ks4) |
-| [Biology](subjects/biology.md) | [GCSE / Key Stage 4](subjects/biology.md#course-ks4) |
-| [Chemistry](subjects/chemistry.md) | [GCSE / Key Stage 4](subjects/chemistry.md#course-ks4) |
-| [Computing](subjects/computing.md) | [Key Stage 1](subjects/computing.md#course-ks1) · [Key Stage 2](subjects/computing.md#course-ks2) · [Key Stage 3](subjects/computing.md#course-ks3) · [GCSE / Key Stage 4](subjects/computing.md#course-ks4) · [Post-16](subjects/computing.md#course-post16) · [Undergraduate](subjects/computing.md#course-undergrad) · [Master’s](subjects/computing.md#course-masters) · [Guided lessons · Computing](subjects/computing.md#guided-computing) |
+| [Biology](subjects/biology.md) | [Key Stage 3](subjects/biology.md#course-ks3) · [GCSE / Key Stage 4](subjects/biology.md#course-ks4) · [GCSE / Key Stage 4](subjects/biology.md#course-ks4-measure-cells-and-explain-exchange) · [GCSE / Key Stage 4](subjects/biology.md#course-ks4-predict-inheritance-and-population-growth) · [Post-16](subjects/biology.md#course-post16) · [Undergraduate](subjects/biology.md#course-undergrad) · [Undergraduate](subjects/biology.md#course-undergrad-genetics-and-evolution-from-mendel-to-populations) · [Undergraduate](subjects/biology.md#course-undergrad-ecology-and-evolution-in-models) · [Master’s](subjects/biology.md#course-masters) · [Master’s](subjects/biology.md#course-masters-structural-and-systems-biology) · [Master’s](subjects/biology.md#course-masters-immunology-and-neuroscience-frontiers) |
+| [Chemistry](subjects/chemistry.md) | [Key Stage 3](subjects/chemistry.md#course-ks3) · [GCSE / Key Stage 4](subjects/chemistry.md#course-ks4) · [GCSE / Key Stage 4](subjects/chemistry.md#course-ks4-account-for-atoms-and-mass) · [GCSE / Key Stage 4](subjects/chemistry.md#course-ks4-explain-rates-energy-and-equilibrium) · [Post-16](subjects/chemistry.md#course-post16) · [Undergraduate](subjects/chemistry.md#course-undergrad) · [Undergraduate](subjects/chemistry.md#course-undergrad-quantum-chemistry-and-spectroscopy) · [Undergraduate](subjects/chemistry.md#course-undergrad-organic-mechanisms-electrons-in-motion) · [Master’s](subjects/chemistry.md#course-masters) · [Master’s](subjects/chemistry.md#course-masters-organometallic-chemistry-and-catalysis) · [Master’s](subjects/chemistry.md#course-masters-electrochemistry-and-materials-chemistry) |
+| [Computing](subjects/computing.md) | [Key Stage 1](subjects/computing.md#course-ks1) · [Key Stage 2](subjects/computing.md#course-ks2) · [Key Stage 3](subjects/computing.md#course-ks3) · [GCSE / Key Stage 4](subjects/computing.md#course-ks4) · [GCSE / Key Stage 4](subjects/computing.md#course-ks4-trace-programs-and-represent-data) · [Post-16](subjects/computing.md#course-post16) · [Post-16](subjects/computing.md#course-post16-reason-about-search-correctness) · [Undergraduate](subjects/computing.md#course-undergrad) · [Undergraduate](subjects/computing.md#course-undergrad-complexity-p-np-and-reductions) · [Undergraduate](subjects/computing.md#course-undergrad-computability-turing-machines-and-limits) · [Undergraduate](subjects/computing.md#course-undergrad-cryptography-from-rsa-to-zero-knowledge) · [Undergraduate](subjects/computing.md#course-undergrad-distributed-systems-consensus-and-consistency) · [Undergraduate](subjects/computing.md#course-undergrad-learning-theory-why-generalisation-is-possible) · [Undergraduate](subjects/computing.md#course-undergrad-quantum-computing-qubits-shor-and-grover) · [Master’s](subjects/computing.md#course-masters) · [Master’s](subjects/computing.md#course-masters-program-verification-hoare-logic-to-separation-logic) · [Master’s](subjects/computing.md#course-masters-type-theory-propositions-as-types) · [Master’s](subjects/computing.md#course-masters-advanced-complexity-pcp-interactive-proofs-lattice-crypto) · [Master’s](subjects/computing.md#course-masters-systems-research-kernels-networks-and-storage-at-scale) · [Master’s](subjects/computing.md#course-masters-programming-language-semantics-meaning-as-mathematics) · [Master’s](subjects/computing.md#course-masters-frontiers-p-vs-np-quantum-advantage-verified-everything) · [Guided lessons · Computing](subjects/computing.md#guided-computing) |
 | [Design and technology](subjects/design-and-technology.md) | [Key Stage 1](subjects/design-and-technology.md#course-ks1) · [Key Stage 2](subjects/design-and-technology.md#course-ks2) · [Key Stage 3](subjects/design-and-technology.md#course-ks3) · [GCSE / Key Stage 4](subjects/design-and-technology.md#course-ks4) · [Post-16](subjects/design-and-technology.md#course-post16) |
 | [Electronics](subjects/electronics.md) | [GCSE / Key Stage 4](subjects/electronics.md#course-ks4) |
 | [Engineering](subjects/engineering.md) | [GCSE / Key Stage 4](subjects/engineering.md#course-ks4) |
 | [Geology](subjects/geology.md) | [GCSE / Key Stage 4](subjects/geology.md#course-ks4) |
-| [Mathematics](subjects/mathematics.md) | [Early years](subjects/mathematics.md#course-early) · [Key Stage 1](subjects/mathematics.md#course-ks1) · [Key Stage 2](subjects/mathematics.md#course-ks2) · [Key Stage 3](subjects/mathematics.md#course-ks3) · [GCSE / Key Stage 4](subjects/mathematics.md#course-ks4) · [Post-16](subjects/mathematics.md#course-post16) · [Undergraduate](subjects/mathematics.md#course-undergrad) · [Master’s](subjects/mathematics.md#course-masters) · [Guided lessons · Mathematics](subjects/mathematics.md#guided-mathematics) |
+| [Mathematics](subjects/mathematics.md) | [Early years](subjects/mathematics.md#course-early) · [Key Stage 1](subjects/mathematics.md#course-ks1) · [Key Stage 2](subjects/mathematics.md#course-ks2) · [Key Stage 2](subjects/mathematics.md#course-ks2-millions-read-and-compared) · [Key Stage 2](subjects/mathematics.md#course-ks2-how-big-is-a-million) · [Key Stage 2](subjects/mathematics.md#course-ks2-share-one-whole) · [Key Stage 3](subjects/mathematics.md#course-ks3) · [Key Stage 3](subjects/mathematics.md#course-ks3-from-a-pattern-to-a-rule) · [GCSE / Key Stage 4](subjects/mathematics.md#course-ks4) · [GCSE / Key Stage 4](subjects/mathematics.md#course-ks4-orders-of-magnitude-and-estimates) · [GCSE / Key Stage 4](subjects/mathematics.md#course-ks4-compare-two-linear-prices) · [GCSE / Key Stage 4](subjects/mathematics.md#course-ks4-tackle-higher-tier-exam-questions) · [Post-16](subjects/mathematics.md#course-post16) · [Post-16](subjects/mathematics.md#course-post16-model-change-with-a-derivative) · [Post-16](subjects/mathematics.md#course-post16-accumulate-change-with-an-integral) · [Post-16](subjects/mathematics.md#course-post16-prepare-for-the-sat-and-act-us) · [Undergraduate](subjects/mathematics.md#course-undergrad) · [Undergraduate](subjects/mathematics.md#course-undergrad-real-analysis-limits-with-epsilon-and-delta) · [Undergraduate](subjects/mathematics.md#course-undergrad-groups-rings-and-fields) · [Undergraduate](subjects/mathematics.md#course-undergrad-linear-algebra-spectra-and-decompositions) · [Undergraduate](subjects/mathematics.md#course-undergrad-probability-from-measures-to-martingales) · [Undergraduate](subjects/mathematics.md#course-undergrad-topology-continuity-without-distance) · [Undergraduate](subjects/mathematics.md#course-undergrad-number-theory-primes-congruences-and-rsa) · [Master’s](subjects/mathematics.md#course-masters) · [Master’s](subjects/mathematics.md#course-masters-measure-theory-and-lebesgue-integration) · [Master’s](subjects/mathematics.md#course-masters-functional-analysis-spaces-and-operators) · [Master’s](subjects/mathematics.md#course-masters-pdes-weak-solutions-and-energy-methods) · [Master’s](subjects/mathematics.md#course-masters-stochastic-calculus-ito-and-martingale-representation) · [Master’s](subjects/mathematics.md#course-masters-algebraic-geometry-and-topology-structure-beneath-equations) · [Master’s](subjects/mathematics.md#course-masters-frontiers-open-problems-and-reading-research) · [Guided lessons · Mathematics](subjects/mathematics.md#guided-mathematics) |
 | [Numerical judgement](subjects/numerical-judgement.md) | [Guided lessons · Numerical judgement](subjects/numerical-judgement.md#guided-numerical-judgement) |
-| [Physics](subjects/physics.md) | [Early years](subjects/physics.md#course-early) · [GCSE / Key Stage 4](subjects/physics.md#course-ks4) |
-| [Science](subjects/science.md) | [Early years](subjects/science.md#course-early) · [Key Stage 1](subjects/science.md#course-ks1) · [Key Stage 2](subjects/science.md#course-ks2) · [Key Stage 3](subjects/science.md#course-ks3) · [GCSE / Key Stage 4](subjects/science.md#course-ks4) · [Post-16](subjects/science.md#course-post16) · [Undergraduate](subjects/science.md#course-undergrad) · [Master’s](subjects/science.md#course-masters) · [Guided lessons · Science](subjects/science.md#guided-science) |
+| [Physics](subjects/physics.md) | [Early years](subjects/physics.md#course-early) · [Key Stage 3](subjects/physics.md#course-ks3) · [GCSE / Key Stage 4](subjects/physics.md#course-ks4) · [GCSE / Key Stage 4](subjects/physics.md#course-ks4-track-energy-on-a-ramp) · [GCSE / Key Stage 4](subjects/physics.md#course-ks4-solve-circuit-and-wave-problems) · [Post-16](subjects/physics.md#course-post16) · [Undergraduate](subjects/physics.md#course-undergrad) · [Undergraduate](subjects/physics.md#course-undergrad-electromagnetism-maxwell-and-waves) · [Undergraduate](subjects/physics.md#course-undergrad-quantum-and-statistical-physics) · [Master’s](subjects/physics.md#course-masters) · [Master’s](subjects/physics.md#course-masters-general-relativity-and-cosmology) · [Master’s](subjects/physics.md#course-masters-condensed-matter-and-particle-physics-frontiers) |
+| [Science](subjects/science.md) | [Early years](subjects/science.md#course-early) · [Key Stage 1](subjects/science.md#course-ks1) · [Key Stage 2](subjects/science.md#course-ks2) · [Key Stage 3](subjects/science.md#course-ks3) · [GCSE / Key Stage 4](subjects/science.md#course-ks4) · [Post-16](subjects/science.md#course-post16) · [Post-16](subjects/science.md#course-post16-calibrate-an-instrument) · [Undergraduate](subjects/science.md#course-undergrad) · [Master’s](subjects/science.md#course-masters) · [Guided lessons · Science](subjects/science.md#guided-science) |
 | [Statistics](subjects/statistics.md) | [GCSE / Key Stage 4](subjects/statistics.md#course-ks4) |
 
 <a name="people-places-and-society"></a>
@@ -65,10 +65,11 @@ For a child who is still learning to talk, try [early science with a grown-up](s
 | [Classical civilisation](subjects/classical-civilisation.md) | [GCSE / Key Stage 4](subjects/classical-civilisation.md#course-ks4) |
 | [Economics](subjects/economics.md) | [GCSE / Key Stage 4](subjects/economics.md#course-ks4) |
 | [Geography](subjects/geography.md) | [Key Stage 1](subjects/geography.md#course-ks1) · [Key Stage 2](subjects/geography.md#course-ks2) · [Key Stage 3](subjects/geography.md#course-ks3) · [GCSE / Key Stage 4](subjects/geography.md#course-ks4) · [Post-16](subjects/geography.md#course-post16) · [Undergraduate](subjects/geography.md#course-undergrad) · [Master’s](subjects/geography.md#course-masters) · [Guided lessons · Geography](subjects/geography.md#guided-geography) |
-| [History](subjects/history.md) | [Key Stage 1](subjects/history.md#course-ks1) · [Key Stage 2](subjects/history.md#course-ks2) · [Key Stage 3](subjects/history.md#course-ks3) · [GCSE / Key Stage 4](subjects/history.md#course-ks4) · [Guided lessons · History](subjects/history.md#guided-history) |
-| [Psychology](subjects/psychology.md) | [GCSE / Key Stage 4](subjects/psychology.md#course-ks4) |
+| [History](subjects/history.md) | [Key Stage 1](subjects/history.md#course-ks1) · [Key Stage 2](subjects/history.md#course-ks2) · [Key Stage 3](subjects/history.md#course-ks3) · [GCSE / Key Stage 4](subjects/history.md#course-ks4) · [Post-16](subjects/history.md#course-post16) · [Guided lessons · History](subjects/history.md#guided-history) |
+| [Psychology](subjects/psychology.md) | [GCSE / Key Stage 4](subjects/psychology.md#course-ks4) · [Post-16](subjects/psychology.md#course-post16) · [undefined](subjects/psychology.md#course-adult) · [undefined](subjects/psychology.md#course-adult-habits-and-change) |
 | [Religious education](subjects/religious-education.md) | [Key Stage 1](subjects/religious-education.md#course-ks1) · [Key Stage 2](subjects/religious-education.md#course-ks2) · [Key Stage 3](subjects/religious-education.md#course-ks3) · [GCSE / Key Stage 4](subjects/religious-education.md#course-ks4) |
 | [Sociology](subjects/sociology.md) | [GCSE / Key Stage 4](subjects/sociology.md#course-ks4) |
+| [US history and government](subjects/us-history-and-government.md) | [Key Stage 3](subjects/us-history-and-government.md#course-ks3) · [GCSE / Key Stage 4](subjects/us-history-and-government.md#course-ks4) |
 
 <a name="arts-and-performance"></a>
 ## Arts and performance
@@ -90,7 +91,7 @@ For a child who is still learning to talk, try [early science with a grown-up](s
 | [Business](subjects/business.md) | [GCSE / Key Stage 4](subjects/business.md#course-ks4) |
 | [Everyday skills](subjects/everyday-skills.md) | [Key Stage 1](subjects/everyday-skills.md#course-ks1) · [Key Stage 2](subjects/everyday-skills.md#course-ks2) · [Key Stage 3](subjects/everyday-skills.md#course-ks3) · [GCSE / Key Stage 4](subjects/everyday-skills.md#course-ks4) · [Post-16](subjects/everyday-skills.md#course-post16) · [Guided lessons · Practical skills](subjects/everyday-skills.md#guided-practical-skills) |
 | [Food preparation and nutrition](subjects/food-preparation-and-nutrition.md) | [GCSE / Key Stage 4](subjects/food-preparation-and-nutrition.md#course-ks4) |
-| [Physical education](subjects/physical-education.md) | [Key Stage 1](subjects/physical-education.md#course-ks1) · [Key Stage 2](subjects/physical-education.md#course-ks2) · [Key Stage 3](subjects/physical-education.md#course-ks3) · [GCSE / Key Stage 4](subjects/physical-education.md#course-ks4) |
+| [Physical education](subjects/physical-education.md) | [Early years](subjects/physical-education.md#course-early) · [Key Stage 1](subjects/physical-education.md#course-ks1) · [Key Stage 2](subjects/physical-education.md#course-ks2) · [Key Stage 2](subjects/physical-education.md#course-ks2-find-and-use-space) · [Key Stage 3](subjects/physical-education.md#course-ks3) · [Key Stage 3](subjects/physical-education.md#course-ks3-attack-defend-decide) · [GCSE / Key Stage 4](subjects/physical-education.md#course-ks4) · [GCSE / Key Stage 4](subjects/physical-education.md#course-ks4-read-the-game) · [Post-16](subjects/physical-education.md#course-post16) |
 | [Relationships and health](subjects/relationships-and-health.md) | [Key Stage 1](subjects/relationships-and-health.md#course-ks1) · [Key Stage 2](subjects/relationships-and-health.md#course-ks2) · [Key Stage 3](subjects/relationships-and-health.md#course-ks3) · [GCSE / Key Stage 4](subjects/relationships-and-health.md#course-ks4) |
 
 <a name="thinking-and-research"></a>
@@ -103,10 +104,31 @@ For a child who is still learning to talk, try [early science with a grown-up](s
 | [Finding information](subjects/finding-information.md) | [Key Stage 1](subjects/finding-information.md#course-ks1) · [Key Stage 2](subjects/finding-information.md#course-ks2) · [Key Stage 3](subjects/finding-information.md#course-ks3) · [GCSE / Key Stage 4](subjects/finding-information.md#course-ks4) |
 | [Research methods](subjects/research-methods.md) | [Undergraduate](subjects/research-methods.md#course-undergrad) · [Master’s](subjects/research-methods.md#course-masters) |
 
+<a name="further-subjects"></a>
+## Further subjects
+
+| Subject | Available courses and lessons |
+| --- | --- |
+| [Botany](subjects/botany.md) | [Post-16](subjects/botany.md#course-post16) · [undefined](subjects/botany.md#course-adult) · [undefined](subjects/botany.md#course-adult-seeds-and-dispersal) |
+| [Coaching](subjects/coaching.md) | [Post-16](subjects/coaching.md#course-post16) · [undefined](subjects/coaching.md#course-adult) · [undefined](subjects/coaching.md#course-adult-include-every-player) |
+| [Cooking](subjects/cooking.md) | [undefined](subjects/cooking.md#course-adult) · [undefined](subjects/cooking.md#course-adult-knife-skills-and-safety) · [undefined](subjects/cooking.md#course-adult-read-a-label) |
+| [Crafts](subjects/crafts.md) | [undefined](subjects/crafts.md#course-adult) · [undefined](subjects/crafts.md#course-adult-weave-a-paper-basket) · [undefined](subjects/crafts.md#course-adult-make-a-card-worth-keeping) |
+| [Creative writing](subjects/creative-writing.md) | [Post-16](subjects/creative-writing.md#course-post16) · [undefined](subjects/creative-writing.md#course-adult) · [undefined](subjects/creative-writing.md#course-adult-write-a-scene-that-moves) |
+| [Digital skills](subjects/digital-skills.md) | [undefined](subjects/digital-skills.md#course-adult) · [undefined](subjects/digital-skills.md#course-adult-spot-a-scam) |
+| [DIY and home maintenance](subjects/diy-and-home-maintenance.md) | [undefined](subjects/diy-and-home-maintenance.md#course-adult) · [undefined](subjects/diy-and-home-maintenance.md#course-adult-hang-a-shelf-safely) · [undefined](subjects/diy-and-home-maintenance.md#course-adult-paint-a-room-well) |
+| [First aid](subjects/first-aid.md) | [undefined](subjects/first-aid.md#course-adult) · [undefined](subjects/first-aid.md#course-adult-cpr-and-aed-basics) · [undefined](subjects/first-aid.md#course-adult-bleeding-and-burns) |
+| [Gardening](subjects/gardening.md) | [undefined](subjects/gardening.md#course-adult) · [undefined](subjects/gardening.md#course-adult-soil-water-light) · [undefined](subjects/gardening.md#course-adult-prune-without-harm) |
+| [Personal finance](subjects/personal-finance.md) | [undefined](subjects/personal-finance.md#course-adult) · [undefined](subjects/personal-finance.md#course-adult-debt-and-interest) · [undefined](subjects/personal-finance.md#course-adult-save-and-protect) |
+| [Photography](subjects/photography.md) | [Post-16](subjects/photography.md#course-post16) · [undefined](subjects/photography.md#course-adult) · [undefined](subjects/photography.md#course-adult-compose-with-intent) |
+| [Sewing and textiles](subjects/sewing-and-textiles.md) | [undefined](subjects/sewing-and-textiles.md#course-adult) · [undefined](subjects/sewing-and-textiles.md#course-adult-run-a-straight-seam) · [undefined](subjects/sewing-and-textiles.md#course-adult-read-a-pattern) |
+| [Woodwork](subjects/woodwork.md) | [undefined](subjects/woodwork.md#course-adult) · [undefined](subjects/woodwork.md#course-adult-a-joint-that-holds) · [undefined](subjects/woodwork.md#course-adult-finish-and-protect) |
+
 <a name="by-stage"></a>
 ## Browse by stage
 
-[Early years](#stage-early) · [Key Stage 1](#stage-ks1) · [Key Stage 2](#stage-ks2) · [Key Stage 3](#stage-ks3) · [GCSE / Key Stage 4](#stage-ks4) · [Post-16](#stage-post16) · [Undergraduate](#stage-undergrad) · [Master’s](#stage-masters)
+The live classroom offers a US English display option with approximate American grade labels (Early years → Pre-K/K, KS1 → Grades 1–2, KS2 → Grades 3–5, KS3 → Middle school 6–8, KS4/GCSE → High school 9–12, Post-16 → Grades 11–12/AP/Diploma). Grade placement varies by state and district; see [SOURCES](../SOURCES.md).
+
+[Early years](#stage-early) · [Key Stage 1](#stage-ks1) · [Key Stage 2](#stage-ks2) · [Key Stage 3](#stage-ks3) · [GCSE / Key Stage 4](#stage-ks4) · [Post-16](#stage-post16) · [undefined](#stage-adult) · [Undergraduate](#stage-undergrad) · [Master’s](#stage-masters)
 
 <a name="stage-early"></a>
 ### Early years
@@ -117,6 +139,7 @@ For a child who is still learning to talk, try [early science with a grown-up](s
 - [Mathematics · Set a picnic for toys](subjects/mathematics.md#course-early)
 - [Personal, social and emotional development · Play together with two toys](subjects/personal-social-and-emotional-development.md#course-early)
 - [Physical development · Make a trail with your hands](subjects/physical-development.md#course-early)
+- [Physical education · Play move games together](subjects/physical-education.md#course-early)
 - [Physics · Play with light, rolling and sound](subjects/physics.md#course-early)
 - [Science · Watch water, leaves and clouds](subjects/science.md#course-early)
 - [Understanding the world · Look closely at everyday change](subjects/understanding-the-world.md#course-early)
@@ -156,9 +179,13 @@ For a child who is still learning to talk, try [early science with a grown-up](s
 - [History · Build a case from Sutton Hoo](subjects/history.md#course-ks2)
 - [Languages · Order a snack in Spanish](subjects/languages.md#course-ks2)
 - [Literature · Read between the lines of a scene](subjects/literature.md#course-ks2)
-- [Mathematics · Share one whole](subjects/mathematics.md#course-ks2)
+- [Mathematics · Count to a thousand](subjects/mathematics.md#course-ks2)
+- [Mathematics · Millions, read and compared](subjects/mathematics.md#course-ks2-millions-read-and-compared)
+- [Mathematics · How big is a million?](subjects/mathematics.md#course-ks2-how-big-is-a-million)
+- [Mathematics · Share one whole](subjects/mathematics.md#course-ks2-share-one-whole)
 - [Music · Build a pattern in layers](subjects/music.md#course-ks2)
 - [Physical education · Make team practice fairer](subjects/physical-education.md#course-ks2)
+- [Physical education · Find and use space](subjects/physical-education.md#course-ks2-find-and-use-space)
 - [Relationships and health · Boundaries, friendship and everyday wellbeing](subjects/relationships-and-health.md#course-ks2)
 - [Religious education · Compare ways to celebrate a welcome](subjects/religious-education.md#course-ks2)
 - [Science · Follow water as it changes](subjects/science.md#course-ks2)
@@ -167,6 +194,8 @@ For a child who is still learning to talk, try [early science with a grown-up](s
 ### Key Stage 3
 
 - [Art and design · Design a notice that can be read at a glance](subjects/art-and-design.md#course-ks3)
+- [Biology · Cells, systems and inheritance as separate science](subjects/biology.md#course-ks3)
+- [Chemistry · Particles, reactions and the periodic table](subjects/chemistry.md#course-ks3)
 - [Citizenship · Investigate a decision in your community](subjects/citizenship.md#course-ks3)
 - [Computing · Represent pictures with bits](subjects/computing.md#course-ks3)
 - [Design and technology · Design an accessible package](subjects/design-and-technology.md#course-ks3)
@@ -177,12 +206,16 @@ For a child who is still learning to talk, try [early science with a grown-up](s
 - [History · Investigate early factory regulation](subjects/history.md#course-ks3)
 - [Languages · Describe a routine and change it](subjects/languages.md#course-ks3)
 - [Literature · Explore the turning point in a poem](subjects/literature.md#course-ks3)
-- [Mathematics · From a pattern to a rule](subjects/mathematics.md#course-ks3)
+- [Mathematics · Billions, trillions and beyond](subjects/mathematics.md#course-ks3)
+- [Mathematics · From a pattern to a rule](subjects/mathematics.md#course-ks3-from-a-pattern-to-a-rule)
 - [Music · Develop a melodic motif](subjects/music.md#course-ks3)
 - [Physical education · Read space and evaluate practice](subjects/physical-education.md#course-ks3)
+- [Physical education · Attack, defend, decide](subjects/physical-education.md#course-ks3-attack-defend-decide)
+- [Physics · Forces, energy and waves as separate science](subjects/physics.md#course-ks3)
 - [Relationships and health · Consent, online boundaries and seeking support](subjects/relationships-and-health.md#course-ks3)
 - [Religious education · Investigate silence in a community](subjects/religious-education.md#course-ks3)
 - [Science · Build a particle explanation](subjects/science.md#course-ks3)
+- [US history and government · How the US Constitution shares power](subjects/us-history-and-government.md#course-ks3)
 
 <a name="stage-ks4"></a>
 ### GCSE / Key Stage 4
@@ -191,13 +224,18 @@ For a child who is still learning to talk, try [early science with a grown-up](s
 - [Ancient languages · Read a short Latin scene](subjects/ancient-languages.md#course-ks4)
 - [Art and design · Develop a response to a design brief](subjects/art-and-design.md#course-ks4)
 - [Astronomy · Read an orbit from observations](subjects/astronomy.md#course-ks4)
-- [Biology · Measure cells and explain exchange](subjects/biology.md#course-ks4)
+- [Biology · GCSE biology: homeostasis, genetics and ecology](subjects/biology.md#course-ks4)
+- [Biology · Measure cells and explain exchange](subjects/biology.md#course-ks4-measure-cells-and-explain-exchange)
+- [Biology · Predict inheritance and population growth](subjects/biology.md#course-ks4-predict-inheritance-and-population-growth)
 - [British Sign Language · Notice the visual structure of a signed conversation](subjects/british-sign-language.md#course-ks4)
 - [Business · Evaluate a small trading idea](subjects/business.md#course-ks4)
-- [Chemistry · Account for atoms and mass](subjects/chemistry.md#course-ks4)
+- [Chemistry · GCSE chemistry: moles, rates and equilibrium](subjects/chemistry.md#course-ks4)
+- [Chemistry · Account for atoms and mass](subjects/chemistry.md#course-ks4-account-for-atoms-and-mass)
+- [Chemistry · Explain rates, energy and equilibrium](subjects/chemistry.md#course-ks4-explain-rates-energy-and-equilibrium)
 - [Citizenship · Scrutinise a public proposal](subjects/citizenship.md#course-ks4)
 - [Classical civilisation · Interpret an Athenian prize amphora](subjects/classical-civilisation.md#course-ks4)
 - [Computing · Measure an algorithm’s work](subjects/computing.md#course-ks4)
+- [Computing · Trace programs and represent data](subjects/computing.md#course-ks4-trace-programs-and-represent-data)
 - [Dance · Develop a movement motif](subjects/dance.md#course-ks4)
 - [Design and technology · Choose a manufacturing route](subjects/design-and-technology.md#course-ks4)
 - [Drama · Stage a change in status](subjects/drama.md#course-ks4)
@@ -214,45 +252,150 @@ For a child who is still learning to talk, try [early science with a grown-up](s
 - [History · Evaluate an account of voting reform](subjects/history.md#course-ks4)
 - [Languages · Negotiate a change of plan in Spanish](subjects/languages.md#course-ks4)
 - [Literature · Interpret power in a dramatic exchange](subjects/literature.md#course-ks4)
-- [Mathematics · Compare two linear prices](subjects/mathematics.md#course-ks4)
+- [Mathematics · Standard form in calculations](subjects/mathematics.md#course-ks4)
+- [Mathematics · Orders of magnitude and estimates](subjects/mathematics.md#course-ks4-orders-of-magnitude-and-estimates)
+- [Mathematics · Compare two linear prices](subjects/mathematics.md#course-ks4-compare-two-linear-prices)
+- [Mathematics · Tackle higher-tier exam questions](subjects/mathematics.md#course-ks4-tackle-higher-tier-exam-questions)
 - [Media studies · Read a campaign across two formats](subjects/media-studies.md#course-ks4)
 - [Music · Compose and evaluate a variation](subjects/music.md#course-ks4)
 - [Physical education · Evaluate tactics and inclusive design](subjects/physical-education.md#course-ks4)
-- [Physics · Track energy on a ramp](subjects/physics.md#course-ks4)
+- [Physical education · Read the game](subjects/physical-education.md#course-ks4-read-the-game)
+- [Physics · GCSE physics: equations and required practicals](subjects/physics.md#course-ks4)
+- [Physics · Track energy on a ramp](subjects/physics.md#course-ks4-track-energy-on-a-ramp)
+- [Physics · Solve circuit and wave problems](subjects/physics.md#course-ks4-solve-circuit-and-wave-problems)
 - [Psychology · Plan an investigation of recall](subjects/psychology.md#course-ks4)
 - [Relationships and health · Make room for choice and reliable support](subjects/relationships-and-health.md#course-ks4)
 - [Religious education · Evaluate reasons in an ethical debate](subjects/religious-education.md#course-ks4)
 - [Science · Read an investigation critically](subjects/science.md#course-ks4)
 - [Sociology · Investigate use of a public space](subjects/sociology.md#course-ks4)
 - [Statistics · Estimate a proportion from a sample](subjects/statistics.md#course-ks4)
+- [US history and government · Checks and balances, and the long fight for rights](subjects/us-history-and-government.md#course-ks4)
 
 <a name="stage-post16"></a>
 ### Post-16
 
-- [Computing · Reason about search correctness](subjects/computing.md#course-post16)
+- [Biology · Model inheritance in a population](subjects/biology.md#course-post16)
+- [Botany · Identify local trees](subjects/botany.md#course-post16)
+- [Chemistry · Quantify amount, energy and rate](subjects/chemistry.md#course-post16)
+- [Coaching · Plan a safe session](subjects/coaching.md#course-post16)
+- [Computing · Bytes to petabytes](subjects/computing.md#course-post16)
+- [Computing · Reason about search correctness](subjects/computing.md#course-post16-reason-about-search-correctness)
+- [Creative writing · Voice and point of view](subjects/creative-writing.md#course-post16)
 - [Design and technology · Compare the whole life of a design](subjects/design-and-technology.md#course-post16)
+- [English literature · Form and argument in a studio sonnet](subjects/english-literature.md#course-post16)
 - [Everyday skills · Make and check a cash-flow calendar](subjects/everyday-skills.md#course-post16)
 - [Geography · Test a spatial comparison](subjects/geography.md#course-post16)
+- [History · Interpretations of the abolition of the British slave trade](subjects/history.md#course-post16)
 - [Literature · Compare the ethics of two narrative voices](subjects/literature.md#course-post16)
-- [Mathematics · Model change with a derivative](subjects/mathematics.md#course-post16)
-- [Science · Calibrate an instrument](subjects/science.md#course-post16)
+- [Mathematics · Named giants and combinatorial explosion](subjects/mathematics.md#course-post16)
+- [Mathematics · Model change with a derivative](subjects/mathematics.md#course-post16-model-change-with-a-derivative)
+- [Mathematics · Accumulate change with an integral](subjects/mathematics.md#course-post16-accumulate-change-with-an-integral)
+- [Mathematics · Prepare for the SAT and ACT (US)](subjects/mathematics.md#course-post16-prepare-for-the-sat-and-act-us)
+- [Photography · Edit honestly](subjects/photography.md#course-post16)
+- [Physical education · Coach a small-sided game](subjects/physical-education.md#course-post16)
+- [Physics · Model motion with forces and energy](subjects/physics.md#course-post16)
+- [Psychology · Stress and recovery](subjects/psychology.md#course-post16)
+- [Science · Astronomical and atomic numbers](subjects/science.md#course-post16)
+- [Science · Calibrate an instrument](subjects/science.md#course-post16-calibrate-an-instrument)
+
+<a name="stage-adult"></a>
+### undefined
+
+- [Botany · Read a plant's structure](subjects/botany.md#course-adult)
+- [Botany · Seeds and dispersal](subjects/botany.md#course-adult-seeds-and-dispersal)
+- [Coaching · Watch, listen, feedback](subjects/coaching.md#course-adult)
+- [Coaching · Include every player](subjects/coaching.md#course-adult-include-every-player)
+- [Cooking · Cook a balanced week](subjects/cooking.md#course-adult)
+- [Cooking · Knife skills and safety](subjects/cooking.md#course-adult-knife-skills-and-safety)
+- [Cooking · Read a label](subjects/cooking.md#course-adult-read-a-label)
+- [Crafts · Clay pinch pots](subjects/crafts.md#course-adult)
+- [Crafts · Weave a paper basket](subjects/crafts.md#course-adult-weave-a-paper-basket)
+- [Crafts · Make a card worth keeping](subjects/crafts.md#course-adult-make-a-card-worth-keeping)
+- [Creative writing · Find a true story](subjects/creative-writing.md#course-adult)
+- [Creative writing · Write a scene that moves](subjects/creative-writing.md#course-adult-write-a-scene-that-moves)
+- [Digital skills · Stay safe online](subjects/digital-skills.md#course-adult)
+- [Digital skills · Spot a scam](subjects/digital-skills.md#course-adult-spot-a-scam)
+- [DIY and home maintenance · Fix a dripping tap](subjects/diy-and-home-maintenance.md#course-adult)
+- [DIY and home maintenance · Hang a shelf safely](subjects/diy-and-home-maintenance.md#course-adult-hang-a-shelf-safely)
+- [DIY and home maintenance · Paint a room well](subjects/diy-and-home-maintenance.md#course-adult-paint-a-room-well)
+- [First aid · Respond to an emergency](subjects/first-aid.md#course-adult)
+- [First aid · CPR and AED basics](subjects/first-aid.md#course-adult-cpr-and-aed-basics)
+- [First aid · Bleeding and burns](subjects/first-aid.md#course-adult-bleeding-and-burns)
+- [Gardening · Grow food in small spaces](subjects/gardening.md#course-adult)
+- [Gardening · Soil, water, light](subjects/gardening.md#course-adult-soil-water-light)
+- [Gardening · Prune without harm](subjects/gardening.md#course-adult-prune-without-harm)
+- [Personal finance · Budget on real income](subjects/personal-finance.md#course-adult)
+- [Personal finance · Debt and interest](subjects/personal-finance.md#course-adult-debt-and-interest)
+- [Personal finance · Save and protect](subjects/personal-finance.md#course-adult-save-and-protect)
+- [Photography · Light and exposure](subjects/photography.md#course-adult)
+- [Photography · Compose with intent](subjects/photography.md#course-adult-compose-with-intent)
+- [Psychology · Memory that works](subjects/psychology.md#course-adult)
+- [Psychology · Habits and change](subjects/psychology.md#course-adult-habits-and-change)
+- [Sewing and textiles · Mend a tear](subjects/sewing-and-textiles.md#course-adult)
+- [Sewing and textiles · Run a straight seam](subjects/sewing-and-textiles.md#course-adult-run-a-straight-seam)
+- [Sewing and textiles · Read a pattern](subjects/sewing-and-textiles.md#course-adult-read-a-pattern)
+- [Woodwork · Measure, mark, cut](subjects/woodwork.md#course-adult)
+- [Woodwork · A joint that holds](subjects/woodwork.md#course-adult-a-joint-that-holds)
+- [Woodwork · Finish and protect](subjects/woodwork.md#course-adult-finish-and-protect)
 
 <a name="stage-undergrad"></a>
 ### Undergraduate
 
+- [Biology · Molecular and cell biology: regulation and signalling](subjects/biology.md#course-undergrad)
+- [Biology · Genetics and evolution: from Mendel to populations](subjects/biology.md#course-undergrad-genetics-and-evolution-from-mendel-to-populations)
+- [Biology · Ecology and evolution in models](subjects/biology.md#course-undergrad-ecology-and-evolution-in-models)
+- [Chemistry · Physical chemistry: thermodynamics and kinetics](subjects/chemistry.md#course-undergrad)
+- [Chemistry · Quantum chemistry and spectroscopy](subjects/chemistry.md#course-undergrad-quantum-chemistry-and-spectroscopy)
+- [Chemistry · Organic mechanisms: electrons in motion](subjects/chemistry.md#course-undergrad-organic-mechanisms-electrons-in-motion)
 - [Computing · From time intervals to a tested algorithm](subjects/computing.md#course-undergrad)
+- [Computing · Complexity: P, NP and reductions](subjects/computing.md#course-undergrad-complexity-p-np-and-reductions)
+- [Computing · Computability: Turing machines and limits](subjects/computing.md#course-undergrad-computability-turing-machines-and-limits)
+- [Computing · Cryptography: from RSA to zero knowledge](subjects/computing.md#course-undergrad-cryptography-from-rsa-to-zero-knowledge)
+- [Computing · Distributed systems: consensus and consistency](subjects/computing.md#course-undergrad-distributed-systems-consensus-and-consistency)
+- [Computing · Learning theory: why generalisation is possible](subjects/computing.md#course-undergrad-learning-theory-why-generalisation-is-possible)
+- [Computing · Quantum computing: qubits, Shor and Grover](subjects/computing.md#course-undergrad-quantum-computing-qubits-shor-and-grover)
 - [English literature · Whose account are we hearing?](subjects/english-literature.md#course-undergrad)
 - [Geography · Map access beyond straight-line distance](subjects/geography.md#course-undergrad)
 - [Mathematics · Fit a line and interrogate its assumptions](subjects/mathematics.md#course-undergrad)
+- [Mathematics · Real analysis: limits with epsilon and delta](subjects/mathematics.md#course-undergrad-real-analysis-limits-with-epsilon-and-delta)
+- [Mathematics · Groups, rings and fields](subjects/mathematics.md#course-undergrad-groups-rings-and-fields)
+- [Mathematics · Linear algebra: spectra and decompositions](subjects/mathematics.md#course-undergrad-linear-algebra-spectra-and-decompositions)
+- [Mathematics · Probability: from measures to martingales](subjects/mathematics.md#course-undergrad-probability-from-measures-to-martingales)
+- [Mathematics · Topology: continuity without distance](subjects/mathematics.md#course-undergrad-topology-continuity-without-distance)
+- [Mathematics · Number theory: primes, congruences and RSA](subjects/mathematics.md#course-undergrad-number-theory-primes-congruences-and-rsa)
+- [Physics · Mechanics: Lagrangians, Hamiltonians and relativity](subjects/physics.md#course-undergrad)
+- [Physics · Electromagnetism: Maxwell and waves](subjects/physics.md#course-undergrad-electromagnetism-maxwell-and-waves)
+- [Physics · Quantum and statistical physics](subjects/physics.md#course-undergrad-quantum-and-statistical-physics)
 - [Research methods · Design a fair comparison for two reading guides](subjects/research-methods.md#course-undergrad)
 - [Science · Infer a physical law from light readings](subjects/science.md#course-undergrad)
 
 <a name="stage-masters"></a>
 ### Master’s
 
+- [Biology · Genomics and bioinformatics at scale](subjects/biology.md#course-masters)
+- [Biology · Structural and systems biology](subjects/biology.md#course-masters-structural-and-systems-biology)
+- [Biology · Immunology and neuroscience frontiers](subjects/biology.md#course-masters-immunology-and-neuroscience-frontiers)
+- [Chemistry · Computational chemistry: DFT and beyond](subjects/chemistry.md#course-masters)
+- [Chemistry · Organometallic chemistry and catalysis](subjects/chemistry.md#course-masters-organometallic-chemistry-and-catalysis)
+- [Chemistry · Electrochemistry and materials chemistry](subjects/chemistry.md#course-masters-electrochemistry-and-materials-chemistry)
 - [Computing · When can a stream processor promise one effect?](subjects/computing.md#course-masters)
+- [Computing · Program verification: Hoare logic to separation logic](subjects/computing.md#course-masters-program-verification-hoare-logic-to-separation-logic)
+- [Computing · Type theory: propositions as types](subjects/computing.md#course-masters-type-theory-propositions-as-types)
+- [Computing · Advanced complexity: PCP, interactive proofs, lattice crypto](subjects/computing.md#course-masters-advanced-complexity-pcp-interactive-proofs-lattice-crypto)
+- [Computing · Systems research: kernels, networks and storage at scale](subjects/computing.md#course-masters-systems-research-kernels-networks-and-storage-at-scale)
+- [Computing · Programming language semantics: meaning as mathematics](subjects/computing.md#course-masters-programming-language-semantics-meaning-as-mathematics)
+- [Computing · Frontiers: P vs NP, quantum advantage, verified everything](subjects/computing.md#course-masters-frontiers-p-vs-np-quantum-advantage-verified-everything)
 - [English literature · Edit a text whose witnesses disagree](subjects/english-literature.md#course-masters)
 - [Geography · Whose street is represented in a flood survey?](subjects/geography.md#course-masters)
 - [Mathematics · Inverse problems when a sensor nearly loses a direction](subjects/mathematics.md#course-masters)
+- [Mathematics · Measure theory and Lebesgue integration](subjects/mathematics.md#course-masters-measure-theory-and-lebesgue-integration)
+- [Mathematics · Functional analysis: spaces and operators](subjects/mathematics.md#course-masters-functional-analysis-spaces-and-operators)
+- [Mathematics · PDEs: weak solutions and energy methods](subjects/mathematics.md#course-masters-pdes-weak-solutions-and-energy-methods)
+- [Mathematics · Stochastic calculus: Itô and martingale representation](subjects/mathematics.md#course-masters-stochastic-calculus-ito-and-martingale-representation)
+- [Mathematics · Algebraic geometry and topology: structure beneath equations](subjects/mathematics.md#course-masters-algebraic-geometry-and-topology-structure-beneath-equations)
+- [Mathematics · Frontiers: open problems and reading research](subjects/mathematics.md#course-masters-frontiers-open-problems-and-reading-research)
+- [Physics · Quantum field theory: fields, diagrams, renormalisation](subjects/physics.md#course-masters)
+- [Physics · General relativity and cosmology](subjects/physics.md#course-masters-general-relativity-and-cosmology)
+- [Physics · Condensed matter and particle physics frontiers](subjects/physics.md#course-masters-condensed-matter-and-particle-physics-frontiers)
 - [Research methods · Transport a treatment effect to a different population](subjects/research-methods.md#course-masters)
 - [Science · Design and audit a blocked materials experiment](subjects/science.md#course-masters)

@@ -6,12 +6,34 @@
 
 - [Early years · Set a picnic for toys](#course-early)
 - [Key Stage 1 · Make ten and use it](#course-ks1)
-- [Key Stage 2 · Share one whole](#course-ks2)
-- [Key Stage 3 · From a pattern to a rule](#course-ks3)
-- [GCSE / Key Stage 4 · Compare two linear prices](#course-ks4)
-- [Post-16 · Model change with a derivative](#course-post16)
+- [Key Stage 2 · Count to a thousand](#course-ks2)
+- [Key Stage 2 · Millions, read and compared](#course-ks2-millions-read-and-compared)
+- [Key Stage 2 · How big is a million?](#course-ks2-how-big-is-a-million)
+- [Key Stage 2 · Share one whole](#course-ks2-share-one-whole)
+- [Key Stage 3 · Billions, trillions and beyond](#course-ks3)
+- [Key Stage 3 · From a pattern to a rule](#course-ks3-from-a-pattern-to-a-rule)
+- [GCSE / Key Stage 4 · Standard form in calculations](#course-ks4)
+- [GCSE / Key Stage 4 · Orders of magnitude and estimates](#course-ks4-orders-of-magnitude-and-estimates)
+- [GCSE / Key Stage 4 · Compare two linear prices](#course-ks4-compare-two-linear-prices)
+- [GCSE / Key Stage 4 · Tackle higher-tier exam questions](#course-ks4-tackle-higher-tier-exam-questions)
+- [Post-16 · Named giants and combinatorial explosion](#course-post16)
+- [Post-16 · Model change with a derivative](#course-post16-model-change-with-a-derivative)
+- [Post-16 · Accumulate change with an integral](#course-post16-accumulate-change-with-an-integral)
+- [Post-16 · Prepare for the SAT and ACT (US)](#course-post16-prepare-for-the-sat-and-act-us)
 - [Undergraduate · Fit a line and interrogate its assumptions](#course-undergrad)
+- [Undergraduate · Real analysis: limits with epsilon and delta](#course-undergrad-real-analysis-limits-with-epsilon-and-delta)
+- [Undergraduate · Groups, rings and fields](#course-undergrad-groups-rings-and-fields)
+- [Undergraduate · Linear algebra: spectra and decompositions](#course-undergrad-linear-algebra-spectra-and-decompositions)
+- [Undergraduate · Probability: from measures to martingales](#course-undergrad-probability-from-measures-to-martingales)
+- [Undergraduate · Topology: continuity without distance](#course-undergrad-topology-continuity-without-distance)
+- [Undergraduate · Number theory: primes, congruences and RSA](#course-undergrad-number-theory-primes-congruences-and-rsa)
 - [Master’s · Inverse problems when a sensor nearly loses a direction](#course-masters)
+- [Master’s · Measure theory and Lebesgue integration](#course-masters-measure-theory-and-lebesgue-integration)
+- [Master’s · Functional analysis: spaces and operators](#course-masters-functional-analysis-spaces-and-operators)
+- [Master’s · PDEs: weak solutions and energy methods](#course-masters-pdes-weak-solutions-and-energy-methods)
+- [Master’s · Stochastic calculus: Itô and martingale representation](#course-masters-stochastic-calculus-ito-and-martingale-representation)
+- [Master’s · Algebraic geometry and topology: structure beneath equations](#course-masters-algebraic-geometry-and-topology-structure-beneath-equations)
+- [Master’s · Frontiers: open problems and reading research](#course-masters-frontiers-open-problems-and-reading-research)
 - [Guided lessons · Mathematics](#guided-mathematics)
 
 ![Mathematics classroom activity: Key Stage 2 · Compare two shares](../images/subjects/mathematics.webp)
@@ -123,9 +145,162 @@ Eight to ten takes two. Ten to fifteen takes five. Two and five make seven, so s
 </details>
 
 <a name="course-ks2"></a>
-## Key Stage 2 · Share one whole
+## Key Stage 2 · Count to a thousand
 
 <a name="course-ks2-lesson-1"></a>
+### 1. Ten hundreds make a thousand
+
+Counting grows by bundles: ten ones make a ten, ten tens make a hundred, and ten hundreds make a thousand. A thousand is not just a big word; it is ten hundred-stacks, or a hundred ten-stacks. Base-ten blocks make it visible: ten flat hundred squares line up into a thousand cube. Every new place to the left is ten of the place before it, which is the whole engine of our number system.
+
+**Try it**
+
+Build or draw a thousand from hundred squares, ten rods and ones. Then count aloud from 900 in tens to 1000, and from 990 in ones, saying each bundle change as it happens.
+
+<details>
+<summary>Check your thinking</summary>
+
+Ten hundreds equal 1000, and counting 990, 991 ... 999, 1000 shows nine ones making the next ten and ten tens making the next hundred. The thousand cube holds exactly ten hundred flats.
+
+</details>
+
+<a name="course-ks2-lesson-2"></a>
+### 2. Read and write four-digit numbers
+
+A four-digit number names thousands, hundreds, tens and ones: 3 472 is three thousand, four hundred and seventy-two. The space or comma after the thousands is a reading aid, not a digit. Zero holds an empty place: 3 072 has no hundreds, and dropping the zero would change the number to 372. Writing the places in a grid keeps every digit honest.
+
+**Try it**
+
+Write 2 058, 4 600 and 1 999 in a thousands-hundreds-tens-ones grid, then say each aloud. Roll or pick four digits and make the largest and smallest number you can, including a zero in the middle.
+
+<details>
+<summary>Check your thinking</summary>
+
+2 058 reads two thousand and fifty-eight with zero hundreds; 4 600 reads four thousand six hundred with zero tens and ones. Largest and smallest arrangements place the biggest digit leftmost and smallest leftmost respectively.
+
+</details>
+
+<a name="course-ks2-lesson-3"></a>
+### 3. A thousand in real life
+
+A thousand is big enough to feel: a thousand steps is roughly seven hundred metres, a thousand paperclips fills a small jar, and a thousand days is nearly three years. Estimating with thousands means choosing a sensible bundle: count a hundred seeds, then imagine ten of those piles. Bundles turn an impossible count into a multiplication.
+
+**Try it**
+
+Estimate a thousand of something safe at home: count 100 grains of rice or 100 beads, then picture ten equal piles. Compare your pile's size with a jar or cup and check by filling it ten times.
+
+<details>
+<summary>Check your thinking</summary>
+
+Ten counted hundreds fill the container, confirming the estimate method; the answer names the bundle (100) and the multiplier (10), not a guessed total.
+
+</details>
+
+<a name="course-ks2-millions-read-and-compared"></a>
+## Key Stage 2 · Millions, read and compared
+
+<a name="course-ks2-millions-read-and-compared-lesson-1"></a>
+### 1. The place-value ladder to millions
+
+Places continue in threes: ones, tens, hundreds; then thousands, ten thousands, hundred thousands; then millions. One million is a thousand thousands, written 1 000 000 with six zeros. Grouping digits in threes from the right lets you read any size: each group gets its family name. 45 678 901 is forty-five million, six hundred seventy-eight thousand, nine hundred and one.
+
+**Try it**
+
+Write 7 006 040 and 123 456 789 in grouped form and say them aloud. Then write 'nine million, eighty thousand and six' as digits, keeping every empty place as a zero.
+
+<details>
+<summary>Check your thinking</summary>
+
+7 006 040 reads seven million, six thousand and forty; 123 456 789 reads one hundred twenty-three million, four hundred fifty-six thousand, seven hundred eighty-nine. The written form is 9 080 006 with zeros holding the missing places.
+
+</details>
+
+<a name="course-ks2-millions-read-and-compared-lesson-2"></a>
+### 2. Compare and order large numbers
+
+Compare by places, not by how long a number looks: more digits means larger, and with equal digits compare left to right until they differ. So 999 999 is smaller than 1 000 000 even though it is all nines, and 2 010 000 beats 2 009 999 at the ten-thousands place. Ordering a set means repeating that leftmost-difference test, not guessing from the leading digit alone.
+
+**Try it**
+
+Order 999 999, 1 000 001, 1 000 010, 9 999 999 and 10 000 000 from smallest to largest. Then make two different numbers with the same digits 1, 1, 0, 0, 0, 0, 0 whose difference is as small as possible.
+
+<details>
+<summary>Check your thinking</summary>
+
+Order: 999 999 &lt; 1 000 001 &lt; 1 000 010 &lt; 9 999 999 &lt; 10 000 000. With digits 1, 1, 0, 0, 0, 0, 0 the closest distinct pair is 1 000 001 and 1 000 010, differing by 9. State your pair and difference explicitly.
+
+</details>
+
+<a name="course-ks2-millions-read-and-compared-lesson-3"></a>
+### 3. Round large numbers sensibly
+
+Rounding chooses the nearest bundle: to the nearest million, look at the hundred-thousands digit; 1 499 999 rounds to 1 million while 1 500 000 rounds to 2 million. Headlines round for sense, not precision: a crowd of 48 712 becomes 'about 50 thousand'. Always say what you rounded to, because 'about 50 thousand' and 'about 49 thousand' carry different claims.
+
+**Try it**
+
+Round 3 450 000, 3 500 000 and 3 449 999 to the nearest million and to the nearest hundred thousand. Write one headline sentence for each using 'about', naming the bundle.
+
+<details>
+<summary>Check your thinking</summary>
+
+To nearest million: 3 million, 4 million, 3 million. To nearest hundred thousand: 3 500 000, 3 500 000, 3 400 000. Each headline names its bundle, and the half-way case 3 500 000 rounds up by convention.
+
+</details>
+
+<a name="course-ks2-how-big-is-a-million"></a>
+## Key Stage 2 · How big is a million?
+
+<a name="course-ks2-how-big-is-a-million-lesson-1"></a>
+### 1. A million seconds is eleven days
+
+Large numbers become real when converted into time. A million seconds is about 11.6 days; a billion seconds is about 31.7 years; a trillion seconds is about 31 700 years, longer than recorded history. The same three words that sound like neighbours on a page are separated by human lifetimes in seconds. Converting units is how you feel the gap between the bundles.
+
+**Try it**
+
+Compute seconds in a day (86 400), then divide 1 000 000 by it to check the 11.6 days. Do the same for a billion using days per year (365.25) and state both answers with units.
+
+<details>
+<summary>Check your thinking</summary>
+
+1 000 000 / 86 400 = 11.57 days; 1 000 000 000 / 86 400 / 365.25 = 31.69 years. Both answers carry units, and the billion is a thousand times the million, not 'a bit bigger'.
+
+</details>
+
+<a name="course-ks2-how-big-is-a-million-lesson-2"></a>
+### 2. A million things in front of you
+
+A million grains of rice fills roughly a large bucket; a million pencil dots at one per second takes eleven and a half days of non-stop drawing; a stadium of 100 000 people needs ten full stadiums to reach a million. Choosing a familiar container and counting a small sample turns 'a million' from a word into a picture you can argue with.
+
+**Try it**
+
+Count 100 grains of rice or 100 dots and measure their volume or area. Scale to a million by multiplying by 10 000, then name a container or space that size and check your scaling arithmetic.
+
+<details>
+<summary>Check your thinking</summary>
+
+Sample times 10 000 equals the million-scale measure, and the named container is plausible for that measure; the work shows the sample count, the multiplier and the unit conversion.
+
+</details>
+
+<a name="course-ks2-how-big-is-a-million-lesson-3"></a>
+### 3. Million, billion: not neighbours
+
+Each step on the short-scale ladder multiplies by a thousand, so a billion is a thousand millions and a trillion is a thousand billions. People hear 'million, billion, trillion' as a gentle sequence; the reality is three jumps of a thousand each. Drawing the ladder as repeated thousand-fold jumps, or as powers of ten with exponents 6, 9, 12, keeps the true distance visible.
+
+**Try it**
+
+Draw the ladder from thousand to trillion with each arrow labelled 'times 1000', and write the power of ten under each name. Then answer: how many millions fit in a trillion, and show the multiplication.
+
+<details>
+<summary>Check your thinking</summary>
+
+Ladder: 10^3, 10^6, 10^9, 10^12 with thousand-fold arrows; a trillion holds 1 000 000 millions because 10^12 / 10^6 = 10^6. The answer is a million millions, not a thousand.
+
+</details>
+
+<a name="course-ks2-share-one-whole"></a>
+## Key Stage 2 · Share one whole
+
+<a name="course-ks2-share-one-whole-lesson-1"></a>
 ### 1. Name equal parts
 
 A fraction counts equal parts of one whole. Fold a paper strip into four equal parts. Two of those parts together cover half the strip.
@@ -141,7 +316,7 @@ Shade four parts. Four eighths cover exactly half of the same whole strip.
 
 </details>
 
-<a name="course-ks2-lesson-2"></a>
+<a name="course-ks2-share-one-whole-lesson-2"></a>
 ### 2. Compare two shares
 
 Use equal-length strips to compare shares. One quarter is two eighths. Three eighths is therefore more than one quarter by one eighth.
@@ -157,7 +332,7 @@ Three quarters is six eighths. Six eighths exceeds five eighths by one eighth.
 
 </details>
 
-<a name="course-ks2-lesson-3"></a>
+<a name="course-ks2-share-one-whole-lesson-3"></a>
 ### 3. Scale a recipe
 
 A jug needs three quarters of a litre of water. For two jugs, add three quarters twice. Six quarters is one and a half litres.
@@ -174,9 +349,60 @@ Four lots of three eighths is twelve eighths. Eight eighths fill a litre, leavin
 </details>
 
 <a name="course-ks3"></a>
-## Key Stage 3 · From a pattern to a rule
+## Key Stage 3 · Billions, trillions and beyond
 
 <a name="course-ks3-lesson-1"></a>
+### 1. The short-scale naming ladder
+
+On the short scale used in modern English, each new name is a thousand times the last: million 10^6, billion 10^9, trillion 10^12, quadrillion 10^15, quintillion 10^18, sextillion 10^21, septillion 10^24, octillion 10^27, nonillion 10^30, decillion 10^33. The prefixes count thousands beyond the first: bi- means two thousand-groups, tri- three, and so on. Knowing the rule lets you name any power of ten that is a multiple of three without memorising a list.
+
+**Try it**
+
+Write 10^15, 10^21 and 10^33 in words and in digits with grouped threes. Then invent the name for 10^36 using the prefix rule and check it against the standard list (undecillion).
+
+<details>
+<summary>Check your thinking</summary>
+
+10^15 quadrillion, 10^21 sextillion, 10^33 decillion; 10^36 is undecillion because the prefix counts eleven thousand-groups beyond million. Digits show 15, 21 and 33 zeros grouped correctly.
+
+</details>
+
+<a name="course-ks3-lesson-2"></a>
+### 2. Long scale, old books and other languages
+
+Historically Britain used the long scale, where a billion meant a million millions (10^12) and a trillion meant 10^18; the UK officially switched to the short scale in 1974, and many European languages still use the long scale today. So a 'billion' in an old British book or a French newspaper may mean 10^12, a thousand times the modern English billion. Reading the date and language of a source is part of reading its numbers.
+
+**Try it**
+
+Take a sentence using 'billion' from an imagined 1900 British report and from a modern US report. Write both values in powers of ten, then state the factor between them and which convention each uses.
+
+<details>
+<summary>Check your thinking</summary>
+
+1900 British billion = 10^12 (long scale), modern US billion = 10^9 (short scale); factor 1000. The answer names both conventions and the switch date 1974 for the UK.
+
+</details>
+
+<a name="course-ks3-lesson-3"></a>
+### 3. Read, write and compare at any scale
+
+At any scale the same three skills apply: group digits in threes, name each group, and compare by exponent first then mantissa. 9.99 x 10^11 is still smaller than 1.0 x 10^12 despite the longer string of nines. When numbers arrive in mixed forms — words, digits, powers — convert everything to powers of ten before comparing, because that is the only form where size is obvious at a glance.
+
+**Try it**
+
+Convert 'three quadrillion', 2.5 x 10^15 and 999 999 999 999 999 to powers of ten, order them, and state the difference between the largest and smallest in standard form.
+
+<details>
+<summary>Check your thinking</summary>
+
+3 x 10^15, 2.5 x 10^15, 9.99999999999999 x 10^14; order smallest 9.99... x 10^14, then 2.5 x 10^15, then 3 x 10^15; difference 3 x 10^15 - 9.99999999999999 x 10^14 = 2.000000000000001 x 10^15, about 2 x 10^15.
+
+</details>
+
+<a name="course-ks3-from-a-pattern-to-a-rule"></a>
+## Key Stage 3 · From a pattern to a rule
+
+<a name="course-ks3-from-a-pattern-to-a-rule-lesson-1"></a>
 ### 1. Describe a growing pattern
 
 A pattern has 5, 8, 11 and 14 tiles in its first four rows. The increase of three tells us how to extend it. Row numbers start at one.
@@ -192,7 +418,7 @@ The fifth term is 22 and the sixth is 26. Each row adds four tiles.
 
 </details>
 
-<a name="course-ks3-lesson-2"></a>
+<a name="course-ks3-from-a-pattern-to-a-rule-lesson-2"></a>
 ### 2. Write the nth term
 
 For the 5, 8, 11 pattern, three times the row number gives 3, 6, 9. Add two each time. Row n therefore has 3n + 2 tiles.
@@ -208,7 +434,7 @@ The expression is 4n + 2. At row three, four times three plus two gives fourteen
 
 </details>
 
-<a name="course-ks3-lesson-3"></a>
+<a name="course-ks3-from-a-pattern-to-a-rule-lesson-3"></a>
 ### 3. Test membership
 
 To test whether 32 occurs in 3n + 2, solve 3n + 2 = 32. Subtract two then divide by three to get the whole-number row ten.
@@ -225,9 +451,111 @@ Subtracting two from 44 leaves 42. Dividing by four gives 10.5, which is not a w
 </details>
 
 <a name="course-ks4"></a>
-## GCSE / Key Stage 4 · Compare two linear prices
+## GCSE / Key Stage 4 · Standard form in calculations
 
 <a name="course-ks4-lesson-1"></a>
+### 1. Why standard form exists
+
+Standard form writes a number as a x 10^n with 1 &lt;= a &lt; 10, so size lives in the exponent and precision lives in the mantissa. It exists because zeros hide meaning: 0.0000000045 and 4500000000 are both unreadable at a glance, but 4.5 x 10^-9 and 4.5 x 10^9 are instantly comparable. Calculators show it as 4.5E9; the E is not a variable, it means 'times ten to the'.
+
+**Try it**
+
+Convert 0.0000000045, 4 500 000 000, 602 200 000 000 000 000 000 000 and 0.000 000 000 000 000 000 000 001 to standard form, then read each exponent aloud as an order of magnitude.
+
+<details>
+<summary>Check your thinking</summary>
+
+4.5 x 10^-9, 4.5 x 10^9, 6.022 x 10^23, 1 x 10^-24. Each mantissa lies in \[1, 10) and each exponent matches the decimal shift counted from the original number.
+
+</details>
+
+<a name="course-ks4-lesson-2"></a>
+### 2. Multiply, divide, add with care
+
+Multiplying adds exponents and multiplies mantissas: (3 x 10^4)(2 x 10^5) = 6 x 10^9. Dividing subtracts exponents: (6 x 10^9)/(2 x 10^3) = 3 x 10^6. Addition is the trap: you must align exponents first, so 3 x 10^4 + 2 x 10^5 = 0.3 x 10^5 + 2 x 10^5 = 2.3 x 10^5. After any operation, renormalise so the mantissa returns to \[1, 10).
+
+**Try it**
+
+Compute (4 x 10^7)(5 x 10^-3), (8 x 10^6)/(2 x 10^-2), and 7 x 10^5 + 6 x 10^4, renormalising each. Then explain in one sentence why adding exponents during addition would be wrong.
+
+<details>
+<summary>Check your thinking</summary>
+
+2 x 10^5, 4 x 10^8, 7.6 x 10^5. Adding exponents would multiply the numbers instead of summing them; addition needs a common power of ten, exactly like common denominators for fractions.
+
+</details>
+
+<a name="course-ks4-lesson-3"></a>
+### 3. Standard form with units and sanity checks
+
+Real quantities carry units, and standard form keeps them honest: a light-year is 9.46 x 10^15 m, a red blood cell is about 7 x 10^-6 m across. Before trusting a calculator answer, estimate the exponent by rounding mantissas to one digit; if the estimate and the display disagree by more than one power of ten, a key was mispressed. The exponent estimate is your safety net, not an optional extra.
+
+**Try it**
+
+Estimate then compute the number of seconds in 80 years (use 3.156 x 10^7 s per year) and the number of 7 x 10^-6 m cells laid end to end across 1 m. Compare estimate and computed exponent each time.
+
+<details>
+<summary>Check your thinking</summary>
+
+Seconds: about 2.5 x 10^9 (80 x 3.156 x 10^7 = 2.5248 x 10^9). Cells: about 1.4 x 10^5 (1 / 7 x 10^-6 = 1.42857 x 10^5). Estimates match computed exponents, confirming no miskeyed power.
+
+</details>
+
+<a name="course-ks4-orders-of-magnitude-and-estimates"></a>
+## GCSE / Key Stage 4 · Orders of magnitude and estimates
+
+<a name="course-ks4-orders-of-magnitude-and-estimates-lesson-1"></a>
+### 1. An order of magnitude is a factor of ten
+
+Two quantities differ by one order of magnitude when one is about ten times the other; 'within an order' means within a factor of ten either way. Fermi estimates aim for that accuracy, not digits: chain together assumptions you can defend, round each to one significant figure, and let the exponents do the work. A defensible wrong-by-three answer beats an undefensible exact-looking one.
+
+**Try it**
+
+Estimate the number of heartbeats in a human lifetime: state beats per minute, minutes per year and years, round each to one significant figure, and give the answer as a power of ten with your assumptions listed.
+
+<details>
+<summary>Check your thinking</summary>
+
+About 70/min x 5 x 10^5 min/yr x 80 yr = 2.8 x 10^9, so a few billion, order 10^9. Assumptions are listed and each rounded value is within a factor of two of reality.
+
+</details>
+
+<a name="course-ks4-orders-of-magnitude-and-estimates-lesson-2"></a>
+### 2. Sanity-check headlines and claims
+
+Large-number claims fail sanity checks constantly: 'a million pounds per second' is 3.15 x 10^13 per year, more than most national budgets; 'a billion grains of sand on one beach' is plausible, 'a billion beaches' grain-count on one beach' is not. Convert the claim into a familiar bundle, compare with a known quantity, and name the assumption that would have to be true for the claim to hold.
+
+**Try it**
+
+Sanity-check two claims: a person spending £1 000 every second for a year, and a library holding 10^12 books. Compute the yearly spend and compare the book count with world publishing output (about 10^6 new titles per year, order of magnitude).
+
+<details>
+<summary>Check your thinking</summary>
+
+Spend: 1000 x 3.156 x 10^7 = 3.156 x 10^10 pounds per year, tens of billions, implausible for a person. Books: 10^12 is a million years of world publishing at 10^6/yr, implausible for one library; both verdicts name the comparison quantity.
+
+</details>
+
+<a name="course-ks4-orders-of-magnitude-and-estimates-lesson-3"></a>
+### 3. Estimate with areas, volumes and rates
+
+Most Fermi problems reduce to area times density, volume times packing, or rate times time. A crowd estimate is area times people per square metre; a jar of sweets is volume times sweets per litre; a download is size divided by rate. Choosing the right decomposition is the skill; the arithmetic afterwards is one-significant-figure multiplication.
+
+**Try it**
+
+Estimate the number of people in a 100 m x 50 m field at 2 people per square metre, and the time to download 5 x 10^10 bytes at 2 x 10^7 bytes per second. Give both as orders of magnitude with the decomposition named.
+
+<details>
+<summary>Check your thinking</summary>
+
+Crowd: 5 x 10^3 m^2 x 2 = 1 x 10^4 people, order 10^4. Download: 5 x 10^10 / 2 x 10^7 = 2.5 x 10^3 s, about 42 minutes, order 10^3 seconds. Decompositions are area-times-density and size-divided-by-rate.
+
+</details>
+
+<a name="course-ks4-compare-two-linear-prices"></a>
+## GCSE / Key Stage 4 · Compare two linear prices
+
+<a name="course-ks4-compare-two-linear-prices-lesson-1"></a>
 ### 1. Build a cost model
 
 A bike hire costs £3 to start and £2 per hour. C = 3 + 2h gives the cost in pounds for h hours. The starting fee is the value at h = 0.
@@ -243,7 +571,7 @@ The second formula is C = 7 + h. At three hours the cost is £10.
 
 </details>
 
-<a name="course-ks4-lesson-2"></a>
+<a name="course-ks4-compare-two-linear-prices-lesson-2"></a>
 ### 2. Find a break-even point
 
 Two plans break even where their costs match. For fees 2 + 3h and 8 + h, the equation 2h = 6 gives h = 3. Both then cost £11.
@@ -259,7 +587,7 @@ Subtract h and then 3 to obtain h = 4. Both plans cost £11 at four hours.
 
 </details>
 
-<a name="course-ks4-lesson-3"></a>
+<a name="course-ks4-compare-two-linear-prices-lesson-3"></a>
 ### 3. Interpret the solution
 
 A crossing point alone does not say which plan is cheaper on either side. Substituting a time on each side checks that interpretation.
@@ -275,10 +603,112 @@ At two hours the first costs £7 and the second £9. At six hours they cost £15
 
 </details>
 
+<a name="course-ks4-tackle-higher-tier-exam-questions"></a>
+## GCSE / Key Stage 4 · Tackle higher-tier exam questions
+
+<a name="course-ks4-tackle-higher-tier-exam-questions-lesson-1"></a>
+### 1. Solve a linear–quadratic pair
+
+To solve a linear equation with a quadratic, substitute the linear expression into the quadratic. For y = x + 1 and x² + y² = 25, substitution gives x² + (x + 1)² = 25, so 2x² + 2x − 24 = 0, or x² + x − 12 = 0. Factorising, (x + 4)(x − 3) = 0, giving x = 3 or x = −4. This is a standard higher-tier skill across AQA, Edexcel and OCR.
+
+**Try it**
+
+Solve y = x − 2 together with x² + y² = 10. Give both solution pairs.
+
+<details>
+<summary>Check your thinking</summary>
+
+Substituting gives x² + (x − 2)² = 10, so 2x² − 4x − 6 = 0, or x² − 2x − 3 = 0. Factorising (x − 3)(x + 1) = 0 gives x = 3, y = 1 or x = −1, y = −3. Both satisfy x² + y² = 10.
+
+</details>
+
+<a name="course-ks4-tackle-higher-tier-exam-questions-lesson-2"></a>
+### 2. Use the sine and cosine rules
+
+For a triangle with sides a, b, c opposite angles A, B, C, the cosine rule is a² = b² + c² − 2bc cos A and the area is ½bc sin A. With b = 7, c = 8 and A = 60°, a² = 49 + 64 − 2 × 7 × 8 × 0.5 = 57, so a = √57 ≈ 7.55, and the area is ½ × 7 × 8 × sin 60° = 14√3 ≈ 24.2 square units.
+
+**Try it**
+
+A triangle has sides 6 cm and 8 cm with an included angle of 30°. Find the third side and the area, giving answers to 3 significant figures.
+
+<details>
+<summary>Check your thinking</summary>
+
+a² = 36 + 64 − 2 × 6 × 8 × cos 30° = 100 − 83.14 = 16.86, so a ≈ 4.11 cm. Area = ½ × 6 × 8 × sin 30° = 12.0 cm². The cosine rule finds the side; ½bc sin A finds the area.
+
+</details>
+
+<a name="course-ks4-tackle-higher-tier-exam-questions-lesson-3"></a>
+### 3. Calculate probabilities without replacement
+
+When items are not replaced, the second probability depends on the first. A bag holds 5 red and 3 blue counters; P(two reds) = 5/8 × 4/7 = 20/56 = 5/14. A tree diagram keeps the branches clear, and the probabilities on each pair of branches multiply.
+
+**Try it**
+
+A bag holds 4 green and 6 yellow beads. Two are drawn without replacement. Find the probability that both are green, and the probability of one of each colour.
+
+<details>
+<summary>Check your thinking</summary>
+
+P(two green) = 4/10 × 3/9 = 12/90 = 2/15. P(one of each) = P(GY) + P(YG) = 4/10 × 6/9 + 6/10 × 4/9 = 24/90 + 24/90 = 48/90 = 8/15. The three outcomes (GG, one each, YY) sum to 1.
+
+</details>
+
 <a name="course-post16"></a>
-## Post-16 · Model change with a derivative
+## Post-16 · Named giants and combinatorial explosion
 
 <a name="course-post16-lesson-1"></a>
+### 1. Factorials outrun exponentials
+
+Shuffling a 52-card deck has 52! outcomes, about 8.07 x 10^67; 100! is about 9.33 x 10^157. Factorials grow faster than any fixed-base exponential because each step multiplies by a growing number, not a constant. This is why brute-force search dies on permutations: adding one more item multiplies the work by the new count, so problems explode past any computer long before they look large.
+
+**Try it**
+
+Compute 10!, 20! and the ratio 20!/10! as powers of ten (use a calculator or Stirling's approximation). Then state how many times more work 21 items cost than 20, and 52 items than 51.
+
+<details>
+<summary>Check your thinking</summary>
+
+10! = 3.63 x 10^6, 20! = 2.43 x 10^18, ratio about 6.7 x 10^11. One more item costs a factor of 21 at 20 items and 52 at 51 items; the multiplier grows with the problem, which is the explosion.
+
+</details>
+
+<a name="course-post16-lesson-2"></a>
+### 2. Googol, googolplex and honest limits
+
+A googol is 10^100, already more than the estimated 10^80 atoms in the observable universe. A googolplex is 10^googol, a 1 followed by a googol zeros: writing its digits would need more space than the universe contains particles. Graham's number, from a Ramsey-theory proof, is so far beyond a googolplex that even the number of digits in it is unknowably large. Named giants are useful as boundaries: they mark where physical representation ends and pure notation begins.
+
+**Try it**
+
+Compare a googol with the atom estimate 10^80 as a ratio, and explain why a googolplex cannot be written out in full in this universe. Then state what kind of mathematical object Graham's number is (an upper bound in a proof), not a measured quantity.
+
+<details>
+<summary>Check your thinking</summary>
+
+Googol / 10^80 = 10^20, a hundred billion billion times the atoms. A googolplex needs 10^100 digit positions, vastly more than 10^80 particles to store them. Graham's number is a proof upper bound, defined by recursive notation, not by counting anything physical.
+
+</details>
+
+<a name="course-post16-lesson-3"></a>
+### 3. Large numbers as proof tools
+
+Mathematicians meet giants as bounds, not measurements: the Shannon number 10^120 estimates chess game-tree complexity; Skewes' number and TREE(3) arise where a theorem guarantees a threshold exists but cannot locate it small. Working with such numbers means manipulating their notation — towers, arrows, recursion — and comparing growth rates, because decimal expansion is meaningless at that scale. The skill is ordering functions by growth, not counting zeros.
+
+**Try it**
+
+Order these by growth as n increases: 2^n, n!, n^n, and a tower of ten 2s (fixed). Then explain why 10^120 (Shannon) is a complexity estimate rather than a count of played games, and what 'upper bound' guarantees in a proof.
+
+<details>
+<summary>Check your thinking</summary>
+
+For growing n: 2^n &lt; n! &lt; n^n; the fixed tower is a constant and eventually smallest. Shannon's 10^120 bounds possible game trees, not actual games; an upper bound guarantees the true value is at most that, which is enough for existence proofs even when far from tight.
+
+</details>
+
+<a name="course-post16-model-change-with-a-derivative"></a>
+## Post-16 · Model change with a derivative
+
+<a name="course-post16-model-change-with-a-derivative-lesson-1"></a>
 ### 1. Estimate a gradient
 
 If displacement is s(t) = t² metres, the average rate from 2 to 3 seconds is (9 − 4) / (3 − 2) = 5 m/s. This is the gradient of a chord.
@@ -294,7 +724,7 @@ Displacement changes from 4 to 4.41 m in 0.1 s, giving 4.1 m/s. A shorter interv
 
 </details>
 
-<a name="course-post16-lesson-2"></a>
+<a name="course-post16-model-change-with-a-derivative-lesson-2"></a>
 ### 2. Take a limit
 
 Starting at time t, the average rate over h seconds is ((t + h)² − t²) / h. For non-zero h this simplifies to 2t + h. Its limit as h tends to zero is 2t.
@@ -310,7 +740,7 @@ The quotient simplifies to 6t + 3h, tending to 6t. At two seconds the rate is 12
 
 </details>
 
-<a name="course-post16-lesson-3"></a>
+<a name="course-post16-model-change-with-a-derivative-lesson-3"></a>
 ### 3. Interpret a stationary point
 
 For height y = 12t − 2t², the derivative is 12 − 4t. A stationary point occurs at t = 3; the gradient changes from positive to negative there.
@@ -323,6 +753,108 @@ For y = 8t − t², find the time and height at the stationary point. Explain wh
 <summary>Check your thinking</summary>
 
 The derivative 8 − 2t vanishes at t = 4. Then y = 16. The gradient is positive before four and negative after, so height is maximal there.
+
+</details>
+
+<a name="course-post16-accumulate-change-with-an-integral"></a>
+## Post-16 · Accumulate change with an integral
+
+<a name="course-post16-accumulate-change-with-an-integral-lesson-1"></a>
+### 1. Reverse a derivative
+
+Integration reverses differentiation. The power rule gives ∫xⁿ dx = xⁿ⁺¹/(n + 1) + C for n ≠ −1, where C is an arbitrary constant. So ∫(6x² + 4x) dx = 2x³ + 2x² + C; differentiating returns 6x² + 4x. Antiderivatives of this kind are the start of AP Calculus AB.
+
+**Try it**
+
+Find ∫(3x² − 2x + 5) dx, and check your answer by differentiating it.
+
+<details>
+<summary>Check your thinking</summary>
+
+∫(3x² − 2x + 5) dx = x³ − x² + 5x + C. Differentiating gives 3x² − 2x + 5, confirming the result. The constant C is needed because any constant differentiates to zero.
+
+</details>
+
+<a name="course-post16-accumulate-change-with-an-integral-lesson-2"></a>
+### 2. Evaluate a definite integral
+
+The definite integral ∫ₐᵇ f(x) dx = F(b) − F(a), where F is any antiderivative; this is the Fundamental Theorem of Calculus. It gives the signed area under the curve. For example ∫₁³ 2x dx = \[x²\]₁³ = 9 − 1 = 8, matching the trapezium area ½(2 + 6) × 2 = 8.
+
+**Try it**
+
+Evaluate ∫₀² 3x² dx and interpret it as an area.
+
+<details>
+<summary>Check your thinking</summary>
+
+∫₀² 3x² dx = \[x³\]₀² = 8 − 0 = 8. Since 3x² ≥ 0 on \[0, 2\], this is the area under the curve, 8 square units.
+
+</details>
+
+<a name="course-post16-accumulate-change-with-an-integral-lesson-3"></a>
+### 3. Find a volume of revolution
+
+Rotating y = f(x) about the x-axis from a to b sweeps a solid of volume V = π∫ₐᵇ y² dx (the disk method). For y = x from 0 to 3, V = π∫₀³ x² dx = π\[x³/3\]₀³ = 9π ≈ 28.3 cubic units, which agrees with the cone formula ⅓πr²h = ⅓π × 9 × 3 = 9π. Disk-method volumes appear in AP Calculus AB; BC extends integration further.
+
+**Try it**
+
+The line y = 2x from x = 0 to x = 2 is rotated about the x-axis. Find the volume of the solid, leaving π in your answer, and check it against the cone formula.
+
+<details>
+<summary>Check your thinking</summary>
+
+V = π∫₀² (2x)² dx = π∫₀² 4x² dx = π\[4x³/3\]₀² = 32π/3 ≈ 33.5 cubic units. The cone has r = 4 and h = 2, so ⅓π × 16 × 2 = 32π/3, confirming the answer.
+
+</details>
+
+<a name="course-post16-prepare-for-the-sat-and-act-us"></a>
+## Post-16 · Prepare for the SAT and ACT (US)
+
+<a name="course-post16-prepare-for-the-sat-and-act-us-lesson-1"></a>
+### 1. Solve linear systems in context
+
+The SAT's Heart of Algebra section tests linear equations and systems in real US contexts. A taxi charges $3.00 to start plus $2.50 per mile, so cost C = 3 + 2.5m. With $28.00, 2.5m = 25 gives m = 10 miles. The ACT covers the same algebra under its elementary and intermediate algebra categories.
+
+**Try it**
+
+A rideshare charges a $4.00 base fare plus $1.75 per mile. You have $25.00. Write the cost equation and find the greatest whole number of miles you can travel.
+
+<details>
+<summary>Check your thinking</summary>
+
+C = 4 + 1.75m. Setting 4 + 1.75m ≤ 25 gives 1.75m ≤ 21, so m ≤ 12. The greatest whole number of miles is 12, costing 4 + 1.75 × 12 = $25.00 exactly.
+
+</details>
+
+<a name="course-post16-prepare-for-the-sat-and-act-us-lesson-2"></a>
+### 2. Analyze percentages and averages
+
+The SAT's Problem Solving and Data Analysis section uses percentages, ratios and statistics. Percent change is (new − old) / old × 100: a jacket falling from $80 to $60 is a 20/80 × 100 = 25% decrease. The mean of 72, 85, 90, 68 and 80 is 395 / 5 = 79. The ACT tests the same ideas in its data-analysis questions.
+
+**Try it**
+
+A phone plan rises from $50 to $65 per month. Find the percent increase. Then find the mean and median of the five test scores 88, 72, 95, 80, 85.
+
+<details>
+<summary>Check your thinking</summary>
+
+Percent increase = (65 − 50) / 50 × 100 = 15/50 × 100 = 30%. Ordered scores: 72, 80, 85, 88, 95; the median is 85 and the mean is 420 / 5 = 84. Mean and median can differ when data are skewed.
+
+</details>
+
+<a name="course-post16-prepare-for-the-sat-and-act-us-lesson-3"></a>
+### 3. Work with quadratics and functions
+
+The SAT's Passport to Advanced Math section covers quadratics and functions. The equation x² − 5x + 6 = 0 factors as (x − 2)(x − 3) = 0, giving roots x = 2 and x = 3; the vertex is at x = 2.5, y = −0.25. The ACT adds plane geometry and trigonometry, while AP courses such as AP Calculus AB/BC are separate subject-specific exams rather than admissions tests.
+
+**Try it**
+
+Solve x² − 7x + 12 = 0 and find the coordinates of the vertex of y = x² − 7x + 12. State whether the vertex is a minimum or a maximum.
+
+<details>
+<summary>Check your thinking</summary>
+
+Factoring (x − 3)(x − 4) = 0 gives roots x = 3 and x = 4. The vertex is at x = 3.5, y = 3.5² − 7 × 3.5 + 12 = 12.25 − 24.5 + 12 = −0.25, so (3.5, −0.25). Since the x² coefficient is positive, it is a minimum.
 
 </details>
 
@@ -389,6 +921,312 @@ For (0,1), (1,1), (2,7), the line is y = 3x. At x = 1 the two predictions are 2 
 
 </details>
 
+<a name="course-undergrad-real-analysis-limits-with-epsilon-and-delta"></a>
+## Undergraduate · Real analysis: limits with epsilon and delta
+
+<a name="course-undergrad-real-analysis-limits-with-epsilon-and-delta-lesson-1"></a>
+### 1. Completeness is the axiom that does work
+
+The rationals have limits missing: a sequence of rationals can approach sqrt(2) and converge nowhere in Q. Completeness of R, every non-empty bounded-above set has a least upper bound, is what guarantees the limit exists. From supremum alone follow the monotone convergence theorem, the nested-interval property and Bolzano-Weierstrass. Analysis is the study of what completeness buys you.
+
+**Try it**
+
+Prove that a bounded monotone sequence converges, using the supremum of its set of values as the candidate limit and an epsilon argument. Then give a bounded sequence in Q with no limit in Q and identify the missing supremum in R.
+
+<details>
+<summary>Check your thinking</summary>
+
+The proof shows \|a_n - sup\| &lt; epsilon eventually by the defining property of sup; the Q example, such as decimal truncations of sqrt(2), has supremum sqrt(2) in R but none in Q.
+
+</details>
+
+<a name="course-undergrad-real-analysis-limits-with-epsilon-and-delta-lesson-2"></a>
+### 2. Continuity, uniform continuity, compactness
+
+Continuity at a point lets delta depend on the point; uniform continuity forces one delta for the whole domain. On a compact domain the two coincide: continuous implies uniformly continuous, and the image of compact is compact, giving the extreme value theorem. Heine-Borel characterises compact subsets of R^n as exactly the closed and bounded ones, which fails in infinite dimensions.
+
+**Try it**
+
+Show f(x) = 1/x is continuous but not uniformly continuous on (0,1) by exhibiting epsilon and points arbitrarily close with images far apart. Then prove continuous-on-\[0,1\] implies uniformly continuous using a finite subcover of the delta-balls.
+
+<details>
+<summary>Check your thinking</summary>
+
+The counterexample uses x, y near 0 with \|x-y\| small but \|1/x - 1/y\| large; the compact proof extracts a finite subcover and takes half the minimum delta, exactly the standard argument.
+
+</details>
+
+<a name="course-undergrad-real-analysis-limits-with-epsilon-and-delta-lesson-3"></a>
+### 3. Cauchy sequences and constructing the reals
+
+A Cauchy sequence demands its own terms eventually cluster, without naming a limit; in a complete space that is equivalent to convergence. The reals can be built as equivalence classes of Cauchy rationals, or as Dedekind cuts, and both constructions satisfy the supremum axiom. Knowing the construction tells you which properties are definitional and which are theorems.
+
+**Try it**
+
+Prove every convergent sequence is Cauchy, and that a Cauchy sequence with a convergent subsequence converges to the same limit. Then state why the second fact plus Bolzano-Weierstrass gives completeness of R from the nested-interval property.
+
+<details>
+<summary>Check your thinking</summary>
+
+Both proofs use the triangle inequality with epsilon/2; the synthesis notes boundedness gives a convergent subsequence, and Cauchy plus one convergent subsequence forces the whole sequence.
+
+</details>
+
+<a name="course-undergrad-groups-rings-and-fields"></a>
+## Undergraduate · Groups, rings and fields
+
+<a name="course-undergrad-groups-rings-and-fields-lesson-1"></a>
+### 1. Groups and Lagrange's theorem
+
+A group is a set with an associative product, identity and inverses; symmetry is the motivating example. Cosets of a subgroup partition the group into equal-sized pieces, so the subgroup's order divides the group's order: Lagrange's theorem. Hence an element's order divides the group order, and a group of prime order is cyclic. Structure theorems start by counting.
+
+**Try it**
+
+List the cosets of {0, 2, 4} in Z/6 and verify equal sizes. Then prove a group of order 7 has no non-trivial proper subgroup, and exhibit all groups of order 4 up to isomorphism.
+
+<details>
+<summary>Check your thinking</summary>
+
+Two cosets of size 3; order 7 prime forces subgroup orders 1 or 7; order 4 gives Z/4 and the Klein four-group, distinguished by element orders.
+
+</details>
+
+<a name="course-undergrad-groups-rings-and-fields-lesson-2"></a>
+### 2. Rings, ideals and quotients
+
+A ring adds a second operation distributing over the first; ideals are the subsets that absorb multiplication, exactly the kernels of ring homomorphisms. Quotienting by an ideal collapses it to zero and produces a new ring: Z/nZ is Z modulo nZ. Fields are rings where every non-zero element is invertible, equivalently rings with only the trivial ideals.
+
+**Try it**
+
+Show nZ is an ideal of Z and that Z/nZ is a field exactly when n is prime. Then find the kernel of the evaluation map R\[x\] -&gt; R at x = 2 and identify the quotient ring.
+
+<details>
+<summary>Check your thinking</summary>
+
+Primality gives inverses via Bezout; composites give zero divisors. The kernel is (x-2) and the quotient is R by the first isomorphism theorem.
+
+</details>
+
+<a name="course-undergrad-groups-rings-and-fields-lesson-3"></a>
+### 3. Field extensions and why the quintic resists
+
+Adjoining roots builds field extensions, and the degree of the extension measures how much was added. Galois theory matches intermediate fields to subgroups of the symmetry group of the roots; a polynomial is solvable by radicals exactly when its Galois group is a solvable group. The general quintic has symmetric group S5, which is not solvable, so no radical formula exists: Abel-Ruffini, explained structurally.
+
+**Try it**
+
+Compute the degree of Q(sqrt(2), sqrt(3)) over Q and list its intermediate fields. Then state the Galois correspondence for x^3 - 2 over Q and explain which subgroup property decides radical solvability.
+
+<details>
+<summary>Check your thinking</summary>
+
+Degree 4 with intermediate fields Q(sqrt(2)), Q(sqrt(3)), Q(sqrt(6)); the cubic's Galois group is S3, solvable, so radicals suffice; solvability of the group, not degree alone, is the criterion.
+
+</details>
+
+<a name="course-undergrad-linear-algebra-spectra-and-decompositions"></a>
+## Undergraduate · Linear algebra: spectra and decompositions
+
+<a name="course-undergrad-linear-algebra-spectra-and-decompositions-lesson-1"></a>
+### 1. Eigenvalues and the spectral theorem
+
+An eigenvector is a direction the operator only stretches. Real symmetric matrices are orthogonally diagonalisable: the spectral theorem gives an orthonormal eigenbasis with real eigenvalues, which is why quadratic forms, covariance matrices and vibration modes all reduce to axes. In infinite dimensions the analogue holds for compact self-adjoint operators, with eigenvalues accumulating only at zero.
+
+**Try it**
+
+Diagonalise \[\[2,1\],\[1,2\]\] orthogonally and verify A = Q lambda Q^T. Then explain why a non-symmetric matrix can fail to have an eigenbasis, giving a 2x2 example with a repeated eigenvalue and one eigenvector.
+
+<details>
+<summary>Check your thinking</summary>
+
+Eigenvalues 3 and 1 with orthonormal eigenvectors (1,1)/sqrt(2) and (1,-1)/sqrt(2); the shear \[\[1,1\],\[0,1\]\] has eigenvalue 1 twice but a one-dimensional eigenspace.
+
+</details>
+
+<a name="course-undergrad-linear-algebra-spectra-and-decompositions-lesson-2"></a>
+### 2. SVD: every matrix has axes
+
+The singular value decomposition writes any real m-by-n matrix as U Sigma V^T with orthogonal U, V and non-negative diagonal Sigma: every linear map is rotate, stretch along axes, rotate. Singular values are square roots of eigenvalues of A^T A, and the best rank-k approximation in operator or Frobenius norm is the truncated SVD (Eckart-Young). This is the mathematics behind compression, PCA and recommender systems.
+
+**Try it**
+
+Compute the SVD of \[\[3,0\],\[0,2\]\] and of \[\[2,1\],\[1,2\]\], then state the best rank-1 approximation of the second and its error in Frobenius norm. Explain why truncation is optimal, citing the theorem.
+
+<details>
+<summary>Check your thinking</summary>
+
+First SVD is already diagonal with singular values 3, 2; second has singular values 3 and 1 with eigenvectors (1,1)/sqrt(2) and (1,-1)/sqrt(2); best rank-1 is (3/2)\[\[1,1\],\[1,1\]\] with Frobenius error 1, the discarded singular value, by Eckart-Young.
+
+</details>
+
+<a name="course-undergrad-linear-algebra-spectra-and-decompositions-lesson-3"></a>
+### 3. Conditioning: when answers are fragile
+
+The condition number sigma_max / sigma_min measures how much a matrix amplifies relative input error; near-singular matrices make solved systems unreliable regardless of algorithm. Rank-nullity, dim ker + dim im = n, tells you what is lost when rank drops. Numerical linear algebra is the study of doing exact mathematics in inexact arithmetic, and conditioning is its central diagnostic.
+
+**Try it**
+
+Compute the condition number of \[\[1,1\],\[1,1+1e-8\]\] and solve Ax = b for b = (2, 2+1e-8) and a perturbed b; compare solution changes with the condition number's prediction. State rank-nullity for a 3x5 matrix of rank 2.
+
+<details>
+<summary>Check your thinking</summary>
+
+Condition number about 4e8; tiny b perturbations swing x enormously, matching the bound; nullity 3 and image dimension 2 sum to 5.
+
+</details>
+
+<a name="course-undergrad-probability-from-measures-to-martingales"></a>
+## Undergraduate · Probability: from measures to martingales
+
+<a name="course-undergrad-probability-from-measures-to-martingales-lesson-1"></a>
+### 1. Probability is measure with total mass one
+
+A probability space is a set, a sigma-algebra of events, and a countably additive measure of total mass one; random variables are measurable functions and expectation is their integral. This framing makes limit theorems statements about integrals: monotone and dominated convergence become tools for swapping limits and expectations. Sigma-algebras encode information, which is why conditioning is projection onto a sub-sigma-algebra.
+
+**Try it**
+
+Verify that the Borel sigma-algebra on \[0,1\] with Lebesgue measure is a probability space, and write E\[X\] for X(omega) = omega as an integral. Then explain why 'the information at time n' is modelled as a sigma-algebra rather than a number.
+
+<details>
+<summary>Check your thinking</summary>
+
+Countable additivity and mass one hold; E\[X\] = integral_0^1 omega d omega = 1/2; a sigma-algebra lists exactly which events are distinguishable, capturing information as resolvability.
+
+</details>
+
+<a name="course-undergrad-probability-from-measures-to-martingales-lesson-2"></a>
+### 2. Limit theorems with their hypotheses
+
+The strong law says sample means converge almost surely to the expectation for i.i.d. integrable variables; the central limit theorem says scaled fluctuations converge in distribution to a normal when variance is finite. Neither holds without its hypotheses: heavy tails with infinite variance give stable-law limits instead. Knowing the failure cases is what separates using theorems from trusting slogans.
+
+**Try it**
+
+State the CLT precisely for i.i.d. X_i with mean mu and variance sigma^2, and give a distribution where it fails (Cauchy). Simulate or reason about sample means of Cauchy variables and explain why they do not concentrate.
+
+<details>
+<summary>Check your thinking</summary>
+
+sqrt(n)(mean - mu)/sigma converges in distribution to N(0,1); Cauchy sample means are again Cauchy for every n, so no concentration, because the variance hypothesis fails.
+
+</details>
+
+<a name="course-undergrad-probability-from-measures-to-martingales-lesson-3"></a>
+### 3. Martingales and optional stopping
+
+A martingale is a fair game: the conditional expectation of the next value, given the past, is the present value. Martingale convergence and optional stopping theorems turn fairness into powerful bounds, but optional stopping needs hypotheses: bounded stopping time, or bounded increments plus integrability of the stopping time. The doubling strategy in a fair casino 'wins' only by violating those hypotheses with unbounded stakes.
+
+**Try it**
+
+Show simple symmetric random walk is a martingale, and state the optional stopping theorem with bounded stopping time. Then explain precisely which hypothesis the martingale betting strategy breaks and why its expected gain is still zero at any bounded horizon.
+
+<details>
+<summary>Check your thinking</summary>
+
+E\[S_{n+1} \| F_n\] = S_n; optional stopping gives E\[M_T\] = E\[M_0\] for bounded T; doubling needs unbounded stakes and unbounded time, so the theorem's hypotheses fail and no contradiction arises.
+
+</details>
+
+<a name="course-undergrad-topology-continuity-without-distance"></a>
+## Undergraduate · Topology: continuity without distance
+
+<a name="course-undergrad-topology-continuity-without-distance-lesson-1"></a>
+### 1. Open sets are the primitive
+
+A topology lists which subsets are open, closed under arbitrary unions and finite intersections; continuity becomes 'preimages of open sets are open', with no metric needed. Bases generate topologies economically: intervals generate the usual topology on R. Different topologies on the same set give different mathematics, which is the point of the abstraction.
+
+**Try it**
+
+Verify the usual topology on R satisfies the axioms, and show the Zariski-style cofinite topology on an infinite set also does. Then prove a function is continuous in the open-set sense exactly when it is epsilon-delta continuous for metric spaces.
+
+<details>
+<summary>Check your thinking</summary>
+
+Unions and finite intersections of open intervals are open; cofinite sets satisfy the axioms because complements turn unions into intersections; the equivalence proof translates balls to open sets both ways.
+
+</details>
+
+<a name="course-undergrad-topology-continuity-without-distance-lesson-2"></a>
+### 2. Compactness and connectedness as invariants
+
+Compactness (every open cover has a finite subcover) and connectedness (no split into two disjoint non-empty opens) survive continuous maps, so they distinguish spaces: \[0,1\] is compact and connected, (0,1) is connected but not compact, and a two-point discrete space is neither connected nor homeomorphic to an interval. Invariants are how topology proves spaces are different without coordinates.
+
+**Try it**
+
+Prove the continuous image of a compact space is compact, and use it to show there is no continuous surjection from \[0,1\] onto a discrete two-point space. Then show (0,1) is not compact by exhibiting an open cover with no finite subcover.
+
+<details>
+<summary>Check your thinking</summary>
+
+Pull back a cover, extract finite subcover, push forward; a surjection onto discrete two points would split \[0,1\] into two disjoint non-empty opens, contradicting connectedness; the cover (1/n, 1-1/n) has no finite subcover.
+
+</details>
+
+<a name="course-undergrad-topology-continuity-without-distance-lesson-3"></a>
+### 3. Loops and the fundamental group
+
+The fundamental group records loops up to continuous deformation, with concatenation as product. The circle's group is Z, counting winding; a simply connected space has trivial group. Because continuous maps induce group homomorphisms, algebra detects topology: a retraction of the disc onto its circle would give an impossible homomorphism, proving Brouwer's fixed-point theorem in dimension two.
+
+**Try it**
+
+Compute the fundamental group of the circle and of the figure-eight (free group on two generators, state it). Then explain the retraction argument: why a continuous map disc -&gt; circle fixing the circle cannot exist, using the induced homomorphism on pi_1.
+
+<details>
+<summary>Check your thinking</summary>
+
+pi_1(S^1) = Z; figure-eight is F2; a retraction would make the inclusion-induced map Z -&gt; 0 -&gt; Z the identity, impossible since it factors through the trivial group.
+
+</details>
+
+<a name="course-undergrad-number-theory-primes-congruences-and-rsa"></a>
+## Undergraduate · Number theory: primes, congruences and RSA
+
+<a name="course-undergrad-number-theory-primes-congruences-and-rsa-lesson-1"></a>
+### 1. Congruences and Euler's theorem
+
+Working modulo n turns integers into a finite ring; units are the classes coprime to n, forming a group of order phi(n). Euler's theorem, a^phi(n) = 1 mod n for coprime a, follows from Lagrange applied to that group, with Fermat's little theorem as the prime case. The Chinese remainder theorem decomposes Z/nZ into prime-power pieces, which is how computations stay small.
+
+**Try it**
+
+Compute 7^222 mod 10 using Euler's theorem, and solve x = 2 mod 3, x = 3 mod 5 with the Chinese remainder theorem. State phi(10) and why 7 is a unit mod 10.
+
+<details>
+<summary>Check your thinking</summary>
+
+phi(10) = 4, 222 = 4*55 + 2, so 7^222 = 7^2 = 49 = 9 mod 10; CRT gives x = 8 mod 15; gcd(7,10) = 1 makes 7 a unit.
+
+</details>
+
+<a name="course-undergrad-number-theory-primes-congruences-and-rsa-lesson-2"></a>
+### 2. RSA: correctness and where hardness lives
+
+RSA picks n = pq and exponents e, d with ed = 1 mod phi(n); encryption m^e and decryption m^d recover m because ed = 1 + k phi(n) and Euler's theorem handles coprime m, with the CRT covering the rest. Security rests on factoring n being hard, not on the exponent arithmetic being secret. Knowing the correctness proof tells you exactly which assumptions a break would violate.
+
+**Try it**
+
+With p = 5, q = 11, e = 3, compute n, phi(n), d and encrypt/decrypt m = 7 by hand. Then verify the edge case m = 5 (not coprime to n) still decrypts correctly, and explain via CRT.
+
+<details>
+<summary>Check your thinking</summary>
+
+n = 55, phi = 40, d = 27 since 3*27 = 81 = 1 mod 40; 7^3 = 343 = 13 mod 55; 13^27 mod 55 = 7; m = 5 works because modulo 5 both sides are 0 and modulo 11 Euler applies, CRT reassembles.
+
+</details>
+
+<a name="course-undergrad-number-theory-primes-congruences-and-rsa-lesson-3"></a>
+### 3. How primes thin out
+
+Euclid's proof shows infinitely many primes; the prime number theorem quantifies their density: pi(x) ~ x / ln x, so near x the chance a random integer is prime is about 1 / ln x. The Riemann hypothesis, that all non-trivial zeros of the zeta function have real part one half, is equivalent to the sharpest error bound for that approximation. Distribution of primes is where analysis and arithmetic meet.
+
+**Try it**
+
+Use the prime number theorem to estimate primes below 10^6 and below 10^9, and compare with the known values 78 498 and 50 847 534. Then state what the Riemann hypothesis would improve about the estimate, in one precise sentence.
+
+<details>
+<summary>Check your thinking</summary>
+
+10^6 / ln 10^6 = 72 382 and 10^9 / ln 10^9 = 48 254 942, both undercounts of the right order; RH gives error O(sqrt(x) ln x) for pi(x) versus the weaker unconditional bounds.
+
+</details>
+
 <a name="course-masters"></a>
 ## Master’s · Inverse problems when a sensor nearly loses a direction
 
@@ -449,6 +1287,312 @@ Compare the feasible intervals for x₂ on both designs. Write a memo recommendi
 <summary>Check your thinking</summary>
 
 Old feasible interval: \[0.01, 0.03\]/0.01 = \[1, 3\]. New: \[0.19, 0.21\]/0.10 = \[1.9, 2.1\]. The redesigned raw estimate meets the stated bound here. Ridge can reduce random-error gain but introduces bias and cannot guarantee the same bound under these assumptions. A defensible memo assesses gain-calibration error, saturation or changed noise under real operating conditions, and specifies a measurement to test its chosen risk.
+
+</details>
+
+<a name="course-masters-measure-theory-and-lebesgue-integration"></a>
+## Master’s · Measure theory and Lebesgue integration
+
+<a name="course-masters-measure-theory-and-lebesgue-integration-lesson-1"></a>
+### 1. Why Riemann is not enough
+
+The indicator of the rationals in \[0,1\] is nowhere continuous, hence not Riemann integrable, yet as a Lebesgue integral it is zero because Q is null. Lebesgue integration partitions the range instead of the domain, summing value times measure of level set, which makes limits and integrals commute under mild hypotheses. Completeness of L^p spaces then gives analysis a Banach-space setting Riemann never had.
+
+**Try it**
+
+Show the rationals in \[0,1\] have measure zero by covering them with intervals of total length epsilon. Then compute the Lebesgue integral of the Dirichlet function and explain why L^1 completeness matters for taking limits of functions.
+
+<details>
+<summary>Check your thinking</summary>
+
+Enumerate rationals, cover q_n by length epsilon/2^n, total epsilon; the integral is 0 since the function is 0 almost everywhere; completeness lets Cauchy sequences of functions converge to a function in the space.
+
+</details>
+
+<a name="course-masters-measure-theory-and-lebesgue-integration-lesson-2"></a>
+### 2. The convergence theorems and their hypotheses
+
+Monotone convergence allows swapping limit and integral for increasing non-negative sequences; Fatou gives an inequality without monotonicity; dominated convergence allows the swap when an integrable envelope bounds the sequence almost everywhere. Each hypothesis is load-bearing: moving spikes of height n and width 1/n converge pointwise to zero but keep integral one, violating domination.
+
+**Try it**
+
+State all three theorems precisely, then analyse f_n = n on (0, 1/n) and 0 elsewhere: pointwise limit, integrals, and which theorem's hypothesis fails. Construct a case where monotone convergence applies but dominated convergence does not.
+
+<details>
+<summary>Check your thinking</summary>
+
+f_n -&gt; 0 pointwise, integrals all 1, no integrable envelope exists so DCT fails; an increasing sequence with unbounded supremum integral (e.g. f_n = n on (0,1)) uses MCT with infinite limit where no dominating function exists.
+
+</details>
+
+<a name="course-masters-measure-theory-and-lebesgue-integration-lesson-3"></a>
+### 3. Product measures, Fubini and Tonelli
+
+On product spaces, Tonelli says non-negative measurable functions integrate in either order; Fubini says integrable functions do too, with equality. Without integrability the iterated integrals can differ, so checking the hypothesis is part of the computation, not bureaucracy. These theorems are the licence behind swapping sums and integrals throughout probability and PDE.
+
+**Try it**
+
+State Tonelli and Fubini with hypotheses, then evaluate integral over \[0,1\]^2 of (x^2 - y^2)/(x^2 + y^2)^2 iterated both ways to see the failure when integrability is absent (or cite the standard counterexample and verify its iterated values).
+
+<details>
+<summary>Check your thinking</summary>
+
+Tonelli: non-negative measurable, either order equal possibly infinite; Fubini: integrable on product, both orders equal finite; the standard counterexample gives iterated values +pi/4 and -pi/4, showing non-integrability.
+
+</details>
+
+<a name="course-masters-functional-analysis-spaces-and-operators"></a>
+## Master’s · Functional analysis: spaces and operators
+
+<a name="course-masters-functional-analysis-spaces-and-operators-lesson-1"></a>
+### 1. Banach and Hilbert spaces
+
+A Banach space is a complete normed vector space; a Hilbert space adds an inner product, giving geometry: orthogonality, projections, orthonormal bases. L^p and ell^p are Banach for 1 &lt;= p &lt;= infinity, Hilbert only at p = 2; C\[0,1\] with sup norm is Banach but not Hilbert. Infinite dimensions break finite-dimensional intuitions: the closed unit ball is never compact.
+
+**Try it**
+
+Show ell^2 is Hilbert with the standard inner product and that the shift operator is an isometry without being surjective. Then prove the closed unit ball of an infinite-dimensional Hilbert space is not compact using an orthonormal sequence.
+
+<details>
+<summary>Check your thinking</summary>
+
+Shift preserves norms and misses e_1; orthonormal vectors stay distance sqrt(2) apart, so no convergent subsequence exists inside the ball, contradicting compactness.
+
+</details>
+
+<a name="course-masters-functional-analysis-spaces-and-operators-lesson-2"></a>
+### 2. The three big theorems
+
+Hahn-Banach extends bounded functionals from subspaces without increasing norm; the uniform boundedness principle turns pointwise bounds into uniform bounds on Banach spaces; the open mapping and closed graph theorems make bounded bijections isomorphisms and closed operators bounded. All three depend on completeness via Baire category, which is why they fail in incomplete normed spaces.
+
+**Try it**
+
+State Hahn-Banach for real normed spaces and use it to show every non-zero vector has a norming functional of norm one. Then explain why uniform boundedness needs the domain to be Banach, citing the Baire category step.
+
+<details>
+<summary>Check your thinking</summary>
+
+Extension preserves the norm; define f on span(x) by f(tx) = t\|\|x\|\|, norm one, extend; uniform boundedness applies Baire to the closed sets where the family is bounded, requiring completeness.
+
+</details>
+
+<a name="course-masters-functional-analysis-spaces-and-operators-lesson-3"></a>
+### 3. Compact operators and the spectral theorem
+
+A compact operator maps bounded sets to relatively compact ones; integral operators with square-integrable kernels are the canonical example. The spectral theorem for compact self-adjoint operators gives an orthonormal eigenbasis with real eigenvalues tending to zero, the infinite-dimensional analogue of symmetric-matrix diagonalisation. Fredholm theory then solves (I - K)x = y with a finite-dimensional obstruction.
+
+**Try it**
+
+Show a finite-rank bounded operator is compact, and that the diagonal operator on ell^2 with entries 1/n is compact and self-adjoint with eigenvalues 1/n. State the Fredholm alternative for compact K.
+
+<details>
+<summary>Check your thinking</summary>
+
+Finite rank maps bounded sets into bounded subsets of a finite-dimensional space, hence relatively compact; diagonal 1/n is norm-limit of finite-rank truncations, hence compact; either (I-K)x=y is uniquely solvable for all y or the homogeneous equation has non-trivial solutions.
+
+</details>
+
+<a name="course-masters-pdes-weak-solutions-and-energy-methods"></a>
+## Master’s · PDEs: weak solutions and energy methods
+
+<a name="course-masters-pdes-weak-solutions-and-energy-methods-lesson-1"></a>
+### 1. Weak formulations and Sobolev spaces
+
+Classical solutions demand derivatives that nature may not provide; multiplying by test functions and integrating by parts moves derivatives onto smooth tests, defining weak solutions in Sobolev spaces H^1 of L^2 functions with L^2 weak derivatives. Sobolev embeddings say how much continuity or integrability H^1 buys in each dimension. Weak solutions are the right notion because energy, not pointwise smoothness, is what physics controls.
+
+**Try it**
+
+Derive the weak form of -u'' = f on (0,1) with u(0)=u(1)=0, identifying the bilinear form and test space. Then state the Sobolev embedding H^1(R^n) into L^p for n &gt; 2 and the critical exponent.
+
+<details>
+<summary>Check your thinking</summary>
+
+Integral u' v' = integral f v for all v in H^1_0; the form is bounded and coercive on H^1_0; embedding holds for 2 &lt;= p &lt;= 2n/(n-2), critical exponent 2n/(n-2).
+
+</details>
+
+<a name="course-masters-pdes-weak-solutions-and-energy-methods-lesson-2"></a>
+### 2. Lax-Milgram and energy estimates
+
+Lax-Milgram guarantees a unique weak solution when the bilinear form is bounded and coercive on a Hilbert space: coercivity is the inequality that makes energy control the norm. Energy estimates, testing with the solution itself, give stability bounds that pass to limits and prove uniqueness. This is the workhorse existence theory for elliptic and parabolic problems.
+
+**Try it**
+
+Verify boundedness and coercivity of the Dirichlet form on H^1_0 using Poincare's inequality, then apply Lax-Milgram to conclude existence and uniqueness for -u'' + u = f. Derive the energy estimate \|\|u\|\|_{H^1} &lt;= C \|\|f\|\|_{L^2}.
+
+<details>
+<summary>Check your thinking</summary>
+
+Poincare gives \|\|v\|\|_{L^2} &lt;= C\|\|v'\|\|_{L^2}, so the form dominates the H^1 norm; Lax-Milgram applies; testing with u gives \|\|u'\|\|^2 + \|\|u\|\|^2 = (f,u) &lt;= \|\|f\|\| \|\|u\|\|, yielding the bound.
+
+</details>
+
+<a name="course-masters-pdes-weak-solutions-and-energy-methods-lesson-3"></a>
+### 3. Where existence is still open
+
+For three-dimensional Navier-Stokes, global smooth solutions from smooth data are not known: the Millennium problem asks whether blow-up can occur. Weak Leray-Hopf solutions exist globally but their regularity and uniqueness are open; the obstruction is that energy controls one derivative fewer than the nonlinearity needs in three dimensions. Knowing precisely which estimate fails is the frontier, not a vague 'it is hard'.
+
+**Try it**
+
+State the Navier-Stokes Millennium problem precisely, and explain the scaling-critical gap: which Sobolev norm the energy controls and which the nonlinearity requires in 3D. Then name one partial regularity result (Caffarelli-Kohn-Nirenberg) and what it bounds.
+
+<details>
+<summary>Check your thinking</summary>
+
+Problem: global smooth existence or finite-time blow-up for 3D incompressible Navier-Stokes; energy gives L^2 of gradient (H^1) while scaling-critical control needs H^{1/2}-type norms in 3D; CKN bounds the singular set's one-dimensional parabolic Hausdorff measure to zero.
+
+</details>
+
+<a name="course-masters-stochastic-calculus-ito-and-martingale-representation"></a>
+## Master’s · Stochastic calculus: Itô and martingale representation
+
+<a name="course-masters-stochastic-calculus-ito-and-martingale-representation-lesson-1"></a>
+### 1. Brownian motion and quadratic variation
+
+Brownian motion has continuous paths, independent Gaussian increments and quadratic variation \[B\]_t = t: summed squared increments converge to t, not zero, which is why ordinary calculus fails. Paths are almost surely nowhere differentiable, so integrals against B must be defined as L^2 limits of simple predictable processes, the Itô integral. The isometry E\[(integral H dB)^2\] = E integral H^2 dt is the construction's backbone.
+
+**Try it**
+
+Compute the quadratic variation of B on \[0,t\] along dyadic partitions in L^2, and explain why the same sum for a smooth function tends to zero. Then state the Itô isometry and use it to compute E\[(integral_0^1 B_s dB_s)^2\].
+
+<details>
+<summary>Check your thinking</summary>
+
+Sum of squared increments has mean t and variance -&gt; 0; smooth paths give sums -&gt; 0; isometry gives E integral_0^1 B_s^2 ds = integral_0^1 s ds = 1/2.
+
+</details>
+
+<a name="course-masters-stochastic-calculus-ito-and-martingale-representation-lesson-2"></a>
+### 2. Itô's formula and why the half appears
+
+Itô's formula adds a second-order term: df(B_t) = f'(B_t) dB_t + (1/2) f''(B_t) dt, because (dB)^2 = dt in quadratic variation. Applying it to f(x) = x^2 gives B_t^2 = 2 integral B dB + t, rearranging to the Itô integral of B. The correction term is the entire difference between stochastic and ordinary calculus, and it is what makes geometric Brownian motion drift the way it does.
+
+**Try it**
+
+Apply Itô's formula to f(x) = x^2 and f(x) = exp(x) to derive integral_0^t B_s dB_s = (B_t^2 - t)/2 and the exponential martingale exp(B_t - t/2). Verify the latter is a martingale by computing its expectation at time t.
+
+<details>
+<summary>Check your thinking</summary>
+
+d(B^2) = 2B dB + dt gives the identity; d exp(B) = exp(B) dB + (1/2) exp(B) dt, so exp(B_t - t/2) has zero drift and expectation 1, the exponential martingale.
+
+</details>
+
+<a name="course-masters-stochastic-calculus-ito-and-martingale-representation-lesson-3"></a>
+### 3. Girsanov, representation and pricing
+
+Girsanov's theorem changes measure to remove drift: under an equivalent measure defined by an exponential martingale, a drifted Brownian motion becomes standard, provided Novikov's condition holds. Martingale representation in the Brownian filtration says every martingale is an Itô integral, which is why complete markets hedge perfectly. Black-Scholes is these two facts applied: change to the risk-neutral measure, represent the claim, read off the hedge.
+
+**Try it**
+
+State Girsanov with Novikov's condition, then derive the Black-Scholes PDE by hedging: hold delta = partial V / partial S shares and apply Itô to V(S_t, t), choosing delta to cancel the dB term. Identify the resulting PDE and its terminal condition.
+
+<details>
+<summary>Check your thinking</summary>
+
+Novikov: E exp((1/2) integral theta^2 dt) finite; the hedge cancels diffusion leaving V_t + (1/2) sigma^2 S^2 V_SS + r S V_S - r V = 0 with V(S,T) = payoff; the risk-neutral drift r replaces mu.
+
+</details>
+
+<a name="course-masters-algebraic-geometry-and-topology-structure-beneath-equations"></a>
+## Master’s · Algebraic geometry and topology: structure beneath equations
+
+<a name="course-masters-algebraic-geometry-and-topology-structure-beneath-equations-lesson-1"></a>
+### 1. Varieties, Zariski topology and schemes
+
+Solution sets of polynomial equations are varieties; the Zariski topology declares them closed, making it coarse but algebraically natural. Affine varieties correspond to radical ideals (Nullstellensatz), and schemes generalise by gluing spectra of rings, carrying nilpotent 'infinitesimal' information that varieties forget. The shift from points to rings is what lets geometry work over any base, including finite fields.
+
+**Try it**
+
+Describe the Zariski-closed sets of the affine line over an algebraically closed field and verify the topology axioms. Then state the Nullstellensatz correspondence and explain what Spec Z adds beyond the prime numbers as points.
+
+<details>
+<summary>Check your thinking</summary>
+
+Closed sets are finite sets and the whole line; arbitrary intersections and finite unions of finite sets behave correctly; radical ideals ↔ varieties; Spec Z includes generic point (0) and nilpotent-free structure sheaf data, gluing localisations.
+
+</details>
+
+<a name="course-masters-algebraic-geometry-and-topology-structure-beneath-equations-lesson-2"></a>
+### 2. Homology: counting holes algebraically
+
+Singular homology assigns groups H_n to a space by quotienting cycles by boundaries; H_0 counts path components, H_1 records abelianised loops, higher H_n record higher holes. Euler characteristic is the alternating sum of Betti numbers and equals the alternating sum of cells in any CW structure, a computable invariant. Homology is functorial: continuous maps induce homomorphisms, turning geometry into algebra.
+
+**Try it**
+
+Compute H_0, H_1, H_2 of the torus and of the 2-sphere, and their Euler characteristics. Then verify chi via a CW decomposition of each and explain why chi is a homotopy invariant.
+
+<details>
+<summary>Check your thinking</summary>
+
+Torus: Z, Z^2, Z with chi 0; sphere: Z, 0, Z with chi 2; CW counts 1-2+1 = 0 and 1-0+1 = 2 match; homology groups are homotopy invariant hence so is their alternating sum.
+
+</details>
+
+<a name="course-masters-algebraic-geometry-and-topology-structure-beneath-equations-lesson-3"></a>
+### 3. Categories, functors and Yoneda
+
+A category has objects and composable arrows; functors map categories preserving composition, and natural transformations compare functors componentwise with commuting squares. The Yoneda lemma says an object is completely determined by its network of maps into it: natural transformations from Hom(A, -) to F correspond to elements of F(A). This is the precise sense in which structure is relational, and it unifies the invariants above.
+
+**Try it**
+
+Verify that pi_1 and H_1 are functors from pointed spaces to groups, and that abelianisation is a natural transformation pi_1 -&gt; H_1. Then state Yoneda and use it to show two objects with naturally isomorphic Hom-functors are isomorphic.
+
+<details>
+<summary>Check your thinking</summary>
+
+Continuous maps induce group homomorphisms respecting composition and identities; abelianisation commutes with induced maps; Yoneda gives Hom(A,-) ≅ Hom(B,-) natural implies A ≅ B by tracking the identity arrow.
+
+</details>
+
+<a name="course-masters-frontiers-open-problems-and-reading-research"></a>
+## Master’s · Frontiers: open problems and reading research
+
+<a name="course-masters-frontiers-open-problems-and-reading-research-lesson-1"></a>
+### 1. The Millennium problems, stated precisely
+
+Riemann: non-trivial zeta zeros lie on Re(s) = 1/2. P vs NP: does every quickly checkable problem have a quick solution? Navier-Stokes: global smooth 3D solutions or blow-up? Birch-Swinnerton-Dyer: rank of an elliptic curve equals order of vanishing of its L-function at 1? Hodge: are Hodge classes rational combinations of algebraic cycles? Yang-Mills: does a quantum Yang-Mills theory with mass gap exist? Each is a precise statement, not a slogan, and each has partial results that define current technique.
+
+**Try it**
+
+Choose two Millennium problems and write their exact conjectural statements with all quantifiers, then name one major partial result for each (e.g. zero-density estimates for RH; Connes' approach or parity barriers for BSD). Explain why the partial result does not settle the conjecture.
+
+<details>
+<summary>Check your thinking</summary>
+
+Statements carry correct quantifiers and objects; partial results are real and named; the gap explanation identifies the missing uniformity, parity, or existence step rather than saying 'more work needed'.
+
+</details>
+
+<a name="course-masters-frontiers-open-problems-and-reading-research-lesson-2"></a>
+### 2. Anatomy of a research paper
+
+A mathematics paper is a dependency graph: definitions, lemmas, theorems, with proofs as edges. Reading research means reading statements first, mapping dependencies, then verifying the load-bearing lemma yourself; skipping verification of the key step is how mistakes propagate into your own work. Seminars and arXiv versions are where errors surface, and reproducing a result independently is the standard of understanding.
+
+**Try it**
+
+Take one recent arXiv paper in your area: list its main theorem, the three lemmas it depends on, and verify one lemma's proof line by line. Write a one-paragraph summary stating exactly what is new versus prior work.
+
+<details>
+<summary>Check your thinking</summary>
+
+The dependency list matches the paper's structure; the verified lemma's proof is checked with no gaps; the summary distinguishes new contribution from known results with citations.
+
+</details>
+
+<a name="course-masters-frontiers-open-problems-and-reading-research-lesson-3"></a>
+### 3. Working at the frontier honestly
+
+Frontier work means tolerating months of failed approaches while keeping a log of what was tried and why it failed; conjecture formation is disciplined guesswork tested against small cases and known barriers. Obstructions matter: parity barriers in sieve theory, natural proofs in complexity, and relativisation tell you which methods cannot succeed. Knowing the barriers saves years and is itself research literacy.
+
+**Try it**
+
+For one open problem of your choice, list two known method barriers and explain in one sentence each why they block naive approaches. Then propose a small-case experiment you could run this week to test a conjecture related to it.
+
+<details>
+<summary>Check your thinking</summary>
+
+Barriers are real and correctly attributed; the experiment is concrete, computable this week, and its possible outcomes would actually discriminate between conjectures.
 
 </details>
 
