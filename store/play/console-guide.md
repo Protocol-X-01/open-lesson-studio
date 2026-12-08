@@ -65,3 +65,12 @@ Folder: `~/OpenBot/Agents/agent-73d3104b-05d7-4431-ab3a-ba20bed1d666/open-lesson
 - Production rollout staged (e.g. 10% → 50% → 100%).
 - Next content update (v1.1: Mandarin audio, US English option, post-16 sciences)
   ships as versionCode 1000001+ once its review board checks finish.
+
+## 9. Build sizes and ABI policy (2026-12-08)
+- Bundled voices: 774 MP3s (Kokoro, Maya), 57 MB, embedded in the app binary per ABI.
+- Android builds target aarch64 + armeabi-v7a only: four ABIs with voices exceeded
+  Play's 200 MB AAB limit (257 MB); two ABIs give a 129 MB AAB (~65 MB per-device download).
+- Sideload: arm64 APK 68 MB (modern devices), universal APK 133 MB (adds 32-bit ARM).
+  x86 Android devices use the live web classroom.
+- Windows installer 64 MB, Linux AppImage 168 MB, offline zip 63 MB (all include voices).
+- Upload key: alias `upload`, RSA 2048, SHA-256 a6c633264b241b04ffc0a9859ee5b8a8626fee5fe20f7433b052147f3a3cb3c2.
