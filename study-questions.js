@@ -106,7 +106,10 @@
         byId('school-courses').open = true;
         const step = byId('course-steps').children[entry.index];
         if (step) step.click();
-        byId('classroom').focus();
+        const lesson = byId('course-lesson');
+        lesson.setAttribute('tabindex', '-1');
+        lesson.scrollIntoView({block: 'start', behavior: 'smooth'});
+        lesson.focus({preventScroll: true});
       });
       return;
     }
