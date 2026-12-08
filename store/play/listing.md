@@ -16,15 +16,16 @@ Open Lesson Studio is a complete offline classroom for families and independent 
 
 ONE CLASSROOM FOR EVERY SCHOOL STAGE
 • Early years and primary: picture flashcards with spoken words, first sounds, counting and gentle guided lessons
-• Key Stage 1–4: 117 short courses across 49 subjects — maths, sciences, computing, English, history, geography, languages, arts and life skills
+• Key Stage 1–4: 234 short courses across 63 subjects — maths, sciences, computing, English, history, geography, languages, arts and life skills
 • Post-16 and beyond: sixth-form, undergraduate and master's courses with worked examples and research methods
+• Adult & community: practical vocational courses — DIY, crafts, woodwork, sewing, gardening, botany, cooking, photography, writing, first aid, money and digital skills
 • Three thinking strands run through every stage: evidence & enquiry, numerical judgement, critical reasoning
 
 EIGHT VIRTUAL TEACHERS
 Choose from eight illustrated teachers with natural neural voices. They greet your child, read lessons aloud, model worked examples and ask gentle check questions. Learners can answer out loud where the device supports speech recognition, or type — every lesson works fully in text.
 
 STORIES IN FOUR LANGUAGES
-Six original stories and poems in English, Spanish, French and Arabic, with read-aloud audio and prediction-style questions. Flashcard words can be heard in English and Spanish.
+Six original stories and poems in nine languages (English, Spanish, French, Arabic, Mandarin, Hindi, Brazilian Portuguese, Italian, Japanese), with read-aloud audio and prediction-style questions. Flashcard words can be heard in five languages.
 
 WORK OFFLINE, KEEP YOUR PLACE
 Lessons, audio and illustrations are bundled in the app. Progress and notebooks stay on your device — nothing is uploaded, no ads, no tracking, no sign-in. Print worksheets and study weeks for paper practice.
