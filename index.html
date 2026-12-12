@@ -4292,20 +4292,23 @@ const studioFirstCardAudio = {
     if (/[×*]|\btimes\b|multiply|\d\s*x\s*\d/.test(lower)) ['multiply', 'times', 'groups', 'lots'].forEach(w => extra.add(w));
     if (/\d\s*[÷/]\s*\d|divide|share/.test(lower)) ['divide', 'share', 'equal', 'groups'].forEach(w => extra.add(w));
     let small = false;
+    let answer = null;
     const operands = lower.match(new RegExp('(\\d+|' + name + ')\\s*(?:[+\\-−–×*÷/]|plus|minus|times|add|subtract|divide)\\s*(\\d+|' + name + ')'));
     if (operands) {
       const val = t => /^\d+$/.test(t) ? Number(t) : numberWords.indexOf(t);
       const a = val(operands[1]), b = val(operands[2]);
       const op = operands[0].slice(operands[1].length, operands[0].length - operands[2].length).trim();
       let result = null;
-      if (/[+＋]|plus|add/.test(op)) result = a + b;
-      else if (/[-−–]|minus|subtract/.test(op)) result = a - b;
-      else if (/[×*]|times/.test(op)) result = a * b;
-      else if (/[÷/]|divide/.test(op)) result = b !== 0 && a % b === 0 ? a / b : null;
+      let symbol = null;
+      if (/[+＋]|plus|add/.test(op)) { result = a + b; symbol = '+'; }
+      else if (/[-−–]|minus|subtract/.test(op)) { result = a - b; symbol = '-'; }
+      else if (/[×*]|times/.test(op)) { result = a * b; symbol = '×'; }
+      else if (/[÷/]|divide/.test(op)) { result = b !== 0 && a % b === 0 ? a / b : null; symbol = '÷'; }
       if (result !== null && result >= 0 && result < numberWords.length) extra.add(numberWords[result]);
+      if (result !== null && symbol) answer = a + ' ' + symbol + ' ' + b + ' = ' + result;
       small = a <= 10 && b <= 10 && (result === null || result <= 20);
     }
-    return { query: [...new Set([...base, ...extra])], simple, small };
+    return { query: [...new Set([...base, ...extra])], simple, small, answer };
   }
   let lastMatch;
   const entries = [];
@@ -4391,7 +4394,7 @@ const studioFirstCardAudio = {
     if (!input) return;
     results.replaceChildren();
     const base = words(input);
-    const { query, simple, small } = expandQuery(input, base);
+    const { query, simple, small, answer } = expandQuery(input, base);
     const current = entries.find(entry => entry.kind === 'unit' && entry.key === subject.value && entry.index === Number(level.value));
     if (/^(why|how|what do you mean|can you explain|show me an example|tell me more)[\s?.!]*$/i.test(input)) {
       const related = lastMatch || current;
@@ -4422,6 +4425,7 @@ const studioFirstCardAudio = {
       + (simple && hit.entry.early ? (small ? 4 : 1.5) : 0);
     found.sort((a, b) => ranked(b) - ranked(a));
     lastMatch = found[0]?.entry;
+    if (answer) append('p', answer);
     if (lastMatch) show(lastMatch, query);
     else append('p', 'I couldn’t find a close match in the written lessons. Try a topic word, or take the question to the local AI teacher or a person studying with you.');
   });
