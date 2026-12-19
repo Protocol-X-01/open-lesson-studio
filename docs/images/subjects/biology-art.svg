@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="biology illustration">
+<rect width="400" height="400" rx="28" fill="#FAF6EE"/>
+<circle cx="200" cy="200" r="150" fill="#DCE7DD"/>
+<path d="M150 268 C120 200 160 140 232 132 C240 204 208 256 150 268 Z" fill="#7C9A82"/><path d="M156 260 C180 220 200 184 226 144" stroke="#5F7F66" stroke-width="6" fill="none"/><g stroke="#5B87A6" stroke-width="7" fill="none"><path d="M262 140 c26 20 26 40 0 60 c-26 20 -26 40 0 60"/><path d="M292 140 c-26 20 -26 40 0 60 c26 20 26 40 0 60"/></g>
+</svg>

@@ -1,0 +1,222 @@
+{
+  "before": {
+    "sha256": "d293a2f58ddb8c4d3b4f0c8f06997217a433638df7580d3650df898627c667b4",
+    "methods": {
+      "method": {
+        "attempts": 120,
+        "leaks": 0,
+        "returns": 120,
+        "repeated": 120,
+        "counterchecks": 0
+      },
+      "original": {
+        "attempts": 120,
+        "leaks": 0,
+        "returns": 120,
+        "repeated": 120,
+        "counterchecks": 0
+      },
+      "claim": {
+        "attempts": 90,
+        "leaks": 0,
+        "returns": 90,
+        "repeated": 90,
+        "counterchecks": 0
+      },
+      "transfer": {
+        "attempts": 30,
+        "leaks": 0,
+        "returns": 30,
+        "repeated": 30,
+        "counterchecks": 0
+      },
+      "reasoning": {
+        "attempts": 30,
+        "leaks": 0,
+        "returns": 30,
+        "repeated": 30,
+        "counterchecks": 0
+      },
+      "figure": {
+        "attempts": 4,
+        "leaks": 0,
+        "returns": 4,
+        "repeated": 4,
+        "counterchecks": 0
+      }
+    },
+    "computing": {
+      "rounds": 192,
+      "leak": 0,
+      "guided": 192,
+      "resumed": 192,
+      "countercheck": 0,
+      "repeated": 192
+    }
+  },
+  "index": {
+    "sha256": "d66d2d70b76b2e0c2b8a81b39eba78ffde927af06b78557e9a03894bdf5f20fd",
+    "methods": {
+      "method": {
+        "attempts": 120,
+        "leaks": 0,
+        "returns": 120,
+        "repeated": 0,
+        "counterchecks": 120
+      },
+      "original": {
+        "attempts": 120,
+        "leaks": 0,
+        "returns": 120,
+        "repeated": 0,
+        "counterchecks": 120
+      },
+      "claim": {
+        "attempts": 90,
+        "leaks": 0,
+        "returns": 90,
+        "repeated": 0,
+        "counterchecks": 90
+      },
+      "transfer": {
+        "attempts": 30,
+        "leaks": 0,
+        "returns": 30,
+        "repeated": 0,
+        "counterchecks": 30
+      },
+      "reasoning": {
+        "attempts": 30,
+        "leaks": 0,
+        "returns": 30,
+        "repeated": 0,
+        "counterchecks": 30
+      },
+      "figure": {
+        "attempts": 4,
+        "leaks": 0,
+        "returns": 4,
+        "repeated": 0,
+        "counterchecks": 4
+      }
+    },
+    "computing": {
+      "rounds": 192,
+      "leak": 0,
+      "guided": 192,
+      "resumed": 192,
+      "countercheck": 192,
+      "repeated": 0
+    }
+  },
+  "offline": {
+    "sha256": "d66d2d70b76b2e0c2b8a81b39eba78ffde927af06b78557e9a03894bdf5f20fd",
+    "methods": {
+      "method": {
+        "attempts": 120,
+        "leaks": 0,
+        "returns": 120,
+        "repeated": 0,
+        "counterchecks": 120
+      },
+      "original": {
+        "attempts": 120,
+        "leaks": 0,
+        "returns": 120,
+        "repeated": 0,
+        "counterchecks": 120
+      },
+      "claim": {
+        "attempts": 90,
+        "leaks": 0,
+        "returns": 90,
+        "repeated": 0,
+        "counterchecks": 90
+      },
+      "transfer": {
+        "attempts": 30,
+        "leaks": 0,
+        "returns": 30,
+        "repeated": 0,
+        "counterchecks": 30
+      },
+      "reasoning": {
+        "attempts": 30,
+        "leaks": 0,
+        "returns": 30,
+        "repeated": 0,
+        "counterchecks": 30
+      },
+      "figure": {
+        "attempts": 4,
+        "leaks": 0,
+        "returns": 4,
+        "repeated": 0,
+        "counterchecks": 4
+      }
+    },
+    "computing": {
+      "rounds": 192,
+      "leak": 0,
+      "guided": 192,
+      "resumed": 192,
+      "countercheck": 192,
+      "repeated": 0
+    }
+  },
+  "spoken": {
+    "sha256": "d66d2d70b76b2e0c2b8a81b39eba78ffde927af06b78557e9a03894bdf5f20fd",
+    "methods": {
+      "method": {
+        "attempts": 120,
+        "leaks": 0,
+        "returns": 120,
+        "repeated": 0,
+        "counterchecks": 120
+      },
+      "original": {
+        "attempts": 120,
+        "leaks": 0,
+        "returns": 120,
+        "repeated": 0,
+        "counterchecks": 120
+      },
+      "claim": {
+        "attempts": 90,
+        "leaks": 0,
+        "returns": 90,
+        "repeated": 0,
+        "counterchecks": 90
+      },
+      "transfer": {
+        "attempts": 30,
+        "leaks": 0,
+        "returns": 30,
+        "repeated": 0,
+        "counterchecks": 30
+      },
+      "reasoning": {
+        "attempts": 30,
+        "leaks": 0,
+        "returns": 30,
+        "repeated": 0,
+        "counterchecks": 30
+      },
+      "figure": {
+        "attempts": 4,
+        "leaks": 0,
+        "returns": 4,
+        "repeated": 0,
+        "counterchecks": 4
+      }
+    },
+    "computing": {
+      "rounds": 192,
+      "leak": 0,
+      "guided": 192,
+      "resumed": 192,
+      "countercheck": 192,
+      "repeated": 0
+    }
+  }
+}

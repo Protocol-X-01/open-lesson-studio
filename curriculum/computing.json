@@ -1,0 +1,338 @@
+[
+  {
+    "title": "Give clear instructions",
+    "question": "How would you help a toy robot reach its box?",
+    "teaching": "An algorithm is a set of steps for doing a job. You can act it out. Put one finger on the starting square, then follow each step in order.",
+    "example": "A robot starts on square 1 of a row numbered 1 to 5. It faces the larger numbers. Move forward twice. Your finger lands on square 3.",
+    "steps": [
+      {
+        "prompt": "Start on square 2, facing square 3. Move forward once, then forward once again. Where are you?",
+        "choices": [
+          {
+            "text": "Square 2",
+            "feedback": "That is the starting place. The two forward moves change your place.",
+            "correct": false
+          },
+          {
+            "text": "Square 3",
+            "feedback": "You reach square 3 after the first move. There is one more move.",
+            "correct": false
+          },
+          {
+            "text": "Square 4",
+            "feedback": "The moves take you from 2 to 3, then from 3 to 4.",
+            "correct": true
+          }
+        ],
+        "hint": "Say the square number after each move."
+      },
+      {
+        "prompt": "A helper must put a card inside a closed envelope that is easy to open. Which steps work?",
+        "choices": [
+          {
+            "text": "Put the card inside, then open the envelope.",
+            "feedback": "The envelope starts closed, so the card cannot go inside on the first step.",
+            "correct": false
+          },
+          {
+            "text": "Open the envelope, put in the card, then close it.",
+            "feedback": "Each step makes the next one possible.",
+            "correct": true
+          },
+          {
+            "text": "Open the envelope, close it, then put in the card.",
+            "feedback": "The envelope is closed again when the card needs to go in.",
+            "correct": false
+          }
+        ],
+        "hint": "Act out each step with your hands. Can you do it at that point?"
+      }
+    ],
+    "reflect": "Give a helper two or three steps for a simple job. What must happen first?",
+    "rubric": [
+      "Name an action the helper can carry out right away.",
+      "Place any action that depends on it later in the sequence."
+    ],
+    "takeaway": "Try following your own instructions one step at a time."
+  },
+  {
+    "title": "Trace a loop",
+    "question": "How can you predict what a short program will do?",
+    "teaching": "A variable holds a value. An assignment updates it. A loop repeats the same instructions. Write down the variable after each repetition to trace the program.",
+    "example": "Start with score = 1. Repeat ‘add 3 to score’ twice. The written values are 1 at the start, then 4 and 7. The final score is 7.",
+    "steps": [
+      {
+        "prompt": "Set n = 2. Repeat ‘double n’ three times. What value is stored at the end?",
+        "choices": [
+          {
+            "text": "16",
+            "feedback": "The updates give 4, 8 and 16.",
+            "correct": true
+          },
+          {
+            "text": "8",
+            "feedback": "Eight is the value after two updates. There is a third.",
+            "correct": false
+          },
+          {
+            "text": "6",
+            "feedback": "Multiplying the starting value by three is a different instruction. Each update doubles the current value.",
+            "correct": false
+          }
+        ],
+        "hint": "Make one row for the start, then three more for the updates."
+      },
+      {
+        "prompt": "A game should count only even rolls. It sees 3, 2, 4. Which instruction inside the loop counts them?",
+        "choices": [
+          {
+            "text": "Add the roll to the count.",
+            "feedback": "That totals the values. The instruction needs to count qualifying rolls.",
+            "correct": false
+          },
+          {
+            "text": "Add one after every roll.",
+            "feedback": "That would count three rolls, including the odd roll.",
+            "correct": false
+          },
+          {
+            "text": "If the roll is even, add one to the count.",
+            "feedback": "Starting from zero, the count stays at zero for 3 and rises to one for 2 and two for 4.",
+            "correct": true
+          }
+        ],
+        "hint": "An even roll divides by two with no remainder. Count rolls one by one."
+      }
+    ],
+    "reflect": "Write the values for count as the same even-roll program sees 5, 6, 8, 1.",
+    "rubric": [
+      "Begin at zero and show no change after an odd roll.",
+      "The counts after the four rolls should be 0, 1, 2 and 2."
+    ],
+    "takeaway": "Trace the current value after each instruction, including repetitions that leave it unchanged."
+  },
+  {
+    "title": "Search a sorted list",
+    "question": "When is it safe to skip part of a list?",
+    "teaching": "Binary search compares the target with a middle value of a sorted list. If they differ, the order lets you discard one side and the checked value. Repeat inside the remaining range.",
+    "example": "To find 12 in [2, 5, 8, 12, 17], check 8. The target is larger, so only [12, 17] remains. Checking 12 finds a match.",
+    "steps": [
+      {
+        "prompt": "Find 9 in [1, 4, 6, 9, 13, 15, 20]. The first value checked is 9. Which action immediately returns a valid match?",
+        "choices": [
+          {
+            "text": "Search the left half anyway.",
+            "feedback": "The matching element is already located. An extra search is unnecessary for finding any match.",
+            "correct": false
+          },
+          {
+            "text": "Return the middle position.",
+            "feedback": "The middle value matches the target, so this position answers the search.",
+            "correct": true
+          },
+          {
+            "text": "Discard the middle position.",
+            "feedback": "Discarding a checked position is safe only after establishing it cannot be the match.",
+            "correct": false
+          }
+        ],
+        "hint": "The goal is to find any occurrence of the target."
+      },
+      {
+        "prompt": "A list of five parcel IDs is [40, 18, 25, 6, 11]. A search for 6 checks 25 first. Is it safe to discard everything to its right just because 6 is smaller?",
+        "choices": [
+          {
+            "text": "No. This list has no sorted-order guarantee.",
+            "feedback": "The target is immediately to the right of 25. Discarding that side would lose the parcel you need.",
+            "correct": true
+          },
+          {
+            "text": "Yes. A middle element always splits small IDs from large ones.",
+            "feedback": "Middle describes a position. Only an ordering rule links position with size.",
+            "correct": false
+          },
+          {
+            "text": "Yes. Five is an odd number of IDs.",
+            "feedback": "An odd length provides one middle position. It says nothing about how values are arranged.",
+            "correct": false
+          }
+        ],
+        "hint": "Ask what property would guarantee that every value on that side is too large."
+      }
+    ],
+    "reflect": "How could a delivery desk search many times by ID and safely use binary search?",
+    "rubric": [
+      "Keep an index sorted by ID and update its order when parcels change.",
+      "Use that ordering to restrict each search to the side that could contain the target."
+    ],
+    "takeaway": "Skipping data is justified only when a property of the data rules it out."
+  },
+  {
+    "title": "Count the work",
+    "question": "How does runtime grow as the input grows?",
+    "teaching": "Count repeated operations as a function of input size n. Big-O describes an asymptotic upper bound. A tight growth rate, written Θ, states both an upper and a lower bound up to constant factors.",
+    "example": "A loop compares every unordered pair among n items exactly once. It makes n(n − 1)/2 comparisons. Doubling n makes the count approach four times as large, so the count is Θ(n²).",
+    "steps": [
+      {
+        "prompt": "One loop visits n items. For each item, an inner loop always takes exactly three readings. How many readings are taken?",
+        "choices": [
+          {
+            "text": "n²",
+            "feedback": "The inner loop would need length proportional to n for this count. Its length stays at three.",
+            "correct": false
+          },
+          {
+            "text": "n + 3",
+            "feedback": "Adding would describe separate loops run one after the other. Here each item gets three readings.",
+            "correct": false
+          },
+          {
+            "text": "3n",
+            "feedback": "Three readings for each of n items gives linear growth.",
+            "correct": true
+          }
+        ],
+        "hint": "Which loop lengths grow with n?"
+      },
+      {
+        "prompt": "A routine scans n names once and then sorts them with a comparison sort whose worst case is Θ(n log n). What is the tight worst-case growth of the combined routine?",
+        "choices": [
+          {
+            "text": "Θ(n log n)",
+            "feedback": "The linear scan adds to the sorting time. The n log n term dominates.",
+            "correct": true
+          },
+          {
+            "text": "Θ(n² log n)",
+            "feedback": "Multiplication would fit a complete sort for each name. This routine sorts only once.",
+            "correct": false
+          },
+          {
+            "text": "Θ(log n)",
+            "feedback": "The routine must scan all n names even before sorting them.",
+            "correct": false
+          }
+        ],
+        "hint": "Add the costs of the two phases, then ask which term dominates for large n."
+      }
+    ],
+    "reflect": "If doubling the input doubles one implementation's measured time once, what more would you need to justify a linear growth claim?",
+    "rubric": [
+      "Examine how the counted operations depend on n across the relevant cases.",
+      "Use measurements across more sizes as supporting evidence and identify which case is measured."
+    ],
+    "takeaway": "Count operations from the program structure, then compare the terms that grow with input size."
+  },
+  {
+    "title": "Reason about an invariant",
+    "question": "How can a claim stay true throughout a loop?",
+    "teaching": "A loop invariant is a statement that holds before each iteration. Establish it before the first iteration, show each iteration preserves it, and combine it with the stopping condition. A separate decreasing measure can establish termination.",
+    "example": "To sum a list, start with i = 0 and total = 0. Before each iteration, total equals the sum of the first i items. Add item i and increment i. When i equals the list length, the invariant gives the desired sum.",
+    "steps": [
+      {
+        "prompt": "A maximum finder starts with best = a[0] and i = 1 for a nonempty list. Which invariant directly supports its result?",
+        "choices": [
+          {
+            "text": "best is always the final maximum.",
+            "feedback": "An unvisited element could be larger. This stronger claim may already fail at initialization.",
+            "correct": false
+          },
+          {
+            "text": "best is the maximum among the first i elements.",
+            "feedback": "This holds for the one-element prefix. Taking the larger of best and a[i] extends it to the next prefix.",
+            "correct": true
+          },
+          {
+            "text": "best equals a[i] on every iteration.",
+            "feedback": "a[i] is the next unvisited element. It can be lower or higher than the current maximum.",
+            "correct": false
+          }
+        ],
+        "hint": "Describe exactly which prefix has already contributed to best."
+      },
+      {
+        "prompt": "A loop starts with any positive integer n. While n > 1, replace even n by n / 2 and odd n by n − 1. Which argument proves termination?",
+        "choices": [
+          {
+            "text": "n always stays positive.",
+            "feedback": "Positivity alone would also hold for a loop that stayed forever at two.",
+            "correct": false
+          },
+          {
+            "text": "The parity alternates on every step.",
+            "feedback": "Dividing four by two leaves an even number, so parity need not alternate.",
+            "correct": false
+          },
+          {
+            "text": "Each step strictly decreases a positive integer.",
+            "feedback": "Division halves an even n above one. Subtraction lowers an odd n above one. This cannot continue indefinitely.",
+            "correct": true
+          }
+        ],
+        "hint": "Look for a quantity bounded below that strictly decreases in both branches."
+      }
+    ],
+    "reflect": "For a left-to-right list scan, give one statement for correctness and a different quantity for termination.",
+    "rubric": [
+      "Describe what is already correct about the processed prefix.",
+      "Give the number of unprocessed items and explain why it falls on every iteration."
+    ],
+    "takeaway": "Use an invariant to prove the result and a well-founded decrease to prove the loop finishes."
+  },
+  {
+    "title": "Preserve meaning under retries",
+    "question": "How do you keep a repeated request from changing an outcome twice?",
+    "teaching": "A client can lose a reply after the server commits an update. Retrying then repeats the logical request. An idempotency key identifies that request. Atomically recording its key with the effect lets retries return the recorded result within the key's retention period.",
+    "example": "A booking service creates a seat reservation and records request key K in the same database transaction. Its reply gets lost. A retry using K retrieves the earlier booking. Concurrent duplicates must serialize on a uniqueness rule.",
+    "steps": [
+      {
+        "prompt": "A design writes the reservation first and saves its request key in a second transaction. Which failure breaks the guarantee?",
+        "choices": [
+          {
+            "text": "The service stops after committing the reservation and before recording the key.",
+            "feedback": "A retry finds no key and can create a second reservation. The two writes need a shared atomic boundary.",
+            "correct": true
+          },
+          {
+            "text": "The client sees the recorded result twice.",
+            "feedback": "Repeated delivery of one existing result need not duplicate a reservation.",
+            "correct": false
+          },
+          {
+            "text": "Two requests carry different keys for different bookings.",
+            "feedback": "Distinct logical requests may legitimately create distinct reservations.",
+            "correct": false
+          }
+        ],
+        "hint": "Consider the smallest interval where one record exists and the other does not."
+      },
+      {
+        "prompt": "A worker must also send a receipt through an external mail provider. The booking and a pending receipt row share one transaction. What additional requirement supports one visible receipt across worker retries?",
+        "choices": [
+          {
+            "text": "Mark the row sent before calling the provider.",
+            "feedback": "A crash after marking but before sending can lose the receipt.",
+            "correct": false
+          },
+          {
+            "text": "Retry with a newly generated message key each time.",
+            "feedback": "A changing key makes retries look like different messages to the provider.",
+            "correct": false
+          },
+          {
+            "text": "Use a stable delivery key with provider-side deduplication covering the retry window.",
+            "feedback": "The durable row ensures eventual retry, assuming recovery. Provider cooperation prevents accepted retries from creating another visible receipt.",
+            "correct": true
+          }
+        ],
+        "hint": "The provider may accept a message even if its reply to the worker is lost."
+      }
+    ],
+    "reflect": "State a precise guarantee when deduplication keys expire after 24 hours and delivery delays can exceed a day.",
+    "rubric": [
+      "Limit the deduplication claim to requests processed while the key is retained.",
+      "Explain how a later retry can be treated as new and what assumption or design change would extend the guarantee."
+    ],
+    "takeaway": "Define the logical operation, the atomic boundary and the time window before promising what retrying will do."
+  }
+]

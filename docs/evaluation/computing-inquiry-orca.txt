@@ -1,0 +1,4 @@
+england Why do the lamps have different values? Think of the digit one in ten and in one. Moving the same digit changes its value. In binary each move to the left doubles the value. What belongs in your sum?
+england Show me another way Imagine lighting just the rightmost lamp, then moving that light one place left. You still see one light, but the score doubles. What belongs in your sum?
+us Why not delete both copies? A retry repeats a message about something that really happened. Erasing every copy would erase the evidence that it happened at all. Why group rows by event code instead of time?
+us Show me another way Imagine getting two receipts for one purchase. You still bought something. Which detail on the receipts could help you check whether they describe the same sale? Why group rows by event code instead of time?

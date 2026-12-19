@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="digital skills illustration">
+<rect width="400" height="400" rx="28" fill="#FAF6EE"/>
+<circle cx="200" cy="200" r="150" fill="#DCE7DD"/>
+<path d="M200 118 l70 26 v56 c0 44 -30 74 -70 88 c-40 -14 -70 -44 -70 -88 v-56 Z" fill="#5F7F66"/><path d="M200 138 l50 19 v43 c0 33 -22 56 -50 67 c-28 -11 -50 -34 -50 -67 v-43 Z" fill="#DCE7DD"/><circle cx="200" cy="196" r="16" fill="#5F7F66"/><rect x="193" y="204" width="14" height="30" rx="6" fill="#5F7F66"/><circle cx="252" cy="146" r="9" fill="#E8C468"/>
+</svg>

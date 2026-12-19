@@ -1,0 +1,338 @@
+[
+  {
+    "title": "Make room for a quiet beat",
+    "question": "Can you keep a beat going when your hands stay still?",
+    "teaching": "Tap your knee four times, keeping the spaces even. A beat is a place in time. You can put a clap on a beat or let it pass quietly. That quiet space is a rest.",
+    "example": "Count ‘one, two, three, four’. Clap on one and two, open your hands quietly on three, then clap on four. Try it again. You made three claps in four beats.",
+    "steps": [
+      {
+        "prompt": "Try this pattern. Clap, rest, clap, rest. On which beats do you clap?",
+        "choices": [
+          {
+            "text": "One and three.",
+            "feedback": "Yes. The rests take up beats two and four.",
+            "correct": true
+          },
+          {
+            "text": "One and two.",
+            "feedback": "Beat two is the first quiet beat.",
+            "correct": false
+          },
+          {
+            "text": "Three and four.",
+            "feedback": "The last word is ‘rest’, so your hands stay quiet on four.",
+            "correct": false
+          }
+        ],
+        "hint": "Point to each of the four words as you count."
+      },
+      {
+        "prompt": "You want your four-beat pattern to end quietly. Which pattern does that?",
+        "choices": [
+          {
+            "text": "Rest, clap, rest, clap.",
+            "feedback": "The last beat has a clap.",
+            "correct": false
+          },
+          {
+            "text": "Clap, clap, rest, clap.",
+            "feedback": "You have a quiet third beat, then a clap.",
+            "correct": false
+          },
+          {
+            "text": "Clap, rest, clap, rest.",
+            "feedback": "Yes. The last beat passes quietly.",
+            "correct": true
+          }
+        ],
+        "hint": "Look at what happens on beat four."
+      }
+    ],
+    "reflect": "Make a new four-beat pattern with one or more quiet beats. Perform it twice. Tapping, signing the beats or pointing to four marks all work.",
+    "rubric": [
+      "Show where each of the four beats goes.",
+      "Choose which beats make a sound and repeat your choices."
+    ],
+    "takeaway": "A rest takes time, just as a sound does."
+  },
+  {
+    "title": "Draw the space around a shape",
+    "question": "How can the gap help you draw the object?",
+    "teaching": "In a drawing, negative space is the shape of the space around or between objects. Trace that space with your finger. Its edges are also the edges of neighbouring objects.",
+    "example": "Picture a mug handle shaped like a loop. The opening inside looks like a small bean. Draw the bean first and build the handle around it. A narrow opening makes a different handle from a wide one.",
+    "steps": [
+      {
+        "prompt": "Two chair legs slope away from one another as they reach the floor. Which description would help you draw the gap between them?",
+        "choices": [
+          {
+            "text": "It has four equally long sides.",
+            "feedback": "The sloping edges tell us about width, not equal side lengths.",
+            "correct": false
+          },
+          {
+            "text": "It gets wider towards the floor.",
+            "feedback": "Yes. Increasing distance between the inner edges changes the gap’s shape.",
+            "correct": true
+          },
+          {
+            "text": "It must be solid black.",
+            "feedback": "Negative space describes a spatial relationship. Its colour is your choice.",
+            "correct": false
+          }
+        ],
+        "hint": "Follow the inner edges down from the seat."
+      },
+      {
+        "prompt": "A poster sets a bird silhouette against blank paper. The tip of its beak touches the frame by accident. Which adjustment would create a visible gap there?",
+        "choices": [
+          {
+            "text": "Move the bird slightly inward while keeping its size.",
+            "feedback": "Yes. A strip of paper can now appear between the tip and the frame.",
+            "correct": true
+          },
+          {
+            "text": "Darken the bird without moving it.",
+            "feedback": "Changing its value leaves the contact in the same place.",
+            "correct": false
+          },
+          {
+            "text": "Trace the existing contact more firmly.",
+            "feedback": "A heavier line can strengthen the contact instead of opening a gap.",
+            "correct": false
+          }
+        ],
+        "hint": "Imagine moving the beak relative to the edge of the page."
+      }
+    ],
+    "reflect": "Spread two fingers and sketch just the gap between them, or describe its outline in words. Change the fingers’ angle and make a second version. Which version interests you more, and why?",
+    "rubric": [
+      "Show or describe one clear change to the shape of the gap.",
+      "Give a personal reason connected to its edges, width or direction."
+    ],
+    "takeaway": "The edges of an empty space can be as helpful to an artist as the edges of an object."
+  },
+  {
+    "title": "Change a musical motif",
+    "question": "How can a listener recognise a musical idea after it changes?",
+    "teaching": "A motif is a short musical idea. You can change its pitches, timing or both. Keeping one feature recognisable while varying another gives you a deliberate compositional choice.",
+    "example": "Sing or imagine C–D–G in three equal beats. Move every note up one whole tone to D–E–A. The starting pitch changes while the size and direction of both steps and the rhythm stay the same. This is a transposition.",
+    "steps": [
+      {
+        "prompt": "A three-note motif uses pitches C–E–D and durations one, one, two beats. Which version doubles every duration while keeping the pitches?",
+        "choices": [
+          {
+            "text": "C–E–D for one, two, two beats.",
+            "feedback": "Only the middle duration has doubled.",
+            "correct": false
+          },
+          {
+            "text": "D–F–E for two, two, four beats.",
+            "feedback": "The durations double, but the pitches have also changed.",
+            "correct": false
+          },
+          {
+            "text": "C–E–D for two, two, four beats.",
+            "feedback": "Yes. The rhythmic proportions survive as the phrase takes twice as long.",
+            "correct": true
+          }
+        ],
+        "hint": "Double each number separately and leave the note names alone."
+      },
+      {
+        "prompt": "A composer wants to keep a short–short–long rhythm but reverse an upward then downward pitch contour. Which version fits?",
+        "choices": [
+          {
+            "text": "C–G–E, short–short–long.",
+            "feedback": "This still goes up and then down.",
+            "correct": false
+          },
+          {
+            "text": "G–D–F, short–short–long.",
+            "feedback": "Yes. It goes down then up, with the original rhythmic pattern.",
+            "correct": true
+          },
+          {
+            "text": "G–D–F, long–short–short.",
+            "feedback": "The pitch directions fit, but the rhythm has moved the long note.",
+            "correct": false
+          }
+        ],
+        "hint": "Reverse both directions without changing the durations."
+      }
+    ],
+    "reflect": "Invent a three-note or three-syllable call and make two variations. Sing, tap or write them. Explain which version you would use to answer the original and why.",
+    "rubric": [
+      "State one feature that changes and one that listeners can still recognise.",
+      "Relate your preferred variation to a possible expressive purpose."
+    ],
+    "takeaway": "You can make a musical variation by choosing exactly what to keep and what to change."
+  },
+  {
+    "title": "Build meaning with a cut",
+    "question": "How does a film edit invite the viewer to connect two images?",
+    "teaching": "Montage places shots in sequence. A cut can suggest a time, relationship or feeling that neither shot establishes alone. Treat this effect as a reading to be tested against other details, including sound and duration.",
+    "example": "Imagine a still face, then a locked door. Now imagine the same face, then a birthday cake. The expression in the first shot stays fixed. The following image may lead viewers to read frustration or anticipation into it.",
+    "steps": [
+      {
+        "prompt": "An editor cuts from a hand releasing a red balloon to a red sun rising in the same position in the frame. Which connection is directly available in the images?",
+        "choices": [
+          {
+            "text": "Colour, rounded shape and position link the cut.",
+            "feedback": "Yes. These visible features support a graphic match across different objects.",
+            "correct": true
+          },
+          {
+            "text": "The balloon and sun must be the same size.",
+            "feedback": "Framing can align objects whose physical sizes differ.",
+            "correct": false
+          },
+          {
+            "text": "The story proves the balloon caused the sunrise.",
+            "feedback": "The images invite association, but no causal mechanism is established.",
+            "correct": false
+          }
+        ],
+        "hint": "Separate the visual resemblance from a claim about the story’s world."
+      },
+      {
+        "prompt": "A filmmaker wants to explore whether sound changes viewers’ reading of a glance across an empty room. Which edit isolates that choice most closely?",
+        "choices": [
+          {
+            "text": "Shoot a different actor smiling in bright sunlight.",
+            "feedback": "The face, lighting and setting would all change.",
+            "correct": false
+          },
+          {
+            "text": "Cut the glance in half and add a shadow at the door.",
+            "feedback": "Duration and image content would both change.",
+            "correct": false
+          },
+          {
+            "text": "Show the same cut with footsteps once and distant applause once, keeping playback levels comparable.",
+            "feedback": "Yes. Viewers can compare readings while the shot order and duration stay fixed.",
+            "correct": true
+          }
+        ],
+        "hint": "Keep the photographed action and timing fixed."
+      }
+    ],
+    "reflect": "Storyboard two shots in words or sketches. Keep the first shot and replace the second to invite a different reading. Give one alternative interpretation a viewer might reasonably have.",
+    "rubric": [
+      "Specify what can actually be seen or heard in the two sequences.",
+      "Connect the changed detail to your intended effect while allowing a defensible alternative."
+    ],
+    "takeaway": "A cut can propose a connection without proving that every viewer will make it."
+  },
+  {
+    "title": "Design a sign for a real decision",
+    "question": "How can a wayfinding designer tell whether a sign helps people choose a route?",
+    "teaching": "Start from the decision a visitor faces, the distance at which they face it and the cues available to them. Hierarchy gives important information prominence. Redundant cues let a message survive when one cue is missed.",
+    "example": "At a fork, ‘Gallery left’ and ‘Lift right’ are both written in tiny text under a large logo. A redesign pairs each destination with a large arrow and readable label. A visitor should now be able to choose a route before entering the fork.",
+    "steps": [
+      {
+        "prompt": "Two routes appear as identical dotted lines, one red and one green. Which change gives a visitor another way to tell them apart on a greyscale copy?",
+        "choices": [
+          {
+            "text": "Choose a brighter red and a brighter green.",
+            "feedback": "The routes would still rely on hue, with no guaranteed difference in grey.",
+            "correct": false
+          },
+          {
+            "text": "Use a solid line for one and dashes for the other, with matching labels in the key.",
+            "feedback": "Yes. Line pattern and labels provide information that survives removal of colour.",
+            "correct": true
+          },
+          {
+            "text": "Remove the key to make more white space.",
+            "feedback": "More space might improve legibility, but it removes the mapping from routes to destinations.",
+            "correct": false
+          }
+        ],
+        "hint": "Look for a cue that remains visible without hue."
+      },
+      {
+        "prompt": "A proposed foyer sign is tested only by asking its designer whether it looks clear. Which follow-up gives more relevant evidence of use?",
+        "choices": [
+          {
+            "text": "Ask first-time visitors to find a named room from the real approach and observe hesitations and wrong turns.",
+            "feedback": "Yes. The task and viewpoint match the design’s purpose, and trouble spots can guide revision.",
+            "correct": true
+          },
+          {
+            "text": "Count the number of fonts in the design file.",
+            "feedback": "Typeface choices matter, but a font count cannot reveal route-finding success.",
+            "correct": false
+          },
+          {
+            "text": "Ask a familiar guide to recite the room list from memory.",
+            "feedback": "That tests prior knowledge more than the sign’s information.",
+            "correct": false
+          }
+        ],
+        "hint": "Measure whether people can actually make the route decision."
+      }
+    ],
+    "reflect": "Sketch or describe a sign for the fork between a quiet reading room and a café. Give a reason for your visual hierarchy and a small test that could change your design.",
+    "rubric": [
+      "Explain how at least two cues work together at the decision point.",
+      "Name a concrete observation from a visitor task that would prompt a revision."
+    ],
+    "takeaway": "Judge a wayfinding design by how a visitor can use it at the point of decision."
+  },
+  {
+    "title": "Investigate an installation through making",
+    "question": "How can a practice-based inquiry connect an artistic intention to evidence of audience experience?",
+    "teaching": "In practice-based research, changes to the work can investigate a question. Document your decisions, specify what experience you want to study and preserve responses that challenge your interpretation. A trace of behaviour and a viewer’s account answer different questions.",
+    "example": "An artist places six empty chairs in a circle to explore belonging, then makes a version with one chair facing outward. An observer logs where visitors pause. A separate optional anonymous prompt asks what the arrangement suggested. A pause localises attention, while a comment can articulate a reading of exclusion, escape or something else.",
+    "steps": [
+      {
+        "prompt": "In an invented trial, more visitors paused near the outward chair. Several comments read it as an invitation to leave. Which claim is warranted?",
+        "choices": [
+          {
+            "text": "The longer pauses prove that all visitors felt excluded.",
+            "feedback": "A pause can have several causes, and the comments already offer a different interpretation.",
+            "correct": false
+          },
+          {
+            "text": "The work failed because one interpretation differed from the artist’s intention.",
+            "feedback": "Unexpected readings can be evidence about how the work functions.",
+            "correct": false
+          },
+          {
+            "text": "The outward chair attracted attention in this trial, and some respondents read it as an invitation to leave.",
+            "feedback": "Yes. This claim matches each kind of evidence to its source and scope.",
+            "correct": true
+          }
+        ],
+        "hint": "Keep observed behaviour separate from meanings that respondents expressed."
+      },
+      {
+        "prompt": "Version A ran on a quiet Tuesday morning and version B at a crowded Friday opening. Which next iteration would better investigate whether chair orientation changes reported readings?",
+        "choices": [
+          {
+            "text": "Use the Friday comments alone because there are more of them.",
+            "feedback": "A larger set of responses from one setting does not resolve the different audiences and conditions.",
+            "correct": false
+          },
+          {
+            "text": "Alternate versions across comparable sessions, document layouts and attendance, and seek readings that contradict the proposed account.",
+            "feedback": "Yes. This helps distinguish layout from session context and keeps discordant readings available for analysis.",
+            "correct": true
+          },
+          {
+            "text": "Rewrite the prompts to tell visitors what the chairs mean.",
+            "feedback": "That would make it hard to distinguish visitors’ readings from the interpretation supplied to them.",
+            "correct": false
+          }
+        ],
+        "hint": "Think about what else changed between presentations and how comparisons could be made fairer."
+      }
+    ],
+    "reflect": "Propose two versions of a small installation using paper, chairs or recorded sound. State a research question, a trace you would observe, and a possible response that would make you reinterpret the work.",
+    "rubric": [
+      "Identify the material change and explain how the observation could illuminate the question without claiming access to an unreported feeling.",
+      "Describe a disconfirming or unexpected reading and how it would inform the next iteration."
+    ],
+    "takeaway": "A documented iteration can generate knowledge when the work, observations and interpretations remain distinguishable."
+  }
+]

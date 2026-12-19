@@ -1,0 +1,5 @@
+Playback completed for the explanation, recovery guidance and follow-up buttons without either draft.
+Maya add 'Can you help me?'
+Maya replace 'Can you help me?'
+Maya reset 'Can you help me?'
+Separate confirmation, replacement, reply submission, return and notebook reset passed.

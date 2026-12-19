@@ -1,0 +1,55 @@
+#learner-notebooks {
+  grid-column: 1 / -1;
+  margin-bottom: 1rem;
+  min-width: 0;
+}
+
+#learner-notebooks select {
+  margin-bottom: .2rem;
+}
+
+.learner-notebook-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .2rem .5rem;
+}
+
+.learner-notebook-actions button {
+  padding: .25rem 0;
+  min-height: 40px;
+  text-align: left;
+  font-size: .84rem;
+  background: transparent;
+  border-color: transparent;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+#new-notebook-form {
+  margin: .4rem 0 .6rem;
+}
+
+#notebook-nickname {
+  width: 100%;
+  padding: .55rem;
+  margin-bottom: .4rem;
+  border: 1px solid #a7b7a9;
+  border-radius: 8px;
+  font: inherit;
+  background: var(--white);
+  color: var(--ink);
+}
+
+#notebook-nickname:focus-visible {
+  outline: 3px solid #137897;
+  outline-offset: 3px;
+}
+
+#notebook-privacy, #notebook-message {
+  font-size: .8rem;
+  color: var(--muted);
+}
+
+#notebook-message:not(:empty) {
+  margin-top: .4rem;
+}

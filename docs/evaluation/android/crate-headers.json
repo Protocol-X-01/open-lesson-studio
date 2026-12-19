@@ -1,0 +1,174 @@
+[
+  {
+    "crate": "alloc-stdlib-0.3.0",
+    "sha256": "0b5c1865780388bfa186411ab5f247819487fc4864c6e9c3106611fa347586e1",
+    "declared": "BSD-3-Clause",
+    "repository": "https://github.com/dropbox/rust-alloc-no-stdlib",
+    "vcs": {
+      "git": {
+        "sha1": "0a81fd6928ea3b33c8cd484aa4575d50ffb98012"
+      },
+      "path_in_vcs": "alloc-stdlib"
+    },
+    "files_scanned": 7,
+    "matching_lines": {},
+    "upstream": {
+      "identical": 7,
+      "changed": [],
+      "missing": [],
+      "root_texts": {
+        "LICENSE": "c0c56f26d9c051cac4d200c34c84e7ae9aaa853e01a982a1df08b09931e518ae"
+      }
+    }
+  },
+  {
+    "crate": "ndk-0.9.0",
+    "sha256": "c3f42e7bbe13d351b6bead8286a43aac9534b82bd3cc43e47037f012ebfd62d4",
+    "declared": "MIT OR Apache-2.0",
+    "repository": "https://github.com/rust-mobile/ndk",
+    "vcs": {
+      "git": {
+        "sha1": "49bbbba16c58ff63cb8a0ad0eca5a9fb7ecaec25"
+      },
+      "path_in_vcs": "ndk"
+    },
+    "files_scanned": 24,
+    "matching_lines": {},
+    "upstream": {
+      "identical": 24,
+      "changed": [],
+      "missing": [],
+      "root_texts": {
+        "LICENSE-APACHE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "LICENSE-MIT": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1"
+      }
+    }
+  },
+  {
+    "crate": "ndk-context-0.1.1",
+    "sha256": "27b02d87554356db9e9a873add8782d4ea6e3e58ea071a9adb9a2e8ddb884a8b",
+    "declared": "MIT OR Apache-2.0",
+    "repository": "https://github.com/rust-windowing/android-ndk-rs",
+    "vcs": {
+      "git": {
+        "sha1": "10f2ba388fca20f7349996ebae26ccda7a6fda5c"
+      },
+      "path_in_vcs": "ndk-context"
+    },
+    "files_scanned": 1,
+    "matching_lines": {},
+    "upstream": {
+      "identical": 1,
+      "changed": [],
+      "missing": [],
+      "root_texts": {
+        "LICENSE-APACHE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "LICENSE-MIT": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1"
+      }
+    }
+  },
+  {
+    "crate": "ndk-sys-0.6.0+11769913",
+    "sha256": "ee6cda3051665f1fb8d9e08fc35c96d5a244fb1be711a03b71118828afc9a873",
+    "declared": "MIT OR Apache-2.0",
+    "repository": "https://github.com/rust-mobile/ndk",
+    "vcs": {
+      "git": {
+        "sha1": "49bbbba16c58ff63cb8a0ad0eca5a9fb7ecaec25"
+      },
+      "path_in_vcs": "ndk-sys"
+    },
+    "files_scanned": 7,
+    "matching_lines": {},
+    "upstream": {
+      "identical": 7,
+      "changed": [],
+      "missing": [],
+      "root_texts": {
+        "LICENSE-APACHE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "LICENSE-MIT": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1"
+      }
+    }
+  },
+  {
+    "crate": "selectors-0.41.0",
+    "sha256": "8322aebea94a6cc288ff884e8a49bdbceef60206c400c6c46d22e62fc4fd91a6",
+    "declared": "MPL-2.0",
+    "repository": "https://github.com/servo/stylo",
+    "vcs": {
+      "git": {
+        "sha1": "34d25f741765a0bdb894f8271852e633299352d8"
+      },
+      "path_in_vcs": "selectors"
+    },
+    "files_scanned": 15,
+    "matching_lines": {
+      "attr.rs": [
+        1,
+        2
+      ],
+      "bloom.rs": [
+        1,
+        2
+      ],
+      "builder.rs": [
+        1,
+        2
+      ],
+      "context.rs": [
+        1,
+        2
+      ],
+      "kleene_value.rs": [
+        1,
+        2
+      ],
+      "lib.rs": [
+        1,
+        2
+      ],
+      "matching.rs": [
+        1,
+        2
+      ],
+      "nth_index_cache.rs": [
+        1,
+        2
+      ],
+      "parser.rs": [
+        1,
+        2
+      ],
+      "relative_selector/cache.rs": [
+        1,
+        2
+      ],
+      "relative_selector/filter.rs": [
+        1,
+        2
+      ],
+      "relative_selector/mod.rs": [
+        1,
+        2
+      ],
+      "sink.rs": [
+        1,
+        2
+      ],
+      "tree.rs": [
+        1,
+        2
+      ],
+      "visitor.rs": [
+        1,
+        2
+      ]
+    },
+    "upstream": {
+      "identical": 15,
+      "changed": [],
+      "missing": [],
+      "root_texts": {}
+    }
+  }
+]

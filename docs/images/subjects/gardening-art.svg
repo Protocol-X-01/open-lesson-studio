@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="gardening illustration">
+<rect width="400" height="400" rx="28" fill="#FAF6EE"/>
+<circle cx="200" cy="200" r="150" fill="#DCE7DD"/>
+<path d="M128 190 h84 v70 a12 12 0 0 1 -12 12 h-60 a12 12 0 0 1 -12 -12 Z" fill="#5F7F66"/><path d="M212 206 l40 -26 10 16 -40 26 Z" fill="#5F7F66"/><path d="M140 190 c0 -26 44 -26 44 0" fill="none" stroke="#5F7F66" stroke-width="9"/><path d="M262 200 c6 10 6 18 0 26 M274 206 c5 8 5 14 0 20" stroke="#7FA8C9" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M170 168 v-24 M170 150 c-16 -2 -24 -14 -22 -28 c14 0 24 10 22 28 M170 150 c16 -2 24 -14 22 -28 c-14 0 -24 10 -22 28" fill="#7C9A82" stroke="#5F7F66" stroke-width="4"/>
+</svg>

@@ -1,0 +1,24 @@
+Selected welcome-skip
+Selected school-courses
+Selected course-path
+Selected US · California standards
+Selected course-stage
+Selected Grade 3
+Selected course-subject
+Selected Science
+Selected 3. Write the game challenge
+Selected course-discuss
+Selected Investigate together
+Selected Test a prediction
+Selected Try the model
+Selected check-lab-setup
+Selected Marks 1 to 3
+Selected Marks 3 to 5
+Selected check-lab-setup
+Selected No point
+Selected Teach it back
+Selected Test my reasoning
+Checked explanation: It earns a point because the whole boat has to fit
+Selected Compare with the explanation
+Selected Back to the lesson question
+Setup, prediction, typed reason, worked comparison and return passed

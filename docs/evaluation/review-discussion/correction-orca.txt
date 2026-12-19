@@ -1,0 +1,21 @@
+Run 1
+Heard 54 inches.
+No clear match. Check the number and unit, or choose a replacement below the draft.
+You’re choosing Option 2. 54 square inches
+No clear match. Check the number and unit, or choose a replacement below the draft.
+You’re choosing Option 3. 54 cubic inches
+Confirmed only after hearing both units and restoring the transcript.
+Run 2
+Heard 54 inches.
+No clear match. Check the number and unit, or choose a replacement below the draft.
+You’re choosing Option 1. 54 square inches
+No clear match. Check the number and unit, or choose a replacement below the draft.
+You’re choosing Option 3. 54 cubic inches
+Confirmed only after hearing both units and restoring the transcript.
+Run 3
+Heard 54 inches.
+No clear match. Check the number and unit, or choose a replacement below the draft.
+You’re choosing Option 2. 54 square inches
+No clear match. Check the number and unit, or choose a replacement below the draft.
+You’re choosing Option 3. 54 cubic inches
+Confirmed only after hearing both units and restoring the transcript.

@@ -1,0 +1,4 @@
+Saved a synthetic course note in Birch
+Recovered the saved note on cold start
+Notebook absent on two cold starts after interrupted deletion
+Reused nickname opened with a blank course note

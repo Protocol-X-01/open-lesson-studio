@@ -1,0 +1,38 @@
+enabled
+0
+Physical size: 1080x2400
+16384
+36
+Current WebView Update Service state
+Starting: Intent { cmp=org.openlessonstudio.classroom/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: org.openlessonstudio.classroom/.MainActivity
+TotalTime: 3229
+WaitTime: 3265
+Complete
+Selected welcome-skip
+Selected school-courses
+Selected course-path
+Selected England · National Curriculum
+Selected course-stage
+Selected Key Stage 3
+Selected course-subject
+Selected Science
+Selected 1. The late light club
+Selected course-discuss
+Selected Investigate together
+Selected Test a prediction
+Selected Try the model
+Selected 07:00
+Selected 08:00
+Selected 18:00
+Selected 19:00
+Selected An extra hour of daylight
+Selected The same daylight interval
+Selected Teach it back
+Selected See the explanation
+Selected Back to the lesson question
+Daylight prediction, changed settings, revision, teach-back and return passed
+enabled
+0

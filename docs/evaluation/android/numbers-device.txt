@@ -1,0 +1,38 @@
+71eacd53e3bef3c59b38672e870a6aea59f85ea0a6a5ebcbebc1cc038c3b5da5
+16384
+Physical size: 1080x2400
+36
+x86_64,arm64-v8a
+enabled
+0
+  Current WebView package (name, version): (com.google.android.webview, 133.0.6943.137)
+Generating 2,048 bit RSA key pair and self-signed certificate (SHA384withRSA) with a validity of 2 days
+	for: CN=Temporary emulator test
+Verified base-xxhdpi.apk
+Verified base-master.apk
+Verified base-en.apk
+Verified base-arm64_v8a.apk
+Success
+Starting: Intent { cmp=org.openlessonstudio.classroom/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: org.openlessonstudio.classroom/.MainActivity
+TotalTime: 3879
+WaitTime: 3883
+Complete
+Selected welcome-skip
+Selected school-courses
+Selected course-stage
+Selected Key Stage 2 / US elementary
+Selected course-subject
+Selected Mathematics
+Selected course-discuss
+Selected Check my method
+Selected Each ten is worth ten ones
+Selected Try a new example
+Selected Let me explain
+Selected All three
+Selected Only the ones can carry
+Selected Both the ones and tens are full
+Selected Compare my working
+Typed misconception, correction, new example, reason revision and worked answer passed

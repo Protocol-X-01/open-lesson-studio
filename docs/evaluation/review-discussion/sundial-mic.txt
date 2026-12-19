@@ -1,0 +1,10 @@
+Daniel
+Synthetic transcript 'Can a Sunday or work at night?'
+Unrecognised question. Testing manual transcript correction.
+Confirmed question, separate help decision, return and reset passed.
+Maya
+Synthetic transcript 'Can a sundial work at night?'
+Confirmed question, separate help decision, return and reset passed.
+Robin
+Synthetic transcript 'Can a sun dial work at night?'
+Confirmed question, separate help decision, return and reset passed.

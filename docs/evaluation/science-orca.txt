@@ -1,0 +1,9 @@
+In which month could the club start in daylight at five in the afternoon?
+Moving a clock relabels the time of sunrise and sunset. Earth keeps turning as before. If both labels move forward an hour, what happens to the gap between them?
+Move sunrise from seven to eight and sunset from six to seven in the evening. Predict the interval, then set both times in the model.
+First day, 11 hours. Sunrise at 8 and sunset at 18 on the 24-hour clock give 10 hours. 1 hour shorter.
+First day, 11 hours. Sunrise at 8 and sunset at 19 on the 24-hour clock give 11 hours. The intervals are equal.
+You counted the later sunset. Trace the morning as well. Which hour used to be inside the strip but now falls outside it?
+Seven to eighteen and eight to nineteen both span eleven hours. A later sunset by the clock is balanced by a later sunrise. Suppose only sunset moved later. How would that differ from changing the clocks?
+Cover the readings. Ask someone to predict one result. Which observation would you show them first?
+Orca read the prediction, both changes, retry, explanation and teach-back.

@@ -1,0 +1,82 @@
+{
+  "before": {
+    "html_sha256": "8c8dd0a8e0da4f6727ca0478b70cf16ec110d4965edc24b0684b785559c9178e",
+    "total": {
+      "attempts": 394,
+      "leaks": 394,
+      "returns": 0
+    },
+    "steps": {
+      "method": {
+        "attempts": 120,
+        "leaks": 120,
+        "returns": 0
+      },
+      "original": {
+        "attempts": 120,
+        "leaks": 120,
+        "returns": 0
+      },
+      "claim": {
+        "attempts": 90,
+        "leaks": 90,
+        "returns": 0
+      },
+      "transfer": {
+        "attempts": 30,
+        "leaks": 30,
+        "returns": 0
+      },
+      "reasoning": {
+        "attempts": 30,
+        "leaks": 30,
+        "returns": 0
+      },
+      "figure": {
+        "attempts": 4,
+        "leaks": 4,
+        "returns": 0
+      }
+    }
+  },
+  "after": {
+    "html_sha256": "d233d16a24f72c9c828f6133e41fc0f72a58407c9aff5ddb50d663e4bc914f3b",
+    "total": {
+      "attempts": 394,
+      "leaks": 0,
+      "returns": 394
+    },
+    "steps": {
+      "method": {
+        "attempts": 120,
+        "leaks": 0,
+        "returns": 120
+      },
+      "original": {
+        "attempts": 120,
+        "leaks": 0,
+        "returns": 120
+      },
+      "claim": {
+        "attempts": 90,
+        "leaks": 0,
+        "returns": 90
+      },
+      "transfer": {
+        "attempts": 30,
+        "leaks": 0,
+        "returns": 30
+      },
+      "reasoning": {
+        "attempts": 30,
+        "leaks": 0,
+        "returns": 30
+      },
+      "figure": {
+        "attempts": 4,
+        "leaks": 0,
+        "returns": 4
+      }
+    }
+  }
+}

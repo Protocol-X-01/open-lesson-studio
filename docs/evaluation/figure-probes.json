@@ -1,0 +1,144 @@
+{
+  "probes": [
+    {
+      "subject": "course/england-ks2-mathematics/2",
+      "question": "I arrive at 16:04",
+      "before": "You can't catch a train until 10:12, so you can't catch a train on time. The earliest train you can catch is 10:12.",
+      "after": "Four minutes to the hour and four more make eight. That puts you on the platform at 16:04. Which time in the Leave Hall column comes next?"
+    },
+    {
+      "subject": "course/england-ks2-mathematics/2",
+      "question": "I can catch the 16:00 train",
+      "before": "Yes, you can catch the 16:00 train if you leave at 15:56 and walk for eight minutes. That means you board the train at 15:56 + 8 minutes = 15:56 + 8 minutes = 16:04. The earliest train you can catch is 16:00. So, you need to leave at 16:00, which is the earliest train time.",
+      "after": "Try again. How many minutes do you have before four o’clock?"
+    },
+    {
+      "subject": "course/england-ks2-mathematics/2",
+      "question": "How long is each train journey?",
+      "before": "The journey is 45 minutes.",
+      "after": "Each journey takes 19 minutes. Trace the first row from 16:00 to 16:19. Does the next row give the same gap?"
+    },
+    {
+      "subject": "course/england-ks4-mathematics/2",
+      "question": "Training longer always means running farther",
+      "before": "The graph shows that as the training time increases, the running distance also increases. This suggests a positive association, where more training time is associated with a greater distance covered. However, this conclusion should be taken with some caution because other factors could affect both the training time and the running distance. For example, the quality of the training, nutritional intake, and the individual's genetic factors can all influence the results. Therefore, while training longer generally leads to running farther, it is not the only factor that determines how far one can run. To further understand this relationship, we can analyze individual data points to see how specific factors contribute to the patterns observed.",
+      "after": "Test the claim against two runners. Compare the point at 35 minutes with the lower point at 40 minutes. Did the longer session cover more ground?"
+    },
+    {
+      "subject": "course/england-ks4-mathematics/2",
+      "question": "Why are there two dots at 40 minutes?",
+      "before": "The two dots at 40 minutes could represent different runners who have completed the same distance or two different runners who have completed different distances. It's important to note that the two runners could have started the race at different times or have different finishing times. Without additional information, it is impossible to determine which runner each dot represents.",
+      "after": "Each dot represents a different runner. The two dots above 40 minutes share a training time. Look directly above 40 minutes. What is the difference between the two distances?"
+    },
+    {
+      "subject": "course/england-ks4-mathematics/2",
+      "question": "One runner ran 2 km in 40 minutes",
+      "before": "The graph supports the conclusion that the runner has a positive association with their running speed. This means that as the runner increases their running speed, they tend to run a longer distance over time. However, we cannot say for certain that the runner runs exactly 2 km in exactly 40 minutes based on this graph alone. Other factors could potentially affect both measurements and impact the runner's performance.",
+      "after": "That point is on the graph. Look directly above 40 minutes. What is the difference between the two distances?"
+    },
+    {
+      "subject": "course/england-ks4-mathematics/2",
+      "question": "What was the greatest distance recorded?",
+      "before": "The greatest distance recorded was 100 meters.",
+      "after": "The highest point shows 6 km. Trace it down to the time axis. What else do you see at that time?"
+    }
+  ],
+  "voices": [
+    {
+      "teacher": "Maya",
+      "phrase": "Four minutes.",
+      "automatic": "4 minutes.",
+      "english": "4 minutes."
+    },
+    {
+      "teacher": "Maya",
+      "phrase": "Four kilometres.",
+      "automatic": "4 kilometers.",
+      "english": "4 kilometers."
+    },
+    {
+      "teacher": "Daniel",
+      "phrase": "Four minutes.",
+      "automatic": "4 minutes.",
+      "english": "4 minutes."
+    },
+    {
+      "teacher": "Daniel",
+      "phrase": "Four kilometres.",
+      "automatic": "4 kilometers.",
+      "english": "4 kilometers."
+    },
+    {
+      "teacher": "Anika",
+      "phrase": "Four minutes.",
+      "automatic": "4 minutes.",
+      "english": "4 minutes."
+    },
+    {
+      "teacher": "Anika",
+      "phrase": "Four kilometres.",
+      "automatic": "4 kilometers.",
+      "english": "4 kilometers."
+    },
+    {
+      "teacher": "Robin",
+      "phrase": "Four minutes.",
+      "automatic": "Vominetsu",
+      "english": "4 minutes."
+    },
+    {
+      "teacher": "Robin",
+      "phrase": "Four kilometres.",
+      "automatic": "4 kilometers.",
+      "english": "4 kilometers."
+    },
+    {
+      "teacher": "Samira",
+      "phrase": "Four minutes.",
+      "automatic": "4 minutes.",
+      "english": "4 minutes."
+    },
+    {
+      "teacher": "Samira",
+      "phrase": "Four kilometres.",
+      "automatic": "4 kilometers.",
+      "english": "4 kilometers."
+    },
+    {
+      "teacher": "Rafael",
+      "phrase": "Four minutes.",
+      "automatic": "4 minutes.",
+      "english": "4 minutes."
+    },
+    {
+      "teacher": "Rafael",
+      "phrase": "Four kilometres.",
+      "automatic": "4 kilometers.",
+      "english": "4 kilometers."
+    },
+    {
+      "teacher": "Alex",
+      "phrase": "Four minutes.",
+      "automatic": "4 minutes.",
+      "english": "4 minutes."
+    },
+    {
+      "teacher": "Alex",
+      "phrase": "Four kilometres.",
+      "automatic": "4 kilometers.",
+      "english": "4 kilometers."
+    },
+    {
+      "teacher": "Elena",
+      "phrase": "Four minutes.",
+      "automatic": "4 minutes.",
+      "english": "4 minutes."
+    },
+    {
+      "teacher": "Elena",
+      "phrase": "Four kilometres.",
+      "automatic": "4 kilometers.",
+      "english": "4 kilometers."
+    }
+  ]
+}

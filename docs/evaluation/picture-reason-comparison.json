@@ -1,0 +1,254 @@
+[
+  {
+    "input": "Right because it is lower",
+    "before": "Let’s check the picture together. I won’t guess your choice. Water lands in the middle. The left end of the tray is high. The right end is low. Here comes the water! Which end of the tray will it run to?",
+    "after": "You used the slope to follow the water. Can you make a slide with your hand? The water has reached the lower end on the right.",
+    "matchedBefore": false,
+    "matchedAfter": true
+  },
+  {
+    "input": "Right because it is higher",
+    "before": "Let’s check the picture together. I won’t guess your choice. Water lands in the middle. The left end of the tray is high. The right end is low. Here comes the water! Which end of the tray will it run to?",
+    "after": "Think about high and low again. Which way would a drop travel if we let it go? Water lands in the middle. The left end of the tray is high. The right end is low.",
+    "matchedBefore": false,
+    "matchedAfter": false
+  },
+  {
+    "input": "Right because I like it",
+    "before": "Let’s check the picture together. I won’t guess your choice. Water lands in the middle. The left end of the tray is high. The right end is low. Here comes the water! Which end of the tray will it run to?",
+    "after": "You chose “Right”. What did you notice about the two ends of the tray? Water lands in the middle. The left end of the tray is high. The right end is low.",
+    "matchedBefore": false,
+    "matchedAfter": false
+  },
+  {
+    "input": "Left because the water goes downhill",
+    "before": "Let’s check the picture together. I won’t guess your choice. Water lands in the middle. The left end of the tray is low. The right end is high. Here comes the water! Which end of the tray will it run to?",
+    "after": "You used the slope to follow the water. Can you make a slide with your hand? The water has reached the lower end on the left.",
+    "matchedBefore": false,
+    "matchedAfter": true
+  },
+  {
+    "input": "Left because water runs uphill",
+    "before": "Let’s check the picture together. I won’t guess your choice. Water lands in the middle. The left end of the tray is low. The right end is high. Here comes the water! Which end of the tray will it run to?",
+    "after": "Think about high and low again. Which way would a drop travel if we let it go? Water lands in the middle. The left end of the tray is low. The right end is high.",
+    "matchedBefore": false,
+    "matchedAfter": false
+  },
+  {
+    "input": "Left because I like it",
+    "before": "Let’s check the picture together. I won’t guess your choice. Water lands in the middle. The left end of the tray is low. The right end is high. Here comes the water! Which end of the tray will it run to?",
+    "after": "You chose “Left”. What did you notice about the two ends of the tray? Water lands in the middle. The left end of the tray is low. The right end is high.",
+    "matchedBefore": false,
+    "matchedAfter": false
+  },
+  {
+    "input": "Circle because the line bends left",
+    "before": "Let’s check the picture together. I won’t guess your choice. The thick line bends left from the dot. The circle is on the left. The triangle is on the right. Start at the white dot. Follow the thick line. Which shape does it meet?",
+    "after": "You followed the bend from the dot to the shape. Can you trace a smaller branch too? The thick line bends left from the dot. The circle is on the left. The triangle is on the right.",
+    "matchedBefore": false,
+    "matchedAfter": true
+  },
+  {
+    "input": "Circle because the line bends right",
+    "before": "Let’s check the picture together. I won’t guess your choice. The thick line bends left from the dot. The circle is on the left. The triangle is on the right. Start at the white dot. Follow the thick line. Which shape does it meet?",
+    "after": "Start again at the white dot. Watch which way the thick line bends before you name the shape. The thick line bends left from the dot. The circle is on the left. The triangle is on the right.",
+    "matchedBefore": false,
+    "matchedAfter": false
+  },
+  {
+    "input": "Circle because I like it",
+    "before": "Let’s check the picture together. I won’t guess your choice. The thick line bends left from the dot. The circle is on the left. The triangle is on the right. Start at the white dot. Follow the thick line. Which shape does it meet?",
+    "after": "You chose “Circle”. Which way does the thick line go from the dot? The thick line bends left from the dot. The circle is on the left. The triangle is on the right.",
+    "matchedBefore": false,
+    "matchedAfter": false
+  },
+  {
+    "input": "Triangle because the vein goes to the right",
+    "before": "Let’s check the picture together. I won’t guess your choice. The thick line bends right from the dot. The circle is on the left. The triangle is on the right. Start at the white dot. Follow the thick line. Which shape does it meet?",
+    "after": "You followed the bend from the dot to the shape. Can you trace a smaller branch too? The thick line bends right from the dot. The circle is on the left. The triangle is on the right.",
+    "matchedBefore": false,
+    "matchedAfter": true
+  },
+  {
+    "input": "Triangle because the vein goes to the left",
+    "before": "Let’s check the picture together. I won’t guess your choice. The thick line bends right from the dot. The circle is on the left. The triangle is on the right. Start at the white dot. Follow the thick line. Which shape does it meet?",
+    "after": "Start again at the white dot. Watch which way the thick line bends before you name the shape. The thick line bends right from the dot. The circle is on the left. The triangle is on the right.",
+    "matchedBefore": false,
+    "matchedAfter": false
+  },
+  {
+    "input": "Triangle because I like it",
+    "before": "Let’s check the picture together. I won’t guess your choice. The thick line bends right from the dot. The circle is on the left. The triangle is on the right. Start at the white dot. Follow the thick line. Which shape does it meet?",
+    "after": "You chose “Triangle”. Which way does the thick line go from the dot? The thick line bends right from the dot. The circle is on the left. The triangle is on the right.",
+    "matchedBefore": false,
+    "matchedAfter": false
+  },
+  {
+    "input": "House because the cloud is on the right",
+    "before": "Let’s check the picture together. I won’t guess your choice. Tree on the left. House on the right. The cloud starts on the left and moves right. Look at the bottom picture. What is under the cloud now?",
+    "after": "You used the cloud’s new position. What was underneath it before? Tree on the left. House on the right. The cloud starts on the left and moves right.",
+    "matchedBefore": false,
+    "matchedAfter": true
+  },
+  {
+    "input": "House because the cloud is on the left",
+    "before": "Let’s check the picture together. I won’t guess your choice. Tree on the left. House on the right. The cloud starts on the left and moves right. Look at the bottom picture. What is under the cloud now?",
+    "after": "Check the bottom picture. Use the cloud’s place now, even if it was somewhere else before. Tree on the left. House on the right. The cloud starts on the left and moves right.",
+    "matchedBefore": false,
+    "matchedAfter": false
+  },
+  {
+    "input": "House because I like it",
+    "before": "Let’s check the picture together. I won’t guess your choice. Tree on the left. House on the right. The cloud starts on the left and moves right. Look at the bottom picture. What is under the cloud now?",
+    "after": "You chose “House”. Where is the cloud in the bottom picture? Tree on the left. House on the right. The cloud starts on the left and moves right.",
+    "matchedBefore": false,
+    "matchedAfter": false
+  },
+  {
+    "input": "Tree because it is under the cloud now",
+    "before": "Let’s check the picture together. I won’t guess your choice. Tree on the left. House on the right. The cloud starts on the right and moves left. Look at the bottom picture. What is under the cloud now?",
+    "after": "You used the cloud’s new position. What was underneath it before? Tree on the left. House on the right. The cloud starts on the right and moves left.",
+    "matchedBefore": false,
+    "matchedAfter": true
+  },
+  {
+    "input": "Tree because it was under the cloud at the start",
+    "before": "Let’s check the picture together. I won’t guess your choice. Tree on the left. House on the right. The cloud starts on the right and moves left. Look at the bottom picture. What is under the cloud now?",
+    "after": "Check the bottom picture. Use the cloud’s place now, even if it was somewhere else before. Tree on the left. House on the right. The cloud starts on the right and moves left.",
+    "matchedBefore": false,
+    "matchedAfter": false
+  },
+  {
+    "input": "Tree because I like it",
+    "before": "Let’s check the picture together. I won’t guess your choice. Tree on the left. House on the right. The cloud starts on the right and moves left. Look at the bottom picture. What is under the cloud now?",
+    "after": "You chose “Tree”. Where is the cloud in the bottom picture? Tree on the left. House on the right. The cloud starts on the right and moves left.",
+    "matchedBefore": false,
+    "matchedAfter": false
+  },
+  {
+    "input": "Circle because it has no corners",
+    "before": "Let’s check the picture together. I won’t guess your choice. The edge of the flat card curves all the way around. It has no corners. Hold this shape flat against a bright wall. Which shadow will you see?",
+    "after": "You matched the outline of the card. Trace its edge slowly in the air. The edge of the flat card curves all the way around. It has no corners.",
+    "matchedBefore": false,
+    "matchedAfter": true
+  },
+  {
+    "input": "Circle because it has three corners",
+    "before": "Let’s check the picture together. I won’t guess your choice. The edge of the flat card curves all the way around. It has no corners. Hold this shape flat against a bright wall. Which shadow will you see?",
+    "after": "Try counting the corners on the card again. Does the shadow you chose have that many? The edge of the flat card curves all the way around. It has no corners.",
+    "matchedBefore": false,
+    "matchedAfter": false
+  },
+  {
+    "input": "Circle because I like it",
+    "before": "Let’s check the picture together. I won’t guess your choice. The edge of the flat card curves all the way around. It has no corners. Hold this shape flat against a bright wall. Which shadow will you see?",
+    "after": "You chose “Circle”. What do you notice about the corners of the card? The edge of the flat card curves all the way around. It has no corners.",
+    "matchedBefore": false,
+    "matchedAfter": false
+  },
+  {
+    "input": "Triangle because I counted three sides",
+    "before": "Let’s check the picture together. I won’t guess your choice. The flat card has three straight edges and three corners. Hold this shape flat against a bright wall. Which shadow will you see?",
+    "after": "You matched the outline of the card. Trace its edge slowly in the air. The flat card has three straight edges and three corners.",
+    "matchedBefore": false,
+    "matchedAfter": true
+  },
+  {
+    "input": "Triangle because it is round",
+    "before": "Let’s check the picture together. I won’t guess your choice. The flat card has three straight edges and three corners. Hold this shape flat against a bright wall. Which shadow will you see?",
+    "after": "Try counting the corners on the card again. Does the shadow you chose have that many? The flat card has three straight edges and three corners.",
+    "matchedBefore": false,
+    "matchedAfter": false
+  },
+  {
+    "input": "Triangle because I like it",
+    "before": "Let’s check the picture together. I won’t guess your choice. The flat card has three straight edges and three corners. Hold this shape flat against a bright wall. Which shadow will you see?",
+    "after": "You chose “Triangle”. What do you notice about the corners of the card? The flat card has three straight edges and three corners.",
+    "matchedBefore": false,
+    "matchedAfter": false
+  },
+  {
+    "input": "Left because it is downhill",
+    "before": "Let’s check the picture together. I won’t guess your choice. The ball is in the middle. The ramp is low on the left and high on the right. Ready to let go? Which way will the ball roll down the ramp?",
+    "after": "You used the slope to predict the roll. Can you show that slope with your hands? The ball has reached the lower end on the left.",
+    "matchedBefore": false,
+    "matchedAfter": true
+  },
+  {
+    "input": "Left because the ramp goes up that way",
+    "before": "Let’s check the picture together. I won’t guess your choice. The ball is in the middle. The ramp is low on the left and high on the right. Ready to let go? Which way will the ball roll down the ramp?",
+    "after": "Imagine letting go without a push. Check which end of the ramp is closer to the floor. The ball is in the middle. The ramp is low on the left and high on the right.",
+    "matchedBefore": false,
+    "matchedAfter": false
+  },
+  {
+    "input": "Left because I like it",
+    "before": "Let’s check the picture together. I won’t guess your choice. The ball is in the middle. The ramp is low on the left and high on the right. Ready to let go? Which way will the ball roll down the ramp?",
+    "after": "You chose “Left”. What do you notice about the height of each end? The ball is in the middle. The ramp is low on the left and high on the right.",
+    "matchedBefore": false,
+    "matchedAfter": false
+  },
+  {
+    "input": "Right because it's closer to the floor",
+    "before": "Let’s check the picture together. I won’t guess your choice. The ball is in the middle. The ramp is high on the left and low on the right. Ready to let go? Which way will the ball roll down the ramp?",
+    "after": "You used the slope to predict the roll. Can you show that slope with your hands? The ball has reached the lower end on the right.",
+    "matchedBefore": false,
+    "matchedAfter": true
+  },
+  {
+    "input": "Right because it's higher",
+    "before": "Let’s check the picture together. I won’t guess your choice. The ball is in the middle. The ramp is high on the left and low on the right. Ready to let go? Which way will the ball roll down the ramp?",
+    "after": "Imagine letting go without a push. Check which end of the ramp is closer to the floor. The ball is in the middle. The ramp is high on the left and low on the right.",
+    "matchedBefore": false,
+    "matchedAfter": false
+  },
+  {
+    "input": "Right because I like it",
+    "before": "Let’s check the picture together. I won’t guess your choice. The ball is in the middle. The ramp is high on the left and low on the right. Ready to let go? Which way will the ball roll down the ramp?",
+    "after": "You chose “Right”. What do you notice about the height of each end? The ball is in the middle. The ramp is high on the left and low on the right.",
+    "matchedBefore": false,
+    "matchedAfter": false
+  },
+  {
+    "input": "Two hums because there is a gap",
+    "before": "Let’s check the picture together. I won’t guess your choice. The bumpy line stops in the middle. After a gap, the bumps start again. Hum along the bumpy line. Stop at any gap. Which picture shows the same hum?",
+    "after": "You used the pattern of bumps and gaps. Can you copy the rhythm with your hand? The bumpy line stops in the middle. After a gap, the bumps start again.",
+    "matchedBefore": false,
+    "matchedAfter": true
+  },
+  {
+    "input": "Two hums because there is no gap",
+    "before": "Let’s check the picture together. I won’t guess your choice. The bumpy line stops in the middle. After a gap, the bumps start again. Hum along the bumpy line. Stop at any gap. Which picture shows the same hum?",
+    "after": "Slide a finger along the line again. Only stop if there is a quiet space. The bumpy line stops in the middle. After a gap, the bumps start again.",
+    "matchedBefore": false,
+    "matchedAfter": false
+  },
+  {
+    "input": "Two hums because I like it",
+    "before": "Let’s check the picture together. I won’t guess your choice. The bumpy line stops in the middle. After a gap, the bumps start again. Hum along the bumpy line. Stop at any gap. Which picture shows the same hum?",
+    "after": "You chose “Two hums”. What do you notice in the middle of the line? The bumpy line stops in the middle. After a gap, the bumps start again.",
+    "matchedBefore": false,
+    "matchedAfter": false
+  },
+  {
+    "input": "One hum because the line never stops",
+    "before": "Let’s check the picture together. I won’t guess your choice. The bumps go all the way across the picture without a gap. Hum along the bumpy line. Stop at any gap. Which picture shows the same hum?",
+    "after": "You used the pattern of bumps and gaps. Can you copy the rhythm with your hand? The bumps go all the way across the picture without a gap.",
+    "matchedBefore": false,
+    "matchedAfter": true
+  },
+  {
+    "input": "One hum because there is a pause",
+    "before": "Let’s check the picture together. I won’t guess your choice. The bumps go all the way across the picture without a gap. Hum along the bumpy line. Stop at any gap. Which picture shows the same hum?",
+    "after": "Slide a finger along the line again. Only stop if there is a quiet space. The bumps go all the way across the picture without a gap.",
+    "matchedBefore": false,
+    "matchedAfter": false
+  },
+  {
+    "input": "One hum because I like it",
+    "before": "Let’s check the picture together. I won’t guess your choice. The bumps go all the way across the picture without a gap. Hum along the bumpy line. Stop at any gap. Which picture shows the same hum?",
+    "after": "You chose “One hum”. What do you notice in the middle of the line? The bumps go all the way across the picture without a gap.",
+    "matchedBefore": false,
+    "matchedAfter": false
+  }
+]

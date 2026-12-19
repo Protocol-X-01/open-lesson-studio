@@ -1,0 +1,28 @@
+TAB help-question help-full-1 help-full-2 help-full-3
+TAB help-send help-send button
+TAB help-lamp help-lamp button
+TAB help-moon help-moon button
+TAB help-simple help-simple button
+ENTER help-easy-1 help-easy-2 help-easy-1 help-easy-2
+TAB help-question help-easy-1 help-easy-2
+TAB help-send help-send button
+TAB help-lamp help-lamp button
+TAB help-moon help-moon button
+TAB help-detail help-detail button
+ENTER help-full-1 help-full-2 help-full-3 help-full-1 help-full-2 help-full-3
+TAB help-question help-full-1 help-full-2 help-full-3
+TAB help-send help-send button
+TAB help-lamp help-lamp button
+TAB help-moon help-moon button
+TAB help-simple help-simple button
+ENTER help-easy-1 help-easy-2 help-easy-1 help-easy-2
+TAB help-question help-easy-1 help-easy-2
+TAB help-send help-send button
+TAB help-lamp help-lamp button
+TAB help-moon help-moon button
+ENTER help-predict-1 help-predict-2 help-predict-3 help-predict-1 help-predict-2 help-predict-3
+TAB help-question help-predict-1 help-predict-2 help-predict-3
+TAB help-send help-send button
+TAB help-offer help-offer button
+ENTER help-hint-1 help-hint-2 help-hint-1 help-hint-2
+TalkBack requested both versions, the moonlight prediction and the clue.

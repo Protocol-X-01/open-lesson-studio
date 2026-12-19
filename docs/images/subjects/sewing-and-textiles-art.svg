@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="sewing and textiles illustration">
+<rect width="400" height="400" rx="28" fill="#FAF6EE"/>
+<circle cx="200" cy="200" r="150" fill="#DCE7DD"/>
+<path d="M136 262 L262 136" stroke="#5F7F66" stroke-width="10" stroke-linecap="round"/><ellipse cx="258" cy="140" rx="10" ry="14" fill="none" stroke="#5F7F66" stroke-width="6" transform="rotate(45 258 140)"/><path d="M252 148 c-60 40 -96 20 -104 60 c-6 30 30 44 52 28" stroke="#C97B5A" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="160" cy="176" r="20" fill="#E8C468"/><circle cx="154" cy="172" r="3.5" fill="#3E4A42"/><circle cx="166" cy="172" r="3.5" fill="#3E4A42"/><circle cx="154" cy="182" r="3.5" fill="#3E4A42"/><circle cx="166" cy="182" r="3.5" fill="#3E4A42"/>
+</svg>

@@ -1,0 +1,2 @@
+What was moving, and what changed just before it moved differently?
+Orca announced the edit action. Enter restored the original question in the focused field.

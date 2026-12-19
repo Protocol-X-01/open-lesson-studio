@@ -1,0 +1,45 @@
+Android Accessibility Suite 16.0.0.738667889 on OLSMatter3febbcf
+First attempt stopped because Android reported that the classroom was outside the foreground.
+The retry confirmed classroom focus before starting the keyboard journey.
+
+TAB
+TAB
+TAB school-courses school-courses
+ENTER school-courses
+TAB school-courses
+TAB button
+TAB button
+TAB button
+TAB
+TAB button
+TAB button
+TAB button
+TAB button
+TAB
+TAB button
+TAB button
+TAB button
+TAB button
+TAB button
+TAB
+TAB
+TAB
+TAB button
+TAB button
+TAB course-teacher course-teacher button
+ENTER
+TAB matter-us-original-0 matter-us-original-0 check-my-method check-my-method button
+TAB matter-us-inquiry-0 matter-us-inquiry-0 button
+ENTER matter-us-why-0 matter-us-why-1 matter-us-why-0 matter-us-why-1
+TAB button
+TAB tile-compare tile-compare button
+ENTER tile-maya-0 evidence-england-maya-0 evidence-us-maya-0 matter-england-maya-0 matter-us-maya-0 matter-us-maya-1 tile-daniel-0 evidence-england-daniel-0 evidence-us-daniel-0 matter-england-daniel-0 matter-us-daniel-0 matter-us-daniel-1 tile-maya-0 evidence-england-maya-0 evidence-us-maya-0 matter-england-maya-0 matter-us-maya-0 matter-us-maya-1 tile-daniel-0 evidence-england-daniel-0 evidence-us-daniel-0 matter-england-daniel-0 matter-us-daniel-0 matter-us-daniel-1
+TAB button
+TAB button
+TAB check-my-method check-my-method button
+TAB tile-return chart-return tile-return chart-return button
+ENTER matter-us-original-0 matter-us-original-0
+TalkBack requested both named teacher prompts and the original problem.
+Deleted 1 rows
+Deleted 1 rows
+Success

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="understanding the world illustration">
+<rect width="400" height="400" rx="28" fill="#FAF6EE"/>
+<circle cx="200" cy="200" r="150" fill="#DCE7DD"/>
+<circle cx="160" cy="160" r="34" fill="#7FA8C9"/><path d="M126 160 h68 M160 126 c-14 20 -14 48 0 68 M160 126 c14 20 14 48 0 68" stroke="#DCE8F0" stroke-width="5" fill="none"/><circle cx="244" cy="150" r="18" fill="#C97B5A"/><path d="M244 170 v40 M244 184 l-22 -12 M244 184 l22 -12 M244 210 l-16 28 M244 210 l16 28" stroke="#C97B5A" stroke-width="9" stroke-linecap="round"/><circle cx="268" cy="238" r="22" fill="none" stroke="#5F7F66" stroke-width="8"/><rect x="284" y="254" width="30" height="10" rx="5" transform="rotate(45 284 254)" fill="#5F7F66"/><path d="M132 268 c20 -10 40 6 60 -4" stroke="#7C9A82" stroke-width="7" fill="none"/>
+</svg>

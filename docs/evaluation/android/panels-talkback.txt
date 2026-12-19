@@ -1,0 +1,12 @@
+TAB check-my-method check-my-method button
+TAB button
+TAB chart-start chart-start button
+ENTER chart-whole chart-whole
+TAB stream-explain-1 sky-explain-1 chart-yes stream-explain-1 sky-explain-1 chart-yes button
+ENTER chart-group chart-full chart-whole chart-group chart-full chart-whole
+TAB stream-explain-1 sky-explain-1 chart-yes stream-explain-1 sky-explain-1 chart-yes button
+TAB chart-no chart-no button
+ENTER chart-half chart-check chart-half chart-check
+TAB chart-return chart-return button
+ENTER chart-original chart-original
+TalkBack requested the prediction, clue, fractional explanation and original question.

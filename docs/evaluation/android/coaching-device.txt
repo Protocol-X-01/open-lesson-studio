@@ -1,0 +1,34 @@
+29e58d839b79c43dc50ae99e23d59eafdb79692e995343f37b7d8d325ffc54c1
+16384
+Physical size: 1080x2400
+36
+x86_64,arm64-v8a
+enabled
+0
+  Current WebView package (name, version): (com.google.android.webview, 133.0.6943.137)
+Generating 2,048 bit RSA key pair and self-signed certificate (SHA384withRSA) with a validity of 2 days
+	for: CN=Temporary emulator test
+Verified base-xxhdpi.apk
+Verified base-master.apk
+Verified base-en.apk
+Verified base-arm64_v8a.apk
+Success
+Starting: Intent { cmp=org.openlessonstudio.classroom/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: org.openlessonstudio.classroom/.MainActivity
+TotalTime: 2964
+WaitTime: 2969
+Complete
+Selected welcome-skip
+Selected open-teacher-stage
+Asked How does a violin make sound and saw vibrations
+Selected What does the finger change?
+Asked I am not sure and saw Draw the vibrating stretch
+Asked I do not know and saw 30 cm
+Asked Can I have a hint please and saw Compare the two gaps
+Selected Another way
+Selected It gets shorter
+Offline uncertainty, comparison, teacher clue and worked correction passed
+enabled
+0

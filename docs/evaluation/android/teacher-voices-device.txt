@@ -1,0 +1,33 @@
+California Grade 1
+Selected welcome-skip
+Selected school-courses
+Selected course-path
+Selected US · California standards
+Selected course-stage
+Selected Grade 1
+Selected course-subject
+Selected Mathematics
+Selected 3. Measure a path in equal tiles
+Selected course-discuss
+Selected Check my method
+Selected Compare with Daniel
+Grade 1 Maya then Daniel completed at 16.38s.
+Selected Back to my question
+Stopped playback and restored the original method question.
+
+England Year 1
+Selected welcome-skip
+Selected school-courses
+Selected course-path
+Selected England · National Curriculum
+Selected course-stage
+Selected Year 1
+Selected course-subject
+Selected Mathematics
+Selected 1. Stand the cups side by side
+Selected course-discuss
+Selected Check my method
+Selected Compare with Daniel
+Year 1 Maya then Daniel completed at 16.48s.
+Selected Back to my question
+Stopped playback and restored the original method question.

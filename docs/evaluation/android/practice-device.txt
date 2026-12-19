@@ -1,0 +1,52 @@
+Selected welcome-skip
+Selected school-courses
+Selected course-path
+Selected England · National Curriculum
+Selected course-stage
+Selected Key Stage 3
+Selected course-subject
+Selected Computing
+Selected 3. Carry to the next light
+Selected 0110
+Selected 1000
+Selected A single unit one place to the right
+Selected A single unit one place to the left
+Selected Follow each carry
+Selected Next column
+Selected Next column
+Selected Next column
+Selected Next column
+Selected Reset addition
+Carry, revision, overflow and reset passed
+Selected course-path
+Selected US · California standards
+Selected course-stage
+Selected Grade 7
+Selected course-subject
+Selected Computing
+Selected 2. Repair a double scan
+Selected 4 crossings
+Selected 3 crossings
+Selected Different events can share a minute
+Selected Group the scanner log
+Selected Group by minute
+Selected Group by event code
+Repeated scan, revision and grouping passed
+Selected course-claim
+Selected Discard every later row in that minute
+Selected Discard every later row in that minute
+Selected Two
+Selected Two
+Selected One
+Smaller claim example, second clue and return passed
+Selected Check the event codes before dropping a row
+Selected Three crossings
+Selected Two crossings
+Selected The minute repeats
+Selected The minute repeats
+Selected Yes, the times match
+Selected Yes, the times match
+Smaller evidence example, typed correction and return passed
+Selected The event code repeats
+Selected Back to our discussion
+Prediction, revision and return to discussion passed

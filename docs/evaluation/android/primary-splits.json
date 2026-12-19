@@ -1,0 +1,15 @@
+{
+  "bundle_sha256": "0ce1f49235acbc5cbed714ab3d18a3dca0e7ea550f55a6de5c59212ca7d603f2",
+  "splits": [
+    "base.apk",
+    "split_config.arm64_v8a.apk",
+    "split_config.en.apk",
+    "split_config.xxhdpi.apk"
+  ],
+  "library_sha256": "dad42f667beab4d78dd1f1f82f9dd02fa4fc8c20e3e5f414bcf44bf5719ab5a4",
+  "dex": {
+    "classes.dex": "50fb64c7f2aebabfaca2bc9563e4e32a613403c2c954563558bc694ca5bdd949"
+  },
+  "assets": 31,
+  "credits": 30
+}

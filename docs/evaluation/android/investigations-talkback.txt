@@ -1,0 +1,17 @@
+Installed bundle from fde28ad61f6766b18f52c8997eb10308c1f13e96
+Android 16, 16384-byte pages, WebView 133.0.6943.137, TalkBack 16.0.0.738667889
+Airplane mode enabled. Wi-Fi disabled. Silent test voice collects fixed phrase IDs only.
+england
+DPAD_DOWN sound-end sound-end sound-end
+ENTER sound-marker sound-starts
+ENTER sound-guide sound-guide
+SHIFT_TAB sound-end button sound-snapshot
+SHIFT_TAB lab-return lab-return button
+ENTER sound-original sound-original
+TalkBack requested the model observation, setup question and original lesson prompt.
+us
+ENTER cart-slow-readings cart-medium-readings cart-fast-readings
+ENTER cart-shortest cart-shortest
+SHIFT_TAB lab-return lab-return button
+ENTER cart-original cart-original
+TalkBack requested the model observation, setup question and original lesson prompt.

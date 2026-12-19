@@ -1,0 +1,63 @@
+{
+  "before": {
+    "count": {
+      "activities": 768,
+      "unique": 768,
+      "matched": 764,
+      "firstKey": 0,
+      "followKey": 764,
+      "anyKey": 766,
+      "secondKey": 764
+    },
+    "missed": [
+      "Evaluate evidence",
+      "Who answered the poll?",
+      "Check the source trail",
+      "Build a ticket code"
+    ]
+  },
+  "after": {
+    "count": {
+      "activities": 768,
+      "unique": 768,
+      "matched": 768,
+      "firstKey": 0,
+      "followKey": 0,
+      "anyKey": 0,
+      "secondKey": 0
+    },
+    "missed": []
+  },
+  "archiveRuns": {
+    "Open-Lesson-Studio-offline": {
+      "count": {
+        "activities": 768,
+        "unique": 768,
+        "matched": 768,
+        "firstKey": 0,
+        "followKey": 0,
+        "anyKey": 0,
+        "secondKey": 0
+      },
+      "missed": []
+    },
+    "Spoken-Classroom": {
+      "count": {
+        "activities": 768,
+        "unique": 768,
+        "matched": 768,
+        "firstKey": 0,
+        "followKey": 0,
+        "anyKey": 0,
+        "secondKey": 0
+      },
+      "missed": []
+    }
+  },
+  "modelAvailable": [
+    "Evaluate evidence matched, two different clues and no POSTs",
+    "Who answered the poll? matched, two different clues and no POSTs",
+    "Check the source trail matched, two different clues and no POSTs",
+    "Build a ticket code matched, two different clues and no POSTs"
+  ]
+}

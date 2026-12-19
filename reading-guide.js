@@ -1,0 +1,104 @@
+(() => {
+  'use strict';
+
+  const examples = [
+    {
+      phrases: ['the room swallowed the sound', 'the room had swallowed the sound'],
+      first: 'In “the room swallowed the sound”, picture what happens to something after it is swallowed. What might happen to the sound from the listener’s point of view? Look at the words just before or after the line.',
+      reading: 'One reading is that the sound seemed to disappear or became hard to hear. “Swallowed” gives the room an action a creature could do. A line about losing the last bit of a voice would support that reading. The phrase alone leaves the cause and the mood open.',
+      approaches: {
+        Maya:'Predict what the listener could notice next. What detail would make you revise your prediction?',
+        Daniel:'Say the line without the word “swallowed”. How would you explain the same change to someone listening?',
+        Anika:'Try a detail that would challenge your reading. What if the listener could still hear the voice clearly?',
+        Robin:'Read the line. Pause. Now listen for what the next sentence tells you.',
+        Samira:'Imagine calling from a hallway into a room. What detail in a story would tell you how much of the call reached someone?',
+        Rafael:'Find the last sound the writer names. Does the next sentence tell you what became of it?',
+        Alex:'Sketch a listener beside the room. What could you add to show how much of the sound reached them?',
+        Elena:'Look at the verb “swallowed”. Which details around it tell you what the verb suggests here?',
+      },
+      practice: '“The snow swallowed their voices. On the lane, Eli could barely hear his friends.” Which reading is supported by the second sentence?',
+      choices: ['Their voices became hard to hear','Their voices drowned out everything'],
+      answer: 0,
+      quote: ['could barely hear his friends','barely hear his friends','eli could barely hear his friends'],
+      linked: '“Barely hear his friends” is evidence about what reached Eli. Could a friend explain how that detail changes the way they read “swallowed”?',
+      variants: [['he could barely hear his friends','the voices became hard to hear','they became hard to hear'],
+        ['they drowned out everything','their voices got louder','the voices drowned out everything']],
+      clue: 'Read the words just after “Eli could”. What do they tell you about what he heard?',
+      reason: 'Which words from the second sentence support your reading? Explain how they connect to “swallowed”.',
+      worked: '“Could barely hear his friends” tells us that very little of the voices reached Eli. “Swallowed” pictures the sound becoming hard to hear. The two sentences give no measurement of how loudly the friends spoke.',
+    },
+    {
+      phrases: ['the classroom was a zoo', 'our classroom was a zoo'],
+      first: '“The classroom was a zoo” compares a classroom with a zoo. Think of two qualities associated with a zoo. Which quality fits what the people are doing in the sentences nearby?',
+      reading: 'One reading is that the classroom was noisy or hard to settle. The actions nearby can show which quality of a zoo the writer has in mind. The line could sound playful or frustrated. Look for how the narrator reacts.',
+      approaches: {
+        Maya:'Predict what you might read in the next sentence if the writer meant the classroom was hard to settle.',
+        Daniel:'Tell a partner how you could say it in plain words. What clue in the passage would you point to?',
+        Anika:'Imagine that everyone was reading quietly. Which details would challenge a reading about noise?',
+        Robin:'Name the place. Name what it is compared with. Now choose a detail that connects them.',
+        Samira:'Picture walking in just after the bell. What could you see or hear that makes the comparison fit?',
+        Rafael:'Look for an action from one person, then another. What do those details add to the comparison?',
+        Alex:'Sketch what the people in the classroom are doing. Which part of the sketch explains the comparison?',
+        Elena:'Would the comparison feel playful or annoyed here? What word nearby would help you decide?',
+      },
+      practice: '“The bus was a zoo. Everyone tried to tell a story at the same time, and Noor could hardly hear her friend.” What detail supports the comparison?',
+      choices: ['Someone brought animals onto the bus','The children all talked at once'],
+      answer: 1,
+      quote: ['at the same time','could hardly hear her friend','noor could hardly hear her friend'],
+      linked: 'That detail supports the comparison by showing how hard it was to follow one voice. Could a partner find another detail that supports the same reading?',
+      variants: [['there were animals on the bus','animals were on the bus'],
+        ['everyone talked at once','everyone tried to tell a story at the same time','they all talked at once']],
+      clue: 'Look for what the people did at the same time. What could Noor hear?',
+      reason: 'Which words tell you how the people sounded together? Use them to explain the comparison to a partner.',
+      worked: '“At the same time” and “could hardly hear her friend” suggest that the bus felt noisy and hard to follow. The image of a zoo makes that commotion vivid.',
+    },
+  ];
+  const unknown = 'Look at what the words would mean literally. Then ask what idea or feeling the writer might be showing. Read the sentence before or after and point to one detail that supports your reading.';
+  const normalize = input => input.toLowerCase().trim().replace(/[“”"'‘’]/g,'')
+    .replace(/[,]/g,'').replace(/[?.!]+$/,'').replace(/\s+/g,' ');
+  const opening = /^(?:in (?:this|my|the) (?:story|poem|passage) )?(?:(?:what (?:does|did) |(?:can|could) you (?:explain|tell me) what )(?:(?:the )?(?:phrase|line|metaphor|simile) )?(.+?) (?:mean|means)|(?:(?:can|could) you )?explain (?:the (?:phrase|line|metaphor|simile) )?(.+?))(?: (?:here|in (?:my|this|the) (?:story|poem|passage)))?$/;
+  const newLine = /^(?:what (?:does|did)|(?:can|could) you explain what) (?:the )?(?:metaphor|simile|personification) (.{2,160}?) mean(?:s)?(?: (?:here|in (?:my|this|the) (?:story|poem|passage)))?$/;
+  const coachRequests = /^(?:another way|why|(?:(?:can|could) you )?show me another way|give me a clue)$/;
+  const guide = (text,actions=[],choices) => ({text,actions,choices});
+  const discussionActions = ['Compare with a worked reading','Read the new line again'];
+
+  function respond(input,last,teacher) {
+    const text = normalize(input);
+    const match = text.match(opening);
+    const found = match && examples.find(item => item.phrases.includes(match[1] || match[2]));
+    const startActions = ['Another way','Read one interpretation','Try a new line'];
+    if (found) return guide(found.first,startActions);
+    const figurative = text.match(newLine)?.[1];
+    if (figurative?.split(' ').length >= 3 || (figurative && /["“][^"”]+["”]/.test(input))) return guide(unknown);
+
+    for (const item of examples) {
+      if ([item.first,item.reading,...Object.values(item.approaches)].includes(last)) {
+        if (coachRequests.test(text)) return guide(item.approaches[teacher] || item.approaches.Maya,
+          ['Read one interpretation','Try a new line']);
+        if (text === 'read one interpretation') return guide(item.reading,['Another way','Try a new line']);
+        if (text === 'try a new line') return guide(item.practice,['Give me a clue','Compare with a worked reading'],item.choices);
+      }
+      if ([item.practice,item.clue].includes(last)) {
+        const normalized = text.replace(/^(?:i think |i choose |my answer is )/,'');
+        const chosen = input.trim().endsWith('?') ? -1 :
+          /^(?:first|one|option one)$/.test(normalized) ? 0 :
+          /^(?:second|two|option two)$/.test(normalized) ? 1 :
+          item.choices.findIndex((choice,i) => normalize(choice) === normalized || item.variants[i].includes(normalized));
+        if (chosen === item.answer) return {...guide(item.reason,discussionActions),selected:item.choices[chosen]};
+        const retry = ['Read the new line again','Compare with a worked reading'];
+        if (chosen >= 0) return {...guide(item.clue,retry,item.choices),selected:item.choices[chosen]};
+        if (coachRequests.test(text)) return guide(item.clue,retry,item.choices);
+      }
+      if ((last === item.reason || last === item.linked) && item.quote.includes(text)) {
+        return guide(item.linked,discussionActions);
+      }
+      if ([item.practice,item.clue,item.reason,item.linked,item.worked].includes(last)) {
+        if (text === 'compare with a worked reading') return guide(item.worked,['Read the new line again']);
+        if (text === 'read the new line again') return guide(item.practice,['Give me a clue','Compare with a worked reading'],item.choices);
+      }
+    }
+  }
+
+  if (typeof module !== 'undefined') module.exports = {respond};
+  else window.studioReadingGuide = {respond};
+})();

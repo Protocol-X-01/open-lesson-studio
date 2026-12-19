@@ -1,0 +1,47 @@
+Selected Orca 51.2 utterances in Chromium 156.0.8078.129, AT-SPI 2.62.2
+16 December 2026, local source at 6c873db and exact offline packages
+Each pipe separates utterances checked in sequence. The next two lines record the retry and revised response.
+
+source
+Check each input in a trail log
+table with 3 rows 2 columns | Trail code | column header | Cedar | Distance in miles column header 2 | Pine | Distance in miles column header 2
+Read the code at the left of each row. What relationship do the two rows in the park log already show?
+Two different keys lead to the same output.
+Recover the start of a sensor log
+table with 3 rows 2 columns | Time in minutes | column header | 2 | Volume in gallons column header 11 | 5 | Volume in gallons column header 20
+Look at the label of the first column before comparing the time values. Why do the two rows represent a gap of three minutes?
+The earlier row is already two minutes after the start, so the interval is five minus two.
+Compare two sensors fairly
+table with 3 rows 2 columns | Time in minutes | column header | 1 | Volume in gallons column header 10 | 4 | Volume in gallons column header 16
+Which change has gallons as its unit? Which numbers from sensor A belong in the numerator of a gallons-per-minute calculation?
+The numerator is the change in volume, sixteen minus ten.
+
+Open-Lesson-Studio-offline.zip
+SHA-256 59461d9aa61a130700ed84584b311a52524a33081744e22c781ee83c69c5b8ad
+Check each input in a trail log
+table with 3 rows 2 columns | Trail code | column header | Cedar | Distance in miles column header 2 | Pine | Distance in miles column header 2
+Read the code at the left of each row. What relationship do the two rows in the park log already show?
+Two different keys lead to the same output.
+Recover the start of a sensor log
+table with 3 rows 2 columns | Time in minutes | column header | 2 | Volume in gallons column header 11 | 5 | Volume in gallons column header 20
+Look at the label of the first column before comparing the time values. Why do the two rows represent a gap of three minutes?
+The earlier row is already two minutes after the start, so the interval is five minus two.
+Compare two sensors fairly
+table with 3 rows 2 columns | Time in minutes | column header | 1 | Volume in gallons column header 10 | 4 | Volume in gallons column header 16
+Which change has gallons as its unit? Which numbers from sensor A belong in the numerator of a gallons-per-minute calculation?
+The numerator is the change in volume, sixteen minus ten.
+
+Spoken-Classroom.zip
+SHA-256 d2176bc3b025f2639f1466ed7c280ed4d438e5700e9a5ccd4fe42a7ca345dc55
+Check each input in a trail log
+table with 3 rows 2 columns | Trail code | column header | Cedar | Distance in miles column header 2 | Pine | Distance in miles column header 2
+Read the code at the left of each row. What relationship do the two rows in the park log already show?
+Two different keys lead to the same output.
+Recover the start of a sensor log
+table with 3 rows 2 columns | Time in minutes | column header | 2 | Volume in gallons column header 11 | 5 | Volume in gallons column header 20
+Look at the label of the first column before comparing the time values. Why do the two rows represent a gap of three minutes?
+The earlier row is already two minutes after the start, so the interval is five minus two.
+Compare two sensors fairly
+table with 3 rows 2 columns | Time in minutes | column header | 1 | Volume in gallons column header 10 | 4 | Volume in gallons column header 16
+Which change has gallons as its unit? Which numbers from sensor A belong in the numerator of a gallons-per-minute calculation?
+The numerator is the change in volume, sixteen minus ten.

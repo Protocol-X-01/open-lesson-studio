@@ -1,0 +1,13 @@
+Starting: Intent { cmp=org.openlessonstudio.classroom/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: org.openlessonstudio.classroom/.MainActivity
+TotalTime: 943
+WaitTime: 951
+Complete
+Offline lesson and Android audio playback passed
+Explanation, example, stable choices and typed correction passed
+Accessible puzzle text, retry, correction and follow-up passed
+Android conversion passed
+Android unit check passed
+Android revised result passed

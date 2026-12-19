@@ -1,0 +1,8 @@
+Chart Think about what the multiplication would count. Show 7 bikes at 2 bikes per block. Start with the bike count. To find the bar length in blocks, do you multiply or divide that count by the key?
+Chart Try again. Each block stands for one group of bikes. Are you counting groups or making copies of every bike? Think about what the multiplication would count. Show 7 bikes at 2 bikes per block. Start with the bike count. To find the bar length in blocks, do you multiply or divide that count by the key?
+Chart Divide the bike count by the bikes per block to find the length. Try the length now. Show 7 bikes at 2 bikes per block. Can you show the exact count using only whole blocks?
+Chart Check again. That multiplies the bike count by the key. Try putting the bikes into groups instead. Show 7 bikes at 2 bikes per block. Can you show the exact count using only whole blocks?
+Chart Your prediction fits. 3 whole blocks represent 6 bikes. The remaining 1 bike needs half of a block. Draw 3.5 blocks. Check by multiplying that length by 2.
+Chart Use a sample of 7 bikes. Change the key from 2 bikes per block to 4 bikes per block. Will the bar get longer?
+Chart Check again. That length fits the first key. Use the new number of bikes per block to regroup the same bikes. Use a sample of 7 bikes. Change the key from 2 bikes per block to 4 bikes per block. Will the bar get longer?
+Chart Your prediction fits. At 2 bikes per block, the first key gives 3.5 blocks. At 4 bikes per block, the new key gives 1.75 blocks. Multiply each length by its own key to recover the same count of 7 bikes.

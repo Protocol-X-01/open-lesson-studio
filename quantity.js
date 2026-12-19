@@ -1,0 +1,257 @@
+// Exact, bounded arithmetic shared by the offline page and the local teacher.
+// Input is parsed as data. No learner text is evaluated as code.
+(() => {
+  'use strict';
+  const abs = n => n < 0n ? -n : n;
+  function ratio(n,d=1n) {
+    if (!d) throw new RangeError('zero divisor');
+    let a = abs(n), b = abs(d);
+    while (b) [a,b] = [b,a%b];
+    if (d < 0n) a = -a;
+    return {n:n/a,d:d/a};
+  }
+  function decimal(text) {
+    const places = text.includes('.') ? text.split('.')[1].length : 0;
+    return ratio(BigInt(text.replace('.','')),10n**BigInt(places));
+  }
+  function calculate(a,op,b) {
+    if (op === '×') return ratio(a.n*b.n,a.d*b.d);
+    if (op === '÷') return ratio(a.n*b.d,a.d*b.n);
+    return ratio(a.n*b.d + (op === '+' ? b.n : -b.n)*a.d,a.d*b.d);
+  }
+  function format({n,d}) {
+    if (d === 1n) return String(n);
+    let scale = 1n;
+    for (let i=1; i<=12; i++) {
+      scale *= 10n;
+      if (scale%d === 0n) {
+        const digits = String(abs(n)*scale/d).padStart(i+1,'0');
+        return (n < 0n ? '-' : '') + digits.slice(0,-i) + '.' + digits.slice(-i);
+      }
+    }
+    return n + '/' + d;
+  }
+  const small = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty'.split(' ');
+  const number = '(?:\\d{1,12}(?:\\.\\d{1,9})?|\\.\\d{1,9})';
+  const literal = new RegExp('^'+number+'$');
+  function normalize(input) {
+    return input.trim().toLowerCase().replace(/\s+/g,' ').replace(/[?!.]$/,'').trim()
+      .replace(/^(?:please )?(?:what is|what’s|what's|calculate|solve|how much is) /,'')
+      .replace(/\b[a-z]+\b/g, w => small.includes(w) ? String(small.indexOf(w)) : w)
+      .replace(/\b(\d{1,3}(?:,\d{3})+)\b/g, group => group.replaceAll(',',''))
+      .replace(/\b([a-z]+) (squared|cubed)\b/g, (_,name,power) => (power === 'squared' ? 'square ' : 'cubic ')+name)
+      .replace(/[−–]/g,'-').replace(/＋/g,'+');
+  }
+  const suggestions = {
+    '+':'Line up matching place values. How can you undo the addition?',
+    '-':'Line up the decimal points. What would you add back to check the difference?',
+    '×':'Can you split one factor into smaller parts and multiply each part?',
+    '÷':'Which number times the divisor would give the starting amount?'
+  };
+  const precedence = 'Work inside brackets first. Then multiply and divide from left to right before adding and subtracting from left to right.';
+  function arithmetic(text) {
+    // A letter before a sign can be a variable, as in 2x - 3.
+    if (/x *[+-]/.test(text)) return;
+    const source = text.replace(/\b(?:times|multiplied by)\b|[x*]/g,'×')
+      .replace(/\b(?:divided by|divide)\b|\//g,'÷')
+      .replace(/\b(?:plus|add)\b/g,'+').replace(/\b(?:minus|subtract)\b/g,'-');
+    const tokens = source.match(/\d*\.\d+|\d+|[^\s]/g);
+    if (!tokens || tokens.length > 40 || tokens.some(t => !literal.test(t) && !'()+-×÷'.includes(t))) return;
+    let i = 0;
+    const steps = [];
+    let undefinedDivision = false;
+    function atom() {
+      const negative = tokens[i] === '-';
+      if (negative) i++;
+      let value;
+      if (tokens[i] === '(') {
+        i++;
+        value = expression(0);
+        if (!value || tokens[i++] !== ')') return;
+      } else if (literal.test(tokens[i])) value = decimal(tokens[i++]);
+      else return;
+      return negative ? ratio(-value.n,value.d) : value;
+    }
+    function expression(level) {
+      if (level === 2) return atom();
+      let left = expression(level+1);
+      const ops = level === 0 ? ['+','-'] : ['×','÷'];
+      while (left && ops.includes(tokens[i])) {
+        const op = tokens[i++], right = expression(level+1);
+        if (!right) return;
+        // Finish validating the entire expression even if an early divisor is zero.
+        if (op === '÷' && right.n === 0n) undefinedDivision = true;
+        const result = undefinedDivision ? ratio(0n) : calculate(left,op,right);
+        steps.push({left,op,right,result});
+        left = result;
+      }
+      return left;
+    }
+    const value = expression(0);
+    if (!value || i !== tokens.length || !steps.length || steps.length > 10) return;
+    if (undefinedDivision) throw new RangeError('zero divisor');
+    const {left,op,right} = steps[0];
+    const display = r => r.n < 0n || format(r).includes('/') ? '('+format(r)+')' : format(r);
+    const sum = tokens.join(' ').replace(/\( /g,'(').replace(/ \)/g,')') + ' = ' + format(value);
+    let check;
+    if (steps.length > 1) {
+      check = precedence + ' ' + steps.map(s =>
+        display(s.left)+' '+s.op+' '+display(s.right)+' = '+format(s.result)).join('. ');
+    } else if (op === '×' && right.n === 0n) check = 'Zero groups always give zero.';
+    else check = display(value)+' '+({'+':'−','-':'+','×':'÷','÷':'×'})[op]+' '+display(right)+' = '+format(left);
+    return {sum,check,value,hint:steps.length > 1 ? precedence : suggestions[op]};
+  }
+
+  // Length factors in micrometres. Raising both factors to the same power
+  // converts area or volume without treating a length as a square or cube.
+  const units = new Map();
+  function register(family, factor, names) {
+    for (const name of names.split(' ')) units.set(name,{family,factor:BigInt(factor)});
+  }
+  register('length',1000,'mm millimetre millimetres millimeter millimeters');
+  register('length',10000,'cm centimetre centimetres centimeter centimeters');
+  register('length',1000000,'m metre metres meter meters');
+  register('length',1000000000,'km kilometre kilometres kilometer kilometers');
+  register('length',25400,'in inch inches');
+  register('length',304800,'ft foot feet');
+  register('length',914400,'yd yard yards');
+  register('length',1609344000,'mi mile miles');
+  register('time',1,'s second seconds');
+  register('time',60,'min minute minutes');
+  register('time',3600,'h hour hours');
+  register('mass',1,'mg milligram milligrams');
+  register('mass',1000,'g gram grams');
+  register('mass',1000000,'kg kilogram kilograms');
+  register('capacity',1,'ml millilitre millilitres milliliter milliliters');
+  register('capacity',1000,'l litre litres liter liters');
+  function unit(label) {
+    const match = label.match(/^(?:(square|cubic) )?([a-z]+)([²³])?$/);
+    if (!match || (match[1] && match[3])) return;
+    const base = units.get(match[2]);
+    if (!base) return;
+    const power = match[1] === 'square' || match[3] === '²' ? 2 : match[1] || match[3] ? 3 : 1;
+    if (power !== 1 && base.family !== 'length') return;
+    // 1 mL = 1 cm³. Use cubic micrometres for both kinds of volume.
+    const volume = base.family === 'capacity';
+    return {baseFactor:base.factor,kind:volume ? 'length3' : base.family+power, power,
+      factor:volume ? base.factor*1000000000000n : base.factor**BigInt(power)};
+  }
+  const label = '((?:(?:square|cubic) )?[a-z]{1,16}[²³]?)';
+  const amount = '('+number+') *'+label;
+  const convert = new RegExp('^(?:convert )?'+amount+' (?:to|in|into) '+label+'$');
+  const howMany = new RegExp('^how many '+label+' (?:are |is |are there )?in '+amount+'$');
+  const equality = new RegExp('^(?:is )?'+amount+'(?: *= *| (?:equal to|equals|the same as|is) )'+amount+'$');
+  const percentage = new RegExp('^('+number+') *(?:%|percent|per cent) of ('+number+')$');
+  function comparison(correct,hint) {
+    return {comparison:true,sum:correct ? 'Those quantities are equal.' : 'Those quantities are unequal.',check:hint,hint};
+  }
+  function conversion(text) {
+    let parts = text.match(convert);
+    if (!parts) {
+      const match = text.match(howMany);
+      if (match) parts = ['',match[2],match[3],match[1]];
+    }
+    if (!parts) {
+      const match = text.match(equality);
+      if (match) parts = ['',match[1],match[2],match[4],match[3]];
+    }
+    if (!parts) return;
+    const [,input,from,to,claim] = parts;
+    const a = unit(from), b = unit(to);
+    if (!a || !b) return;
+    if (a.kind !== b.kind) {
+      const hint = a.kind === 'length1' && b.kind === 'length2'
+        ? 'A length alone does not tell us the area. What shape do you have, and what other measurements do you know?'
+        : 'Check what each unit measures. Can the two measurements describe the same property?';
+      return {sum:'These units measure different quantities. A direct conversion is not possible.',check:hint,hint};
+    }
+    const factor = ratio(a.factor,b.factor);
+    const value = calculate(decimal(input),'×',factor);
+    const power = Math.max(a.power,b.power);
+    const hint = a.power !== b.power ? 'One millilitre fills one cubic centimetre. Can you use that link between capacity and volume?' :
+      power === 3 ? 'Sketch a cube. Apply the length conversion along its width, depth and height.' :
+      power === 2 ? 'Sketch a square. Apply the length conversion along both edges.' :
+      'Find how many target units make one starting unit. Should the number grow or shrink?';
+    if (claim !== undefined) return comparison(format(value) === format(decimal(claim)),hint);
+    const edge = a.power === b.power && power > 1 ?
+      'Each edge uses a factor of '+format(ratio(a.baseFactor,b.baseFactor))+'. Use that factor '+(power === 2 ? 'twice' : 'three times')+'. ' : '';
+    const operation = factor.n === 1n && factor.d !== 1n ? '÷ '+factor.d : '× ('+format(factor)+')';
+    return {expected:format(value),target:to,sum:input+' '+from+' = '+format(value)+' '+to, hint,
+      check:edge+'The conversion factor is '+format(factor)+'. '+input+' '+operation+' = '+format(value)+'.'};
+  }
+  function solve(input) {
+    if (typeof input !== 'string' || input.length > 240) return;
+    const text = normalize(input);
+    const converted = conversion(text);
+    if (converted) return converted;
+    const percent = text.match(percentage);
+    if (percent) {
+      const [,rate,total] = percent;
+      const part = calculate(decimal(rate),'÷',ratio(100n));
+      const value = calculate(part,'×',decimal(total));
+      return {expected:format(value),sum:rate+'% of '+total+' = '+format(value),
+        hint:'Percent means per hundred. How could you write the percentage as a fraction of the whole?',
+        check:rate+' ÷ 100 = '+format(part)+'. Multiply by the whole. '+format(part)+' × '+total+' = '+format(value)+'.'};
+    }
+    const equation = text.match(/^(?:is )?(.+?)(?: *= *| (?:equals|equal to|is) )(-?(?:\d+\.?\d*|\.\d+))$/);
+    try {
+      const result = arithmetic(equation ? equation[1] : text.replace(/=$/,''));
+      if (!result) return;
+      if (equation) {
+        if (!literal.test(equation[2].replace(/^-/,'').trim())) return;
+        return comparison(format(result.value) === format(decimal(equation[2])),result.hint);
+      }
+      const {sum,check,hint} = result;
+      return {sum,check,hint,expected:format(result.value)};
+    } catch (error) {
+      if (!(error instanceof RangeError)) throw error;
+      const hint = 'What happens when you multiply any number by zero?';
+      return {sum:'Division by zero is undefined.',check:'Multiplication by zero cannot undo that division uniquely.',hint};
+    }
+  }
+  function practice(input) {
+    const initial = solve(input);
+    if (!initial?.expected) return;
+    const text = normalize(input);
+    for (const offset of [2n,3n,5n]) {
+      const prompt = text.replace(new RegExp(number), token => format(calculate(decimal(token),'+',ratio(offset))));
+      const next = solve(prompt);
+      if (next?.expected && next.expected !== initial.expected && next.expected.length <= 60) return {...next,prompt};
+    }
+  }
+  function assess(task,input) {
+    const text = normalize(input).replace(/^(?:i got|i think it is|my answer is|it is) /,'').replace(/^minus /,'-');
+    const match = text.match(/^(-?(?:\d{1,60}(?:\.\d{1,12})?|\.\d{1,12})(?:\/\d{1,60})?) *(.*)$/);
+    if (!match) return 'Enter a number, with the requested unit if there is one.';
+    const [top,bottom] = match[1].split('/');
+    if (bottom && !BigInt(bottom)) return 'Check the fraction. Its denominator cannot be zero.';
+    const result = bottom ? calculate(decimal(top),'÷',decimal(bottom)) : decimal(top);
+    if (task.target) {
+      const given = unit(match[2]), target = unit(task.target);
+      if (!given || given.kind !== target.kind || given.factor !== target.factor) {
+        return 'Give your answer in '+task.target+'. Check the unit as well as the number.';
+      }
+    } else if (match[2]) return 'Enter just the value, without other words.';
+    if (format(result) !== task.expected) return 'Try again. '+task.hint;
+    return null;
+  }
+  function reply(input,mode,previous) {
+    if (mode === 'challenge') {
+      const next = practice(input);
+      if (next) return 'Try this one. '+next.prompt;
+      return;
+    }
+    const result = solve(input);
+    if (result) {
+      if (mode === 'hint') return result.hint;
+      if (mode === 'check' && !result.comparison) return 'What did you try? '+result.hint;
+      return result.sum+' · '+result.check;
+    }
+    if (previous && /^(?:why|how|show me the steps|explain|how can i check)[?.!]*$/i.test(input.trim())) {
+      const prior = solve(previous.question);
+      if (prior) return mode === 'auto' && previous.answer === prior.sum+' · '+prior.check ? prior.check : prior.hint;
+    }
+  }
+  if (typeof module !== 'undefined') module.exports = {solve,reply,practice,assess};
+  else window.studioQuantity = {solve,reply,practice,assess};
+})();

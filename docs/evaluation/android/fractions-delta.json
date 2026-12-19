@@ -1,0 +1,115 @@
+{
+  "before": {
+    "bundle": "94deb8ef8df65c2707b23ab4bdffb26db1c44bd9a6ca51be021488c43b605a7f",
+    "html": "81db563ce8a5c496d4c1f40dc7b44b0ebfd77c28a1b1c15a52a8c611a98ee70f",
+    "inventory_sha256": "4c10bfcaa7b9d9078fb3e6f165b933a04796d75d1a70625cf185f4554c81c271"
+  },
+  "after": {
+    "bundle": "d914099a0172d80cf60c3bb1a16375d48f711b8ebe4ad23d51813a17ee9f0d5f",
+    "html": "231773ac59d06b187dd2546cafc4616379e81011c80448379972af7262064b74",
+    "inventory_sha256": "359fc61432e3a682dd6044d7e354536b6a00795d226aead0e34fe3594c2e578d"
+  },
+  "groups": {
+    "Maven artifact": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 68
+    },
+    "Maven metadata": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 12
+    },
+    "Rust crate": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 171
+    },
+    "art": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 4
+    },
+    "card": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 612
+    },
+    "classroom source": {
+      "added": 0,
+      "removed": 0,
+      "changed": 7,
+      "same": 19
+    },
+    "course": {
+      "added": 0,
+      "removed": 0,
+      "changed": 18,
+      "same": 756
+    },
+    "download notice": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 3
+    },
+    "embedded": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 296
+    },
+    "guided": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 72
+    },
+    "launcher": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 15
+    },
+    "reading": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 54
+    },
+    "spoken download": {
+      "added": 0,
+      "removed": 0,
+      "changed": 3,
+      "same": 39
+    },
+    "store": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 13
+    },
+    "teacher introduction": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 8
+    },
+    "tracks": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 846
+    }
+  },
+  "source_texts": {
+    "added": 0,
+    "removed": 0,
+    "same": 221
+  }
+}

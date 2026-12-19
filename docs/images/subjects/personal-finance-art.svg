@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="personal finance illustration">
+<rect width="400" height="400" rx="28" fill="#FAF6EE"/>
+<circle cx="200" cy="200" r="150" fill="#DCE7DD"/>
+<ellipse cx="164" cy="252" rx="40" ry="14" fill="#E8C468"/><rect x="124" y="222" width="80" height="30" fill="#E8C468"/><ellipse cx="164" cy="222" rx="40" ry="14" fill="#E8C468"/><ellipse cx="164" cy="222" rx="40" ry="14" fill="none" stroke="#3E4A42" stroke-width="4"/><rect x="140" y="182" width="64" height="26" fill="#7C9A82"/><ellipse cx="172" cy="182" rx="32" ry="11" fill="#DCE7DD"/><path d="M232 244 v-70 m0 0 l-18 20 m18 -20 l18 20" stroke="#5F7F66" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="262" cy="150" r="16" fill="#C97B5A"/>
+</svg>

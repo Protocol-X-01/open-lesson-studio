@@ -1,0 +1,48 @@
+16384
+16
+  Current WebView package (name, version): (com.google.android.webview, 133.0.6943.137)
+Both ABIs embed the 1fbf754 classroom and all 876 payload paths.
+Verified base-arm64_v8a.apk
+Verified base-master.apk
+Verified base-en.apk
+Verified base-xxhdpi.apk
+Status: ok
+LaunchState: COLD
+Testing England Year 1
+Status: ok
+LaunchState: COLD
+Selected England · National Curriculum
+Selected Year 1
+Selected Mathematics
+Selected 1. Stand the cups side by side
+Selected Move cup A down to the table
+Selected Put cup A back on the book
+Model observations matched in both states.
+Year 1 recording 1 started, then stopped by 0.53s of 5.97s.
+Year 1 recording 2 started, then stopped by 0.17s of 3.75s.
+Selected Leave one cup on the book
+Selected coach-why
+Selected Put both cups on the table
+Selected Stand the signs on the same shelf
+Misconception, second clue, method and fresh transfer passed.
+Selected 2. Read the café balance
+Leaving the lesson removed the model controls.
+Testing California Grade 1
+Status: ok
+LaunchState: COLD
+Selected US · California standards
+Selected Grade 1
+Selected Mathematics
+Selected 3. Measure a path in equal tiles
+Selected Close the gap
+Selected Put the gap back
+Model observations matched in both states.
+Grade 1 recording 1 started, then stopped by 3.03s of 5.76s.
+Grade 1 recording 2 started, then stopped by 3.07s of 5.10s.
+Selected Count the empty space as another tile
+Selected coach-why
+Selected Close the gap between the tiles
+Selected Equal tiles touching end to end
+Misconception, second clue, method and fresh transfer passed.
+Selected 2. Carry a length across the room
+Leaving the lesson removed the model controls.

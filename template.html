@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#163d34">
+    <title>Open Lesson Studio · Classroom</title>
+    <style>@@STYLE@@</style>
+  </head>
+  <body>
+    <a class="skip" href="#classroom">Skip to lesson</a>
+    <header class="mast">
+      <div class="wrap mast-inner">
+        <span class="wordmark">
+          <i class="book" aria-hidden="true"></i>Open Lesson Studio
+        </span>
+        <span class="access">Free through GCSE</span>
+      </div>
+    </header>
+    <div class="wrap layout">
+      <aside aria-label="Lesson library">
+        <h2>Lesson library</h2>
+        <nav class="library-nav" aria-label="Explore the library">
+          <a href="#first-cards">First sounds &amp; flashcards</a>
+          <a href="#school-courses">School courses</a>
+          <a href="#school-courses" data-stage="masters">Master’s courses</a>
+          <a href="#reading-shelf">Stories &amp; reading</a>
+        </nav>
+        <label for="subject-picker">Subject</label>
+        <select id="subject-picker" autocomplete="off">
+          <optgroup label="Thinking skills">
+            <option value="evidence">Evidence &amp; enquiry</option>
+            <option value="numbers">Numerical judgement</option>
+            <option value="reasoning">Critical reasoning</option>
+          </optgroup>
+          <optgroup label="Subject lessons">
+            <option value="maths">Mathematics</option>
+            <option value="science">Science</option>
+            <option value="computing">Computing</option>
+            <option value="english">English</option>
+            <option value="history">History</option>
+            <option value="geography">Geography</option>
+            <option value="languages">Spanish</option>
+            <option value="arts">Arts &amp; design</option>
+            <option value="life">Practical skills</option>
+          </optgroup>
+        </select>
+        <label for="level">Learning level</label>
+        <select id="level" autocomplete="off">
+          <option value="0">Primary</option>
+          <option value="1">Key Stage 3</option>
+          <option value="2">GCSE</option>
+          <option value="3">Sixth form</option>
+          <option value="4">Undergraduate</option>
+          <option value="5">Master’s</option>
+        </select>
+        <div class="topic-links">
+          <h3>Thinking skills</h3>
+          <nav id="topics" aria-label="Thinking skills">
+            <button type="button" data-topic="evidence">Evidence &amp; enquiry</button>
+            <button type="button" data-topic="numbers">Numerical judgement</button>
+            <button type="button" data-topic="reasoning">Critical reasoning</button>
+          </nav>
+        </div>
+        <details class="notebook" open>
+          <summary>My notebook &amp; printing</summary>
+          <div id="learner-notebooks"></div>
+          <p id="progress"></p>
+          <div class="notebook-actions">
+            <button type="button" id="save-progress">Save my place</button>
+            <button type="button" id="welcome-edit">Change starting age group</button>
+            <button type="button" id="clear-progress">Clear saved place</button>
+            <button type="button" id="print-lesson">Print this lesson</button>
+            <button type="button" id="print-week">Print a study week</button>
+          </div>
+          <p class="save-explanation">Choose Save my place to keep your progress and reflections.</p>
+          <p id="save-status" role="status"></p>
+        </details>
+      </aside>
+      <main id="classroom" tabindex="-1">
+        <section class="hero" aria-labelledby="lesson-title">
+          <div class="hero-text">
+            <span class="eyebrow">Guided lesson</span>
+            <h1 id="lesson-title"></h1>
+            <p id="lesson-question"></p>
+            <button type="button" data-read-lesson="guided"><span aria-hidden="true">🔊</span> <span>Read lesson aloud</span></button>
+            <p id="hero-speech-status" class="speech-status" role="status"></p>
+            <button type="button" id="open-teacher-stage" aria-controls="teacher-stage" aria-expanded="false">Meet your teacher</button>
+          </div>
+          <div class="teacher-card">
+            <span class="portrait" id="teacher-avatar" aria-hidden="true"></span>
+            <div class="teacher-caption">
+              <span id="teacher-line"></span>
+              <strong id="teacher-name">
+              </strong>
+            </div>
+            <button type="button" id="choose-teacher">Choose teacher</button>
+          </div>
+        </section>
+        <section id="teacher-stage" aria-labelledby="stage-name" hidden>
+          <header class="stage-heading">
+            <div>
+              <span class="eyebrow">Virtual classroom</span>
+              <h2 id="stage-name" tabindex="-1"></h2>
+              <p id="stage-greeting"></p>
+              <p id="stage-introduction"></p>
+            </div>
+            <button type="button" id="stage-close" aria-keyshortcuts="Escape">Close classroom view</button>
+          </header>
+          <div class="stage-room" id="stage-room">
+            <div class="stage-figure" aria-hidden="true">
+              <svg id="stage-actor" viewBox="0 0 224 182" focusable="false"></svg>
+            </div>
+            <div class="stage-board">
+              <span id="stage-board-label">On the board</span>
+              <p id="stage-cue"></p>
+              <div id="teacher-reply" role="group" tabindex="-1">
+                <p id="model-reply-note" hidden>Local AI reply. Check an important claim before you rely on it.</p>
+                <p id="tutor-answer" hidden></p>
+                <div id="teacher-figure" class="lesson-figure"></div>
+              </div>
+              <div id="teacher-rhythm" hidden>
+                <button type="button" id="play-rhythm">Hear the rhythm</button>
+                <span id="beat-pattern"></span>
+              </div>
+              <div id="teacher-decisions" role="group" aria-label="Choose your reply"></div>
+              <button type="button" id="open-claim-check" aria-controls="reply-claim-check" aria-expanded="false" hidden>Check a claim in this reply</button>
+              <section id="reply-claim-check" aria-labelledby="reply-claim-title" hidden>
+                <h3 id="reply-claim-title">Check a claim</h3>
+                <form id="reply-claim-search">
+                  <label for="reply-claim">Which claim will you check?</label>
+                  <textarea id="reply-claim" rows="2" maxlength="300" autocomplete="off" spellcheck="false" required placeholder="Write one claim or a few key words"></textarea>
+                  <button type="submit">Look in written lessons</button>
+                </form>
+                <p id="reply-claim-summary" role="status"></p>
+                <div id="reply-claim-source"></div>
+                <div role="group" aria-label="What does your source say?">
+                  <button type="button" data-claim-finding="supports">My source supports it</button>
+                  <button type="button" data-claim-finding="disagrees">My source disagrees</button>
+                  <button type="button" data-claim-finding="unsure">I still need evidence</button>
+                </div>
+                <p id="reply-claim-reflect" role="status"></p>
+                <button type="button" id="close-claim-check">Back to the reply</button>
+              </section>
+            </div>
+            <details id="teacher-science-lab" class="science-lab" hidden></details>
+            <details id="puzzle-board" hidden>
+              <summary id="puzzle-tool"></summary>
+              <div class="puzzle-work">
+                <div id="puzzle-sketch" aria-hidden="true"></div>
+                <div>
+                  <p id="puzzle-guide"></p>
+                  <p id="puzzle-observation" role="status" aria-atomic="true"></p>
+                  <div class="teacher-toolbar">
+                    <button type="button" id="puzzle-a"></button>
+                    <button type="button" id="puzzle-b"></button>
+                  </div>
+                  <div class="teacher-toolbar">
+                    <button type="button" id="puzzle-reset">Reset drawing</button>
+                    <button type="button" id="puzzle-read" data-read-lesson="puzzle"><span>Hear the drawing</span></button>
+                    <button type="button" id="puzzle-return">Back to choices</button>
+                  </div>
+                </div>
+              </div>
+            </details>
+          </div>
+          <section id="tutor-panel" aria-label="Conversation">
+            <div class="teacher-toolbar">
+              <button id="teacher-game" type="button">Try my challenge</button>
+              <button id="leave-puzzle" type="button" hidden>Ask another question</button>
+              <button id="teacher-clue" type="button">Give me a clue</button>
+              <button id="puzzle-why" type="button" hidden>Why?</button>
+              <button id="teacher-example" type="button">Show an example</button>
+              <button type="button" hidden id="hear-tutor" data-read-lesson="tutor"><span aria-hidden="true">🔊</span> <span>Hear this reply</span></button>
+            </div>
+            <p id="tutor-speech-status" role="status"></p>
+            <p id="tutor-source" hidden></p>
+            <p id="teacher-review-note" role="status"></p>
+            <form id="tutor-form">
+              <label for="tutor-question" id="teacher-question-label">Your question</label>
+              <textarea id="tutor-question" maxlength="1800" rows="2" placeholder="Ask a question or explain what you tried…" required autocomplete="off" spellcheck="false"></textarea>
+              <div class="teacher-toolbar">
+                <select id="tutor-mode" aria-label="Teaching style" autocomplete="off">
+                  <option value="auto">Use my learning pace</option>
+                  <option value="hint">Give me a hint</option>
+                  <option value="check">Check my reasoning</option>
+                  <option value="challenge">Give me a new problem</option>
+                </select>
+                <button type="button" hidden data-speak-answer="tutor">🎙 Speak a question</button>
+                <button class="primary" type="submit" id="ask-tutor">Ask</button>
+                <button type="button" id="cancel-tutor" hidden>Stop</button>
+              </div>
+              <label id="followup-option" hidden><input id="use-previous" type="checkbox" autocomplete="off"> Include my last question and its answer</label>
+            </form>
+            <label class="read-replies"><input id="speak-replies" type="checkbox" autocomplete="off"> Read replies aloud</label><p id="tutor-status" role="status"></p><button type="button" id="retry-tutor" hidden>Reconnect local AI</button>
+          </section>
+          <div class="stage-controls">
+            <button type="button" id="stage-voice" aria-pressed="false"><span aria-hidden="true" class="voice-icon">🔊</span> <span id="stage-voice-label">Hear my hello</span></button>
+            <button type="button" id="stage-wave">Wave hello</button>
+            <button type="button" id="stage-replay">Replay gesture</button>
+            <button type="button" id="stage-motion" aria-pressed="true">Movement on</button>
+          </div>
+          <p id="stage-voice-status" role="status"></p>
+          <p id="stage-action"><span id="stage-description"></span><span id="stage-request" role="status"></span></p>
+          <div id="stage-lesson"></div>
+          <a class="stage-question-link" href="#study-query">Ask a study question</a>
+        </section>
+        <div class="lesson-body">
+          <label class="family-mode"><input type="checkbox" id="family-mode" autocomplete="off"> Learn together <small>Read and take turns with a parent, carer or sibling.</small></label>
+          <label class="family-mode locale-mode"><input type="checkbox" id="us-locale" autocomplete="off"> US spelling <small>Choose your curriculum separately under School courses.</small></label>
+          <details class="practice" id="review-list">
+            <summary>Review my learning<span id="review-count"></span></summary>
+            <label class="family-mode"><input type="checkbox" id="review-opt-in" autocomplete="off"> Plan review questions for this notebook</label>
+            <p>Practise the same skill again. Early science pictures ask you to point twice. Choose your answer, then check your reasoning. Both first choices need to fit for a longer interval. Lesson choices and checked steps with your teacher can change when it returns. Use Save my place to keep lesson IDs, dates, review intervals and which question comes next in this browser. Turning review off erases the schedule.</p>
+            <p id="review-state" role="status"></p>
+            <article id="review-card" hidden>
+              <p id="review-label"></p>
+              <div id="review-picture" role="img" hidden></div>
+              <h3 id="review-science-title" hidden>Science questions</h3>
+              <h3 id="review-prompt" tabindex="-1"></h3>
+              <button type="button" data-read-lesson="recall"><span aria-hidden="true">🔊</span> <span>Read the review aloud</span></button>
+              <p id="recall-speech-status" role="status"></p>
+              <div role="group" id="review-step" tabindex="-1" hidden></div>
+              <div role="group" id="review-clue" tabindex="-1" hidden></div>
+              <label id="review-first-label" class="family-mode" hidden><input type="checkbox" id="review-first" autocomplete="off"> Let me explain before I see the reasons</label>
+              <form id="review-dialogue" autocomplete="off" hidden>
+                <label for="review-reply">My science question or reply</label>
+                <textarea id="review-reply" rows="2" maxlength="360" spellcheck="false" aria-describedby="review-clue review-reply-note" required autocomplete="off"></textarea>
+                <p id="review-reply-note"></p>
+                <button type="submit" class="primary">Send to teacher</button>
+              </form>
+              <div id="review-inquiry" role="group" aria-label="Explore a science question" hidden></div>
+              <form id="review-explain" autocomplete="off" hidden>
+                <label for="review-writing">My reason</label>
+                <textarea id="review-writing" rows="3" maxlength="1800" spellcheck="false" aria-describedby="review-step review-guide" required autocomplete="off"></textarea>
+                <p id="review-guide">Try a sentence in your own words. If I don’t recognise it, we can compare ideas. Your words stay out of the notebook.</p>
+                <button type="submit" class="primary">Check my reason</button>
+                <button type="button" id="review-coach">Ask for a clue</button>
+                <button type="button" id="review-work" hidden>Work through one step</button>
+                <button type="button" id="review-compare">Show the reasons</button>
+                <button type="button" id="review-reflect" hidden>Try another way</button>
+                <button type="button" id="review-ask">Ask a science question</button>
+                <div id="review-discuss" hidden>
+                  <p id="review-discuss-label">Which idea would you like to talk through?</p>
+                  <div id="review-topics" role="group" aria-labelledby="review-discuss-label"></div>
+                  <div id="review-local" hidden>
+                    <p id="review-local-note">Send this draft to the AI on this computer to suggest a topic. You choose what to discuss. Leave out personal details.</p>
+                    <button type="button" id="review-suggest" aria-describedby="review-local-note">Suggest a topic with local AI</button>
+                    <button type="button" id="review-stop" hidden>Stop waiting</button>
+                  </div>
+                </div>
+              </form>
+              <div id="review-options" role="group" aria-labelledby="review-prompt"></div>
+              <button type="button" id="review-example" hidden>Try a different example · review again tomorrow</button>
+              <div id="review-voice" hidden>
+                <button type="button" hidden data-speak-answer="recall">Speak my choice</button>
+              </div>
+              <div role="group" id="review-feedback" tabindex="-1"></div>
+              <button type="button" id="review-back" hidden>Revisit this lesson</button>
+            </article>
+            <button type="button" class="primary" id="review-start" hidden>Start review</button>
+            <p id="review-message" role="status"></p>
+          </details>
+          <details id="first-cards" class="practice">
+            <summary>First sounds &amp; flashcards</summary>
+          </details>
+          <details id="school-courses" class="practice course-library" aria-labelledby="courses-heading">
+            <summary><h2 id="courses-heading">School courses · England &amp; US</h2></summary>
+            <div class="path-choice">
+              <label for="course-path">Curriculum</label>
+              <select id="course-path" autocomplete="off">
+                <option value="">Full library</option>
+                <option value="england">England · National Curriculum</option>
+                <option value="us">US · California standards</option>
+              </select>
+              <p id="path-description"></p>
+            </div>
+            <div class="library-choices">
+              <div><label for="course-stage">School stage</label><select id="course-stage" autocomplete="off"></select></div>
+              <div><label for="course-subject">Subject</label><select id="course-subject" autocomplete="off"></select></div>
+              <div id="course-picker-wrap" hidden><label for="course-picker">Course</label><select id="course-picker" autocomplete="off"></select></div>
+            </div>
+            <h3 id="course-title"></h3><div id="course-overview"></div><p id="course-count"></p>
+            <div id="course-steps" role="group" aria-label="Course lessons"></div>
+            <article id="course-lesson" aria-labelledby="course-lesson-title">
+              <p id="course-position"></p><h3 id="course-lesson-title" tabindex="-1"></h3>
+              <p id="course-teach"></p>
+              <div class="speech-actions">
+                <button type="button" data-read-lesson="course"><span aria-hidden="true">🔊</span> <span>Read activity aloud</span></button>
+                <button type="button" hidden data-speak-answer="course"><span aria-hidden="true">🎙</span> Speak an answer</button>
+              </div>
+              <details id="course-spoken-words" hidden><summary>Words you’ll hear</summary><p></p></details>
+              <p id="course-speech-status" class="speech-status" role="status"></p>
+              <section id="picture-play" aria-labelledby="picture-title" hidden>
+                <div class="coach-intro"><span id="picture-face" class="portrait" aria-hidden="true"></span>
+                  <h4 id="picture-title">Point and play with <span id="picture-teacher"></span></h4>
+                </div>
+                <p>Look together. You can point, tap or just watch.</p>
+                <div class="picture-tools">
+                  <button type="button" id="picture-hear" data-read-lesson="course-picture"><span aria-hidden="true">🔊</span> <span>Listen</span></button>
+                  <button type="button" id="picture-quiet" hidden>Play quietly</button>
+                </div>
+                <p id="picture-question"></p>
+                <div id="picture-scene" role="img"></div>
+                <div>
+                  <span id="picture-start" hidden></span>
+                  <button type="button" id="picture-describe" data-read-lesson="course-description" aria-describedby="picture-question picture-start"><span aria-hidden="true">🔊</span> <span>Describe the start</span></button>
+                  <div id="picture-options">
+                    <button type="button"></button><button type="button"></button>
+                  </div>
+                </div>
+                <p id="picture-reply" role="status"></p>
+                <button type="button" id="picture-next"><span>Next picture</span> <span aria-hidden="true">➜</span></button>
+                <button type="button" id="picture-talk">Ask my teacher</button>
+              </section>
+              <section id="shadow-model" aria-labelledby="shadow-title" hidden>
+                <h4 id="shadow-title">Try the shadow on screen</h4>
+                <div class="shadow-wall" aria-hidden="true"><span></span></div>
+                <button type="button" id="shadow-move">Put the coaster in the light</button>
+                <p id="shadow-result" role="status">The light makes a bright patch on the wall.</p>
+              </section>
+              <h4>Try it</h4><div id="course-figure" class="lesson-figure"></div><p id="course-task"></p>
+              <section id="measurement-model" aria-labelledby="measurement-title" hidden>
+                <h4 id="measurement-title"></h4>
+                <div id="measurement-diagram" aria-hidden="true"></div>
+                <p id="measurement-observation" role="status" aria-atomic="true"></p>
+                <div class="measurement-actions">
+                  <button type="button" id="measurement-move"></button>
+                  <button type="button" data-read-lesson="course-measurement"><span aria-hidden="true">🔊</span> <span>Hear the setup</span></button>
+                </div>
+              </section>
+              <section id="ten-frame" aria-labelledby="frame-title" hidden>
+                <h4 id="frame-title">Try it with counters</h4>
+                <p id="frame-prompt"></p>
+                <div id="frame-cells" aria-hidden="true"></div>
+                <p id="frame-count" role="status" aria-atomic="true"></p>
+                <div class="frame-actions">
+                  <button type="button" id="frame-add">Add one</button>
+                  <button type="button" id="frame-remove">Take one back</button>
+                  <button type="button" id="frame-reset">Start again</button>
+                  <button type="button" id="frame-check">Check counters</button>
+                  <button type="button" data-read-lesson="course-frame"><span aria-hidden="true">🔊</span> <span>Hear counters</span></button>
+                </div>
+              </section>
+              <section id="coach" aria-labelledby="coach-title">
+                <div class="coach-intro"><span id="coach-face" class="portrait" aria-hidden="true"></span>
+                  <div><h4 id="coach-title"></h4><p id="coach-line" role="status"></p></div>
+                </div>
+                <div id="coach-choices" role="group" aria-labelledby="course-task"></div>
+                <button type="button" data-read-lesson="course-coach"><span aria-hidden="true">🔊</span> <span>Hear feedback</span></button>
+                <button type="button" hidden id="coach-why">Why doesn’t that work?</button>
+                <button type="button" id="coach-hint">Give me a hint</button>
+                <section id="transfer" hidden aria-labelledby="transfer-title">
+                  <h4 id="transfer-title" aria-describedby="transfer-task">Try it in a new situation</h4>
+                  <p id="transfer-task"></p>
+                  <button type="button" data-read-lesson="course-transfer"><span aria-hidden="true">🔊</span> <span>Hear the new problem</span></button>
+                  <details id="computing-lab" hidden></details>
+                  <details id="science-lab" class="science-lab" hidden></details>
+                  <button type="button" id="transfer-discuss">Work through this with my teacher</button>
+                  <details id="transfer-check"><summary>Compare with a worked example</summary><p id="transfer-worked"></p></details>
+                </section>
+                <button type="button" id="coach-again">Try again</button>
+                <button type="button" id="coach-next">Next lesson</button>
+              </section>
+              <details id="course-practical" hidden>
+                <summary>Try a practical investigation</summary>
+                <div id="course-practical-body"></div>
+                <div id="practical-measurements"></div>
+                <button type="button" data-read-lesson="course-practical"><span aria-hidden="true">🔊</span> <span>Hear the investigation</span></button>
+              </details>
+              <label for="course-response">Your notes or working</label><textarea id="course-response" maxlength="8000" rows="3" autocomplete="off" spellcheck="false"></textarea>
+              <details id="course-check"><summary>Check your thinking</summary><p id="course-answer"></p><button type="button" data-read-lesson="course-check"><span aria-hidden="true">🔊</span> <span>Hear the self-check</span></button></details>
+            </article>
+            <div id="course-solo" class="family-note"><button type="button" id="course-guide">Guide me through this</button><p id="solo-cue" role="status"></p></div>
+            <div id="course-family" class="family-note" hidden><h4>Try it together</h4><p id="course-family-prompt"></p><button type="button" id="course-swap">Swap roles</button></div>
+            <div class="question-actions"><button type="button" id="course-complete"></button><button type="button" id="course-discuss">Talk to my teacher about this lesson</button><button type="button" id="course-claim" hidden>Check an AI claim</button><button type="button" id="print-course">Print course workbook</button><button type="button" id="print-with-answers">Print with my answers</button><button type="button" id="course-translate">Read this lesson in another language</button></div>
+            <div id="language-tools"><label for="study-language">Language for local AI</label>
+              <input id="study-language" maxlength="64" list="study-languages" placeholder="e.g. Español, العربية, 日本語" dir="auto" autocomplete="off" spellcheck="false">
+              <datalist id="study-languages"><option value="English"></option><option value="Español"></option><option value="Français"></option><option value="العربية"></option><option value="中文"></option><option value="हिन्दी"></option><option value="Português"></option><option value="日本語"></option><option value="Kiswahili"></option><option value="Cymraeg"></option></datalist>
+              <small>Enter a language for local AI replies and translations. Language support depends on the model on this computer.</small>
+              <p id="course-translation" dir="auto" role="status"></p>
+            </div>
+          </details>
+          <details id="reading-shelf" class="practice course-library" aria-labelledby="shelf-heading">
+            <summary><h2 id="shelf-heading">Stories &amp; reading</h2></summary>
+            <p>Original stories and poems to read alone or share aloud.</p>
+            <div class="library-choices"><div><label for="story-select">Choose a book</label><select id="story-select" autocomplete="off"></select></div>
+              <div><label for="story-language">Reading language</label><select id="story-language" autocomplete="off"></select></div></div>
+            <article id="story-reader" dir="auto"><h3 id="story-heading"></h3><p id="story-credit"></p><div id="story-body"></div><p id="story-prompt"></p></article>
+            <div class="speech-actions"><button type="button" data-read-lesson="story"><span aria-hidden="true">🔊</span> <span>Read this story aloud</span></button></div>
+            <p id="story-speech-status" class="speech-status" role="status"></p>
+            <div id="story-family" class="family-note" hidden>
+              <h4>Read together</h4><p id="story-turn" role="status"></p>
+              <div class="question-actions"><button type="button" id="story-back">Previous part</button><button type="button" id="story-pass">Pass the reading turn</button></div>
+            </div>
+            <button type="button" id="story-translate">Translate with local AI</button><p id="story-translation" role="status" dir="auto"></p>
+          </details>
+          <div class="pace-controls">
+            <div>
+              <label for="pace">My lesson pace</label>
+              <select id="pace" aria-describedby="pace-status" autocomplete="off">
+                <option value="auto" selected>Adapt as I go</option>
+                <option value="guided">Step by step</option>
+                <option value="practice">Practice first</option>
+                <option value="standard">Full lesson</option>
+              </select>
+            </div>
+            <p id="pace-status" role="status"></p>
+          </div>
+          <details id="study-intro" class="study-block" open>
+            <summary><h2 id="explore-title">Explore the idea</h2></summary>
+            <p id="teaching"></p>
+            <button type="button" id="pace-example" aria-controls="worked-example" hidden>Show worked example</button>
+            <div id="worked-example">
+              <div class="example">
+                <h3>Worked example</h3>
+                <p id="example"></p>
+              </div>
+              <div id="plant-demo" hidden></div>
+            </div>
+          </details>
+          <a href="#guided-check" id="lesson-check-return" hidden>Continue the activity with your teacher</a>
+          <section id="guided-check" class="practice" aria-labelledby="check-title" tabindex="-1">
+            <div class="exercise-head">
+              <h2 id="check-title">Try it yourself</h2>
+              <span class="step" id="step-label"></span>
+            </div>
+            <div class="speech-actions">
+              <button type="button" data-read-lesson="guided"><span aria-hidden="true">🔊</span> <span>Read lesson aloud</span></button>
+              <button type="button" data-read-lesson="question"><span aria-hidden="true">🔊</span> <span>Hear the question</span></button>
+              <button type="button" hidden data-speak-answer="guided"><span aria-hidden="true">🎙</span> Speak an answer</button>
+            </div>
+            <p id="guided-speech-status" class="speech-status" role="status"></p>
+            <p id="prompt"></p>
+            <section id="pace-support" aria-labelledby="pace-support-title" hidden>
+              <h3 id="pace-support-title">Try this first</h3>
+              <p id="pace-support-text"></p>
+            </section>
+            <div id="choices" role="group" aria-labelledby="prompt"></div>
+            <button type="button" id="hint" class="quiet">Give me a hint</button>
+            <div id="reflect-area" hidden>
+              <label for="reflection" id="reflect-prompt"></label>
+              <textarea id="reflection" rows="4" placeholder="Write here, or explain your answer aloud." autocomplete="off" spellcheck="false"></textarea>
+              <button type="button" class="quiet" id="show-rubric">Show self-check</button>
+              <ul id="rubric" hidden></ul>
+              <p id="takeaway" hidden></p>
+            </div>
+            <p id="feedback" role="status"></p>
+            <button type="button" class="primary" id="next">Continue</button>
+          </section>
+          <section class="practice study-questions" aria-labelledby="study-question-title">
+            <h2 id="study-question-title">Ask a study question</h2>
+            <p>Search the lessons or try a calculation like “5 + 3 × 4” or “3.5 feet to inches”. Ask your teacher for a similar problem.</p>
+            <form id="study-question-form">
+              <label for="study-query">What would you like to know?</label>
+              <textarea id="study-query" rows="2" maxlength="1800" required autocomplete="off" spellcheck="false"></textarea>
+              <div class="question-actions">
+                <button class="primary" type="submit">Look in lessons</button>
+                <button id="keep-question" type="button">Keep this question</button>
+                <button id="study-to-tutor" type="button">Ask my teacher</button>
+              </div>
+            </form>
+            <p id="question-note" role="status"></p>
+            <button id="revisit-question" type="button" hidden></button>
+            <div id="study-result" role="status"></div>
+          </section>
+          <button type="button" id="talk-teacher">Talk to your teacher</button>
+        </div>
+      </main>
+    </div>
+    <footer class="wrap credits">
+      <details class="privacy-policy" id="classroom-privacy">
+        <summary>Privacy policy</summary>
+        @@CLASSROOM_PRIVACY@@
+      </details>
+      <details>
+        <summary>Software licence and media credits</summary>
+        <pre>@@NOTICE@@</pre>
+        <pre>@@CREDITS@@</pre>
+        <details>
+          <summary>Apache License, Version 2.0</summary>
+          <pre>@@LICENCE@@</pre>
+        </details>
+      </details>
+    </footer>
+    <dialog id="welcome-dialog" aria-labelledby="welcome-title" aria-describedby="welcome-intro">
+      <header class="welcome-header">
+        <i class="book" aria-hidden="true"></i>
+        <h2 id="welcome-title" tabindex="-1" autofocus>Welcome to Open Lesson Studio</h2>
+        <p id="welcome-intro">Your age group can help us suggest a starting lesson level. You can change the level at any time.</p>
+      </header>
+      <div class="welcome-body">
+        <div id="welcome-returning" hidden>
+          <label for="welcome-notebook">Continue with a saved notebook</label>
+          <div class="welcome-notebooks">
+            <select id="welcome-notebook" autocomplete="off"></select>
+            <button type="button" id="welcome-resume">Continue learning</button>
+          </div>
+        </div>
+        <form id="welcome-form">
+          <label for="welcome-age">What’s your age group? <span class="welcome-optional">(optional)</span></label>
+          <select id="welcome-age" autocomplete="off">
+            <option value="">Choose an age group</option>
+            <option value="baby">Under 2</option>
+            <option value="toddler">2–3</option>
+            <option value="early">4</option>
+            <option value="ks1">5–6</option>
+            <option value="under11">7–10</option>
+            <option value="11to13">11–13</option>
+            <option value="14to15">14–15</option>
+            <option value="16to18">16–18</option>
+            <option value="adult">19 or older</option>
+          </select>
+          <p class="welcome-save">Choose <strong>Save my place</strong> in your notebook to remember this age group and your learning choices in this browser.</p>
+          <div class="welcome-actions">
+            <button type="submit" class="primary" id="welcome-begin">Start learning</button>
+            <button type="button" id="welcome-skip">Skip for now</button>
+          </div>
+        </form>
+        <details class="privacy-policy" id="welcome-privacy">
+          <summary>Privacy policy</summary>
+          @@WELCOME_PRIVACY@@
+        </details>
+        <p id="welcome-status" role="status"></p>
+      </div>
+    </dialog>
+    <dialog id="spoken-answer-dialog" aria-labelledby="spoken-answer-title">
+      <h2 id="spoken-answer-title">Speak an answer</h2>
+      <p id="spoken-question"></p>
+      <p id="mic-instructions">Start the microphone, speak in English, then choose Finish speaking. Your voice stays on this computer.</p>
+      <label id="count-mode" hidden><input type="checkbox" id="count-only" autocomplete="off"> I’ll say just one digit, from zero to nine</label>
+      <p id="spoken-status" role="status"></p>
+      <div class="speech-actions">
+        <button type="button" id="mic-start">🎙 Start microphone</button>
+        <button type="button" id="mic-finish" hidden>■ Finish speaking</button>
+      </div>
+      <div id="spoken-review" hidden>
+        <p id="spoken-match" role="status" tabindex="-1" hidden></p>
+        <div id="spoken-comparison" role="group" tabindex="-1" hidden></div>
+        <button type="button" id="spoken-hear-both" aria-pressed="false" hidden><span aria-hidden="true">🔊</span> <span>Hear both wordings</span></button>
+        <label for="spoken-draft">My draft</label>
+        <textarea id="spoken-draft" maxlength="1800" rows="3" autocomplete="off" spellcheck="false"></textarea>
+        <div id="spoken-corrections" hidden>
+          <p id="spoken-correction-label">Misheard? Choose a replacement, then check your draft.</p>
+          <div class="speech-actions" role="group" aria-labelledby="spoken-correction-label" id="spoken-replacements"></div>
+        </div>
+        <div class="speech-actions">
+          <button type="button" id="spoken-replay"><span aria-hidden="true">🔊</span> <span>Hear my answer</span></button>
+          <button type="button" id="spoken-use" class="primary"><span aria-hidden="true">✓</span> <span id="spoken-accept-label">Use my answer</span></button>
+          <button type="button" id="spoken-replace-reason" hidden>Replace my reason</button>
+        </div>
+      </div>
+      <button type="button" id="spoken-cancel">Cancel</button>
+    </dialog>
+    <dialog id="teacher-dialog" aria-labelledby="teachers-title" aria-describedby="teachers-description">
+      <div class="dialog-head">
+        <div>
+          <span class="eyebrow">Open Lesson Studio</span>
+          <h2 id="teachers-title">Choose your teacher</h2>
+        </div>
+        <button type="button" id="close-teachers" aria-label="Close teacher chooser">Close</button>
+      </div>
+      <p id="teachers-description">Choose a portrait to meet a teacher and hear their hello. You can switch teachers at any time.</p>
+      <div id="teachers"></div>
+    </dialog>
+    <section id="print-sheet" aria-label="Printable lesson worksheet"></section>
+    @@AUDIO@@
+    <script>const curriculum=@@CURRICULUM@@;
+      @@SCRIPT@@</script>
+  </body>
+</html>

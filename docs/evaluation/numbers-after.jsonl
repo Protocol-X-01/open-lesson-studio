@@ -1,0 +1,15 @@
+{"title": "Change from a pound", "teacher": "Maya", "text": "I got thirty-three pence.", "transcript": "I got 33 pens.", "matched": false}
+{"title": "Can we afford it?", "teacher": "Daniel", "text": "I got five pence left.", "transcript": "I got five pins left.", "matched": false}
+{"title": "Same path, different numbers", "teacher": "Anika", "text": "I got twenty-four inches.", "transcript": "I got 24 inches.", "matched": true}
+{"title": "Compare two shoots", "teacher": "Robin", "text": "I got eight inches.", "transcript": "I got eight inches.", "matched": true}
+{"title": "Read the board", "teacher": "Samira", "text": "I got nineteen forty.", "transcript": "I got 1940.", "matched": false}
+{"title": "Cross the hour", "teacher": "Rafael", "text": "I got forty-nine minutes.", "transcript": "I got 49 minutes.", "matched": true}
+{"title": "Make a connection", "teacher": "Alex", "text": "I got nine twelve.", "transcript": "I got 9-12.", "matched": false}
+{"title": "Count one layer", "teacher": "Elena", "text": "I got twenty-four cubes.", "transcript": "I got 24 cubes.", "matched": true}
+{"title": "Stack the layers", "teacher": "Maya", "text": "I got six inches.", "transcript": "I got six inches.", "matched": true}
+{"title": "Join two cartons", "teacher": "Daniel", "text": "I got twenty-two cubic feet.", "transcript": "I got 22 cubic feet.", "matched": true}
+{"title": "Choose a scale", "teacher": "Anika", "text": "I got twenty-four metres.", "transcript": "I got 24 meters.", "matched": true}
+{"title": "Work backwards", "teacher": "Robin", "text": "I got six centimetres.", "transcript": "I got six centimeters.", "matched": true}
+{"title": "Compare areas", "teacher": "Samira", "text": "I got sixty square metres.", "transcript": "I got 60 square meters.", "matched": true}
+{"title": "Find a unit rate", "teacher": "Rafael", "text": "I got sixty gallons per hour.", "transcript": "I got 60 gallons per hour.", "matched": true}
+{"title": "Estimate a tip", "teacher": "Alex", "text": "I got fifty-one dollars.", "transcript": "I got $51.", "matched": true}

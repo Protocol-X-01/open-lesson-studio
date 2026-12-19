@@ -1,0 +1,22 @@
+[
+  {
+    "subject": "course/england-ks2-science/0",
+    "teacher": "Anika",
+    "question": "Why does a clear window make a much fainter shadow than cardboard?",
+    "baseline": "The clear window makes a much fainter shadow than cardboard because it allows a lot of light through, making it easier for the light to scatter and bounce around. The cardboard, on the other hand, blocks most of the light, causing the light to pass through and reach the ground more strongly. This allows for a clearer, brighter shadow.",
+    "repeat": {
+      "answer": "Clear glass lets most light through. Opaque card blocks the beam, so less light reaches the screen behind it. That patch looks darker. What would change if you covered half a clear sheet with card?",
+      "source": "lesson"
+    }
+  },
+  {
+    "subject": "course/us-ks2-science/0",
+    "teacher": "Maya",
+    "question": "If the steel boat stays still, does that prove there is no magnetic pull?",
+    "baseline": "You're right to question that. It's important to understand that just because the boat stays still doesn't prove there's no magnetic pull. There are a few possibilities to consider:\n\n1. The boat might be too heavy for the magnet to lift.\n2. The magnet might not be strong enough to overcome the boat's weight.\n3. The boat could be floating in a way that doesn't allow it to be pulled by the magnet.\n\nTo figure out which one is true, we would need to test the boat with a stronger magnet or see if there's enough space for the boat to move freely. That would help us prove or disprove the idea that there is a magnetic pull.",
+    "repeat": {
+      "answer": "A magnet can pull even when the boat stays still. Friction where the boat rests on the cardboard can balance a small pull. What could you change to test that idea?",
+      "source": "lesson"
+    }
+  }
+]

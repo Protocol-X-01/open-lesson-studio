@@ -1,0 +1,101 @@
+{
+  "before": {
+    "bundle": "29e58d839b79c43dc50ae99e23d59eafdb79692e995343f37b7d8d325ffc54c1",
+    "html": "41ff91a9978a87d29b5c35c29172d1dd73bafb76314920c1cfba3a3c5faac79d"
+  },
+  "after": {
+    "bundle": "4215f75d80341c1a6aef185c7759ee1edf48c990ae325850c4fbfe9b9ed80896",
+    "html": "e8bce4726841648c5ec8a69454e7bc053a80584d26cc11ae968cf8df68a08cf9"
+  },
+  "groups": {
+    "Maven artifact": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 68
+    },
+    "Maven metadata": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 12
+    },
+    "Rust crate": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 171
+    },
+    "art": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 4
+    },
+    "card": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 612
+    },
+    "classroom source": {
+      "added": 1,
+      "removed": 0,
+      "changed": 11,
+      "same": 14
+    },
+    "course": {
+      "added": 6,
+      "removed": 0,
+      "changed": 102,
+      "same": 666
+    },
+    "embedded": {
+      "added": 240,
+      "removed": 0,
+      "changed": 0,
+      "same": 56
+    },
+    "guided": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 72
+    },
+    "launcher": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 15
+    },
+    "reading": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 54
+    },
+    "store": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 13
+    },
+    "teacher introduction": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 8
+    },
+    "tracks": {
+      "added": 6,
+      "removed": 0,
+      "changed": 0,
+      "same": 840
+    }
+  },
+  "source_texts": {
+    "added": 0,
+    "removed": 0,
+    "same": 221
+  }
+}

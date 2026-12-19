@@ -1,0 +1,9 @@
+Starting: Intent { cmp=org.openlessonstudio.classroom/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: org.openlessonstudio.classroom/.MainActivity
+TotalTime: 391
+WaitTime: 395
+Complete
+Maya greeting 1: active, stop requested at 0.27s, button reset by 3.40s, native stream idle by 10.35s
+Maya greeting 2: active, stop requested at 0.04s, button reset by 3.19s, native stream idle by 3.20s

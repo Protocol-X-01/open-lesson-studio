@@ -1,0 +1,44 @@
+Testing england
+Selected welcome-skip
+Selected school-courses
+Selected course-path
+Selected England · National Curriculum
+Selected course-stage
+Selected Year 6
+Selected course-subject
+Selected English
+Selected 1. Separate the count from the judgement
+Selected Read activity aloud
+Selected Stop listening
+Played and stopped the embedded English lesson narration.
+Selected course-discuss
+Selected Check my method
+Selected Compare with Daniel
+Year 6 Maya then Daniel completed at 9.93s.
+Selected Back to my question
+Stopped playback and restored the original method question.
+Selected Identify what was counted or observed
+Selected New problem
+Fresh transfer and a targeted discussion question passed.
+California repeat
+Selected welcome-skip
+Selected school-courses
+Selected course-path
+Selected US · California standards
+Selected course-stage
+Selected Grade 4
+Selected course-subject
+Selected English
+Selected 1. Find the writer’s vantage point
+Selected Read activity aloud
+Selected Stop listening
+Played and stopped the embedded English lesson narration.
+Selected course-discuss
+Selected Check my method
+Selected Compare with Daniel
+Grade 4 Maya then Daniel completed at 12.54s.
+Selected Back to my question
+Stopped playback and restored the original method question.
+Selected Find out how the writer knows what happened
+Selected New problem
+Fresh transfer and a targeted discussion question passed.

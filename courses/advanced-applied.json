@@ -1,0 +1,142 @@
+[
+  {
+    "stage": "undergrad",
+    "subject": "Computing",
+    "title": "From time intervals to a tested algorithm",
+    "prerequisites": "Compare numbers, read a loop and distinguish a list from a set.",
+    "outcomes": "Specify a boundary convention, trace an algorithm, justify its running time and design tests from its contract.",
+    "capstone": "Hand a teammate a one-page specification and a test table for combining room bookings. Another implementation should pass exactly the cases described.",
+    "lessons": [
+      {
+        "title": "Choose a boundary before writing a loop",
+        "teach": "A half-open booking [2,5) uses ticks 2, 3 and 4. The next booking [5,7) shares no tick with it, yet their combined coverage has no gap. For a report of occupied time, one interval [2,7) describes that coverage. A report of individual reservations would answer a different question.",
+        "try": "Take [9,12), [12,15), [14,16) and [18,19). Draw their union on a strip of paper. List the occupied intervals and the total number of occupied ticks.",
+        "check": "The union is [9,16) and [18,19), covering 7 + 1 = 8 ticks. Tick 12 belongs to the second booking and tick 14 occurs in two bookings but is counted once. The gap [16,18) has two free ticks."
+      },
+      {
+        "title": "Give the scan an invariant",
+        "teach": "Sort bookings by start time. Keep a current block [a,b). Merge a new [s,e) whenever s ≤ b, replacing b with max(b,e). Otherwise emit the current block and start another. At every iteration the emitted blocks plus the current block cover exactly the bookings examined so far.",
+        "try": "Trace [5,9), [1,8), [2,3), [10,11). Explain why updating b to e would sometimes lose occupied ticks and why an emitted block can never need reopening.",
+        "check": "Sorted starts are 1, 2, 5 and 10. The contained interval [2,3) leaves the running end at 8, then [5,9) extends it to 9. When 10 arrives, emit [1,9). Finally emit [10,11). Assigning b = 3 earlier would lose covered ticks. Later starts are at least 10 and cannot reach back across the gap. Comparison sorting costs O(n log n); the scan is O(n)."
+      },
+      {
+        "title": "Test claims that should survive a change of input",
+        "teach": "A property can catch bugs even when no reference implementation is available. Reordering inputs must preserve the output. Adding an interval already inside an occupied block must preserve total coverage. Increasing every timestamp by 10 must increase every output endpoint by 10.",
+        "try": "Finish the handoff. State your rule for an empty input, empty intervals and reversed endpoints. Give four tests, including a nested interval, then identify a mistaken implementation that one of your tests catches.",
+        "check": "One consistent contract returns an empty list for no bookings, discards [x,x) and rejects a reversed pair. Include expected outputs for a touching pair, a genuine gap, a nested pair and a permutation. A touching test detects using s < b when the output promises maximal connected coverage. A nested test detects overwriting the running end. Alternatives earn credit when the stated contract, implementation and tests agree."
+      }
+    ]
+  },
+  {
+    "stage": "masters",
+    "subject": "Computing",
+    "title": "When can a stream processor promise one effect?",
+    "prerequisites": "Transactions and uniqueness constraints; ordered logs, checkpoints and recovery; basic throughput arithmetic.",
+    "outcomes": "Construct a counterexample, state the failure assumptions behind a proof, and separate correctness from recovery capacity.",
+    "capstone": "Deliver a design review with a failure trace, a correctness argument, a capacity calculation and an experiment whose outcome could overturn your claim.",
+    "lessons": [
+      {
+        "title": "Construct indistinguishable recovery histories",
+        "teach": "A worker reads event 40, instructs an external counter to add 1, then checkpoints 40. A crash can occur before the request reaches the counter or after it succeeds but before the checkpoint. On restart, both histories expose the same checkpoint, 39. Assume the external counter offers no deduplication, query or atomic commit with the checkpoint.",
+        "try": "Write a two-row table showing the external count and local checkpoint at restart. Prove whether a restart policy observing only the checkpoint can ensure exactly one increment. Change one interface assumption and explain which histories become distinguishable or harmless.",
+        "check": "If the initial external value was c, the two restart states are (c,39) and (c+1,39). Retrying gets the first right and overcounts the second. Skipping loses the first event. A stable event ID plus external atomic deduplication makes repeated submissions harmless; the lifetime of that deduplication record must cover the replay horizon. A local transaction alone cannot alter the external counter’s contract."
+      },
+      {
+        "title": "Prove a prefix checkpoint means what it claims",
+        "teach": "Now store both the increment and its event ID in one transactional database. A unique event ID and an atomic increment on first insertion protect against repeating an effect. Separately, a checkpoint p promises every event through p has been processed. Parallel workers can finish out of order, so the largest completed offset need not be a completed prefix.",
+        "try": "Beginning at checkpoint 39, workers commit effects for 41 and 42 before 40. Give the highest safe prefix after those commits and after 40 commits. State one invariant for duplicate delivery and one for checkpoint advancement. Give a failure trace for persisting only the maximum completed offset.",
+        "check": "The safe prefix remains 39, then advances to 42 when 40 commits. Each stable event ID has at most one durable effect because insertion and the increment commit together. A prefix moves only across a contiguous set of committed events. If the process checkpoints 42 and crashes before 40 finishes, resuming at 43 skips 40. This argument relies on durable state, non-reused IDs and eventual replay for at-least-once completion."
+      },
+      {
+        "title": "Defend the claim under recovery load",
+        "teach": "A processor receives 1,200 events per second. During a 75-second outage arrivals accumulate. After recovery it can process 1,800 per second including new arrivals. These rates describe capacity; separate evidence must establish the transactional guarantee.",
+        "try": "In a design review, calculate the backlog and its drain time while arrivals continue. Predict the result if arrivals rise to 1,900 per second. Specify two crash-injection points, a reference ledger and a measurable result that would reject the one-effect claim. State a boundary your experiment cannot establish.",
+        "check": "The initial backlog is 90,000 events. Net drain is 600 per second, so recovery takes 150 seconds under the stated rates. At 1,900 arrivals the backlog grows by 100 per second. Compare durable effects by unique event ID to an independently generated input ledger, including duplicate deliveries; crash before and after commit and between out-of-order completions. A missing or duplicated effect after replay reaches quiescence rejects the claim under test. A finite experiment cannot prove every interleaving or a broker’s retention beyond its tested horizon."
+      }
+    ]
+  },
+  {
+    "stage": "undergrad",
+    "subject": "Geography",
+    "title": "Map access beyond straight-line distance",
+    "prerequisites": "Distances, speeds, scale and percentages.",
+    "outcomes": "Compare network and direct distance, calculate a population-weighted access measure and state what a map omits.",
+    "capstone": "Write a short access report for a fictional town that documents the unit of analysis, a valid calculation and an uncertainty that could change a decision.",
+    "lessons": [
+      {
+        "title": "Measure a route people can actually take",
+        "teach": "A stream lies between a home and a library. The straight-line distance is 600 m. A 400 m path to a bridge, a 100 m crossing and a 700 m path to the library form the available walking route. A map scale measures length; the network determines which lengths connect.",
+        "try": "At an assumed 80 metres per minute, compare journey times from each distance. Express the route distance divided by the direct distance and explain what the ratio measures.",
+        "check": "The route is 1,200 m, or 15 minutes. A direct 600 m calculation gives 7.5 minutes. The ratio is 2. It measures the detour under the route assumptions, not a difference in walking speed. Waiting for a crossing would add time separately."
+      },
+      {
+        "title": "Ask how many residents a percentage represents",
+        "teach": "A town has two neighbourhoods. In North, 80 of 100 residents live within a 15-minute walk. In South, 270 of 900 do. Giving each neighbourhood an equal vote answers a different question from counting each resident equally.",
+        "try": "Find the two neighbourhood percentages, their simple mean and the share of all residents with access. Name the denominator each summary uses.",
+        "check": "North is 80% and South is 30%. Their simple mean is 55%, with each of two neighbourhoods weighted equally. The resident share is 350/1,000 or 35%. The simple mean could describe a typical neighbourhood in this two-place example; it does not describe a typical resident."
+      },
+      {
+        "title": "Show readers what one boundary conceals",
+        "teach": "A 15-minute boundary turns a continuous measure into two groups. Someone at 14 minutes is close to someone at 16 minutes. Adding benches, removing a step or providing a crossing can matter even when a point stays on the same side of the boundary.",
+        "try": "Write the town’s three-sentence report. Suppose 50 South residents are newly estimated at 14 rather than 16 minutes and all other classifications stand. Recalculate town coverage and identify one piece of evidence needed before attributing the change to an intervention.",
+        "check": "Coverage becomes 400/1,000 = 40%, an increase of five percentage points. Report residents as the unit and 15 minutes as the threshold. Recheck route records, crossing times or before-and-after measurements: a changed estimate alone does not establish a new path or an effect on real journeys. An accessibility audit can compare step-free routes and slower travel speeds."
+      }
+    ]
+  },
+  {
+    "stage": "masters",
+    "subject": "Geography",
+    "title": "Whose street is represented in a flood survey?",
+    "prerequisites": "Stratified sampling, sample variance, percentages and the distinction between observations and independent sampling units.",
+    "outcomes": "Estimate a spatially weighted prevalence, quantify cluster-level variation and defend a sensitivity analysis for uncovered households.",
+    "capstone": "Prepare a methods note separating the estimate under sampling assumptions from conclusions that survive unknown outcomes in uncovered streets.",
+    "lessons": [
+      {
+        "title": "Define the target before estimating it",
+        "teach": "A fictional town has 100 households in stratum A and 900 in B. Five streets are sampled independently in each stratum and ten households per street report whether water entered their home. Positive counts are A: 10, 7, 2, 1, 0; B: 2, 1, 1, 1, 0. Initially assume equal household selection probabilities within each stratum and full coverage.",
+        "try": "Estimate the townwide household prevalence using the target population shares. Compare with pooling the 100 interviews. Explain precisely when the pooled answer would estimate the intended quantity.",
+        "check": "A contributes 20/50 = 0.4 and B contributes 5/50 = 0.1. Household weighting gives 0.1×0.4 + 0.9×0.1 = 0.13, while pooling interviews gives 25/100 = 0.25. Pooling would target the town under a self-weighting design, or give the same numerical result if prevalences happened to be identical. Oversampling A matters here because its observed prevalence differs."
+      },
+      {
+        "title": "Carry street-level clustering into uncertainty",
+        "teach": "For an illustrative with-replacement approximation, use the five sampled street proportions as independent units within each stratum. If their sample variance is s², the variance of their unweighted mean is estimated by s²/5. Combine independent strata using squared population weights. Assume equal street selection and street sizes within strata for this example.",
+        "try": "Calculate the sample variance of A’s street proportions and B’s. Use them to estimate the standard error of the town estimate. Contrast the data structure with 100 independently chosen households and identify a reason to distrust a normal interval here.",
+        "check": "A’s deviations from 0.4 have squared sum 0.74, hence sample variance 0.185. B’s deviations from 0.1 have squared sum 0.02, hence 0.005. Estimated variance is 0.1²×0.185/5 + 0.9²×0.005/5 = 0.00118, giving standard error about 0.0344 (3.44 percentage points). Five primary sampling units per stratum offer limited tail information. Clustering does not automatically make every standard error larger than an unstratified calculation; both the design and the weights matter."
+      },
+      {
+        "title": "Bound the answer when streets are missing",
+        "teach": "Field checks now show the sampling frame covered only 90% of A households and 80% of B households. Treat the observed rates as estimates for the covered parts. Outcomes of uncovered households may range from zero to one. Keep the original 0.1 and 0.9 town weights.",
+        "try": "Calculate lower and upper bounds for town prevalence using those covered rates as fixed plug-in values. In a methods note, compare the width of this range with the sampling standard error. Explain which stratum you would prioritise to narrow the range and what additional uncertainty the range omits.",
+        "check": "The lower endpoint is 0.1×0.9×0.4 + 0.9×0.8×0.1 = 0.108. The uncovered share is 0.1×0.1 + 0.9×0.2 = 0.19, giving an upper endpoint of 0.298. Range width 19 percentage points expresses possible missing outcomes; the earlier standard error measures sampling variation under different coverage assumptions. B accounts for 18 of the 19 points of width. For equal cost per percentage of stratum coverage, prioritise B. A rigorous note distinguishes these plug-in bounds from a confidence set that also propagates uncertainty in the covered rates."
+      }
+    ]
+  },
+  {
+    "stage": "post16",
+    "subject": "Everyday skills",
+    "title": "Make and check a cash-flow calendar",
+    "prerequisites": "Read a calendar and add or subtract amounts of money.",
+    "outcomes": "Build a running balance, distinguish a shortfall from an overall deficit and explain a decision in plain language.",
+    "capstone": "Prepare a four-entry cash-flow calendar and a clear question for the person responsible for a fictional club’s payments.",
+    "lessons": [
+      {
+        "title": "Put each payment on its date",
+        "teach": "A club opens the month with £40. It pays £25 on day 2, expects £60 on day 8, and pays £50 on day 12. A running balance starts with the previous balance and applies only that day’s confirmed movement.",
+        "try": "Make a calendar with the opening balance and the balance after each event. Which date has the smallest balance?",
+        "check": "The balances are £40, £15, £75 and £25. Day 2 is the lowest at £15. The end balance by itself conceals that low point."
+      },
+      {
+        "title": "Distinguish timing from total cost",
+        "teach": "Keep the same opening amount, income and expenses. This time the expected £60 arrives on day 14, after the £50 bill on day 12. Assume a negative balance in this exercise represents an unfunded payment.",
+        "try": "Recalculate the balance on days 2, 12 and 14. What is the largest shortfall? Why does the end-of-month result match the first calendar?",
+        "check": "Balances are £15, −£35 and £25. Day 12 has a £35 shortfall. The same totals enter and leave by month end; only the sequence changed. The calendar exposes which date needs clarification."
+      },
+      {
+        "title": "Make a decision that someone else can audit",
+        "teach": "Suppose the club has written permission to split the £50 bill into two payments without a fee. The first instalment on day 12 cannot exceed the balance available. A useful plan records both dates and who confirmed the terms.",
+        "try": "Keeping the delayed-income scenario, propose a split that leaves at least £5 through day 12, pays the remaining amount after day 14 and ends on £25. Write one question to confirm your plan.",
+        "check": "For example, pay £10 on day 12, receive £60 on day 14 and pay £40 on day 15. Balances are £5, £65 and £25. A smaller first payment also works if the two sum to £50. A useful question names the two dates and amounts and asks the payee to confirm them in writing."
+      }
+    ]
+  }
+]

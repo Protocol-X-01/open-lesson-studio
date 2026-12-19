@@ -1,0 +1,138 @@
+AVD OLSMatter3febbcf
+Page size 16384
+Android 16, API 36
+Advertised ABIs x86_64,arm64-v8a
+Native bridge libndk_translation.so
+Airplane mode enabled
+Wi-Fi 0
+  Current WebView package (name, version): (com.google.android.webview, 133.0.6943.137)
+
+Package installation
+Both ARM ABIs embed the 3febbcf classroom and all 1134 payload paths.
+Generating 2,048 bit RSA key pair and self-signed certificate (SHA384withRSA) with a validity of 2 days
+	for: CN=Temporary emulator test
+Verified base-arm64_v8a.apk
+Verified base-master.apk
+Verified base-en.apk
+Verified base-xxhdpi.apk
+Success
+Starting: Intent { cmp=org.openlessonstudio.classroom/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: org.openlessonstudio.classroom/.MainActivity
+TotalTime: 812
+WaitTime: 815
+Complete
+
+Journey england
+Success
+Starting: Intent { cmp=org.openlessonstudio.classroom/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: org.openlessonstudio.classroom/.MainActivity
+TotalTime: 976
+WaitTime: 1017
+Complete
+Selected welcome-skip
+Selected school-courses
+Selected course-path
+Selected England · National Curriculum
+Selected course-stage
+Selected Year 5
+Selected course-subject
+Selected Science
+Selected 1. Choose a sieve or a filter
+Selected Read activity aloud
+Selected Stop listening
+Played and stopped the embedded lesson narration.
+Selected Try a practical investigation
+Selected Try a practical investigation
+Opened the practical and found its results table.
+Selected course-discuss
+Selected Check my method
+Selected Compare with Daniel
+Year 5 Maya then Daniel completed at 10.53s.
+Selected Back to my question
+Stopped playback and restored the original method question.
+Selected Between the sizes of the two materials
+Selected New problem
+Fresh transfer and a targeted discussion question passed.
+Selected Compare my working
+Requested the worked transfer after discussing a detail.
+
+Journey us
+Success
+Starting: Intent { cmp=org.openlessonstudio.classroom/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: org.openlessonstudio.classroom/.MainActivity
+TotalTime: 5568
+WaitTime: 5591
+Complete
+Selected welcome-skip
+Selected school-courses
+Selected course-path
+Selected US · California standards
+Selected course-stage
+Selected Grade 5
+Selected course-subject
+Selected Science
+Selected 3. Trace what left the scale
+Selected Read activity aloud
+Selected Stop listening
+Played and stopped the embedded lesson narration.
+Selected Try a practical investigation
+Selected Try a practical investigation
+Opened the practical and found its results table.
+Selected course-discuss
+Selected Check my method
+Selected Compare with Daniel
+Grade 5 Maya then Daniel completed at 10.22s.
+Selected Back to my question
+Stopped playback and restored the original method question.
+Selected Weigh a closed box around the dish
+Selected New problem
+Fresh transfer and a targeted discussion question passed.
+Selected Compare my working
+Requested the worked transfer after discussing a detail.
+
+Journey everyday
+Success
+Starting: Intent { cmp=org.openlessonstudio.classroom/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: org.openlessonstudio.classroom/.MainActivity
+TotalTime: 1447
+WaitTime: 1460
+Complete
+Selected welcome-skip
+Selected open-teacher-stage
+Selected What if I time just the wrapped cube?
+Selected Test my idea
+Selected Check my reasoning
+Selected Use matching cubes on matching plates in the same room
+Checked quantity and reasoning for How much longer will my ice cube last if I wrap it in a cloth
+Selected stage-close
+Selected open-teacher-stage
+Selected What if I move away from the wall?
+Selected Test my idea
+Selected Check my reasoning
+Selected Make the same sound at two distances from the same wall
+Checked quantity and reasoning for How is a mirror image different from an echo
+Selected stage-close
+
+Journey notebook
+Success
+Starting: Intent { cmp=org.openlessonstudio.classroom/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: org.openlessonstudio.classroom/.MainActivity
+TotalTime: 762
+WaitTime: 765
+Complete
+Saved a synthetic course note in Birch
+Recovered the saved note on cold start
+Discard dialog passed for Cancel
+Discard dialog passed for OK
+Notebook absent on two cold starts after interrupted deletion
+Reused nickname opened with a blank course note

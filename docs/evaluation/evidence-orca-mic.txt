@@ -1,0 +1,8 @@
+Heard At First Light
+No clear match. Say “I choose” and the words or option number, or pick a choice below.
+Heard option without selecting Option 1. a robin sang
+You’re choosing Option 1. a robin sang
+No clear match. Say “I choose” and the words or option number, or pick a choice below.
+Heard option without selecting Option 3. At first light
+You’re choosing Option 3. At first light
+Confirmed only after hearing both options and restoring the transcript.

@@ -1,0 +1,1362 @@
+[
+  {
+    "id": "england-ks4-science",
+    "path": "england",
+    "year": "Key Stage 4",
+    "subject": "Science",
+    "stage": "ks4",
+    "title": "Audit energy in a household",
+    "reference": "Physics · power, transfers and efficiency",
+    "lessons": [
+      {
+        "title": "Predict the meter reading",
+        "teach": "Power is the rate of energy transfer. One watt is one joule each second. To compare energy use, consider both power and operating time.",
+        "check": "The 1 kW heater. Half an hour at 1 kW uses 0.5 kWh. One sixth of an hour at 2 kW uses about 0.33 kWh.",
+        "coach": {
+          "answer": "The 1 kW heater",
+          "reason": "Half an hour at 1 kW uses 0.5 kWh. One sixth of an hour at 2 kW uses about 0.33 kWh.",
+          "hint": "What would the meter do if the same heater ran twice as long?",
+          "extend": "Explain which observation would make you change your prediction.",
+          "selfCheck": "Choose the measurement that would test your prediction, and explain why.",
+          "retry": {
+            "The 2 kW heater": "Would it still use more if you switched it off almost immediately?",
+            "Both use the same energy": "Is the shorter time exactly half the longer one?"
+          },
+          "rethink": {
+            "The 2 kW heater": "Put both running times in hours and compare the products.",
+            "Both use the same energy": "What fraction of thirty minutes is ten minutes?"
+          },
+          "method": {
+            "prompt": "To compare the meter readings, which calculation links each power to its running time?",
+            "answer": "Multiply power by time",
+            "alternative": "Divide power by time",
+            "clue": "What would the meter do if the same heater ran twice as long?",
+            "reason": "Every extra minute adds another equal quantity of energy at fixed power.",
+            "countercheck": "If a lamp runs twice as long at the same power, will a meter record less?",
+            "practice": {
+              "prompt": "Which uses more energy, a 1 kW test device for two hours or a 1 kW device for one hour?",
+              "answer": "The longer run",
+              "alternative": "The shorter run",
+              "clue": "Compare what gets added in each hour.",
+              "rethink": "Sketch a meter that goes up by one unit per hour.",
+              "reason": "At identical power the longer run uses twice the energy.",
+              "aliases": {
+                "answer": [
+                  "the longer run"
+                ],
+                "alternative": [
+                  "the shorter run"
+                ]
+              }
+            }
+          },
+          "transfer": "A 60 W lamp runs for two hours. A 20 W lamp runs for seven hours. Predict which adds more to the meter and justify the comparison.",
+          "transferHint": "Put both lamp powers in watts and compare how long each runs.",
+          "worked": "The first lamp uses 120 watt-hours. The second uses 140 watt-hours and adds more to the meter. The calculation assumes each lamp draws its stated power throughout.",
+          "concept": {
+            "terms": [
+              "power",
+              "time"
+            ],
+            "meaning": "Power is the rate of energy transfer. One watt is one joule each second. To compare energy use, consider both power and operating time.",
+            "variation": {
+              "kind": "meter",
+              "example": "What if the heater runs for 8 minutes?"
+            }
+          },
+          "discussion": {
+            "ideas": [
+              {
+                "label": "Power",
+                "terms": [
+                  "power",
+                  "watts"
+                ],
+                "ask": "How quickly does each lamp add to the total?"
+              },
+              {
+                "label": "Time",
+                "terms": [
+                  "time",
+                  "hours"
+                ],
+                "ask": "How long does the lower power lamp keep adding energy?"
+              }
+            ],
+            "connect": "Convert to one energy unit and compare both totals. Which assumption about power are you making?",
+            "test": {
+              "answer": "Fewer minutes add less energy",
+              "alternative": "Fewer minutes add more energy",
+              "clue": "What does a single minute contribute at a fixed power?",
+              "reason": "At fixed power, halving time halves energy.",
+              "countercheck": "Compare two ten-minute runs to one ten-minute run. Which records more?",
+              "claim": "At a constant power, a fictional AI says halving the time doubles the energy used."
+            }
+          }
+        },
+        "review": {
+          "prompt": "A 2 kW oven runs for one quarter of an hour. What energy does it use?",
+          "answer": "Half a kilowatt-hour",
+          "alternatives": [
+            "Two kilowatt-hours",
+            "Eight kilowatt-hours"
+          ],
+          "hint": "Write the time in hours.",
+          "explanation": "Two multiplied by a quarter is one half in kilowatt-hours.",
+          "reasoning": {
+            "prompt": "Why use a fraction of an hour?",
+            "answer": "The oven runs for less than one hour",
+            "alternative": "The oven runs for a full hour",
+            "probe": "Which part of an hour passed before shutoff?",
+            "wording": {
+              "answer": [
+                "My explanation is the oven runs for less than one hour"
+              ],
+              "alternative": [
+                "My explanation is the oven runs for a full hour"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A constant 500 W motor runs for 12 seconds. What unit should you get from watts times seconds?",
+            "answer": "Joules",
+            "alternatives": [
+              "Watts",
+              "Seconds"
+            ],
+            "hint": "Say watts as energy per second.",
+            "explanation": "The seconds cancel, leaving joules of transferred energy.",
+            "reasoning": {
+              "prompt": "Which parts of the units cancel?",
+              "answer": "The per-second and seconds cancel",
+              "alternative": "The joules and seconds cancel",
+              "probe": "What is left if you multiply joules per second by seconds?",
+              "wording": {
+                "answer": [
+                  "My explanation is the per-second and seconds cancel"
+                ],
+                "alternative": [
+                  "My explanation is the joules and seconds cancel"
+                ]
+              }
+            },
+            "choiceHints": {
+              "Watts": "Did you include the duration as well as the rate?",
+              "Seconds": "If you double the time, what quantity increases?"
+            },
+            "example": {
+              "prompt": "A bench motor transfers 7 J every second for 4 seconds. How much energy does it transfer in total?",
+              "answer": "28 J",
+              "alternative": "11 J",
+              "confirm": "You counted every second of transfer.",
+              "retry": "Would adding the number of seconds to the first transfer count all four transfers?",
+              "explain": "Add four equal transfers of 7 J. That gives 28 J. Multiplying a transfer rate by the elapsed time gives an amount of energy."
+            }
+          },
+          "extension": {
+            "prompt": "A two-hour device uses 4 kWh at a steady rate. What is its power?",
+            "answer": "Two kilowatts",
+            "alternatives": [
+              "Four kilowatts",
+              "Eight kilowatts"
+            ],
+            "hint": "Find energy use per hour.",
+            "explanation": "Four kilowatt-hours divided by two hours gives two kilowatts.",
+            "reasoning": {
+              "prompt": "How can you check the rate?",
+              "answer": "Multiply it by the two hours",
+              "alternative": "Subtract it from the two hours",
+              "probe": "How much energy should your rate give over the whole run?",
+              "wording": {
+                "answer": [
+                  "My explanation is multiply it by the two hours"
+                ],
+                "alternative": [
+                  "My explanation is subtract it from the two hours"
+                ]
+              }
+            },
+            "choiceHints": {
+              "Four kilowatts": "Would that rate give too much energy over the full run?",
+              "Eight kilowatts": "Are you finding a rate or multiplying by a second duration?"
+            },
+            "example": {
+              "prompt": "A heater uses 15 kWh over three hours at steady power. What is its power in this model?",
+              "answer": "5 kilowatts",
+              "alternative": "45 kilowatts",
+              "confirm": "You found the energy use per hour.",
+              "retry": "Share 15 kWh equally across three one-hour periods.",
+              "explain": "Dividing 15 by 3 gives 5. Each one-hour period accounts for 5 kWh. The corresponding power is 5 kW."
+            }
+          },
+          "choiceHints": {
+            "Two kilowatt-hours": "Did the oven run for a whole hour?",
+            "Eight kilowatt-hours": "Should a shorter run use more than an hour at the same power?"
+          },
+          "example": {
+            "prompt": "A fan runs steadily for 45 minutes. Which number should multiply its power in kW when estimating energy in kWh?",
+            "answer": "Three quarters",
+            "alternative": "Forty-five hundredths",
+            "confirm": "You used part of an hour.",
+            "retry": "How many minutes are in a whole hour?",
+            "explain": "The time is 45 divided by 60 hours. Cancelling a factor of 15 gives 3 divided by 4. Clock minutes are counted in sixties."
+          }
+        },
+        "alignment": {
+          "standard": "KS4 physics · power and energy transfer",
+          "evidence": "Compare energy readings using rate and time.",
+          "gap": "Use measured power over a cycle with thermostat switching.",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study"
+        },
+        "try": "Which transfers more energy, a 1 kW heater running for 30 minutes or a 2 kW heater running for 10 minutes?",
+        "spoken": "Predict the meter reading. Power is the rate of energy transfer. One watt is one joule each second. To compare energy use, consider both power and operating time. Which transfers more energy, a 1 kilowatt heater running for 30 minutes or a 2 kilowatts heater running for 10 minutes?"
+      },
+      {
+        "title": "Compare two cooling trials",
+        "teach": "Energy transfers from warmer objects to cooler surroundings. Insulation can slow this transfer. Compare temperature drops using the same starting temperature, time and container.",
+        "check": "The wrapped cup. It fell by six degrees while the bare cup fell by twelve over the same interval.",
+        "coach": {
+          "answer": "The wrapped cup",
+          "reason": "It fell by six degrees while the bare cup fell by twelve over the same interval.",
+          "hint": "Could the larger temperature difference change the rate of cooling?",
+          "extend": "Explain which observation would make you change your prediction.",
+          "selfCheck": "Choose the measurement that would test your prediction, and explain why.",
+          "retry": {
+            "The bare cup": "Which reading moved further from the starting temperature?",
+            "They cooled equally": "Did the matching starts guarantee matching finishes?"
+          },
+          "rethink": {
+            "The bare cup": "Mark both drops on a temperature line.",
+            "They cooled equally": "Compare the changes over the ten minutes."
+          },
+          "method": {
+            "prompt": "A wrapped cup starts warmer than a bare cup. Which design lets you judge the effect of their covers?",
+            "answer": "Match starting temperatures",
+            "alternative": "Match only final temperatures",
+            "clue": "Could the larger temperature difference change the rate of cooling?",
+            "reason": "Matching the starts reduces a competing explanation for different cooling rates.",
+            "countercheck": "If one cup starts at room temperature, would its small drop prove it is well insulated?",
+            "practice": {
+              "prompt": "Two identical warm bottles cool in rooms at different temperatures. What should you match before testing the bottle sleeves?",
+              "answer": "Room temperature",
+              "alternative": "Sleeve colour labels",
+              "clue": "Which condition changes how far the bottles are above the surroundings?",
+              "rethink": "Imagine moving both bottles to the same shelf.",
+              "reason": "Use the same surroundings before changing only the sleeve.",
+              "aliases": {
+                "answer": [
+                  "room temperature"
+                ],
+                "alternative": [
+                  "sleeve colour labels"
+                ]
+              }
+            }
+          },
+          "transfer": "Two equally warm boxes cool outdoors. One is in wind and one in still air. The wind-exposed box cools faster. What would you change to compare their insulation fairly?",
+          "transferHint": "Give both boxes the same exposure to moving air before comparing covers.",
+          "worked": "Place both boxes in the same sheltered conditions. Match their size, contents and start temperature. Change only the insulation, record both temperatures at fixed times and repeat.",
+          "concept": {
+            "terms": [
+              "wind",
+              "insulation"
+            ],
+            "meaning": "Energy transfers from warmer objects to cooler surroundings. Insulation can slow this transfer. Compare temperature drops using the same starting temperature, time and container.",
+            "variation": {
+              "kind": "cooling",
+              "example": "What if the cups cool for 12 minutes?"
+            }
+          },
+          "discussion": {
+            "ideas": [
+              {
+                "label": "Wind",
+                "terms": [
+                  "wind",
+                  "airflow"
+                ],
+                "ask": "How could you give both boxes the same airflow?"
+              },
+              {
+                "label": "Insulation",
+                "terms": [
+                  "cover",
+                  "insulation"
+                ],
+                "ask": "Which single feature would you change between trials?"
+              }
+            ],
+            "connect": "Describe one fair pair of trials. What evidence would you record at several times?",
+            "test": {
+              "answer": "The wrapped cup still cools",
+              "alternative": "The blanket supplies energy",
+              "clue": "Compare the wrapped cup’s later reading with its own starting reading.",
+              "reason": "A smaller drop can mean slower transfer. It supplies no evidence that the cover heated the water.",
+              "countercheck": "Would a slowing drop and a rise look the same on a temperature graph?",
+              "claim": "A fictional AI says a blanket increases a cooling cup’s temperature by supplying energy."
+            }
+          }
+        },
+        "review": {
+          "prompt": "Two food boxes start at 40 °C. After the same time they read 36 °C and 32 °C. Which cooled more slowly?",
+          "answer": "The box at thirty-six",
+          "alternatives": [
+            "The box at thirty-two",
+            "Both cooled equally"
+          ],
+          "hint": "Compare changes from the shared start.",
+          "explanation": "The drops were four and eight degrees over equal time, so the first drop was slower on average.",
+          "reasoning": {
+            "prompt": "Why was the time important?",
+            "answer": "Both drops cover the same interval",
+            "alternative": "The temperature values were equal",
+            "probe": "Could a larger drop over much longer indicate a slower rate?",
+            "wording": {
+              "answer": [
+                "My explanation is both drops cover the same interval"
+              ],
+              "alternative": [
+                "My explanation is the temperature values were equal"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "One can has twice as much water as another. Both cool in the same room. What change isolates the effect of a sleeve?",
+            "answer": "Use equal water volumes",
+            "alternatives": [
+              "Use different start temperatures",
+              "Move one into a draught"
+            ],
+            "hint": "Control a variable that could alter the cooling.",
+            "explanation": "Equal water volumes remove an important difference so the sleeve can be compared.",
+            "reasoning": {
+              "prompt": "Why control the amount of water?",
+              "answer": "Different amounts can cool at different rates",
+              "alternative": "The sleeve heats all the water",
+              "probe": "Could a small sample change temperature more quickly for a similar energy loss?",
+              "wording": {
+                "answer": [
+                  "My explanation is different amounts can cool at different rates"
+                ],
+                "alternative": [
+                  "My explanation is the sleeve heats all the water"
+                ]
+              }
+            },
+            "choiceHints": {
+              "Use different start temperatures": "Does changing the initial difference control the cooling?",
+              "Move one into a draught": "Would moving the air around one can introduce another variable?"
+            },
+            "example": {
+              "prompt": "Two containers hold the same amount of water at the same starting temperature. The wool-wrapped container has a lid and the paper-wrapped container is open. What should change for a fair test of the wrapping?",
+              "answer": "Use matching lids",
+              "alternative": "Keep one container open",
+              "confirm": "You removed a difference unrelated to the wrapping.",
+              "retry": "Which detail besides the wrapping differs at the top of each container?",
+              "explain": "Use the same lid arrangement on both containers and keep the amounts and starting conditions matched. Then a difference is easier to investigate as an effect of the wrapping."
+            }
+          },
+          "extension": {
+            "prompt": "Repeated cooling runs for each sleeve overlap substantially. What should you conclude?",
+            "answer": "The evidence is inconclusive",
+            "alternatives": [
+              "Choose the first sleeve",
+              "Ignore the overlap"
+            ],
+            "hint": "Compare the spread as well as typical results.",
+            "explanation": "With substantial overlap, the data do not reliably separate the sleeves without further evidence.",
+            "reasoning": {
+              "prompt": "What would you investigate next?",
+              "answer": "Whether trial conditions varied",
+              "alternative": "Whether the first trial wins by definition",
+              "probe": "Could different positions of the temperature sensor affect repeats?",
+              "wording": {
+                "answer": [
+                  "My explanation is whether trial conditions varied"
+                ],
+                "alternative": [
+                  "My explanation is whether the first trial wins by definition"
+                ]
+              }
+            },
+            "choiceHints": {
+              "Choose the first sleeve": "Does the first result tell the same story as the repeats?",
+              "Ignore the overlap": "What information would you lose by discarding the spread?"
+            },
+            "example": {
+              "prompt": "A group always puts its foam-wrapped sample beside an open window and its unwrapped sample on an interior bench. It sees the same temperature drop in both. What would give a clearer next comparison?",
+              "answer": "Put the two samples side by side",
+              "alternative": "Trade out only the thermometer",
+              "confirm": "You questioned how the samples were placed.",
+              "retry": "Would a different thermometer make the surroundings more alike?",
+              "explain": "Repeat with both samples in the same surroundings and swap their positions across runs if you suspect a location effect. Equal drops in the first setup could hide opposing effects of wrapping and location."
+            }
+          },
+          "choiceHints": {
+            "The box at thirty-two": "Which box moved farther from the start?",
+            "Both cooled equally": "Are the two drops the same size?"
+          },
+          "example": {
+            "prompt": "Two identical cups marked A and B start at 34 °C and cool for five minutes. A ends at 30 °C and B at 28 °C. Which lost more degrees per minute on average?",
+            "answer": "Cup B",
+            "alternative": "Cup A",
+            "confirm": "You compared the drops across equal times.",
+            "retry": "Subtract each final reading from 34 °C before comparing.",
+            "explain": "A drops by 4 degrees and B by 6. Since both drops happen in five minutes, the larger drop gives the higher average cooling rate."
+          }
+        },
+        "alignment": {
+          "standard": "KS4 physics · energy transfer and dissipation",
+          "evidence": "Use simulated cooling data and control variables before comparing covers.",
+          "gap": "Collect repeated temperature series with the practical activity and evaluate measurement uncertainty.",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study"
+        },
+        "try": "In a model trial two identical cups start at 50 °C. After ten minutes a wrapped cup is at 44 °C and a bare one at 38 °C. Which cooled more slowly?",
+        "spoken": "Compare two cooling trials. Energy transfers from warmer objects to cooler surroundings. Insulation can slow this transfer. Compare temperature drops using the same starting temperature, time and container. In a model trial two identical cups start at 50 degrees Celsius. After ten minutes a wrapped cup is at 44 degrees Celsius and a bare one at 38 degrees Celsius. Which cooled more slowly?",
+        "practical": {
+          "title": "Compare two cups as they warm",
+          "intro": "The classroom model cools warm cups. Here, cool water starts below room temperature. Predict which cup will change temperature more over the same interval. An unwrapped cup and a wrapped cup should differ only in the sleeve.",
+          "materials": [
+            "Two matching cups and the same amount of cool tap water for each",
+            "A strip of dry cloth or paper for one sleeve",
+            "A thermometer, a measure for water, a timer and paper"
+          ],
+          "steps": [
+            "Put the cups next to each other away from sun and draughts. Pour equal amounts of water from the same container. Wrap one cup and leave the other bare. Keep both tops uncovered.",
+            "Measure the room temperature and both starting temperatures. If the water is already close to room temperature, record that the trial may show too small a change to compare.",
+            "Start the timer and measure both cups at five and ten minutes. Place the thermometer at the same depth away from the cup wall. Note the time if one reading takes longer.",
+            "Run a fresh pair with the wrapped cup on the opposite side of the table. Record the new starting readings. Compare the temperature changes within each run."
+          ],
+          "table": {
+            "caption": "Temperatures in degrees Celsius. Copy this table and record room temperature for each run.",
+            "columns": [
+              "Reading time",
+              "Wrapped cup",
+              "Bare cup"
+            ],
+            "rows": [
+              [
+                "Start",
+                "",
+                ""
+              ],
+              [
+                "5 minutes",
+                "",
+                ""
+              ],
+              [
+                "10 minutes",
+                "",
+                ""
+              ]
+            ]
+          },
+          "questions": [
+            "Did the same cup’s temperature move farther toward room temperature in both runs? Compare the changes from each cup’s own starting reading.",
+            "Is the gap between the cups’ changes bigger than two thermometer steps? You used four readings. If the results are close or disagree, say what you can conclude and name one improvement.",
+            "Would a similar sleeve be useful for keeping a warm drink warm? Explain how changing the direction of the temperature difference affects your prediction."
+          ],
+          "analysis": "cups"
+        }
+      },
+      {
+        "title": "Trace a lamp’s energy",
+        "teach": "An energy budget tracks where energy goes. Efficiency is the useful output divided by the total input. Which output counts as useful depends on the purpose.",
+        "check": "Twenty percent. Divide twenty by a hundred. The remaining energy is transferred in other ways, largely heating the lamp and surroundings.",
+        "coach": {
+          "answer": "Twenty percent",
+          "reason": "Divide twenty by a hundred. The remaining energy is transferred in other ways, largely heating the lamp and surroundings.",
+          "hint": "Where must the energy arrive to do the intended job?",
+          "extend": "Explain which observation would make you change your prediction.",
+          "selfCheck": "Choose the measurement that would test your prediction, and explain why.",
+          "retry": {
+            "Eighty percent": "Which output helps someone read?",
+            "All the input": "Does every joule produce useful light?"
+          },
+          "rethink": {
+            "Eighty percent": "Separate the lighting output from other transfers.",
+            "All the input": "Account for energy that heats the lamp and room."
+          },
+          "method": {
+            "prompt": "What should the useful output be for a device intended to warm a chair?",
+            "answer": "Energy heating the chair",
+            "alternative": "All energy supplied to the device",
+            "clue": "Where must the energy arrive to do the intended job?",
+            "reason": "Energy heating the chair counts toward its stated purpose.",
+            "countercheck": "Would energy heating the plug help warm the chair?",
+            "practice": {
+              "prompt": "A drive uses 20 J and transfers 10 J to moving its load. What fraction helps move the load?",
+              "answer": "One half",
+              "alternative": "All of it",
+              "clue": "Compare the load transfer with the input.",
+              "rethink": "Draw a bar split into ten-joule groups.",
+              "reason": "Ten joules is half of the twenty-joule input.",
+              "aliases": {
+                "answer": [
+                  "one half"
+                ],
+                "alternative": [
+                  "all of it"
+                ]
+              }
+            }
+          },
+          "transfer": "Two display lamps produce the same useful light. One draws less electrical energy. What does this say about their efficiency for lighting?",
+          "transferHint": "Compare the useful output divided by the input for each lamp.",
+          "worked": "The lamp drawing less energy has the larger useful fraction for lighting because the useful output is equal. Efficiency for heating would require measuring useful warming separately.",
+          "concept": {
+            "terms": [
+              "input",
+              "output"
+            ],
+            "meaning": "An energy budget tracks where energy goes. Efficiency is the useful output divided by the total input. Which output counts as useful depends on the purpose.",
+            "variation": {
+              "kind": "useful",
+              "example": "What if 6 joules become useful light?"
+            }
+          },
+          "discussion": {
+            "ideas": [
+              {
+                "label": "Input",
+                "terms": [
+                  "input",
+                  "electricity"
+                ],
+                "ask": "Which lamp needs less input for the same result?"
+              },
+              {
+                "label": "Output",
+                "terms": [
+                  "output",
+                  "light"
+                ],
+                "ask": "What purpose makes the light the useful output?"
+              }
+            ],
+            "connect": "Compare the two useful fractions. How would the comparison change if the intended purpose were heating?",
+            "test": {
+              "answer": "Trace useful light and other transfers",
+              "alternative": "Treat every transfer as useful",
+              "clue": "Which transfers serve the reader’s aim?",
+              "reason": "Conservation accounts for all energy. It does not say all of that energy serves the purpose.",
+              "countercheck": "What happens to the surroundings if a lamp warms up?",
+              "claim": "A fictional AI says energy conservation makes every lamp fully efficient."
+            }
+          }
+        },
+        "review": {
+          "prompt": "A pump transfers 75 J to moving water and receives 100 J. What is its efficiency?",
+          "answer": "Seventy-five percent",
+          "alternatives": [
+            "Twenty-five percent",
+            "One hundred percent"
+          ],
+          "hint": "Compare the useful share with the input.",
+          "explanation": "Seventy-five out of a hundred is seventy-five percent.",
+          "reasoning": {
+            "prompt": "Which transfer belongs on top of the fraction?",
+            "answer": "The transfer that moves the water",
+            "alternative": "Every transfer from the supply",
+            "probe": "Which energy actually lifts the water?",
+            "wording": {
+              "answer": [
+                "My explanation is the transfer that moves the water"
+              ],
+              "alternative": [
+                "My explanation is every transfer from the supply"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "Two motors lift the same load the same distance. One draws less energy. Which is more efficient for lifting?",
+            "answer": "The lower input motor",
+            "alternatives": [
+              "The higher input motor",
+              "They must be equally efficient"
+            ],
+            "hint": "Compare the useful output first.",
+            "explanation": "For the same useful work, a smaller input means a larger useful fraction.",
+            "reasoning": {
+              "prompt": "Which part changes between the two fractions?",
+              "answer": "The input changes",
+              "alternative": "The useful work changes",
+              "probe": "Is the job done by the load comparison the same for both motors?",
+              "wording": {
+                "answer": [
+                  "My explanation is the input changes"
+                ],
+                "alternative": [
+                  "My explanation is the useful work changes"
+                ]
+              }
+            },
+            "choiceHints": {
+              "The higher input motor": "Does that motor need more or less input for the same job?",
+              "They must be equally efficient": "Do equal jobs alone imply equal input?"
+            },
+            "example": {
+              "prompt": "Winches A and B each receive 60 J. A transfers 36 J to raising its load and B transfers 42 J to raising its load. The lifting amounts count as useful output. Which has the larger useful share?",
+              "answer": "Winch B",
+              "alternative": "Winch A",
+              "confirm": "You compared the useful output with a fixed input.",
+              "retry": "Both fractions have a denominator of 60. Compare their numerators.",
+              "explain": "For the same input, 42 out of 60 is greater than 36 out of 60. B transfers a larger share of its input to lifting the load."
+            }
+          },
+          "extension": {
+            "prompt": "A device receives 200 J and transfers 120 J usefully. How much is transferred in other ways?",
+            "answer": "Eighty joules",
+            "alternatives": [
+              "One hundred and twenty joules",
+              "Two hundred joules"
+            ],
+            "hint": "Subtract the useful output from the input.",
+            "explanation": "The difference between two hundred and one hundred and twenty is eighty joules.",
+            "reasoning": {
+              "prompt": "Why count this energy?",
+              "answer": "It is still part of the energy budget",
+              "alternative": "It has vanished from the system",
+              "probe": "Where could you look for warming associated with the other transfers?",
+              "wording": {
+                "answer": [
+                  "My explanation is it is still part of the energy budget"
+                ],
+                "alternative": [
+                  "My explanation is it has vanished from the system"
+                ]
+              }
+            },
+            "choiceHints": {
+              "One hundred and twenty joules": "Are you giving the useful share or the remaining amount?",
+              "Two hundred joules": "What part of the input has already been counted as useful?"
+            },
+            "example": {
+              "prompt": "A signal unit receives 90 J. It transfers 18 J to useful light and 7 J to sound. In this model all remaining energy warms the unit and its surroundings. How much warms them?",
+              "answer": "65 J",
+              "alternative": "72 J",
+              "confirm": "You counted the light and sound before finding the remainder.",
+              "retry": "Add both transfers you already know before subtracting.",
+              "explain": "Light and sound account for 18 plus 7, or 25 J. Subtract 25 from 90 to find the 65 J transferred by warming. The three amounts add up to the input."
+            }
+          },
+          "choiceHints": {
+            "Twenty-five percent": "Does that percentage describe useful output or the rest?",
+            "One hundred percent": "Does every input joule move the water?"
+          },
+          "example": {
+            "prompt": "A warming tray receives 150 J. It transfers 120 J to the meal and 30 J to the surrounding air. Which fraction measures its efficiency for heating the meal?",
+            "answer": "120 divided by 150",
+            "alternative": "30 divided by 150",
+            "confirm": "You used the output that serves the stated purpose.",
+            "retry": "Which transfer actually helps to warm the meal?",
+            "explain": "For heating the meal, the useful transfer is 120 J. The total input is 150 J, so the useful share is four fifths, or 80 percent."
+          }
+        },
+        "alignment": {
+          "standard": "KS4 physics · efficiency and conservation",
+          "evidence": "Explain an energy budget and identify useful output against a stated purpose.",
+          "gap": "Measure a real device’s input and output with uncertainties.",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study"
+        },
+        "try": "A reading lamp transfers 100 J electrically. It transfers 20 J to useful light. What is its efficiency for lighting?",
+        "spoken": "Trace a lamp’s energy. An energy budget tracks where energy goes. Efficiency is the useful output divided by the total input. Which output counts as useful depends on the purpose. A reading lamp transfers 100 joules electrically. It transfers 20 joules to useful light. What is its efficiency for lighting?"
+      }
+    ]
+  },
+  {
+    "id": "us-ks4-science",
+    "path": "us",
+    "year": "High school",
+    "subject": "Science",
+    "stage": "ks4",
+    "title": "Test a temperature model",
+    "reference": "CA NGSS · physical science investigations and systems models",
+    "lessons": [
+      {
+        "title": "Predict a shared temperature",
+        "teach": "In a model that exchanges no energy with the room, energy transfers from warmer water to cooler water. Equal masses of water with the same specific heat capacity reach the midpoint temperature when mixed, if the container stores negligible energy.",
+        "check": "Thirty degrees. Each portion changes by ten degrees. For equal masses of the same liquid, the energy lost by the warmer portion equals the energy gained by the cooler one.",
+        "coach": {
+          "answer": "Thirty degrees",
+          "reason": "Each portion changes by ten degrees. For equal masses of the same liquid, the energy lost by the warmer portion equals the energy gained by the cooler one.",
+          "hint": "Watch both readings at the same times. Which direction should each move?",
+          "extend": "Explain which observation would make you change your prediction.",
+          "selfCheck": "Choose the measurement that would test your prediction, and explain why.",
+          "retry": {
+            "Sixty degrees": "Could energy flow from warmer water raise the mixture above both starts without another source?",
+            "Forty degrees": "What would have to happen to the warmer water for the other portion to warm?"
+          },
+          "rethink": {
+            "Sixty degrees": "Place the starting readings on a line and mark a plausible range.",
+            "Forty degrees": "Where would the energy for warming the cooler portion come from?"
+          },
+          "method": {
+            "prompt": "Which observation would support the prediction that both portions approach a common temperature?",
+            "answer": "The two measured temperatures converge",
+            "alternative": "The warm portion gets warmer",
+            "clue": "Watch both readings at the same times. Which direction should each move?",
+            "reason": "Energy transfer reduces the temperature difference between portions.",
+            "countercheck": "Would a rising warm-side reading and a falling cool-side reading make the gap narrower?",
+            "practice": {
+              "prompt": "Two equal-mass water samples at 22 °C and 26 °C mix in the same model. Which value lies halfway?",
+              "answer": "Twenty-four degrees",
+              "alternative": "Twenty-eight degrees",
+              "clue": "Put both values on a line and mark a point between them.",
+              "rethink": "Count equal steps from both ends of the interval.",
+              "reason": "Twenty-four is two degrees from either start.",
+              "aliases": {
+                "answer": [
+                  "twenty-four degrees"
+                ],
+                "alternative": [
+                  "twenty-eight degrees"
+                ]
+              }
+            }
+          },
+          "transfer": "Two equal-mass sealed water pouches start at 18 °C and 30 °C. They touch inside the model. Sketch how the two readings could change before settling.",
+          "transferHint": "Check which pouch loses energy and which gains it.",
+          "worked": "The warmer pouch cools and the cooler pouch warms. The readings approach 24 °C if they contain equal masses and transfers outside the pouches are negligible.",
+          "concept": {
+            "terms": [
+              "warm pouch",
+              "cool pouch"
+            ],
+            "meaning": "In a model that exchanges no energy with the room, energy transfers from warmer water to cooler water. Equal masses of water with the same specific heat capacity reach the midpoint temperature when mixed, if the container stores negligible energy.",
+            "variation": {
+              "kind": "mix",
+              "example": "What if the cool sample starts at 14 degrees?"
+            }
+          },
+          "discussion": {
+            "ideas": [
+              {
+                "label": "Warm pouch",
+                "terms": [
+                  "warm",
+                  "warmer"
+                ],
+                "ask": "Which way should the reading in the warmer pouch move?"
+              },
+              {
+                "label": "Cool pouch",
+                "terms": [
+                  "cool",
+                  "cooler"
+                ],
+                "ask": "Which way should the reading in the cooler pouch move?"
+              }
+            ],
+            "connect": "Compare both curves at the same times and describe what happens to their separation.",
+            "test": {
+              "answer": "The result is above both starting temperatures",
+              "alternative": "Temperatures always add when liquids mix",
+              "clue": "Find the range that the two starting readings bound.",
+              "reason": "Energy is transferred between portions. An isolated mixture cannot exceed the warmer start in this model.",
+              "countercheck": "Where would extra energy have to come from to warm both portions?",
+              "claim": "A fictional AI says water starting at 15 °C and 25 °C will settle at 40 °C after mixing without another energy source."
+            }
+          }
+        },
+        "review": {
+          "prompt": "Equal masses of water at 16 °C and 24 °C mix in the ideal model. What temperature do you predict?",
+          "answer": "Twenty degrees",
+          "alternatives": [
+            "Forty degrees",
+            "Twenty-four degrees"
+          ],
+          "hint": "Find the midpoint.",
+          "explanation": "Both portions change by four degrees in opposite directions, meeting at twenty.",
+          "reasoning": {
+            "prompt": "Why use a midpoint here?",
+            "answer": "The portions are equal masses of the same liquid",
+            "alternative": "All mixtures meet at the midpoint",
+            "probe": "Would a very large mass on one side change the balance?",
+            "wording": {
+              "answer": [
+                "My explanation is the portions are equal masses of the same liquid"
+              ],
+              "alternative": [
+                "My explanation is all mixtures meet at the midpoint"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "Two different-temperature metal blocks touch inside an insulated model. Which trend supports thermal equilibration?",
+            "answer": "The temperature gap narrows",
+            "alternatives": [
+              "The temperature gap widens",
+              "Both rise equally"
+            ],
+            "hint": "Track the difference between the two readings.",
+            "explanation": "Energy moves from the warmer block to the cooler one, reducing the separation.",
+            "reasoning": {
+              "prompt": "What should a time series show?",
+              "answer": "The two readings approach each other",
+              "alternative": "The warm reading pulls farther ahead",
+              "probe": "If you plot both curves, do they approach or separate?",
+              "wording": {
+                "answer": [
+                  "My explanation is the two readings approach each other"
+                ],
+                "alternative": [
+                  "My explanation is the warm reading pulls farther ahead"
+                ]
+              }
+            },
+            "choiceHints": {
+              "The temperature gap widens": "Would that trend bring the two readings closer?",
+              "Both rise equally": "Which part should gain energy and warm?"
+            },
+            "example": {
+              "prompt": "In an insulated model, two touching samples read 45 °C and 15 °C at first. Later they read 35 °C and 25 °C. How does the separation between the readings change?",
+              "answer": "It falls by 20 degrees",
+              "alternative": "It falls by 10 degrees",
+              "confirm": "You compared the two temperature gaps.",
+              "retry": "Find the warm reading minus the cool reading at each time.",
+              "explain": "The first gap is 30 degrees. The second gap is 10 degrees. The separation shrank by 20 degrees, though the samples had different readings at the later time."
+            }
+          },
+          "extension": {
+            "prompt": "Insulated equal-mass water samples start at 10 °C and 26 °C. One final sensor reads 18 °C and the other still reads 21 °C. What next?",
+            "answer": "Wait and check both again",
+            "alternatives": [
+              "Declare equilibrium",
+              "Add the two readings"
+            ],
+            "hint": "Compare temperatures at the same time and check sensor positions.",
+            "explanation": "Persistent differences could mean mixing is incomplete or the sensors differ. A single reading near the prediction is insufficient.",
+            "reasoning": {
+              "prompt": "Why check both sensors?",
+              "answer": "A shared temperature requires agreement",
+              "alternative": "One matching value proves the whole model",
+              "probe": "If readings persistently differ, what else could you measure or calibrate?",
+              "wording": {
+                "answer": [
+                  "My explanation is a shared temperature requires agreement"
+                ],
+                "alternative": [
+                  "My explanation is one matching value proves the whole model"
+                ]
+              }
+            },
+            "choiceHints": {
+              "Declare equilibrium": "Are the two readings already the same?",
+              "Add the two readings": "What does a sum of readings tell you about whether they match?"
+            },
+            "example": {
+              "prompt": "Two probes keep reporting different readings in a mixing trial. Before deciding the liquid has hot and cool patches, which check can reveal a consistent difference between the probes themselves?",
+              "answer": "Place both probes in one stirred sample",
+              "alternative": "Read each probe in a different sample",
+              "confirm": "You gave both instruments the same condition to measure.",
+              "retry": "How can you compare the instruments when they should be seeing one temperature?",
+              "explain": "Try both probes together in a uniform sample after the readings stabilize. If they still differ, the instruments or their setup can contribute to the gap."
+            }
+          },
+          "choiceHints": {
+            "Forty degrees": "Should reading two thermometers give a sum or one shared temperature?",
+            "Twenty-four degrees": "How could the cooler sample warm without cooling the warmer one?"
+          },
+          "example": {
+            "prompt": "In an ideal insulated mix, two equal masses of the same liquid start at 12 °C and 30 °C. The container absorbs negligible energy. Which final reading fits the model?",
+            "answer": "21 °C",
+            "alternative": "24 °C",
+            "confirm": "You checked how far each portion moves from its start.",
+            "retry": "Compare how many degrees each choice gains on one side and loses on the other.",
+            "explain": "The cooler portion warms by 9 degrees and the warmer one cools by 9 degrees. The midpoint balances the energy changes because the masses and liquid are the same."
+          }
+        },
+        "alignment": {
+          "standard": "HS-PS3-4 · thermal energy transfer",
+          "evidence": "Predict and compare temperature changes in an idealised model.",
+          "gap": "Conduct and evaluate the proposed mixing investigation. Estimate energy changes and compare repeat measurements.",
+          "source": "https://www2.cde.ca.gov/cacs/id/web/29156"
+        },
+        "try": "In this model, equal masses of water starting at 20 °C and 40 °C mix. What temperature do you predict?",
+        "spoken": "Predict a shared temperature. In a model that exchanges no energy with the room, energy transfers from warmer water to cooler water. Equal masses of water with the same specific heat capacity reach the midpoint temperature when mixed, if the container stores negligible energy. In this model, equal masses of water starting at 20 degrees Celsius and 40 degrees Celsius mix. What temperature do you predict?",
+        "practical": {
+          "title": "Test a prediction about mixing water",
+          "intro": "Use cool tap water and water that has sat indoors until it reaches room temperature. The classroom model treats the cup and room as having negligible effects. Decide what would count as agreement with that model.",
+          "materials": [
+            "Cool tap water and room-temperature water",
+            "Two matching cups and a larger cup with a loose cover or lid",
+            "A thermometer, measuring cup or scale, and paper"
+          ],
+          "steps": [
+            "Measure both starting temperatures. Use the same mass of each sample. If you use a measuring cup, equal volumes of water are a close approximation to equal masses here.",
+            "Find the model’s midpoint from the two readings. Record the prediction before pouring.",
+            "Pour the samples into the larger cup, mix gently and cover it loosely. Measure the mixture away from the cup wall. Record the time after mixing and a second reading shortly afterward.",
+            "Repeat with the same amounts and comparable starting temperatures. Then try twice as much cool water as room-temperature water. Write a new prediction that accounts for the ratio before mixing."
+          ],
+          "table": {
+            "caption": "Record temperatures in degrees Celsius. Record how much water each portion contains.",
+            "columns": [
+              "Record",
+              "Equal run 1",
+              "Equal run 2",
+              "Unequal run"
+            ],
+            "rows": [
+              [
+                "Cool amount",
+                "",
+                "",
+                ""
+              ],
+              [
+                "Room temp. amount",
+                "",
+                "",
+                ""
+              ],
+              [
+                "Cool start",
+                "",
+                "",
+                ""
+              ],
+              [
+                "Room temp. start",
+                "",
+                "",
+                ""
+              ],
+              [
+                "Predicted final",
+                "",
+                "",
+                ""
+              ],
+              [
+                "First mixed reading and time",
+                "",
+                "",
+                ""
+              ],
+              [
+                "Second mixed reading and time",
+                "",
+                "",
+                ""
+              ]
+            ]
+          },
+          "questions": [
+            "How far was each equal-mass result from its own predicted midpoint? Compare those differences with the thermometer’s smallest step.",
+            "Did increasing the cool portion move the reading toward its starting temperature? Use both starting readings and the mass ratio in your explanation.",
+            "When might warming the cup, transfer to the air, or delay in measuring matter? Propose one repeat that checks one of those effects."
+          ],
+          "analysis": "mixing"
+        }
+      },
+      {
+        "title": "Change how much water there is",
+        "teach": "Two masses of the same liquid need different quantities of energy for the same change in temperature. In an otherwise isolated mix, a larger portion pulls the final temperature closer to its own start.",
+        "check": "Closer to twenty degrees. The larger cooler portion needs more energy for each degree of warming. In the ideal model the final temperature is 24 °C.",
+        "coach": {
+          "answer": "Closer to twenty degrees",
+          "reason": "The larger cooler portion needs more energy for each degree of warming. In the ideal model the final temperature is 24 °C.",
+          "hint": "Which two initial conditions would otherwise change the energy balance?",
+          "extend": "Explain which observation would make you change your prediction.",
+          "selfCheck": "Choose the measurement that would test your prediction, and explain why.",
+          "retry": {
+            "Exactly at the midpoint": "Would both sides transfer equal energy if their masses differ and both changed by the same amount?",
+            "Closer to thirty-six degrees": "Which temperature belongs to the larger portion?"
+          },
+          "rethink": {
+            "Exactly at the midpoint": "Draw one unit of warm water and three units of cool water.",
+            "Closer to thirty-six degrees": "Imagine increasing only the cool volume even further."
+          },
+          "method": {
+            "prompt": "To test the effect of mass ratio across several runs, what should remain fixed?",
+            "answer": "Temperatures of both portions at the start",
+            "alternative": "Temperature of only the final mixture",
+            "clue": "Which two initial conditions would otherwise change the energy balance?",
+            "reason": "Fix both starting temperatures and use comparable containers so a changed result can be linked to the mass ratio.",
+            "countercheck": "If you also change the warmer start, could two variables explain the result?",
+            "practice": {
+              "prompt": "Two samples are from the same container. One has twice the mass of the other. Which needs more energy for the same temperature rise?",
+              "answer": "The larger sample",
+              "alternative": "The smaller sample",
+              "clue": "Would heating twice as much water take the same energy per degree?",
+              "rethink": "Imagine heating two equal cups together instead of one.",
+              "reason": "Each cup needs the same energy. The two-cup sample needs twice as much.",
+              "aliases": {
+                "answer": [
+                  "the larger sample"
+                ],
+                "alternative": [
+                  "the smaller sample"
+                ]
+              }
+            }
+          },
+          "transfer": "Keep the starting temperatures fixed but swap which portion has the larger mass. Predict how the final reading changes and name one control.",
+          "transferHint": "Keep both starting temperatures fixed when you swap the mass ratio.",
+          "worked": "With the same total mass and same starts, making the warm portion three times as massive as the cool portion moves the ideal balance from 24 to 32 °C. Keep the container and measurement procedure fixed.",
+          "concept": {
+            "terms": [
+              "mass",
+              "control"
+            ],
+            "meaning": "Two masses of the same liquid need different quantities of energy for the same change in temperature. In an otherwise isolated mix, a larger portion pulls the final temperature closer to its own start.",
+            "variation": {
+              "kind": "mass",
+              "example": "What if the cool sample has 5 portions?"
+            }
+          },
+          "discussion": {
+            "ideas": [
+              {
+                "label": "Mass",
+                "terms": [
+                  "mass",
+                  "amount"
+                ],
+                "ask": "Which portion now contributes more per degree?"
+              },
+              {
+                "label": "Control",
+                "terms": [
+                  "control",
+                  "start"
+                ],
+                "ask": "What starting conditions must stay fixed to test that change?"
+              }
+            ],
+            "connect": "Describe what you would vary across trials and what pattern you predict in the final readings.",
+            "test": {
+              "answer": "Compare equal and unequal masses with the same starts",
+              "alternative": "Change every variable between runs",
+              "clue": "Which single change would isolate the mass ratio?",
+              "reason": "An unweighted midpoint is an ideal equal-mass result for the same liquid. Changing the ratio changes the energy balance.",
+              "countercheck": "How could a very small warm drop shift the temperature of a large cool sample?",
+              "claim": "A fictional AI says the unweighted average works for any masses."
+            }
+          }
+        },
+        "review": {
+          "prompt": "A cup-sized warm sample joins a large cool reservoir in an ideal model. Where should the final temperature lie?",
+          "answer": "Near the reservoir’s start",
+          "alternatives": [
+            "Near the cup’s start",
+            "Above both starts"
+          ],
+          "hint": "Find the portion with the greater mass.",
+          "explanation": "The reservoir needs more energy for each degree, so its temperature shifts less.",
+          "reasoning": {
+            "prompt": "Why does the reservoir shift less?",
+            "answer": "More energy is needed per degree for a larger mass",
+            "alternative": "Cooler objects cannot take in energy",
+            "probe": "Would doubling the reservoir change the quantity needed for a degree of warming?",
+            "wording": {
+              "answer": [
+                "My explanation is more energy is needed per degree for a larger mass"
+              ],
+              "alternative": [
+                "My explanation is cooler objects cannot take in energy"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A student doubles the cool mass and raises its starting temperature. Why is the comparison hard to interpret?",
+            "answer": "Two factors change together",
+            "alternatives": [
+              "Mass never affects cooling",
+              "The thermometers must be broken"
+            ],
+            "hint": "List the two changes between trials.",
+            "explanation": "Both mass and initial temperature could influence the measured result.",
+            "reasoning": {
+              "prompt": "What would isolate the mass effect?",
+              "answer": "Hold starting temperatures fixed",
+              "alternative": "Vary both initial readings freely",
+              "probe": "Which change would you undo before repeating?",
+              "wording": {
+                "answer": [
+                  "My explanation is hold starting temperatures fixed"
+                ],
+                "alternative": [
+                  "My explanation is vary both initial readings freely"
+                ]
+              }
+            },
+            "choiceHints": {
+              "Mass never affects cooling": "What if you change only mass in a repeat?",
+              "The thermometers must be broken": "What check would distinguish a sensor problem from a second variable?"
+            },
+            "example": {
+              "prompt": "Two mixing runs use the same masses and initial water temperatures. A metal container is used in one run and a foam container in the other. To compare the effect of stirring time, what should you do?",
+              "answer": "Use the same container type",
+              "alternative": "Change the water masses",
+              "confirm": "You separated stirring time from container type.",
+              "retry": "Which setup difference could affect the result alongside stirring time?",
+              "explain": "Run both tests with the same container type and matched starting conditions, then vary the stirring time. Different containers can change how energy is transferred."
+            }
+          },
+          "extension": {
+            "prompt": "A cooler portion has twice the mass of a warmer portion of the same water. Which changes more degrees in the isolated model?",
+            "answer": "The warmer portion",
+            "alternatives": [
+              "The cooler portion",
+              "Both change equally"
+            ],
+            "hint": "Compare energy per degree on each side.",
+            "explanation": "The energy lost and gained matches. That same energy changes the smaller warm mass by more degrees.",
+            "reasoning": {
+              "prompt": "What is equal in the budget?",
+              "answer": "Energy lost and gained",
+              "alternative": "Temperature changes on both sides",
+              "probe": "If each gram needs the same energy per degree, what does adding grams change?",
+              "wording": {
+                "answer": [
+                  "My explanation is energy lost and gained"
+                ],
+                "alternative": [
+                  "My explanation is temperature changes on both sides"
+                ]
+              }
+            },
+            "choiceHints": {
+              "The cooler portion": "Does a larger mass change more or fewer degrees for the same energy?",
+              "Both change equally": "Could the temperature changes be equal if the masses differ?"
+            },
+            "example": {
+              "prompt": "Equal quantities of energy enter two samples of the same liquid without loss. Sample P has one cup of liquid. Sample Q has three cups. How does P’s temperature rise compare with Q’s in this model?",
+              "answer": "Three times as large",
+              "alternative": "One third as large",
+              "confirm": "You distributed the same energy among different masses.",
+              "retry": "Imagine dividing the energy entering Q equally across its three cups.",
+              "explain": "Each cup in Q gets one third as much energy as the single cup in P. Equal cups of the same liquid have the same energy change per degree, so P’s rise is triple Q’s."
+            }
+          },
+          "choiceHints": {
+            "Near the cup’s start": "Which sample has enough mass to take in much energy with a small change?",
+            "Above both starts": "Would both samples warm without an outside energy source?"
+          },
+          "example": {
+            "prompt": "In an ideal insulated mix, one portion of water starts at 16 °C and two identical portions start at 25 °C. The container absorbs negligible energy. Which final reading balances the changes?",
+            "answer": "22 °C",
+            "alternative": "20.5 °C",
+            "confirm": "You gave the two warm portions twice the weight of one cool portion.",
+            "retry": "Check how many degrees each of the three equal portions changes for each predicted reading.",
+            "explain": "At 22 °C, the cooler portion gains 6 degrees while each warm portion loses 3. The two warm losses together balance the one cool gain."
+          }
+        },
+        "alignment": {
+          "standard": "HS-PS3-4 · plan and analyse a thermal investigation",
+          "evidence": "Predict the direction of change when changing just the mass ratio.",
+          "gap": "Collect repeat data across multiple mass ratios and estimate uncertainty.",
+          "source": "https://www2.cde.ca.gov/cacs/id/web/29156"
+        },
+        "try": "A small warm water sample at 36 °C joins a water sample three times its mass at 20 °C. Compared with the midpoint, where is the final temperature?",
+        "spoken": "Change how much water there is. Two masses of the same liquid need different quantities of energy for the same change in temperature. In an otherwise isolated mix, a larger portion pulls the final temperature closer to its own start. A small warm water sample at 36 degrees Celsius joins a water sample three times its mass at 20 degrees Celsius. Compared with the midpoint, where is the final temperature?"
+      },
+      {
+        "title": "Find the missing transfer",
+        "teach": "Choose a system boundary before balancing energy changes. The energy gained inside plus energy leaving equals energy supplied or lost by other components. An unexpected balance can suggest an omitted component or a measurement error.",
+        "check": "Twenty joules. The water and cup gain 100 J together. The remaining 20 J leave the chosen system.",
+        "coach": {
+          "answer": "Twenty joules",
+          "reason": "The water and cup gain 100 J together. The remaining 20 J leave the chosen system.",
+          "hint": "Can you measure what happens to the cup itself?",
+          "extend": "Explain which observation would make you change your prediction.",
+          "selfCheck": "Choose the measurement that would test your prediction, and explain why.",
+          "retry": {
+            "Thirty joules": "Did you include the cup inside the system?",
+            "All the energy": "Does warming the water and cup account for some of the energy inside?"
+          },
+          "rethink": {
+            "Thirty joules": "Write a row for each component that warms.",
+            "All the energy": "Mark which transfers cross the boundary and which stay inside."
+          },
+          "method": {
+            "prompt": "How would you check whether the cup explains part of the apparent missing energy?",
+            "answer": "Include the cup in the energy budget",
+            "alternative": "Assume the cup cannot warm",
+            "clue": "Can you measure what happens to the cup itself?",
+            "reason": "Including all components inside the chosen boundary accounts for internal transfers.",
+            "countercheck": "If the cup warms, what would excluding it from your list do to the balance?",
+            "practice": {
+              "prompt": "A model battery gives 50 J. A lamp and wire together gain 40 J. Assume the remaining energy leaves. How much leaves?",
+              "answer": "Ten joules",
+              "alternative": "Ninety joules",
+              "clue": "Subtract the accounted amount from the amount supplied.",
+              "rethink": "Trace a fifty-joule bar and mark the part you already counted.",
+              "reason": "Forty stays in the named gains. Ten remains to account for outside.",
+              "aliases": {
+                "answer": [
+                  "ten joules"
+                ],
+                "alternative": [
+                  "ninety joules"
+                ]
+              }
+            }
+          },
+          "transfer": "A model records a warm plate losing 80 J and a box gaining only 50 J. Describe two ways you could investigate the remaining 30 J before deciding it all escaped to the room.",
+          "transferHint": "List every component that might gain energy inside the boundary.",
+          "worked": "Measure the container as well as the box and repeat with better insulation. Check both sensors and the measurement uncertainty. Those tests could explain part of the missing transfer before assigning it to the room.",
+          "concept": {
+            "terms": [
+              "boundary",
+              "measurement"
+            ],
+            "meaning": "Choose a system boundary before balancing energy changes. The energy gained inside plus energy leaving equals energy supplied or lost by other components. An unexpected balance can suggest an omitted component or a measurement error.",
+            "variation": {
+              "kind": "balance",
+              "example": "What if the cup gains 8 joules?"
+            }
+          },
+          "discussion": {
+            "ideas": [
+              {
+                "label": "Boundary",
+                "terms": [
+                  "boundary",
+                  "outside"
+                ],
+                "ask": "Which transfers might cross the line you drew?"
+              },
+              {
+                "label": "Measurement",
+                "terms": [
+                  "measurement",
+                  "sensor"
+                ],
+                "ask": "Which additional materials or readings could you check?"
+              }
+            ],
+            "connect": "Draw an energy budget and mark what you measured, estimated and have yet to measure.",
+            "test": {
+              "answer": "Look for unmeasured stores and transfers",
+              "alternative": "Accept the first two readings as the full system",
+              "clue": "What is inside the line you drew and what can leave it?",
+              "reason": "A mismatch can result from omitted transfers or uncertainty. It is evidence to investigate, not evidence of destruction.",
+              "countercheck": "If a vessel warms as well as its contents, where would that appear in your budget?",
+              "claim": "A fictional AI says a difference between two readings proves energy was destroyed."
+            }
+          }
+        },
+        "review": {
+          "prompt": "A warm object loses 70 J. An insulated model has a liquid gaining 60 J and a lid gaining the rest. What does the lid gain?",
+          "answer": "Ten joules",
+          "alternatives": [
+            "Sixty joules",
+            "One hundred and thirty joules"
+          ],
+          "hint": "Keep the gains together on one side.",
+          "explanation": "Seventy lost minus sixty gained by the liquid leaves ten for the lid.",
+          "reasoning": {
+            "prompt": "Why include the lid?",
+            "answer": "It changes its energy inside the boundary",
+            "alternative": "Everything that warms is outside the boundary",
+            "probe": "Where did you draw the line around the model?",
+            "wording": {
+              "answer": [
+                "My explanation is it changes its energy inside the boundary"
+              ],
+              "alternative": [
+                "My explanation is everything that warms is outside the boundary"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A system’s internal gains fall short of the known input by 15 J. Some sensor readings have uncertainty. What next?",
+            "answer": "Check other transfers and uncertainty",
+            "alternatives": [
+              "Declare fifteen joules destroyed",
+              "Multiply all the readings by fifteen"
+            ],
+            "hint": "List what has been measured and what has been assumed.",
+            "explanation": "The difference is a reason to check measurement uncertainty and other energy transfers.",
+            "reasoning": {
+              "prompt": "What conclusion is justified?",
+              "answer": "The current budget is incomplete or uncertain",
+              "alternative": "Energy disappears whenever readings differ",
+              "probe": "What change would distinguish a leak from a sensor problem?",
+              "wording": {
+                "answer": [
+                  "My explanation is the current budget is incomplete or uncertain"
+                ],
+                "alternative": [
+                  "My explanation is energy disappears whenever readings differ"
+                ]
+              }
+            },
+            "choiceHints": {
+              "Declare fifteen joules destroyed": "Which part of the system might have been missed?",
+              "Multiply all the readings by fifteen": "What physical reason would justify multiplying the readings?"
+            },
+            "example": {
+              "prompt": "During a trial a heater supplies 80 J to a system. Its stored energy increases by 66 J. A cooling jacket outside the boundary carries away 14 J. Does including the jacket transfer balance the numbers?",
+              "answer": "Yes, include the outward transfer",
+              "alternative": "No, count only what stays inside",
+              "confirm": "You tracked the transfer across the boundary.",
+              "retry": "The energy entering can either stay in the system or leave it. Add those amounts.",
+              "explain": "The 66 J increase inside plus the 14 J sent to the jacket accounts for all 80 J. The jacket is outside the system, so its receipt is energy leaving that system."
+            }
+          },
+          "extension": {
+            "prompt": "A model water sample gains 42 J and its container gains 8 J. No energy enters or leaves the system. How much did the warmer block lose?",
+            "answer": "Fifty joules",
+            "alternatives": [
+              "Thirty-four joules",
+              "Eight joules"
+            ],
+            "hint": "Account for both internal gains.",
+            "explanation": "Forty-two plus eight makes fifty joules, equal to the block’s loss.",
+            "reasoning": {
+              "prompt": "Why add the two gains?",
+              "answer": "Both gains come from the block",
+              "alternative": "Only the container receives energy",
+              "probe": "Which parts would be missing if you listed just the water?",
+              "wording": {
+                "answer": [
+                  "My explanation is both gains come from the block"
+                ],
+                "alternative": [
+                  "My explanation is only the container receives energy"
+                ]
+              }
+            },
+            "choiceHints": {
+              "Thirty-four joules": "Should the warm side balance one gain or both gains?",
+              "Eight joules": "What other component also warmed?"
+            },
+            "example": {
+              "prompt": "A thermal model has no energy exchange with its surroundings. A liquid’s energy change is +23 J and its container’s is +9 J. What signed energy change balances the solid that supplied both?",
+              "answer": "Decrease by 32 J",
+              "alternative": "Increase by 32 J",
+              "confirm": "You distinguished the source from the two receivers.",
+              "retry": "The changes inside add to zero. What sign must balance the two increases?",
+              "explain": "The liquid and container gain 32 J together. The solid must lose 32 J. The negative sign represents the decrease in the solid’s energy."
+            }
+          },
+          "choiceHints": {
+            "Sixty joules": "Is all of the liquid gain available for the lid again?",
+            "One hundred and thirty joules": "Are you adding two readings or finding what remains?"
+          },
+          "example": {
+            "prompt": "A solid loses 54 J in an insulated model. A liquid gains 30 J and the container gains the remainder. Which amount accounts for the container?",
+            "answer": "24 J",
+            "alternative": "84 J",
+            "confirm": "You partitioned the energy that left the solid.",
+            "retry": "The two gains must sum to the one loss. Remove the known gain from 54 J.",
+            "explain": "Subtract the liquid’s 30 J from the 54 J lost by the solid. The container gains 24 J. Adding the two gains gives 54 J."
+          }
+        },
+        "alignment": {
+          "standard": "HS-PS3-1 · account for energy changes",
+          "evidence": "Calculate an unknown change or transfer in a simple energy budget.",
+          "gap": "Build and test a computational model against measurements.",
+          "source": "https://www2.cde.ca.gov/cacs/id/web/29153"
+        },
+        "try": "A model warm block loses 120 J. The water gains 90 J. Its cup gains 10 J. If no other store changes inside, how much energy leaves the boundary?",
+        "spoken": "Find the missing transfer. Choose a system boundary before balancing energy changes. The energy gained inside plus energy leaving equals energy supplied or lost by other components. An unexpected balance can suggest an omitted component or a measurement error. A model warm block loses 120 joules. The water gains 90 joules. Its cup gains 10 joules. If no other store changes inside, how much energy leaves the boundary?"
+      }
+    ]
+  }
+]

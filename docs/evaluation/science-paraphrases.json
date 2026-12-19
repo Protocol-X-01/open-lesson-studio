@@ -1,0 +1,202 @@
+[
+  {
+    "title": "The late light club",
+    "mistakes": [
+      "Putting the clocks ahead makes the planet spin quicker.",
+      "We gain daylight since Earth speeds up."
+    ],
+    "observations": [
+      "Both times shifted by sixty minutes.",
+      "Sunrise and sunset are an hour later.",
+      "Moving the clocks doesn't make Earth spin faster."
+    ],
+    "unrelated": [
+      "My front teeth have a gap.",
+      "The movie ends an hour later.",
+      "Can a clock measure speed?"
+    ]
+  },
+  {
+    "title": "A tilted globe",
+    "mistakes": [
+      "Without a lean the globe quits spinning.",
+      "If the axis were straight Earth would stop rotating."
+    ],
+    "observations": [
+      "The sunlight covers half the ring.",
+      "An upright globe spends equal time in light and dark.",
+      "Earth doesn’t stop spinning when upright."
+    ],
+    "unrelated": [
+      "I tilt my head.",
+      "The traffic light changes when cars turn.",
+      "Does light travel through glass?"
+    ]
+  },
+  {
+    "title": "Two stations in June",
+    "mistakes": [
+      "Northern places get more sun since they are nearer to it.",
+      "Summer happens in the north because we are nearer the Sun."
+    ],
+    "observations": [
+      "The southern site gets less daylight.",
+      "In June the north gets longer days.",
+      "The northern site is not closer to the Sun."
+    ],
+    "unrelated": [
+      "I tilt the page.",
+      "My walk north was longer.",
+      "Where is the north pole?"
+    ]
+  },
+  {
+    "title": "The missing bank",
+    "mistakes": [
+      "A rising creek must mean erosion.",
+      "If water comes up then the bank has to wash away."
+    ],
+    "observations": [
+      "The post is still six meters from the edge.",
+      "The water moved but the bank stayed put.",
+      "High water doesn't always mean erosion."
+    ],
+    "unrelated": [
+      "I like water.",
+      "My bank changed its opening time.",
+      "How do I freeze water?"
+    ]
+  },
+  {
+    "title": "A hillside in two frames",
+    "mistakes": [
+      "The rocks must have moved for all sixty minutes.",
+      "The landslide had to last the entire hour."
+    ],
+    "observations": [
+      "The fall might only have lasted seconds.",
+      "A minute would still fit between photos.",
+      "The landslide need not have lasted the whole hour."
+    ],
+    "unrelated": [
+      "My camera tells the time.",
+      "I spent an hour sorting photos.",
+      "How does a camera work?"
+    ]
+  },
+  {
+    "title": "Build a delta story",
+    "mistakes": [
+      "The delta must grow the same amount annually.",
+      "A positive average means the shoreline never retreats."
+    ],
+    "observations": [
+      "Delta B reaches five meters.",
+      "Survey B shows a loss after year one.",
+      "The delta does not grow by two meters every year."
+    ],
+    "unrelated": [
+      "A bee grows faster than a tree.",
+      "I get a B every year.",
+      "What is my average grade?"
+    ]
+  },
+  {
+    "title": "The missing dragon",
+    "mistakes": [
+      "Light goes through closed shutters."
+    ],
+    "observations": [
+      "Both pairs of shutters are open."
+    ],
+    "unrelated": [
+      "My coat has a zip."
+    ]
+  },
+  {
+    "title": "A giant on cue",
+    "mistakes": [
+      "The dancer grew taller."
+    ],
+    "observations": [
+      "The shadow grew when the card moved."
+    ],
+    "unrelated": [
+      "I like dancing."
+    ]
+  },
+  {
+    "title": "Trust the stage notes",
+    "mistakes": [
+      "I would change both settings."
+    ],
+    "observations": [
+      "The cards made the same shadow."
+    ],
+    "unrelated": [
+      "I played a card game."
+    ]
+  },
+  {
+    "title": "Rescue across a gap",
+    "mistakes": [
+      "The sled felt no pull."
+    ],
+    "observations": [
+      "The sled stayed still on the rough track."
+    ],
+    "unrelated": [
+      "My shoes have laces."
+    ]
+  },
+  {
+    "title": "The runaway tug",
+    "mistakes": [
+      "Magnets always pull."
+    ],
+    "observations": [
+      "Both poles now show south."
+    ],
+    "unrelated": [
+      "The shopping carts have wheels."
+    ]
+  },
+  {
+    "title": "Find what is vibrating",
+    "mistakes": [
+      "The same air reaches the listener after the tap."
+    ],
+    "observations": [
+      "The near marker is back at its start when the far marker moves."
+    ],
+    "unrelated": [
+      "Warm air can make a hot air balloon rise.",
+      "Could you tell me something about a vacuum cleaner?"
+    ]
+  },
+  {
+    "title": "Compare two runs of the same cart",
+    "mistakes": [
+      "The block always goes farther even on a rough track."
+    ],
+    "observations": [
+      "The block slid on a smooth track for the slow runs."
+    ],
+    "unrelated": [
+      "The cart in the shop is yellow.",
+      "How can I make the rough collage from yesterday?"
+    ]
+  },
+  {
+    "title": "Write the game challenge",
+    "mistakes": [
+      "Touching the dock always counts."
+    ],
+    "observations": [
+      "Part of the boat is outside."
+    ],
+    "unrelated": [
+      "The boat is painted blue."
+    ]
+  }
+]

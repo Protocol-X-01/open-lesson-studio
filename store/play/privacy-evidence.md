@@ -1,0 +1,23 @@
+# Privacy evidence for the Android review
+
+Google Play asks developers to describe collection and sharing in the Data safety form, including relevant library and controlled WebView behavior. The published privacy policy must reflect the app's handling and be available from within the app. The Target Audience and Content form is separate. The account owner should review the final signed build, public policy and age groups together before submitting the forms. [Data safety guidance](https://support.google.com/googleplay/android-developer/answer/10787469?hl=en) · [User Data policy](https://support.google.com/googleplay/android-developer/answer/10144311) · [Families policy](https://support.google.com/googleplay/android-developer/answer/9893335?hl=en)
+
+## Public policy and in-app copy
+
+On 16 December 2026, the public privacy URL in the listing returned HTTP 200 and a privacy policy with SHA-256 `e0bc8a9cbcd1cacd0a15afe75328faae723fda5e873d02ecb8176707f75a9a44`. This response lacked the repository policy's descriptions of clearing a saved place, forgetting a named notebook, requesting Android backup exclusions and choosing a review topic with local AI. Its bytes differed from the repository page. The repository policy has SHA-256 `82ecbe79fb4e63fea40554a50301c8a7261c59172c9aa4f018b36c7dac36fb06`. The hosted copy still needs an authorised update and verification. [Public privacy URL](https://protocol-x-01.github.io/open-lesson-studio/privacy.html) · [Repository policy](../../privacy.html)
+
+The classroom now includes that policy text in the welcome dialog and at the bottom of the main classroom. It can be read offline before choosing an age group. The issue tracker addresses appear as text in the bundled version. The rebuilt offline and Spoken Classroom ZIPs passed keyboard activation of both disclosures without HTTP requests at 320 CSS pixels. Scans of both disclosures reported zero axe-core A or AA violations at 320 and 1280 pixels. The Android web assets have been staged, but the last signed-for-testing emulator installation is revision `0bb44a5` and predates the in-app copy. Check placement and navigation again in the final Android artifact.
+
+## What the rehearsal proves
+
+Use the [Android package and device evidence](../../docs/evaluation/android/maths-0bb44a5.md) with this table. The public website, the separate desktop speech or tutor server, the Android package and the Android system voice service are distinct paths.
+
+| Behavior | Evidence for the Android rehearsal | What still needs checking |
+| --- | --- | --- |
+| Network and microphone | The installed package's only requested permission was its signature-protected receiver permission. The maths and bundled narration routes worked in airplane mode with Wi-Fi off. | Recheck the signed build, link destinations and enabled integrations. Review any data handled by components outside the classroom process. |
+| Age band, notebook nickname and settings | The classroom offers an optional local age band and named notebooks. The app's local-storage statements are documented in the policy. | Verify final UI wording across the audience selected in Play Console. Use a sample nickname with no personal details in testing. |
+| Notebooks and review | The earlier [offline Android notebook rehearsal](../../docs/evaluation/android/matter-3febbcf.md#local-notebook) exercised saving, discard, deletion and a new notebook with the same nickname. Scheduled review is opt-in and the current policy describes how to erase its schedule. | Repeat on the final signed build. Verify real backup and device transfer behavior. The compiled exclusions establish the packaged settings, and a device backup and restore still needs to be tried. |
+| Printing and device voice output | The local policy distinguishes workbook printing from printing with answers. It explains that external print jobs and PDFs can remain after notebook deletion, and that device voice services have their own settings. | Check the final print preview and any system voice or sharing path that can hand content outside the app. |
+| Optional microphone and model | Separate local desktop speech and tutor tests use loopback services. The frozen Android package exposes the written teacher and bundled recordings. [Local speech evidence](../../docs/evaluation/speech-privacy.md) | Review the Android offering and store copy together. Check device and desktop speech separately if that setup is described or distributed. |
+
+Record the exact signed digest, installed version, public policy digest and policy review with the Console decisions. This record contains no Console declarations, approval by Google or completed child privacy review.

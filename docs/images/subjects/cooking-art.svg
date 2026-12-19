@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="cooking illustration">
+<rect width="400" height="400" rx="28" fill="#FAF6EE"/>
+<circle cx="200" cy="200" r="150" fill="#DCE7DD"/>
+<path d="M126 196 h148 v40 a36 36 0 0 1 -36 36 h-76 a36 36 0 0 1 -36 -36 Z" fill="#C97B5A"/><rect x="112" y="186" width="176" height="14" rx="7" fill="#5F7F66"/><path d="M160 168 c-8 -12 8 -18 0 -30 M200 168 c-8 -12 8 -18 0 -30 M240 168 c-8 -12 8 -18 0 -30" stroke="#7C9A82" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M282 150 l24 60" stroke="#E8C468" stroke-width="9" stroke-linecap="round"/><ellipse cx="280" cy="144" rx="12" ry="16" fill="#E8C468"/>
+</svg>

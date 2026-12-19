@@ -1,0 +1,54 @@
+Revision 7fa6b07625aca461e6b2f3bb08d01a52c573c121
+Android 16, 16384-byte pages, airplane mode enabled, Wi-Fi disabled
+
+England Year 1
+Selected welcome-skip
+Selected Review my learning
+Selected review-opt-in
+Selected school-courses
+Selected course-path
+Selected England · National Curriculum
+Selected course-stage
+Selected Year 1
+Selected course-subject
+Selected Science
+Selected 3. Watch leaves across the year
+Selected Read activity aloud
+Selected Stop listening
+Selected course-discuss
+Supported review due 17 Dec 2026
+Selected Look at the same tree on both visits
+Selected New problem
+Recording, two typed clues, revision and fresh transfer passed.
+Selected stage-close
+Selected Try a practical investigation
+Selected Print course workbook
+Native print preview opened. Save and inspect the workbook on the disposable emulator.
+
+California Grade 1, first attempt
+Activity launch state UNKNOWN. The classroom process was absent before the test could begin.
+
+California Grade 1, restart
+Android System UI unresponsive prompt cleared by choosing Wait.
+Selected welcome-skip
+Selected Review my learning
+Selected review-opt-in
+Selected school-courses
+Selected course-path
+Selected US · California standards
+Selected course-stage
+Selected Grade 1
+Selected course-subject
+Selected Science
+Selected 2. Make a paddle like a duck’s foot
+Selected Read activity aloud
+Selected Stop listening
+Selected course-discuss
+Supported review due 17 Dec 2026
+Selected A narrow blade and a broad blade
+Selected New problem
+Recording, two typed clues, revision and fresh transfer passed.
+Selected stage-close
+Selected Try a practical investigation
+Selected Print course workbook
+Native print preview opened. Save and inspect the workbook on the disposable emulator.

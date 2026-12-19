@@ -1,0 +1,13 @@
+TalkBack 16.0.0.738667889, Android 16, offline Pixel 6 emulator
+Classroom revision 0bb44a5, WebView 133.0.6943.137
+After declining the Accessibility Suite notification prompt, cold start on the saved Grade 8 course.
+Selected known phrase identifiers from the temporary silent synthesis engine.
+TAB check-my-method check-my-method button
+TAB function-table-label function-table-label button
+ENTER function-table-prompt
+TAB function-table-answer function-table-answer button
+TAB function-table-alternative function-table-alternative button
+ENTER function-table-clue function-table-prompt
+TAB function-table-answer function-table-answer button
+ENTER function-table-reason
+TalkBack requested the table question, the retry clue and the corrected explanation.

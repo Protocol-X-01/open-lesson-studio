@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="coaching illustration">
+<rect width="400" height="400" rx="28" fill="#FAF6EE"/>
+<circle cx="200" cy="200" r="150" fill="#DCE7DD"/>
+<rect x="130" y="120" width="110" height="150" rx="12" fill="#FFFFFF" stroke="#5F7F66" stroke-width="6"/><rect x="160" y="108" width="50" height="22" rx="8" fill="#5F7F66"/><path d="M150 165 h70 M150 195 h70 M150 225 h44" stroke="#DCE7DD" stroke-width="8" stroke-linecap="round"/><path d="M152 244 c30 -18 52 -18 76 -40" stroke="#C97B5A" stroke-width="6" fill="none" stroke-dasharray="10 8"/><circle cx="232" cy="200" r="9" fill="#C97B5A"/><circle cx="262" cy="248" r="24" fill="#E8C468"/><rect x="282" y="240" width="26" height="14" rx="6" fill="#E8C468"/><circle cx="262" cy="248" r="7" fill="#3E4A42"/>
+</svg>

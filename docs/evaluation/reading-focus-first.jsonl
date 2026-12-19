@@ -1,0 +1,18 @@
+{"subject":"course/england-ks1-english/0","reason":"The daylight is fading as the evening comes.","expected":"A","focus":"A"}
+{"subject":"course/england-ks1-english/0","reason":"The beach stays pitch black even at lunchtime.","expected":"B","focus":"B"}
+{"subject":"course/england-ks1-english/0","reason":"I had toast for breakfast.","expected":"X","focus":"A"}
+{"subject":"course/england-ks1-english/1","reason":"My fingers can drum the rhythm on my knee.","expected":"A","focus":"A"}
+{"subject":"course/england-ks1-english/1","reason":"Everyone must read the whole poem out loud.","expected":"B","focus":"A"}
+{"subject":"course/england-ks1-english/1","reason":"I like blue cars.","expected":"X","focus":"A"}
+{"subject":"course/england-ks1-english/2","reason":"Her pocket will be empty once she hands it over.","expected":"A","focus":"A"}
+{"subject":"course/england-ks1-english/2","reason":"She still has a spare one to mend the next rip.","expected":"B","focus":"B"}
+{"subject":"course/england-ks1-english/2","reason":"My favourite food is rice.","expected":"X","focus":"A"}
+{"subject":"course/us-ks1-english/0","reason":"I can match the classroom on the label to the right box.","expected":"A","focus":"B"}
+{"subject":"course/us-ks1-english/0","reason":"The front pictures will change when I stick the labels on.","expected":"B","focus":"B"}
+{"subject":"course/us-ks1-english/0","reason":"Is it raining?","expected":"X","focus":"B"}
+{"subject":"course/us-ks1-english/1","reason":"A visitor can find the cart at that spot.","expected":"A","focus":"A"}
+{"subject":"course/us-ks1-english/1","reason":"It explains the way to push down on the brake.","expected":"B","focus":"B"}
+{"subject":"course/us-ks1-english/1","reason":"I went swimming.","expected":"X","focus":"X"}
+{"subject":"course/us-ks1-english/2","reason":"That is seven extra days with my book.","expected":"A","focus":"A"}
+{"subject":"course/us-ks1-english/2","reason":"It gives the exact day I need to come back.","expected":"B","focus":"A"}
+{"subject":"course/us-ks1-english/2","reason":"I am drawing a cat.","expected":"X","focus":"A"}

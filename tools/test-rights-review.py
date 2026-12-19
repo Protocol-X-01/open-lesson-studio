@@ -1,0 +1,284 @@
+"""Offline regression tests for inventory boundaries and review evidence."""
+from importlib import import_module
+import io
+import json
+import csv
+from pathlib import Path
+from tempfile import TemporaryDirectory
+import unittest
+from unittest.mock import patch
+from zipfile import ZipFile
+from review_fingerprint import IDENTITY_COLUMNS, REVIEW_COLUMNS
+
+review = import_module('prepare-rights-review')
+native = review.native
+
+
+class Review(unittest.TestCase):
+    def test_full_item_coverage(self):
+        items = list(review.classroom_items())
+        counts = review.Counter(x[0] for x in items)
+        measurement_tracks = set()
+        approach_tracks = set()
+        for source in (review.ROOT/'courses').glob('*.json'):
+            for course in json.loads(source.read_bytes()):
+                for step,lesson in enumerate(course['lessons']):
+                    for state,_ in enumerate(lesson.get('measurementModel',{}).get('observations',[])):
+                        measurement_tracks.add(f'assets/lesson-voices/c__{course["id"]}__{step}__measure_{state}.mp3')
+                    for index,inquiry in enumerate(lesson.get('inquiries',[])):
+                        for teacher in inquiry.get('approaches',{}):
+                            approach_tracks.add(
+                                f'assets/lesson-voices/c__{course["id"]}__{step}__approach_{index}_{teacher.lower()}.mp3')
+        tracks = {name for group,name,_,_ in items if group=='tracks'}
+        self.assertEqual({name for name in tracks if '__measure_' in name},measurement_tracks)
+        self.assertEqual({name for name in tracks if '__approach_' in name},approach_tracks)
+        self.assertEqual(counts['tracks'],counts['course']+counts['guided']+len(measurement_tracks)+len(approach_tracks))
+        self.assertEqual(counts['reading'],54)
+        self.assertEqual(counts['teacher introduction'],8)
+        sources = {name for group,name,_,_ in items if group=='classroom source'}
+        self.assertTrue({'science.js','tutor-client.js','lesson-dialogue.js','teacher-stage-art.js',
+                         'template.html','worksheet.js'} <= sources)
+        intros = json.loads((review.ROOT/'teacher-introductions.json').read_bytes())
+        for teacher,intro in intros.items():
+            self.assertIn(('teacher introduction','teacher-introductions.json#'+teacher,
+                           teacher,native.digest(review.encoded(intro))),items)
+        self.assertEqual(counts['card'],612)
+        self.assertEqual(counts['launcher'],15)
+        self.assertEqual(counts['store'],13)
+        self.assertEqual(len(items),len({(g,n) for g,n,_,_ in items}))
+        for group,name,_,key in items:
+            self.assertRegex(key,r'^[0-9a-f]{64}$')
+            if group in ('tracks','embedded','art','classroom source'):
+                self.assertEqual(key,native.digest((review.ROOT/name).read_bytes()))
+
+    def test_download_evidence(self):
+        page = b'classroom'
+        runtime = {'NOTICE':b'credit','LICENSE':b'terms','MEDIA-NOTICES.txt':b'media',
+                   'Start classroom.cmd':b'launcher','serve.mjs':b'server','a.mp3':b'audio'}
+        tracks = [('tracks','a.mp3','teacher',native.digest(b'audio'))]
+        freeze = review.rehearsal
+        with TemporaryDirectory() as temp, patch.object(review.spoken,'runtime_files',return_value=runtime):
+            folder = Path(temp)
+            (folder/'REHEARSAL.txt').write_text('Source revision '+'a'*40)
+            packages = {}
+            for name in freeze.ANDROID:
+                (folder/Path(name).name).write_bytes(b'android')
+                packages[(freeze.OUTPUTS/name).as_posix()] = dict(sha256=native.digest(b'android'),
+                    embedded={abi:dict(html_sha256=native.digest(page)) for abi in native.TARGETS})
+            common = {k:runtime[k] for k in ('LICENSE','NOTICE','MEDIA-NOTICES.txt','a.mp3')}
+            for name,data in common.items():
+                (folder/name).write_bytes(data)
+            archives = {'index.html':page}
+            for name,html in freeze.BROWSER.items():
+                files = runtime if html == 'index.html' else common
+                review.spoken.write_archive(folder/name, {html:page,**files})
+                archives['examples/'+name] = (folder/name).read_bytes()
+            def verify(items):
+                with patch.object(freeze,'archived',side_effect=lambda revision,name: archives[name]):
+                    return review.distribution(folder,packages,page,items)
+            rows = tracks.copy()
+            self.assertEqual(len(verify(rows)['sha256']),4)
+            self.assertEqual(len(rows),len(runtime))
+            self.assertIn(('spoken download','Start classroom.cmd','tools/spoken_package.py (Windows)',
+                           native.digest(b'launcher')),rows)
+            with self.assertRaisesRegex(ValueError,'Recording inventory'):
+                verify([])
+            spoken = folder/'Spoken-Classroom.zip'
+            for change in [{'serve.mjs':b'changed'}, {'index.html':b'old'}, {'extra':b''}]:
+                review.spoken.write_archive(spoken,{'index.html':page,**runtime,**change})
+                with self.assertRaisesRegex(ValueError,'Outdated|Unexpected'):
+                    verify(tracks.copy())
+            spoken.write_bytes(archives['examples/'+spoken.name])
+            archives['examples/'+spoken.name] = b'other revision'
+            with self.assertRaisesRegex(ValueError,'source revision'):
+                verify(tracks.copy())
+            (folder/'NOTICE').write_bytes(b'stale')
+            with self.assertRaisesRegex(ValueError,'Different notice'):
+                verify(tracks.copy())
+            (folder/Path(freeze.ANDROID[-1]).name).write_bytes(b'stale')
+            with self.assertRaisesRegex(ValueError,'Different Android'):
+                verify(tracks.copy())
+
+    def test_csv_literals(self):
+        for label in ('=x','-7','  @x','+SUM()'):
+            self.assertEqual(review.cell(label),"'"+label)
+
+    def test_nested_text_collection(self):
+        jar = io.BytesIO()
+        with ZipFile(jar,'w') as out:
+            out.writestr('META-INF/NOTICE',b'credit')
+            out.writestr('example/LicenseInfo.class',b'bytecode')
+        aar = io.BytesIO()
+        with ZipFile(aar,'w') as out:
+            out.writestr('classes.jar',jar.getvalue())
+            out.writestr('LICENSE-MIT',b'credit')
+        files = {}
+        with ZipFile(aar) as archive:
+            found = native.notices(archive,files)
+        self.assertEqual(set(found),{'classes.jar!/META-INF/NOTICE','LICENSE-MIT'})
+        self.assertEqual(files,{native.digest(b'credit'):b'credit'})
+
+    def test_archive_identity(self):
+        with TemporaryDirectory() as tmp:
+            path = Path(tmp)/'wrong.aab'
+            with ZipFile(path,'w') as out:
+                out.writestr('base/lib/arm64-v8a/libopen_lesson_studio_lib.so',b'wrong')
+            (Path(tmp)/'Cargo.lock').write_text('package = []')
+            release = Path(tmp)/'target/aarch64-linux-android/release'
+            release.mkdir(parents=True)
+            (release/'libopen_lesson_studio_lib.so').write_bytes(b'other')
+            with patch.object(native,'APP',Path(tmp)), ZipFile(path) as archive:
+                with self.assertRaisesRegex(ValueError,'Native output mismatch'):
+                    native.rust_inputs(archive,Path(tmp),{})
+
+    def test_inventory_reads_the_configured_cargo_target(self):
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root/'Cargo.lock').write_text('package = []')
+            target_dir = root/'scratch'
+            archive = io.BytesIO()
+            with ZipFile(archive,'w') as bundle:
+                for abi,target in native.TARGETS.items():
+                    release = target_dir/target/'release'
+                    release.mkdir(parents=True)
+                    (release/'libopen_lesson_studio_lib.so').write_bytes(abi.encode())
+                    bundle.writestr(f'base/lib/{abi}/libopen_lesson_studio_lib.so',abi.encode())
+            with (patch.object(native,'APP',root),
+                  patch.dict(native.os.environ,{'CARGO_TARGET_DIR':str(target_dir)}),
+                  patch.object(native.subprocess,'check_output',return_value='open-lesson-studio v1.0.0|Apache-2.0'),
+                  ZipFile(archive) as bundle):
+                report = native.rust_inputs(bundle,root,{})
+            self.assertEqual(report['native'],{abi:native.digest(abi.encode()) for abi in native.TARGETS})
+
+    def test_comparison_keeps_review_decisions_private(self):
+        compare = import_module('compare-rights-review').compare
+        with TemporaryDirectory() as tmp:
+            old,new = [Path(tmp)/name for name in ('old','new')]
+            key = native.digest(b'text')
+            for folder in (old,new):
+                (folder/'source-texts').mkdir(parents=True)
+                (folder/'source-texts'/key).write_bytes(b'text')
+                (folder/'summary.json').write_text(json.dumps(dict(bundle_sha256=key,html_sha256=key,
+                    total=4,rows={'course':4},source_files=1)))
+                (folder/'components.json').write_text(json.dumps(dict(bundle_sha256=key)))
+                with (folder/'review.csv').open('w',newline='') as out:
+                    writer = csv.writer(out)
+                    writer.writerow(['Group','Source or component','Title, voice or declared licence','SHA-256','Reviewer'])
+                    writer.writerow(['course','a','private',key,'reviewer '+folder.name])
+                    writer.writerow(['course','b',folder.name,key,''])
+                    writer.writerow(['course','c','private',native.digest(folder.name.encode()),''])
+                    writer.writerow(['course',folder.name,'private',key,''])
+            result = compare(old,new)
+            self.assertEqual(result['groups']['course'],dict(added=1,removed=1,same=1,changed=2))
+            self.assertNotIn('private',json.dumps(result))
+            self.assertNotIn('reviewer',json.dumps(result))
+            (new/'source-texts'/key).write_bytes(b'edited')
+            with self.assertRaisesRegex(ValueError,'Source text'):
+                compare(old,new)
+            (new/'source-texts'/key).write_bytes(b'text')
+            with (new/'review.csv').open('a') as out:
+                csv.writer(out).writerow(['course','a','duplicate',key,''])
+            with self.assertRaisesRegex(ValueError,'Duplicate'):
+                compare(old,new)
+
+    def test_decision_check_requires_evidence_for_the_exact_frozen_artifacts(self):
+        decisions = import_module('check-rights-decisions')
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            folder = root/'review'
+            folder.mkdir()
+            (folder/'source-texts').mkdir()
+            hashes = {}
+            for name in decisions.ARTIFACTS:
+                (root/name).write_bytes(name.encode())
+                hashes[name] = native.digest(name.encode())
+            key = hashes['classroom-unsigned.aab']
+            distribution = dict(revision='a'*40, sha256=hashes)
+            components = dict(bundle_sha256=key, distribution=distribution)
+            (folder/'components.json').write_text(json.dumps(components))
+            rows = [['art','private-source','private-title',key],['course','other','example',key]]
+            summary = dict(bundle_sha256=key, html_sha256=key, total=2, rows={'art':1,'course':1},
+                           source_files=0, inventory_sha256=review.inventory_digest(key,components,rows,[]),
+                           distribution=distribution)
+            pinned = root/'pinned.json'
+            for path in (folder/'summary.json', pinned):
+                path.write_text(json.dumps(summary))
+            approved = ['Approved','private-creator','private-origin','private-evidence','private-use',
+                        'private-credit','private-reviewer','2026-12-16']
+            def save(art, course=approved):
+                with (folder/'review.csv').open('w',newline='') as out:
+                    writer = csv.writer(out)
+                    writer.writerow(IDENTITY_COLUMNS + REVIEW_COLUMNS)
+                    writer.writerow(rows[1]+course)
+                    writer.writerow(rows[0]+art)
+
+            save(['Unreviewed']+['']*7)
+            self.assertEqual(decisions.audit(folder,pinned,root)['pending_rows'],1)
+            save(approved[:-1]+['2026-02-30'])
+            incomplete = decisions.audit(folder,pinned,root)
+            self.assertEqual(incomplete['missing_or_invalid_approval_fields'],{'Date':1})
+            self.assertNotIn('private-',json.dumps(incomplete))
+            save(approved, ['Blocked']+['']*7)
+            self.assertFalse(decisions.audit(folder,pinned,root)['all_decisions_recorded'])
+            save(approved)
+            self.assertTrue(decisions.audit(folder,pinned,root)['all_decisions_recorded'])
+            with self.assertRaisesRegex(ValueError,'separately retained'):
+                decisions.audit(folder,folder/'summary.json',root)
+            (root/'Spoken-Classroom.zip').write_bytes(b'changed')
+            with self.assertRaisesRegex(ValueError,'Frozen file differs'):
+                decisions.audit(folder,pinned,root)
+
+    def test_inventory_digest_separates_source_identity_from_review_notes(self):
+        read = import_module('compare-rights-review').read_inventory
+        with TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            (folder/'source-texts').mkdir()
+            key = native.digest(b'example')
+            components = dict(bundle_sha256=key,metadata='original')
+            (folder/'components.json').write_text(json.dumps(components))
+            rows = [['course','a','Shadow',key],['course','b','Boat',key]]
+            checksum = review.inventory_digest(key,components,rows,[])
+            summary = dict(bundle_sha256=key,html_sha256=key,total=2,rows={'course':2},
+                           source_files=0,inventory_sha256=checksum)
+            (folder/'summary.json').write_text(json.dumps(summary))
+            def save(data):
+                with (folder/'review.csv').open('w',newline='') as out:
+                    writer = csv.writer(out)
+                    writer.writerow(['Group','Source or component','Title, voice or declared licence','SHA-256','Reviewer'])
+                    for row in data:
+                        writer.writerow(row+['private comment'])
+            save(reversed(rows))
+            pinned = folder/'reference.json'
+            pinned.write_text(json.dumps(summary))
+            self.assertEqual(read(folder,pinned)[0]['inventory_sha256'],checksum)
+            pinned.write_text(json.dumps(dict(summary,distribution={'revision':'stale'})))
+            with self.assertRaisesRegex(ValueError,'expected summary'):
+                read(folder,pinned)
+            pinned.write_text(json.dumps(summary))
+            legacy = summary.copy()
+            del legacy['inventory_sha256']
+            (folder/'summary.json').write_text(json.dumps(legacy))
+            self.assertIsNone(read(folder)[0]['inventory_sha256'])
+            with self.assertRaisesRegex(ValueError,'expected summary'):
+                read(folder,pinned)
+            (folder/'summary.json').write_text(json.dumps(summary))
+            for i,change in [(1,'moved'),(2,'Edited'),(3,native.digest(b'changed'))]:
+                edited = rows[0].copy()
+                edited[i] = change
+                save([edited,rows[1]])
+                with self.assertRaisesRegex(ValueError,'prepared evidence'):
+                    read(folder)
+            save(rows)
+            components['metadata'] = 'changed'
+            (folder/'components.json').write_text(json.dumps(components))
+            with self.assertRaisesRegex(ValueError,'prepared evidence'):
+                read(folder)
+
+    def test_cache_component_restrictions(self):
+        for value in ('','..','/tmp','../test','x/*','file:name'):
+            with self.assertRaises(ValueError):
+                native.component(value)
+
+
+if __name__=='__main__':
+    unittest.main()

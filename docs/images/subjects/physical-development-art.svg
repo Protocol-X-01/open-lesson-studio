@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="physical development illustration">
+<rect width="400" height="400" rx="28" fill="#FAF6EE"/>
+<circle cx="200" cy="200" r="150" fill="#DCE7DD"/>
+<path d="M140 268 l40 -60 40 60 Z" fill="#DCE7DD"/><circle cx="196" cy="140" r="18" fill="#C97B5A"/><path d="M196 160 v44" stroke="#C97B5A" stroke-width="14" stroke-linecap="round"/><path d="M196 176 l-30 -18 M196 176 l30 -18" stroke="#C97B5A" stroke-width="10" stroke-linecap="round"/><path d="M196 204 l-20 34 M196 204 l20 34" stroke="#C97B5A" stroke-width="10" stroke-linecap="round"/><path d="M252 268 v-70" stroke="#5F7F66" stroke-width="8"/><path d="M252 198 h36" stroke="#5F7F66" stroke-width="8"/><circle cx="288" cy="198" r="8" fill="#E8C468"/>
+</svg>

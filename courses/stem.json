@@ -1,0 +1,2495 @@
+[
+  {
+    "subject": "Mathematics",
+    "stage": "ks1",
+    "title": "Make ten and use it",
+    "lessons": [
+      {
+        "title": "Fill the ten frame",
+        "teach": "Draw two rows of five spaces. If six spaces are filled, four spaces are empty. Six and four are partners that make ten.",
+        "try": "Draw a ten frame and fill seven spaces. How many more would fill it?",
+        "check": "Three spaces are empty. Seven and three make ten.",
+        "frame": {
+          "start": 7,
+          "target": 10,
+          "prompt": "Fill both rows. Stop when the frame is full."
+        },
+        "checkpoint": {
+          "requireReason": true,
+          "hint": "Which spaces still need a counter?",
+          "nextHint": "Cover the full row. Point to each gap in the other row.",
+          "method": {
+            "prompt": "A box holds ten eggs. Six are inside. How many more fit?",
+            "choices": [
+              "4",
+              "6"
+            ],
+            "answer": "4",
+            "reason": "Six eggs and four gaps fill the ten places.",
+            "retry": "Did you count the eggs or their empty places?",
+            "reasoning": {
+              "idea": "I counted the empty places.",
+              "paraphrase": "I found the gaps in the box.",
+              "misconception": "I counted the eggs already inside.",
+              "probe": "Where could a new egg go?",
+              "dialogue": {
+                "idea": [
+                  "I counted the gaps",
+                  "I counted the empty egg spaces",
+                  "6 + 4 = 10",
+                  "10 - 6 = 4"
+                ],
+                "misconception": [
+                  "I counted the eggs",
+                  "I counted the full spaces"
+                ],
+                "questions": [
+                  "Why not six?",
+                  "Do I count the eggs?",
+                  "What does fit mean?"
+                ],
+                "guide": "Imagine putting a new egg on top of an old one. It needs a place of its own. Where can it go?",
+                "follow": "Try drawing a ring around each egg already there. Which places are outside the rings?"
+              },
+              "countParts": [
+                [
+                  6,
+                  4
+                ]
+              ]
+            }
+          },
+          "transfer": {
+            "prompt": "Eight children sit on ten chairs. How many chairs are free?",
+            "choices": [
+              "2",
+              "8"
+            ],
+            "answer": "2",
+            "reason": "Eight seats are taken. Nine and ten are the two free seats.",
+            "retry": "Could someone sit on a chair you counted?",
+            "reasoning": {
+              "idea": "I counted chairs with nobody on them.",
+              "paraphrase": "I left out the seats people took.",
+              "misconception": "I counted the children sitting down.",
+              "probe": "Which chairs would you offer a friend?",
+              "dialogue": {
+                "idea": [
+                  "I counted the empty chairs",
+                  "I counted the free chairs",
+                  "8 + 2 = 10",
+                  "10 - 8 = 2"
+                ],
+                "misconception": [
+                  "I counted the children",
+                  "I counted the full chairs"
+                ],
+                "questions": [
+                  "Why not eight?",
+                  "Do I count the children?",
+                  "What does free mean?"
+                ],
+                "guide": "A free chair has nobody sitting on it. If a friend came in now, where could they sit?",
+                "follow": "Draw a smile on each seat that someone took. Which chairs have no smile?"
+              },
+              "countParts": [
+                [
+                  8,
+                  2
+                ]
+              ]
+            }
+          }
+        },
+        "review": {
+          "prompt": "Ten pegs are on a line. Three hold socks. How many pegs are free?",
+          "answer": "7",
+          "alternatives": [
+            "3",
+            "8"
+          ],
+          "hint": "Draw a mark for each peg. Circle the busy ones.",
+          "choiceHints": {
+            "3": "Did you count the pegs with socks?",
+            "8": "Did you include the last busy peg?"
+          },
+          "explanation": "From three, count four through ten. That takes seven more pegs.",
+          "reasoning": {
+            "prompt": "Which pegs matter?",
+            "answer": "I counted unused pegs.",
+            "alternative": "I counted pegs with socks.",
+            "probe": "Could you hang a new sock on every peg you counted?",
+            "wording": {
+              "answer": [
+                "I counted the free ones"
+              ],
+              "alternative": [
+                "I counted the busy ones"
+              ]
+            },
+            "countParts": [
+              [
+                3,
+                7
+              ]
+            ]
+          },
+          "alternate": {
+            "prompt": "A tray has ten holes. Nine hold seeds. How many holes are empty?",
+            "answer": "1",
+            "alternatives": [
+              "9",
+              "0"
+            ],
+            "hint": "Draw two rows of five holes.",
+            "choiceHints": {
+              "9": "Are those holes full or empty?",
+              "0": "Does nine fill both rows?"
+            },
+            "explanation": "Five seeds fill one row and four fill the next. One hole is empty.",
+            "reasoning": {
+              "prompt": "How did you check?",
+              "answer": "I looked for a hole without a seed.",
+              "alternative": "I counted every seed.",
+              "probe": "Which holes could still take a seed?",
+              "wording": {
+                "answer": [
+                  "I counted gaps"
+                ],
+                "alternative": [
+                  "I counted the seeds"
+                ]
+              },
+              "countParts": [
+                [
+                  9,
+                  1
+                ]
+              ]
+            }
+          },
+          "extension": {
+            "prompt": "Four of ten flags are up. How many still need to go up?",
+            "answer": "6",
+            "alternatives": [
+              "4",
+              "5"
+            ],
+            "hint": "Mark the flags already up on a frame.",
+            "choiceHints": {
+              "4": "Did you count flags already flying?",
+              "5": "Would another full row finish the job if the first row still has a gap?"
+            },
+            "explanation": "One more makes five, then another five make ten. Six flags are still down.",
+            "reasoning": {
+              "prompt": "Which flags did you count?",
+              "answer": "I counted flags still down.",
+              "alternative": "I counted flags already up.",
+              "probe": "Which flags still need lifting?",
+              "wording": {
+                "answer": [
+                  "I counted the ones on the ground"
+                ],
+                "alternative": [
+                  "I counted the flying ones"
+                ]
+              },
+              "countParts": [
+                [
+                  4,
+                  6
+                ]
+              ]
+            }
+          }
+        }
+      },
+      {
+        "title": "Bridge across ten",
+        "teach": "To add 8 + 5, split the five into two and three. Eight plus two fills the frame, and the three left over make thirteen.",
+        "try": "Use the same idea for 9 + 4. How do you split the four?",
+        "check": "Split four into one and three. Nine plus one is ten, then ten plus three is thirteen.",
+        "frame": {
+          "start": 9,
+          "target": 13,
+          "prompt": "Add four counters. Pause at ten. How many go below the frame?"
+        },
+        "checkpoint": {
+          "requireReason": true,
+          "hint": "What would fill the top two rows?",
+          "nextHint": "Keep four fingers up. Fold one for each new counter. What is left when you reach ten?",
+          "method": {
+            "prompt": "Start at eight and add six. How many of the six go in the frame to reach ten?",
+            "choices": [
+              "2",
+              "6"
+            ],
+            "answer": "2",
+            "reason": "Nine and ten use two counters. Four of the six are left.",
+            "retry": "Would all six fit in the gaps?",
+            "reasoning": {
+              "idea": "I stopped as soon as I reached ten.",
+              "paraphrase": "I counted just the gaps up to ten.",
+              "misconception": "I put all the new counters in the frame.",
+              "probe": "When should you pause?",
+              "dialogue": {
+                "idea": [
+                  "I counted the gaps",
+                  "I counted up to ten",
+                  "8 + 2 = 10",
+                  "10 - 8 = 2"
+                ],
+                "misconception": [
+                  "I counted all six",
+                  "I counted all the new counters"
+                ],
+                "questions": [
+                  "Why not six?",
+                  "Do I use all six?",
+                  "Why stop at ten?"
+                ],
+                "guide": "Ten marks the edge of the frame. We can keep the spare counters for later. Which ones fit before the edge?",
+                "follow": "Hold up a finger for each new counter you put in a gap. When do you run out of gaps?"
+              },
+              "countParts": [
+                [
+                  8,
+                  2
+                ]
+              ]
+            }
+          },
+          "transfer": {
+            "prompt": "Seven birds sit on a rail with ten places. Seven more arrive. How many of the new birds need a second rail?",
+            "choices": [
+              "4",
+              "3"
+            ],
+            "answer": "4",
+            "reason": "Three fill the first rail. Seven split into three and four, so four need the next rail.",
+            "retry": "Is that the group that fits or the group still waiting?",
+            "reasoning": {
+              "idea": "I took the birds that fit away from the seven.",
+              "paraphrase": "I counted arrivals left after filling the rail.",
+              "misconception": "I counted spaces on the first rail.",
+              "probe": "Which birds still need a place after the first rail fills?",
+              "dialogue": {
+                "idea": [
+                  "I counted the birds left over",
+                  "I counted the birds still waiting",
+                  "7 - 3 = 4",
+                  "3 + 4 = 7"
+                ],
+                "misconception": [
+                  "I counted the gaps",
+                  "I counted the birds that fit"
+                ],
+                "questions": [
+                  "Why not three?",
+                  "Do I count the gaps?",
+                  "What is the second rail for?"
+                ],
+                "guide": "A bird that fills a gap already has a perch. Which new birds still need somewhere to sit?",
+                "follow": "Draw each arrival once. Cross one off each time you fill a gap. Who is left on your list?"
+              },
+              "countParts": [
+                [
+                  3,
+                  4
+                ],
+                [
+                  10,
+                  4
+                ]
+              ]
+            }
+          }
+        },
+        "review": {
+          "prompt": "Nine beads are on a string. Add six more. How many beads now?",
+          "answer": "15",
+          "alternatives": [
+            "16",
+            "5"
+          ],
+          "hint": "Make ten first. Keep track of the beads you used.",
+          "choiceHints": {
+            "16": "Did you add a bead twice when you made ten?",
+            "5": "Have you included the full group?"
+          },
+          "explanation": "One of the six makes ten. The other five make fifteen.",
+          "reasoning": {
+            "prompt": "What happened to the six?",
+            "answer": "I split six between the two steps.",
+            "alternative": "I added all six again after reaching ten.",
+            "probe": "Where did the bead that filled the ten come from?",
+            "wording": {
+              "answer": [
+                "I used one then five"
+              ],
+              "alternative": [
+                "I used one then six"
+              ]
+            },
+            "countParts": [
+              [
+                9,
+                6
+              ],
+              [
+                10,
+                5
+              ]
+            ],
+            "splitAddends": true
+          },
+          "alternate": {
+            "prompt": "Eight frogs sit on a log. Eight join them. How many frogs in all?",
+            "answer": "16",
+            "alternatives": [
+              "18",
+              "15"
+            ],
+            "hint": "Draw the first eight and move the eight in one at a time.",
+            "choiceHints": {
+              "18": "Which frogs helped you reach ten?",
+              "15": "Did you move every new frog?"
+            },
+            "explanation": "Two of the eight bring the count to ten. Six more make sixteen.",
+            "reasoning": {
+              "prompt": "How did you keep count?",
+              "answer": "I used each new frog once.",
+              "alternative": "I counted the first two new frogs twice.",
+              "probe": "Would each frog have just one mark in your drawing?",
+              "wording": {
+                "answer": [
+                  "I added two then six"
+                ],
+                "alternative": [
+                  "I added two then eight"
+                ]
+              },
+              "countParts": [
+                [
+                  8,
+                  8
+                ],
+                [
+                  10,
+                  6
+                ]
+              ],
+              "splitAddends": true
+            }
+          },
+          "extension": {
+            "prompt": "Six cars are parked. Eight more arrive. How many cars are there now?",
+            "answer": "14",
+            "alternatives": [
+              "18",
+              "4"
+            ],
+            "hint": "Use a ten frame for the first parking spaces.",
+            "choiceHints": {
+              "18": "Did you reuse cars that filled the frame?",
+              "4": "Did you count only the cars outside the frame?"
+            },
+            "explanation": "Four cars fill the gaps. Four of the eight remain. Ten and four make fourteen.",
+            "reasoning": {
+              "prompt": "How did you split the arrivals?",
+              "answer": "I used half to reach ten and half after.",
+              "alternative": "I used all eight after making ten.",
+              "probe": "How many arrivals have you used across both steps?",
+              "wording": {
+                "answer": [
+                  "I added four then four"
+                ],
+                "alternative": [
+                  "I added four then eight"
+                ]
+              },
+              "countParts": [
+                [
+                  6,
+                  8
+                ],
+                [
+                  10,
+                  4
+                ]
+              ],
+              "splitAddends": true
+            }
+          }
+        }
+      },
+      {
+        "title": "Find the missing part",
+        "teach": "If there are twelve buttons and nine are red, count up from nine to twelve. One step reaches ten and two more reach twelve. Three buttons are another colour.",
+        "try": "Fifteen counters are in a bag. Eight are blue. How many are another colour? Show the jump through ten.",
+        "check": "Eight to ten takes two. Ten to fifteen takes five. Two and five make seven, so seven counters are another colour.",
+        "frame": {
+          "start": 8,
+          "target": 15,
+          "prompt": "Start with the blue counters. Add squares until there are fifteen counters in all."
+        },
+        "checkpoint": {
+          "requireReason": true,
+          "hint": "What do the blue counters stand for?",
+          "nextHint": "Count each new square once. Pause when the frame fills, then keep going to fifteen.",
+          "method": {
+            "prompt": "There are fourteen pens. Nine are green. How many are not green?",
+            "choices": [
+              "5",
+              "4"
+            ],
+            "answer": "5",
+            "reason": "One step to ten and four more to fourteen make five steps.",
+            "retry": "Did you count the jump from nine to ten too?",
+            "reasoning": {
+              "idea": "I joined both jumps.",
+              "paraphrase": "I counted steps before and after ten.",
+              "misconception": "I counted only the steps after ten.",
+              "probe": "Where does your first jump begin?",
+              "dialogue": {
+                "idea": [
+                  "I counted both jumps",
+                  "I counted up from nine",
+                  "1 + 4 = 5",
+                  "14 - 9 = 5"
+                ],
+                "misconception": [
+                  "I started at ten",
+                  "I just counted after ten"
+                ],
+                "questions": [
+                  "Why not four?",
+                  "Does ten count?",
+                  "Do I start at ten?"
+                ],
+                "guide": "The last green pen is number nine. What colour could the next pen be if all the green pens are already in the row?",
+                "follow": "Line up the green pens first. Touch each new pen as you count. Which pen did you touch first?"
+              },
+              "countParts": [
+                [
+                  9,
+                  5
+                ],
+                [
+                  1,
+                  4
+                ]
+              ]
+            }
+          },
+          "transfer": {
+            "prompt": "A tower needs sixteen blocks. Seven are in place. How many must you add?",
+            "choices": [
+              "9",
+              "10"
+            ],
+            "answer": "9",
+            "reason": "Three reach ten and six more reach sixteen. Three plus six is nine.",
+            "retry": "Was the seventh block already there?",
+            "reasoning": {
+              "idea": "I counted only new blocks.",
+              "paraphrase": "My first new block was the eighth.",
+              "misconception": "I counted the last old block too.",
+              "probe": "Which block did you put on first?",
+              "dialogue": {
+                "idea": [
+                  "I started at eight",
+                  "I counted from eight to sixteen",
+                  "3 + 6 = 9",
+                  "16 - 7 = 9"
+                ],
+                "misconception": [
+                  "I counted seven too",
+                  "I counted the seventh block"
+                ],
+                "questions": [
+                  "Why not ten?",
+                  "Do I count seven?",
+                  "Why start at eight?",
+                  "Where do I start?"
+                ],
+                "guide": "The seventh block is already in the tower. If you lift your first new block, what number will it be when you put it down?",
+                "follow": "Pretend to place a block each time you say a number. Did you put down a block when you said seven?"
+              },
+              "countParts": [
+                [
+                  7,
+                  9
+                ],
+                [
+                  3,
+                  6
+                ]
+              ]
+            }
+          }
+        },
+        "review": {
+          "prompt": "There are thirteen apples. Eight are red. The rest are green. How many are green?",
+          "answer": "5",
+          "alternatives": [
+            "3",
+            "6"
+          ],
+          "hint": "Make a mark for each apple after the red ones.",
+          "choiceHints": {
+            "3": "Did you count the green apples inside the frame?",
+            "6": "Is the eighth apple already red?"
+          },
+          "explanation": "Two green apples make ten. Three more make thirteen. Five are green.",
+          "reasoning": {
+            "prompt": "How did you track the green ones?",
+            "answer": "I counted new apples on both sides of ten.",
+            "alternative": "I counted only apples past ten.",
+            "probe": "What colour filled the last gaps in the frame?",
+            "wording": {
+              "answer": [
+                "I added both jumps"
+              ],
+              "alternative": [
+                "I left out the first jump"
+              ]
+            },
+            "countParts": [
+              [
+                8,
+                5
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          },
+          "alternate": {
+            "prompt": "A path needs seventeen tiles. Nine are down. How many more tiles do you need?",
+            "answer": "8",
+            "alternatives": [
+              "7",
+              "9"
+            ],
+            "hint": "Start at the last tile and count new ones.",
+            "choiceHints": {
+              "7": "What about the tile that takes you to ten?",
+              "9": "Did you include a tile already down?"
+            },
+            "explanation": "One tile reaches ten and seven more reach seventeen. Eight are needed.",
+            "reasoning": {
+              "prompt": "What did you count?",
+              "answer": "I counted the moves from nine.",
+              "alternative": "I included nine as a move.",
+              "probe": "Would the first new tile be number nine or the next one?",
+              "wording": {
+                "answer": [
+                  "I started with tile ten"
+                ],
+                "alternative": [
+                  "I started with tile nine"
+                ]
+              },
+              "countParts": [
+                [
+                  9,
+                  8
+                ],
+                [
+                  1,
+                  7
+                ]
+              ]
+            }
+          },
+          "extension": {
+            "prompt": "A team needs eighteen points. It has six. How many more does it need?",
+            "answer": "12",
+            "alternatives": [
+              "8",
+              "4"
+            ],
+            "hint": "Draw the jump to ten and the jump from ten to the goal.",
+            "choiceHints": {
+              "8": "Which jump got you to ten?",
+              "4": "Have you reached the goal or just ten?"
+            },
+            "explanation": "Four points reach ten. Eight more reach eighteen. Four and eight make twelve.",
+            "reasoning": {
+              "prompt": "How did you use ten?",
+              "answer": "I added the lengths of both jumps.",
+              "alternative": "I used only the jump to ten.",
+              "probe": "Where does each jump end?",
+              "wording": {
+                "answer": [
+                  "I counted all the points still needed"
+                ],
+                "alternative": [
+                  "I stopped at ten"
+                ]
+              },
+              "countParts": [
+                [
+                  6,
+                  12
+                ],
+                [
+                  4,
+                  8
+                ]
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "id": "ks1/Mathematics"
+  },
+  {
+    "subject": "Mathematics",
+    "stage": "ks2",
+    "title": "Share one whole",
+    "lessons": [
+      {
+        "title": "Name equal parts",
+        "teach": "A fraction counts equal parts of one whole. Fold a paper strip into four equal parts. Two of those parts together cover half the strip.",
+        "try": "Draw a strip divided into eight equal parts and shade half. Write the fraction you shaded in eighths.",
+        "check": "Shade four parts. Four eighths cover exactly half of the same whole strip.",
+        "checkpoint": {
+          "requireReason": true,
+          "hint": "Mark the halfway point before counting any pieces.",
+          "nextHint": "Compare the two sides of your mark. Each side should have the same number of spaces.",
+          "method": {
+            "prompt": "A ribbon is split into six equal lengths. How many of these lengths make half a ribbon?",
+            "choices": [
+              "3",
+              "2"
+            ],
+            "answer": "3",
+            "reason": "Three of the six lengths make one half. The other three cover the same length.",
+            "retry": "Could you fold one group over the other without anything sticking out?",
+            "reasoning": {
+              "idea": "Both halves have the same number of lengths.",
+              "paraphrase": "I split the six lengths into two equal groups.",
+              "misconception": "The word half means shade two lengths.",
+              "probe": "What does the two in one half count?"
+            }
+          },
+          "transfer": {
+            "prompt": "Twenty equal spaces fill a tray. How many spaces make up one quarter of the tray?",
+            "choices": [
+              "5",
+              "4"
+            ],
+            "answer": "5",
+            "reason": "Share twenty spaces into four equal groups. Each group contains five spaces.",
+            "retry": "Draw groups for all four quarters, then check their sizes.",
+            "reasoning": {
+              "idea": "I shared the whole tray into four groups.",
+              "paraphrase": "I found one of four equal groups.",
+              "misconception": "A quarter always contains four spaces.",
+              "probe": "Are you counting the groups or the spaces in one group?"
+            }
+          }
+        },
+        "review": {
+          "prompt": "A tray has ten equal spaces. Half the spaces hold cups. How many spaces hold cups?",
+          "answer": "5",
+          "alternatives": [
+            "2",
+            "10"
+          ],
+          "hint": "Split the tray into two matching groups.",
+          "choiceHints": {
+            "2": "Does the denominator tell you the number of cups?",
+            "10": "Would filling every space leave an equal group empty?"
+          },
+          "explanation": "Five spaces hold cups and five are empty. That splits all ten spaces into two equal groups.",
+          "reasoning": {
+            "prompt": "Why is that half?",
+            "answer": "I made two equal groups.",
+            "alternative": "I filled as many spaces as the denominator says.",
+            "probe": "Can you pair every filled space with one empty space?",
+            "wording": {
+              "answer": [
+                "I matched filled and empty spaces"
+              ],
+              "alternative": [
+                "I used the number below the fraction line"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A bead string has twelve beads. One third are red. How many beads are red?",
+            "answer": "4",
+            "alternatives": [
+              "3",
+              "6"
+            ],
+            "hint": "Share the string into three equal groups.",
+            "choiceHints": {
+              "3": "Did you count groups or beads in a group?",
+              "6": "Would dividing the string in half make enough groups?"
+            },
+            "explanation": "Three groups of four make twelve. One of those groups is a third.",
+            "reasoning": {
+              "prompt": "What did the denominator tell you?",
+              "answer": "It told me how many groups to make.",
+              "alternative": "It told me how many beads were red.",
+              "probe": "Could you repeat your red group to make the whole string?",
+              "wording": {
+                "answer": [
+                  "It gave me the number of equal groups"
+                ],
+                "alternative": [
+                  "It gave me the size of one group"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "Sixteen equal paper squares cover a poster. Three quarters are green. How many squares are green?",
+            "answer": "12",
+            "alternatives": [
+              "4",
+              "3"
+            ],
+            "hint": "Make four equal groups and mark three of the groups.",
+            "choiceHints": {
+              "4": "Does that cover one group or three groups?",
+              "3": "Are you counting individual squares or whole groups?"
+            },
+            "explanation": "Each quarter contains four squares. Three groups of four contain twelve squares.",
+            "reasoning": {
+              "prompt": "What did you count after sharing?",
+              "answer": "I counted the squares in three groups.",
+              "alternative": "I counted one square for each green group.",
+              "probe": "How many green groups would you still need if you shaded only one?",
+              "wording": {
+                "answer": [
+                  "I counted every square in the chosen groups"
+                ],
+                "alternative": [
+                  "I counted just the groups"
+                ]
+              }
+            }
+          }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Can I cut a ribbon into any two pieces and call them halves?",
+              "Do the halves have to be equal?",
+              "Why do fractions need equal parts?"
+            ],
+            "first": "Put the two ribbon pieces side by side with their ends lined up. They are halves only if they finish together. What would a longer piece tell you?",
+            "again": "Fold a strip so its ends meet exactly. Open it and mark the fold. How could you check the pieces have the same length?"
+          },
+          {
+            "questions": [
+              "Why does a quarter not always mean four pieces?",
+              "Does one quarter mean four pieces?",
+              "How many pieces are in one quarter?"
+            ],
+            "first": "One quarter is one of four equal shares. The whole could be a group of objects. If you share twelve buttons equally among four people, how many does one person get?",
+            "again": "Imagine one box for each person. Deal buttons round the boxes one at a time until all twelve are gone. Count the buttons in just one box."
+          }
+        ]
+      },
+      {
+        "title": "Compare two shares",
+        "teach": "Use equal-length strips to compare shares. One quarter is two eighths. Three eighths is therefore more than one quarter by one eighth.",
+        "try": "Compare three quarters with five eighths of the same whole. Which is larger and by how much?",
+        "check": "Three quarters is six eighths. Six eighths exceeds five eighths by one eighth.",
+        "checkpoint": {
+          "requireReason": true,
+          "hint": "Draw both strips the same length.",
+          "nextHint": "Mark eighths on both strips so you can compare the shaded lengths.",
+          "method": {
+            "prompt": "A quarter and an eighth refer to the same whole. How many eighths are in one quarter?",
+            "choices": [
+              "2",
+              "4"
+            ],
+            "answer": "2",
+            "reason": "Four quarters cover the same whole as eight eighths. Each quarter covers two eighths.",
+            "retry": "Split only one quarter down the middle and compare those pieces with the eighths.",
+            "reasoning": {
+              "idea": "Each quarter covers two of the smaller pieces.",
+              "paraphrase": "I split each quarter into two equal pieces.",
+              "misconception": "The four in quarters tells me how many eighths one quarter covers.",
+              "probe": "What happens to the size of a piece when you double the number of pieces?"
+            }
+          },
+          "transfer": {
+            "prompt": "Sam reads seven tenths of a book. Lee reads one half of the same book. How many more tenths does Sam read?",
+            "choices": [
+              "2",
+              "6"
+            ],
+            "answer": "2",
+            "reason": "Half the book is five tenths. Seven tenths exceeds five tenths by two tenths.",
+            "retry": "Describe the half in tenths before finding the gap.",
+            "reasoning": {
+              "idea": "I compared shares using the same size pieces.",
+              "paraphrase": "I wrote one half as five tenths before subtracting.",
+              "misconception": "I subtracted the top numbers without changing the units.",
+              "probe": "How many tenths would cover the same pages as one half?"
+            }
+          }
+        },
+        "review": {
+          "prompt": "One runner finishes three fifths of a route. Another finishes eight tenths of the same route. What is the gap in tenths?",
+          "answer": "2",
+          "alternatives": [
+            "5",
+            "6"
+          ],
+          "hint": "Write both distances in tenths.",
+          "choiceHints": {
+            "5": "Did you subtract the original top numbers?",
+            "6": "Is that the first distance or the gap between them?"
+          },
+          "explanation": "Three fifths is six tenths. The gap from six tenths to eight tenths is two tenths.",
+          "reasoning": {
+            "prompt": "Why change fifths to tenths?",
+            "answer": "Then both counts use pieces of the same size.",
+            "alternative": "Then the route gets longer.",
+            "probe": "What changes when you split each fifth in half?",
+            "wording": {
+              "answer": [
+                "The pieces have matching sizes"
+              ],
+              "alternative": [
+                "The total distance changes"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "One tray is covered to one half and another equal tray to three eighths. What is the gap in eighths?",
+            "answer": "1",
+            "alternatives": [
+              "2",
+              "4"
+            ],
+            "hint": "Mark halfway on an eight-part strip.",
+            "choiceHints": {
+              "2": "Are you subtracting counts of different sizes?",
+              "4": "Is that all of half the tray or the extra part?"
+            },
+            "explanation": "Half is four eighths. Four eighths is one eighth more than three eighths.",
+            "reasoning": {
+              "prompt": "How did you line up the shares?",
+              "answer": "I put both shares on identical eight-part strips.",
+              "alternative": "I compared the numbers on top without converting.",
+              "probe": "On the half strip, which eighth reaches furthest past the smaller share?",
+              "wording": {
+                "answer": [
+                  "I used the same eighths on both trays"
+                ],
+                "alternative": [
+                  "I subtracted the numerators as written"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "Two identical tanks are five sixths full and one third full. How many sixths more does the fuller tank hold?",
+            "answer": "3",
+            "alternatives": [
+              "4",
+              "2"
+            ],
+            "hint": "Find the number of sixths covered by a third before comparing.",
+            "choiceHints": {
+              "4": "How many sixths does the smaller share take up?",
+              "2": "Did you find just the small share or the difference?"
+            },
+            "explanation": "One third is two sixths. Five sixths minus two sixths leaves three sixths.",
+            "reasoning": {
+              "prompt": "Which counts can you subtract?",
+              "answer": "Two counts of sixths.",
+              "alternative": "A count of sixths and a count of thirds.",
+              "probe": "Can you use the same marks on both tanks?",
+              "wording": {
+                "answer": [
+                  "I used sixths for both counts"
+                ],
+                "alternative": [
+                  "I kept different piece sizes"
+                ]
+              }
+            }
+          }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Why can’t I compare fractions by looking only at the bottom numbers?",
+              "Why does a bigger denominator give a smaller piece?",
+              "Does a bigger bottom number mean a bigger fraction?"
+            ],
+            "first": "The bottom number tells you the size of a piece when the whole is fixed. The top number tells you how many pieces you have. Take one piece from each of two equal strips, one cut into thirds and one into sixths. Which strip gives the larger piece?",
+            "again": "Fold each third in half to make sixths. What happens to the number of pieces and to the size of each piece?"
+          },
+          {
+            "questions": [
+              "Can I compare shares if the two strips are different lengths?",
+              "What if the two strips are different lengths?",
+              "Can half a short strip be smaller than a quarter of a long strip?"
+            ],
+            "first": "You can compare the fractions as numbers. To compare the actual lengths, you also need the length of each whole strip. Sketch a short ribbon and one four times as long. Compare half the short one with a quarter of the long one.",
+            "again": "Try a strip two centimetres long and one eight centimetres long. Find the actual shaded lengths before deciding which is longer."
+          }
+        ]
+      },
+      {
+        "title": "Scale a recipe",
+        "teach": "A jug needs three quarters of a litre of water. For two jugs, add three quarters twice. Six quarters is one and a half litres.",
+        "try": "One batch needs three eighths of a litre. How much is needed for four batches? Give the total in litres.",
+        "check": "Four lots of three eighths is twelve eighths. Eight eighths fill a litre, leaving four eighths. The total is one and a half litres.",
+        "checkpoint": {
+          "requireReason": true,
+          "hint": "Keep each eighth of a litre the same size for each batch.",
+          "nextHint": "Count all the eighths and circle a group that makes a whole litre.",
+          "method": {
+            "prompt": "One paint mix needs five eighths of a litre. How many eighths of a litre do two mixes need?",
+            "choices": [
+              "10",
+              "5"
+            ],
+            "answer": "10",
+            "reason": "Five eighths plus five eighths is ten eighths. The pieces are still eighths of a litre.",
+            "retry": "Draw a tick for every eighth needed by each mix.",
+            "reasoning": {
+              "idea": "I added both groups of five pieces.",
+              "paraphrase": "I counted the same sized pieces twice, one group per mix.",
+              "misconception": "The second mix does not add any eighths.",
+              "probe": "What does the second mix add to the tick marks?"
+            }
+          },
+          "transfer": {
+            "prompt": "A drink uses three quarters of a litre per jug. How many quarters of a litre do five jugs use?",
+            "choices": [
+              "15",
+              "8"
+            ],
+            "answer": "15",
+            "reason": "Five groups of three quarters contain fifteen quarter-litres.",
+            "retry": "Keep the measure the same as you draw a group for each jug.",
+            "reasoning": {
+              "idea": "I used five groups with three quarters in each.",
+              "paraphrase": "Each of the five jugs contributes three quarters.",
+              "misconception": "I added the number of jugs to the quarters in one jug.",
+              "probe": "What would change in your drawing if you made one more jug?"
+            }
+          }
+        },
+        "review": {
+          "prompt": "A sauce uses two fifths of a litre per batch. How many fifths of a litre do three batches need?",
+          "answer": "6",
+          "alternatives": [
+            "5",
+            "2"
+          ],
+          "hint": "Draw a group of fifths for each batch.",
+          "choiceHints": {
+            "5": "Did you add unlike counts instead of repeating a measure?",
+            "2": "Are you counting the sauce for just the first batch?"
+          },
+          "explanation": "Three groups of two fifths contain six fifths of a litre.",
+          "reasoning": {
+            "prompt": "What repeats?",
+            "answer": "The two fifths in each batch.",
+            "alternative": "The number of fifths in one litre grows.",
+            "probe": "Would the measuring marks on the jug move between batches?",
+            "wording": {
+              "answer": [
+                "I repeated the amount for one batch"
+              ],
+              "alternative": [
+                "I changed the size of the fraction piece"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "Each of four paint trays takes three sixths of a litre. How many whole litres fill the trays?",
+            "answer": "2",
+            "alternatives": [
+              "12",
+              "1"
+            ],
+            "hint": "Count all the sixths, then group them into litres.",
+            "choiceHints": {
+              "12": "What unit did you count before converting to whole litres?",
+              "1": "Did you use enough groups for every tray?"
+            },
+            "explanation": "Four groups of three sixths give twelve sixths. Every six sixths make one litre. The total is two litres.",
+            "reasoning": {
+              "prompt": "How did you count whole litres?",
+              "answer": "I counted complete groups of six sixths.",
+              "alternative": "I treated each sixth as a whole litre.",
+              "probe": "After filling a litre measure, what is left to pour?",
+              "wording": {
+                "answer": [
+                  "I grouped sixths into full litres"
+                ],
+                "alternative": [
+                  "I counted the small pieces as litres"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "Each serving uses five eighths of a litre. Three servings are poured into a one-litre jug until it fills. How many eighths do not fit?",
+            "answer": "7",
+            "alternatives": [
+              "15",
+              "5"
+            ],
+            "hint": "Work out the total in eighths, then take away the jug capacity in eighths.",
+            "choiceHints": {
+              "15": "Did you remove the part that fits?",
+              "5": "Did you count what was left from all three servings?"
+            },
+            "explanation": "Three servings use fifteen eighths. Eight eighths fill the jug and seven eighths remain.",
+            "reasoning": {
+              "prompt": "What did you take away?",
+              "answer": "I took one full jug from the total for all servings.",
+              "alternative": "I took away the amount for just one serving.",
+              "probe": "What is the capacity of the jug in eighths?",
+              "wording": {
+                "answer": [
+                  "I took away the jug capacity"
+                ],
+                "alternative": [
+                  "I removed a single serving"
+                ]
+              }
+            }
+          }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Why does the bottom number stay the same when I make more batches?",
+              "Why don’t I multiply the denominator too?",
+              "Do the pieces get smaller when I make more batches?"
+            ],
+            "first": "The bottom number tells you the size of each measure. Adding another batch repeats that measure. Imagine filling the same quarter-litre cup again. Which changes, the size of the cup or the number of cups you pour?",
+            "again": "Make one mark for every quarter-litre you pour. Count marks for the first batch, then add another group of marks. The amount represented by each mark stays the same."
+          },
+          {
+            "questions": [
+              "How do I tell when I have more than one litre?",
+              "How many pieces make one litre?",
+              "How do I count whole litres from fractions?"
+            ],
+            "first": "Count how many equal measures fill one litre, then compare that count with what you need. With a quarter-litre cup, four full cups make one litre. What happens if you need six cups?",
+            "again": "Circle a group of four cup marks and label it one litre. How many cup marks are outside your circle?"
+          }
+        ]
+      }
+    ],
+    "id": "ks2/Mathematics"
+  },
+  {
+    "subject": "Mathematics",
+    "stage": "ks3",
+    "title": "From a pattern to a rule",
+    "lessons": [
+      {
+        "title": "Describe a growing pattern",
+        "teach": "A pattern has 5, 8, 11 and 14 tiles in its first four rows. The increase of three tells us how to extend it. Row numbers start at one.",
+        "try": "A pattern begins 6, 10, 14, 18. Give its fifth and sixth terms and explain the step.",
+        "check": "The fifth term is 22 and the sixth is 26. Each row adds four tiles."
+      },
+      {
+        "title": "Write the nth term",
+        "teach": "For the 5, 8, 11 pattern, three times the row number gives 3, 6, 9. Add two each time. Row n therefore has 3n + 2 tiles.",
+        "try": "Write an expression for row n in the 6, 10, 14 pattern. Check it at n = 3.",
+        "check": "The expression is 4n + 2. At row three, four times three plus two gives fourteen."
+      },
+      {
+        "title": "Test membership",
+        "teach": "To test whether 32 occurs in 3n + 2, solve 3n + 2 = 32. Subtract two then divide by three to get the whole-number row ten.",
+        "try": "Does 44 occur in the 4n + 2 pattern? Show how you know.",
+        "check": "Subtracting two from 44 leaves 42. Dividing by four gives 10.5, which is not a whole-number row. Its neighbours are row ten at 42 and row eleven at 46."
+      }
+    ]
+  },
+  {
+    "subject": "Mathematics",
+    "stage": "ks4",
+    "title": "Compare two linear prices",
+    "lessons": [
+      {
+        "title": "Build a cost model",
+        "teach": "A bike hire costs £3 to start and £2 per hour. C = 3 + 2h gives the cost in pounds for h hours. The starting fee is the value at h = 0.",
+        "try": "Write a formula for a second hire that charges £7 to start and £1 per hour. Find its charge for three hours.",
+        "check": "The second formula is C = 7 + h. At three hours the cost is £10."
+      },
+      {
+        "title": "Find a break-even point",
+        "teach": "Two plans break even where their costs match. For fees 2 + 3h and 8 + h, the equation 2h = 6 gives h = 3. Both then cost £11.",
+        "try": "When do 3 + 2h and 7 + h give equal prices? Calculate that price.",
+        "check": "Subtract h and then 3 to obtain h = 4. Both plans cost £11 at four hours."
+      },
+      {
+        "title": "Interpret the solution",
+        "teach": "A crossing point alone does not say which plan is cheaper on either side. Substituting a time on each side checks that interpretation.",
+        "try": "Compare both bike schemes for two and six hours. A rider expects six hours. Which saves money and how much?",
+        "check": "At two hours the first costs £7 and the second £9. At six hours they cost £15 and £13. The second saves £2 for this rider."
+      }
+    ]
+  },
+  {
+    "subject": "Science",
+    "stage": "ks1",
+    "title": "Choose a material for a job",
+    "lessons": [
+      {
+        "title": "Describe an object and its material",
+        "teach": "A spoon is an object. It might be made of metal or wood. A material describes what something is made from.",
+        "try": "Look at a pencil and a metal key, or picture them. Name each object and one material used in it.",
+        "check": "The pencil is an object often made with a wooden casing. The key is an object often made from metal. A pencil can contain more than one material."
+      },
+      {
+        "title": "Observe what a drop does",
+        "teach": "A tissue may soak up a drop of water. Water may sit in a bead on a smooth piece of plastic. These observations can help us compare materials.",
+        "try": "A paper towel absorbs a drop and a plastic lid keeps its drop on the surface. Which would you choose to mop up a spill, and what did you observe?",
+        "check": "The paper towel is a sensible choice because water went into it. The drop on the lid stayed on the surface."
+      },
+      {
+        "title": "Pick a cover",
+        "teach": "A toy shelter should keep a paper figure dry. A useful roof lets little water through. An absorbent towel could get soggy.",
+        "try": "Choose a roof from a sound plastic sheet or a paper towel. Name one thing you would check before putting the figure underneath.",
+        "check": "The plastic sheet is a reasonable first choice. Check that it covers the figure and has no holes, or test it over a dry piece of paper first."
+      }
+    ]
+  },
+  {
+    "subject": "Science",
+    "stage": "ks2",
+    "title": "Follow water as it changes",
+    "lessons": [
+      {
+        "title": "Spot the state",
+        "teach": "Ice keeps its own shape. Liquid water flows into the shape of its container. Both are water. When ice warms enough to become liquid, it melts.",
+        "try": "An ice cube becomes a puddle in a dish. Name the starting state, ending state and change.",
+        "check": "It starts as solid water and ends as liquid water. The change is melting.",
+        "checkpoint": {
+          "hint": "Sketch the ice cube and the puddle in separate pictures. Which one could you stack on another cube?",
+          "nextHint": "Imagine tipping the dish a little. Would each sample slide as one piece or spread across the dish?",
+          "method": {
+            "prompt": "An ice cube slides to the lower end of a tilted tray without melting. Which state is it in?",
+            "choices": [
+              "Liquid",
+              "Solid"
+            ],
+            "answer": "Solid",
+            "reason": "The cube moved as one piece and kept its shape. Moving across a tray is different from flowing to fill a space.",
+            "retry": "Look at the corners of the cube as it slides. What has changed about its shape?",
+            "reasoning": {
+              "idea": "The cube kept its shape",
+              "paraphrase": "It moved in one piece",
+              "misconception": "Anything that moves is liquid",
+              "probe": "A toy car rolls down a ramp. Does rolling tell you what state its wheels are in?"
+            }
+          },
+          "transfer": {
+            "prompt": "A frozen ring of water in a shallow dish warms up. Soon the water spreads into the middle and the hole is gone. What happened?",
+            "choices": [
+              "Melting",
+              "Freezing"
+            ],
+            "answer": "Melting",
+            "reason": "The ice ring was solid. The water now flows into the centre of the dish. Warming changed the solid to a liquid.",
+            "retry": "Picture the hole in the ring. How could water reach that space?",
+            "reasoning": {
+              "idea": "The solid turned into a liquid",
+              "paraphrase": "The ice became liquid water",
+              "misconception": "The water became solid",
+              "probe": "Which sample could you lift as a ring, the one before warming or the one afterwards?"
+            }
+          },
+          "requireReason": true
+        },
+        "review": {
+          "prompt": "A star of ice melts completely in a round cup. The water covers the flat bottom up to the sides. What shape does the water take at the bottom?",
+          "answer": "A round pool",
+          "alternatives": [
+            "A smaller star",
+            "A tall column"
+          ],
+          "hint": "Look down into the cup. What sets the edge of the pool?",
+          "explanation": "The solid ice held its points. Once the ice melted, the water spread to the wall. Seen from above, its edge follows the round bottom of the cup.",
+          "reasoning": {
+            "prompt": "Why does the shape change?",
+            "answer": "Liquid water spreads to the sides",
+            "alternative": "Water always keeps its first shape",
+            "probe": "Pour the same water into a square tray. What would stop it spreading farther?",
+            "wording": {
+              "answer": [
+                "It flows to the edge"
+              ],
+              "alternative": [
+                "It remembers the mould"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A block of ice breaks into three smaller chunks. Each keeps its own shape. What state are the chunks in?",
+            "answer": "Solid",
+            "alternatives": [
+              "Liquid",
+              "Gas"
+            ],
+            "hint": "Think about each piece by itself. Can you stack it?",
+            "explanation": "Breaking changes the size and number of pieces. The chunks are still solid ice and have not melted.",
+            "reasoning": {
+              "prompt": "What observation matters most?",
+              "answer": "Each piece holds its shape",
+              "alternative": "There is more than one piece",
+              "probe": "Break a biscuit in half. What does the number of pieces tell you about whether it can flow?",
+              "wording": {
+                "answer": [
+                  "The pieces keep their shapes"
+                ],
+                "alternative": [
+                  "There are three bits"
+                ]
+              }
+            },
+            "choiceHints": {
+              "Liquid": "Would a piece that could flow keep its own shape when you moved it?",
+              "Gas": "Could you pick up and stack separate chunks of air?"
+            }
+          },
+          "extension": {
+            "prompt": "Water in a snowflake mould becomes a hard piece that can be lifted out whole. Which change took place?",
+            "answer": "Freezing",
+            "alternatives": [
+              "Melting",
+              "Evaporation"
+            ],
+            "hint": "Compare the water as it went into the mould with the piece that came out.",
+            "explanation": "A liquid became a solid. The water froze and can now hold the snowflake shape without the mould.",
+            "reasoning": {
+              "prompt": "What shows the final state?",
+              "answer": "The piece holds its shape on its own",
+              "alternative": "The mould has a pattern",
+              "probe": "If the mould held juice that was still liquid, what would happen when you tipped it out?",
+              "wording": {
+                "answer": [
+                  "It keeps its shape outside the mould"
+                ],
+                "alternative": [
+                  "The mould is shaped like a snowflake"
+                ]
+              }
+            },
+            "choiceHints": {
+              "Melting": "Did the material start hard and end up flowing, or was it the other way round?",
+              "Evaporation": "Would water leaving the mould as vapour make a hard piece you could lift out?"
+            }
+          },
+          "choiceHints": {
+            "A smaller star": "Which part of the cup could keep the points of a star in place after the ice melts?",
+            "A tall column": "What would hold the sides of the column up once the ice has melted?"
+          }
+        }
+      },
+      {
+        "title": "Explain a drying patch",
+        "teach": "A damp cloth can dry at room temperature. Some liquid water leaves its surface as invisible water vapour. This change is evaporation.",
+        "try": "A shallow tray of water gets lighter while sitting in a room without spilling. Where could the missing water have gone?",
+        "check": "Some water could have evaporated into the air. It has changed state, even though the tray did not boil.",
+        "checkpoint": {
+          "hint": "Draw a line around just the tray. What might have crossed that line even if you saw no spill?",
+          "nextHint": "Compare the surface before and after. Is there a route from the surface into the room?",
+          "method": {
+            "prompt": "A wet handprint fades on a dry, waterproof table. Nobody wipes it. Where could the water go?",
+            "choices": [
+              "Into the air",
+              "Through the table"
+            ],
+            "answer": "Into the air",
+            "reason": "A waterproof surface blocks soaking. Some liquid water can escape from the surface as invisible water vapour.",
+            "retry": "Imagine following one drop. Which side of it touches the room?",
+            "reasoning": {
+              "idea": "Water can evaporate at room temperature",
+              "paraphrase": "Water can enter the air without boiling",
+              "misconception": "Water must boil before it can evaporate",
+              "probe": "Think of washing left to dry indoors. Do you see bubbles forming in the fabric?"
+            }
+          },
+          "transfer": {
+            "prompt": "A damp sponge sits in a sealed transparent box. The sponge gets lighter. What happens to the mass of the whole closed box and its contents?",
+            "choices": [
+              "It decreases",
+              "It stays the same"
+            ],
+            "answer": "It stays the same",
+            "reason": "The sponge loses water to the air inside the box. Nothing leaves the closed box, so the mass on the scale stays the same.",
+            "retry": "Imagine weighing everything at once. Is the air inside the box also on the scale?",
+            "reasoning": {
+              "idea": "The water stays inside the box",
+              "paraphrase": "No water leaves the box",
+              "misconception": "Water vapour has no mass",
+              "probe": "If vapour forms drops on the lid, where was the water just before the drops appeared?"
+            }
+          },
+          "requireReason": true
+        },
+        "review": {
+          "prompt": "Two matching cloths hold equal amounts of water. One hangs in dry moving air and one in dry still air at the same temperature. Which usually dries faster?",
+          "answer": "The one in moving air",
+          "alternatives": [
+            "The one in still air",
+            "Both must dry at the same speed"
+          ],
+          "hint": "Imagine a small pocket of damp air next to each cloth. What moves it away?",
+          "explanation": "Moving air carries water vapour away. Drier air takes its place, helping more water leave the cloth overall.",
+          "reasoning": {
+            "prompt": "How does the breeze help?",
+            "answer": "It replaces damp air near the cloth",
+            "alternative": "It makes the water boil",
+            "probe": "A cool breeze can help too. Which part of your explanation still works when the air stays cool?",
+            "wording": {
+              "answer": [
+                "It carries damp air away"
+              ],
+              "alternative": [
+                "The wind boils it"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A wet slate weighs 80 grams. Later it weighs 74 grams. Only water left the slate. How much water went into the air?",
+            "answer": "6 grams",
+            "alternatives": [
+              "74 grams",
+              "154 grams"
+            ],
+            "hint": "Draw the two readings as bars starting together. Which part shows the loss?",
+            "explanation": "The missing part is 80 minus 74, or 6 grams. The final reading includes the slate itself.",
+            "reasoning": {
+              "prompt": "Why use the difference?",
+              "answer": "Both readings include the same slate",
+              "alternative": "The last reading is all water",
+              "probe": "What was resting on the scale both times, even after some water left?",
+              "wording": {
+                "answer": [
+                  "The slate is in both weights"
+                ],
+                "alternative": [
+                  "All the remaining weight is water"
+                ]
+              }
+            },
+            "choiceHints": {
+              "74 grams": "Does the final reading include the slate itself?",
+              "154 grams": "Did you weigh two separate slates or the same one twice?"
+            }
+          },
+          "extension": {
+            "prompt": "Equal amounts of water sit in two open dishes in the same room. In one dish the water spreads across a wider surface. Which should you check first for drying out?",
+            "answer": "The wider pool",
+            "alternatives": [
+              "The narrower pool",
+              "Both must dry at once"
+            ],
+            "hint": "Trace the part where each pool touches the air.",
+            "explanation": "The wider pool exposes more water to the air. With the same conditions it usually loses water faster.",
+            "reasoning": {
+              "prompt": "Why might the times differ?",
+              "answer": "More surface is open to the air",
+              "alternative": "The wider pool began with less water",
+              "probe": "Pour one spoonful onto each of two plates. Which can change even when the spoonfuls match?",
+              "wording": {
+                "answer": [
+                  "More water touches the air at once"
+                ],
+                "alternative": [
+                  "It started with less water"
+                ]
+              }
+            },
+            "choiceHints": {
+              "The narrower pool": "How much of that pool touches the air?",
+              "Both must dry at once": "Does the same amount of water always have the same area open to the air?"
+            }
+          },
+          "choiceHints": {
+            "The one in still air": "What happens to the damp air just beside a cloth if nothing blows it away?",
+            "Both must dry at the same speed": "Is the air next to the two cloths being replaced at the same rate?"
+          }
+        }
+      },
+      {
+        "title": "Interpret droplets",
+        "teach": "Water vapour in air can turn back into liquid on a cold surface. This change is condensation. Droplets outside a sealed cold bottle can come from the surrounding air.",
+        "try": "Draw a path from a puddle to water vapour and then to droplets on a cold window. Label both changes.",
+        "check": "Puddle to water vapour is evaporation. Water vapour to droplets is condensation. Liquid droplets and invisible water vapour are different states.",
+        "checkpoint": {
+          "hint": "Follow a little water on its journey. Where does it leave a liquid surface and where does it become visible again?",
+          "nextHint": "Make three boxes for the puddle, the air and the drops. Mark the state of the water in each box.",
+          "method": {
+            "prompt": "You wipe a cold mirror dry. Tiny drops form again in a humid room. Which change made the new drops?",
+            "choices": [
+              "Evaporation",
+              "Condensation"
+            ],
+            "answer": "Condensation",
+            "reason": "Water vapour in the room cooled near the mirror and turned into liquid drops. That change from gas to liquid is condensation.",
+            "retry": "Focus on the moment a drop appears. Was the water visible just before that?",
+            "reasoning": {
+              "idea": "Water vapour became liquid",
+              "paraphrase": "A gas turned into drops",
+              "misconception": "Liquid water turned into gas",
+              "probe": "Draw an arrow between vapour and a drop. Which end of the arrow shows what is on the mirror now?"
+            }
+          },
+          "transfer": {
+            "prompt": "Two identical dry metal plates start in the same humid room. One is chilled and the other stays at room temperature. Where are drops more likely to appear?",
+            "choices": [
+              "On the chilled plate",
+              "On the room temperature plate"
+            ],
+            "answer": "On the chilled plate",
+            "reason": "The chilled plate cools the air beside it. If that air cools enough, some water vapour condenses on the plate.",
+            "retry": "Both plates touch the same room air. Which one changes the temperature of the air beside it more?",
+            "reasoning": {
+              "idea": "The cold surface cools the nearby air",
+              "paraphrase": "Air cools beside the chilled plate",
+              "misconception": "Cold metal makes new water",
+              "probe": "Imagine the plate surrounded by air with no water vapour at all. Where could the drops come from?"
+            }
+          },
+          "requireReason": true
+        },
+        "review": {
+          "prompt": "Tiny drops appear on the outside of a cold, sealed drink can. Which observation shows that drops can form on a cold surface even without a drink inside?",
+          "answer": "Drops also form on a cold solid spoon",
+          "alternatives": [
+            "The label on the can also feels damp",
+            "The drink is colder than the room"
+          ],
+          "hint": "Look for an object with no drink inside it.",
+          "explanation": "A solid spoon has no drink to leak. Both surfaces can cool nearby air and collect liquid water from that air.",
+          "reasoning": {
+            "prompt": "Why is the spoon useful?",
+            "answer": "It can collect drops without holding a drink",
+            "alternative": "The spoon and the can are both shiny",
+            "probe": "Think of the drink inside the can. Could a solid spoon supply drops in the same way as a leak?",
+            "wording": {
+              "answer": [
+                "There is no drink in the spoon"
+              ],
+              "alternative": [
+                "Both surfaces shine"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A sealed bag holds a damp cloth. Later drops appear high on the cool inside wall, away from the cloth. Which change formed those visible drops?",
+            "answer": "Condensation",
+            "alternatives": [
+              "Evaporation",
+              "Melting"
+            ],
+            "hint": "Separate the journey away from the cloth from the arrival on the wall.",
+            "explanation": "Water evaporated from the cloth. At the cool wall water vapour became liquid again by condensation.",
+            "reasoning": {
+              "prompt": "Which part of the journey does the question ask about?",
+              "answer": "The change from vapour to drops",
+              "alternative": "The change from cloth water to vapour",
+              "probe": "Imagine watching only the top wall. What state of water can you see appearing there?",
+              "wording": {
+                "answer": [
+                  "The gas becomes liquid"
+                ],
+                "alternative": [
+                  "Water leaves the cloth"
+                ]
+              }
+            },
+            "choiceHints": {
+              "Evaporation": "Which way does water change when it leaves the cloth? Which way at the wall?",
+              "Melting": "Was there any ice on the inside of the bag to start with?"
+            }
+          },
+          "extension": {
+            "prompt": "A bathroom mirror fogs over with tiny water droplets. What state is the water in the mist you can see on the mirror?",
+            "answer": "Liquid",
+            "alternatives": [
+              "Gas",
+              "Solid"
+            ],
+            "hint": "Imagine the tiny beads joining to make a larger drop that runs down the glass.",
+            "explanation": "The visible beads are liquid water. The invisible vapour in the air supplied the water that condensed on the glass.",
+            "reasoning": {
+              "prompt": "Why can the beads run together?",
+              "answer": "They are tiny drops of liquid",
+              "alternative": "They are invisible gas",
+              "probe": "What could you collect by wiping a finger across a misty mirror?",
+              "wording": {
+                "answer": [
+                  "The droplets are liquid"
+                ],
+                "alternative": [
+                  "The mist is water vapour"
+                ]
+              }
+            },
+            "choiceHints": {
+              "Gas": "Can you see water vapour itself or only the little beads on the glass?",
+              "Solid": "What happens when two beads meet and run down the mirror together?"
+            }
+          },
+          "choiceHints": {
+            "The label on the can also feels damp": "Would a damp label tell you where the water came from?",
+            "The drink is colder than the room": "Can temperature alone tell you whether there is a hole in the can?"
+          }
+        }
+      }
+    ],
+    "id": "ks2/Science"
+  },
+  {
+    "subject": "Science",
+    "stage": "ks3",
+    "title": "Build a particle explanation",
+    "lessons": [
+      {
+        "title": "Model three states",
+        "teach": "In a simple model of a solid, particles vibrate around fixed positions. In a liquid, close particles can move past one another. In a gas, widely spaced particles move in different directions.",
+        "try": "Which state can flow and still be difficult to compress? Explain using the positions and movement of its particles.",
+        "check": "A liquid fits both observations. The particles can move past one another but already sit close together."
+      },
+      {
+        "title": "Explain diffusion",
+        "teach": "Imagine a box of air with scent particles initially near one side. Random movement gradually spreads them throughout the box, even without a fan.",
+        "try": "Sketch scent particles just after release and much later. Has each particle had to travel in a straight line across the box?",
+        "check": "The later sketch should show a more even spread. Individual particles change direction as they collide, so straight paths are unnecessary."
+      },
+      {
+        "title": "Use the model to predict",
+        "teach": "Gas pressure comes from particles striking surfaces. If a sealed gas is squeezed into a smaller volume at the same temperature, collisions with the walls become more frequent per unit area.",
+        "try": "A sealed syringe holds air. Its volume falls slowly while the temperature stays the same. Predict the pressure change and explain why.",
+        "check": "Pressure rises. The same particles have less space and strike each unit area of the walls more often."
+      }
+    ]
+  },
+  {
+    "subject": "Science",
+    "stage": "ks4",
+    "title": "Read an investigation critically",
+    "lessons": [
+      {
+        "title": "Choose variables",
+        "teach": "A class investigates how surface area affects the time for equal masses of sugar to dissolve. Grain size is changed; the finishing time is measured. Warm water would introduce another influence.",
+        "try": "For a comparison of small crystals and large crystals, name two quantities to control and one outcome to record.",
+        "check": "Control quantities such as water temperature, water volume, stirring and sugar mass. Record time until all visible crystals disappear, using the same end point each time."
+      },
+      {
+        "title": "Use repeat readings",
+        "teach": "For one crystal size, repeat times are 29, 30 and 31 seconds. The mean is 30 seconds and the range is two seconds. Repeats show variation.",
+        "try": "A second set gives 43, 45 and 47 seconds. Find its mean and range, then compare its mean with the first set.",
+        "check": "The mean is 45 seconds and the range is four seconds. This set took 15 seconds longer on average."
+      },
+      {
+        "title": "Evaluate an explanation",
+        "teach": "Shorter times for small crystals are consistent with a larger exposed surface per unit mass. If the small-crystal beaker alone was stirred, stirring could also explain the difference.",
+        "try": "Write one cautious conclusion from the times and one change that would help distinguish the two explanations.",
+        "check": "The small-crystal runs were faster in this trial. Repeat with the same stirring method for both crystal sizes so the comparison isolates size more closely."
+      }
+    ]
+  },
+  {
+    "subject": "Computing",
+    "stage": "ks1",
+    "title": "Give a floor robot clear steps",
+    "lessons": [
+      {
+        "title": "Order commands",
+        "teach": "A pretend robot can move one square forward or turn on the spot. A turn changes its direction without moving it to another square.",
+        "try": "Facing the top of a grid, follow forward, right turn, forward. Where are you compared with your start?",
+        "check": "One square up and one square to the right. Only the two forward commands changed your square."
+      },
+      {
+        "title": "Debug a route",
+        "teach": "The robot should move two squares forward but its plan says forward, turn left, forward. The second move goes the wrong way.",
+        "try": "Change the plan so it moves two squares straight ahead. Explain your edit.",
+        "check": "Remove the left turn. Forward, forward keeps the robot facing the same way."
+      },
+      {
+        "title": "Compress a repeat",
+        "teach": "A repeat command saves writing the same instruction several times. Repeat forward three times means three separate moves.",
+        "try": "Write a short plan to go three squares forward, turn left, then go two squares forward.",
+        "check": "Repeat forward three times; turn left; repeat forward twice. The left turn happens once between the two groups of moves."
+      }
+    ]
+  },
+  {
+    "subject": "Computing",
+    "stage": "ks2",
+    "title": "Program a score counter",
+    "lessons": [
+      {
+        "title": "Store the score",
+        "teach": "A variable stores a value that can change. If score is set to zero and then increased by three, its new value is three.",
+        "try": "Starting at zero, add two, add two again, then subtract one. Trace every value.",
+        "check": "The values are zero, two, four and three. Each update starts from the value left by the previous step."
+      },
+      {
+        "title": "Add a decision",
+        "teach": "An if statement chooses an action. After a round, if score is at least five, display Star; otherwise display Keep trying.",
+        "try": "What message appears for scores of four, five and six?",
+        "check": "Four gives Keep trying. Five and six give Star because at least five includes five itself."
+      },
+      {
+        "title": "Test a boundary",
+        "teach": "Suppose a game accidentally checks score greater than five. Four and six behave as expected, but five gives the wrong message. Testing on both sides of a boundary can reveal this.",
+        "try": "A badge should unlock at ten points. Suggest three test scores and state the expected result for each.",
+        "check": "Try nine for locked, ten for unlocked and eleven for unlocked. Ten checks the exact value where the behaviour changes."
+      }
+    ]
+  },
+  {
+    "subject": "Computing",
+    "stage": "ks3",
+    "title": "Represent pictures with bits",
+    "lessons": [
+      {
+        "title": "Read binary places",
+        "teach": "In a four-bit unsigned number, positions from left to right represent eight, four, two and one. The pattern 1010 means eight plus two.",
+        "try": "Write 13 as four bits, then explain how to decode it.",
+        "check": "1101 represents eight plus four plus one, which equals thirteen."
+      },
+      {
+        "title": "Decode a tiny bitmap",
+        "teach": "In a two-colour bitmap, one bit can describe each pixel. If one means dark and zero means pale, the row 1001 has dark pixels at both ends.",
+        "try": "Draw a four-by-two image with rows 0110 and 1001. How many pixels are dark?",
+        "check": "The first row has dark pixels in the middle two columns. The second has dark pixels at both ends. Four pixels are dark in total."
+      },
+      {
+        "title": "Estimate storage",
+        "teach": "A four-by-two bitmap has eight pixels. At one bit per pixel its raw pixel data is eight bits, or one byte. File headers can add more.",
+        "try": "A 16-by-8 bitmap uses two bits per pixel. How many bytes of raw pixel data are needed?",
+        "check": "There are 128 pixels, so 256 bits are needed. Dividing by eight gives 32 bytes before any header or compression."
+      }
+    ]
+  },
+  {
+    "subject": "Computing",
+    "stage": "ks4",
+    "title": "Measure an algorithm’s work",
+    "lessons": [
+      {
+        "title": "Count comparisons",
+        "teach": "A linear search checks a list in order. In the list [2, 5, 9, 12], searching for 9 checks three positions and stops.",
+        "try": "Search the same list for 7 using a simple linear search that goes to the end if no match appears. How many equal-to-target comparisons are made?",
+        "check": "Four. Each item is checked once and none equals seven."
+      },
+      {
+        "title": "Halve a sorted search",
+        "teach": "In binary search, compare the target with the middle of a sorted interval. If the middle value is too small, discard it and every smaller value in the interval.",
+        "try": "For [2, 4, 6, 8, 10, 12, 14], trace a search for 12 starting with the middle value eight.",
+        "check": "Twelve is larger than eight, leaving [10, 12, 14]. Its middle is twelve, so two inspected values find the target."
+      },
+      {
+        "title": "Choose a strategy",
+        "teach": "Binary search relies on ordering. On an unsorted list, discarding half can lose the target. Sorting once can pay off when many searches share the same list.",
+        "try": "A small guest list arrives unsorted and will be searched once. A catalogue stays sorted and will be searched thousands of times. Choose a search for each and justify it.",
+        "check": "Linear search is a reasonable choice for the single small list. Binary search takes advantage of the catalogue’s maintained order to inspect fewer items on repeated searches."
+      }
+    ]
+  },
+  {
+    "subject": "Design and technology",
+    "stage": "ks1",
+    "title": "Design a standing card",
+    "lessons": [
+      {
+        "title": "Find the job",
+        "teach": "A table label needs a flat place for a name and a way to stand up. A user sitting across the table should be able to read it.",
+        "try": "Draw a front view of a name card. Point to the part that shows the name and the part that will touch the table.",
+        "check": "A possible drawing shows large letters above a folded base. You should be able to locate both the message and its support."
+      },
+      {
+        "title": "Try a fold",
+        "teach": "One flat sheet can flop over. Folding it into an upside-down V gives it two edges that rest on the table. A scrap of used paper is enough for a model.",
+        "try": "Make or sketch a folded card. Predict what happens if you squeeze the two bottom edges very close together.",
+        "check": "The narrower base can tip more easily. A wider, steady V is often easier to stand upright."
+      },
+      {
+        "title": "Test with a reader",
+        "teach": "A useful test matches the design’s job. A friend might try reading the card from their seat while you check whether it stays upright.",
+        "try": "The card stands but your reader cannot read the small name. Suggest one change and say how to test it.",
+        "check": "Make the letters larger or darker. Ask the reader to try again from the same place so you can compare the two versions."
+      }
+    ]
+  },
+  {
+    "subject": "Design and technology",
+    "stage": "ks2",
+    "title": "Build a paper structure",
+    "lessons": [
+      {
+        "title": "Set a measurable brief",
+        "teach": "A brief describes what the design should do. A model bridge might need to span a ten-centimetre gap and support five small counters.",
+        "try": "Write two tests for a model bridge: one for the gap it must cross and one for the load it must hold.",
+        "check": "For example, it must span 10 cm without a support in the middle and hold five identical counters for ten seconds. Both can be checked."
+      },
+      {
+        "title": "Compare beam shapes",
+        "teach": "A folded paper beam can be stiffer than the same sheet laid flat. A fair comparison uses the same paper, gap and load position.",
+        "try": "One bridge is flat and another has concertina folds. Describe how to compare their sag using identical counters.",
+        "check": "Place both over the same gap. Add the same load at the centre and compare how far each middle drops, measuring from the same starting height."
+      },
+      {
+        "title": "Improve from a test",
+        "teach": "A bridge might hold its load yet slip off a support. That failure points to contact with the supports as well as beam stiffness.",
+        "try": "A bridge slips off one end after three counters although its beam is still straight. Suggest a change and a retest.",
+        "check": "Extend the end that rests on the support or change the contact surface. Retest over the same gap with the same counters."
+      }
+    ]
+  },
+  {
+    "subject": "Design and technology",
+    "stage": "ks3",
+    "title": "Design an accessible package",
+    "lessons": [
+      {
+        "title": "Turn a need into a criterion",
+        "teach": "A learner who has one hand free needs to open a stationery box on a desk. A useful criterion is that opening takes one hand while the box stays still.",
+        "try": "Write one testable criterion for the closure and another for identifying the contents.",
+        "check": "Examples include opening with one hand in ten seconds and correctly identifying the contents from a large label at arm’s length. Criteria should reflect an actual user’s needs."
+      },
+      {
+        "title": "Compare prototypes",
+        "teach": "A paper mock-up can test the shape of a pull tab before making a complete box. Compare a wide tab and a narrow tab while keeping the lid material the same.",
+        "try": "Three people report that the narrow tab is hard to grasp. What would you change first, and what would you keep fixed?",
+        "check": "Try a wider or differently shaped tab. Keep the lid, load and test task the same so changes in grasp can be linked to the tab."
+      },
+      {
+        "title": "Weigh trade-offs",
+        "teach": "A larger tab helps opening but may catch when boxes are stacked. Successful designs address competing needs.",
+        "try": "Sketch or describe a tab that is easy to find and unlikely to snag. Give two tests for your proposal.",
+        "check": "A recessed, contrasting tab is one possibility. Test one-handed opening and repeatedly slide the closed box past another box to check snagging."
+      }
+    ]
+  },
+  {
+    "subject": "Design and technology",
+    "stage": "ks4",
+    "title": "Choose a manufacturing route",
+    "lessons": [
+      {
+        "title": "Calculate material yield",
+        "teach": "Sheet yield compares usable product area with purchased sheet area. If parts occupy 750 square centimetres of a 1,000-square-centimetre sheet, area yield is 75%.",
+        "try": "A layout fits twelve usable pieces of 40 square centimetres on a sheet of 600 square centimetres. Calculate yield.",
+        "check": "The parts occupy 480 square centimetres. The yield is 480 divided by 600 times 100, or 80%."
+      },
+      {
+        "title": "Compare batch costs",
+        "teach": "Fixed cost is paid once for a setup. Variable cost is paid for each unit. A £30 setup and £1 per unit give a £50 total for twenty units.",
+        "try": "Route A costs £20 setup plus £2 per unit. Route B costs £80 setup plus £1 per unit. Compare both at 30 and 100 units.",
+        "check": "At 30 units A costs £80 and B £110. At 100 units A costs £220 and B £180. The cheaper route depends on the batch size."
+      },
+      {
+        "title": "Justify a decision",
+        "teach": "Material yield and price are only two constraints. A route with a lower price might fail a tolerance or make a product difficult to repair.",
+        "try": "For a run of 100, both routes meet the fit tolerance. Route B saves £40 but makes the case impossible to open for repair. Name one piece of evidence needed to decide.",
+        "check": "Consider likely repair frequency or the cost of replacing a whole case. Compare that evidence with the £40 saving before recommending a route."
+      }
+    ]
+  },
+  {
+    "subject": "Geography",
+    "stage": "ks1",
+    "title": "Follow a map of a place",
+    "lessons": [
+      {
+        "title": "Make a map key",
+        "teach": "A map shows a place from above. A key tells the reader what a symbol means: a square could mean a building and a circle could mean a tree.",
+        "try": "Draw two different symbols for a bench and a gate. Make a key so someone else can tell them apart.",
+        "check": "Any two distinct symbols can work if the key matches them correctly. Ask a reader to use the key without extra clues."
+      },
+      {
+        "title": "Describe a route",
+        "teach": "On a simple map, the gate is beside a path. Walk along the path past a tree and you reach the bench. Landmarks help another person follow the route.",
+        "try": "Describe the return route from the bench to the gate using the same landmarks in the correct order.",
+        "check": "Start at the bench, follow the path past the tree and finish at the gate. The landmarks come in reverse order."
+      },
+      {
+        "title": "Use compass directions",
+        "teach": "On a north-up map, north is at the top and east is on the right. A compass arrow tells you how the directions are drawn.",
+        "try": "On a north-up map, the shop is directly above the park. The school is directly to the right of the park. Give the compass direction from the park to each place.",
+        "check": "Go north from the park to the shop and east from the park to the school. Use the arrow on each map before reading directions."
+      }
+    ]
+  },
+  {
+    "subject": "Geography",
+    "stage": "ks2",
+    "title": "Use a map to plan a walk",
+    "lessons": [
+      {
+        "title": "Read a grid reference",
+        "teach": "On a labelled grid, read across first and then up. A square whose lower-left corner is where easting 12 meets northing 34 has four-figure reference 1234.",
+        "try": "What is the four-figure reference for the square starting at easting 24 and northing 17?",
+        "check": "2417. The first pair gives the easting and the second pair gives the northing. The reference identifies a square, not a single point inside it."
+      },
+      {
+        "title": "Use scale",
+        "teach": "If 1 cm on a map represents 200 m on the ground, a straight 3 cm section represents 600 m. Follow bends in small sections when measuring a path.",
+        "try": "A path has three mapped sections measuring 2 cm, 1.5 cm and 1 cm. Find its ground length at the same scale.",
+        "check": "The sections total 4.5 cm. Multiply by 200 to give 900 m, or 0.9 km."
+      },
+      {
+        "title": "Read relief",
+        "teach": "Contour lines join places at the same height. If each contour step is 10 m, climbing from the 40 m contour to the 70 m contour gains 30 m.",
+        "try": "Two paths reach the same hilltop. Contours are close together along path A and far apart along B, on the same map. Which is generally steeper? Why?",
+        "check": "A is generally steeper. The same height changes occur over shorter horizontal distances. Check the scale and contour interval before comparing maps."
+      }
+    ]
+  },
+  {
+    "subject": "Geography",
+    "stage": "ks3",
+    "title": "Investigate a changing river",
+    "lessons": [
+      {
+        "title": "Describe a cross-section",
+        "teach": "A river cross-section is a slice across the channel. For a rough rectangular estimate, multiply width by mean depth. A channel 5 m wide and 0.4 m deep has an area near 2 square metres.",
+        "try": "Using survey notes, estimate the cross-sectional area at a site 8 m wide with a mean depth of 0.5 m.",
+        "check": "The estimate is 4 square metres. Uneven depth means this is an approximation."
+      },
+      {
+        "title": "Estimate discharge",
+        "teach": "Discharge is the volume passing a point each second. Multiply cross-sectional area by mean water speed. Two square metres at 0.6 m per second gives 1.2 cubic metres per second.",
+        "try": "Using the earlier area of 4 square metres and a mean speed of 0.75 m per second, calculate discharge.",
+        "check": "Four times 0.75 gives 3 cubic metres per second. The units are volume per unit time."
+      },
+      {
+        "title": "Interpret site differences",
+        "teach": "Two river sites may differ in width, speed, tributary inflow and recent rainfall. A bigger flow downstream is an observation; explaining it requires evidence.",
+        "try": "Upstream discharge was 2 cubic metres per second and downstream discharge was 3. Suggest one explanation and one observation that would help check it.",
+        "check": "A tributary may have added water. Check for tributaries between sites and their measured flow at the time. Comparing sites under similar rainfall conditions helps too."
+      }
+    ]
+  },
+  {
+    "subject": "Geography",
+    "stage": "ks4",
+    "title": "Evaluate an urban fieldwork enquiry",
+    "lessons": [
+      {
+        "title": "Design a fair comparison",
+        "teach": "An enquiry asks whether a town centre is noisier than its edge. Noise levels can vary with time, weather and distance from roads. A comparison needs a shared sampling method.",
+        "try": "Choose two conditions to standardise at every site and explain one reason to repeat a reading.",
+        "check": "Keep the observation duration and distance from the road similar. Repeat readings to see whether an unusual passing vehicle affected one result."
+      },
+      {
+        "title": "Compare medians",
+        "teach": "Sorting readings allows you to find the median. For [48, 50, 55, 57, 62] the middle reading is 55. A median is useful when occasional extremes occur.",
+        "try": "Sort the centre readings 68, 60, 72, 65 and 63 decibels. Find their median and compare it with the edge median of 55.",
+        "check": "In order the readings are 60, 63, 65, 68, 72. The median is 65 decibels, ten decibels above the edge median. This numerical gap alone does not establish a cause."
+      },
+      {
+        "title": "Qualify the conclusion",
+        "teach": "A single street and a single morning give limited coverage. Presenting the recorded difference alongside the sampling limits makes a conclusion more precise.",
+        "try": "Write a one-sentence conclusion and propose a follow-up to test whether the pattern holds more widely.",
+        "check": "A reasonable conclusion is that the sampled centre sites had a higher median that morning. Repeat across several streets and times using the same method."
+      }
+    ]
+  },
+  {
+    "subject": "Biology",
+    "stage": "ks4",
+    "title": "Measure cells and explain exchange",
+    "lessons": [
+      {
+        "title": "Calculate magnification",
+        "teach": "Magnification equals image size divided by actual size in matching units. A 20 mm image of a 0.05 mm cell is magnified 400 times.",
+        "try": "A cell image measures 18 mm at a magnification of 300. Find the actual length in millimetres and micrometres.",
+        "check": "Divide 18 by 300 to get 0.06 mm. Multiply by 1,000 to convert this to 60 micrometres."
+      },
+      {
+        "title": "Compare surface and volume",
+        "teach": "Model cells as cubes. A cube of side 1 has a surface area of 6 and volume of 1. A cube of side 2 has a surface area of 24 and volume of 8.",
+        "try": "Calculate the surface-area-to-volume ratio for both cubes. Which has more surface per unit of volume?",
+        "check": "The ratios are 6 to 1 and 3 to 1 in the same units. The smaller cube has more surface per unit of volume."
+      },
+      {
+        "title": "Connect structure with function",
+        "teach": "A root hair is a long extension of a plant cell. It gives the cell extra surface in contact with soil water. The cube model helps explain why contact area matters.",
+        "try": "Describe how a root hair can increase uptake surface without making the whole root much thicker. Name one limitation of the cube model.",
+        "check": "A long, thin extension adds surface in contact with soil. A cube lacks the root hair shape and does not represent membranes or transport processes."
+      }
+    ]
+  },
+  {
+    "subject": "Chemistry",
+    "stage": "ks4",
+    "title": "Account for atoms and mass",
+    "lessons": [
+      {
+        "title": "Balance an equation",
+        "teach": "In 2H₂ + O₂ → 2H₂O, each side contains four hydrogen atoms and two oxygen atoms. Change the numbers in front of formulae to balance atoms while keeping substances the same.",
+        "try": "Balance Mg + O₂ → MgO by changing only the numbers in front.",
+        "check": "2Mg + O₂ → 2MgO. Each side has two magnesium atoms and two oxygen atoms."
+      },
+      {
+        "title": "Use relative formula mass",
+        "teach": "Add relative atomic masses according to the formula. Using Mg = 24 and O = 16, MgO has relative formula mass 40. A mole of MgO therefore has mass 40 g using these rounded values.",
+        "try": "Using C = 12 and O = 16, find the relative formula mass of CO₂ and the mass of half a mole.",
+        "check": "CO₂ has relative formula mass 12 + 16 + 16 = 44. Half a mole has mass 22 g."
+      },
+      {
+        "title": "Use the mole ratio",
+        "teach": "The balanced magnesium equation gives two moles of MgO for two moles of Mg. The mole ratio is one to one if oxygen is in excess and reaction is complete.",
+        "try": "On paper, find the mass of MgO corresponding to 12 g of Mg under these assumptions. Where did the extra mass come from?",
+        "check": "Twelve grams of Mg is half a mole, producing half a mole of MgO or 20 g. The other 8 g is oxygen incorporated into the product."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "stage": "ks4",
+    "title": "Track energy on a ramp",
+    "lessons": [
+      {
+        "title": "Calculate height energy",
+        "teach": "A gain in gravitational potential energy equals mass × gravitational field strength × vertical height. With g = 10 N/kg, lifting 2 kg through 3 m transfers 60 J.",
+        "try": "Using g = 10 N/kg, find the gain for a 4 kg object lifted vertically through 1.5 m.",
+        "check": "4 × 10 × 1.5 = 60 joules. The vertical height change matters even when the path is sloped."
+      },
+      {
+        "title": "Calculate kinetic energy",
+        "teach": "Kinetic energy equals one half × mass × speed squared. A 2 kg trolley moving at 3 m/s has 9 J of kinetic energy.",
+        "try": "Find the kinetic energy of the same trolley at 6 m/s. By what factor has it increased?",
+        "check": "One half × 2 × 6² = 36 J. Doubling the speed quadruples kinetic energy at the same mass."
+      },
+      {
+        "title": "Build an energy balance",
+        "teach": "A trolley starting from rest loses 40 J from its gravitational store. If 30 J appears as extra kinetic energy, the remaining 10 J has been transferred elsewhere.",
+        "try": "A different trolley loses 60 J of gravitational energy and gains 45 J of kinetic energy. Find the difference and suggest a destination.",
+        "check": "The difference is 15 J. Friction can transfer energy to the thermal stores of the trolley and track. The energy total is still conserved when the surroundings are included."
+      }
+    ]
+  },
+  {
+    "subject": "Mathematics",
+    "stage": "post16",
+    "title": "Model change with a derivative",
+    "lessons": [
+      {
+        "title": "Estimate a gradient",
+        "teach": "If displacement is s(t) = t² metres, the average rate from 2 to 3 seconds is (9 − 4) / (3 − 2) = 5 m/s. This is the gradient of a chord.",
+        "try": "Estimate the average rate from t = 2 to t = 2.1. Compare it with the one-second estimate.",
+        "check": "Displacement changes from 4 to 4.41 m in 0.1 s, giving 4.1 m/s. A shorter interval near two seconds gives a different average."
+      },
+      {
+        "title": "Take a limit",
+        "teach": "Starting at time t, the average rate over h seconds is ((t + h)² − t²) / h. For non-zero h this simplifies to 2t + h. Its limit as h tends to zero is 2t.",
+        "try": "Use the same difference quotient for s(t) = 3t². Find the instantaneous rate at t = 2.",
+        "check": "The quotient simplifies to 6t + 3h, tending to 6t. At two seconds the rate is 12 m/s."
+      },
+      {
+        "title": "Interpret a stationary point",
+        "teach": "For height y = 12t − 2t², the derivative is 12 − 4t. A stationary point occurs at t = 3; the gradient changes from positive to negative there.",
+        "try": "For y = 8t − t², find the time and height at the stationary point. Explain why it is a maximum.",
+        "check": "The derivative 8 − 2t vanishes at t = 4. Then y = 16. The gradient is positive before four and negative after, so height is maximal there."
+      }
+    ]
+  },
+  {
+    "subject": "Science",
+    "stage": "post16",
+    "title": "Calibrate an instrument",
+    "lessons": [
+      {
+        "title": "Build a calibration line",
+        "teach": "A model sensor gives 0.10 V at zero units of concentration and 0.50 V at 20 units. Assuming linearity, the slope is 0.020 V per unit and the intercept is 0.10 V.",
+        "try": "Estimate the concentration of an unknown with output 0.34 V using that line.",
+        "check": "Subtract the 0.10 V intercept, then divide 0.24 by 0.020. The estimate is 12 concentration units."
+      },
+      {
+        "title": "Use repeatability to qualify a result",
+        "teach": "Repeat measurements of the same sample can produce a range even under similar conditions. A range describes observed scatter; it does not account for every source of error.",
+        "try": "Three signals are 0.33, 0.34 and 0.35 V. Convert the lowest and highest to concentrations with the same calibration.",
+        "check": "The endpoints correspond to 11.5 and 12.5 units. This interval describes those repeat readings; a biased calibration could shift all three."
+      },
+      {
+        "title": "Check a calibration assumption",
+        "teach": "A straight line fitted over zero to 20 units may curve outside that range. A reading from a known check sample tests the fitted relationship without relying on an unknown.",
+        "try": "A 15-unit check sample repeatedly reads 0.46 V. Calculate the predicted output and describe one next step.",
+        "check": "The line predicts 0.10 + 0.020 × 15 = 0.40 V. Investigate the 0.06 V discrepancy using fresh reference values and checks at several concentrations before reporting unknowns."
+      }
+    ]
+  },
+  {
+    "subject": "Computing",
+    "stage": "post16",
+    "title": "Reason about search correctness",
+    "lessons": [
+      {
+        "title": "State a search invariant",
+        "teach": "For binary search using a half-open interval [lo, hi), a useful invariant is that any remaining occurrence of the target lies in that interval. Initially [0, n) covers the whole sorted array.",
+        "try": "For sorted values [3, 7, 12, 18, 25], lo = 0 and hi = 5. At mid = 2 the value is 12. The target is 18. Which interval remains?",
+        "check": "Keep [3, 5). Every value at or below index two is smaller than 18. The new interval still contains its possible location."
+      },
+      {
+        "title": "Show progress towards termination",
+        "teach": "When the middle value is below the target, set lo to mid + 1. Using lo = mid can leave the interval unchanged. For a one-element interval, mid can equal lo.",
+        "try": "Trace a search for 9 in [7] with lo = 0 and hi = 1. What happens under the two updates?",
+        "check": "The middle value 7 is too small. Updating lo to mid leaves [0, 1) unchanged. Updating to mid + 1 gives [1, 1), the empty interval, so search terminates."
+      },
+      {
+        "title": "Connect proof and cost",
+        "teach": "When the current interval is halved at each unsuccessful comparison, the number of iterations grows logarithmically. Correctness still depends on having sorted input and valid bounds.",
+        "try": "A colleague claims that doubling a sorted array doubles the worst-case comparison count. Respond using interval lengths, then give an input that breaks the ordering assumption.",
+        "check": "Halving lengths 16 → 8 → 4 → 2 → 1 takes only one more halving than starting at 8. Exact counts depend on implementation. In [9, 2, 5], discarding the left half after seeing 2 can lose the target 9."
+      }
+    ]
+  },
+  {
+    "subject": "Design and technology",
+    "stage": "post16",
+    "title": "Compare the whole life of a design",
+    "lessons": [
+      {
+        "title": "Choose a functional unit",
+        "teach": "A fair environmental comparison specifies the service provided. Comparing one single-use container with one reusable container overlooks repeated uses. A functional unit could be providing 100 deliveries.",
+        "try": "For two rival lamps, propose a functional unit that fixes both the light output and the duration.",
+        "check": "One possible unit is providing 800 lumens for 1,000 hours in the same setting. The comparison also needs a shared assumption about electricity supply."
+      },
+      {
+        "title": "Find a break-even use count",
+        "teach": "A model single-use package produces 0.12 kg CO₂e per delivery. A reusable one has 2.0 kg CO₂e upfront and 0.02 kg CO₂e per delivery for washing. These are illustrative figures.",
+        "try": "After how many deliveries are their modelled totals equal? Which has the lower total at 30 deliveries?",
+        "check": "Solve 0.12n = 2.0 + 0.02n to get n = 20. At 30, single-use totals 3.6 kg CO₂e and reusable totals 2.6 kg CO₂e."
+      },
+      {
+        "title": "Test a sensitive assumption",
+        "teach": "The reusable option only achieves the predicted saving when it returns for enough trips. Extra transport or early losses change the comparison.",
+        "try": "If the return trip adds 0.05 kg CO₂e per delivery to the reusable option, recalculate break-even and name one measurement worth collecting.",
+        "check": "Reusable emissions become 2.0 + 0.07n. Equating this with 0.12n gives 40 deliveries. Measure actual return distances or the number of uses before loss."
+      }
+    ]
+  },
+  {
+    "subject": "Geography",
+    "stage": "post16",
+    "title": "Test a spatial comparison",
+    "lessons": [
+      {
+        "title": "Choose a denominator",
+        "teach": "A map of raw counts can mainly reflect population size. If a district has 20 bus stops and 10,000 residents, its rate is two stops per thousand residents.",
+        "try": "District A has 48 stops for 24,000 people. B has 30 stops for 10,000. Compare their counts and rates.",
+        "check": "A has more stops in total. A has two stops per thousand residents while B has three, so B has the higher population-based rate."
+      },
+      {
+        "title": "Aggregate without losing the weights",
+        "teach": "Rates should be combined using their denominators. For the two districts, add all stops and all people before dividing, since the populations differ.",
+        "try": "Calculate the combined stops per thousand for A and B and compare it with the unweighted mean of two and three.",
+        "check": "78 stops for 34,000 residents gives about 2.29 per thousand. The unweighted mean is 2.5 and gives the smaller district as much influence as the larger one."
+      },
+      {
+        "title": "Question the spatial unit",
+        "teach": "A district-wide rate cannot show how far any household must travel. A boundary might place a stop immediately outside the district containing the people who use it.",
+        "try": "Design one additional measure that better captures access for people travelling on foot. What data would it need?",
+        "check": "For example, calculate the share of residents within a ten-minute walk of a served stop. Use population locations, walkable street links, crossing times and stop/service data on both sides of boundaries."
+      }
+    ]
+  },
+  {
+    "subject": "Astronomy",
+    "stage": "ks4",
+    "title": "Read an orbit from observations",
+    "lessons": [
+      {
+        "title": "Model phases of the Moon",
+        "teach": "The Sun illuminates about half the Moon at any time. The phase depends on how much of that lit half faces an observer on Earth. Earth’s shadow usually has no role in the normal sequence of phases.",
+        "try": "At first quarter we see half the Moon’s disc lit. Has the Sun stopped illuminating the far half of the Moon? Explain what the observer sees.",
+        "check": "The Sun still illuminates about half the sphere. At this angle we see part of the lit hemisphere and part of the dark hemisphere."
+      },
+      {
+        "title": "Estimate a phase interval",
+        "teach": "One cycle from new Moon to the next averages about 29.5 days. For a simple estimate, a quarter of this time separates successive major phases.",
+        "try": "From first quarter to full Moon, roughly how long would you expect to wait? Why is this an estimate?",
+        "check": "A quarter of 29.5 is about 7.4 days. The orbit is not uniform in speed, so the actual interval varies."
+      },
+      {
+        "title": "Distinguish phases from eclipses",
+        "teach": "A lunar eclipse occurs near full Moon when the Moon passes through Earth’s shadow. The Moon’s orbital plane is tilted relative to Earth’s orbital plane, so alignment is often incomplete.",
+        "try": "Someone predicts a lunar eclipse every full Moon. Use the tilt to explain why that prediction fails.",
+        "check": "Most full Moons pass above or below Earth’s shadow. An eclipse requires the full Moon to be close enough to a crossing of the two orbital planes."
+      }
+    ]
+  },
+  {
+    "subject": "Geology",
+    "stage": "ks4",
+    "title": "Reconstruct the order of geological events",
+    "lessons": [
+      {
+        "title": "Read a stack of beds",
+        "teach": "In an undisturbed sequence of sedimentary beds, a lower bed was deposited before the one above it. The principle gives relative order without a calendar age.",
+        "try": "In an upright section, sandstone lies below shale, which lies below limestone. Order the deposits from oldest to youngest.",
+        "check": "Sandstone, shale, limestone. This assumes the beds have not been overturned."
+      },
+      {
+        "title": "Use a cross-cutting feature",
+        "teach": "An igneous dyke cuts across pre-existing rock. If it crosses sandstone and shale, it must be younger than both. An uncut layer deposited across the eroded dyke top can be younger still.",
+        "try": "A dyke cuts beds A and B. Erosion levels the beds and dyke, then bed C covers all three. Order intrusion, erosion and deposition of C.",
+        "check": "The dyke intruded first, erosion cut its top next, and C was deposited last. The cross-cut and covering relationships provide the evidence."
+      },
+      {
+        "title": "Recognise an unconformity",
+        "teach": "Tilted beds beneath flat younger beds can record missing time. The older deposits were tilted and eroded before younger sediment was laid across the surface.",
+        "try": "Describe a sequence that would produce tilted sandstone, an uneven surface cutting it and a horizontal conglomerate above. Can you calculate the missing years from this alone?",
+        "check": "Deposit sandstone, tilt it, erode its surface, then deposit conglomerate. The relationships order the events, but additional dating evidence is needed to estimate the time gap."
+      }
+    ]
+  },
+  {
+    "subject": "Statistics",
+    "stage": "ks4",
+    "title": "Estimate a proportion from a sample",
+    "lessons": [
+      {
+        "title": "Choose a sampling method",
+        "teach": "A school wants the proportion of all pupils who cycle in. Asking only cyclists at the bike shed would favour one answer. Randomly sampling a whole-school list can include non-cyclists.",
+        "try": "Suggest a sampling method for a school with five year groups that gives each year group representation.",
+        "check": "Use a stratified sample: split the list by year group and sample randomly within each, ideally in proportion to group size."
+      },
+      {
+        "title": "Scale the sample estimate",
+        "teach": "If 18 of 90 sampled pupils cycle, the sample proportion is 18/90 = 0.20. Multiplying by a population of 600 gives an estimate of 120 cycling pupils.",
+        "try": "In another random sample, 24 of 80 walk. Estimate how many of 500 pupils walk.",
+        "check": "The sample proportion is 0.30. Multiplying by 500 gives an estimate of 150 pupils."
+      },
+      {
+        "title": "Explain sampling variation",
+        "teach": "Different random samples can produce different proportions even when the population is unchanged. A larger random sample usually gives a more precise estimate; it does not fix systematic exclusion.",
+        "try": "A second sample of 80 gives 28 walkers. Compare its estimate for 500 pupils with the earlier estimate. Does the difference prove that travel habits changed?",
+        "check": "28/80 is 0.35, giving 175 pupils, 25 above the first estimate. Sampling variation alone could explain the difference."
+      }
+    ]
+  },
+  {
+    "subject": "Engineering",
+    "stage": "ks4",
+    "title": "Check a simple beam model",
+    "lessons": [
+      {
+        "title": "Balance vertical forces",
+        "teach": "A model shelf at rest has two supports. Upward reactions together balance the downward load. For an ideal symmetrical arrangement with a centred 20 N load and negligible shelf weight, each support carries 10 N.",
+        "try": "Use the same model with a centred 60 N load. What vertical reaction is there at each support?",
+        "check": "Each upward reaction is 30 N. They sum to 60 N and symmetry makes them equal."
+      },
+      {
+        "title": "Balance turning effects",
+        "teach": "Moment equals force times perpendicular distance from a pivot. A 10 N force acting at right angles 0.4 m away produces 4 N m.",
+        "try": "A simply supported beam is 1 m long. A 40 N point load is 0.25 m from the left support. Take moments about the left support to find the right reaction.",
+        "check": "The load moment is 40 × 0.25 = 10 N m. The right reaction acts 1 m away, so it must be 10 N upward."
+      },
+      {
+        "title": "Test assumptions",
+        "teach": "For the off-centre 40 N load, vertical force balance gives a 30 N left reaction. Real beams can have significant self-weight, unlike this simple calculation.",
+        "try": "Now add a 20 N beam weight acting at the centre. Find both new support reactions under the same point load.",
+        "check": "Moments about the left support total 40 × 0.25 + 20 × 0.5 = 20 N m. The right reaction is 20 N. The left reaction is 60 − 20 = 40 N."
+      }
+    ]
+  },
+  {
+    "subject": "Electronics",
+    "stage": "ks4",
+    "title": "Model a low-voltage sensor on paper",
+    "lessons": [
+      {
+        "title": "Use the resistor model",
+        "teach": "Across an ideal resistor, V = IR. A 1,000 Ω resistor with 3 V across it draws 0.003 A, or 3 mA. All circuits in this course are paper models.",
+        "try": "Calculate the current through an ideal 2,000 Ω resistor with 6 V across it.",
+        "check": "I = V / R = 6/2,000 = 0.003 A, so the current is 3 mA."
+      },
+      {
+        "title": "Model a potential divider",
+        "teach": "Two series resistors carry the same current. Two equal 1 kΩ resistors across an ideal 6 V supply share the voltage equally when nothing else draws current from their junction.",
+        "try": "Replace the upper resistor with 2 kΩ and keep the lower at 1 kΩ. Find the unloaded output measured across the lower resistor.",
+        "check": "The series total is 3 kΩ and the current is 2 mA. Across the lower resistor the output is 0.002 × 1,000 = 2 V."
+      },
+      {
+        "title": "Interpret a sensor output",
+        "teach": "An LDR’s resistance usually decreases as light increases. In an unloaded divider with a fixed upper resistor and an LDR below it, the output across the LDR falls as it becomes brighter.",
+        "try": "With a 6 V supply and a 1 kΩ upper resistor, compare output when the LDR is 2 kΩ and when it is 0.5 kΩ.",
+        "check": "At 2 kΩ the lower share is two thirds, giving 4 V. At 0.5 kΩ the lower share is one third, giving 2 V. The brighter condition has the lower output."
+      }
+    ]
+  },
+  {
+    "subject": "Biology",
+    "stage": "post16",
+    "title": "Model inheritance in a population",
+    "lessons": [
+      {
+        "title": "Predict a dihybrid ratio",
+        "teach": "A dihybrid cross tracks two genes at once. For pea plants RrYy × RrYy, where R (round) and Y (yellow) are dominant, the four phenotype classes appear in the ratio 9 round yellow : 3 round green : 3 wrinkled yellow : 1 wrinkled green. With 160 offspring the expected counts are 90, 30, 30 and 10. This mirrors AP Biology's heredity and natural-selection units.",
+        "try": "In a cross AaBb × AaBb with independent assortment, 320 offspring are counted. Find the expected number in each of the four phenotype classes.",
+        "check": "The ratio is 9 : 3 : 3 : 1, so each sixteenth is 20. The expected counts are 180, 60, 60 and 20. Independent assortment lets the two genes be combined this way."
+      },
+      {
+        "title": "Apply Hardy–Weinberg equilibrium",
+        "teach": "For a gene with two alleles, let p be the frequency of the dominant allele and q the recessive, with p + q = 1. In a large, randomly mating population with no selection, mutation or migration, genotype frequencies are p² + 2pq + q² = 1. If 16% show the recessive phenotype then q² = 0.16, so q = 0.4 and p = 0.6.",
+        "try": "In a population 9% show a recessive condition. Assuming Hardy–Weinberg equilibrium, find q, p and the percentage of carriers (heterozygotes).",
+        "check": "q² = 0.09 gives q = 0.3 and p = 0.7. Carriers are 2pq = 2 × 0.7 × 0.3 = 0.42, so 42% are carriers. The equilibrium assumptions must hold for this estimate."
+      },
+      {
+        "title": "Test a ratio with chi-squared",
+        "teach": "The chi-squared statistic χ² = Σ (observed − expected)² / expected measures how far counts stray from a predicted ratio. For a 9 : 3 : 3 : 1 prediction with 160 offspring, expected counts are 90, 30, 30, 10. Observed 88, 32, 28, 12 give χ² = 4/90 + 4/30 + 4/30 + 4/10 ≈ 0.71.",
+        "try": "Using the same expected counts (90, 30, 30, 10), calculate χ² for observed counts 95, 25, 32, 8. With 3 degrees of freedom the critical value at p = 0.05 is 7.82; is the difference significant?",
+        "check": "χ² = 25/90 + 25/30 + 4/30 + 4/10 ≈ 0.278 + 0.833 + 0.133 + 0.400 = 1.64. Since 1.64 < 7.82 the difference is not significant; the data are consistent with 9 : 3 : 3 : 1."
+      }
+    ]
+  },
+  {
+    "subject": "Chemistry",
+    "stage": "post16",
+    "title": "Quantify amount, energy and rate",
+    "lessons": [
+      {
+        "title": "Calculate a theoretical and percentage yield",
+        "teach": "When calcium carbonate decomposes, CaCO₃ → CaO + CO₂. The relative formula masses are 100 for CaCO₃ and 56 for CaO, so 10.0 g of CaCO₃ is 0.100 mol and could give 0.100 mol × 56 = 5.60 g of CaO. Percentage yield compares the actual mass with this theoretical maximum. This stoichiometry matches AP Chemistry's chemical-reactions unit.",
+        "try": "Heating 25.0 g of CaCO₃ produces 11.2 g of CaO. Calculate the theoretical yield and the percentage yield.",
+        "check": "25.0 g is 0.250 mol, giving a theoretical 0.250 × 56 = 14.0 g of CaO. The percentage yield is 11.2 / 14.0 × 100 = 80.0%. A yield below 100% can reflect incomplete reaction or loss on transfer."
+      },
+      {
+        "title": "Calculate an enthalpy change",
+        "teach": "In a simple calorimetry experiment the heat released is q = m c ΔT, using the mass of water m, its specific heat capacity c = 4.18 J g⁻¹ K⁻¹ and the temperature rise ΔT. For 100 g of water rising 10.0 °C, q = 100 × 4.18 × 10.0 = 4180 J = 4.18 kJ. If 0.0200 mol of fuel burned, the molar enthalpy change is ΔH = −q / n = −209 kJ mol⁻¹. Such combustion is teacher-led, with eye protection and a heatproof mat.",
+        "try": "Burning 0.0500 mol of a fuel warms 200 g of water by 15.0 °C. Calculate q in kJ and ΔH in kJ mol⁻¹, assuming no heat loss.",
+        "check": "q = 200 × 4.18 × 15.0 = 12540 J = 12.54 kJ. ΔH = −12.54 / 0.0500 = −250.8 kJ mol⁻¹, about −251 kJ mol⁻¹. The negative sign shows the reaction is exothermic."
+      },
+      {
+        "title": "Deduce a rate equation",
+        "teach": "The rate equation rate = k[A]ᵐ links rate to concentration, where m is the order in A. Doubling [A] and seeing the rate quadruple means m = 2. From rate = 0.002 mol dm⁻³ s⁻¹ at [A] = 0.10 mol dm⁻³, k = 0.002 / 0.10² = 0.20 mol⁻¹ dm³ s⁻¹. Kinetics of this kind is covered in AP Chemistry's kinetics unit.",
+        "try": "When [A] rises from 0.10 to 0.30 mol dm⁻³ the rate rises from 0.002 to 0.018 mol dm⁻³ s⁻¹. Find the order in A and the value of k with its units.",
+        "check": "Tripling [A] multiplies the rate by 9 = 3², so the order is 2. k = 0.002 / 0.10² = 0.20 mol⁻¹ dm³ s⁻¹. Checking: 0.20 × 0.30² = 0.018, as observed."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "stage": "post16",
+    "title": "Model motion with forces and energy",
+    "lessons": [
+      {
+        "title": "Use the constant-acceleration equations",
+        "teach": "For uniform acceleration the equations v = u + at and s = ut + ½at² connect velocity, displacement and time. A ball thrown upward at 19.62 m/s decelerates at g = 9.81 m/s², so it reaches its highest point after t = 19.62 / 9.81 = 2.00 s, rising s = 19.62 × 2.00 − ½ × 9.81 × 2.00² = 19.62 m. This algebra-based mechanics mirrors AP Physics 1.",
+        "try": "A stone is dropped from rest and falls for 3.00 s. Taking g = 9.81 m/s² and ignoring air resistance, find its speed and the distance fallen.",
+        "check": "v = 0 + 9.81 × 3.00 = 29.43 m/s and s = ½ × 9.81 × 3.00² = 44.145 m, about 44.1 m. Both follow from u = 0."
+      },
+      {
+        "title": "Apply Newton's laws and momentum",
+        "teach": "Newton's second law gives F = ma, and momentum p = mv is conserved in a collision with no external force. A 2.0 kg trolley moving at 3.0 m/s couples to a stationary 1.0 kg trolley; the combined 3.0 kg moves at v = (2.0 × 3.0) / 3.0 = 2.0 m/s. Kinetic energy falls from 9.0 J to 6.0 J, so 3.0 J is dissipated.",
+        "try": "A 1500 kg car at 20 m/s collides and sticks to a stationary 500 kg car. Find their common speed and the kinetic energy lost.",
+        "check": "Momentum 1500 × 20 = 30000 kg m/s is shared by 2000 kg, giving 15 m/s. Kinetic energy falls from ½ × 1500 × 20² = 300000 J to ½ × 2000 × 15² = 225000 J, a loss of 75000 J (75 kJ)."
+      },
+      {
+        "title": "Relate work, energy and power",
+        "teach": "Work done against gravity is E = mgh, and power is the rate of transfer P = E / t. Lifting a 50 kg load through 4.0 m needs E = 50 × 9.81 × 4.0 = 1962 J; doing it in 8.0 s requires P = 1962 / 8.0 = 245 W. Efficiency is useful output power divided by input power.",
+        "try": "A motor lifts a 120 kg load through 3.0 m in 6.0 s. Calculate the useful power output. If the motor draws 800 W, find its efficiency.",
+        "check": "E = 120 × 9.81 × 3.0 = 3531.6 J, so P = 3531.6 / 6.0 = 588.6 W. Efficiency = 588.6 / 800 × 100 ≈ 73.6%. The rest is lost mainly as heat and sound."
+      }
+    ]
+  },
+  {
+    "subject": "Mathematics",
+    "stage": "post16",
+    "title": "Accumulate change with an integral",
+    "lessons": [
+      {
+        "title": "Reverse a derivative",
+        "teach": "Integration reverses differentiation. The power rule gives ∫xⁿ dx = xⁿ⁺¹/(n + 1) + C for n ≠ −1, where C is an arbitrary constant. So ∫(6x² + 4x) dx = 2x³ + 2x² + C; differentiating returns 6x² + 4x. Antiderivatives of this kind are the start of AP Calculus AB.",
+        "try": "Find ∫(3x² − 2x + 5) dx, and check your answer by differentiating it.",
+        "check": "∫(3x² − 2x + 5) dx = x³ − x² + 5x + C. Differentiating gives 3x² − 2x + 5, confirming the result. The constant C is needed because any constant differentiates to zero."
+      },
+      {
+        "title": "Evaluate a definite integral",
+        "teach": "The definite integral ∫ₐᵇ f(x) dx = F(b) − F(a), where F is any antiderivative; this is the Fundamental Theorem of Calculus. It gives the signed area under the curve. For example ∫₁³ 2x dx = [x²]₁³ = 9 − 1 = 8, matching the trapezium area ½(2 + 6) × 2 = 8.",
+        "try": "Evaluate ∫₀² 3x² dx and interpret it as an area.",
+        "check": "∫₀² 3x² dx = [x³]₀² = 8 − 0 = 8. Since 3x² ≥ 0 on [0, 2], this is the area under the curve, 8 square units."
+      },
+      {
+        "title": "Find a volume of revolution",
+        "teach": "Rotating y = f(x) about the x-axis from a to b sweeps a solid of volume V = π∫ₐᵇ y² dx (the disk method). For y = x from 0 to 3, V = π∫₀³ x² dx = π[x³/3]₀³ = 9π ≈ 28.3 cubic units, which agrees with the cone formula ⅓πr²h = ⅓π × 9 × 3 = 9π. Disk-method volumes appear in AP Calculus AB; BC extends integration further.",
+        "try": "The line y = 2x from x = 0 to x = 2 is rotated about the x-axis. Find the volume of the solid, leaving π in your answer, and check it against the cone formula.",
+        "check": "V = π∫₀² (2x)² dx = π∫₀² 4x² dx = π[4x³/3]₀² = 32π/3 ≈ 33.5 cubic units. The cone has r = 4 and h = 2, so ⅓π × 16 × 2 = 32π/3, confirming the answer."
+      }
+    ],
+    "id": "post16/Mathematics/accumulate-change-with-an-integral"
+  },
+  {
+    "subject": "Mathematics",
+    "stage": "ks4",
+    "title": "Tackle higher-tier exam questions",
+    "lessons": [
+      {
+        "title": "Solve a linear–quadratic pair",
+        "teach": "To solve a linear equation with a quadratic, substitute the linear expression into the quadratic. For y = x + 1 and x² + y² = 25, substitution gives x² + (x + 1)² = 25, so 2x² + 2x − 24 = 0, or x² + x − 12 = 0. Factorising, (x + 4)(x − 3) = 0, giving x = 3 or x = −4. This is a standard higher-tier skill across AQA, Edexcel and OCR.",
+        "try": "Solve y = x − 2 together with x² + y² = 10. Give both solution pairs.",
+        "check": "Substituting gives x² + (x − 2)² = 10, so 2x² − 4x − 6 = 0, or x² − 2x − 3 = 0. Factorising (x − 3)(x + 1) = 0 gives x = 3, y = 1 or x = −1, y = −3. Both satisfy x² + y² = 10."
+      },
+      {
+        "title": "Use the sine and cosine rules",
+        "teach": "For a triangle with sides a, b, c opposite angles A, B, C, the cosine rule is a² = b² + c² − 2bc cos A and the area is ½bc sin A. With b = 7, c = 8 and A = 60°, a² = 49 + 64 − 2 × 7 × 8 × 0.5 = 57, so a = √57 ≈ 7.55, and the area is ½ × 7 × 8 × sin 60° = 14√3 ≈ 24.2 square units.",
+        "try": "A triangle has sides 6 cm and 8 cm with an included angle of 30°. Find the third side and the area, giving answers to 3 significant figures.",
+        "check": "a² = 36 + 64 − 2 × 6 × 8 × cos 30° = 100 − 83.14 = 16.86, so a ≈ 4.11 cm. Area = ½ × 6 × 8 × sin 30° = 12.0 cm². The cosine rule finds the side; ½bc sin A finds the area."
+      },
+      {
+        "title": "Calculate probabilities without replacement",
+        "teach": "When items are not replaced, the second probability depends on the first. A bag holds 5 red and 3 blue counters; P(two reds) = 5/8 × 4/7 = 20/56 = 5/14. A tree diagram keeps the branches clear, and the probabilities on each pair of branches multiply.",
+        "try": "A bag holds 4 green and 6 yellow beads. Two are drawn without replacement. Find the probability that both are green, and the probability of one of each colour.",
+        "check": "P(two green) = 4/10 × 3/9 = 12/90 = 2/15. P(one of each) = P(GY) + P(YG) = 4/10 × 6/9 + 6/10 × 4/9 = 24/90 + 24/90 = 48/90 = 8/15. The three outcomes (GG, one each, YY) sum to 1."
+      }
+    ],
+    "id": "ks4/Mathematics/tackle-higher-tier-exam-questions"
+  },
+  {
+    "subject": "Biology",
+    "stage": "ks4",
+    "title": "Predict inheritance and population growth",
+    "lessons": [
+      {
+        "title": "Use a Punnett square",
+        "teach": "A monohybrid cross between two heterozygotes (Aa × Aa) gives genotypes AA, Aa, Aa, aa — a 3 : 1 ratio of dominant to recessive phenotype. If a recessive condition such as cystic fibrosis needs two recessive alleles, two carrier parents have a 1 in 4 (25%) chance of an affected child. This is core GCSE genetics across AQA, Edexcel and OCR.",
+        "try": "Two parents are both carriers (Ff) for a recessive condition. Use a Punnett square to find the probability of an affected child and the probability of a carrier child.",
+        "check": "The cross Ff × Ff gives FF, Ff, Ff, ff. The affected (ff) probability is 1/4 = 25%. Carriers (Ff) are 2/4 = 50%. Each pregnancy is independent, so these probabilities do not change with earlier children."
+      },
+      {
+        "title": "Read a pedigree for a recessive condition",
+        "teach": "A pedigree chart tracks a condition through generations. For a recessive allele, unaffected parents can have an affected child only if both are carriers. Squares are male, circles female; shaded symbols show the condition. Two carrier parents again give a 25% chance per child, and an unaffected child of carriers has a 2/3 chance of being a carrier.",
+        "try": "In a pedigree, two unaffected parents have a child with a recessive condition. What must the parents' genotypes be? If they have another unaffected child, what is the probability that child is a carrier?",
+        "check": "Both parents must be heterozygous carriers (Aa). Among unaffected offspring the genotypes are AA, Aa, Aa, so the probability of being a carrier is 2/3. The affected aa child is excluded once we know the child is unaffected."
+      },
+      {
+        "title": "Model bacterial growth",
+        "teach": "Bacteria reproduce by binary fission, doubling each generation. Starting from one cell that divides every 20 minutes, after 2 hours (6 divisions) there are 2⁶ = 64 cells. This exponential growth is why infections can spread quickly, and it links to GCSE maths skills on powers.",
+        "try": "A culture starts with 100 bacteria that double every 30 minutes. How many are present after 3 hours? Show the number of divisions.",
+        "check": "3 hours is 180 minutes, so 180 / 30 = 6 divisions. The population is 100 × 2⁶ = 100 × 64 = 6400 bacteria. Growth is exponential, not linear."
+      }
+    ],
+    "id": "ks4/Biology/predict-inheritance-and-population-growth"
+  },
+  {
+    "subject": "Chemistry",
+    "stage": "ks4",
+    "title": "Explain rates, energy and equilibrium",
+    "lessons": [
+      {
+        "title": "Explain changes in reaction rate",
+        "teach": "Reactions happen when particles collide with enough energy (the activation energy). Increasing temperature, concentration, pressure (for gases) or surface area raises the collision frequency or energy, speeding the reaction; a catalyst lowers the activation energy. Mean rate can be found as quantity of product / time, e.g. 50 cm³ of gas in 25 s gives 2 cm³/s.",
+        "try": "A reaction produces 60 cm³ of gas in the first 30 s and 90 cm³ in total after 60 s. Calculate the mean rate over the first 30 s and over the whole 60 s, and explain why the rate falls.",
+        "check": "First 30 s: 60 / 30 = 2 cm³/s. Whole 60 s: 90 / 60 = 1.5 cm³/s. The rate falls as reactants are used up, so collisions become less frequent."
+      },
+      {
+        "title": "Calculate an energy change from bonds",
+        "teach": "Breaking bonds absorbs energy and making bonds releases it. For H₂ + Cl₂ → 2HCl, bonds broken are H–H (436) and Cl–Cl (242), totalling 678 kJ/mol; bonds made are 2 × H–Cl (431) = 862 kJ/mol. The energy change is 678 − 862 = −184 kJ/mol, so the reaction is exothermic.",
+        "try": "For N₂ + 3H₂ → 2NH₃, use bond energies N≡N 945, H–H 436 and N–H 391 kJ/mol to calculate the energy change and state whether it is exothermic or endothermic.",
+        "check": "Broken: 945 + 3 × 436 = 945 + 1308 = 2253 kJ/mol. Made: 2 × 3 × 391 = 6 × 391 = 2346 kJ/mol. Change = 2253 − 2346 = −93 kJ/mol, exothermic. This is the Haber process, run at about 450 °C and 200 atm with an iron catalyst."
+      },
+      {
+        "title": "Predict shifts in equilibrium",
+        "teach": "In a reversible reaction at dynamic equilibrium, forward and reverse rates are equal. Le Chatelier's principle says the system opposes a change: raising temperature favours the endothermic direction, raising pressure favours the side with fewer gas molecules. For N₂ + 3H₂ ⇌ 2NH₃ (exothermic forward), high pressure raises yield but low temperature would slow the rate, so a compromise is used.",
+        "try": "For the exothermic reaction 2SO₂ + O₂ ⇌ 2SO₃, predict the effect on the yield of SO₃ of (a) increasing pressure and (b) increasing temperature. Explain each.",
+        "check": "(a) Increasing pressure shifts to the side with fewer gas molecules (3 → 2), raising SO₃ yield. (b) Increasing temperature favours the endothermic (reverse) direction, lowering SO₃ yield. A catalyst speeds attainment of equilibrium but does not change the yield."
+      }
+    ],
+    "id": "ks4/Chemistry/explain-rates-energy-and-equilibrium"
+  },
+  {
+    "subject": "Physics",
+    "stage": "ks4",
+    "title": "Solve circuit and wave problems",
+    "lessons": [
+      {
+        "title": "Analyse series and parallel circuits",
+        "teach": "Ohm's law is V = IR. In series, resistances add (R = R₁ + R₂) and the current is the same everywhere; in parallel, 1/R = 1/R₁ + 1/R₂ and the voltage across each branch is the same. For 4 Ω and 6 Ω in series across 12 V, R = 10 Ω and I = 12 / 10 = 1.2 A.",
+        "try": "Two resistors, 6 Ω and 3 Ω, are connected in parallel across a 12 V supply. Find the combined resistance and the total current from the supply.",
+        "check": "1/R = 1/6 + 1/3 = 1/6 + 2/6 = 3/6, so R = 2 Ω. Total current I = 12 / 2 = 6 A. The parallel combination is less than either resistor, and the branch currents (2 A and 4 A) add to 6 A."
+      },
+      {
+        "title": "Calculate electrical power and cost",
+        "teach": "Electrical power is P = VI = I²R, and energy transferred is E = Pt. In kilowatt-hours, E (kWh) = power (kW) × time (h). A 2 kW heater run for 3 h uses 6 kWh; at 30p per kWh that costs 6 × 30 = 180p = £1.80. The kilowatt-hour is the unit on electricity bills.",
+        "try": "A 1.5 kW appliance runs for 4 hours. Calculate the energy in kWh and the cost at 25p per kWh. Also find its current on a 230 V supply.",
+        "check": "E = 1.5 × 4 = 6 kWh; cost = 6 × 25 = 150p = £1.50. Current I = P / V = 1500 / 230 ≈ 6.52 A. Power in watts is used with volts to find current."
+      },
+      {
+        "title": "Use the wave equation",
+        "teach": "Wave speed, frequency and wavelength are linked by v = fλ. For a water wave of frequency 2 Hz and wavelength 0.5 m, v = 2 × 0.5 = 1 m/s. All electromagnetic waves travel at 3 × 10⁸ m/s in a vacuum, so a 100 MHz radio wave has λ = 3 × 10⁸ / 1 × 10⁸ = 3 m.",
+        "try": "A sound wave has frequency 500 Hz and wavelength 0.68 m. Find its speed. A different electromagnetic wave has wavelength 0.02 m; find its frequency.",
+        "check": "Sound: v = 500 × 0.68 = 340 m/s, a typical speed of sound in air. EM wave: f = v / λ = 3 × 10⁸ / 0.02 = 1.5 × 10¹⁰ Hz (15 GHz). The same equation works for all waves."
+      }
+    ],
+    "id": "ks4/Physics/solve-circuit-and-wave-problems"
+  },
+  {
+    "subject": "Computing",
+    "stage": "ks4",
+    "title": "Trace programs and represent data",
+    "lessons": [
+      {
+        "title": "Complete a trace table",
+        "teach": "A trace table records variable values as a program runs, line by line. For a loop that sets total = 0 then adds each integer from 1 to 5, total takes the values 1, 3, 6, 10, 15. Tracing by hand is a reliable way to spot logic errors and is examined across AQA, OCR and Edexcel GCSE Computer Science.",
+        "try": "Trace this pseudocode and give the final value of total: total = 0; for i = 1 to 4: total = total + i * i. Show total after each iteration.",
+        "check": "i = 1: total = 1; i = 2: total = 1 + 4 = 5; i = 3: total = 5 + 9 = 14; i = 4: total = 14 + 16 = 30. The final value is 30, the sum of the first four square numbers."
+      },
+      {
+        "title": "Convert between number bases",
+        "teach": "Binary is base 2 and hexadecimal is base 16. The binary number 101101 is 32 + 8 + 4 + 1 = 45 in denary; the hex number 2F is 2 × 16 + 15 = 47. Each hex digit maps to four binary bits, so 2F = 0010 1111. File sizes use bits and bytes: an 800 × 600 image at 24 bits per pixel needs 800 × 600 × 24 = 11,520,000 bits = 1,440,000 bytes (1.44 MB, taking 1 MB = 1,000,000 bytes).",
+        "try": "Convert the binary number 110110 to denary and to hexadecimal. Then calculate the file size in bytes of a 1024 × 768 image at 8 bits per pixel.",
+        "check": "110110 = 32 + 16 + 4 + 2 = 54 in denary; 54 = 3 × 16 + 6, so 36 in hex (0011 0110). Image size = 1024 × 768 × 8 bits = 6,291,456 bits = 786,432 bytes (768 KiB, since 1024 × 768 = 786,432 pixels at 1 byte each)."
+      },
+      {
+        "title": "Evaluate a logic circuit",
+        "teach": "Logic gates combine binary inputs: AND outputs 1 only if both inputs are 1; OR outputs 1 if at least one is 1; NOT inverts. For inputs A = 1, B = 0, C = 0, the expression (A AND B) OR (NOT C) is (1 AND 0) OR (NOT 0) = 0 OR 1 = 1. Truth tables list every input combination.",
+        "try": "Evaluate (A OR B) AND (NOT C) for A = 0, B = 1, C = 0, and for A = 1, B = 1, C = 1. Show the intermediate gate outputs.",
+        "check": "For A=0,B=1,C=0: A OR B = 1, NOT C = 1, so 1 AND 1 = 1. For A=1,B=1,C=1: A OR B = 1, NOT C = 0, so 1 AND 0 = 0. The output is 1 only when at least one of A,B is 1 and C is 0."
+      }
+    ],
+    "id": "ks4/Computing/trace-programs-and-represent-data"
+  },
+  {
+    "subject": "Mathematics",
+    "stage": "post16",
+    "title": "Prepare for the SAT and ACT (US)",
+    "lessons": [
+      {
+        "title": "Solve linear systems in context",
+        "teach": "The SAT's Heart of Algebra section tests linear equations and systems in real US contexts. A taxi charges $3.00 to start plus $2.50 per mile, so cost C = 3 + 2.5m. With $28.00, 2.5m = 25 gives m = 10 miles. The ACT covers the same algebra under its elementary and intermediate algebra categories.",
+        "try": "A rideshare charges a $4.00 base fare plus $1.75 per mile. You have $25.00. Write the cost equation and find the greatest whole number of miles you can travel.",
+        "check": "C = 4 + 1.75m. Setting 4 + 1.75m ≤ 25 gives 1.75m ≤ 21, so m ≤ 12. The greatest whole number of miles is 12, costing 4 + 1.75 × 12 = $25.00 exactly."
+      },
+      {
+        "title": "Analyze percentages and averages",
+        "teach": "The SAT's Problem Solving and Data Analysis section uses percentages, ratios and statistics. Percent change is (new − old) / old × 100: a jacket falling from $80 to $60 is a 20/80 × 100 = 25% decrease. The mean of 72, 85, 90, 68 and 80 is 395 / 5 = 79. The ACT tests the same ideas in its data-analysis questions.",
+        "try": "A phone plan rises from $50 to $65 per month. Find the percent increase. Then find the mean and median of the five test scores 88, 72, 95, 80, 85.",
+        "check": "Percent increase = (65 − 50) / 50 × 100 = 15/50 × 100 = 30%. Ordered scores: 72, 80, 85, 88, 95; the median is 85 and the mean is 420 / 5 = 84. Mean and median can differ when data are skewed."
+      },
+      {
+        "title": "Work with quadratics and functions",
+        "teach": "The SAT's Passport to Advanced Math section covers quadratics and functions. The equation x² − 5x + 6 = 0 factors as (x − 2)(x − 3) = 0, giving roots x = 2 and x = 3; the vertex is at x = 2.5, y = −0.25. The ACT adds plane geometry and trigonometry, while AP courses such as AP Calculus AB/BC are separate subject-specific exams rather than admissions tests.",
+        "try": "Solve x² − 7x + 12 = 0 and find the coordinates of the vertex of y = x² − 7x + 12. State whether the vertex is a minimum or a maximum.",
+        "check": "Factoring (x − 3)(x − 4) = 0 gives roots x = 3 and x = 4. The vertex is at x = 3.5, y = 3.5² − 7 × 3.5 + 12 = 12.25 − 24.5 + 12 = −0.25, so (3.5, −0.25). Since the x² coefficient is positive, it is a minimum."
+      }
+    ],
+    "id": "post16/Mathematics/prepare-for-the-sat-and-act-us"
+  }
+]

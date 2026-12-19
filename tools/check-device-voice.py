@@ -1,0 +1,137 @@
+"""Exercise read-aloud voice selection without depending on an installed OS voice."""
+import argparse
+from pathlib import Path
+import shutil
+from playwright.sync_api import sync_playwright
+
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--page', type=Path, default=Path(__file__).resolve().parents[1] / 'index.html')
+parser.add_argument('--native', action='store_true', help='Also speak the puzzle using an installed English voice')
+parser.add_argument('--port', type=int, help='Also simulate unavailable loopback speech')
+args = parser.parse_args()
+mock = """
+window.SpeechSynthesisUtterance = class {constructor(text) {this.text = text;}};
+window.calls = [];
+window.voiceList = [];
+window.change = voices => {
+  window.voiceList = voices;
+  speechSynthesis.dispatchEvent(new Event('voiceschanged'));
+};
+window.remote = {lang:'en-GB',localService:false,default:true};
+window.offline = {lang:'en-US',localService:true};
+window.uk = {lang:'en_GB',localService:true};
+speechSynthesis.getVoices = () => voiceList;
+speechSynthesis.cancel = () => {};
+speechSynthesis.speak = u => calls.push(u);
+"""
+
+
+def puzzle(url):
+    page.goto(url + '#meet-teachers')
+    page.click('#welcome-skip')
+    page.click('#choose-teacher')
+    page.click('#teachers [data-teacher=Maya]')
+    page.click('#teacher-game')
+
+
+with sync_playwright() as pw:
+    browser = pw.chromium.launch(executable_path=shutil.which('chromium'),
+                                 args=['--use-fake-device-for-media-stream','--use-fake-ui-for-media-stream'])
+    page = browser.new_page()
+    page.add_init_script(mock)
+    errors = []
+    page.on('pageerror', lambda exc: errors.append(str(exc)))
+    puzzle(args.page.resolve().as_uri())
+    button = page.locator('#hear-tutor')
+    status = page.locator('#tutor-speech-status')
+    js = page.evaluate
+    js("change([remote,{lang:'en-GB'}, {lang:'fr',localService:true}])")
+    button.click()
+    page.wait_for_function("document.querySelector('#tutor-speech-status').innerText.includes('No offline English voice')",timeout=5000)
+    assert js('calls.length') == 0 and button.get_attribute('aria-pressed') == 'false'
+    js('change([])')
+    button.click()
+    button.click()
+    js('change([offline])')
+    assert js('calls.length') == 0
+    js('change([])')
+    button.click()
+    js('change([remote,offline,uk])')
+    assert js("calls.length===1 && calls[0].voice===uk && calls[0].lang==='en_GB'")
+    js('change([remote]); calls[0].onend()')
+    assert 'No offline' in status.inner_text() and js('calls.length') == 1
+    js('change([remote,offline]); calls.length=0')
+    button.click()
+    js('calls[0].onerror(); calls[0].onend()')
+    assert 'stopped' in status.inner_text() and js('calls.length') == 1
+    assert button.get_attribute('aria-pressed') == 'false'
+    js('calls.length=0')
+    button.click()
+    js('calls[0].onend(); calls[1].onend(); calls[2].onend()')
+    assert status.inner_text() == 'Finished reading.'
+    assert js("calls.every(c=>c.voice===offline && c.lang==='en-US')")
+    choices = page.locator('#teacher-decisions button').all_text_contents()
+    assert js('calls.map(c=>c.text)') == [page.inner_text('#tutor-answer'), 'First. '+choices[0], 'Second. '+choices[1]]
+    js('calls.length=0')
+    button.click()
+    page.click('#stage-close')
+    js('calls[0].onend()')
+    assert js('calls.length') == 1
+    print('Remote, unknown and other-language voices skipped. Delay, cancellation, removal, error and ordered playback passed.')
+    if args.port:
+        origin = f'http://127.0.0.1:{args.port}'
+        page.route('**/api/speech/status', lambda route: route.fulfill(json={'stt':True, 'tts':True}))
+        puzzle(origin + '/')
+        js('change([remote,offline])')
+        for code in (429,503):
+            page.route('**/api/speech/speak', lambda route: route.fulfill(status=code))
+            with page.expect_response('**/api/speech/speak'):
+                button.click()
+            if code == 429:
+                page.wait_for_function("document.querySelector('#tutor-speech-status').innerText.includes('busy')")
+                assert not js('calls.length')
+            else:
+                page.wait_for_function('calls.length===1')
+                assert js('calls[0].voice===offline')
+            page.unroute('**/api/speech/speak')
+        print('Busy service kept separate from missing voice pack. Local fallback passed.')
+        button.click()
+        js('calls.length=0')
+        page.route('**/api/speech/transcribe', lambda route: route.fulfill(json={'text':'A private draft'}))
+        page.route('**/api/speech/speak', lambda route: route.fulfill(status=503))
+        page.click('[data-speak-answer=tutor]')
+        page.click('#mic-start')
+        page.wait_for_selector('#mic-finish')
+        page.wait_for_timeout(1200)
+        page.click('#mic-finish')
+        page.wait_for_selector('#spoken-replay',timeout=8000)
+        assert page.input_value('#spoken-draft') == 'A private draft'
+        page.click('#spoken-replay')
+        page.wait_for_function("document.querySelector('#spoken-status').innerText.includes('unavailable')",timeout=5000)
+        assert not js('calls.length')
+        print('Synthetic transcript stayed out of device speech when replay failed.')
+    assert not errors, errors
+    browser.close()
+
+    if args.native:
+        browser = pw.chromium.launch(executable_path=shutil.which('chromium'),
+                                     args=['--enable-speech-dispatcher'])
+        page = browser.new_page(offline=True)
+        puzzle(args.page.resolve().as_uri())
+        page.evaluate("""() => {
+          window.voicesUsed = [];
+          const speak = speechSynthesis.speak.bind(speechSynthesis);
+          speechSynthesis.speak = u => {
+            if (u.voice?.localService !== true) throw Error('Unexpected voice');
+            voicesUsed.push([u.lang,u.text]);
+            speak(u);
+          };
+        }""")
+        page.click('#hear-tutor')
+        page.wait_for_function("document.querySelector('#hear-tutor').getAttribute('aria-pressed')==='false'", timeout=45000)
+        assert page.inner_text('#tutor-speech-status') == 'Finished reading.'
+        choices = page.locator('#teacher-decisions button').all_text_contents()
+        voices = page.evaluate('voicesUsed')
+        assert [v[1] for v in voices] == [page.inner_text('#tutor-answer'), 'First. '+choices[0], 'Second. '+choices[1]]
+        print('Native speech completed offline', voices)
+        browser.close()

@@ -1,0 +1,42 @@
+{
+  "Maya": {
+    "hello": "Hi, I’m Maya. I like hearing a guess before we count. Sometimes the most interesting part is how you figured it out.",
+    "question": "Tap the table twice, pause, then tap twice more. How many taps did you hear altogether?",
+    "answer": "I heard four. I kept the first two in my head, then counted on to three and four. Did you count them another way?"
+  },
+  "Daniel": {
+    "hello": "Hello, I’m Daniel. Walk me through what you noticed. A sketch or a gesture can explain it just as well as words.",
+    "question": "On the way to a bench you pass a gate and then a tree. Which of those two will you reach first on the way back?",
+    "answer": "The tree. I trace the walk backwards with my finger. From the bench I pass the tree before I reach the gate."
+  },
+  "Anika": {
+    "hello": "I’m Anika. I love checking a hunch. If something surprises us, that’s usually where I want to look again.",
+    "question": "One sugar cube is in warm water and another is in cold water. If we want to test temperature, what should stay the same?",
+    "answer": "I’d start with the same size of cube and the same amount of water. I’d stir both in the same way and watch for the same finishing point."
+  },
+  "Robin": {
+    "hello": "Hello, I’m Robin. I often start with a rhythm. You can tap, nod or follow along quietly while I count.",
+    "question": "Tap on one, stay quiet on two, then tap on three and four. Has the second beat disappeared?",
+    "answer": "I can still feel it in the gap. My hand keeps time silently on two, so the third tap lands where I expect it."
+  },
+  "Samira": {
+    "hello": "Hello, I’m Samira. I’ve got a torch and a round coaster. Before I move anything, show me where you think the shadow will appear.",
+    "question": "The torch lights the wall. What do you think will change when I hold the coaster in the beam?",
+    "answer": "The coaster blocks some of the light on its way to the wall. I see a round dark patch there. When I move the coaster aside, the patch lights up again."
+  },
+  "Rafael": {
+    "hello": "Hi, I’m Rafael. I like slowing down to look at something small. A single leaf can give us plenty to wonder about.",
+    "question": "If you follow a little vein on a leaf, must you be able to see it all the way to the edge?",
+    "answer": "On some leaves I can trace a vein to the edge. On others it branches or becomes too faint to follow. I’d tell you where I last saw it."
+  },
+  "Alex": {
+    "hello": "I’m Alex. Let’s draw the problem. Moving a line on a piece of paper can make a tricky idea much easier to see.",
+    "question": "Fold two strips of the same length. If you shade half of one and two quarters of the other, will the shaded lengths match?",
+    "answer": "They will, when the parts are equal. I’d put the strips beside each other so their left edges line up and check where the shading stops."
+  },
+  "Elena": {
+    "hello": "Hello, I’m Elena. Read a line with me, then tell me what you imagine happens next. I want to hear which word gave you the idea.",
+    "question": "Pip gives a toy bear a pocket just big enough for a pea. What might Pip put in it? Which part of the sentence helped you guess?",
+    "answer": "I pictured a pea because of the size of the pocket. You might imagine something else that fits. Let’s read on and compare our ideas."
+  }
+}

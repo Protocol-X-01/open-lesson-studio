@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="film studies illustration">
+<rect width="400" height="400" rx="28" fill="#FAF6EE"/>
+<circle cx="200" cy="200" r="150" fill="#DCE7DD"/>
+<rect x="124" y="168" width="152" height="96" rx="12" fill="#5F7F66"/><rect x="124" y="140" width="152" height="28" rx="8" fill="#3E4A42"/><g fill="#FFFFFF"><path d="M136 140 l16 28 h16 l-16 -28 Z M176 140 l16 28 h16 l-16 -28 Z M216 140 l16 28 h16 l-16 -28 Z"/></g><circle cx="200" cy="216" r="26" fill="#DCE8F0"/><circle cx="200" cy="216" r="9" fill="#5F7F66"/><g fill="#5B87A6"><circle cx="200" cy="196" r="5"/><circle cx="218" cy="222" r="5"/><circle cx="182" cy="222" r="5"/></g>
+</svg>

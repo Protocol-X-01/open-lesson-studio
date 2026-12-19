@@ -1,0 +1,131 @@
+"""Exercise guided examples and saved delayed transfer across simulated local dates."""
+import argparse
+from datetime import datetime, timedelta, timezone
+import json
+from pathlib import Path
+import shutil
+from playwright.sync_api import sync_playwright
+
+root = Path(__file__).resolve().parents[1]
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--page',type=Path,default=root/'index.html')
+mode = parser.add_mutually_exclusive_group()
+mode.add_argument('--computing',action='store_true',help='Exercise England KS3 binary and California Grade 7 data reviews')
+mode.add_argument('--survey',action='store_true',help='Exercise England KS4 statistics and California high school modeling')
+mode.add_argument('--scale-rate',action='store_true',help='Exercise England KS3 and California Grade 7 maths instead')
+mode.add_argument('--primary-physical',action='store_true',help='Exercise England Year 4 Sound and California Grade 4 Energy')
+mode.add_argument('--energy',action='store_true',help='Exercise England KS4 household energy and California high school thermal models')
+mode.add_argument('--first-science',action='store_true',help='Exercise England Year 1 plants and California Grade 1 design')
+mode.add_argument('--first-maths',action='store_true',help='Exercise England Year 1 measures and California Grade 1 lengths')
+mode.add_argument('--year3-maths',action='store_true',help='Exercise England Year 3 fractions and California Grade 3 area')
+mode.add_argument('--primary-evidence',action='store_true',help='Exercise England Year 6 and California Grade 4 English evidence review')
+mode.add_argument('--algebra',action='store_true',help='Exercise KS3 equations and Grade 8 functions')
+mode.add_argument('--matter',action='store_true',help='Exercise England Year 5 and California Grade 5 matter review')
+mode.add_argument('--secondary-english',action='store_true',help='Exercise England KS3/KS4 and California Grades 7 and 9–10 English')
+args = parser.parse_args()
+today = datetime(2026,12,16,12,tzinfo=timezone.utc)
+day = int(today.timestamp()//86400)
+cards = {}
+selected = ('england-ks3-computing','us-ks3-computing') if args.computing else ('england-ks4-mathematics','us-ks4-mathematics') if args.survey else ('england-ks3-mathematics','us-ks3-mathematics') if args.scale_rate else (
+    'england-ks2-science','us-ks2-science','england-ks3-science','us-ks3-science')
+course_file = 'pathways.json'
+if args.primary_physical:
+    selected = ('england-year4-sound','us-grade4-energy')
+    course_file = 'primary-physical.json'
+if args.energy:
+    selected = ('england-ks4-science','us-ks4-science')
+    course_file = 'energy.json'
+if args.first_science:
+    selected = ('england-ks1-science','us-ks1-science')
+    course_file = 'primary-foundations.json'
+if args.first_maths:
+    selected = ('england-year1-measure','us-grade1-length')
+    course_file = 'primary-foundations.json'
+if args.year3_maths:
+    selected = ('england-year3-fractions','us-grade3-area')
+    course_file = 'primary-foundations.json'
+if args.primary_evidence:
+    selected = ('england-year6-evidence','us-grade4-accounts')
+if args.matter:
+    selected = ('england-year5-mixtures','us-grade5-matter')
+if args.algebra:
+    selected = ('england-ks3-equations','us-grade8-functions')
+if args.secondary_english:
+    selected = ('england-ks3-english','us-ks3-english','england-ks4-english','us-ks4-english')
+count = len(selected)*3
+for course in json.loads((root/'courses'/course_file).read_text()):
+    if course['id'] in selected:
+        for i,lesson in enumerate(course['lessons']):
+            review = lesson['review']
+            cards[course['id']+'/'+str(i)] = [review,review['alternate'],review['extension']]
+assert len(cards)==count
+with sync_playwright() as pw:
+    browser = pw.chromium.launch(executable_path=shutil.which('chromium'))
+    page = browser.new_page(viewport={'width':320,'height':640},offline=True,
+                            timezone_id='Europe/London',reduced_motion='reduce')
+    errors = []
+    page.on('pageerror',lambda e:errors.append(str(e)))
+    page.on('request',lambda r:errors.append(r.url) if r.url.startswith('http') else None)
+    page.on('dialog',lambda d:d.accept())
+    page.set_default_timeout(5000)
+    page.clock.set_fixed_time(today)
+    page.goto(args.page.resolve().as_uri())
+    def open_reviews():
+        if page.is_visible('#welcome-skip'):
+            page.click('#welcome-skip')
+        page.click('#review-list summary')
+    def save():
+        page.click('.notebook summary')
+        page.click('#save-progress')
+        assert 'private observation' not in page.evaluate('JSON.stringify(localStorage)')
+    def choose(text):
+        page.locator('#review-options').get_by_text(text,exact=True).press('Enter')
+    open_reviews()
+    page.check('#review-opt-in')
+    page.evaluate("keys=>keys.forEach(k=>studioReview.teacherPractice('course/'+k,true))",list(cards))
+    assert page.is_hidden('#review-start')
+    save()
+    schedule = [(1,0,3),(3,None,None),(4,1,7),(11,2,14)] if args.primary_evidence or args.matter or args.algebra else [
+        (1,0,1),(2,1,3),(4,None,None),(5,2,7)]
+    for offset,variant,gap in schedule:
+        page.clock.set_fixed_time(today+timedelta(days=offset))
+        page.reload()
+        open_reviews()
+        if variant is None:
+            assert page.is_hidden('#review-start')
+            continue
+        pending = {group[variant]['prompt']:key for key,group in cards.items()}
+        assert len(pending)==count
+        while pending:
+            page.click('#review-start')
+            prompt = page.inner_text('#review-prompt')
+            key = pending.pop(prompt)
+            card = cards[key][variant]
+            written = variant==0 and not ((args.secondary_english or args.first_maths or args.year3_maths) and key.startswith('us-'))
+            if written:
+                page.check('#review-first')
+            choose(card['answer'])
+            if variant==0 and 'example' in card:
+                if written:
+                    page.fill('#review-writing','private observation')
+                page.click('#review-example')
+                choose(card['example']['answer'])
+            if written:
+                if 'example' in card:
+                    assert page.input_value('#review-writing')=='private observation'
+                page.fill('#review-writing',card['reasoning']['answer'])
+                page.click('#review-explain button[type=submit]')
+            else:
+                choose(card['reasoning']['answer'])
+            assert card['explanation'] in page.inner_text('#review-feedback')
+            row = page.evaluate('k=>studioReview.snapshot().records[k]',key)
+            assert row['due']==day+offset+gap and row['gap']==gap and row.get('variant',0)==(variant+1)%3,(key,row)
+        assert page.is_hidden('#review-start')
+        save()
+        print('Day',offset,'verified',count,'questions and a gap of',gap,flush=True)
+    page.uncheck('#review-opt-in')
+    page.reload()
+    assert page.evaluate('studioReview.snapshot()') is None
+    assert 'reviews' not in page.evaluate('JSON.parse(localStorage.getItem("open-lesson-studio.progress.v1")).library')
+    assert not errors,errors
+    browser.close()

@@ -1,0 +1,18 @@
+Revision 75332bdc1cf9958e49a3c54537b247d19c7982c2
+Pixel 6 emulator, API 36, 16384-byte pages, ARM64 translation
+Airplane mode enabled, Wi-Fi disabled, Android CLI 1.1.17205650
+Primary review england
+Day 1: One vibrating strip goes back and forth faster than another. Which pitch is likely to change upward?
+Next review on 18 Dec 2026.
+Day 2 Alma shortens the vibrating section of a string. What should she compare to check her pitch prediction?
+Next review on 21 Dec 2026.
+Day 5 A quiet whistle sounds higher than a loud drum. Can these observations both be true?
+Next review on 28 Dec 2026.
+Primary review us
+Day 1: A moving foam ball touches a resting ball. Which observation shows the resting ball gained energy of motion?
+Next review on 18 Dec 2026.
+Day 2 Which question about a cart collision is testable in the classroom?
+Next review on 21 Dec 2026.
+Day 5 A fast marble hits a resting marble, producing motion and a click. Which statement fits the observations?
+Next review on 28 Dec 2026.
+Journey service exit 0. Emulator date restored to 2026-12-16 and automatic time restored to 1.

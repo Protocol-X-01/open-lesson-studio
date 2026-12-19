@@ -1,0 +1,94 @@
+Revision 77110668de16e22dd18d9657e886f7138dddf608
+Android 16, 16384-byte pages, airplane mode enabled, Wi-Fi disabled
+
+Offline teacher replies
+Selected welcome-skip
+Selected open-teacher-stage
+Offline reply matched 42 inches and showed its source Calculation
+Offline reply matched match those words to a written lesson and showed its source Offline guide
+
+England Year 4
+Selected welcome-skip
+Selected school-courses
+Selected course-path
+Selected England · National Curriculum
+Selected course-stage
+Selected Year 4
+Selected course-subject
+Selected Science
+Selected 1. Find what is vibrating
+Selected course-discuss
+Selected Investigate together
+Selected Test a prediction
+Selected Try the model
+Selected check-lab-setup
+Selected Before the tap
+Selected At the listening end
+First observation: The near and middle markers are back at their starts.
+Selected check-lab-setup
+Teacher reply: Follow just the marker labelled Near
+Teacher reply: The disturbance passes through the air
+Selected Teach it back
+Selected Test my reasoning
+Selected Try the model
+Selected Air
+Selected Empty space
+Changed observation: Nothing vibrates at the listening end.
+Teacher reply: What material is there to pass its vibration along?
+Teacher reply: There is no material in the gap to carry the disturbance
+Selected Back to the lesson question
+Offline model, typed revisions, worked comparison and return passed.
+
+California Grade 4, first attempt
+Selected welcome-skip
+Selected school-courses
+Selected course-path
+Selected US · California standards
+Selected course-stage
+Selected Grade 4
+Selected course-subject
+Selected Science
+Selected 1. Compare two runs of the same cart
+Selected course-discuss
+Selected Investigate together
+Selected Test a prediction
+Selected Try the model
+Selected check-lab-setup
+Selected First run only
+Selected All three runs
+First observation: Fast on smooth, 10, 9, 11 inches.
+Selected check-lab-setup
+Teacher reply: Compare the shortest fast slide
+The emulator and test process stopped before the route finished.
+
+California Grade 4, after restarting the disposable emulator
+Selected welcome-skip
+Selected school-courses
+Selected course-path
+Selected US · California standards
+Selected course-stage
+Selected Grade 4
+Selected course-subject
+Selected Science
+Selected 1. Compare two runs of the same cart
+Selected course-discuss
+Selected Investigate together
+Selected Test a prediction
+Selected Try the model
+Selected check-lab-setup
+Selected First run only
+Selected All three runs
+First observation: Fast on smooth, 10, 9, 11 inches.
+Selected check-lab-setup
+Teacher reply: Compare the shortest fast slide
+Teacher reply: On the smooth surface, the shortest fast slide was 9 inches
+Selected Teach it back
+Selected Test my reasoning
+Selected Try the model
+Selected Smooth throughout
+Selected Switch after slow runs
+Changed observation: Fast on rough, 4, 3, 4 inches.
+Teacher reply: Did the block slide on the same surface
+Teacher reply: Both the arrival speed and the surface under the block changed
+Selected Back to the lesson question
+Offline model, typed revisions, worked comparison and return passed.

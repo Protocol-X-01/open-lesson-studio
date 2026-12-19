@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="economics illustration">
+<rect width="400" height="400" rx="28" fill="#FAF6EE"/>
+<circle cx="200" cy="200" r="150" fill="#DCE7DD"/>
+<path d="M200 132 v120 M160 252 h80" stroke="#5F7F66" stroke-width="10" stroke-linecap="round"/><path d="M200 148 l-52 20 M200 148 l52 20" stroke="#5F7F66" stroke-width="8"/><path d="M124 168 a26 20 0 0 0 48 0 Z" fill="#E8C468"/><path d="M228 168 a26 20 0 0 0 48 0 Z" fill="#C97B5A"/><path d="M128 268 c40 -6 60 -40 72 -76 c12 36 32 70 72 76" stroke="#7FA8C9" stroke-width="8" fill="none"/>
+</svg>

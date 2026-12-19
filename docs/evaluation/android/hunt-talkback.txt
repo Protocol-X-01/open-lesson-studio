@@ -1,0 +1,131 @@
+TAB read-together read-together button
+TAB check-my-method check-my-method button
+TAB give-me-a-clue give-me-a-clue button
+TAB find-the-evidence find-the-evidence button
+ENTER england-0-passage-1 england-0-passage-2 england-0-passage-3 england-0-passage-4 england-0-passage-5 england-0-quote-prompt
+TAB england-0-quote-alternative england-0-quote-alternative button
+ENTER england-0-passage-1 england-0-passage-2 england-0-passage-3 england-0-passage-4 england-0-passage-5 england-0-quote-clue-1 england-0-quote-clue-2 england-0-quote-prompt
+TAB england-0-quote-alternative england-0-quote-alternative button
+ENTER england-0-passage-1 england-0-passage-2 england-0-passage-3 england-0-passage-4 england-0-passage-5 england-0-quote-rethink-1 england-0-quote-rethink-2 england-0-quote-prompt england-0-passage-1 england-0-passage-2 england-0-passage-3 england-0-passage-4 england-0-passage-5 england-0-quote-rethink-1 england-0-quote-rethink-2 england-0-quote-prompt
+TAB england-0-quote-alternative england-0-quote-alternative button
+TAB england-0-quote-answer england-0-quote-answer
+ENTER england-0-why-prompt
+TAB england-0-why-answer england-0-why-answer button
+TAB england-0-why-alternative england-0-why-alternative button
+ENTER england-0-why-clue-1 england-0-why-clue-2 england-0-why-prompt
+TAB england-0-why-answer england-0-why-answer button
+TAB england-0-why-alternative england-0-why-alternative button
+ENTER england-0-why-rethink-1 england-0-why-rethink-2 england-0-why-prompt
+TAB england-0-why-answer england-0-why-answer
+ENTER england-0-explain-1 england-0-explain-2
+TalkBack requested the passage, both questions, both levels of help and the explanation for A sail in the wind
+
+TAB read-together read-together button
+TAB check-my-method check-my-method button
+TAB give-me-a-clue give-me-a-clue button
+TAB find-the-evidence find-the-evidence button
+ENTER england-1-passage-all listen england-1-quote-prompt england-1-passage-all listen england-1-quote-prompt
+TAB england-1-quote-alternative england-1-quote-alternative button
+ENTER england-1-passage-all listen england-1-quote-clue-1 england-1-quote-clue-2 england-1-quote-prompt england-1-passage-all listen england-1-quote-clue-1 england-1-quote-clue-2 england-1-quote-prompt
+TAB england-1-quote-alternative england-1-quote-alternative button
+ENTER england-1-passage-all listen england-1-quote-rethink-1 england-1-quote-rethink-2 england-1-quote-prompt england-1-passage-all listen england-1-quote-rethink-1 england-1-quote-rethink-2 england-1-quote-prompt
+TAB england-1-quote-alternative england-1-quote-alternative button
+TAB england-1-quote-answer england-1-quote-answer button
+ENTER england-1-why-prompt england-1-why-prompt
+TAB england-1-why-answer england-1-why-answer button
+TAB england-1-why-alternative england-1-why-alternative button
+ENTER england-1-why-clue-1 england-1-why-prompt england-1-why-clue-1 england-1-why-prompt
+TAB england-1-why-answer england-1-why-answer button
+TAB england-1-why-alternative england-1-why-alternative button
+ENTER england-1-why-rethink-1 england-1-why-rethink-2 england-1-why-prompt england-1-why-rethink-1 england-1-why-rethink-2 england-1-why-prompt
+TAB england-1-why-answer england-1-why-answer button
+ENTER england-1-explain-1 england-1-explain-2 england-1-explain-1 england-1-explain-2
+TalkBack requested the passage, both questions, both levels of help and the explanation for A beat on the pier
+
+TAB read-together read-together button
+TAB check-my-method check-my-method button
+TAB give-me-a-clue give-me-a-clue button
+TAB find-the-evidence find-the-evidence button
+ENTER england-2-passage-1 england-2-passage-2 england-2-passage-3 england-2-passage-4 england-2-quote-prompt
+TAB england-2-quote-answer england-2-quote-answer button
+TAB england-2-quote-alternative england-2-quote-alternative button
+ENTER england-2-passage-1 england-2-passage-2 england-2-passage-3 england-2-passage-4 england-2-quote-clue-1 england-2-quote-clue-2 england-2-quote-prompt
+TAB england-2-quote-answer england-2-quote-answer button
+TAB england-2-quote-alternative england-2-quote-alternative button
+ENTER england-2-passage-1 england-2-passage-2 england-2-passage-3 england-2-passage-4 england-2-quote-rethink-1 england-2-quote-rethink-2 england-2-quote-prompt england-2-passage-1 england-2-passage-2 england-2-passage-3 england-2-passage-4 england-2-quote-rethink-1 england-2-quote-rethink-2 england-2-quote-prompt
+TAB england-2-quote-answer england-2-quote-answer button
+ENTER england-2-why-prompt
+TAB england-2-why-alternative england-2-why-alternative button
+ENTER england-2-why-clue-1 england-2-why-clue-2 england-2-why-prompt
+TAB england-2-why-alternative england-2-why-alternative button
+ENTER england-2-why-rethink-1 england-2-why-rethink-2 england-2-why-prompt
+TAB england-2-why-alternative england-2-why-alternative button
+TAB england-2-why-answer england-2-why-answer button
+ENTER england-2-explain-1 england-2-explain-2
+TalkBack requested the passage, both questions, both levels of help and the explanation for The last lantern
+
+TAB read-together read-together button
+TAB check-my-method check-my-method button
+TAB give-me-a-clue give-me-a-clue button
+TAB find-the-evidence find-the-evidence button
+ENTER us-0-passage-1 us-0-passage-2 us-0-passage-3 us-0-passage-4 us-0-passage-5 us-0-passage-6 us-0-quote-prompt
+TAB us-0-quote-answer us-0-quote-answer button
+TAB us-0-quote-alternative us-0-quote-alternative button
+ENTER us-0-passage-1 us-0-passage-2 us-0-passage-3 us-0-passage-4 us-0-passage-5 us-0-passage-6 us-0-quote-clue-1 us-0-quote-clue-2 us-0-quote-prompt
+TAB us-0-quote-answer us-0-quote-answer button
+TAB us-0-quote-alternative us-0-quote-alternative button
+ENTER us-0-passage-1 us-0-passage-2 us-0-passage-3 us-0-passage-4 us-0-passage-5 us-0-passage-6 us-0-quote-rethink-1 us-0-quote-rethink-2 us-0-quote-prompt
+TAB us-0-quote-answer us-0-quote-answer button
+ENTER us-0-why-prompt us-0-why-prompt
+TAB us-0-why-answer us-0-why-answer button
+TAB us-0-why-alternative us-0-why-alternative button
+ENTER us-0-why-clue-1 us-0-why-clue-2 us-0-why-prompt
+TAB us-0-why-answer us-0-why-answer button
+TAB us-0-why-alternative us-0-why-alternative button
+ENTER us-0-why-rethink-1 us-0-why-rethink-2 us-0-why-prompt
+TAB us-0-why-answer us-0-why-answer button
+ENTER us-0-explain-1 us-0-explain-2
+TalkBack requested the passage, both questions, both levels of help and the explanation for Before the cart rolls
+
+TAB read-together read-together button
+TAB check-my-method check-my-method button
+TAB give-me-a-clue give-me-a-clue button
+TAB find-the-evidence find-the-evidence button
+ENTER us-1-passage-1 us-1-passage-2 us-1-passage-3 us-1-passage-4 us-1-quote-prompt
+TAB us-1-quote-answer us-1-quote-answer button
+TAB us-1-quote-alternative us-1-quote-alternative button
+ENTER us-1-passage-1 us-1-passage-2 us-1-passage-3 us-1-passage-4 us-1-quote-clue-1 us-1-quote-clue-2 us-1-quote-prompt us-1-passage-1 us-1-passage-2 us-1-passage-3 us-1-passage-4 us-1-quote-clue-1 us-1-quote-clue-2 us-1-quote-prompt
+TAB us-1-quote-answer us-1-quote-answer button
+TAB us-1-quote-alternative us-1-quote-alternative button
+ENTER us-1-passage-1 us-1-passage-2 us-1-passage-3 us-1-passage-4 us-1-quote-rethink-1 us-1-quote-prompt us-1-passage-1 us-1-passage-2 us-1-passage-3 us-1-passage-4 us-1-quote-rethink-1 us-1-quote-prompt
+TAB us-1-quote-answer us-1-quote-answer button
+ENTER us-1-why-prompt us-1-why-prompt
+TAB us-1-why-alternative us-1-why-alternative button
+ENTER us-1-why-clue-1 us-1-why-prompt us-1-why-clue-1 us-1-why-prompt
+TAB us-1-why-alternative us-1-why-alternative button
+ENTER us-1-why-rethink-1 us-1-why-rethink-2 us-1-why-prompt us-1-why-rethink-1 us-1-why-rethink-2 us-1-why-prompt
+TAB us-1-why-alternative us-1-why-alternative button
+TAB us-1-why-answer us-1-why-answer button
+ENTER us-1-explain-1 us-1-explain-2 us-1-explain-1 us-1-explain-2
+TalkBack requested the passage, both questions, both levels of help and the explanation for A label for the wheel
+
+TAB read-together read-together button
+TAB check-my-method check-my-method button
+TAB give-me-a-clue give-me-a-clue button
+TAB find-the-evidence find-the-evidence button
+ENTER us-2-passage-1 us-2-passage-2 us-2-passage-3 us-2-passage-4 us-2-passage-5 us-2-quote-prompt us-2-passage-1 us-2-passage-2 us-2-passage-3 us-2-passage-4 us-2-passage-5 us-2-quote-prompt
+TAB us-2-quote-alternative us-2-quote-alternative button
+ENTER us-2-passage-1 us-2-passage-2 us-2-passage-3 us-2-passage-4 us-2-passage-5 us-2-quote-clue-1 us-2-quote-prompt us-2-passage-1 us-2-passage-2 us-2-passage-3 us-2-passage-4 us-2-passage-5 us-2-quote-clue-1 us-2-quote-prompt
+TAB us-2-quote-alternative us-2-quote-alternative button
+ENTER us-2-passage-1 us-2-passage-2 us-2-passage-3 us-2-passage-4 us-2-passage-5 us-2-quote-rethink-1 us-2-quote-rethink-2 us-2-quote-prompt us-2-passage-1 us-2-passage-2 us-2-passage-3 us-2-passage-4 us-2-passage-5 us-2-quote-rethink-1 us-2-quote-rethink-2 us-2-quote-prompt
+TAB us-2-quote-alternative us-2-quote-alternative button
+TAB us-2-quote-answer us-2-quote-answer button
+ENTER us-2-why-prompt us-2-why-prompt
+TAB us-2-why-alternative us-2-why-alternative button
+ENTER us-2-why-clue-1 us-2-why-clue-2 us-2-why-clue-3 us-2-why-prompt
+TAB us-2-why-alternative us-2-why-alternative button
+ENTER us-2-why-rethink-1 us-2-why-rethink-2 us-2-why-prompt
+TAB us-2-why-alternative us-2-why-alternative button
+TAB us-2-why-answer us-2-why-answer button
+ENTER us-2-explain-1 us-2-explain-2
+TalkBack requested the passage, both questions, both levels of help and the explanation for A note for new readers

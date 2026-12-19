@@ -1,0 +1,5 @@
+Playback completed for the explanation and follow-up buttons without either draft.
+Maya add 'Say it simply.'
+Maya replace 'Say it simply.'
+Maya reset 'Say it simply.'
+Separate confirmation, replacement, reply submission, return and notebook reset passed.

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="literature illustration">
+<rect width="400" height="400" rx="28" fill="#FAF6EE"/>
+<circle cx="200" cy="200" r="150" fill="#DCE7DD"/>
+<g><rect x="132" y="238" width="136" height="22" rx="6" fill="#C97B5A"/><rect x="140" y="214" width="120" height="22" rx="6" fill="#7C9A82"/><rect x="148" y="190" width="104" height="22" rx="6" fill="#7FA8C9"/></g><path d="M252 120 v40" stroke="#5F7F66" stroke-width="8"/><path d="M232 160 h40 l-8 24 h-24 Z" fill="#E8C468"/><circle cx="252" cy="112" r="10" fill="#E8C468"/>
+</svg>

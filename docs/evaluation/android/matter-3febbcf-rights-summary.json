@@ -1,0 +1,34 @@
+{
+  "distribution": {
+    "revision": "3febbcfe4e4b4d57c18b2aa13e97ce8e84582ea4",
+    "sha256": {
+      "classroom-unsigned.aab": "4bfcb5fb78473093c5d98345773524022f55316fbb941810249df97e7d832dca",
+      "app-universal-release-unsigned.apk": "bc6456275aae1aefea196a14d35ab680730271be504dcc9b7671a4403790d523",
+      "Open-Lesson-Studio-offline.zip": "e446c8c95ad3f2bfbf84e69103a2c9d3453a9dd9a04b0c78ec2e4c76a3d4e52f",
+      "Spoken-Classroom.zip": "596374fedad4ac41dc455ff2a6f865fb0b81346c80204e9bd42ddbbe46abbc81"
+    }
+  },
+  "bundle_sha256": "4bfcb5fb78473093c5d98345773524022f55316fbb941810249df97e7d832dca",
+  "html_sha256": "8fe203473ebecaa31f7155d83b42a97813d7b2e9837b8cb98906b8efe0a2d7c2",
+  "rows": {
+    "classroom source": 26,
+    "teacher introduction": 8,
+    "course": 816,
+    "guided": 72,
+    "reading": 54,
+    "tracks": 1132,
+    "embedded": 296,
+    "card": 612,
+    "art": 4,
+    "launcher": 15,
+    "store": 13,
+    "download notice": 3,
+    "spoken download": 45,
+    "Maven artifact": 68,
+    "Maven metadata": 12,
+    "Rust crate": 171
+  },
+  "total": 3347,
+  "source_files": 221,
+  "inventory_sha256": "91fae045200d3de0717db94fd25c0d1c699516dd17a34a49fca465e532297bfa"
+}

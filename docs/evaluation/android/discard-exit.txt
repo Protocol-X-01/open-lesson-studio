@@ -1,0 +1,13 @@
+ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info)
+Last Timestamp of Persistence Into Persistent Storage: 1970-01-01 01:00:00.000
+  package: org.openlessonstudio.classroom
+    Historical Process Exit for uid=10214
+        ApplicationExitInfo #0:
+          timestamp=2026-12-16 08:25:21.562 pid=1936 realUid=10214 packageUid=10214 definingUid=10214 user=0
+          process=org.openlessonstudio.classroom reason=2 (SIGNALED) subreason=0 (UNKNOWN) status=9
+          importance=100 pss=0.00 rss=0.00 description=null state=empty trace=null
+    Historical Process Exit for uid=99000
+        ApplicationExitInfo #0:
+          timestamp=2026-12-16 08:25:21.475 pid=2131 realUid=99000 packageUid=10214 definingUid=10153 user=0
+          process=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0 reason=3 (LOW_MEMORY) subreason=0 (UNKNOWN) status=0
+          importance=100 pss=0.00 rss=362MB description=null state=empty trace=null

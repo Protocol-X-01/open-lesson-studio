@@ -1,0 +1,89 @@
+{
+  "before": {
+    "bundle": "9b9af6f458ffc46d95bb0251559ce35cd2003d886dab10c00f26a569df6e25f1",
+    "html": "66c4e3accf6ec5e98a30c16bccad135ce7f0d27c6e1ea1616e26974625ad2c6e"
+  },
+  "after": {
+    "bundle": "371b810a541253f865828b06651fd757616c2fb74b8001303321fa538b66425f",
+    "html": "6fec93fd3c34d587e16d4df3563f22bf73f787be1766e2c40f0294d90ebfea07"
+  },
+  "groups": {
+    "Maven artifact": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 68
+    },
+    "Maven metadata": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 12
+    },
+    "Rust crate": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 171
+    },
+    "art": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 4
+    },
+    "card": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 612
+    },
+    "course": {
+      "added": 6,
+      "removed": 0,
+      "changed": 60,
+      "same": 702
+    },
+    "embedded": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 56
+    },
+    "guided": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 72
+    },
+    "launcher": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 15
+    },
+    "reading": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 54
+    },
+    "store": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 13
+    },
+    "tracks": {
+      "added": 6,
+      "removed": 0,
+      "changed": 0,
+      "same": 834
+    }
+  },
+  "source_texts": {
+    "added": 0,
+    "removed": 0,
+    "same": 221
+  }
+}

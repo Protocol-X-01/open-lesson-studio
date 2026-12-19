@@ -1,0 +1,13 @@
+Playback completed for the explanation and follow-up buttons without either draft.
+Maya add 'What about Moonlight?'
+Maya replace 'What about Moonlight?'
+Maya reset 'What about Moonlight?'
+Separate confirmation, replacement, reply submission, return and notebook reset passed.
+Daniel add 'What about Moonlight?'
+Daniel replace 'What about Moonlight?'
+Daniel reset 'What about Moonlight?'
+Separate confirmation, replacement, reply submission, return and notebook reset passed.
+Robin add 'What about Moonlight?'
+Robin replace 'What about Moonlight?'
+Robin reset 'What about Moonlight?'
+Separate confirmation, replacement, reply submission, return and notebook reset passed.

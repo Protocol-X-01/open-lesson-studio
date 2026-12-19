@@ -1,0 +1,1198 @@
+[
+  {
+    "id": "pe-early-fun",
+    "subject": "Physical education",
+    "stage": "early",
+    "title": "Play move games together",
+    "lessons": [
+      {
+        "title": "Move like animals",
+        "teach": "Play is how young children learn to move. Stomp like an elephant, tiptoe like a mouse, hop like a rabbit. A grown-up calls the animal and everyone moves that way, then freezes when the call stops. There is no winner: the game is listening, moving and stopping safely.",
+        "try": "Play three animals with a child. Add a freeze signal, such as a clap, and let the child choose the next animal to call.",
+        "check": "The child stomps, tiptoes and hops, and freezes on the signal. Ask which animal was hardest to move like, and accept any answer with a reason."
+      },
+      {
+        "title": "Roll, stop and share",
+        "teach": "A soft ball rolled along the floor is easier to catch than one thrown in the air. Sit opposite a child with legs apart and roll the ball to their hands. Rolling back and forth teaches timing, gentle hands and taking turns, which matter more at this age than speed or scoring.",
+        "try": "Roll a soft ball back and forth ten times, counting each return together. Then try rolling to a target, such as a cushion, and cheer every attempt.",
+        "check": "The child stops the ball with two hands and rolls it back. If the ball escapes, that is part of the game: chase it together and try again."
+      },
+      {
+        "title": "Parachute and scarf waves",
+        "teach": "Big slow movements build balance and shoulder strength. Wave a scarf or a light sheet up and down, make it float, then let it fall and catch it. Moving together with a shared object teaches children to watch others and match their timing, the first seed of team play.",
+        "try": "Wave a scarf high, low and in circles, naming each move. Finish by letting it float down and catching it before it touches the floor.",
+        "check": "The child matches your wave size and catches the falling scarf at least once. Praise the watching and waiting, not just the catch."
+      }
+    ]
+  },
+  {
+    "id": "pe-ks2-space",
+    "subject": "Physical education",
+    "stage": "ks2",
+    "title": "Find and use space",
+    "lessons": [
+      {
+        "title": "Space is a teammate",
+        "teach": "In any invasion game, the player with the ball needs options. Moving into empty space gives them a passing lane; crowding the ball closes it. Teach children to ask two questions before every move: where is the space, and where is my defender? Strategy begins with seeing the pitch, not just the ball.",
+        "try": "Play 3-versus-1 keep-ball in a small grid. After each round, ask the three attackers which move opened a passing lane and which closed one.",
+        "check": "Attackers spread to offer at least two passing options instead of clustering. A correct answer names moving away from the defender into empty space."
+      },
+      {
+        "title": "Pass, move, support",
+        "teach": "A pass is only half of a combination. After passing, move immediately to a new angle so the receiver can pass back or forward. Standing still after a pass turns a two-player advantage into a one-player problem. This pass-and-move habit is the simplest real tactic in team sport.",
+        "try": "In pairs, pass and move to a cone five metres away before receiving again. Progress to a 2-versus-1 game where a goal only counts after both players touch the ball.",
+        "check": "After passing, the player moves to a new supporting angle rather than watching. The 2-versus-1 goal follows a pass-and-move, not a solo dribble."
+      },
+      {
+        "title": "Defend the goal, not the ball",
+        "teach": "Young defenders chase the ball and leave the goal open. A better rule: stay between the ball and the goal, close enough to pressure but balanced enough to turn. Defending is a position choice first and a tackle second, which also makes play safer and fairer.",
+        "try": "Play 1-versus-1 to a small goal. Give the defender one rule only: keep the goal behind you. Swap roles and compare how many shots each player allowed.",
+        "check": "The defender positions goal-side of the attacker instead of lunging at the ball. Fewer goals conceded with the rule than without is the evidence."
+      }
+    ]
+  },
+  {
+    "id": "pe-ks3-attack",
+    "subject": "Physical education",
+    "stage": "ks3",
+    "title": "Attack, defend, decide",
+    "lessons": [
+      {
+        "title": "Width and depth",
+        "teach": "An attack stretches a defence two ways: width pulls defenders apart sideways, depth pushes them back. A team that holds both creates gaps between defenders; a team that bunched together lets one defender guard three attackers. Shape is a decision every player makes on every pass.",
+        "try": "Play 4-versus-4 in a wide grid. Freeze play twice and ask each team to point at their widest gap and their deepest runner, then restart and use it.",
+        "check": "After the freeze, attackers reposition to hold width and depth, and a goal or clear chance follows a pass into the gap they named."
+      },
+      {
+        "title": "Press together or hold",
+        "teach": "Defending teams choose when to press and when to hold. Pressing together wins the ball high but leaves space behind; holding stays compact and concedes territory but protects the goal. The trigger matters: a bad touch or a backwards pass is a signal to press, a settled defence is a signal to hold.",
+        "try": "Play 5-versus-5 with one rule: the defending team may press only after a backwards pass. Afterwards, compare chances conceded while pressing and while holding.",
+        "check": "The defence presses as a unit on the trigger and drops together otherwise. A correct reflection explains the space left behind a press."
+      },
+      {
+        "title": "Decide under pressure",
+        "teach": "Good decisions are simple rules applied fast: if pressed, pass to support; if free, drive at space; if outnumbered, keep the ball and wait. Teaching children to name their rule before playing turns panic into choice, and reviewing choices afterwards turns experience into understanding.",
+        "try": "Play small-sided games with a two-second touch limit. After each game, players name one decision they made and which rule it followed, then replay one moment differently.",
+        "check": "Players can state a decision rule and apply it under the touch limit. The review names a real moment from the game, not a general intention."
+      }
+    ]
+  },
+  {
+    "id": "pe-ks4-tactics",
+    "subject": "Physical education",
+    "stage": "ks4",
+    "title": "Read the game",
+    "lessons": [
+      {
+        "title": "Scan before you receive",
+        "teach": "Elite players look away from the ball before it arrives: a glance over the shoulder shows pressure, space and teammates. Scanning turns the first touch into a planned action instead of a reaction. It is trainable: check, receive, play, and the habit survives under fatigue.",
+        "try": "In a possession game, award a bonus point when a player scans visibly before receiving and then plays away from pressure. Count scans per player over three rounds.",
+        "check": "Scan counts rise across rounds and bonus points follow scans that led to a successful turn or pass, not random glances."
+      },
+      {
+        "title": "Overloads and switches",
+        "teach": "An overload puts more attackers than defenders in one zone; a switch moves the ball quickly to the opposite side where the defence has not shifted. Both exploit the same truth: defenders cannot be everywhere, and ball speed beats running speed. Recognising which moment to use is tactical literacy.",
+        "try": "Play 6-versus-4 with zones. The attacking team scores double by switching play to the far zone after drawing defenders in. Log which switches worked and why.",
+        "check": "Double points come from switches that arrived before the defence shifted. A correct explanation names defender movement, not just pass distance."
+      },
+      {
+        "title": "Game sense in review",
+        "teach": "Analysis is part of performance: clip or note three moments, label the decision, and propose one alternative. Reviewing with evidence separates luck from skill and gives a team a shared language for improvement, which is exactly what coaching staff do at every level.",
+        "try": "Record or note three moments from a small-sided game. For each, write the decision, the cue that triggered it, and one better alternative, then test one alternative in the next game.",
+        "check": "Each moment has a decision, a cue and a plausible alternative. The retest shows whether the alternative changed the outcome, honestly reported."
+      }
+    ]
+  },
+  {
+    "id": "pe-post16-coach",
+    "subject": "Physical education",
+    "stage": "post16",
+    "title": "Coach a small-sided game",
+    "lessons": [
+      {
+        "title": "Design the game, not the lecture",
+        "teach": "Players learn tactics from games that repeat the problem. To teach passing under pressure, shrink the space and add a defender; to teach width, widen the pitch and reward switches. A session plan is a sequence of such games, each with one clear focus and a progression.",
+        "try": "Write a 40-minute session for one tactical focus: warm-up game, main game with a constraint, progression, and a cool-down reflection. Name the constraint and what it forces.",
+        "check": "Each game repeats the focus problem and the constraint visibly forces the intended behaviour, such as a touch limit forcing earlier passing."
+      },
+      {
+        "title": "Safety, space and equipment",
+        "teach": "Before any session: check the surface for hazards, mark boundaries clear of walls and kit, match equipment to age and ability, and agree stop signals. Most youth sport injuries are preventable through setup, not through luck. A coach owns the environment before owning the tactics.",
+        "try": "Audit a real or imagined pitch: list five hazards and the fix for each, then write the stop signal and the first-aid position for your session.",
+        "check": "Five concrete hazards with fixes, a named stop signal and a first-aid position. Fixes remove or isolate the hazard rather than merely warning about it."
+      },
+      {
+        "title": "Feedback that changes play",
+        "teach": "Feedback works when it is specific, timely and actionable: name the moment, the cue and the alternative, then let the player retry immediately. Praise effort and decisions, not just outcomes, and ask questions before telling so players learn to read the game themselves.",
+        "try": "Coach one game using only question-first feedback for ten minutes, then one intervention with a named moment, cue and alternative. Note what changed in the next repetition.",
+        "check": "Interventions name a real moment and an alternative, and the retry shows a visible change. Questions preceded at least half of the feedback."
+      }
+    ]
+  },
+  {
+    "id": "coaching-post16-plan",
+    "subject": "Coaching",
+    "stage": "post16",
+    "title": "Plan a safe session",
+    "lessons": [
+      {
+        "title": "Know your group first",
+        "teach": "A session plan starts with the people: age, experience, additional needs, medical notes and consent. Safeguarding rules require appropriate ratios, checked adults and never one adult alone with a child. Planning around the group is both ethics and effectiveness.",
+        "try": "Draft a group profile for an imagined club: ages, numbers, two additional needs and one medical note. State your adult ratios and how each need changes one activity.",
+        "check": "Ratios match the age group, and each need has a concrete activity change, such as a quieter station or a seated role, not a vague intention."
+      },
+      {
+        "title": "Progression and regression",
+        "teach": "Every activity needs an easier and a harder version ready before the session: smaller space, slower ball, extra support for regression; tighter constraints, faster ball, fewer touches for progression. Coaching is moving players between versions, not delivering one version to everyone.",
+        "try": "Take one game from your plan and write two regressions and two progressions, each changing exactly one variable. Name the signal that tells you to switch a player.",
+        "check": "Each version changes one variable and the switch signal is observable, such as three successful repetitions or repeated loss of the ball."
+      },
+      {
+        "title": "Review and record",
+        "teach": "After a session, record attendance, incidents, what worked and one change for next time. Records protect players and coaches and turn experience into a improving programme. A honest note about a failed activity is more valuable than a polished success story.",
+        "try": "Write a post-session record for your planned session, including one thing that failed and the specific change you will test next time.",
+        "check": "The record includes attendance, incidents (or none), one success and one failure with a testable change, written in plain factual language."
+      }
+    ]
+  },
+  {
+    "id": "coaching-adult-feedback",
+    "subject": "Coaching",
+    "stage": "adult",
+    "title": "Watch, listen, feedback",
+    "lessons": [
+      {
+        "title": "Observe before you speak",
+        "teach": "Adult learners bring experience and self-direction. Watch a full repetition before commenting, note one pattern rather than ten faults, and ask the learner what they noticed first. Feedback lands when it connects to their own perception, not when it interrupts it.",
+        "try": "Coach a friend in any skill for ten minutes: observe two repetitions silently, ask one question, then offer one specific change. Record their response and the next repetition.",
+        "check": "The question came before the advice, the advice named one observable pattern, and the next repetition shows an attempt at the change."
+      },
+      {
+        "title": "Feed forward, not backwards",
+        "teach": "Backwards feedback lists what went wrong; feed forward names the next action: on the next repetition, start your weight over the back foot. Future-focused instructions are shorter, kinder and easier to execute, and they keep adult confidence intact.",
+        "try": "Rewrite three backwards comments you have given or heard as feed-forward instructions, each one sentence naming a next action. Test one with a learner.",
+        "check": "Each rewrite names a concrete next action in one sentence, and the tested instruction was attempted without clarification questions."
+      },
+      {
+        "title": "Agree the goal together",
+        "teach": "Adults commit to goals they helped set. Open a coaching relationship by asking what success looks like for them, agree one measurable milestone, and review it together. Autonomy is not a luxury in adult learning; it is the engine of persistence.",
+        "try": "Hold a ten-minute goal conversation with a learner: their outcome, one measurable milestone, and a review date. Write the agreement in their words, not yours.",
+        "check": "The milestone is measurable and dated, and the written agreement uses the learner's own phrasing for the outcome."
+      }
+    ]
+  },
+  {
+    "id": "coaching-adult-include",
+    "subject": "Coaching",
+    "stage": "adult",
+    "title": "Include every player",
+    "lessons": [
+      {
+        "title": "Design for the margins",
+        "teach": "Inclusive sessions are designed for the people most likely to be excluded: disabled participants, beginners, those returning after injury, people without kit or confidence. Change the task, the space or the equipment rather than the person, and the whole group usually benefits.",
+        "try": "Redesign one activity three ways: seated or standing options, a quieter parallel station, and a no-kit version. State who each version brings in.",
+        "check": "Each version removes a specific barrier and names who it includes, and the core skill remains the same across versions."
+      },
+      {
+        "title": "Language and belonging",
+        "teach": "Belonging is built in small moments: names used correctly, mistakes normalised, praise for effort and cooperation, and zero tolerance for mockery. A coach's language sets the climate; players repeat what they hear, so audit your own phrases for a session.",
+        "try": "Note every phrase you use in one session, then mark each as belonging-building or belonging-breaking. Replace two breaking phrases and test them next session.",
+        "check": "The audit is honest and includes at least one breaking phrase; replacements are specific and were used in the next session."
+      },
+      {
+        "title": "Handle conflict and disclosure",
+        "teach": "Conflict and disclosure will happen. Separate players calmly, listen to each account privately, follow your organisation's safeguarding procedure, and record facts not opinions. If a participant discloses harm, listen, reassure, do not promise secrecy, and report to the designated lead the same day.",
+        "try": "Write your step-by-step response to two scenarios: a fight at training, and a disclosure of harm at home. Name the procedure and the person you report to.",
+        "check": "Both responses follow procedure, record facts, and the disclosure path includes no promise of secrecy and same-day reporting to the designated lead."
+      }
+    ]
+  },
+  {
+    "id": "diy-adult-tap",
+    "subject": "DIY and home maintenance",
+    "stage": "adult",
+    "title": "Fix a dripping tap",
+    "lessons": [
+      {
+        "title": "Isolate water and power first",
+        "teach": "Every wet repair starts at the isolation valve, usually under the sink or at the stopcock. Close it, open the tap to drain the pipe, and plug the waste so small parts cannot escape. If any electrical socket or appliance is near the work area, switch off that circuit at the consumer unit. Isolation is the whole safety case in one habit.",
+        "try": "Locate your home's stopcock and the isolation valve under one sink. Close the sink valve, open the tap and confirm the flow stops, then reopen and check for leaks at the valve.",
+        "check": "Flow stops with the valve closed and resumes cleanly when reopened, with no drip at the valve gland. You can point to the stopcock from memory."
+      },
+      {
+        "title": "Diagnose before you dismantle",
+        "teach": "A drip from the spout with the tap off usually means a worn washer or ceramic cartridge; a leak around the handle means a gland seal or O-ring. Note exactly where water appears before taking anything apart, photograph each stage, and lay parts in order. Diagnosis decides which fifty-pence part you actually need.",
+        "try": "Describe a real or imagined drip: where it appears, when it appears, and whether hot, cold or both. Choose the likely part and list the tools to reach it.",
+        "check": "Spout drip with tap off maps to washer or cartridge; handle leak maps to gland or O-ring. The tool list includes a spanner or screwdriver sized to the actual fitting, not an adjustable hammer."
+      },
+      {
+        "title": "Replace, reassemble, test",
+        "teach": "Fit the exact replacement washer or cartridge, clean the seat of grit, and reassemble in reverse order without over-tightening: snug plus a quarter turn, not force. Reopen the isolation valve slowly, then run the tap and watch every joint for a full minute with dry tissue paper, which shows weeps your eye misses.",
+        "try": "Write the reassembly order for your tap from your photos, then perform a dry-tissue test plan: which joints, how long, and what counts as a fail.",
+        "check": "The order reverses dismantling exactly, and the test covers every disturbed joint for at least a minute with tissue. Over-tightening is named as a cause of new leaks."
+      }
+    ]
+  },
+  {
+    "id": "diy-adult-shelf",
+    "subject": "DIY and home maintenance",
+    "stage": "adult",
+    "title": "Hang a shelf safely",
+    "lessons": [
+      {
+        "title": "Find what is behind the wall",
+        "teach": "Fixings hold in structure, not in plaster. Use a detector to locate studs, pipes and cables, and remember the safe zones: cables run vertically and horizontally from sockets and switches. In masonry, drill into the brick or block, not the mortar joint. A shelf's strength is decided before the first hole.",
+        "try": "Scan one wall with a detector or by tapping and measuring from sockets. Mark stud positions and the no-drill zones around two outlets, and photograph the marks.",
+        "check": "Marks avoid cable zones and fixings land in studs or solid masonry, not hollow plaster alone. You can explain why mortar joints are weak fixings."
+      },
+      {
+        "title": "Match fixing to load and wall",
+        "teach": "Light loads on plasterboard need proper cavity fixings; heavy loads need studs or masonry anchors. Read the fixing's rated load and divide by a safety factor of at least four for shelves holding books or crockery. The bracket spacing must match the shelf's stiffness, or the board sags between brackets.",
+        "try": "Choose fixings for a 60 cm shelf holding 15 kg of books on your wall type. State the rated load per fixing, the safety factor and the bracket spacing.",
+        "check": "Total rated load divided by four exceeds 15 kg, brackets sit at stud or anchor positions, and spacing is no wider than the shelf thickness supports."
+      },
+      {
+        "title": "Level, drill, dust and verify",
+        "teach": "Mark with a spirit level, not by eye; drill pilot holes with the bit sized to the fixing, and control dust at the source with a vacuum nozzle or a folded paper catch. After fixing, load the shelf gradually and check level again: a shelf that tilts under load is telling you a fixing is moving.",
+        "try": "Write your drilling plan: bit size, depth stop, dust control and the load test sequence. Include what you will do if a hole crumbles or hits something unexpected.",
+        "check": "Bit size matches the fixing, depth is stopped, dust is captured, and the stop rule for unexpected resistance is to withdraw and re-scan, never to force."
+      }
+    ]
+  },
+  {
+    "id": "diy-adult-paint",
+    "subject": "DIY and home maintenance",
+    "stage": "adult",
+    "title": "Paint a room well",
+    "lessons": [
+      {
+        "title": "Preparation is the paint job",
+        "teach": "Paint shows every flaw beneath it. Wash sugar-soap residue off, fill and sand cracks, seal stains, and mask edges cleanly. Ventilate while sanding old paint, and treat pre-1970s paint as potentially lead-bearing: wet-sand, never dry-sand or heat-gun it. Preparation takes most of the time and saves all of the regret.",
+        "try": "Inspect one wall: list every flaw, its fix, and the order of work. State your ventilation and dust plan, and how you will handle paint of unknown age.",
+        "check": "The order is clean, fill, sand, seal, mask; unknown-age paint gets wet methods and no heat; ventilation and dust capture are named concretely."
+      },
+      {
+        "title": "Cut in, then roll in sections",
+        "teach": "Cut in edges with a brush in one-metre sections, then roll the field while the cut-in is still wet to avoid lap marks. Load the roller evenly, work in W patterns, and finish each section with light vertical strokes. Keep a wet edge: stopping mid-wall and restarting dry is how stripes happen.",
+        "try": "Plan one wall as sections with a wet-edge route: where you start, where each section joins, and how you will keep cut-in and roller work overlapping wet.",
+        "check": "Sections join wet-to-wet, the route avoids trapping yourself, and finish strokes run one direction. Lap marks are explained as dry-edge joins."
+      },
+      {
+        "title": "Coats, curing and cleanup",
+        "teach": "Two thin coats beat one thick one: thick paint sags, skins over and stays soft. Respect recoat times on the tin, and remember paint cures for days after it feels dry, so avoid washing or leaning on it. Clean brushes and rollers properly and store them sealed; dispose of wash water and rags according to local rules, never down a storm drain.",
+        "try": "Write your coat schedule with recoat intervals from a real tin, plus a curing caution list and a cleanup and disposal plan for your area.",
+        "check": "Two thin coats with stated intervals, a multi-day curing caution, and disposal that keeps paint out of storm drains and follows local guidance."
+      }
+    ]
+  },
+  {
+    "id": "crafts-adult-clay",
+    "subject": "Crafts",
+    "stage": "adult",
+    "title": "Clay pinch pots",
+    "lessons": [
+      {
+        "title": "One ball, two thumbs",
+        "teach": "A pinch pot starts as a smooth ball of clay held in one palm. Press both thumbs into the centre, then pinch and turn, thinning the wall evenly as the pot opens. Even thickness matters more than symmetry: thick patches crack in drying, thin patches slump in firing.",
+        "try": "Make one pinch pot from a single ball, turning a quarter turn between pinches. Measure wall thickness at rim and base by feel and even out the thick spots.",
+        "check": "The wall is roughly even from base to rim, the rim is level enough to stand a coin on, and there are no cracks at the rim edge."
+      },
+      {
+        "title": "Join with score and slip",
+        "teach": "Clay only bonds to clay when both surfaces are scored and wetted with slip, then pressed and blended. Adding a handle or foot without scoring looks fine wet and falls off dry. Every join is a small weld: roughen, wet, press, blend, and compress the seam.",
+        "try": "Add a small handle or foot to your pot using score and slip, then blend the seam inside and out. Let it reach leather-hard and flex it gently to test the join.",
+        "check": "The join survives gentle flexing at leather-hard with no hairline crack at the seam, and both surfaces were scored and slipped before pressing."
+      },
+      {
+        "title": "Dry slow, fire honest",
+        "teach": "Clay shrinks as it dries and again as it fires; fast drying traps stress and cracks pots. Dry loosely covered for days, turning pieces so edges and bases dry together. Know your clay body and its firing range, and label work so a kiln operator never guesses. Trapped air and moisture are the two explosions to design out.",
+        "try": "Write a drying schedule for your pot over five days, and a label with clay body, cone or temperature range, and maker. Name the two failure causes your schedule prevents.",
+        "check": "The schedule slows edge drying and turns the piece, the label states body and range, and trapped air and moisture are named as the explosion risks."
+      }
+    ]
+  },
+  {
+    "id": "crafts-adult-weave",
+    "subject": "Crafts",
+    "stage": "adult",
+    "title": "Weave a paper basket",
+    "lessons": [
+      {
+        "title": "Warp, weft and tension",
+        "teach": "Weaving is two systems: the warp held under tension and the weft passed over and under. Paper strips forgive mistakes but punish uneven tension: loose warps make wavy walls, tight warps tear. Set the warp straight and even first; the pattern is the easy part.",
+        "try": "Cut eight warp strips and six weft strips of equal width. Tape the warp to a board at even spacing and weave three rows of plain over-under, keeping each row pressed flat.",
+        "check": "Warp spacing is even, rows sit flat without gaps, and the over-under order alternates correctly row by row."
+      },
+      {
+        "title": "Corners and walls",
+        "teach": "To raise walls, fold the warp up at the base edge and weave a locking row, then continue upward with the weft spiralling or rowing. Corners need an extra warp or a folded gusset or they gap. Shape follows structure: decide the corner method before the walls rise, not after.",
+        "try": "Fold your base into a shallow tray and weave two wall rows, choosing and naming a corner method. Photograph the corners from inside and outside.",
+        "check": "Corners hold without gaps using your named method, and wall rows stay level around the whole perimeter."
+      },
+      {
+        "title": "Finish the rim",
+        "teach": "A basket lives or dies at its rim: fold warp ends back into the weave and lock them under two rows, or bind the rim with a folded strip glued inside. A raw cut edge unravels with handling; a locked rim turns a exercise into an object that survives being used.",
+        "try": "Finish your basket's rim by folding and locking each warp end, then load it with three light objects and carry it across the room.",
+        "check": "No warp end pulls free under a gentle tug, and the loaded carry leaves the rim shape unchanged."
+      }
+    ]
+  },
+  {
+    "id": "crafts-adult-card",
+    "subject": "Crafts",
+    "stage": "adult",
+    "title": "Make a card worth keeping",
+    "lessons": [
+      {
+        "title": "One idea, one focal point",
+        "teach": "A handmade card reads instantly when it has one focal point and a quiet rest of the surface. Choose a single image or word, place it off-centre using a simple third, and leave margin. Decoration added everywhere cancels itself; restraint is the craft.",
+        "try": "Sketch three layouts for one occasion, each with a single focal point in a different position. Choose one and name why the other two read weaker.",
+        "check": "The chosen layout has one focal point, deliberate margin, and your reason names competition or clutter in the rejected layouts."
+      },
+      {
+        "title": "Paper, folds and layers",
+        "teach": "Score before folding so card stock bends without cracking, and grain direction matters: fold with the grain for a clean spine. Layer papers with a glue stick in thin even films, weighting while dry, because wet glue curls paper and shows through thin stock.",
+        "try": "Score and fold a card blank, then layer two papers and one cut shape. Weight the layers while drying and inspect the spine and surfaces for cracks and curls.",
+        "check": "The spine folds clean without cracking, layers lie flat after weighting, and no glue shine shows through the top paper."
+      },
+      {
+        "title": "Words that belong to you",
+        "teach": "The message carries the card: one specific memory or wish beats a generic greeting. Write it in your own hand, practise the line once on scrap, and keep lettering size consistent with a light pencil guide erased after. Specificity is what makes a card kept for years.",
+        "try": "Write three candidate messages for your recipient, choose the most specific one, and letter it onto the card with a guide line. Read it aloud to check it sounds like you.",
+        "check": "The message names a real shared detail, lettering is even and guided, and reading aloud confirms your own voice rather than a shop greeting."
+      }
+    ]
+  },
+  {
+    "id": "woodwork-adult-measure",
+    "subject": "Woodwork",
+    "stage": "adult",
+    "title": "Measure, mark, cut",
+    "lessons": [
+      {
+        "title": "Measure twice from one face",
+        "teach": "Accuracy comes from reference faces, not from careful eyes. Mark one face and one edge as true, then take every measurement from them with a square and a marking knife or sharp pencil. A knife line gives the saw a physical start; a fuzzy pencil line gives it a choice.",
+        "try": "Mark a 200 mm length on a scrap board from a trued face, using a square and knife. Check the mark against a rule from both ends and explain any difference.",
+        "check": "Both ends agree within a millimetre, the line is knifed or sharply pencilled, and all marks reference the same face and edge."
+      },
+      {
+        "title": "Saw to the waste side",
+        "teach": "The kerf removes material, so cut on the waste side of the line and leave the line on the keep piece. Start with light strokes guided by a thumb knuckle clear of the teeth, let the saw's weight do the work, and support the offcut so it cannot tear out at the end of the cut.",
+        "try": "Cut your marked scrap to length, keeping the line on the keep piece. Measure the finished piece and inspect the end for tear-out, then name what caused any you see.",
+        "check": "Finished length is at or a hair over the mark, never under, and tear-out is absent or explained by unsupported offcut or dull teeth."
+      },
+      {
+        "title": "Square, flat, straight",
+        "teach": "Three checks govern every part: square across, flat along, straight in width. Use a square against the reference face, wind the piece by eye along its length, and check edges with a straightedge. Correcting in that order stops you chasing errors that a earlier true face would have prevented.",
+        "try": "Check your cut piece for square, flat and straight, record each result, and plane or sand only the face that fails, rechecking all three after each correction.",
+        "check": "All three checks pass or the remaining failure is named with a plan; corrections were made one face at a time with rechecks, not all at once."
+      }
+    ]
+  },
+  {
+    "id": "woodwork-adult-joint",
+    "subject": "Woodwork",
+    "stage": "adult",
+    "title": "A joint that holds",
+    "lessons": [
+      {
+        "title": "Glue surface, not glue volume",
+        "teach": "A glued joint holds by long-grain contact, not by a thick glue line. End grain glues poorly, so design joints that mate long grain to long grain: a lap, a housing, a mortise. Thin even glue on both faces, clamped with squeeze-out beads, is stronger than a gap filled with glue.",
+        "try": "Cut a simple half-lap joint in two scraps so long grain meets long grain. Dry-fit and name every gap you see, then correct the fit before any glue.",
+        "check": "The dry fit closes with hand pressure and shows no gap at the mating faces; gaps were corrected by trimming, not by planning to fill them with glue."
+      },
+      {
+        "title": "Clamp with cauls and check",
+        "teach": "Clamps pull a joint together but can also rack it out of square. Use cauls to spread pressure, check square while the glue is wet, and alternate pressure across the joint so it closes evenly. Squeeze-out tells you coverage was enough; a starved joint shows none.",
+        "try": "Glue and clamp your lap with cauls, check square in two directions while wet, and photograph the squeeze-out. After cure, try to flex the joint by hand.",
+        "check": "The cured joint is square in both directions and survives hand flexing with no movement, and squeeze-out was present along the whole glue line."
+      },
+      {
+        "title": "Reinforce where it matters",
+        "teach": "Glue alone is enough for many joints, but racking loads ask for mechanical help: a dowel, a screw in a pilot hole, or a pegged tenon. Pilot holes prevent splitting; screw length should engage two-thirds of the receiving piece without poking through. Reinforcement is designed, not added in panic.",
+        "try": "Choose one reinforcement for your joint, state the load it resists, and drill pilot holes sized to the screw's root diameter. Fit it and re-test flexing.",
+        "check": "The reinforcement names a real load path, pilot holes match root diameter, and the screw engages deeply without breakout on the far face."
+      }
+    ]
+  },
+  {
+    "id": "woodwork-adult-finish",
+    "subject": "Woodwork",
+    "stage": "adult",
+    "title": "Finish and protect",
+    "lessons": [
+      {
+        "title": "Sand through the grits",
+        "teach": "Sanding is a sequence, not a effort: each grit removes the scratches of the previous one. Skipping grits leaves deep scratches that finish amplifies. Sand with the grain, clear dust between grits, and stop at the grit the finish specifies; oil finishes often want a higher final grit than film finishes.",
+        "try": "Sand a scrap through 80, 120 and 180, clearing dust between each. Rake a light across the surface at each stage and note when scratches from the previous grit disappear.",
+        "check": "Each stage's scratch pattern replaces the previous one under raking light, and dust was removed between grits rather than ground into the surface."
+      },
+      {
+        "title": "Choose finish by use",
+        "teach": "Finish follows use: oil for feel and easy repair on handled objects, film-forming varnish for water and wear on tables, wax for decoration only. Read the recoat window and the cure time, and ventilate for solvent finishes. A beautiful finish on the wrong object fails in a month.",
+        "try": "Choose a finish for three objects: a chopping board, a desk, a decorative box. Name the product type, why it suits the use, and its ventilation and cure needs.",
+        "check": "The board gets a food-safe oil, the desk a wear-resistant film, the box wax or oil; each choice names use, ventilation and cure honestly."
+      },
+      {
+        "title": "Apply thin, cure patient",
+        "teach": "Thin coats cure hard; thick coats stay soft and wrinkle. Apply with the grain, tip off runs immediately, and respect recoat windows; between coats, de-nib lightly rather than sanding through. Dispose of oil-soaked rags safely: spread them flat to dry or submerge in water, because bunched oily rags can self-heat and ignite.",
+        "try": "Apply two thin coats to your scrap with a de-nib between, and write your rag disposal plan. Inspect the cured surface for runs, wrinkles and dust nibs.",
+        "check": "The surface is even without runs or wrinkles, and the rag plan prevents self-heating by flattening or submerging rather than binning bunched rags."
+      }
+    ]
+  },
+  {
+    "id": "sewing-adult-mend",
+    "subject": "Sewing and textiles",
+    "stage": "adult",
+    "title": "Mend a tear",
+    "lessons": [
+      {
+        "title": "Read the fabric first",
+        "teach": "Mending starts with the cloth: woven fabrics hold darning and patches, knits need stretch-compatible stitches, and frayed edges need stabilising before any repair. Match thread weight and fibre to the garment, and press the area flat so you mend the shape the garment actually wears.",
+        "try": "Inspect a torn or worn garment: name fibre and structure, choose a mend method and thread, and press the area. Photograph the damage before and after pressing.",
+        "check": "Method matches structure, such as a stretch stitch for knits, thread matches weight and fibre, and the pressed area lies flat without distortion."
+      },
+      {
+        "title": "Darn or patch with intent",
+        "teach": "A darn rebuilds missing threads by weaving new ones across the hole, anchored well beyond the damage; a patch covers from behind or above with edges turned or bonded. Either way, anchor into sound fabric by at least a centimetre, because a mend held only by weak edges tears again at the border.",
+        "try": "Mend one hole by darning or patching, anchoring a centimetre into sound fabric. Keep stitch tension even so the mend lies flat rather than puckering.",
+        "check": "The mend anchors into sound fabric all round, lies flat without pucker, and survives a gentle stretch or tug in the wear direction."
+      },
+      {
+        "title": "Finish so it lasts wear",
+        "teach": "Secure thread ends inside the mend, trim bulk, and press again. Test the mend through the movement the garment actually makes: sit, reach, bend. A mend that survives handling but fails in wear was tested for the wrong thing; finish for the life it will live.",
+        "try": "Finish your mend, then perform three wear movements and inspect after each. Record any pucker, pull or gap and correct it before calling the mend done.",
+        "check": "Three wear movements leave the mend flat and secure, ends are buried, and any failure found in testing was corrected and retested."
+      }
+    ]
+  },
+  {
+    "id": "sewing-adult-seam",
+    "subject": "Sewing and textiles",
+    "stage": "adult",
+    "title": "Run a straight seam",
+    "lessons": [
+      {
+        "title": "Needle, thread, tension",
+        "teach": "A machine seam fails most often from mismatched needle and thread or wrong tension, not from bad hands. Use a needle type and size for the fabric, matched thread in needle and bobbin, and test tension on a double scrap: balanced stitches lock in the middle of the layers, loops on one side name the culprit.",
+        "try": "Set up for your fabric, sew a 10 cm test seam on double scrap, and inspect both faces. Adjust tension one step at a time until stitches lock mid-layer.",
+        "check": "The test seam shows no loops on either face and stitches lock between layers; adjustments were single-step and retested, not guessed in bulk."
+      },
+      {
+        "title": "Guide, don't force",
+        "teach": "Straight seams come from guiding the fabric edge against a seam guide or marked line while the feed dogs move it; hands steer, never pull. Start and stop with a backstitch or lock stitch, and keep seam allowance constant by watching the guide, not the needle.",
+        "try": "Sew three 15 cm seams on scrap: one freehand, one against a guide, one against a marked line. Measure seam allowance at five points on each and compare variance.",
+        "check": "The guided or marked seam shows the smallest allowance variance, and starts and stops are locked against unravelling."
+      },
+      {
+        "title": "Press as you go",
+        "teach": "Pressing is half of sewing: press each seam flat as sewn to set the stitches, then open or to one side as the pattern asks, using the right heat for the fibre and a clapper or tailor's ham where curves need shape. Unpressed seams bulk, twist and show; pressed seams lie like bought clothes.",
+        "try": "Press your best test seam: set flat, then open, with heat matched to fibre. Compare it side by side with an unpressed seam and photograph the difference.",
+        "check": "The pressed seam lies flat with crisp edges and no shine or scorch, and the comparison shows why pressing changes the garment's hang."
+      }
+    ]
+  },
+  {
+    "id": "sewing-adult-pattern",
+    "subject": "Sewing and textiles",
+    "stage": "adult",
+    "title": "Read a pattern",
+    "lessons": [
+      {
+        "title": "Symbols, grain and cut list",
+        "teach": "A pattern is a contract: grainline arrows parallel the selvedge, notches match pieces, and fold lines cut on folded fabric. Read the whole instruction sheet before cutting, make the cut list, and lay pieces to respect grain and nap. Cutting errors cannot be sewn away.",
+        "try": "Take one simple pattern: list every piece with its grain, fold and nap direction, and lay them on paper or fabric to check fit before cutting anything.",
+        "check": "Every piece's grainline is parallel to selvedge, fold pieces sit on the fold, nap runs one way, and the layout fits with no piece rotated off grain."
+      },
+      {
+        "title": "Match notches and ease",
+        "teach": "Notches and dots are alignment marks: match them pin by pin before sewing, and distribute ease evenly between marks rather than stretching one edge to fit. Sleeves and curves carry deliberate ease; forcing them flat creates twists that no pressing fixes.",
+        "try": "Pin one curved or eased seam matching every notch, distribute ease by eye between pins, and sew a test. Inspect for twists or pucker at the marks.",
+        "check": "All notches meet, ease is distributed without gathers where none are wanted, and the test seam hangs without twist."
+      },
+      {
+        "title": "Fit before you finish",
+        "teach": "Baste or pin the garment and try it on before final seams: check balance, length and movement, and mark adjustments on the body, not on the flat table. Small fitting changes now save unpicking later; finishing first and fitting last is the expensive order.",
+        "try": "Baste your test garment, try it on, and mark two adjustments with pins or chalk while wearing it. Transfer the marks to the pattern pieces for next time.",
+        "check": "Adjustments were marked on the body in wear, transferred to the pattern, and the retest shows the intended improvement in balance or movement."
+      }
+    ]
+  },
+  {
+    "id": "gardening-adult-small",
+    "subject": "Gardening",
+    "stage": "adult",
+    "title": "Grow food in small spaces",
+    "lessons": [
+      {
+        "title": "Light audit before planting",
+        "teach": "Containers follow sun, not wishes. Track a balcony or windowsill for a day: fruiting crops need six or more hours of direct light, leafy crops manage three to four, and herbs vary. Match the crop to the light you actually have, and rotate pots as the season shifts the sun.",
+        "try": "Log light hourly for one day in your growing spot, then choose three crops that fit the total. Name one crop you will not grow there and why.",
+        "check": "The log shows real hours, chosen crops match them, and the rejected crop's light need exceeds what the spot receives."
+      },
+      {
+        "title": "Containers, compost and water",
+        "teach": "A container is a small reservoir: drainage holes prevent drowned roots, fresh potting compost holds air and water, and mulch slows evaporation. Water deeply until it runs from the base, then let the top few centimetres dry before repeating; daily sprinkles grow shallow, thirsty roots.",
+        "try": "Set up one container with drainage, compost and mulch. Water to run-off, then check moisture daily at finger depth for a week and record when you water again.",
+        "check": "Watering follows the dry-top rule rather than the calendar, run-off occurred at each deep watering, and the plant shows no yellowing from waterlogging."
+      },
+      {
+        "title": "Succession and harvest",
+        "teach": "Small spaces stay productive by succession: sow a few seeds every two weeks instead of a whole packet at once, and harvest leaves and fruits young and often to signal more production. Cut-and-come-again salads and pick-and-pick beans turn one pot into a season of food.",
+        "try": "Plan a eight-week succession for one crop with sow dates and harvest windows, then sow the first batch and label it with date and expected first harvest.",
+        "check": "Sow dates are spaced so harvests overlap without gluts, and the label carries date and window; the first harvest follows the cut-and-come-again rule where applicable."
+      }
+    ]
+  },
+  {
+    "id": "gardening-adult-soil",
+    "subject": "Gardening",
+    "stage": "adult",
+    "title": "Soil, water, light",
+    "lessons": [
+      {
+        "title": "Read your soil by hand",
+        "teach": "Squeeze a moist handful: sand crumbles, clay holds a shiny ribbon, loam holds then breaks. Texture sets water and air behaviour; structure, the crumb arrangement, sets root passage. You cannot change texture cheaply, but organic matter improves structure in every soil type.",
+        "try": "Do the ribbon test on your soil or a sample, name the texture, and write one structural improvement you will make this season with organic matter.",
+        "check": "Texture matches the ribbon behaviour, and the improvement targets structure, such as mulch or compost, rather than pretending to change sand into clay."
+      },
+      {
+        "title": "Water where roots live",
+        "teach": "Frequent light watering trains roots to the surface where heat kills them; deep, less frequent watering drives roots down. Water at the base, not the leaves, to cut disease, and mulch to hold moisture. A hose timer or a simple finger test beats habit every time.",
+        "try": "Compare two pots or beds for two weeks: one light daily sprinkle, one deep twice-weekly base watering with mulch. Record wilt, growth and water used.",
+        "check": "The deep-watered plants show steadier growth and less wilt with less total water, and watering was at the base, not overhead."
+      },
+      {
+        "title": "Feed the soil, not just the plant",
+        "teach": "Synthetic feed feeds the plant now; organic matter feeds the soil life that feeds plants for years. Compost, well-rotted manure and leaf mould build structure and hold nutrients; fresh manure burns roots and ties up nitrogen as it decomposes. Rotate heavy feeders and legumes to balance demand.",
+        "try": "Write a one-year feeding plan for one bed: what organic matter goes on when, which crop follows which, and where a supplemental feed is genuinely needed.",
+        "check": "The plan uses rotted material at sane rates, rotates heavy feeders with legumes or rest, and names a specific deficiency signal for any supplemental feed."
+      }
+    ]
+  },
+  {
+    "id": "gardening-adult-prune",
+    "subject": "Gardening",
+    "stage": "adult",
+    "title": "Prune without harm",
+    "lessons": [
+      {
+        "title": "Know why before you cut",
+        "teach": "Pruning has three honest reasons: remove dead, damaged or diseased wood; shape for structure and light; and manage fruiting wood on species that need it. Cutting without a reason removes flower buds and stresses the plant. Identify the species and its flowering habit first: spring bloomers prune after flowering, summer bloomers before growth.",
+        "try": "Identify one woody plant you own or pass, name its flowering season and one pruning reason, and state the correct pruning window.",
+        "check": "The window matches the flowering habit, and the reason is one of the three honest ones, not habit or tidiness alone."
+      },
+      {
+        "title": "Cut to the collar, clean tools",
+        "teach": "A removal cut goes just outside the branch collar, the swollen ring at the base, which seals the wound; flush cuts and stubs both decay. Angle cuts shed water away from buds. Clean blades between plants, especially after disease, with methylated spirits or a bleach solution, and sharpen so cuts are slices not crushes.",
+        "try": "Make three practice cuts on prunings: a collar removal, an angled bud cut, and a wrong flush cut for comparison. Photograph the collar and name what seals each wound.",
+        "check": "The collar cut leaves the ring intact, the bud cut angles away above a outward bud, and tools were cleaned between plants in your plan."
+      },
+      {
+        "title": "Less is more, and safety",
+        "teach": "Never remove more than a quarter of live crown in one year; heavy topping starves roots and sprouts weak water shoots. Work from stable ground, never a ladder with a saw in hand, and treat any limb near power lines as a job for the utility's crew, not for you. Restraint and respect are pruning skills.",
+        "try": "Audit a planned prune: estimate the live crown percentage you will remove, list your stable access, and flag any limb within reach of lines or structures as a professional job.",
+        "check": "Removal stays under a quarter, access is stable and two-handed-free where needed, and line-adjacent limbs are delegated, not attempted."
+      }
+    ]
+  },
+  {
+    "id": "botany-adult-structure",
+    "subject": "Botany",
+    "stage": "adult",
+    "title": "Read a plant's structure",
+    "lessons": [
+      {
+        "title": "Root, stem, leaf, flower",
+        "teach": "Every vascular plant is four systems doing four jobs: roots anchor and absorb, stems transport and support, leaves capture light and exchange gas, flowers reproduce. Learning to name each part on a real plant turns a green blur into a machine you can reason about.",
+        "try": "Take one whole weed or herb with root intact. Label root, stem, leaf, node, internode and any flower or bud, and state each part's job in one line.",
+        "check": "All six labels sit on the correct structures, including node versus internode, and each job line matches transport, support, capture or reproduction."
+      },
+      {
+        "title": "Leaves tell the strategy",
+        "teach": "Leaf form is a strategy: broad thin leaves maximise light in shade, needles and scales cut water loss, succulents store it, and hairs or wax reflect heat. Venation hints at lineage: parallel veins usually monocots, netted veins usually eudicots. Read the leaf and you can guess the habitat.",
+        "try": "Collect three leaves from different plants. For each, name form, venation and the habitat strategy it suggests, then check your guess against where the plant actually grows.",
+        "check": "Form and venation are named correctly, and at least two habitat guesses match the real growing conditions, with misses explained honestly."
+      },
+      {
+        "title": "Flowers and fruit as evidence",
+        "teach": "Flower parts count and arrangement separate families: petal number, symmetry, stamen fusion. Fruit type records the ovary's fate: berry, capsule, nut, drupe. These are the characters keys use, so observing them precisely is the entry ticket to identification rather than guesswork.",
+        "try": "Dissect one flower with a pin: count sepals, petals, stamens, and note symmetry and ovary position. Sketch and label it, then name one family character you observed.",
+        "check": "Counts and symmetry are recorded from the actual flower, the sketch labels match, and the family character is one you truly saw, not one you assumed."
+      }
+    ]
+  },
+  {
+    "id": "botany-post16-trees",
+    "subject": "Botany",
+    "stage": "post16",
+    "title": "Identify local trees",
+    "lessons": [
+      {
+        "title": "Keys, not guesses",
+        "teach": "Identification is a decision path: opposite or alternate leaves, simple or compound, margin and venation, then buds, bark and fruit. A dichotomous key forces observable choices at each step; a photo app gives a guess with no reasoning. Use the key first and the app as a cross-check.",
+        "try": "Key out one tree with a written or online dichotomous key, recording every choice and the character you observed for it. Cross-check with a photo app and note agreement or conflict.",
+        "check": "Every key step cites an observed character, and any conflict with the app is resolved by re-observing, not by preferring the app."
+      },
+      {
+        "title": "Winter characters",
+        "teach": "Leaves fall but identity remains: bud arrangement and shape, leaf scars, bark pattern, lenticels and persistent fruit carry the same information in winter. Learning twig characters makes you a year-round observer and separates look-alikes such as ash and maple by opposite versus alternate buds.",
+        "try": "Photograph and sketch one twig in bud: arrangement, shape, colour, scars. Key it using winter characters only, then confirm against a summer leaf photo of the same tree.",
+        "check": "The winter key result matches the summer confirmation, and the sketch shows arrangement and scars clearly enough for another person to repeat the key."
+      },
+      {
+        "title": "Record and verify",
+        "teach": "A record is evidence: species, location, date, habitat, photographs of the characters used, and your confidence. Submitting to a local recording scheme with vouchers or photos lets verifiers correct you, which is how amateur observation becomes science rather than anecdote.",
+        "try": "Write one full record for your identified tree, including the character photos and a confidence note, and find the local or national recording scheme that would accept it.",
+        "check": "The record carries all fields plus character photos, confidence is stated honestly, and the named scheme actually accepts tree records from your area."
+      }
+    ]
+  },
+  {
+    "id": "botany-adult-seeds",
+    "subject": "Botany",
+    "stage": "adult",
+    "title": "Seeds and dispersal",
+    "lessons": [
+      {
+        "title": "Seed as a packed survival kit",
+        "teach": "A seed is an embryo with food and a coat: cotyledons store or absorb food, the radicle becomes root, the plumule becomes shoot, and the coat controls water entry. Dormancy is a timing device, broken by cold, scarification, light or fire depending on species, matching germination to a survivable season.",
+        "try": "Soak and open one large seed, such as a bean. Label coat, cotyledons, radicle and plumule, and name the dormancy break its species needs in the wild.",
+        "check": "All four parts are labelled on the real seed, and the dormancy mechanism matches the species, such as cold stratification for many temperate trees."
+      },
+      {
+        "title": "Dispersal syndromes",
+        "teach": "Seed shape predicts travel: wings and plumes for wind, hooks and barbs for fur, fleshy fruit for gut passage, buoyant coats for water, and ballistic pods for self-launch. Reading the syndrome tells you where a plant can reach next, which explains invasion patterns and garden weeds alike.",
+        "try": "Collect five seeds or fruits and assign each a dispersal syndrome with the visible evidence. Predict one place each could reach from your street and justify it.",
+        "check": "Each syndrome cites a real structure, and predictions follow from it, such as hooks reaching a dog-walk route rather than a distant field."
+      },
+      {
+        "title": "Test germination honestly",
+        "teach": "A germination test is a small experiment: counted seeds, damp paper, controlled temperature, daily counts, and a stated percentage at a fixed day. Compare treatments, such as cold-stratified versus not, with equal counts and the same conditions otherwise, so the difference means something.",
+        "try": "Run a ten-seed versus ten-seed germination test with one treatment difference. Count daily for a week and report percentages at day seven with your conditions stated.",
+        "check": "Counts and conditions are recorded daily, percentages are computed from the stated denominators, and the conclusion respects the small sample size."
+      }
+    ]
+  },
+  {
+    "id": "cooking-adult-week",
+    "subject": "Cooking",
+    "stage": "adult",
+    "title": "Cook a balanced week",
+    "lessons": [
+      {
+        "title": "Plan from what you have",
+        "teach": "A week of cooking starts with an inventory, not a recipe: list protein, vegetables, grains and flavour bases already in the cupboard, then plan meals that use them before buying more. Balance across the week, not each plate: vary protein sources, include vegetables at most meals, and keep one flexible leftovers night.",
+        "try": "Inventory your kitchen and plan five dinners using at least two existing items each, with one leftovers night. Write the shopping list of only what is missing.",
+        "check": "Every dinner uses existing stock, the list contains only gaps, and the week varies protein and includes vegetables at four or more meals."
+      },
+      {
+        "title": "Batch the slow, quick the fresh",
+        "teach": "Time is the real constraint: batch-cook grains, beans and sauces once, then assemble quick fresh meals around them. Cooked rice and beans keep three to four days chilled or months frozen; cool fast in shallow containers and reheat once, piping hot throughout, to stay on the safe side of bacterial growth.",
+        "try": "Batch one grain and one protein or bean on a free hour, portion and label with dates, then assemble two different ten-minute meals from them during the week.",
+        "check": "Portions are cooled shallow and fast, labelled, and used within four days or frozen; reheats reach piping hot throughout and happen once only."
+      },
+      {
+        "title": "Season, taste, adjust",
+        "teach": "Recipes are maps; tasting is navigation. Salt amplifies, acid brightens, fat rounds, heat wakes, and a pinch of sugar balances excess acid. Taste at each stage and adjust one element at a time, writing what you changed so the dish becomes yours and repeatable.",
+        "try": "Cook one simple soup or sauce and adjust it in three single-element steps, tasting and noting after each. Record the final balance in your own words.",
+        "check": "Each step changed one element with a tasted reason, and the note records a repeatable balance rather than a vague 'season to taste'."
+      }
+    ]
+  },
+  {
+    "id": "cooking-adult-knife",
+    "subject": "Cooking",
+    "stage": "adult",
+    "title": "Knife skills and safety",
+    "lessons": [
+      {
+        "title": "Grip, claw and board",
+        "teach": "Control comes from grip and guide: pinch the blade between thumb and forefinger, curl the guiding hand into a claw with knuckles forward of fingertips, and stabilise the board with a damp cloth. A sharp knife is safer than a dull one because it needs less force and slips less.",
+        "try": "Set up board, grip and claw, then slice one onion or potato into even pieces at a slow, deliberate pace. Check piece evenness and that no fingertip passed the knuckle line.",
+        "check": "Pieces are roughly even, the claw kept fingertips behind knuckles throughout, and the board did not shift during cutting."
+      },
+      {
+        "title": "Cuts that cook evenly",
+        "teach": "Even size is even cooking: a fine dice for quick sautes, a larger dice for stews, batons for roasting. Cut flat faces first so pieces sit stable, then slice, then dice; stable food is safe food. Match the cut to the cooking time so nothing burns while waiting for the thick piece.",
+        "try": "Produce three cuts from one vegetable: fine dice, medium dice and batons, each from a stable flat face. Time a saute of the fine dice and note doneness spread.",
+        "check": "Each cut is uniform within itself, started from a flat stable face, and the saute shows even doneness across the fine dice."
+      },
+      {
+        "title": "Cross-contamination and care",
+        "teach": "Separate raw meat boards from ready-to-eat boards, wash hands and tools between tasks, and never put cooked food back on a raw-meat plate. Wash knives by hand immediately, dry them, and store edge-protected; a knife in a soapy sink is a hidden blade waiting for a hand.",
+        "try": "Write your kitchen's cross-contamination rules for one meal involving raw chicken and a salad, including board order, hand washes and plate swaps, then audit your knife storage.",
+        "check": "The rule set separates raw and ready paths with named wash points and plate swaps, and knife storage protects edges and hides no blade in water."
+      }
+    ]
+  },
+  {
+    "id": "cooking-adult-label",
+    "subject": "Cooking",
+    "stage": "adult",
+    "title": "Read a label",
+    "lessons": [
+      {
+        "title": "Serving size is the trick",
+        "teach": "Every number on a nutrition panel is per stated serving, and servings per pack are often optimistic. Multiply to the amount you actually eat before comparing products; a 'low sugar' yoghurt eaten as three servings is not low sugar. Compare per 100 g for product-to-product honesty.",
+        "try": "Take two similar products and your real portion size. Compute energy, sugar and salt for your portion of each, then rank them per 100 g and per portion.",
+        "check": "Portion maths uses your real amount, and the ranking can differ between per-100 g and per-portion views with the difference explained."
+      },
+      {
+        "title": "Ingredient order and names",
+        "teach": "Ingredients list by weight descending, so the first three tell you what the product mostly is. Sugar hides under many names, and 'whole grain' claims need the word whole at the front of the grain ingredient. Additives are not automatically bad, but their position tells you how much is there.",
+        "try": "Read three packaged foods: name the top three ingredients, count the sugar aliases, and check any whole-grain claim against the actual ingredient wording.",
+        "check": "Top-three lists match the label order, sugar aliases are counted across names, and a whole-grain claim is verified or flagged as marketing."
+      },
+      {
+        "title": "Dates, storage and waste",
+        "teach": "Use-by is safety on perishables; best-before is quality on stable foods. Storage instructions are part of the date's validity: a chilled chain broken at the shop or in your car shortens real life. Plan first-in-first-out at home and freeze before use-by, not after, to cut waste safely.",
+        "try": "Audit your fridge and cupboard: list items by date type, flag anything stored against its label instruction, and set a first-in-first-out order plus two freeze-before-date candidates.",
+        "check": "Use-by and best-before are distinguished correctly, storage breaches are flagged, and freezing is scheduled before use-by dates, not after."
+      }
+    ]
+  },
+  {
+    "id": "photography-adult-light",
+    "subject": "Photography",
+    "stage": "adult",
+    "title": "Light and exposure",
+    "lessons": [
+      {
+        "title": "Three controls, one balance",
+        "teach": "Exposure is aperture, shutter and ISO trading against each other: aperture sets depth of field, shutter sets motion blur, ISO sets noise. Doubling one stop of light lets you halve another. Decide which visual effect matters first, then balance the other two around it.",
+        "try": "Photograph one scene three ways: shallow depth, frozen motion, and low-noise, keeping exposure equivalent by compensating stops. Note the settings for each.",
+        "check": "All three frames are similarly exposed, each prioritises its named effect, and the stop compensation between settings is arithmetically consistent."
+      },
+      {
+        "title": "Read the light's direction",
+        "teach": "Direction shapes subject: front light flattens, side light models texture, back light rims and silhouettes. Quality matters too: small sources give hard edges, large diffuse sources give soft wraps. Move yourself or the subject before reaching for flash; the sun is a free studio light.",
+        "try": "Portray one object or person under front, side and back light at the same exposure. Name what each direction reveals or hides, and choose the best for your intent.",
+        "check": "The three frames differ visibly in modelling and mood, and your choice names a revealed texture or shape that matches your stated intent."
+      },
+      {
+        "title": "Meter for the important tone",
+        "teach": "Camera meters average a scene toward middle grey, so snow goes grey and black cats go grey. Meter or expose-compensate for the tone that must be right: plus compensation for bright scenes, minus for dark ones, or spot-meter the face. Check the histogram for clipped highlights you cannot recover.",
+        "try": "Shoot a bright and a dark scene with default metering, then with compensation or spot metering. Compare histograms and name which clipping you avoided.",
+        "check": "Compensated frames hold the important tone, histograms show reduced clipping, and you can state the direction of compensation for each scene type."
+      }
+    ]
+  },
+  {
+    "id": "photography-adult-compose",
+    "subject": "Photography",
+    "stage": "adult",
+    "title": "Compose with intent",
+    "lessons": [
+      {
+        "title": "Subtract before you add",
+        "teach": "Composition is mostly removal: step closer, change angle, wait for a cleaner background, or crop later. Every element in frame competes for attention; if it does not serve the subject, it taxes it. Ask what the picture is about in one sentence, then delete everything that contradicts it.",
+        "try": "Take one snapshot, then make three improved frames by subtraction only: closer, lower or higher angle, cleaner background. Write the one-sentence subject for each.",
+        "check": "Each improvement removed or avoided a distraction without adding props, and the one-sentence subject is clearer in the later frames."
+      },
+      {
+        "title": "Lines, layers, balance",
+        "teach": "Leading lines guide the eye to the subject; foreground, middle and background layers give depth; visual weight balances across the frame like a scale. Rules of thirds are a starting grid, not a law: place the subject where the lines and weights agree, then break the grid on purpose.",
+        "try": "Compose one scene using a leading line and three layers, then a second frame balancing two unequal weights off-centre. Sketch the weight diagram for each.",
+        "check": "The line genuinely terminates at the subject, three distinct depth layers exist, and the weight diagram explains the off-centre balance."
+      },
+      {
+        "title": "Moment and patience",
+        "teach": "In living scenes the moment is the composition: a gesture, a glance, a gap in traffic. Pre-focus and pre-frame, then wait; burst mode is a net, not a strategy. Anticipation beats reaction, so study the rhythm of the scene before raising the camera.",
+        "try": "Choose a living scene, predict one recurring moment, pre-frame for it, and capture five attempts. Select the best and name what the waiting bought you.",
+        "check": "The selected frame shows the predicted moment cleanly, and your note names a specific gain from anticipation, such as a clean background gap or a gesture peak."
+      }
+    ]
+  },
+  {
+    "id": "photography-post16-edit",
+    "subject": "Photography",
+    "stage": "post16",
+    "title": "Edit honestly",
+    "lessons": [
+      {
+        "title": "Global before local",
+        "teach": "Edit in order: exposure and white balance first, then tone curve, then colour, then local adjustments, then crop and sharpen last. Global fixes change what local work needs; sharpening before cropping wastes it. Keep a non-destructive workflow so every step stays reversible and reviewable.",
+        "try": "Edit one raw or jpeg through the ordered pipeline in any editor, keeping layers or history. Export two versions: your edit and a global-only edit, and compare.",
+        "check": "The pipeline order is respected, the workflow is non-destructive, and the comparison shows what local work added beyond global correction."
+      },
+      {
+        "title": "Colour with a reference",
+        "teach": "Screens lie and eyes adapt: calibrate or at least reference a known grey and a known skin tone, and judge colour against them, not against memory. Saturation is a spice: raise it until you notice it, then back off a third. Consistent colour is a discipline, not a filter.",
+        "try": "Edit two images of the same scene under different light to a consistent look using a grey or skin reference. Show the reference crops side by side as evidence.",
+        "check": "The reference tones match across the two edits within visible tolerance, and saturation was backed off from the first noticeable level."
+      },
+      {
+        "title": "Disclosure and trust",
+        "teach": "Editing crosses from craft to deception when it changes factual content: adding or removing objects, altering bodies, compositing scenes presented as real. Journalistic and documentary work discloses manipulation; artistic work may invent but should not pass as record. State your own rule before you publish.",
+        "try": "Write your personal editing disclosure rule in three lines, then apply it to one edited image you plan to share, adding a caption or note where the rule requires.",
+        "check": "The rule distinguishes correction from content change, and the shared image carries the disclosure your rule demands, or a stated reason it needs none."
+      }
+    ]
+  },
+  {
+    "id": "writing-adult-true",
+    "subject": "Creative writing",
+    "stage": "adult",
+    "title": "Find a true story",
+    "lessons": [
+      {
+        "title": "Mine the specific memory",
+        "teach": "True stories live in specifics, not summaries: the smell of a particular kitchen, the exact words of a argument's turning point. List ten memories that still carry a physical detail, then choose one where something changed for you. The change is the story; the detail is the evidence.",
+        "try": "List ten memories with one sensory detail each. Circle the one with a clear before-and-after change, and write that change in a single sentence.",
+        "check": "The chosen memory has a stated change and at least one concrete sensory detail, and the one-sentence version names what shifted, not just what happened."
+      },
+      {
+        "title": "Scene, not report",
+        "teach": "A report tells what happened; a scene lets a reader stand there. Build one scene with place, time, bodies in space, and dialogue that does something: asks, refuses, conceals. Cut every sentence that explains the feeling instead of showing the behaviour that carries it.",
+        "try": "Write your memory as one 300-word scene with at least two lines of dialogue that pursue a want. Then delete every feeling-explaining sentence and replace one with a behaviour.",
+        "check": "The scene has place, time and bodies; dialogue pursues a want; and the revision replaced explanation with observable behaviour."
+      },
+      {
+        "title": "Truth, memory and fairness",
+        "teach": "Memoir is truth as remembered, not a transcript: you may compress time and reconstruct dialogue, but you may not invent facts that change blame or virtue. Real people deserve fairness: consider changing identifying details, and say in a note what you compressed or reconstructed. Honesty about method is part of the craft.",
+        "try": "Write a three-line method note for your scene: what is verbatim, what is compressed, what is reconstructed. Decide one identifying detail to change for fairness and apply it.",
+        "check": "The note separates the three categories honestly, and the changed detail protects a real person without altering the story's truth or blame."
+      }
+    ]
+  },
+  {
+    "id": "writing-adult-scene",
+    "subject": "Creative writing",
+    "stage": "adult",
+    "title": "Write a scene that moves",
+    "lessons": [
+      {
+        "title": "Want, obstacle, turn",
+        "teach": "A scene moves when a character wants something concrete, meets an obstacle, and ends at a turn: a decision, a reveal, a reversal. Without a turn the scene is a mood; with one, the reader leans forward. State the want in one verb phrase before writing a word.",
+        "try": "Outline one scene as want, obstacle, turn in three lines, then draft it in 400 words ending exactly at the turn, not after it.",
+        "check": "The want is a verb phrase, the obstacle genuinely blocks it, and the draft's last line is the turn with no trailing explanation."
+      },
+      {
+        "title": "Subtext in dialogue",
+        "teach": "People rarely say what they mean: they ask for the salt when they want attention. Subtext is the gap between line and want. Write dialogue where each speaker pursues a hidden agenda, and let objects, pauses and deflections carry it; then check a reader can infer the agenda without being told.",
+        "try": "Write ten lines of dialogue where two speakers want different things and neither states it. Give it to a reader and ask what each speaker wanted; compare with your intent.",
+        "check": "The reader infers both hidden wants correctly from lines, pauses or objects, without any narrator explanation of motive."
+      },
+      {
+        "title": "Cut to the bone",
+        "teach": "Revision is subtraction with a purpose: cut filter words (saw, felt, noticed), cut throat-clearing first paragraphs, cut adverbs that prop weak verbs, and cut any line that repeats what the scene already showed. Read aloud; the ear finds what the eye forgives.",
+        "try": "Revise your scene by cutting at least fifteen percent of words without losing any event. Read the cut version aloud and mark one rhythm fix you hear.",
+        "check": "Word count fell by fifteen percent or more with all events intact, filter words and propped verbs are gone, and the aloud pass produced one concrete rhythm fix."
+      }
+    ]
+  },
+  {
+    "id": "writing-post16-voice",
+    "subject": "Creative writing",
+    "stage": "post16",
+    "title": "Voice and point of view",
+    "lessons": [
+      {
+        "title": "Who tells it, and from where",
+        "teach": "Point of view is a contract: first person limits knowledge to one mind, close third limits to one mind per scene, omniscient may roam but must signal moves. Distance varies too: deep interiority versus camera-eye. Choose the contract that makes your story's secrets possible, then keep it.",
+        "try": "Write one paragraph of the same event in first person, close third and omniscient. Name what each version can and cannot know, and choose one for your story with a reason.",
+        "check": "Each version respects its knowledge limits, and the choice names a specific secret or effect that the chosen view enables."
+      },
+      {
+        "title": "Voice is diction plus rhythm",
+        "teach": "A narrator's voice is word choice plus sentence rhythm plus what they notice. A bureaucratic narrator counts and qualifies; a hungry one smells and grabs. Build a voice by listing its favourite verbs, its sentence lengths, and its blind spots, then write a page that could only be theirs.",
+        "try": "Define a narrator with five favourite verbs, two sentence habits and one blind spot. Write 200 words of them describing a bus stop, then check a reader can name the blind spot.",
+        "check": "The page uses the defined verbs and rhythms, and the reader identifies the blind spot from what the narrator fails to notice."
+      },
+      {
+        "title": "Consistency and deliberate breaks",
+        "teach": "Voice and view break accidentally through head-hopping and register slips; they break deliberately for effect, signalled by structure. Audit a draft for unearned knowledge and register jumps, fix the accidental ones, and keep only breaks you can justify in one sentence.",
+        "try": "Audit one page of your draft: mark every knowledge slip and register jump, fix the accidental ones, and write a one-sentence justification for any deliberate break you keep.",
+        "check": "All accidental slips are fixed, and each kept break has a one-sentence artistic justification tied to effect, not convenience."
+      }
+    ]
+  },
+  {
+    "id": "firstaid-adult-respond",
+    "subject": "First aid",
+    "stage": "adult",
+    "title": "Respond to an emergency",
+    "lessons": [
+      {
+        "title": "Safe, check, call",
+        "teach": "First aid order never changes: make the scene safe for you, check response by speaking and touching shoulders, and call your local emergency number early, putting the phone on speaker. An injured rescuer helps nobody. These lessons support, never replace, a certified practical course.",
+        "try": "Rehearse the sequence aloud on a imagined collapse at a roadside: name your safety action, your response check, and exactly what you will say to the dispatcher.",
+        "check": "Safety precedes contact, the response check uses voice and shoulder touch, and the dispatcher message includes location, condition and number of casualties."
+      },
+      {
+        "title": "Breathing and the recovery position",
+        "teach": "Open the airway with head-tilt chin-lift and look, listen and feel for normal breathing for up to ten seconds. Agonal gasps are not breathing. If breathing normally but unresponsive, place them in the recovery position to keep the airway open, and recheck breathing every minute.",
+        "try": "Practice the airway opening and breathing check on a cushion or volunteer, then place a volunteer or pillow in the recovery position with the mouth downward. Time your recheck habit.",
+        "check": "The check lasts up to ten seconds and names gasps as abnormal, and the recovery position keeps the head tilted with the mouth draining downward."
+      },
+      {
+        "title": "Handover that helps",
+        "teach": "When professionals arrive, hand over in thirty seconds: what happened, what you found, what you did, and times. Stay available, follow their instructions, and look after yourself and bystanders afterwards; incident stress is real and debriefing helps.",
+        "try": "Write a thirty-second handover script for your imagined incident with the four elements and two timestamps, then deliver it aloud against a clock.",
+        "check": "The script fits thirty seconds, carries mechanism, findings, actions and times, and your plan includes bystander care and your own debrief."
+      }
+    ]
+  },
+  {
+    "id": "firstaid-adult-cpr",
+    "subject": "First aid",
+    "stage": "adult",
+    "title": "CPR and AED basics",
+    "lessons": [
+      {
+        "title": "Push hard, push fast",
+        "teach": "For an adult in cardiac arrest: centre of the chest, heel of one hand with the other locked on top, arms straight, push 5 to 6 cm deep at 100 to 120 per minute, allowing full recoil. If trained and willing, give 30 compressions to 2 breaths; if not, continuous compressions still save lives. Swap rescuers every two minutes to keep quality.",
+        "try": "Practice the hand position, depth and rate on a firm cushion or manikin if available, counting aloud to a 110-per-minute beat for two minutes. Note where your rate or depth drifted.",
+        "check": "Position is centre-chest with locked hands and straight arms, rate stays in 100-120, and you name recoil and rescuer swaps as quality factors. This is practice, not certification."
+      },
+      {
+        "title": "AED: follow the voice",
+        "teach": "An AED is designed for untrained use: power on, bare the chest, apply pads as pictured, stand clear for analysis, and deliver a shock only if advised, ensuring nobody touches the person. Resume compressions immediately after the shock or after a no-shock advice, and follow the device's prompts throughout.",
+        "try": "Walk through an AED trainer or a narrated simulation: list the pad positions, the two stand-clear moments, and what you do immediately after a shock.",
+        "check": "Pad positions match the diagram, stand-clear happens for analysis and shock, and compressions resume immediately afterwards without pause for reassessment."
+      },
+      {
+        "title": "Children, choking and limits",
+        "teach": "Child and infant CPR differs in depth, hand technique and ratio, and choking needs back blows and abdominal thrusts appropriate to age. Know your limits: these lessons give orientation only. Book a certified course with manikins and instructor feedback, and refresh it as your local body recommends.",
+        "try": "Look up one certified first-aid course near you with CPR and AED content, note its duration, cost and refresh interval, and write down the differences you must learn for children.",
+        "check": "A real local course is identified with details, and your note lists child depth and technique differences plus choking steps as topics to learn practically."
+      }
+    ]
+  },
+  {
+    "id": "firstaid-adult-bleeding",
+    "subject": "First aid",
+    "stage": "adult",
+    "title": "Bleeding and burns",
+    "lessons": [
+      {
+        "title": "Pressure stops bleeding",
+        "teach": "For severe bleeding, press firmly on the wound with a clean dressing or cloth, keep pressing, and add layers without removing the first. Elevate if possible and call emergency help for spurting or soaking blood. A tourniquet is for life-threatening limb bleeding when pressure fails, placed high and tight, with the time written down.",
+        "try": "Practice sustained direct pressure on a volunteer's forearm with a dressing for two full minutes without peeking, and rehearse the tourniquet decision rule and time note aloud.",
+        "check": "Pressure was continuous and firm for two minutes, layers add rather than replace, and the tourniquet rule names life-threatening limb bleeding plus a written time."
+      },
+      {
+        "title": "Cool burns, protect skin",
+        "teach": "Cool a burn under cool running water for twenty minutes, remove rings and tight items before swelling, and cover loosely with cling film or a non-stick dressing. Never ice, butter or burst blisters. Chemical burns need prolonged flushing; electrical burns need emergency assessment even when the skin looks minor.",
+        "try": "Time a twenty-minute cool on a imagined scald while listing what you remove and what you cover with, then name the three burn types that need emergency care regardless of appearance.",
+        "check": "Cooling is twenty minutes running water, covering is loose and non-stick, and chemical, electrical and large or deep burns are named for emergency care."
+      },
+      {
+        "title": "Shock, sprains and aftercare",
+        "teach": "Shock after injury or blood loss shows as pale, cold, clammy skin and fast weak pulse: lay the person down, keep them warm, and call help; do not give food or drink. For sprains use protection, optimal loading, ice, compression and elevation in the first days, and watch for signs that need imaging or review.",
+        "try": "Write a one-page home aftercare sheet for a minor sprain and a separate shock response card, each with red-flag signs that mean seek care now.",
+        "check": "The shock card includes lay-flat, warmth and no food or drink, and both sheets list concrete red flags such as numbness, deformity or worsening pain."
+      }
+    ]
+  },
+  {
+    "id": "finance-adult-budget",
+    "subject": "Personal finance",
+    "stage": "adult",
+    "title": "Budget on real income",
+    "lessons": [
+      {
+        "title": "Track before you plan",
+        "teach": "A budget built on guesses fails in week two. Track every spend for two weeks, categorise honestly including small leaks, then compare with your remembered spending. The gap between memory and record is where your plan must start, not where your shame lives.",
+        "try": "Track fourteen days of spending in any app or notebook, categorise into needs, wants and leaks, and write the three biggest differences from what you expected.",
+        "check": "Fourteen days are complete with categories, and the three differences are specific amounts, not vague feelings about overspending."
+      },
+      {
+        "title": "Pay yourself and the bills first",
+        "teach": "Order matters: on payday, move fixed bills and a small saving out first, then spend what remains guilt-free. Even a tiny automatic saving builds the habit and a buffer; automation beats willpower because it removes the decision. Adjust the split when income changes, not when mood changes.",
+        "try": "Write your payday order with real amounts: bills, saving, then discretionary. Set one automatic transfer, however small, and name the date you will review the split.",
+        "check": "The order puts bills and saving before discretionary spend, an automatic transfer exists or is scheduled, and a review date is named."
+      },
+      {
+        "title": "Buffer, then goals",
+        "teach": "A one-month expense buffer turns emergencies into inconveniences; build it before aggressive goals. After that, rank goals by deadline and cost, and give each a monthly amount that fits the buffer-protected plan. A plan with no slack breaks at the first car repair; slack is a line item, not a failure.",
+        "try": "Compute your one-month buffer target from tracked spending, then list two goals with deadlines and monthly amounts, including a named slack line.",
+        "check": "Buffer equals one tracked month of expenses, goal amounts fit after buffer contributions, and slack appears as an explicit line with an amount."
+      }
+    ]
+  },
+  {
+    "id": "finance-adult-debt",
+    "subject": "Personal finance",
+    "stage": "adult",
+    "title": "Debt and interest",
+    "lessons": [
+      {
+        "title": "APR is the price tag",
+        "teach": "Interest is the rent on money: APR lets you compare debts and savings on one number, including fees. Minimum payments are designed to keep you renting longest; paying only the minimum on a high-APR card can take decades. Always compare the total cost, not the monthly comfort.",
+        "try": "Take one real or example debt: compute the monthly interest at its APR, and compare total cost of minimum-only versus a fixed higher payment using a calculator.",
+        "check": "Monthly interest matches principal times APR over twelve, and the comparison shows years and total interest for both payment paths."
+      },
+      {
+        "title": "Avalanche or snowball",
+        "teach": "Avalanche pays highest APR first and saves the most money; snowball pays smallest balance first and buys motivation. Both beat spreading payments thin. Choose by honest self-knowledge: if quick wins keep you going, snowball's extra cost is a fee for persistence, and that can be worth it.",
+        "try": "List your debts with balances and APRs, order them both ways, and compute the interest difference over a year. Choose one method and write why it fits you.",
+        "check": "Both orders are correct, the interest difference is computed, and the choice names a behavioural or mathematical reason honestly."
+      },
+      {
+        "title": "Borrow only with an exit",
+        "teach": "Before any new debt, write the exit: which income or asset repays it, by when, and what happens if that fails. Payday loans and rent-to-own carry effective rates far above their advertised comfort; read the total payable, not the weekly figure. If you cannot write the exit, do not sign.",
+        "try": "Evaluate one credit offer you have seen: compute total payable versus cash price, state an exit plan with dates, and name the failure fallback.",
+        "check": "Total payable is computed and compared, the exit names income and date, and the fallback is concrete, such as pause and renegotiate, not hope."
+      }
+    ]
+  },
+  {
+    "id": "finance-adult-protect",
+    "subject": "Personal finance",
+    "stage": "adult",
+    "title": "Save and protect",
+    "lessons": [
+      {
+        "title": "Emergency fund mechanics",
+        "teach": "An emergency fund lives in instant-access, protected savings, separate from spending so it is not accidentally consumed. Know your deposit protection limit per institution in your country and stay within it. Its job is liquidity and safety, not growth; chasing yield with it defeats its purpose.",
+        "try": "Choose an account for your buffer: name its access time, protection scheme and limit, and set the automatic transfer that fills it. Check the limit against your target.",
+        "check": "Access is instant or near, the protection scheme and limit are named correctly for your country, and the target sits within one institution's limit."
+      },
+      {
+        "title": "Insurance against ruin, not inconvenience",
+        "teach": "Insure what would ruin you: health, liability, home, income; self-insure what would merely annoy you. Read exclusions and excesses before price, because a cheap policy that excludes your actual risk is not insurance. Review cover at life changes, not at renewal autopilot.",
+        "try": "List your three ruin-level risks and check current cover for each, naming one exclusion or excess you did not know. Decide one cover change or one deliberate self-insurance.",
+        "check": "Ruin-level risks are genuinely catastrophic, cover checks cite real policy wording, and the decision names a price or exclusion reason."
+      },
+      {
+        "title": "Pensions and long horizons",
+        "teach": "Long-horizon saving benefits from employer matching first, tax advantages second, and diversified low-cost funds third; time in market beats timing. Understand fees as a percentage drag compounded over decades, and check your pension's default fund matches your horizon and risk tolerance.",
+        "try": "Find your pension or retirement account's fee percentage and default fund, compute the fee drag on a example balance over twenty years, and check employer matching is fully captured.",
+        "check": "Fee drag is computed with compounding, matching is confirmed or a gap named, and the default fund's horizon match is stated with a reason."
+      }
+    ]
+  },
+  {
+    "id": "digital-adult-safe",
+    "subject": "Digital skills",
+    "stage": "adult",
+    "title": "Stay safe online",
+    "lessons": [
+      {
+        "title": "Passwords and second factors",
+        "teach": "Reuse is the breach multiplier: one leaked password opens every account sharing it. Use a password manager to generate unique long passwords, and add a second factor everywhere it exists, preferring an authenticator app or hardware key over SMS where available. The manager's master passphrase is the one secret to memorise well.",
+        "try": "Install or open a password manager, move three reused passwords to unique generated ones, and enable an authenticator-app second factor on your email account.",
+        "check": "Three accounts now have unique stored passwords, email has app-based two-factor, and your master passphrase is long, unique and not written beside the device."
+      },
+      {
+        "title": "Updates and backups",
+        "teach": "Updates close known holes; delaying them is choosing to stay exploitable. Enable automatic updates for system and browser. Back up by the 3-2-1 rule: three copies, two media, one off-site, and test a restore quarterly, because an untested backup is a hope, not a copy.",
+        "try": "Check auto-update status on your main devices, list your current copies against 3-2-1, and perform one real restore of a single file from backup.",
+        "check": "Auto-updates are on or a dated plan exists, the copy list names media and off-site location, and the restore succeeded with the file opened."
+      },
+      {
+        "title": "Permissions and privacy hygiene",
+        "teach": "Apps ask for more than they need: audit location, contacts, microphone and camera permissions quarterly and revoke what is unused. Review connected third-party accounts and revoke stale ones. Search your own name and old accounts, and close or delete what you no longer use; dead accounts are unguarded doors.",
+        "try": "Audit one phone or computer: revoke three unnecessary permissions, revoke two stale connected apps, and list two dead accounts to close with their deletion paths.",
+        "check": "Three permissions and two connections were revoked with reasons, and dead-account closure names the actual deletion route, not just logging out."
+      }
+    ]
+  },
+  {
+    "id": "digital-adult-scam",
+    "subject": "Digital skills",
+    "stage": "adult",
+    "title": "Spot a scam",
+    "lessons": [
+      {
+        "title": "Urgency is the tell",
+        "teach": "Scams manufacture urgency and authority to bypass your checking: act now, keep it secret, pay by gift card or transfer. Legitimate bodies accept verification delays. The defence is a pause rule: any unexpected request for money or codes waits until you verify through a number or address you found yourself, not one they supplied.",
+        "try": "Write your personal pause rule in one sentence, then apply it to two real or example messages: name the urgency cue and the independent verification channel you would use.",
+        "check": "The rule mandates independent verification, and both examples name a specific urgency or secrecy cue plus a channel you sourced yourself."
+      },
+      {
+        "title": "Links, attachments and lookalikes",
+        "teach": "Phishing hides in lookalike domains, shortened links and unexpected attachments. Hover or long-press to see the true destination, type known addresses yourself, and treat unexpected invoices or delivery notices as untrusted until checked in the official app. Macros and remote-access tools are never a support requirement from a cold caller.",
+        "try": "Inspect three suspicious or example messages: reveal true link targets, name the lookalike trick in each, and state the safe path you would take instead.",
+        "check": "True targets are revealed for each link, tricks are named precisely, such as substituted letters or subdomains, and safe paths use self-typed official addresses."
+      },
+      {
+        "title": "If it happens: speed and reports",
+        "teach": "After a scam, minutes matter: contact your bank to stop or recall payments, change exposed credentials from a clean device, and report to your national fraud body and the platform involved. Preserve messages and receipts as evidence, and warn people who might receive the same lure; shame delays reports and helps scammers.",
+        "try": "Write a one-page incident card: bank contact, credential change order, report destinations for your country, and evidence to preserve. Rehearse the first two calls aloud.",
+        "check": "The card names real contacts for your country, orders bank-first then credentials from a clean device, and lists evidence plus a warn-others step."
+      }
+    ]
+  },
+  {
+    "id": "psychology-adult-memory",
+    "subject": "Psychology",
+    "stage": "adult",
+    "title": "Memory that works",
+    "lessons": [
+      {
+        "title": "Retrieval beats rereading",
+        "teach": "Memory strengthens when you pull information out, not when you push it in again: closed-book recall, self-quizzing and teaching aloud beat rereading and highlighting, which feel fluent but build little. The effort of retrieval is the mechanism, so desirable difficulty is a feature, not a bug.",
+        "try": "Study one page of material twice: once by rereading, once by closed-book recall with checks. Test both after two days and record which retained more.",
+        "check": "The two-day test shows a measurable difference favouring retrieval, and your note names effortful recall as the mechanism, not time spent."
+      },
+      {
+        "title": "Space and interleave",
+        "teach": "Spacing repetitions across days beats massing them in one session, and interleaving related topics beats blocking one topic at a time, because discrimination is part of knowing. Schedule reviews at expanding intervals and mix problem types; the session feels harder and the retention is stronger.",
+        "try": "Build a two-week review schedule for one skill or subject with expanding intervals and interleaved topics, then run the first three sessions and log difficulty versus recall.",
+        "check": "Intervals expand across days, topics interleave within sessions, and logs show higher difficulty with equal or better recall than blocked practice."
+      },
+      {
+        "title": "Sleep, cues and context",
+        "teach": "Consolidation happens in sleep, so cutting sleep cuts memory; protect it before adding study hours. Context and state act as cues: recreate exam-like conditions in practice, and attach material to places, stories or images when lists resist. Elaboration gives retrieval more routes home.",
+        "try": "Design one study block with a sleep-protected schedule, a context-matched practice test, and one elaborative encoding, such as a story linking five items. Test recall a day later.",
+        "check": "The plan protects sleep duration, practice matches test conditions, and the elaboration creates multiple retrieval routes evidenced by next-day recall."
+      }
+    ]
+  },
+  {
+    "id": "psychology-adult-habits",
+    "subject": "Psychology",
+    "stage": "adult",
+    "title": "Habits and change",
+    "lessons": [
+      {
+        "title": "Cue, routine, reward",
+        "teach": "Habits run on loops: a cue triggers a routine that delivers a reward. To change a habit, keep the cue and reward but substitute the routine; to build one, attach it to an existing cue and make the first version absurdly small. Willpower is a finite budget; design spends less of it.",
+        "try": "Map one unwanted habit's cue, routine and reward, then design a substitute routine delivering the same reward. Map one new habit onto an existing daily cue at two-minute size.",
+        "check": "Both maps name observable cues and rewards, the substitute preserves the reward, and the new habit's first version takes under two minutes."
+      },
+      {
+        "title": "Implementation intentions",
+        "teach": "Vague goals fail at decision points; if-then plans pre-decide them: if it is 7am and I finish coffee, then I put on running shoes. Specifying when, where and the first action removes negotiation. Add a coping if-then for the predictable obstacle, because plans without failure paths break at the first miss.",
+        "try": "Write three if-then plans for one goal, including one coping plan for your most predictable obstacle, and place a cue for each in the environment.",
+        "check": "Each plan names time, place and first action, the coping plan addresses a real obstacle, and environmental cues exist for all three."
+      },
+      {
+        "title": "Slips, identity and review",
+        "teach": "A slip is data, not identity: analyse the cue that caught you and adjust the design, rather than concluding you are undisciplined. Identity-based framing, becoming a person who does this, sustains change better than outcome chasing. Review weekly with compassion and one concrete design change.",
+        "try": "After one week of your plan, write a slip analysis naming the cue and one design change, plus one identity sentence describing the person you are becoming. Schedule the weekly review.",
+        "check": "The analysis names a cue and a design change rather than self-blame, the identity sentence is behaviour-based, and a recurring review is scheduled."
+      }
+    ]
+  },
+  {
+    "id": "psychology-post16-stress",
+    "subject": "Psychology",
+    "stage": "post16",
+    "title": "Stress and recovery",
+    "lessons": [
+      {
+        "title": "Load, appraisal, response",
+        "teach": "Stress is a transaction: a demand appraised against perceived resources triggers body and mind responses. The same demand can challenge or threaten depending on appraisal and support. Interventions work at three points: reduce load, change appraisal, or build resources; knowing which you are targeting prevents vague self-help.",
+        "try": "Map one current stressor: demand, your appraisal, resources you perceive, and body signals. Choose one intervention point and name a specific action at it.",
+        "check": "The map separates demand from appraisal, and the action targets exactly one of load, appraisal or resources with an observable step."
+      },
+      {
+        "title": "Recovery is a skill",
+        "teach": "Recovery means psychological detachment, relaxation, mastery and control during off-time; scrolling often provides none. Schedule short daily detachment and one weekly mastery activity, and protect sleep as the base recovery process. Recovery is not laziness; it is the maintenance window that makes load sustainable.",
+        "try": "Audit one week of off-time against the four recovery experiences, then schedule two daily detachment blocks and one weekly mastery activity with phone boundaries.",
+        "check": "The audit names which experiences are missing, and the schedule includes detachment, mastery and sleep protection with concrete boundaries."
+      },
+      {
+        "title": "When to seek support",
+        "teach": "Self-management has limits: persistent low mood, anxiety that blocks daily life, sleep collapse or thoughts of self-harm warrant professional support, and asking early is strength, not failure. Know your routes: primary care, counselling services, and crisis lines. These lessons are education, not therapy or diagnosis.",
+        "try": "List three real support routes available to you with contact details, and write your personal threshold sentence for when you would use them. Share the list with one trusted person.",
+        "check": "Three routes are real and reachable with contacts, the threshold sentence is specific, and a trusted person has the list."
+      }
+    ]
+  }
+]

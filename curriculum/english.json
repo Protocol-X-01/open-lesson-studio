@@ -1,0 +1,338 @@
+[
+  {
+    "title": "Make a character move",
+    "question": "Can one word change the picture in your head?",
+    "teaching": "A verb tells us what someone or something does. Try acting out two verbs. Watch what your hands, feet or face do differently.",
+    "example": "Read ‘Nell tiptoed past the sleeping dog.’ Now change ‘tiptoed’ to ‘stomped’. Both words move Nell past the dog. One gives her quiet feet, and the other gives her heavy feet.",
+    "steps": [
+      {
+        "prompt": "‘A mouse darted under the shelf.’ Which action shows what ‘darted’ means here?",
+        "choices": [
+          {
+            "text": "Standing still.",
+            "feedback": "A mouse that darts is moving.",
+            "correct": false
+          },
+          {
+            "text": "Walking very slowly.",
+            "feedback": "That could match ‘crept’. ‘Darted’ tells us the movement is quick.",
+            "correct": false
+          },
+          {
+            "text": "Making a quick little dash.",
+            "feedback": "Yes. The mouse moves suddenly and quickly.",
+            "correct": true
+          }
+        ],
+        "hint": "Try moving like a mouse that has just spotted a cat."
+      },
+      {
+        "prompt": "The sentence is ‘Ari carried the egg.’ Which new verb gives the reader the clearest picture of gentle hands?",
+        "choices": [
+          {
+            "text": "Ari cradled the egg.",
+            "feedback": "Yes. ‘Cradled’ suggests holding something carefully and close.",
+            "correct": true
+          },
+          {
+            "text": "Ari tossed the egg.",
+            "feedback": "A toss sends the egg into the air.",
+            "correct": false
+          },
+          {
+            "text": "Ari chased the egg.",
+            "feedback": "That puts Ari behind the moving egg instead of holding it.",
+            "correct": false
+          }
+        ],
+        "hint": "Picture holding an egg so it does not crack."
+      }
+    ],
+    "reflect": "Finish ‘The fox ___ past the gate.’ Choose your own verb, then show or tell someone how the fox moved.",
+    "rubric": [
+      "Use a word that tells the fox what to do.",
+      "Describe or act out one detail your word adds."
+    ],
+    "takeaway": "A carefully chosen verb can show a reader how a character moves."
+  },
+  {
+    "title": "Read over the edge of a line",
+    "question": "What happens when a sentence carries on across a line break?",
+    "teaching": "Poets can end a line before the sentence has finished. This is called enjambment. Read the line by itself, then continue. The next words can complete, complicate or overturn the first impression.",
+    "example": "Read this tiny poem aloud. A slash marks the end of a line. ‘On the step I left my key / turning cold in the rain.’ The first line could finish at ‘key’. The next asks us to linger with the abandoned object.",
+    "steps": [
+      {
+        "prompt": "Read ‘I waited for the bell / to stop.’ What does the second line reveal?",
+        "choices": [
+          {
+            "text": "The speaker wants the bell to start ringing.",
+            "feedback": "That is one expectation the first line invites, but the next words change it.",
+            "correct": false
+          },
+          {
+            "text": "The speaker is waiting for the ringing to end.",
+            "feedback": "Yes. The break briefly leaves the purpose of the wait open.",
+            "correct": true
+          },
+          {
+            "text": "The bell is on a ship.",
+            "feedback": "Nothing in either line places the bell on a ship.",
+            "correct": false
+          }
+        ],
+        "hint": "Before reading ‘to stop’, what might a listener expect the bell to do?"
+      },
+      {
+        "prompt": "Compare ‘The road ends / here.’ with ‘The road / ends here.’ Which observation can you support from the layout?",
+        "choices": [
+          {
+            "text": "The first layout gives ‘here’ a line of its own.",
+            "feedback": "Yes. You could use that isolation to emphasise a place or a sudden stop.",
+            "correct": true
+          },
+          {
+            "text": "The two layouts use different verbs.",
+            "feedback": "Both use the verb ‘ends’. The break is what changes.",
+            "correct": false
+          },
+          {
+            "text": "The second layout has to sound cheerful.",
+            "feedback": "A reader might choose a mood, but the break cannot require cheerfulness.",
+            "correct": false
+          }
+        ],
+        "hint": "Notice which word stands on its own."
+      }
+    ],
+    "reflect": "Break ‘I carried the whole sky in a bucket until it spilled’ into two or three lines. Read it aloud and explain one break you chose.",
+    "rubric": [
+      "Keep the original words in order and mark the line endings.",
+      "Explain what you wanted a listener to expect, hear or notice at one break."
+    ],
+    "takeaway": "Read both across a line break and up to it to hear the possibilities it creates."
+  },
+  {
+    "title": "Compare two voices at one station",
+    "question": "How do writers make the same place feel different?",
+    "teaching": "When comparing extracts, identify a shared feature, quote a small detail from each and explain how the choices differ. A reading earns its strength from the words you can point to.",
+    "example": "A says, ‘At last the platform emptied. I could hear a sparrow.’ B says, ‘The platform emptied. Even the clock had nobody to tell.’ Both notice emptiness. The sparrow makes room for discovery, while the lonely clock gives the scene a sense of loss.",
+    "steps": [
+      {
+        "prompt": "C says, ‘Rain stitched the tents together.’ D says, ‘Rain hammered each tent shut.’ Which comparison uses both verbs precisely?",
+        "choices": [
+          {
+            "text": "Both describe a sunny campsite.",
+            "feedback": "Rain is present in both extracts.",
+            "correct": false
+          },
+          {
+            "text": "C mentions rain and D avoids describing weather.",
+            "feedback": "D also gives rain the central action.",
+            "correct": false
+          },
+          {
+            "text": "C’s ‘stitched’ links the tents, while D’s ‘hammered’ makes the rain feel forceful and enclosing.",
+            "feedback": "Yes. This attaches each interpretation to a particular movement in the language.",
+            "correct": true
+          }
+        ],
+        "hint": "Picture what ‘stitched’ and ‘hammered’ would do to the tents."
+      },
+      {
+        "prompt": "E says, ‘Our old cinema blinked awake.’ F says, ‘The building opposite switched its lights on at six.’ Which claim is best supported?",
+        "choices": [
+          {
+            "text": "F’s speaker has never visited the cinema.",
+            "feedback": "‘Opposite’ tells us a spatial relationship, not a life history.",
+            "correct": false
+          },
+          {
+            "text": "E’s voice suggests familiarity and gives the cinema a living action. F reports its position and timing.",
+            "feedback": "Yes. The descriptions support this difference even though the speakers’ private feelings remain open.",
+            "correct": true
+          },
+          {
+            "text": "Both writers use identical personification.",
+            "feedback": "E imagines a creature waking. F describes lights switching on without that image.",
+            "correct": false
+          }
+        ],
+        "hint": "Compare ‘our’ with ‘opposite’, and ‘blinked awake’ with the timed action."
+      }
+    ],
+    "reflect": "Describe the same empty classroom in two sentences, first for someone pleased to be alone and then for someone who misses a friend. Explain one choice in each.",
+    "rubric": [
+      "Keep one feature of the room in both sentences so the comparison has a focus.",
+      "Connect a precise detail in each version to the impression you intended."
+    ],
+    "takeaway": "A strong comparison explains what each quoted choice contributes to a shared subject."
+  },
+  {
+    "title": "Hear what a reply leaves unsaid",
+    "question": "How can a listener infer more than a sentence literally says?",
+    "teaching": "In conversation, a listener often assumes a reply is relevant. That can invite an inference, called an implicature. Change the context or add a few words and the inference can disappear while the literal meaning stays true.",
+    "example": "‘Are you coming to rehearsal?’ ‘My shift finishes at nine.’ If rehearsal ends at eight, the reply suggests no. If rehearsal starts at ten next door, it can suggest yes. The finishing time stays the same.",
+    "steps": [
+      {
+        "prompt": "‘Did all six readers return a form?’ ‘Some did.’ What is the usual inference, and what would test whether it is part of the literal meaning?",
+        "choices": [
+          {
+            "text": "The listener may infer fewer than six, but ‘in fact, all six did’ can cancel that inference.",
+            "feedback": "Yes. The correction sounds informative, and at least some forms still came back.",
+            "correct": true
+          },
+          {
+            "text": "‘Some’ literally guarantees exactly three.",
+            "feedback": "It gives no exact count.",
+            "correct": false
+          },
+          {
+            "text": "The speaker has said that nobody returned a form.",
+            "feedback": "The reply explicitly commits the speaker to some forms having come back.",
+            "correct": false
+          }
+        ],
+        "hint": "Try following the reply with ‘in fact, all six did’."
+      },
+      {
+        "prompt": "A cook asks, ‘Can the guests eat yet?’ A helper says, ‘The rice is still hard.’ What background assumption makes ‘wait’ a plausible inference?",
+        "choices": [
+          {
+            "text": "The helper knows the guests’ names.",
+            "feedback": "Knowing names does not explain why hard rice should delay eating.",
+            "correct": false
+          },
+          {
+            "text": "The question is grammatically in the present tense.",
+            "feedback": "The tense alone cannot supply the link between rice and readiness.",
+            "correct": false
+          },
+          {
+            "text": "The rice is meant to be served with this meal and needs more cooking.",
+            "feedback": "Yes. If the rice is for tomorrow, the reply would no longer settle today’s meal.",
+            "correct": true
+          }
+        ],
+        "hint": "Which fact connects this particular food to the proposed meal?"
+      }
+    ],
+    "reflect": "Write a two-line exchange whose reply suggests a refusal. Add a third line that cancels the refusal without contradicting what the reply literally says.",
+    "rubric": [
+      "Make the inferred refusal depend on a recognisable shared assumption.",
+      "Write a continuation that preserves the literal statement while changing the intended answer."
+    ],
+    "takeaway": "Test a conversational inference by changing the context or cancelling it explicitly."
+  },
+  {
+    "title": "Locate a character’s voice in narration",
+    "question": "Whose judgement colours a sentence told in the third person?",
+    "teaching": "Free indirect discourse can let a character’s phrasing enter a third-person narrative without a reporting clause such as ‘she thought’. Tense and pronouns can belong to the narration while an exclamation, judgement or time word sounds local to a character.",
+    "example": "‘Maya closed the ledger. Another splendid evening with the accounts! Tomorrow she would burn the thing.’ The evaluative ‘splendid’ beside the threat to burn the ledger invites an ironic reading close to Maya’s frustration.",
+    "steps": [
+      {
+        "prompt": "‘Eli inspected the empty hook. So this was the grand security system!’ Which detail most strongly suggests Eli’s judgement entering the narration?",
+        "choices": [
+          {
+            "text": "The surname of the system’s designer.",
+            "feedback": "The passage names no designer.",
+            "correct": false
+          },
+          {
+            "text": "The sarcastic ‘grand’ and the exclamation after Eli sees the empty hook.",
+            "feedback": "Yes. The sequence invites us to hear an evaluation from Eli’s position.",
+            "correct": true
+          },
+          {
+            "text": "The word ‘hook’ being a noun.",
+            "feedback": "Its grammatical category alone offers no clue to whose evaluation we hear.",
+            "correct": false
+          }
+        ],
+        "hint": "Distinguish the narrated action from the evaluative exclamation."
+      },
+      {
+        "prompt": "Compare ‘It was a dreadful portrait, she thought’ with ‘She turned the canvas. Dreadful, simply dreadful.’ Which distinction is visible in these versions?",
+        "choices": [
+          {
+            "text": "Only the first passage contains an evaluation.",
+            "feedback": "Both versions judge the portrait.",
+            "correct": false
+          },
+          {
+            "text": "The second proves that every later judgement belongs to this character.",
+            "feedback": "Local colouring cannot settle the attribution of an entire narrative.",
+            "correct": false
+          },
+          {
+            "text": "The first attributes the thought explicitly. The second asks the reader to infer its source.",
+            "feedback": "Yes. Placement and repetition do more of the attribution work in the second version.",
+            "correct": true
+          }
+        ],
+        "hint": "Look for an explicit phrase that assigns the judgement to a thinker."
+      }
+    ],
+    "reflect": "Write a neutral third-person sentence about a visitor entering a room. Follow it with a sentence coloured by the visitor’s private judgement. Explain an alternative reading of that second sentence.",
+    "rubric": [
+      "Use a verbal cue that a reader could plausibly assign to the visitor without writing ‘they thought’.",
+      "Identify why a reader might instead hear an evaluating narrator."
+    ],
+    "takeaway": "Treat attribution of voice as an interpretation and identify the local cues that support it."
+  },
+  {
+    "title": "Edit a poem with two surviving versions",
+    "question": "How does an editorial aim change the text a reader encounters?",
+    "teaching": "A documentary edition can present one witness as it survives. A genetic edition can present a sequence of revisions. An editor needs to distinguish a visible difference from an inference about authorial intention, especially when dating or authority is uncertain.",
+    "example": "Two invented witnesses give ‘carry the lamp’ in a dated notebook and ‘bury the lamp’ in a later signed typescript. A genetic edition can show the change from carrying to burying. An edition of the notebook would preserve ‘carry’ even though the later reading exists.",
+    "steps": [
+      {
+        "prompt": "Witness A reads ‘the blue pane’. Undated witness B reads ‘the bruised pane’. No physical evidence establishes their order. Which editorial note is justified?",
+        "choices": [
+          {
+            "text": "Report both readings, leave their sequence open and discuss the bodily association of ‘bruised’ as an interpretation.",
+            "feedback": "Yes. The claim about figurative language does not require an invented revision history.",
+            "correct": true
+          },
+          {
+            "text": "Call B the poet’s final intention because its image is more vivid.",
+            "feedback": "Aesthetic preference supplies neither chronology nor authorisation.",
+            "correct": false
+          },
+          {
+            "text": "Print ‘the blue bruised pane’ as a recovered final version.",
+            "feedback": "Neither witness supports that combined reading.",
+            "correct": false
+          }
+        ],
+        "hint": "A difference between witnesses does not itself put the witnesses in sequence."
+      },
+      {
+        "prompt": "A curator requests a documentary transcription of a particular printed page. It has ‘a still see’ where a later corrected proof has ‘a still sea’. What best serves that stated aim?",
+        "choices": [
+          {
+            "text": "Replace ‘see’ silently because the meaning is clearer.",
+            "feedback": "A silent correction hides a feature of the selected page.",
+            "correct": false
+          },
+          {
+            "text": "Transcribe ‘see’ on the page and separately record the proof’s ‘sea’ with its provenance.",
+            "feedback": "Yes. Readers can inspect the chosen witness and evaluate the separate evidence for correction.",
+            "correct": true
+          },
+          {
+            "text": "Discard the page because a proof survives.",
+            "feedback": "The existence of another witness does not erase the page’s documentary value.",
+            "correct": false
+          }
+        ],
+        "hint": "What object should a reader be able to reconstruct from this transcription?"
+      }
+    ],
+    "reflect": "Two undated drafts read ‘the gate forgives’ and ‘the gate forgets’. Write an editorial note giving both readings, propose a literary interpretation of their difference and specify what evidence would let you argue for a direction of revision.",
+    "rubric": [
+      "Give an editorial rationale that preserves the status and uncertainty of each witness.",
+      "Separate the semantic interpretation from a testable claim about chronology, such as dated correspondence linking the drafts."
+    ],
+    "takeaway": "Make the editorial aim, witness readings and grounds for any proposed sequence available to the reader."
+  }
+]
