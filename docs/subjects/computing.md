@@ -13,6 +13,8 @@
 - [US · California · Audit a bike counter](#course-ks3-audit-a-bike-counter)
 - [GCSE / Key Stage 4 · Measure an algorithm’s work](#course-ks4)
 - [GCSE / Key Stage 4 · Trace programs and represent data](#course-ks4-trace-programs-and-represent-data)
+- [England · Test a theatre cue simulator](#course-ks4-test-a-theatre-cue-simulator)
+- [US · California · Build a library pickup planner](#course-ks4-build-a-library-pickup-planner)
 - [Post-16 · Bytes to petabytes](#course-post16)
 - [Post-16 · Reason about search correctness](#course-post16-reason-about-search-correctness)
 - [Undergraduate · From time intervals to a tested algorithm](#course-undergrad)
@@ -1305,6 +1307,418 @@ Evaluate (A OR B) AND (NOT C) for A = 0, B = 1, C = 0, and for A = 1, B = 1, C =
 <summary>Check your thinking</summary>
 
 For A=0,B=1,C=0: A OR B = 1, NOT C = 1, so 1 AND 1 = 1. For A=1,B=1,C=1: A OR B = 1, NOT C = 0, so 1 AND 0 = 0. The output is 1 only when at least one of A,B is 1 and C is 0.
+
+</details>
+
+<a name="course-ks4-test-a-theatre-cue-simulator"></a>
+## England · Test a theatre cue simulator
+
+Key Stage 4 computing · computational thinking through Boolean rules, test cases and selection
+
+<a name="course-ks4-test-a-theatre-cue-simulator-lesson-1"></a>
+### 1. Translate a cue into logic
+
+A school theatre uses a cue simulator to plan a lighting rehearsal. The cue lights when both Rehearsal and Ready are true. During a pause it must stay dark. Write the rule as Rehearsal AND Ready AND NOT Paused. AND requires every condition to be true. NOT reverses a condition. In rehearsal, with Ready true and Paused false, the cue lights.
+
+**Try it**
+
+Rehearsal and Ready are true, but Paused is also true. Does the cue light or stay dark?
+
+- Cannot tell
+- Light
+- Stay dark
+
+<details>
+<summary>Give me a hint</summary>
+
+Find the value of NOT Paused before you combine the three parts.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Stay dark. The cue stays dark. Paused is true, which makes NOT Paused false. AND requires all three parts to be true.
+
+</details>
+
+**Explain your thinking**
+
+Write a second rule for a display that shows HOLD exactly when a rehearsal is paused.
+
+**Try it in a new situation**
+
+A costume desk prints a ticket only when the order is paid, the measurement is checked, and the order is not cancelled. All three flags Paid, Checked and Cancelled are true. Should it print? Explain using the rule.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+It should not print. Paid and Checked are true, but NOT Cancelled is false, so the conjunction is false.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says two true parts out of three are enough for the lighting cue.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Set all required parts true
+- Set one required part false
+
+<details>
+<summary>Give me a clue</summary>
+
+Find a test where the two proposed rules would give different outputs.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Set one required part false
+
+The rules differ when exactly two parts are true. The actual AND rule gives false in that case.
+
+</details>
+
+<a name="course-ks4-test-a-theatre-cue-simulator-lesson-2"></a>
+### 2. Find the test that catches a fault
+
+A different cue should run if either the advance button or the rehearsal timer is active. The intended rule is Button OR Timer. A faulty version uses AND. When both inputs are false, both versions give false. When both are true, both versions give true. A test catches this fault only when the rules predict different outputs.
+
+**Try it**
+
+Which test can distinguish OR from AND: Button true and Timer false, or both true?
+
+- Both true
+- Button true and Timer false
+- Neither test
+
+<details>
+<summary>Give me a hint</summary>
+
+Work out both outputs for a test before choosing it.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Button true and Timer false. With only Button true, OR runs the cue and AND does not. Both versions run when both inputs are true.
+
+</details>
+
+**Explain your thinking**
+
+Make a four-row truth table for Button and Timer. Mark every row that detects the fault.
+
+**Try it in a new situation**
+
+In a rehearsal dashboard, Red OR Blue is meant to show a marker. The dashboard actually uses Red AND Blue. Choose a test different from the one in the lesson and predict both outputs.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Try Red false and Blue true. OR shows the marker because Blue is true. AND does not show it because Red is false.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says the test with both inputs true rules out accidental use of AND.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- A row where both outputs agree
+- A row with different outputs
+
+<details>
+<summary>Give me a clue</summary>
+
+What would the faulty version do in the suggested test?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+A row with different outputs
+
+Testing a row where both outputs agree cannot detect this particular fault.
+
+</details>
+
+<a name="course-ks4-test-a-theatre-cue-simulator-lesson-3"></a>
+### 3. Repair a priority rule
+
+The simulator prints one status per cue. PAUSED must take priority. If Paused is true, print PAUSED. Otherwise, if Ready is true, print READY. Otherwise print WAIT. An if followed by else if runs only the first matching branch. A version that checks Ready first can hide a pause when both flags are true.
+
+**Try it**
+
+A faulty version checks Ready first. Ready and Paused are both true. What status does that faulty version print?
+
+- PAUSED
+- READY
+- WAIT
+
+<details>
+<summary>Give me a hint</summary>
+
+Trace the faulty order from the first branch.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+READY. The faulty version prints READY. The first test succeeds, so it never reaches the pause branch.
+
+</details>
+
+**Explain your thinking**
+
+Write the intended outcomes for all four flag combinations. Then trace the repaired rule against your table.
+
+**Try it in a new situation**
+
+A wardrobe counter shows CLOSED before RESERVED. A mistaken rule checks RESERVED first. Both flags are true. Repair the order and predict the repaired output.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Check Closed first and keep Reserved in the else-if branch. With both flags true, the repaired version displays CLOSED.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says the order of the branches does not matter because both conditions are still present.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Both flags false
+- Both flags true
+
+<details>
+<summary>Give me a clue</summary>
+
+Choose inputs that can match more than one branch before the chain stops.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Both flags true
+
+When both are true, whichever check comes first wins. Changing the order can change the output.
+
+</details>
+
+<a name="course-ks4-build-a-library-pickup-planner"></a>
+## US · California · Build a library pickup planner
+
+California Computer Science 9-12.AP.13, 9-12.AP.17 and 9-12.AP.20 · collections, modular design and testing
+
+<a name="course-ks4-build-a-library-pickup-planner-lesson-1"></a>
+### 1. Process every pickup slot
+
+A neighborhood library plans a book pickup table. Each list item records the number of bags in one time slot. A loop starts with a total of zero. Each item is added to the running total. A list gives the same loop room to handle a new arrival time without adding a new variable for that time. An empty list adds nothing and gives zero.
+
+**Try it**
+
+The list has 3, 0, 2, and 4 bags by time slot. After the loop adds every count, what total does it report?
+
+- 3 bags
+- 4 bags
+- 9 bags
+
+<details>
+<summary>Give me a hint</summary>
+
+Keep a running total, with one row for each time slot.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+9 bags. It reports 9 bags. Start at zero, then add 3, 0, 2, and 4, giving running totals of 3, 3, 5, and 9.
+
+</details>
+
+**Explain your thinking**
+
+Write pseudocode to return both the total number of bags and the number of slots visited. What should it return for an empty list?
+
+**Try it in a new situation**
+
+A school supply desk tracks bundles on shelves. The list for today is 2, 5, 0, and 1. Tomorrow it adds a new shelf. Trace today’s total, then explain what would have to change in the loop tomorrow.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Today the total is 8 bundles. Tomorrow the extra entry changes the input list. A loop over every item need not change.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says the program should end the loop at a zero because a time slot with no bags is empty.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- A zero followed by a positive count
+- A zero in the last slot
+
+<details>
+<summary>Give me a clue</summary>
+
+Where could you put the zero so there is work still to do after it?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+A zero followed by a positive count
+
+A zero followed by a positive count exposes an early exit. The valid later count would be missed.
+
+</details>
+
+<a name="course-ks4-build-a-library-pickup-planner-lesson-2"></a>
+### 2. Reuse the capacity check
+
+The library uses two procedures. Sum bags takes a list and returns the number of bags. Check space takes that total and a cart capacity, then returns either Fits or Extra cart. A total equal to the capacity fits exactly. One procedure can be tested with a list by itself. The other can be tested with two numbers before connecting them.
+
+**Try it**
+
+The list is 1, 4, and 3. Sum bags passes its result to Check space with a capacity of 8. What does Check space return?
+
+- Extra cart
+- Fits
+- Missing data
+
+<details>
+<summary>Give me a hint</summary>
+
+Trace the value returned by the first procedure. Compare it with capacity before selecting an output.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Fits. The list sums to 8, and 8 is equal to the cart’s capacity. Equal counts fit exactly.
+
+</details>
+
+**Explain your thinking**
+
+Write two small functions. Try the same list with capacities just below, exactly at, and just above the total.
+
+**Try it in a new situation**
+
+A community center stores 5, 3, and 4 equipment bags for three classes. An AI suggests passing the number of classes as the load. With a cart limit of 10, explain what to pass and what Check space should return.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Pass 12, the total number of bags, and capacity 10. The check returns Extra cart because 12 exceeds 10. The number of classes is 3 and measures something else.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says it has checked the capacity rule by testing only a load well below the limit.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- A load exactly at the limit
+- A second load well below the limit
+
+<details>
+<summary>Give me a clue</summary>
+
+Find an input where the two comparisons disagree.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+A load exactly at the limit
+
+The comparisons disagree at equality. A load just below the limit passes either version.
+
+</details>
+
+<a name="course-ks4-build-a-library-pickup-planner-lesson-3"></a>
+### 3. Keep missing counts visible
+
+The library coordinator reports that an empty field means the bag count is unknown. A confirmed zero is valid. If any field is blank, the planner should name the time slot with missing data and withhold the final capacity decision until the field is corrected. A written message lets the user understand the result without interpreting a colored icon.
+
+**Try it**
+
+At 3 p.m. the count is blank. At 4 p.m. the count is zero. Which slot should the planner ask the user to check?
+
+- 3 p.m.
+- 4 p.m.
+- Both
+
+<details>
+<summary>Give me a hint</summary>
+
+Ask which count is known, even when the value means no bags.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+3 p.m.. The planner should ask about the 3 p.m. slot. Its count is unknown. The 4 p.m. slot contains a recorded zero.
+
+</details>
+
+**Explain your thinking**
+
+Test three input lists containing a blank, a zero, and a negative number. Decide clearly how the planner should report each case.
+
+**Try it in a new situation**
+
+A food pantry records three pickup counts: 4, blank, and 0, with a box limit of 5. An AI changes blank to zero and says the load fits. Design a better output and a follow-up input that can expose that error.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Say that the second count is missing and wait before giving a final result. If it becomes 2, the load is 6 and exceeds the limit. If it becomes 0, the load is 4 and fits.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says converting blanks to zero is harmless because zero does not add to the total.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Change the icon color
+- Replace the blank with a confirmed positive count
+
+<details>
+<summary>Give me a clue</summary>
+
+Think of a missing entry that could later change the load.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Replace the blank with a confirmed positive count
+
+A later positive count can change a capacity decision. Counting a blank as zero hides that uncertainty.
 
 </details>
 

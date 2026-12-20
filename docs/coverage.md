@@ -18,12 +18,12 @@ These counts cover the full school and further study course library. A transfer 
 | Key Stage 1 | 75 | 24 | 27 | 27 | 18 | 0 | 48 |
 | Key Stage 2 | 111 | 48 | 63 | 63 | 30 | 0 | 48 |
 | Key Stage 3 | 99 | 30 | 33 | 33 | 24 | 0 | 66 |
-| GCSE / Key Stage 4 | 180 | 30 | 36 | 36 | 18 | 0 | 144 |
+| GCSE / Key Stage 4 | 186 | 36 | 42 | 42 | 18 | 0 | 144 |
 | Post-16 | 69 | 0 | 9 | 9 | 0 | 0 | 60 |
 | Adult & community | 108 | 0 | 0 | 0 | 0 | 0 | 108 |
 | Undergraduate | 81 | 0 | 0 | 0 | 0 | 0 | 81 |
 | Master’s | 81 | 0 | 0 | 0 | 0 | 0 | 81 |
-| Total | 834 | 132 | 168 | 168 | 90 | 6 | 660 |
+| Total | 840 | 138 | 174 | 174 | 90 | 6 | 660 |
 
 For shared practice, try [Count to a thousand](subjects/mathematics.md#course-ks2), [Millions, read and compared](subjects/mathematics.md#course-ks2-millions-read-and-compared), [How big is a million?](subjects/mathematics.md#course-ks2-how-big-is-a-million), [Billions, trillions and beyond](subjects/mathematics.md#course-ks3), [Standard form in calculations](subjects/mathematics.md#course-ks4), [Orders of magnitude and estimates](subjects/mathematics.md#course-ks4-orders-of-magnitude-and-estimates), [Astronomical and atomic numbers](subjects/science.md#course-post16), [Bytes to petabytes](subjects/computing.md#course-post16), [Named giants and combinatorial explosion](subjects/mathematics.md#course-post16), [Make ten and use it](subjects/mathematics.md#course-ks1), [Share one whole](subjects/mathematics.md#course-ks2-share-one-whole), [Follow water as it changes](subjects/science.md#course-ks2). These activities carry no regional standards claim.
 
@@ -434,3 +434,19 @@ Choose **Check an AI claim** in **Recover a missing weekly multiplier** to make 
 | [Keep direction in the momentum sum](subjects/science.md#course-ks4-explain-a-cart-collision-lesson-1) | [HS-PS2-2 · represent signed momentum](https://www2.cde.ca.gov/cacs/id/web/29148) | Calculate individual momenta and the total using a consistent reference direction. | Use before-and-after data from a measured two-body interaction and justify the external-force assumption. |
 | [Predict the speed after carts stick](subjects/science.md#course-ks4-explain-a-cart-collision-lesson-2) | [HS-PS2-2 · compare momentum before and after](https://www2.cde.ca.gov/cacs/id/web/29148) | Predict and check the shared velocity after two bodies stick in one dimension. | Use measured masses and velocities with uncertainties and compare to a rebound with two different final velocities. |
 | [Decide whether the track affects the result](subjects/science.md#course-ks4-explain-a-cart-collision-lesson-3) | [HS-PS2-2 · limits of a conservation model](https://www2.cde.ca.gov/cacs/id/web/29148) | Compare signed totals and uncertainty in repeated runs that change one possible source of outside impulse. | Measure or estimate the outside impulse and account for sources of timing and velocity uncertainty. |
+
+## England · Computing · Test a theatre cue simulator
+
+| Lesson | Standard or topic | What to look for | Further practice |
+| --- | --- | --- | --- |
+| [Translate a cue into logic](subjects/computing.md#course-ks4-test-a-theatre-cue-simulator-lesson-1) | [KS4 · express requirements as logic](https://www.gov.uk/government/publications/national-curriculum-in-england-computing-programmes-of-study/national-curriculum-in-england-computing-programmes-of-study) | Translate a rehearsal requirement into Boolean conditions and trace a stated input. | Implement the rule in code and compare its outputs for every input combination. |
+| [Find the test that catches a fault](subjects/computing.md#course-ks4-test-a-theatre-cue-simulator-lesson-2) | [KS4 · analyse and test a computational rule](https://www.gov.uk/government/publications/national-curriculum-in-england-computing-programmes-of-study/national-curriculum-in-england-computing-programmes-of-study) | Create a discriminating test and compare expected and actual Boolean results. | Run a full test matrix against two small implementations and record the failed cases. |
+| [Repair a priority rule](subjects/computing.md#course-ks4-test-a-theatre-cue-simulator-lesson-3) | [KS4 · design and debug conditional selection](https://www.gov.uk/government/publications/national-curriculum-in-england-computing-programmes-of-study/national-curriculum-in-england-computing-programmes-of-study) | Trace overlapping conditions, preserve a single output and repair priority. | Implement the state rules, automate the tests and explain changes to a partner. |
+
+## US · California · Computing · Build a library pickup planner
+
+| Lesson | Standard or topic | What to look for | Further practice |
+| --- | --- | --- | --- |
+| [Process every pickup slot](subjects/computing.md#course-ks4-build-a-library-pickup-planner-lesson-1) | [9-12.AP.13](https://www2.cde.ca.gov/cacs/id/web/208) | Use one loop with a variable-length list instead of a variable for each time slot. | Implement and test the general loop against several different collection lengths. |
+| [Reuse the capacity check](subjects/computing.md#course-ks4-build-a-library-pickup-planner-lesson-2) | [9-12.AP.17](https://www2.cde.ca.gov/cacs/id/web/212) | Define and trace responsibilities, inputs and returned values across two procedures. | Implement both procedures and test them individually and when composed. |
+| [Keep missing counts visible](subjects/computing.md#course-ks4-build-a-library-pickup-planner-lesson-3) | [9-12.AP.20](https://www2.cde.ca.gov/cacs/id/web/215) | Use missing-value cases to refine the behavior and propose a readable correction message. | Implement validation, then test the revised interaction with keyboard and screen reader users. |

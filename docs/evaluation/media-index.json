@@ -5892,6 +5892,42 @@
       "locale": "en-US",
       "sha256": "78f46cce040cb5b64daf29052eecce85cbc42a792ea31612e2952aff5d9761c4"
     },
+    "c__england-ks4-theatre-cues__0": {
+      "teacher": "Robin",
+      "source": "9db19c063c73063795b638954f3a6f68577dd735f1531bd149ff803dc9d2812c",
+      "locale": "en-GB",
+      "sha256": "5fd3b0143f2e664a3b8f8ec05fe3e30cd3e2ddb64801eb0b71fd8b7b48a1578d"
+    },
+    "c__england-ks4-theatre-cues__1": {
+      "teacher": "Robin",
+      "source": "a8b8aa6a872ce2b74faf42b46d5410d4af6a06003d26372db0762fedd4a89746",
+      "locale": "en-GB",
+      "sha256": "5e7fcb15ab8e315504d48ae7db5012f160b8e0e2b179c1fe4e2b9440432433d3"
+    },
+    "c__england-ks4-theatre-cues__2": {
+      "teacher": "Robin",
+      "source": "2efd716f4c749ede269608b0a262f5f16c64f5404234b48bf7989463f5ff4492",
+      "locale": "en-GB",
+      "sha256": "0f8760962ba79260c03dd448ba84c4950c5f7020137b91ebd59cd9e0092c7375"
+    },
+    "c__us-ks4-library-pickup__0": {
+      "teacher": "Rafael",
+      "source": "a2dcce36cf76b61ab420cffe3b881bee1de55be1ecde599b4c56d78193c236be",
+      "locale": "en-US",
+      "sha256": "8d7e3c3ac8fc16194c70b05a67db0f6403a58c24f4273361f36371b5d303439d"
+    },
+    "c__us-ks4-library-pickup__1": {
+      "teacher": "Rafael",
+      "source": "d9919403555821d8ef61b30e3845e5f433028d2af1ce61d605fa8d4ccddd8783",
+      "locale": "en-US",
+      "sha256": "759638d79e0a6c0a44d0851dddbe8abbf6747da5ba70e8a0f28a477c2decc047"
+    },
+    "c__us-ks4-library-pickup__2": {
+      "teacher": "Rafael",
+      "source": "d193f7e36ca81f00f9c54bb80300f46c6f276e2297aa56bbec80af2ed64f91f0",
+      "locale": "en-US",
+      "sha256": "ecedbc0a3159ca9d227ca5cab45c1cf60d91b4bbf26771431d4969b18d90fec7"
+    },
     "c__pe-early-fun__0": {
       "teacher": "Maya",
       "source": "66eb1322ea97acb9c81de719ef8dd0d7b2b5bfdf46a382f8f2b1065500b3d4c8",

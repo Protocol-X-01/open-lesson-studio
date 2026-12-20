@@ -199,5 +199,29 @@
   "Decide whether the track affects the result": [
     "The brake can provide an outside force.",
     "I would repeat the run and check the rounding."
+  ],
+  "Translate a cue into logic": [
+    "I would reverse the cancellation flag.",
+    "I think all conditions have to match together."
+  ],
+  "Find the test that catches a fault": [
+    "My prediction is that the blue marker appears.",
+    "The two versions might give different outputs for that input."
+  ],
+  "Repair a priority rule": [
+    "Closed needs priority in the new rule.",
+    "The other branch only runs if the earlier test fails."
+  ],
+  "Process every pickup slot": [
+    "Tomorrow I can add one more entry.",
+    "The running total should keep the earlier counts."
+  ],
+  "Reuse the capacity check": [
+    "I think the two numbers measure bags.",
+    "A load right at the limit seems important."
+  ],
+  "Keep missing counts visible": [
+    "A zero tells me a number was recorded.",
+    "The blank could change the decision."
   ]
 }

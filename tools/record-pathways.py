@@ -23,6 +23,7 @@ source = {
     '--large-numbers':'large-numbers.json',
     '--energy':'energy.json',
     '--upper-physical':'upper-physical.json',
+    '--upper-computing':'upper-secondary-computing.json',
     '--primary-physical':'primary-physical.json',
     '--primary-foundations':'primary-foundations.json',
 }.get(options[0] if options else '')

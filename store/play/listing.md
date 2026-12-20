@@ -24,7 +24,7 @@ TRY A LESSON FROM ENGLAND OR CALIFORNIA
 
 Practise giving change at a market stall in England or map a California school garden. In computing, program a museum display or investigate a bike counter. In science, change the tilt of a virtual globe or recover missing photographs to narrow down when rocks fell. Check a fictional AI claim against the evidence and explain your decision to someone else.
 
-The library includes 278 short courses with 834 lessons. The England and California paths each have 22 courses with selected activities in mathematics, English, science and computing. These paths cover parts of each curriculum. They do not provide a full exam course or a qualification.
+The library includes 280 short courses with 840 lessons. The England and California paths each have 23 courses with selected activities in mathematics, English, science and computing. These paths cover parts of each curriculum. They do not provide a full exam course or a qualification.
 
 READ AND EXPLORE
 

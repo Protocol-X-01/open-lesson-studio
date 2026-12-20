@@ -1,0 +1,1092 @@
+[
+  {
+    "id": "england-ks4-theatre-cues",
+    "path": "england",
+    "year": "Key Stage 4",
+    "subject": "Computing",
+    "stage": "ks4",
+    "title": "Test a theatre cue simulator",
+    "reference": "Key Stage 4 computing · computational thinking through Boolean rules, test cases and selection",
+    "lessons": [
+      {
+        "title": "Translate a cue into logic",
+        "teach": "A school theatre uses a cue simulator to plan a lighting rehearsal. The cue lights when both Rehearsal and Ready are true. During a pause it must stay dark. Write the rule as Rehearsal AND Ready AND NOT Paused. AND requires every condition to be true. NOT reverses a condition. In rehearsal, with Ready true and Paused false, the cue lights.",
+        "try": "Rehearsal and Ready are true, but Paused is also true. Does the cue light or stay dark?",
+        "check": "Stay dark. The cue stays dark. Paused is true, which makes NOT Paused false. AND requires all three parts to be true.",
+        "coach": {
+          "answer": "Stay dark",
+          "reason": "The cue stays dark. Paused is true, which makes NOT Paused false. AND requires all three parts to be true.",
+          "retry": {
+            "Light": "Read the pause flag through NOT. What happens to true?",
+            "Cannot tell": "Are any of the three flags unspecified?"
+          },
+          "rethink": {
+            "Light": "Make three columns for the parts of AND. Mark each true or false before combining them.",
+            "Cannot tell": "Underline the three input values in the question. Then work out the value of the negated part."
+          },
+          "extend": "Write a second rule for a display that shows HOLD exactly when a rehearsal is paused.",
+          "hint": "Find the value of NOT Paused before you combine the three parts.",
+          "selfCheck": "Ask whether any required part is false.",
+          "concept": {
+            "terms": [
+              "boolean",
+              "and",
+              "not"
+            ],
+            "meaning": "A Boolean value is true or false. AND is true only when every input is true. NOT turns true into false and false into true."
+          },
+          "transfer": "A costume desk prints a ticket only when the order is paid, the measurement is checked, and the order is not cancelled. All three flags Paid, Checked and Cancelled are true. Should it print? Explain using the rule.",
+          "transferHint": "Name the condition that uses NOT before deciding.",
+          "worked": "It should not print. Paid and Checked are true, but NOT Cancelled is false, so the conjunction is false.",
+          "method": {
+            "prompt": "Which value should you find before using AND in the theatre rule?",
+            "answer": "NOT Paused",
+            "alternative": "Ready OR Paused",
+            "clue": "Find the word that changes what the pause flag means.",
+            "reason": "Negate Paused as one part of the expression. Then combine it with the other two conditions.",
+            "countercheck": "If the pause flag is false, what value reaches the conjunction after you reverse it?",
+            "practice": {
+              "prompt": "A rehearsal note says Open AND NOT Locked. Open is true and Locked is false. Does the rule pass?",
+              "answer": "Pass",
+              "alternative": "Fail",
+              "clue": "Reverse the lock flag before you combine it with Open.",
+              "reason": "NOT Locked and Open are both true, so the rule passes.",
+              "rethink": "Draw two boxes marked Open and NOT Locked. Write a true or false value in each.",
+              "aliases": {
+                "answer": [
+                  "it passes"
+                ],
+                "alternative": [
+                  "it fails"
+                ]
+              }
+            }
+          },
+          "discussion": {
+            "connect": "Explain which input reverses meaning in the rule and how that affects the decision.",
+            "ideas": [
+              {
+                "label": "Negation",
+                "terms": [
+                  "not",
+                  "negate",
+                  "reverse"
+                ],
+                "ask": "What value does reversing the flag produce?"
+              },
+              {
+                "label": "All parts",
+                "terms": [
+                  "each",
+                  "all",
+                  "together"
+                ],
+                "ask": "How many true parts does this AND rule require?"
+              }
+            ],
+            "test": {
+              "claim": "An AI says two true parts out of three are enough for the lighting cue.",
+              "prompt": "Which test can check that claim?",
+              "answer": "Set one required part false",
+              "alternative": "Set all required parts true",
+              "clue": "Find a test where the two proposed rules would give different outputs.",
+              "reason": "The rules differ when exactly two parts are true. The actual AND rule gives false in that case.",
+              "countercheck": "If all parts are true, could you tell which of the two rules was used?"
+            }
+          }
+        },
+        "review": {
+          "prompt": "A cue uses Scene AND NOT Hold. Scene and Hold are both true. What should the output be?",
+          "answer": "Off",
+          "alternatives": [
+            "On",
+            "Cannot tell"
+          ],
+          "hint": "Evaluate NOT Hold first.",
+          "choiceHints": {
+            "On": "What does true Hold become after NOT?",
+            "Cannot tell": "Which of the two input values is still missing?"
+          },
+          "explanation": "NOT Hold is false and AND with a false part gives false, so the cue is off.",
+          "reasoning": {
+            "prompt": "Why does the Scene flag alone fail to decide the output?",
+            "answer": "Both required parts matter",
+            "alternative": "One true input is enough",
+            "probe": "What happens if one required input changes while Scene stays true?",
+            "wording": {
+              "answer": [
+                "Both required parts matter"
+              ],
+              "alternative": [
+                "One true input is enough"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A prop display uses Checked AND Present. Only Checked is true. What should it show?",
+            "answer": "Waiting",
+            "alternatives": [
+              "Ready",
+              "Inconsistent"
+            ],
+            "hint": "Read both flags.",
+            "choiceHints": {
+              "Ready": "Does a check guarantee the prop is in its place?",
+              "Inconsistent": "Which required flag has a known false value?"
+            },
+            "explanation": "Waiting. Present is false, so Checked AND Present is false.",
+            "reasoning": {
+              "prompt": "What makes this an AND decision?",
+              "answer": "It requires two conditions",
+              "alternative": "It uses a reversed condition",
+              "probe": "Which words tell you how many conditions have to hold?",
+              "wording": {
+                "answer": [
+                  "It requires two conditions"
+                ],
+                "alternative": [
+                  "It uses a reversed condition"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "A sound cue uses Track ready AND NOT Muted. Track ready is true and Muted is false. What is the output?",
+            "answer": "Play",
+            "alternatives": [
+              "Remain quiet",
+              "Need a third flag"
+            ],
+            "hint": "Apply NOT to Muted.",
+            "choiceHints": {
+              "Remain quiet": "What is the result of negating false?",
+              "Need a third flag": "How many parts does the stated rule actually have?"
+            },
+            "explanation": "The cue can play. NOT Muted becomes true, and Track ready is true.",
+            "reasoning": {
+              "prompt": "What would change if Muted became true?",
+              "answer": "The negated part would turn false",
+              "alternative": "The ready flag would turn false",
+              "probe": "Which part takes Muted as its input?",
+              "wording": {
+                "answer": [
+                  "The negated part would turn false"
+                ],
+                "alternative": [
+                  "The ready flag would turn false"
+                ]
+              }
+            }
+          }
+        },
+        "alignment": {
+          "standard": "KS4 · express requirements as logic",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-computing-programmes-of-study/national-curriculum-in-england-computing-programmes-of-study",
+          "evidence": "Translate a rehearsal requirement into Boolean conditions and trace a stated input.",
+          "gap": "Implement the rule in code and compare its outputs for every input combination."
+        }
+      },
+      {
+        "title": "Find the test that catches a fault",
+        "teach": "A different cue should run if either the advance button or the rehearsal timer is active. The intended rule is Button OR Timer. A faulty version uses AND. When both inputs are false, both versions give false. When both are true, both versions give true. A test catches this fault only when the rules predict different outputs.",
+        "try": "Which test can distinguish OR from AND: Button true and Timer false, or both true?",
+        "check": "Button true and Timer false. With only Button true, OR runs the cue and AND does not. Both versions run when both inputs are true.",
+        "coach": {
+          "answer": "Button true and Timer false",
+          "reason": "With only Button true, OR runs the cue and AND does not. Both versions run when both inputs are true.",
+          "retry": {
+            "Both true": "Calculate both outputs when each input is true. Do they disagree?",
+            "Neither test": "Try tracing the two rules on the mixed pair."
+          },
+          "rethink": {
+            "Both true": "Make two columns, OR and AND. Enter each prediction on the both-true row before choosing.",
+            "Neither test": "Draw check marks for the true inputs. Compare how many marks each rule needs."
+          },
+          "extend": "Make a four-row truth table for Button and Timer. Mark every row that detects the fault.",
+          "hint": "Work out both outputs for a test before choosing it.",
+          "selfCheck": "Look for one input pair with different predicted outputs.",
+          "concept": {
+            "terms": [
+              "truth table",
+              "test case",
+              "or"
+            ],
+            "meaning": "A truth table lists each possible combination of Boolean inputs and its output. OR is true when at least one input is true."
+          },
+          "transfer": "In a rehearsal dashboard, Red OR Blue is meant to show a marker. The dashboard actually uses Red AND Blue. Choose a test different from the one in the lesson and predict both outputs.",
+          "transferHint": "The output must differ, and the lesson already used the first input alone.",
+          "worked": "Try Red false and Blue true. OR shows the marker because Blue is true. AND does not show it because Red is false.",
+          "method": {
+            "prompt": "What should you write beside each row before running the simulator?",
+            "answer": "The expected output",
+            "alternative": "Only the input names",
+            "clue": "What will you compare with the actual simulator result?",
+            "reason": "An expected output gives you a check. An input name cannot tell you whether the output is correct.",
+            "countercheck": "If an unexpected output appears, which row lets you reproduce it?",
+            "practice": {
+              "prompt": "A display should light on A OR B. You test A false and B false. What is the expected result?",
+              "answer": "Dark",
+              "alternative": "Lit",
+              "clue": "Count how many input flags are true.",
+              "reason": "Neither flag is true, so the OR rule gives false.",
+              "rethink": "Mark each input false in a table. Check whether either column contains true.",
+              "aliases": {
+                "answer": [
+                  "it is dark"
+                ],
+                "alternative": [
+                  "it is lit"
+                ]
+              }
+            }
+          },
+          "discussion": {
+            "connect": "Explain how a test input and its expected output work together.",
+            "ideas": [
+              {
+                "label": "Expected result",
+                "terms": [
+                  "expected",
+                  "prediction",
+                  "should"
+                ],
+                "ask": "How would you work out that result before you run the program?"
+              },
+              {
+                "label": "Fault detection",
+                "terms": [
+                  "different",
+                  "failure",
+                  "disagree"
+                ],
+                "ask": "What value would the faulty rule give for the same input?"
+              }
+            ],
+            "test": {
+              "claim": "An AI says the test with both inputs true rules out accidental use of AND.",
+              "prompt": "What would you look for first?",
+              "answer": "A row with different outputs",
+              "alternative": "A row where both outputs agree",
+              "clue": "What would the faulty version do in the suggested test?",
+              "reason": "Testing a row where both outputs agree cannot detect this particular fault.",
+              "countercheck": "Could a row with both inputs false distinguish the rules?"
+            }
+          }
+        },
+        "review": {
+          "prompt": "A display should use X OR Y but uses X AND Y. Which test detects that substitution?",
+          "answer": "Only Y true",
+          "alternatives": [
+            "Both true",
+            "Both false"
+          ],
+          "hint": "Compare outcomes in one row at a time.",
+          "choiceHints": {
+            "Both true": "How many true inputs do both rules accept in that row?",
+            "Both false": "Would either rule accept zero true inputs?"
+          },
+          "explanation": "Only Y true gives different outputs. OR accepts one true input, while AND needs both.",
+          "reasoning": {
+            "prompt": "Why is one passing test weak evidence here?",
+            "answer": "Some rows agree under both rules",
+            "alternative": "All rows give the same output",
+            "probe": "Can two rules agree for the first row and differ later?",
+            "wording": {
+              "answer": [
+                "Some rows agree under both rules"
+              ],
+              "alternative": [
+                "All rows give the same output"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A paused rehearsal should keep a light dark. The simulator lights it for one known test input. What should you record to reproduce the fault?",
+            "answer": "The exact flags and both outputs",
+            "alternatives": [
+              "The title of the scene only",
+              "The colour of the button only"
+            ],
+            "hint": "Record enough for a partner to repeat your test.",
+            "choiceHints": {
+              "The title of the scene only": "Would a scene title fix each flag’s value?",
+              "The colour of the button only": "Does the button colour tell you which branches ran?"
+            },
+            "explanation": "Record the exact input flags, the expected dark output and the observed lit output.",
+            "reasoning": {
+              "prompt": "Why write the expected output?",
+              "answer": "It states what counts as a pass",
+              "alternative": "It changes the observed result",
+              "probe": "What could a partner compare after repeating the test?",
+              "wording": {
+                "answer": [
+                  "It states what counts as a pass"
+                ],
+                "alternative": [
+                  "It changes the observed result"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "A team tested only both-false and both-true for a two-input rule. How many possible input pairs are still untested?",
+            "answer": "Two pairs",
+            "alternatives": [
+              "One pair",
+              "No pairs"
+            ],
+            "hint": "List all pairs without changing their order.",
+            "choiceHints": {
+              "One pair": "Can either input be the only true one?",
+              "No pairs": "Where is the pair with a false first flag and a true second flag?"
+            },
+            "explanation": "The two mixed pairs remain. Each input can be the only true one.",
+            "reasoning": {
+              "prompt": "What makes the two mixed rows distinct?",
+              "answer": "A different input is true",
+              "alternative": "They contain different numbers of flags",
+              "probe": "If you swap the positions, which input name is attached to true?",
+              "wording": {
+                "answer": [
+                  "A different input is true"
+                ],
+                "alternative": [
+                  "They contain different numbers of flags"
+                ]
+              }
+            }
+          }
+        },
+        "alignment": {
+          "standard": "KS4 · analyse and test a computational rule",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-computing-programmes-of-study/national-curriculum-in-england-computing-programmes-of-study",
+          "evidence": "Create a discriminating test and compare expected and actual Boolean results.",
+          "gap": "Run a full test matrix against two small implementations and record the failed cases."
+        }
+      },
+      {
+        "title": "Repair a priority rule",
+        "teach": "The simulator prints one status per cue. PAUSED must take priority. If Paused is true, print PAUSED. Otherwise, if Ready is true, print READY. Otherwise print WAIT. An if followed by else if runs only the first matching branch. A version that checks Ready first can hide a pause when both flags are true.",
+        "try": "A faulty version checks Ready first. Ready and Paused are both true. What status does that faulty version print?",
+        "check": "READY. The faulty version prints READY. The first test succeeds, so it never reaches the pause branch.",
+        "coach": {
+          "answer": "READY",
+          "reason": "The faulty version prints READY. The first test succeeds, so it never reaches the pause branch.",
+          "retry": {
+            "PAUSED": "That is the intended output. Which test does the faulty version reach first?",
+            "WAIT": "Did both conditions fail in the stated case?"
+          },
+          "rethink": {
+            "PAUSED": "Point to the first line of the faulty version and stop at the first true condition.",
+            "WAIT": "Trace the faulty version from the top. Mark any condition that is true."
+          },
+          "extend": "Write the intended outcomes for all four flag combinations. Then trace the repaired rule against your table.",
+          "hint": "Trace the faulty order from the first branch.",
+          "selfCheck": "Stop at the first true condition in this code.",
+          "concept": {
+            "terms": [
+              "selection",
+              "branch",
+              "priority"
+            ],
+            "meaning": "Selection chooses which instructions to run. In an if and else-if chain, evaluation stops at the first branch whose condition is true."
+          },
+          "transfer": "A wardrobe counter shows CLOSED before RESERVED. A mistaken rule checks RESERVED first. Both flags are true. Repair the order and predict the repaired output.",
+          "transferHint": "Separate what the policy says from the order the code currently follows.",
+          "worked": "Check Closed first and keep Reserved in the else-if branch. With both flags true, the repaired version displays CLOSED.",
+          "method": {
+            "prompt": "What single edit repairs the theatre simulator while preserving one output?",
+            "answer": "Put the Paused branch first",
+            "alternative": "Use two independent if statements",
+            "clue": "Which edit keeps all decisions in one chain?",
+            "reason": "Put Paused first and keep Ready in the next branch. Two independent tests could print two statuses.",
+            "countercheck": "When only Ready is true, which branch still produces a status?",
+            "practice": {
+              "prompt": "An if chain checks Closed first, then Busy, otherwise Free. Only Busy is true. What does it display?",
+              "answer": "Busy",
+              "alternative": "Closed",
+              "clue": "Ask what happens when the first test is false.",
+              "reason": "The first condition fails. The second succeeds and prints Busy.",
+              "rethink": "Trace one branch at a time. Cross out each condition you know is false.",
+              "aliases": {
+                "answer": [
+                  "it displays busy"
+                ],
+                "alternative": [
+                  "it displays closed"
+                ]
+              }
+            }
+          },
+          "discussion": {
+            "connect": "Explain what the intended priority requires and which input pair would expose a wrong order.",
+            "ideas": [
+              {
+                "label": "Priority",
+                "terms": [
+                  "first",
+                  "priority",
+                  "order"
+                ],
+                "ask": "What should happen when both conditions are true?"
+              },
+              {
+                "label": "One output",
+                "terms": [
+                  "one status",
+                  "branch",
+                  "else"
+                ],
+                "ask": "How does the chain stop both statuses from being printed?"
+              }
+            ],
+            "test": {
+              "claim": "An AI says the order of the branches does not matter because both conditions are still present.",
+              "prompt": "What case tests the claim?",
+              "answer": "Both flags true",
+              "alternative": "Both flags false",
+              "clue": "Choose inputs that can match more than one branch before the chain stops.",
+              "reason": "When both are true, whichever check comes first wins. Changing the order can change the output.",
+              "countercheck": "If only Ready is true, would the two orders still differ?"
+            }
+          }
+        },
+        "review": {
+          "prompt": "An exhibit status checks Missing before Checked. Both flags are true. What status wins?",
+          "answer": "Missing",
+          "alternatives": [
+            "Checked",
+            "Both statuses"
+          ],
+          "hint": "Follow the if and else-if order.",
+          "choiceHints": {
+            "Checked": "Which test is encountered first?",
+            "Both statuses": "Does the next branch run after the first true test?"
+          },
+          "explanation": "The Missing branch succeeds first, so it has priority.",
+          "reasoning": {
+            "prompt": "Why can specifying the priority prevent inconsistent output?",
+            "answer": "It settles overlapping inputs",
+            "alternative": "It removes one flag from every input",
+            "probe": "What could happen when two tests are true without a specified order?",
+            "wording": {
+              "answer": [
+                "It settles overlapping inputs"
+              ],
+              "alternative": [
+                "It removes one flag from every input"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "The first branch prints PAUSED if Paused. The next prints READY if Ready. The final prints WAIT. Both flags are false. What prints?",
+            "answer": "WAIT",
+            "alternatives": [
+              "READY",
+              "PAUSED"
+            ],
+            "hint": "Trace the false tests and find the remaining branch.",
+            "choiceHints": {
+              "READY": "Does false Ready select its branch?",
+              "PAUSED": "What value would Paused need for its branch to run?"
+            },
+            "explanation": "Both tests fail, so the final fallback prints WAIT.",
+            "reasoning": {
+              "prompt": "Which cases reach the fallback?",
+              "answer": "Cases with no earlier match",
+              "alternative": "All cases after the first check",
+              "probe": "When does an else-if chain stop walking through its branches?",
+              "wording": {
+                "answer": [
+                  "Cases with no earlier match"
+                ],
+                "alternative": [
+                  "All cases after the first check"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "Two independent if statements print a status each when their condition is true. Both conditions are true. How many print instructions run?",
+            "answer": "Two",
+            "alternatives": [
+              "One",
+              "None"
+            ],
+            "hint": "Ask whether the second test depends on the first.",
+            "choiceHints": {
+              "One": "What skips the second if in this example?",
+              "None": "What is the value of each condition?"
+            },
+            "explanation": "Each true condition is evaluated independently, so two print instructions run.",
+            "reasoning": {
+              "prompt": "Which construct would you choose to keep only one result?",
+              "answer": "One if and else-if chain",
+              "alternative": "Two independent if tests",
+              "probe": "Which arrangement prevents the second status printing after the first succeeds?",
+              "wording": {
+                "answer": [
+                  "One if and else-if chain"
+                ],
+                "alternative": [
+                  "Two independent if tests"
+                ]
+              }
+            }
+          }
+        },
+        "alignment": {
+          "standard": "KS4 · design and debug conditional selection",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-computing-programmes-of-study/national-curriculum-in-england-computing-programmes-of-study",
+          "evidence": "Trace overlapping conditions, preserve a single output and repair priority.",
+          "gap": "Implement the state rules, automate the tests and explain changes to a partner."
+        }
+      }
+    ]
+  },
+  {
+    "id": "us-ks4-library-pickup",
+    "path": "us",
+    "year": "Grades 9–12",
+    "subject": "Computing",
+    "stage": "ks4",
+    "title": "Build a library pickup planner",
+    "reference": "California Computer Science 9-12.AP.13, 9-12.AP.17 and 9-12.AP.20 · collections, modular design and testing",
+    "lessons": [
+      {
+        "title": "Process every pickup slot",
+        "teach": "A neighborhood library plans a book pickup table. Each list item records the number of bags in one time slot. A loop starts with a total of zero. Each item is added to the running total. A list gives the same loop room to handle a new arrival time without adding a new variable for that time. An empty list adds nothing and gives zero.",
+        "try": "The list has 3, 0, 2, and 4 bags by time slot. After the loop adds every count, what total does it report?",
+        "check": "9 bags. It reports 9 bags. Start at zero, then add 3, 0, 2, and 4, giving running totals of 3, 3, 5, and 9.",
+        "coach": {
+          "answer": "9 bags",
+          "reason": "It reports 9 bags. Start at zero, then add 3, 0, 2, and 4, giving running totals of 3, 3, 5, and 9.",
+          "retry": {
+            "4 bags": "That is the final item. What did you have before adding it?",
+            "3 bags": "A zero adds nothing. What remaining slots does the loop still visit?"
+          },
+          "rethink": {
+            "4 bags": "Make a table with the old total and the amount added for each entry.",
+            "3 bags": "Put your finger on the zero, then move it to each following entry as you add it."
+          },
+          "extend": "Write pseudocode to return both the total number of bags and the number of slots visited. What should it return for an empty list?",
+          "hint": "Keep a running total, with one row for each time slot.",
+          "selfCheck": "Keep adding at the zero slot. Does zero signal a stop in the stated procedure?",
+          "concept": {
+            "terms": [
+              "list",
+              "collection",
+              "running total"
+            ],
+            "meaning": "A collection groups values for a common operation. A list keeps the entries in order. A running total stores the sum so far."
+          },
+          "transfer": "A school supply desk tracks bundles on shelves. The list for today is 2, 5, 0, and 1. Tomorrow it adds a new shelf. Trace today’s total, then explain what would have to change in the loop tomorrow.",
+          "transferHint": "Separate the list of inputs from the instructions that visit each entry.",
+          "worked": "Today the total is 8 bundles. Tomorrow the extra entry changes the input list. A loop over every item need not change.",
+          "method": {
+            "prompt": "Where should a running total first be set to zero?",
+            "answer": "Before the loop",
+            "alternative": "Inside every iteration",
+            "clue": "Do you want to keep the earlier counts when you visit the next slot?",
+            "reason": "Set it once before the loop. Resetting on each iteration erases the earlier entries.",
+            "countercheck": "With counts of 2 and 5, what would resetting inside the loop lose?",
+            "practice": {
+              "prompt": "The loop has processed three entries and the total is 6. The next time slot has zero bags. What should the new total be?",
+              "answer": "6",
+              "alternative": "0",
+              "clue": "Do you add the next count or replace the total with it?",
+              "reason": "Adding zero keeps the total at six. The loop still visits the next entry.",
+              "rethink": "Write the old total and the next entry as an addition sentence.",
+              "aliases": {
+                "answer": [
+                  "six"
+                ],
+                "alternative": [
+                  "zero"
+                ]
+              }
+            }
+          },
+          "discussion": {
+            "connect": "Explain what belongs in the list, what the loop does, and what the running total represents.",
+            "ideas": [
+              {
+                "label": "Variable length",
+                "terms": [
+                  "new slot",
+                  "new item",
+                  "one more"
+                ],
+                "ask": "How does the loop know whether there is an item left?"
+              },
+              {
+                "label": "Keeping a sum",
+                "terms": [
+                  "total",
+                  "running",
+                  "accumulate"
+                ],
+                "ask": "When would you update the current sum?"
+              }
+            ],
+            "test": {
+              "claim": "An AI says the program should end the loop at a zero because a time slot with no bags is empty.",
+              "prompt": "Which input best tests whether that would miss later bags?",
+              "answer": "A zero followed by a positive count",
+              "alternative": "A zero in the last slot",
+              "clue": "Where could you put the zero so there is work still to do after it?",
+              "reason": "A zero followed by a positive count exposes an early exit. The valid later count would be missed.",
+              "countercheck": "Can you make a list where the wrong loop and the right loop report the same total?"
+            }
+          }
+        },
+        "review": {
+          "prompt": "A loop adds each count in the list 1, 0, 6. What total should it return?",
+          "answer": "7 bags",
+          "alternatives": [
+            "1 bag",
+            "6 bags"
+          ],
+          "hint": "Use a row for each count.",
+          "choiceHints": {
+            "1 bag": "What happens to the last entry after the zero?",
+            "6 bags": "Was there anything in the running total before the six?"
+          },
+          "explanation": "The counts sum to 7. Zero is an entry and does not end the loop.",
+          "reasoning": {
+            "prompt": "Why is the last count still visited?",
+            "answer": "The loop follows the list length",
+            "alternative": "Zero starts a second list",
+            "probe": "What determines whether there is another item to process?",
+            "wording": {
+              "answer": [
+                "The loop follows the list length"
+              ],
+              "alternative": [
+                "Zero starts a second list"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A new time slot is added to a list. Which part changes when the program already loops over each entry?",
+            "answer": "The input collection",
+            "alternatives": [
+              "The name of the total",
+              "A separate instruction for each slot"
+            ],
+            "hint": "Distinguish inputs from steps.",
+            "choiceHints": {
+              "The name of the total": "Would a name change supply new data?",
+              "A separate instruction for each slot": "Does the code already tell the loop how to visit each item?"
+            },
+            "explanation": "Add the input as a new item. The same loop processes the longer list.",
+            "reasoning": {
+              "prompt": "What makes the solution reusable?",
+              "answer": "The loop works for different list sizes",
+              "alternative": "Every slot has a hard-coded variable",
+              "probe": "Could the same steps handle two slots or seven?",
+              "wording": {
+                "answer": [
+                  "The loop works for different list sizes"
+                ],
+                "alternative": [
+                  "Every slot has a hard-coded variable"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "A pickup day has no time slots. The list is empty. The running total starts at zero. What does the sum function return?",
+            "answer": "Zero bags",
+            "alternatives": [
+              "One bag",
+              "The previous day’s total"
+            ],
+            "hint": "How many entries can the loop visit?",
+            "choiceHints": {
+              "One bag": "Which slot would supply that first bag?",
+              "The previous day’s total": "When did the current call set its starting value?"
+            },
+            "explanation": "It returns zero. The loop has no entries to add to the starting value.",
+            "reasoning": {
+              "prompt": "What distinguishes the empty list from a list containing zero?",
+              "answer": "The loop visits a different number of items",
+              "alternative": "The sum must differ",
+              "probe": "Draw one row for each visited item. How many rows does each input have?",
+              "wording": {
+                "answer": [
+                  "The loop visits a different number of items"
+                ],
+                "alternative": [
+                  "The sum must differ"
+                ]
+              }
+            }
+          }
+        },
+        "alignment": {
+          "standard": "9-12.AP.13",
+          "source": "https://www2.cde.ca.gov/cacs/id/web/208",
+          "evidence": "Use one loop with a variable-length list instead of a variable for each time slot.",
+          "gap": "Implement and test the general loop against several different collection lengths."
+        }
+      },
+      {
+        "title": "Reuse the capacity check",
+        "teach": "The library uses two procedures. Sum bags takes a list and returns the number of bags. Check space takes that total and a cart capacity, then returns either Fits or Extra cart. A total equal to the capacity fits exactly. One procedure can be tested with a list by itself. The other can be tested with two numbers before connecting them.",
+        "try": "The list is 1, 4, and 3. Sum bags passes its result to Check space with a capacity of 8. What does Check space return?",
+        "check": "Fits. The list sums to 8, and 8 is equal to the cart’s capacity. Equal counts fit exactly.",
+        "coach": {
+          "answer": "Fits",
+          "reason": "Fits. The list sums to 8, and 8 is equal to the cart’s capacity. Equal counts fit exactly.",
+          "retry": {
+            "Extra cart": "Ask whether the total actually exceeds the limit or reaches it exactly.",
+            "Missing data": "Which time slot count or limit is absent?"
+          },
+          "rethink": {
+            "Extra cart": "Set the total and capacity side by side. Compare them before deciding which branch runs.",
+            "Missing data": "Write out the given list and capacity separately, then mark each input you have."
+          },
+          "extend": "Write two small functions. Try the same list with capacities just below, exactly at, and just above the total.",
+          "hint": "Trace the value returned by the first procedure. Compare it with capacity before selecting an output.",
+          "selfCheck": "Include the equality case in the capacity rule.",
+          "concept": {
+            "terms": [
+              "procedure",
+              "parameter",
+              "return value"
+            ],
+            "meaning": "A procedure is a named block of instructions. Parameters receive the values supplied for a call. A return value can be passed to another procedure."
+          },
+          "transfer": "A community center stores 5, 3, and 4 equipment bags for three classes. An AI suggests passing the number of classes as the load. With a cart limit of 10, explain what to pass and what Check space should return.",
+          "transferHint": "Which input describes the items that take up space in a cart?",
+          "worked": "Pass 12, the total number of bags, and capacity 10. The check returns Extra cart because 12 exceeds 10. The number of classes is 3 and measures something else.",
+          "method": {
+            "prompt": "Which value should Sum bags give Check space?",
+            "answer": "The sum of the list entries",
+            "alternative": "The number of list entries",
+            "clue": "What does each number measure?",
+            "reason": "Check space compares bags with a capacity measured in bags. The number of slots counts list entries.",
+            "countercheck": "Which two lists could have the same length but different sums?",
+            "practice": {
+              "prompt": "A procedure receives total 11 and capacity 12. Which result should it return?",
+              "answer": "Fits",
+              "alternative": "Extra cart",
+              "clue": "Check which number is larger.",
+              "reason": "A total below the limit fits. The extra cart branch only runs above the limit.",
+              "rethink": "Put both numbers on a number line. Decide whether the load goes beyond the limit.",
+              "aliases": {
+                "answer": [
+                  "it fits"
+                ],
+                "alternative": [
+                  "it needs an extra cart"
+                ]
+              }
+            }
+          },
+          "discussion": {
+            "connect": "Describe the input and returned value of each procedure so someone else can connect them.",
+            "ideas": [
+              {
+                "label": "Units",
+                "terms": [
+                  "bags",
+                  "units",
+                  "measure"
+                ],
+                "ask": "Which values use the same unit?"
+              },
+              {
+                "label": "Boundary",
+                "terms": [
+                  "exact",
+                  "equal",
+                  "limit"
+                ],
+                "ask": "What should the procedure return right at the boundary?"
+              }
+            ],
+            "test": {
+              "claim": "An AI says it has checked the capacity rule by testing only a load well below the limit.",
+              "prompt": "Which next test best exposes using less than instead of less than or equal?",
+              "answer": "A load exactly at the limit",
+              "alternative": "A second load well below the limit",
+              "clue": "Find an input where the two comparisons disagree.",
+              "reason": "The comparisons disagree at equality. A load just below the limit passes either version.",
+              "countercheck": "What output would you expect for a load one above the limit?"
+            }
+          }
+        },
+        "review": {
+          "prompt": "A cart holds 7 bags. One slot has 2 bags and another has 5. What should the capacity check report?",
+          "answer": "Fits",
+          "alternatives": [
+            "Extra cart",
+            "Missing data"
+          ],
+          "hint": "Check the exact boundary.",
+          "choiceHints": {
+            "Extra cart": "Is the load over the boundary or exactly on it?",
+            "Missing data": "Did the problem specify both slot counts and a limit?"
+          },
+          "explanation": "The total is 7, equal to capacity. The rules allow that load.",
+          "reasoning": {
+            "prompt": "Which comparison describes loads that fit?",
+            "answer": "Total at or below capacity",
+            "alternative": "Total strictly below capacity",
+            "probe": "Where does a perfectly full cart belong?",
+            "wording": {
+              "answer": [
+                "Total at or below capacity"
+              ],
+              "alternative": [
+                "Total strictly below capacity"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A list has two entries, 7 and 6. The planner claims a 10-bag cart fits because the list has length 2. Which input should be passed to the cart procedure?",
+            "answer": "13 bags",
+            "alternatives": [
+              "2 slots",
+              "7 bags"
+            ],
+            "hint": "Choose the value that measures the load.",
+            "choiceHints": {
+              "2 slots": "What unit does the list length count?",
+              "7 bags": "What happens to the bags from the second slot?"
+            },
+            "explanation": "The cart procedure needs the sum, 13 bags, rather than the count of entries or the first entry.",
+            "reasoning": {
+              "prompt": "Why is 2 the wrong value to pass?",
+              "answer": "It measures time slots",
+              "alternative": "It measures unused space",
+              "probe": "What is counted when you take the length of a list?",
+              "wording": {
+                "answer": [
+                  "It measures time slots"
+                ],
+                "alternative": [
+                  "It measures unused space"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "You want to check whether a mistake is in the sum procedure or the capacity procedure. What can test the capacity procedure on its own?",
+            "answer": "Give it a known total and limit",
+            "alternatives": [
+              "Pass an untested sum first",
+              "Change both procedures at once"
+            ],
+            "hint": "Control the source of the input.",
+            "choiceHints": {
+              "Pass an untested sum first": "How could an incorrect sum affect this test?",
+              "Change both procedures at once": "How will you know which change shifted the result?"
+            },
+            "explanation": "Known inputs isolate the capacity procedure. Then you can test the two procedures together.",
+            "reasoning": {
+              "prompt": "What is one benefit of separate tests?",
+              "answer": "They can locate the fault more precisely",
+              "alternative": "They automatically fix the fault",
+              "probe": "Which part of the program ran in the first test?",
+              "wording": {
+                "answer": [
+                  "They can locate the fault more precisely"
+                ],
+                "alternative": [
+                  "They automatically fix the fault"
+                ]
+              }
+            }
+          }
+        },
+        "alignment": {
+          "standard": "9-12.AP.17",
+          "source": "https://www2.cde.ca.gov/cacs/id/web/212",
+          "evidence": "Define and trace responsibilities, inputs and returned values across two procedures.",
+          "gap": "Implement both procedures and test them individually and when composed."
+        }
+      },
+      {
+        "title": "Keep missing counts visible",
+        "teach": "The library coordinator reports that an empty field means the bag count is unknown. A confirmed zero is valid. If any field is blank, the planner should name the time slot with missing data and withhold the final capacity decision until the field is corrected. A written message lets the user understand the result without interpreting a colored icon.",
+        "try": "At 3 p.m. the count is blank. At 4 p.m. the count is zero. Which slot should the planner ask the user to check?",
+        "check": "3 p.m.. The planner should ask about the 3 p.m. slot. Its count is unknown. The 4 p.m. slot contains a recorded zero.",
+        "coach": {
+          "answer": "3 p.m.",
+          "reason": "The planner should ask about the 3 p.m. slot. Its count is unknown. The 4 p.m. slot contains a recorded zero.",
+          "retry": {
+            "4 p.m.": "A zero is a confirmed count. Which field has no recorded value?",
+            "Both": "Check which entry already gives a valid number."
+          },
+          "rethink": {
+            "4 p.m.": "Label each field as known or unknown before applying the validation rule.",
+            "Both": "Imagine asking the librarian about each slot. Which answer is already written down?"
+          },
+          "extend": "Test three input lists containing a blank, a zero, and a negative number. Decide clearly how the planner should report each case.",
+          "hint": "Ask which count is known, even when the value means no bags.",
+          "selfCheck": "Trace each field before converting it to a number.",
+          "concept": {
+            "terms": [
+              "validation",
+              "missing value",
+              "unknown"
+            ],
+            "meaning": "Input validation checks whether each entry meets the stated rules before computing from it. An unknown count is different from a count of zero."
+          },
+          "transfer": "A food pantry records three pickup counts: 4, blank, and 0, with a box limit of 5. An AI changes blank to zero and says the load fits. Design a better output and a follow-up input that can expose that error.",
+          "transferHint": "Could two values for the blank give different capacity decisions?",
+          "worked": "Say that the second count is missing and wait before giving a final result. If it becomes 2, the load is 6 and exceeds the limit. If it becomes 0, the load is 4 and fits.",
+          "method": {
+            "prompt": "What should happen before the planner sums the slots?",
+            "answer": "Check for missing counts",
+            "alternative": "Convert every blank to zero",
+            "clue": "Could converting a blank erase the information you need to ask the user about it?",
+            "reason": "Keep missing values distinguishable until they have been corrected.",
+            "countercheck": "Which screen output would tell a user exactly where to make a correction?",
+            "practice": {
+              "prompt": "The count for the noon slot is missing. Which message is easier to act on without relying on color?",
+              "answer": "Enter the missing count for noon",
+              "alternative": "A red dot with no text",
+              "clue": "Does each option name the affected field and the action?",
+              "reason": "The message identifies the slot and tells the reader to enter its count.",
+              "rethink": "Imagine hearing each option with your screen off. Which tells you what field to repair?",
+              "aliases": {
+                "answer": [
+                  "enter the noon count"
+                ],
+                "alternative": [
+                  "the red dot"
+                ]
+              }
+            }
+          },
+          "discussion": {
+            "connect": "Explain what the planner knows, what is missing, and how a person can finish the decision.",
+            "ideas": [
+              {
+                "label": "Known zero",
+                "terms": [
+                  "zero",
+                  "confirmed",
+                  "known"
+                ],
+                "ask": "Which value does the entry confirm?"
+              },
+              {
+                "label": "Missing data",
+                "terms": [
+                  "blank",
+                  "unknown",
+                  "missing"
+                ],
+                "ask": "What information could you ask the coordinator for?"
+              }
+            ],
+            "test": {
+              "claim": "An AI says converting blanks to zero is harmless because zero does not add to the total.",
+              "prompt": "How could you challenge that claim?",
+              "answer": "Replace the blank with a confirmed positive count",
+              "alternative": "Change the icon color",
+              "clue": "Think of a missing entry that could later change the load.",
+              "reason": "A later positive count can change a capacity decision. Counting a blank as zero hides that uncertainty.",
+              "countercheck": "Could you choose values where correcting the blank changes a Fits result to Extra cart?"
+            }
+          }
+        },
+        "review": {
+          "prompt": "The morning count is zero. The afternoon count is blank. Which count can the planner already use as a confirmed value?",
+          "answer": "Morning",
+          "alternatives": [
+            "Afternoon",
+            "Both"
+          ],
+          "hint": "Read zero as a recorded number.",
+          "choiceHints": {
+            "Afternoon": "Which value has anyone actually written in the afternoon field?",
+            "Both": "Are both fields numbers?"
+          },
+          "explanation": "Morning is confirmed as zero. Afternoon still needs a count.",
+          "reasoning": {
+            "prompt": "Why leave the afternoon value unknown?",
+            "answer": "The missing entry could be positive",
+            "alternative": "Zero is an invalid bag count",
+            "probe": "What would a later entry of 6 tell you about the blank?",
+            "wording": {
+              "answer": [
+                "The missing entry could be positive"
+              ],
+              "alternative": [
+                "Zero is an invalid bag count"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A planner shows a red outline around a missing entry at 5 p.m. What addition would make the problem clearer?",
+            "answer": "Text naming the missing 5 p.m. count",
+            "alternatives": [
+              "A brighter color alone",
+              "A second unlabeled icon"
+            ],
+            "hint": "Consider someone who cannot distinguish the colors.",
+            "choiceHints": {
+              "A brighter color alone": "What action does a brighter color explain?",
+              "A second unlabeled icon": "Does an unlabeled symbol identify the affected count?"
+            },
+            "explanation": "A text message identifies the time and says that a count is missing. Readers can act on it without using color.",
+            "reasoning": {
+              "prompt": "What should the message communicate?",
+              "answer": "The problem and a way to fix it",
+              "alternative": "Only how urgent the color looks",
+              "probe": "What would a partner need to know to finish the form?",
+              "wording": {
+                "answer": [
+                  "The problem and a way to fix it"
+                ],
+                "alternative": [
+                  "Only how urgent the color looks"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "A list has 6, blank, and 1. A cart holds 8. Which conclusion can you give before the blank is filled?",
+            "answer": "The recorded counts total 7",
+            "alternatives": [
+              "The cart definitely fits",
+              "The missing count was zero"
+            ],
+            "hint": "Separate the subtotal from the final decision.",
+            "choiceHints": {
+              "The cart definitely fits": "Could the unknown value exceed the remaining space?",
+              "The missing count was zero": "What evidence would make zero a confirmed value?"
+            },
+            "explanation": "The two known values sum to 7. The blank could still contain a count that changes whether all the bags fit.",
+            "reasoning": {
+              "prompt": "Which value would you request?",
+              "answer": "The count for the missing slot",
+              "alternative": "The average of the recorded counts",
+              "probe": "What missing observation would settle the load question?",
+              "wording": {
+                "answer": [
+                  "The count for the missing slot"
+                ],
+                "alternative": [
+                  "The average of the recorded counts"
+                ]
+              }
+            }
+          }
+        },
+        "alignment": {
+          "standard": "9-12.AP.20",
+          "source": "https://www2.cde.ca.gov/cacs/id/web/215",
+          "evidence": "Use missing-value cases to refine the behavior and propose a readable correction message.",
+          "gap": "Implement validation, then test the revised interaction with keyboard and screen reader users."
+        }
+      }
+    ]
+  }
+]

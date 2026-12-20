@@ -45,12 +45,15 @@ The US pathway uses selected California [mathematics standards](https://www.cde.
 | Science | [Key Stage 4 · Test a circuit model](docs/subjects/science.md#course-ks4-test-a-circuit-model) | [High school · Explain a cart collision](docs/subjects/science.md#course-ks4-explain-a-cart-collision) |
 | Computing | [Year 4 · Investigate the search desk](docs/subjects/computing.md#course-ks2-year-4-investigate-the-search-desk) | [Grade 4 · Redesign an AI trail guide](docs/subjects/computing.md#course-ks2-grade-4-redesign-an-ai-trail-guide) |
 | Computing | [Key Stage 3 · Program a museum display](docs/subjects/computing.md#course-ks3-program-a-museum-display) | [Grade 7 · Audit a bike counter](docs/subjects/computing.md#course-ks3-audit-a-bike-counter) |
+| Computing | [Key Stage 4 · Test a theatre cue simulator](docs/subjects/computing.md#course-ks4-test-a-theatre-cue-simulator) | [Grades 9–12 · Build a library pickup planner](docs/subjects/computing.md#course-ks4-build-a-library-pickup-planner) |
 
 The original ferry extracts sample language, structure and comparison in [Key Stage 4 English](https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#key-stage-4). They leave sustained reading of complete works for a longer course. The fictional news feed samples relevance and sufficiency of evidence in [California RI.9–10.8](https://www2.cde.ca.gov/cacs/id/web/5922). It leaves extended argument analysis and evaluation of authentic sources open.
 
 The circuit course samples current, potential difference and resistance from [England's GCSE combined science subject content](https://www.gov.uk/government/publications/gcse-combined-science). The cart collision course uses one-dimensional momentum sums and model checks from [California HS-PS2-2](https://www2.cde.ca.gov/cacs/id/web/29148). Both use invented readings. The coverage map identifies physical measurements and further analysis learners can do with a teacher. [Offline checks and independent transfer cards](docs/evaluation/upper-secondary-physics.md)
 
 The computing courses use fictional AI output and local controls. The year and grade are suggested entry points within broader standards bands. The exercises do not send learner data to a search service or an AI provider.
+
+The upper-secondary pair adds conditional logic and testing in England and collections, reusable procedures and input validation in California. Both routes were rehearsed offline, including lesson narration and delayed review. [Upper-secondary computing rehearsal](docs/evaluation/upper-secondary-computing.md)
 
 | Curriculum and scope | Evidence a learner can produce | Still outside these lessons |
 | --- | --- | --- |

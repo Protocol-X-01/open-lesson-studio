@@ -103,7 +103,7 @@ test('targeted transfer clues require a whole attempt and keep the next question
 test('open responses lead to specific questions in either order without a correctness claim', async () => {
   const cases = JSON.parse(await readFile(new URL('./docs/evaluation/discussion-cases.json',import.meta.url)));
   const open = lessons.filter(l => l.coach.discussion);
-  assert.equal(open.length,111);
+  assert.equal(open.length,117);
   for (const lesson of open) {
     const {coach,title} = lesson;
     const {ideas,connect} = coach.discussion;
@@ -169,7 +169,7 @@ test('every submitted misconception has a second explanation and a route to a me
       count++;
     }
   }
-  assert.equal(count,264);
+  assert.equal(count,276);
 });
 
 test('spoken number words preserve units, dimensions, time and the direction of change', async () => {
@@ -361,7 +361,7 @@ test('primary science follow-ups stay with the current concept and never credit 
 });
 
 test('a correct first choice needs a reason before the explanation, including on a direct follow-up', () => {
-  assert.equal(lessons.length,132);
+  assert.equal(lessons.length,138);
   for (const lesson of lessons) {
     const {coach:c} = lesson;
     const m = c.method;
@@ -521,7 +521,7 @@ test('evidence accepts only a complete reason and rejects collisions', () => {
 
 test('smaller examples recognise whole responses without inferring from a fragment', () => {
   const tasks = lessons.flatMap(({coach:c})=>[c.method.practice,c.figureStep?.practice,c.discussion?.prediction?.practice]).filter(Boolean);
-  assert.equal(tasks.length,153);
+  assert.equal(tasks.length,159);
   assert.equal(new Set(tasks.map(s=>s.prompt)).size,tasks.length);
   for (const step of tasks) {
     assert.equal(new Set([step.clue,step.rethink,step.reason]).size,3);
@@ -586,7 +586,7 @@ test('each guided decision has a distinct follow-up without the answer label or 
       prompts.add(text);
     }
   }
-  assert.equal(prompts.size,320);
+  assert.equal(prompts.size,332);
 });
 
 async function scienceCases(stage) {
@@ -1092,7 +1092,7 @@ test('a wrong choice with a reason keeps the specific clue without endorsing the
       }
     }
   }
-  assert.deepEqual([originals,variations],[264,93]);
+  assert.deepEqual([originals,variations],[276,93]);
   assert.match(reply(box,'12 cubic inches because 5 + 4 = 12','auto'),/unequal/);
   assert.equal(reply(box,'Twelve cubic inches because I measured the base','auto'),
     'Try again. '+box.coach.retry['12 cubic inches']);
