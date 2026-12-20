@@ -665,9 +665,13 @@
     id('teacher-question-label').textContent = 'Tell ' + name() + ' your choice or how you worked it out.';
     if (['Maya','Robin'].includes(name())) {
       id('teacher-rhythm').hidden = false;
-      beatPattern.replaceChildren(...[...beats].map((bit,index) => {
+      const beatNames = [...beats].map(bit => bit === '1' ? 'Tap' : 'Rest');
+      beatPattern.setAttribute('aria-label', 'Beats in order. ' +
+        beatNames.map((label,index) => 'Beat ' + (index + 1) + ', ' + label.toLowerCase() + '.').join(' '));
+      beatPattern.replaceChildren(...beatNames.map((label,index) => {
         const beat = document.createElement('span');
-        beat.textContent = (index + 1) + ' ' + (bit === '1' ? 'Tap' : 'Rest');
+        beat.textContent = (index + 1) + ' ' + label;
+        beat.setAttribute('aria-hidden','true');
         return beat;
       }));
     }

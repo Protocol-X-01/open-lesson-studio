@@ -103,6 +103,9 @@ with tempfile.TemporaryDirectory() as directory, sync_playwright() as pw:
             if name == 'Robin' and index == 2:
                 assert page.locator('#beat-pattern span').all_inner_texts() == [
                     '1 Tap', '2 Rest', '3 Tap', '4 Rest', '5 Rest', '6 Tap']
+                spoken = ('Beats in order. Beat 1, tap. Beat 2, rest. Beat 3, tap. '
+                          'Beat 4, rest. Beat 5, rest. Beat 6, tap.')
+                assert page.get_by_role('group', name=spoken, exact=True).count() == 1
                 page.evaluate("""() => {
                   window.beatsSeen = [];
                   new MutationObserver(records => {
@@ -123,6 +126,7 @@ with tempfile.TemporaryDirectory() as directory, sync_playwright() as pw:
                     '1 Tap', '2 Rest', '3 Tap', '4 Rest', '5 Rest', '6 Tap']
                 assert not page.locator('#beat-pattern [aria-current]').count()
                 assert initial == observation.inner_text()
+                assert page.get_by_role('group', name=spoken, exact=True).count() == 1
                 page.locator('#play-rhythm').press('Enter')
                 page.wait_for_selector('#beat-pattern [aria-current]')
                 page.locator('#play-rhythm').press('Enter')
