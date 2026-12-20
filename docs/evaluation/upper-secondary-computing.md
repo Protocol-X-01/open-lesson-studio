@@ -77,3 +77,16 @@ All eight teacher openings and both follow-up routes passed in both extracted of
 | --- | --- |
 | Open-Lesson-Studio-offline.zip | `d632bd95234a1876e645efbed4b4153a3bb3c3a2a0c9b75b5eef8eccd1ea9e33` |
 | Spoken-Classroom.zip | `7cdf6b29f7a35afa7e7bce333ead46cbea5966e30a5da80a4123a54c9b14aac6` |
+
+## Speak, check the transcript and ask
+
+The extracted spoken classroom used the project's pinned local Kokoro and Whisper Tiny packs with synthetic microphone input. On `cae948e`, Whisper transcribed “I choose the first one” accurately, but the computing discussion did not recognise it as a choice. The updated discussion accepts either full ordinal phrase. Questions about an option still receive a clue before a learner decides.
+
+Robin’s England cue discussion previewed the recognised phrase as **Paused**. Rafael’s California pickup discussion first previewed **It resets to zero**. Editing the transcript to **It stays the same** updated the preview. In both cases, adding the draft left the teacher’s board unchanged until the learner pressed Ask. The reply then played to completion using the requested regional voice, `en-GB` for Robin and `en-US` for Rafael. The review schedule stayed unchanged, and neither journey called the tutor model. These checks used synthetic utterances on desktop. Human listening and physical microphone use remain unverified for these rounds. [Microphone check](../../tools/check-computing-run-mic.py)
+
+All eight teacher routes passed again in both offline downloads, along with 227 Node tests and both archive inventories.
+
+| Download from this rehearsal | SHA-256 |
+| --- | --- |
+| Open-Lesson-Studio-offline.zip | `d4335f57cd1505390dd17de0eb2c506c26d249f857bdc037e0f2041a40dc1adc` |
+| Spoken-Classroom.zip | `adfdafdeefa6c5188e3fbf99dc186a4da352e4e9d116226bd792e83b31bf1f45` |

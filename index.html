@@ -13985,6 +13985,7 @@ const studioBoard = (() => {
       const choice = computingChoice(input);
       if (choice) return {choice:choice[0],request:''};
       if (computingClue(input)) return {choice:'',request:'Give me a clue'};
+      return {choice:'',request:'',...tentativeReply(input)};
     }
     if (decisions.dataset.readingGuide) {
       const selected = window.studioReadingGuide.respond(input,answer.textContent,name())?.selected;
@@ -14910,7 +14911,8 @@ const studioBoard = (() => {
   function computingChoice(input) {
     if (tentativeReply(input)) return;
     const words = input.trim().toLowerCase().replace(/[.!]+$/,'').replace(/^(?:i think |i choose |my answer is )/,'');
-    const order = /^(?:first|option (?:1|one))$/.test(words) ? 0 : /^(?:second|option (?:2|two))$/.test(words) ? 1 : -1;
+    const order = /^(?:first|the first one|option (?:1|one))$/.test(words) ? 0 :
+      /^(?:second|the second one|option (?:2|two))$/.test(words) ? 1 : -1;
     return order >= 0 ? computingTalk.choices[order] : computingTalk.choices.find(([label])=>label.toLowerCase()===words);
   }
   function computingClue(input) {

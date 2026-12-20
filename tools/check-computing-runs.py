@@ -64,7 +64,10 @@ def check_cue(page, name):
     expect(reply).to_contain_text('2 of eight tested outputs disagreed')
     opening = reply.inner_text()
     assert page.evaluate("studioReplyDraft('first').choice") == 'Paused'
-    assert not page.evaluate("studioReplyDraft('Could it be first?')?.choice")
+    assert page.evaluate("studioReplyDraft('I choose the first one.').choice") == 'Paused'
+    assert page.evaluate("studioReplyDraft('I choose the second one.').choice") == 'NOT Paused'
+    assert page.evaluate("studioReplyDraft('Could it be the first one?').asking")
+    assert not page.evaluate("studioReplyDraft('Could it be the first one?').choice")
     expect(reply).to_have_text(opening)
     ask(page, 'Could it be first?')
     expect(reply).to_contain_text('Did it reverse the pause flag')
