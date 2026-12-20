@@ -487,7 +487,8 @@ function equivalent(value, attempt) {
     return attempt.replace(/-/g,' ').replace(/ ([ap])\.m$/,' $1m') === spoken+period;
   }
   // Keep word matching out of open-ended interpretations and algebra.
-  return /^[$£]?\d+(?:[. ]|p\b|$)/.test(value) && numericForm(value) === numericForm(attempt);
+  return (value.startsWith('£') && writtenReply.scaleRateChoiceMatches(value,attempt)) ||
+    (/^[$£]?\d+(?:[. ]|p\b|$)/.test(value) && numericForm(value) === numericForm(attempt));
 }
 
 // Offer an edit even for an incorrect value. A suggestion never grades the
@@ -1987,11 +1988,12 @@ writtenReply.scaleRateChoiceMatches = (label, transcript) => {
     return /^([0-9]|[a-z])/.test(rest) && !rest.startsWith('i ') &&
       writtenReply.scaleRateChoiceMatches(signed[2],rest);
   }
-  const quantity = label.match(/^(\$)?(\d{1,3}(?:,\d{3})*|\d+)(\.\d+)?(%| [a-z ]+)?$/);
+  const quantity = label.match(/^([$£])?(\d{1,3}(?:,\d{3})*|\d+)(\.\d+)?(%| [a-z ]+)?$/);
   if (!quantity) return false;
   const [,currency,integer,fraction='',suffix=''] = quantity;
   const value = integer.replaceAll(',','') + fraction;
-  const unit = currency ? (value==='1' ? ' dollar' : ' dollars') + suffix : suffix === '%' ? ' percent' :
+  const currencyName = currency === '£' ? 'pound' : 'dollar';
+  const unit = currency ? ' '+currencyName+(value==='1' ? '' : 's')+suffix : suffix === '%' ? ' percent' :
     suffix === ' cm' ? ' centimetres' : suffix === ' m' ? ' metres' : suffix;
   return [value, decimalWords(value,true), decimalWords(value,false)]
     .some(n => key(n+unit) === attempt || (!currency && key(n+suffix) === attempt));

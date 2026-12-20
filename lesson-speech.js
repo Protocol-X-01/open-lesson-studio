@@ -74,7 +74,8 @@
       said.replace(/^(?:i (?:choose|chose|pick) )?(?:the )?/,'') : said;
     const candidates = reviewButtons().filter(button => {
       if (Number(button.dataset.number) === position) return true;
-      if (scaleRate) return window.studioWrittenReply.scaleRateChoiceMatches(button.textContent,value);
+      if (scaleRate || /^£\d/.test(button.textContent))
+        return window.studioWrittenReply.scaleRateChoiceMatches(button.textContent,value);
       if (science) return window.studioWrittenReply.scienceChoiceMatches(button.textContent,value);
       if (energy) return window.studioWrittenReply.energyChoiceMatches(button.textContent,value);
       if (id('review-options').dataset.course==='us-ks3-computing' &&

@@ -100,6 +100,22 @@ test('targeted transfer clues require a whole attempt and keep the next question
   }
 });
 
+test('the community hall coach recognises a complete sterling choice in words', () => {
+  const lesson = lessons.find(item => item.title === 'Work back through two budget changes');
+  const {coach} = lesson;
+  assert.equal(reply(lesson,'one hundred and twenty pounds','check'),'Try again. '+coach.retry['£120']);
+  assert.equal(reply(lesson,'150 pounds','check'),'That choice fits. '+coach.method.prompt);
+  assert.equal(reply(lesson,'146.67 pounds','check'),'Try again. '+coach.retry['£146.67']);
+  const last = {answer:coach.transfer};
+  assert.equal(reply(lesson,'one hundred and eighty pounds','check',null,last),coach.transferRetry[0].feedback);
+  const matches = reply.scaleRateChoiceMatches;
+  assert.ok(matches('£120','I choose one hundred and twenty pounds'));
+  assert.ok(matches('£146.67','one hundred and forty-six point six seven pounds'));
+  for (const value of ['120','120 dollars','-120 pounds','120 pounds or 150 pounds','120 pounds?']) {
+    assert.ok(!matches('£120',value),value);
+  }
+});
+
 test('open responses lead to specific questions in either order without a correctness claim', async () => {
   const cases = JSON.parse(await readFile(new URL('./docs/evaluation/discussion-cases.json',import.meta.url)));
   const open = lessons.filter(l => l.coach.discussion);
