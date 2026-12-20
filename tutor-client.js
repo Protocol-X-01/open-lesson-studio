@@ -472,11 +472,12 @@
       const follow = 'Show me another way';
       options = [...options,[follow,() => methodInput(follow),true]];
     }
+    const spokenChoiceCount = readChoices === true ? 2 : readChoices;
     for (const [title, action, spokenAction] of options) {
       const button = document.createElement('button');
       button.type = 'button';
       button.textContent = title;
-      if (readChoices && decisions.children.length < 2) button.dataset.spokenChoice = 'true';
+      if (decisions.children.length < spokenChoiceCount) button.dataset.spokenChoice = 'true';
       if (spokenAction) button.dataset.spokenAction = 'true';
       button.addEventListener('click',action);
       decisions.append(button);
@@ -2437,12 +2438,13 @@
       const next = window.studioReadingGuide.respond(label,entry.text,name());
       answerReading(label,next,saved);
     }
-    say(entry.text,'question','Written reading guide',options,Boolean(entry.choices));
+    say(entry.text,'question','Written reading guide',options,entry.choices?.length ?? 0);
     if (entry.figure) window.studioLibrary.renderFigure(entry.figure,id('teacher-figure'));
     decisions.dataset.readingGuide = 'true';
     if (entry.choices) {
       decisions.dataset.evidence = 'true';
-      id('teacher-question-label').textContent = 'Choose first or second, or ask a question';
+      id('teacher-question-label').textContent = entry.choices.length === 3 ?
+        'Choose first, second or third, or ask a question' : 'Choose first or second, or ask a question';
     }
     offerExperiment(saved);
   }
