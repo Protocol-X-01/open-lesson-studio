@@ -154,6 +154,21 @@ Use `Unreviewed`, `In review`, `Blocked` or `Approved` in the status column. Rec
 
 The 2,673 rows cover selected teaching content, media, visual assets and native dependencies. Generated worksheets, contributor history, optional speech and chat installations, third-party model terms and independent educational review require separate work. The inventory does not modify the packaged notices.
 
+### Prepare the dependency evidence for review
+
+Use the same private inventory, retained summary and frozen rehearsal to prepare a companion packet. The command checks all four downloads and verifies the indexed notice bytes directly in the AAB.
+
+```sh
+python3 tools/prepare-component-evidence.py "$PRIVATE_REVIEW" "$RETAINED_SUMMARY" \
+  "$REHEARSAL" "$NEW_PRIVATE_PACKET"
+```
+
+- Open `components.csv` to find the Maven coordinate or Rust crate version, declared terms, source archive digest, applicable Rust targets and any direct or parent POM. The last column identifies where collected evidence needs further review.
+- Open `component-texts.csv` for a particular reference. A named match requires the same archive name, entry path and bytes under the AAB’s credits folder. Matches elsewhere show identical bytes only. An absent match means the text did not appear byte for byte in the indexed bundle notices. A merged notice or a component outside the filename scan may need separate inspection.
+- Use `text-index.csv` to find shared evidence. The digest names one verified file in `source-texts/`. Read shared text once, then check the component-specific origin, terms and attribution when recording each decision.
+
+Keep the packet private. Record permissions and decisions in the original worksheet. The packet includes the inventory fingerprint and pending-row count for the frozen rehearsal and omits reviewer fields.
+
 ## Android credits follow-up · bcfbdc1
 
 The 0ea048f findings above describe the old rehearsal. Gradle's default Java resource exclusions included both shared META-INF paths. A trial merge still left the four Jackson notices out of the APK. The new Gradle task reads each resolved external AAR or JAR before packaging. It copies matching entries unchanged into separate `assets/credits/<archive>/<original path>` folders. This retains the association between each library and its text even where two libraries have identical notices.

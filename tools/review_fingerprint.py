@@ -8,6 +8,11 @@ REVIEW_COLUMNS = ('Status', 'Creator', 'Origin', 'Terms and evidence', 'Allowed 
                   'Attribution', 'Reviewer', 'Date')
 
 
+def cell(text):
+    """Keep formula-like values literal in spreadsheet applications."""
+    return "'"+text if text.lstrip().startswith(('=', '+', '-', '@')) else text
+
+
 def inventory_digest(html, components, rows, texts):
     # Sorting lets reviewers group the worksheet without breaking the check.
     content = dict(html=html, components=components, rows=sorted(rows), texts=sorted(texts))

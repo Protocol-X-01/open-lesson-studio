@@ -11,7 +11,7 @@ import re
 import subprocess
 import spoken_package as spoken
 from tempfile import TemporaryDirectory
-from review_fingerprint import IDENTITY_COLUMNS, REVIEW_COLUMNS, inventory_digest
+from review_fingerprint import IDENTITY_COLUMNS, REVIEW_COLUMNS, cell, inventory_digest
 
 rehearsal = import_module('assemble-rehearsal')
 native = import_module('android-inventory')
@@ -75,11 +75,6 @@ def components(report):
         yield kind,record['coordinate'],names,record['sha256'] or record['pom_sha256']
     for record in report['rust']['components']:
         yield 'Rust crate',record['crate']+' '+record['version'],record['declared'],record['sha256']
-
-
-def cell(text):
-    # Keep formula-like titles literal in spreadsheet applications.
-    return "'"+text if text.lstrip().startswith(('=', '+', '-', '@')) else text
 
 
 def distribution(folder, packages, page, items):

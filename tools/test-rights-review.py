@@ -140,6 +140,88 @@ class Review(unittest.TestCase):
         for label in ('=x','-7','  @x','+SUM()'):
             self.assertEqual(review.cell(label),"'"+label)
 
+    def test_component_evidence_distinguishes_named_credits_from_identical_bytes(self):
+        evidence = import_module('prepare-component-evidence')
+        shared, missing, direct, parent = ('a'*64, 'b'*64, 'c'*64, 'd'*64)
+        named = evidence.CREDITS+'one.jar/META-INF/LICENSE'
+        ambiguous = evidence.CREDITS+'same.jar/META-INF/LICENSE'
+
+        def maven(name, archive):
+            return dict(coordinate=name, file=archive, sha256='e'*64, pom_sha256=direct, declarations=[],
+                        parent=dict(pom_sha256=parent,declarations=[{'name':'Apache-2.0'}]),
+                        texts={'META-INF/LICENSE':shared})
+
+        report = dict(android=dict(components=[
+            maven('group:one:1','one.jar'),maven('group:two:1','same.jar'),maven('other:two:1','same.jar')]),
+            rust=dict(components=[dict(crate='example',version='1',sha256='f'*64,declared='MIT',
+                targets=['arm64-v8a'],texts={'LICENSE':shared,'NOTICE':missing})]),
+            packaged_texts={named:shared,ambiguous:shared})
+        components,mappings,texts,summary = evidence.build_index(report)
+        self.assertEqual(summary['distinct_source_notice_digests'],2)
+        self.assertEqual(summary['shared_source_notice_digests'],1)
+        self.assertEqual(summary['notice_matches'], {
+            'Same archive name and source entry':1,
+            'Same bytes at other bundle paths':3,
+            'No exact match in indexed bundle texts':1,
+        })
+        self.assertEqual(components[0][6:8],(direct,parent))
+        self.assertEqual(mappings[0][5],named)
+        self.assertEqual(mappings[1][5],'')
+        self.assertEqual(mappings[2][5],'')
+        self.assertEqual(mappings[3][5],'')
+        self.assertEqual(dict((digest,count) for digest,count,_ in texts),
+                         {shared:4,missing:1,direct:3,parent:3})
+
+    def test_component_packet_uses_bound_bundle_entries_and_keeps_reviewer_fields_private(self):
+        evidence = import_module('prepare-component-evidence')
+        decisions = import_module('check-rights-decisions')
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            folder = root/'inventory'
+            texts = folder/'source-texts'
+            texts.mkdir(parents=True)
+            data = b'Licence for a fixture'
+            text = native.digest(data)
+            (texts/text).write_bytes(data)
+            packaged = evidence.CREDITS+'example.jar/META-INF/LICENSE'
+            bundle = root/decisions.ARTIFACTS[0]
+            with ZipFile(bundle,'w') as archive:
+                archive.writestr(packaged,data)
+            for name in decisions.ARTIFACTS[1:]:
+                (root/name).write_bytes(name.encode())
+            hashes = {name:native.digest((root/name).read_bytes()) for name in decisions.ARTIFACTS}
+            distribution = dict(revision='a'*40,sha256=hashes)
+            report = dict(bundle_sha256=hashes[bundle.name],distribution=distribution,
+                          packaged_texts={packaged:text},android={'components':[]},rust={'components':[]})
+            row = ('art','asset','title',text)
+            pinned = root/'retained.json'
+
+            def save_report():
+                (folder/'components.json').write_text(json.dumps(report))
+                summary = dict(bundle_sha256=hashes[bundle.name],html_sha256=text,distribution=distribution,
+                               rows={'art':1},total=1,source_files=1,
+                               inventory_sha256=review.inventory_digest(text,report,[row],[text]))
+                for target in (pinned,folder/'summary.json'):
+                    target.write_text(json.dumps(summary))
+
+            save_report()
+            with (folder/'review.csv').open('w',newline='') as stream:
+                writer = csv.writer(stream)
+                writer.writerow(IDENTITY_COLUMNS+REVIEW_COLUMNS)
+                writer.writerow((*row,'In review','private creator','private origin','','','','private reviewer',''))
+            packet = root/'packet'
+            result = evidence.prepare(folder,pinned,root,packet)
+            self.assertEqual(result['pending_rows'],1)
+            self.assertEqual((packet/'source-texts'/text).read_bytes(),data)
+            self.assertNotIn('private', ''.join(p.read_text() for p in packet.glob('*.csv')))
+            with self.assertRaisesRegex(ValueError,'new evidence directory'):
+                evidence.prepare(folder,pinned,root,packet)
+            report['packaged_texts'] = {packaged:'b'*64}
+            save_report()
+            with self.assertRaisesRegex(ValueError,'Bundle text differs'):
+                evidence.prepare(folder,pinned,root,root/'no-packet')
+            self.assertFalse((root/'no-packet').exists())
+
     def test_nested_text_collection(self):
         jar = io.BytesIO()
         with ZipFile(jar,'w') as out:
