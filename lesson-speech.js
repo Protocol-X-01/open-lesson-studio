@@ -6,6 +6,8 @@
   const draft = id('spoken-draft');
   const status = id('spoken-status');
   const local = ['127.0.0.1', 'localhost', '[::1]'].includes(location.hostname) && /^https?:$/.test(location.protocol);
+  const packaged = location.hostname === 'tauri.localhost' || location.protocol === 'tauri:';
+  const nativeVoice = packaged ? window.studioNativeVoice : undefined;
   const AudioPlayer = window.AudioContext || window.webkitAudioContext;
   const AudioDecoder = window.OfflineAudioContext || window.webkitOfflineAudioContext;
   const optionNames = ['one', 'two', 'three', 'four'];
@@ -18,16 +20,14 @@
   for (const button of readButtons) labels.set(button, button.lastElementChild.textContent);
 
   function setupMessage(output, message) {
+    output.textContent = message;
+    if (packaged) return;
     const link = document.createElement('a');
-    link.textContent = local ? 'Set up classroom voices' : 'Open the voice classroom';
-    link.href = local ? 'https://github.com/Protocol-X-01/open-lesson-studio/blob/main/docs/spoken-lessons.md' : 'http://127.0.0.1:4173/';
-    output.replaceChildren(message + ' ', link);
-    if (!local) {
-      const guide = document.createElement('a');
-      guide.textContent = 'First-time setup';
-      guide.href = 'https://github.com/Protocol-X-01/open-lesson-studio/blob/main/docs/spoken-lessons.md';
-      output.append(' · ', guide);
-    }
+    link.textContent = 'Spoken classroom setup for computers';
+    link.href = 'https://github.com/Protocol-X-01/open-lesson-studio/blob/main/docs/spoken-lessons.md';
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    output.append(' ', link);
   }
   const optionButtons = () => [...id('choices').querySelectorAll('button')];
   function question() {
@@ -221,6 +221,11 @@
     if (session.source) { try { session.source.stop(); } catch {} }
     session.context?.close().catch(() => {});
     if (session.device) window.speechSynthesis?.cancel();
+    if (session.nativeId) {
+      clearTimeout(session.voiceTimeout);
+      nativeVoice.onmessage = null;
+      nativeVoice.postMessage(JSON.stringify({stop:session.nativeId}));
+    }
     session.speaking?.removeAttribute('data-speaking');
     if (session.button) {
       session.button.lastElementChild.textContent = labels.get(session.button);
@@ -354,6 +359,40 @@
     synth.addEventListener('voiceschanged', next);
     next();
   }
+  let nativeSpeechId = 0;
+  function readWithNativeVoice(session, parts) {
+    const {button, output} = session;
+    const passages = chunks(parts);
+    let index = 0;
+    if (button) {
+      button.lastElementChild.textContent = 'Stop reading';
+      button.setAttribute('aria-pressed','true');
+    }
+    function finish(message) {
+      stopReading();
+      output.textContent = message;
+    }
+    function next() {
+      if (index >= passages.length) return finish('Finished reading.');
+      session.nativeId = String(++nativeSpeechId);
+      session.voiceTimeout = setTimeout(() => {
+        if (playing === session) finish('The device voice did not start. Try again or read along on screen.');
+      }, 10000);
+      nativeVoice.postMessage(JSON.stringify({id:session.nativeId,text:passages[index++]}));
+    }
+    nativeVoice.onmessage = event => {
+      if (playing !== session || typeof event.data !== 'string') return;
+      const [id, result] = event.data.split(':');
+      if (id !== session.nativeId) return;
+      clearTimeout(session.voiceTimeout);
+      if (result === 'started') output.textContent = 'Reading with an offline device voice.';
+      else if (result === 'finished') next();
+      else if (result === 'unavailable') finish('No offline English voice found. Install an offline English voice in Android settings to read this text aloud.');
+      else finish('The device voice stopped. Try again or read along on screen.');
+    };
+    output.textContent = 'Getting the device voice ready…';
+    next();
+  }
   async function read(scope, button, parts, clip = '', feedback = false) {
     if (!feedback && button && playing?.button === button) { stopReading(); return; }
     stopReading();
@@ -387,14 +426,16 @@
     const teacher = words('teacher-name');
     const recordings = Array.isArray(clip) ? clip : clip ? [{url:clip,teacher}] : [];
     if (!recordings.length && !local) {
-      if (window.speechSynthesis) {
+      if (nativeVoice || window.speechSynthesis) {
         const deviceSession = {scope, button, output, abort: new AbortController(), context: null, source: null};
         playing = deviceSession;
         ownAudio();
-        readWithDeviceVoice(deviceSession, parts);
+        if (nativeVoice) readWithNativeVoice(deviceSession, parts);
+        else readWithDeviceVoice(deviceSession, parts);
         return;
       }
-      setupMessage(output, 'You can hear this in the voice classroom.'); return;
+      setupMessage(output, 'This device has no voice available to read this text. Recorded lessons have their own audio.');
+      return;
     }
     const relative = location.protocol === 'file:' && recordings.length &&
       recordings.every(recording => recording.url.startsWith('assets/lesson-voices/'));
@@ -456,6 +497,7 @@
       if (playing !== session) return;
       stopReading();
       if (relative) output.textContent = 'Keep the assets folder beside the classroom HTML file to hear recordings.';
+      else if (recordings.length) output.textContent = 'The recording could not play. Try again or read along on screen.';
       else setupMessage(output, error.message === 'A voice is busy. Try again in a moment.' ? error.message : 'The classroom voice is unavailable. Try again or read along on screen.');
     }
   }
@@ -719,7 +761,7 @@
     if (scope === 'guided' && id('reflect-area').hidden && optionButtons()[0]?.getAttribute('aria-disabled') === 'true') {
       status.textContent = 'You’ve finished this question. Choose Continue for the next one.'; return;
     }
-    if (!local) { setupMessage(status, 'Speaking answers works in the voice classroom on this computer.'); return; }
+    if (!local) { setupMessage(status, 'Type your answer here. Microphone answers are available in the separate spoken classroom for computers.'); return; }
     if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder || !AudioDecoder) {
       status.textContent = 'This browser cannot record an answer. Try a recent browser or type your answer.'; return;
     }

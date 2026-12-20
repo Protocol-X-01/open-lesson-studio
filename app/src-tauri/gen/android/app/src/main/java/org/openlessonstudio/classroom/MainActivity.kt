@@ -19,6 +19,7 @@ import java.io.IOException
 
 class MainActivity : TauriActivity() {
   private var activePreview: ClassroomPreview? = null
+  private val classroomVoice by lazy { ClassroomVoice(applicationContext) }
   private var resumed = false
 
   private inner class ClassroomPreview(
@@ -68,6 +69,7 @@ class MainActivity : TauriActivity() {
 
   override fun onPause() {
     resumed = false
+    classroomVoice.stop()
     activePreview?.leftClassroom = true
     super.onPause()
   }
@@ -94,6 +96,7 @@ class MainActivity : TauriActivity() {
 
   override fun onDestroy() {
     activePreview?.finish("closed", notify = false)
+    classroomVoice.close()
     super.onDestroy()
   }
 
@@ -104,6 +107,12 @@ class MainActivity : TauriActivity() {
     // Accept a fixed command, never a URL, filename, document or script.
     val origins = setOf("http://tauri.localhost", "https://tauri.localhost")
     installNotebookRecovery(webView, origins)
+    WebViewCompat.addWebMessageListener(webView, "studioNativeVoice", origins) {
+        _, message, _, mainFrame, reply ->
+      if (mainFrame && resumed && !isFinishing && !isDestroyed) {
+        message.data?.let { classroomVoice.speak(it, reply) }
+      }
+    }
     WebViewCompat.addWebMessageListener(webView, "studioNativePrint", origins) {
         view, message, _, mainFrame, reply ->
       if (!mainFrame || message.data != "preview" || activePreview != null) return@addWebMessageListener

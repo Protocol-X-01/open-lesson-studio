@@ -22,7 +22,7 @@ The picture discussion uses written responses for supported questions and choice
 
 Bundled recordings play without an installed device voice. For other English text such as puzzle clues and review choices, the standalone classroom looks for a voice that the browser marks as local. It prefers your default English voice if it meets that condition. A device voice can sound different from the teacher. The local server can also use this fallback if the voice pack is unavailable before playback starts. Microphone transcript replay stays with the classroom server.
 
-If you see **No offline English voice found**, you can read along, install an offline English voice in device settings or try again once the browser has loaded its voices. The classroom skips voices marked as remote or with unknown locality. The browser supplies these labels. A device voice service has its own settings and privacy policy.
+The Android app can read other English text through an installed offline Android voice. If you see **No offline English voice found**, you can read along or install an offline English voice in your device’s text-to-speech settings. In a browser, you can also try again after its voice list loads. Only voices marked as local are used. A device voice service has its own settings and privacy policy.
 
 ## Speak back to a teacher
 
