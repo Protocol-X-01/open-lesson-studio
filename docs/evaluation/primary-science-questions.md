@@ -18,3 +18,9 @@ The baseline endorsed the moving windmill as alive and described one of the two 
 Both offline downloads were exercised in Chromium at 320 CSS pixels. The dialogue check covered the height hint, a fresh leaf-count problem, repeating a wrong choice, trying another explanation, and checking the reasoning before the worked result. Automated tests exercised distinct follow-ups from all eight teachers for each of the five authored topics. The rehearsal used synthetic inputs and provides no learner outcome, physical-device or human listening evidence for this revision.
 
 The [England science programme](https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study) specifies food chains and identifying living things. The [University of Minnesota Extension lighting guide](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/lighting-for-indoor-plants) describes pale leaves and long, thin stems under insufficient light.
+
+## Read-aloud voice test
+
+An offline Chromium fixture offered two local voices for each accent. Maya and Robin gave different clues for the seedling transfer. Within each curriculum, both teachers’ replies went to the same device voice. The England replies used British English and the California replies used American English in the fixture.
+
+A separate offline render used the existing Kokoro profiles to record the same coaching step and its two choices for all eight teachers in both accents. The 16 distinct MP3s total 777,298 bytes. The renders are private evaluation samples. They establish that the existing profiles can produce audio for this step. Classroom playback, pronunciation, listening quality and distribution rights for these recordings still need their own checks.
