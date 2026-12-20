@@ -9,7 +9,7 @@ Two synthetic microphone walkthroughs used Chromium, Kokoro, and the pinned fast
 | England | Edited £80 to 84 pounds in the transcript | £105. Robin’s en-GB reply played to completion. |
 | California | Used the unchanged $108 transcript after two markdowns | $150. Robin’s en-US reply played to completion. |
 
-The microphone stopped at an editable draft. **Use** copied it to the question box and restored focus. **Ask** triggered the calculation. Both routes left the review schedule untouched and made no model request. The local engine also produced 16 distinct valid WAV outputs for the same short sentence across eight teacher profiles and both locales. These checks measure voice selection, synthesis and browser playback. Human listening, speech diversity and the native Android build still require evidence.
+The microphone stopped at an editable draft. **Use** copied it to the question box and restored focus. **Ask** triggered the calculation. Both routes left the review schedule untouched and made no model request. The local engine also produced 16 distinct valid WAV outputs for the same short sentence across eight teacher profiles and both locales. These checks measure voice selection, synthesis and browser playback. The typed examples also ran in both downloads on a physical Android phone. Human listening and varied learner speech still need their own checks. [Android evidence](android/reverse-prices-475fe7d.md)
 
 Both extracted downloads passed the existing eight-teacher and California review walkthroughs. All 234 Node tests and the microphone privacy checks passed.
 

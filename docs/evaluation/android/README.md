@@ -1,5 +1,7 @@
 # Android rehearsals
 
+The `475fe7d` rehearsal checks reverse-price questions in both phone browser downloads and packages the same classroom for Android 16. [Reverse prices on Android](reverse-prices-475fe7d.md)
+
 The `f6d60f3` rehearsal reproduces the unsigned packages and checks the ordered-roll lesson and its spinner and card transfers on offline Android 16. [Ordered rolls on Android](ordered-rolls-f6d60f3.md)
 
 The `0973919` rehearsal reproduces the unsigned packages and checks regional probability coaching and the California simulator on offline Android 16. [Regional probability on Android](probability-0973919.md)
