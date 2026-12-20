@@ -182,8 +182,8 @@
         "alignment": {
           "standard": "KS4 · express requirements as logic",
           "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-computing-programmes-of-study/national-curriculum-in-england-computing-programmes-of-study",
-          "evidence": "Translate a rehearsal requirement into Boolean conditions and trace a stated input.",
-          "gap": "Implement the rule in code and compare its outputs for every input combination."
+          "evidence": "Test both versions of the pause condition against all eight input combinations and explain the two changed outputs.",
+          "gap": "Write a Boolean rule and independent test expectations for a new cue with different requirements."
         }
       },
       {
@@ -803,8 +803,8 @@
         "alignment": {
           "standard": "9-12.AP.13",
           "source": "https://www2.cde.ca.gov/cacs/id/web/208",
-          "evidence": "Use one loop with a variable-length list instead of a variable for each time slot.",
-          "gap": "Implement and test the general loop against several different collection lengths."
+          "evidence": "Enter lists of different lengths, step through the running total and explain why a zero-count slot still takes one iteration.",
+          "gap": "Write the loop for another collection and choose test inputs and expected outputs for it."
         }
       },
       {

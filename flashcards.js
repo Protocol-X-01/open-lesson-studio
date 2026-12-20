@@ -369,6 +369,7 @@
   hear.addEventListener('click',speakWord);
   window.speechSynthesis?.addEventListener('voiceschanged',syncVoice);
   document.addEventListener('studio:course-change', () => { stopSound(); syncLabel(); syncVoice(); });
+  document.addEventListener('studio:course-accent-change', () => { stopSound(); syncLabel(); syncVoice(); });
 
   function makePattern(context, kind) {
     const rate = 22050;

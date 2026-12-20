@@ -521,8 +521,12 @@
     const approaches = kind === 'tutor' ? [...id('tutor-answer').querySelectorAll('[data-approach-speaker]')].map(node => ({
       node, teacher:node.dataset.approachSpeaker, url:studioLessonVoiceFiles[node.dataset.recording]
     })) : [];
+    const early = studioEarlyLessonAudio[path];
+    const teacher = words('teacher-name');
+    const region = window.studioLocale.englishVoice();
+    const earlyVoice = region && region !== studioTeacherIntroductions[teacher]?.speech.default ? region+'/'+teacher : teacher;
     const clip = approaches.length && approaches.every(passage => passage.url) ? approaches :
-      studioEarlyLessonAudio[path]?.[words('teacher-name')] || bundledClip(kind, path);
+      (early ? early[earlyVoice] : bundledClip(kind, path));
     if (scope === 'guided') readFeedback = local && playing?.button !== button;
     read(scope, button, scriptFor(kind), clip);
   }));
@@ -1006,6 +1010,14 @@
   });
   document.addEventListener('studio:class-close', () => leave('tutor'));
   let curriculumAccent = '';
+  document.addEventListener('studio:course-accent-change', () => {
+    curriculumAccent = window.studioLocale.englishVoice();
+    if (playing) {
+      const {output} = playing;
+      stopReading();
+      output.textContent = '';
+    }
+  });
   document.addEventListener('studio:course-change', () => {
     const next = window.studioLocale.englishVoice();
     if (next !== curriculumAccent && playing && playing.scope !== 'course') {

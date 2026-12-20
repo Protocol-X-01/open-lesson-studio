@@ -34,6 +34,7 @@ function createTeacherVoicePlayer(recordings, onChange) {
   }
   document.addEventListener('studio:audio-start', event => { if (event.detail !== 'teacher') stop(); });
   document.addEventListener('studio:course-change', () => stop());
+  document.addEventListener('studio:course-accent-change', () => stop());
   document.addEventListener('visibilitychange', () => { if (document.hidden) stop(); });
   window.addEventListener('pagehide', () => stop());
   return {stop, toggle};

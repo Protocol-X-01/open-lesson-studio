@@ -44,7 +44,9 @@ with sync_playwright() as pw:
             const [, subject, i, part] = key.split('/');
             const stem = subject.toLowerCase()+'-'+(Number(i)+1)+'-'+(part ? part+'-' : '');
             for (const [name, url] of Object.entries(group)) {
-                embedded['early-lesson-voices/'+stem+name.toLowerCase()+'.mp3'] = await decode(url.split(',')[1]);
+                const [locale, teacher] = name.includes('/') ? name.split('/') : ['',name];
+                const filename = stem+teacher.toLowerCase()+(locale ? '-'+locale.toLowerCase() : '');
+                embedded['early-lesson-voices/'+filename+'.mp3'] = await decode(url.split(',')[1]);
             }
         }
         for (const [lang, group] of Object.entries(studioFirstCardAudio)) {

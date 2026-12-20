@@ -217,11 +217,16 @@
   const pattern = (round, variation) => name() === 'Maya'
     ? (variation ? '10111' : round ? '111011' : '11011')
     : (variation ? '101001' : round ? '1001' : '1011');
-  function followRhythm(start) {
+  function followRhythm(start, audio) {
     let active = -1;
     function frame() {
-      const beat = Math.floor((clock() - start) / beatLength);
-      if (beat >= beatPattern.children.length) return silenceRhythm();
+      const beat = Math.floor(((audio ? audio.currentTime : clock()) - start) / beatLength);
+      if (beat >= beatPattern.children.length) {
+        silenceRhythm();
+        rhythmStatus((audio ? 'Rhythm finished.' : 'Visual rhythm finished. Sound was unavailable.') +
+          ' Use Next beat in the drawing to trace it at your own pace.');
+        return;
+      }
       if (beat !== active) {
         beatPattern.children[active]?.removeAttribute('aria-current');
         beatPattern.children[beat]?.setAttribute('aria-current','step');
@@ -243,7 +248,7 @@
     if (wholePattern) {
       playingPattern = true;
       labelRhythm('Stop rhythm');
-      rhythmStatus('');
+      rhythmStatus('Playing from beat one. Keep time through the rests.');
       studioBoard.previewBeat(0);
       if (!RhythmContext) return useVisualRhythm();
       rhythmTimeout = setTimeout(useVisualRhythm, 1000);
@@ -255,8 +260,12 @@
       audio = rhythmAudio = new RhythmContext();
       await audio.resume();
       if (audio !== rhythmAudio) return;
+      if (audio.state !== 'running') {
+        if (wholePattern) useVisualRhythm();
+        else silenceRhythm();
+        return;
+      }
       const delay = wholePattern ? .08 : .01;
-      const startAt = clock() + delay;
       const start = audio.currentTime + delay;
       [...beats].forEach((beat, index) => {
         if (beat === '0') return;
@@ -276,7 +285,7 @@
       });
       if (wholePattern) {
         clearTimeout(rhythmTimeout);
-        followRhythm(startAt);
+        followRhythm(start, audio);
       }
     } catch {
       if (audio !== rhythmAudio) return;
@@ -284,11 +293,18 @@
       else silenceRhythm();
     }
   }
+  function startPattern() {
+    playRhythm(pattern(gameRound,puzzleStep?.step === 'idea'),true);
+  }
+  function stopPattern() {
+    silenceRhythm();
+    rhythmStatus('Rhythm stopped. Your place in the drawing is unchanged.');
+  }
   labelRhythm(RhythmContext ? 'Play rhythm' : 'Follow the rhythm');
   for (const button of rhythmButtons) {
     button.onclick = () => {
-      if (playingPattern) silenceRhythm();
-      else playRhythm(pattern(gameRound,puzzleStep?.step === 'idea'),true);
+      if (playingPattern) stopPattern();
+      else startPattern();
     };
   }
   document.addEventListener('studio:drawing-change',() => {
@@ -742,6 +758,16 @@
     if (/^(?:another example|(?:can|could) (?:we try|you explain(?: that)?|you show me) another way|(?:(?:can|could) you )?(?:show|give) me another example|i still don't (?:understand|get it))$/.test(raw)) {
       explainPuzzle(true);
       return true;
+    }
+    if (!id('teacher-rhythm').hidden) {
+      if (/^(?:play|replay|start) (?:the )?rhythm$/.test(raw)) {
+        startPattern();
+        return true;
+      }
+      if (/^stop (?:the )?rhythm$/.test(raw) && playingPattern) {
+        stopPattern();
+        return true;
+      }
     }
     if (studioBoard.command(raw)) return true;
     // Elena offers “It is a clue”. Check explicit help requests before
@@ -2801,6 +2827,8 @@
     if (context) reset();
     else window.studioLocale.markLanguage(stage, window.studioLocale.englishVoice());
   });
+  document.addEventListener('studio:course-accent-change', () =>
+    window.studioLocale.markLanguage(stage,window.studioLocale.englishVoice(answer.dataset.course)));
   window.addEventListener('studio:notebook-change',reset);
   id('subject-picker').addEventListener('change',reset);
   id('topics').addEventListener('click',reset);

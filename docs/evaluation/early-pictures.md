@@ -112,3 +112,11 @@ At 4c97ec6, starting the water review with Enter moved focus past the drawing. O
 The [42 verified utterances](picture-review-orca.txt) came from Orca’s speech output log on an isolated Linux desktop with Chromium and keyboard input. The test used Maya and one rotation per lesson, including evidence first on the cloud and ball activities. Each activity checked both descriptions and questions, an incorrect option, the hint, the corrected choice, the second choice and the final explanation. The log records synthesis requests. The display had audio disabled. Actual sound, other screen readers, Android and physical learner testing remain open.
 
 Run `PICTURE_REVIEW_ORCA=1 PYTHON="$(command -v python3)" bash tools/check-orca.sh` with the Playwright environment active. The keyboard journey and axe scan at 320 and 1280 pixels also passed for the tray question, retry, evidence and feedback. The 90 offline review paths passed for the built page and each extracted archive, including a check for exactly one scene description in each classroom read-aloud script. All 118 Node tests passed.
+
+## Curriculum and recorded teacher voices · 20 December 2026
+
+Opening early Physics through First sounds & flashcards cleared the California selection. The shared early Science and Physics picture activities now stay under the chosen curriculum. Switching between England and California within an open picture retains the current scene, feedback, selected teacher and unfinished question. The picture and teacher areas update their language tags, and the next recording follows the new curriculum.
+
+The earlier 288 embedded early recordings retain their exact audio and have matching teacher voice tags. The classroom adds 288 offline recordings, 144 for each locale, to provide both accents for every teacher and spoken line. The browser check decodes all 480 picture dialogue clips and checks 16 teacher and locale playback sequences against the selected recording bytes. It also checks both accent versions of Robin’s full lesson narration. [Offline picture check](../../tools/check-early-pictures.py)
+
+Voice metadata and browser playback checks still require human listening and physical Android verification for this revision. [Media review](../media.md#england-and-california-recordings)

@@ -55,8 +55,8 @@ async function inlineRows(page) {
   const cards = recordings('studioFirstCardAudio');
   const rows = [];
   expectedEmbedded(library,(path,context) => {
-    const {block,...words} = context;
-    const data = words.region === 'greetings' ? greetings[block] : early[block]?.[words.teacher];
+    const {block,voiceKey,...words} = context;
+    const data = words.region === 'greetings' ? greetings[block] : early[block]?.[voiceKey || words.teacher];
     const row = saved.embedded[path];
     if (!row || !data?.startsWith('data:audio/mpeg;base64,')) throw Error('Missing teacher clip '+path);
     rows.push({key:'assets/'+path,file:path.replace('/','-'),...words,...row,

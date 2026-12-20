@@ -7595,182 +7595,434 @@
     "early-lesson-voices/science-1-maya.mp3": {
       "teacher": "Maya",
       "source": "971ec41c29b998059a6f70bcb3b9948e4ad51452cb814346cb888b6d7b520955",
+      "locale": "en-US",
       "sha256": "788f1b3dc8d08406f91a471f42103469b9b491393029929b873c95154c30ca16"
+    },
+    "early-lesson-voices/science-1-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "971ec41c29b998059a6f70bcb3b9948e4ad51452cb814346cb888b6d7b520955",
+      "locale": "en-GB",
+      "sha256": "1f73e99b49034bbff40066a562e9367bc6cbce6ed76c40fa7cf97cf8b60fa078"
     },
     "early-lesson-voices/science-1-ask-maya.mp3": {
       "teacher": "Maya",
       "source": "c919f83f1eee9da778f2b70d264c4b3ed835599e542e5838f8e4dff1a3229484",
+      "locale": "en-US",
       "sha256": "e830e8e30b62dec865aca5bc814c31c1d113b6cfc741692bc484df9d9931be7c"
+    },
+    "early-lesson-voices/science-1-ask-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "c919f83f1eee9da778f2b70d264c4b3ed835599e542e5838f8e4dff1a3229484",
+      "locale": "en-GB",
+      "sha256": "484c64d4e8fb2ddb54f5fc76bd924f5a7d4091e0d024f5d8fa87e9e62561f25c"
     },
     "early-lesson-voices/science-1-hint-maya.mp3": {
       "teacher": "Maya",
       "source": "b0bdc542e5d25b10ff96abf136ba3122db4e7bd3e49e380c65551ee7039d3180",
+      "locale": "en-US",
       "sha256": "7d4b9038246faee14841c8f03340f42b5177a26b65e6503468d238a92377520b"
+    },
+    "early-lesson-voices/science-1-hint-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "b0bdc542e5d25b10ff96abf136ba3122db4e7bd3e49e380c65551ee7039d3180",
+      "locale": "en-GB",
+      "sha256": "8b8f45e233bf98afe87d796da80c8e7e69e49f771b7f9a4a1334052b6992c38d"
     },
     "early-lesson-voices/science-1-explain-maya.mp3": {
       "teacher": "Maya",
       "source": "54905fb2e02acba5d3b168d1af6aa2a8962d6fcb771627b9cc00a91cc28ecff3",
+      "locale": "en-US",
       "sha256": "44489ce7b6bc49f0a20cc20af839e22a48de1536b1d078160424d43070597d2a"
+    },
+    "early-lesson-voices/science-1-explain-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "54905fb2e02acba5d3b168d1af6aa2a8962d6fcb771627b9cc00a91cc28ecff3",
+      "locale": "en-GB",
+      "sha256": "271f377e44aa244df7c33a857e621c8042418977c3db7d8e6778c0ba204eb039"
     },
     "early-lesson-voices/science-1-first-maya.mp3": {
       "teacher": "Maya",
       "source": "ba87e6eda146668a7cee85d40313b14b7775a267ad987a3bc2069400124eaad5",
+      "locale": "en-US",
       "sha256": "cd2c771c9fa37f68c352ffd30ddbe44fee86e64d95f3c610e70dc217713b537c"
+    },
+    "early-lesson-voices/science-1-first-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "ba87e6eda146668a7cee85d40313b14b7775a267ad987a3bc2069400124eaad5",
+      "locale": "en-GB",
+      "sha256": "14f52aca8ef8bdcd22d3a9fe66ed1ef6ddb3a93f123581bb78d1f9b18f73700f"
     },
     "early-lesson-voices/science-1-second-maya.mp3": {
       "teacher": "Maya",
       "source": "81de6be4c25cf6f8f6fda1537ded8880bb32be44f5d41877b22cb23663e9ee77",
+      "locale": "en-US",
       "sha256": "7f6fdc24aad449bf55afa4bf578afa2b4f30b176b9e2db19d8dc5a66c963ec9e"
+    },
+    "early-lesson-voices/science-1-second-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "81de6be4c25cf6f8f6fda1537ded8880bb32be44f5d41877b22cb23663e9ee77",
+      "locale": "en-GB",
+      "sha256": "4a9c2bddb43b3ffdc4d0f15f0abd597d7976b6ddf380624a2d2728a3aed6d03f"
     },
     "early-lesson-voices/science-2-maya.mp3": {
       "teacher": "Maya",
       "source": "637383d1be5866ff7bd6162e2dcbb73f257a679b0826baf878657762f695fa07",
+      "locale": "en-US",
       "sha256": "3998e3cb5b13c9a6651db66eef0c0c6aa984dbe984e6c07d89a2e00cadd65bd3"
+    },
+    "early-lesson-voices/science-2-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "637383d1be5866ff7bd6162e2dcbb73f257a679b0826baf878657762f695fa07",
+      "locale": "en-GB",
+      "sha256": "b15d36e433f090bfff4dce76e62f4e12dc3013a26e1b45f1cda4e34e86e4e38e"
     },
     "early-lesson-voices/science-2-ask-maya.mp3": {
       "teacher": "Maya",
       "source": "8b1ad7a14995a6a0cb9bf8034a963461504b70a6ecd439267a34dad7e89df28f",
+      "locale": "en-US",
       "sha256": "579fbfe709c9de78bff0caa4ae6971721dc479945cc94b3677869a08a78c7ae6"
+    },
+    "early-lesson-voices/science-2-ask-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "8b1ad7a14995a6a0cb9bf8034a963461504b70a6ecd439267a34dad7e89df28f",
+      "locale": "en-GB",
+      "sha256": "d3026c89293fb657a1edab4aefa2f3a3244a18f3338e16e33a5c6c860ee979c5"
     },
     "early-lesson-voices/science-2-hint-maya.mp3": {
       "teacher": "Maya",
       "source": "a1d10e1b73005afa2a47602c48c7f6e378d52a0cf70d6a9f8ca2eaa7ab74e0e5",
+      "locale": "en-US",
       "sha256": "7cd58ed0634bbfd1cf9dc9b64d33e8c105e04036f5e96643fba214941927a71b"
+    },
+    "early-lesson-voices/science-2-hint-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "a1d10e1b73005afa2a47602c48c7f6e378d52a0cf70d6a9f8ca2eaa7ab74e0e5",
+      "locale": "en-GB",
+      "sha256": "b908a22fb337daee593790320c7c453940431fd9aed34b8ea89a9eee64184a7b"
     },
     "early-lesson-voices/science-2-explain-maya.mp3": {
       "teacher": "Maya",
       "source": "35fa8819e4c33f664a5d6867cb22dfdeef6280a0c7dfd3d432d21124a8464d83",
+      "locale": "en-US",
       "sha256": "060be94ec4af6de7b6e648d9ec8f340ebacc9c70d473abe4cef9b30226786be8"
+    },
+    "early-lesson-voices/science-2-explain-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "35fa8819e4c33f664a5d6867cb22dfdeef6280a0c7dfd3d432d21124a8464d83",
+      "locale": "en-GB",
+      "sha256": "f59af7aad09a090a800c6ea06a66d0dac74458820fd093f8b251b9c92293dfc4"
     },
     "early-lesson-voices/science-2-first-maya.mp3": {
       "teacher": "Maya",
       "source": "d1ed7d404929fd54fadb25240888995f5ef92b9a706e36f17ed819f5bed73db9",
+      "locale": "en-US",
       "sha256": "98b3b28736a933cab041cb33f88fe65c7ad166af8d34074f374ee28e783d6e7e"
+    },
+    "early-lesson-voices/science-2-first-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "d1ed7d404929fd54fadb25240888995f5ef92b9a706e36f17ed819f5bed73db9",
+      "locale": "en-GB",
+      "sha256": "bcd1653e06ea76afc1103123e809b932e182d0e37946eb3b6f989f0b150cb920"
     },
     "early-lesson-voices/science-2-second-maya.mp3": {
       "teacher": "Maya",
       "source": "3d3b186731b1faa07c384664ff1a39a91adb500defdcd5e5f51d6070eeef6de2",
+      "locale": "en-US",
       "sha256": "b1d8ce3c68b77a87b580d193acf24f14073493fbd14737bc79892dea8eb87ada"
+    },
+    "early-lesson-voices/science-2-second-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "3d3b186731b1faa07c384664ff1a39a91adb500defdcd5e5f51d6070eeef6de2",
+      "locale": "en-GB",
+      "sha256": "e8dacab3b6c6535f80f948b343ecf10a0934595e86c170efccb6444cdfb26213"
     },
     "early-lesson-voices/science-3-maya.mp3": {
       "teacher": "Maya",
       "source": "d9e29e3ddcb1c5e057332ae801ca6682e2f0ac1501a8bb5953ca03803d777c2c",
+      "locale": "en-US",
       "sha256": "11f765b24ffb1cf0350aab5fbf3a6cf26f02a9bab7c390e55939656ec0909461"
+    },
+    "early-lesson-voices/science-3-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "d9e29e3ddcb1c5e057332ae801ca6682e2f0ac1501a8bb5953ca03803d777c2c",
+      "locale": "en-GB",
+      "sha256": "42eafcbb7aa63ff8da4fcef7a711639c3c7fae122837d557ab638c17957042b8"
     },
     "early-lesson-voices/science-3-ask-maya.mp3": {
       "teacher": "Maya",
       "source": "8958a6c6e905ed3a8a4735aeafa88f7436a545901d5d6a0a6800b5577c4effed",
+      "locale": "en-US",
       "sha256": "4bf1e19e3279f564b362998a97116fe7d378ab5083cd71c65d7d6f61e949bde6"
+    },
+    "early-lesson-voices/science-3-ask-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "8958a6c6e905ed3a8a4735aeafa88f7436a545901d5d6a0a6800b5577c4effed",
+      "locale": "en-GB",
+      "sha256": "d1633c4fd4d6d98e7b26ef117132830ba183eac93a13e877d4b5e9b53446c104"
     },
     "early-lesson-voices/science-3-hint-maya.mp3": {
       "teacher": "Maya",
       "source": "4dfed05bd31c29d285ebbea6845861e74acee8764a6c560907c2ca1512b49a88",
+      "locale": "en-US",
       "sha256": "85d3f73bcc55847c3f4247a9ff25da46adff2c56903802f01579d973e2ae392d"
+    },
+    "early-lesson-voices/science-3-hint-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "4dfed05bd31c29d285ebbea6845861e74acee8764a6c560907c2ca1512b49a88",
+      "locale": "en-GB",
+      "sha256": "168c7432698b64f6fbb44677844eb7c72618e2f2f5509a5f6e0811dfb1e36762"
     },
     "early-lesson-voices/science-3-explain-maya.mp3": {
       "teacher": "Maya",
       "source": "6b19ceec35f68ef445825a31310915ed0cc18e5a35c7298338590131850be594",
+      "locale": "en-US",
       "sha256": "066b1b737d74cdeb05a7afb00c655369512bea996a27a7c02a9d1cc6531d6214"
+    },
+    "early-lesson-voices/science-3-explain-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "6b19ceec35f68ef445825a31310915ed0cc18e5a35c7298338590131850be594",
+      "locale": "en-GB",
+      "sha256": "c6a4637129a950a5c104102ad58104ca3437260ea7e77606c887cc5db4e3a69f"
     },
     "early-lesson-voices/science-3-first-maya.mp3": {
       "teacher": "Maya",
       "source": "f9bdaa913be93a346a02e7024989fb247d63b7c070b181d2b4f0be388ec1822b",
+      "locale": "en-US",
       "sha256": "88dfc73e322e34951f8c44d07d81bece8a521ff201223df8e77b991c2709b551"
+    },
+    "early-lesson-voices/science-3-first-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "f9bdaa913be93a346a02e7024989fb247d63b7c070b181d2b4f0be388ec1822b",
+      "locale": "en-GB",
+      "sha256": "0f5325ffb5aaff81b7a8562c8f4133d6c4e25a18051b657f9019e89f9a42c82a"
     },
     "early-lesson-voices/science-3-second-maya.mp3": {
       "teacher": "Maya",
       "source": "914470ea1938d9fe8adfac59b66c35f3a63d39361d874f1d671f167e6e625236",
+      "locale": "en-US",
       "sha256": "3dc0bc1ffdaa4640227cd003cb9a65bc51801a65950255741c39c38a032cce01"
+    },
+    "early-lesson-voices/science-3-second-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "914470ea1938d9fe8adfac59b66c35f3a63d39361d874f1d671f167e6e625236",
+      "locale": "en-GB",
+      "sha256": "9f298fbdf52214daff809175cff0d100668acddeac37c11ffeb11d36a216abd9"
     },
     "early-lesson-voices/physics-1-maya.mp3": {
       "teacher": "Maya",
       "source": "efe4cca2c242943b0981ca85cfea79d551b4ed34eaae3ebdce60aeaa87866136",
+      "locale": "en-US",
       "sha256": "81491db3d6a151c1bd303a62f1264270fe809a5366eb870f6f247ef502fba49d"
+    },
+    "early-lesson-voices/physics-1-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "efe4cca2c242943b0981ca85cfea79d551b4ed34eaae3ebdce60aeaa87866136",
+      "locale": "en-GB",
+      "sha256": "76f8c29779c4a130c8e7d7b4cd89e399f1c21e3a5ed5bd154866a5c50c90a3b6"
     },
     "early-lesson-voices/physics-1-ask-maya.mp3": {
       "teacher": "Maya",
       "source": "33bac97b0e8656004e924152ca51f0eb8ba44835520ff23309868bf14ae00793",
+      "locale": "en-US",
       "sha256": "6a1cddc89e5bedeea954c748c8278e9ad70c7119d49592ee3d066d9a930dd0f1"
+    },
+    "early-lesson-voices/physics-1-ask-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "33bac97b0e8656004e924152ca51f0eb8ba44835520ff23309868bf14ae00793",
+      "locale": "en-GB",
+      "sha256": "fc2d321a39fdf642cd03d71830a7672feaeef3a912358902fe02727de89b2863"
     },
     "early-lesson-voices/physics-1-hint-maya.mp3": {
       "teacher": "Maya",
       "source": "e3a0e0042162e3185081ee64cf9083019507ddf56fdd11e75f56cc0b3d591284",
+      "locale": "en-US",
       "sha256": "d7cbd3a9da0665254100e58cb56d623cd0f18e5f69ced26264c60c57481caa63"
+    },
+    "early-lesson-voices/physics-1-hint-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "e3a0e0042162e3185081ee64cf9083019507ddf56fdd11e75f56cc0b3d591284",
+      "locale": "en-GB",
+      "sha256": "9e1ad87e6ca71d098b5de870162af6b11a7b1409314f1056dab6cbc2f3975023"
     },
     "early-lesson-voices/physics-1-explain-maya.mp3": {
       "teacher": "Maya",
       "source": "51e1b14a613cf18780ce4c1689ff7d28768f92101b6b049780320f7ec5ad813d",
+      "locale": "en-US",
       "sha256": "df80d58698a63eaa6bcdb5dd8731ad92d62f513c80c9020fdc1a61a19b24711f"
+    },
+    "early-lesson-voices/physics-1-explain-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "51e1b14a613cf18780ce4c1689ff7d28768f92101b6b049780320f7ec5ad813d",
+      "locale": "en-GB",
+      "sha256": "873431f17a5c9dad935cafc2a715ca9e019d0e18469fc4a3cef23d0348592142"
     },
     "early-lesson-voices/physics-1-first-maya.mp3": {
       "teacher": "Maya",
       "source": "4768fc33afdf57544669d9c0f9ac5c576c2aa021ae1eb18ec46a36fe7a8ca92d",
+      "locale": "en-US",
       "sha256": "0b4dd664175a6eb88e367f3b7a0b8a76ce4b253d819c754f6ea1f248f89d6ddb"
+    },
+    "early-lesson-voices/physics-1-first-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "4768fc33afdf57544669d9c0f9ac5c576c2aa021ae1eb18ec46a36fe7a8ca92d",
+      "locale": "en-GB",
+      "sha256": "4decb4345c36698ed971a39c2ff128db58b1770adc76a8870c149629ac239fa3"
     },
     "early-lesson-voices/physics-1-second-maya.mp3": {
       "teacher": "Maya",
       "source": "6f723828eb5b9307ce604b147ad0d15120debfc72fde65e10135361afbe1f129",
+      "locale": "en-US",
       "sha256": "f4a474dbd0a0eb8c0b359ebb42e95fcb7cebf56ca2ae326bd25991c4931a3a4c"
+    },
+    "early-lesson-voices/physics-1-second-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "6f723828eb5b9307ce604b147ad0d15120debfc72fde65e10135361afbe1f129",
+      "locale": "en-GB",
+      "sha256": "90ab6a366f187455de263986d10cca29bf705b87657f36914e1c5b76e9312694"
     },
     "early-lesson-voices/physics-2-maya.mp3": {
       "teacher": "Maya",
       "source": "49adf6529dc53d1e09aae3ef75a87818e15dd6f01f3b76d69559e4a568750f1d",
+      "locale": "en-US",
       "sha256": "89a0c2dac9dc8a4e07fa3a42ba88ad60ea09cabcecfa9fb043f240c0ed503ca5"
+    },
+    "early-lesson-voices/physics-2-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "49adf6529dc53d1e09aae3ef75a87818e15dd6f01f3b76d69559e4a568750f1d",
+      "locale": "en-GB",
+      "sha256": "d9f8df1f535b5edac5dd7bd20583524b801faaf4262742401512346da80462a1"
     },
     "early-lesson-voices/physics-2-ask-maya.mp3": {
       "teacher": "Maya",
       "source": "eb974cdf16b23b4a5a5a9b20692d9f29c13459cf654420be7bed2b4121e51eac",
+      "locale": "en-US",
       "sha256": "5140ee42c1d9b954693e15c8acb1c20c358c200842cccc5e0a1330573e9998ee"
+    },
+    "early-lesson-voices/physics-2-ask-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "eb974cdf16b23b4a5a5a9b20692d9f29c13459cf654420be7bed2b4121e51eac",
+      "locale": "en-GB",
+      "sha256": "4028f3b08376b5de747c85f3539a24636ed9fb8158f56deb50b8da71a045dc95"
     },
     "early-lesson-voices/physics-2-hint-maya.mp3": {
       "teacher": "Maya",
       "source": "e4a130d0b53c5062c84e62c23336bb046f238f0c7189a3394653b8e363da8df4",
+      "locale": "en-US",
       "sha256": "078449a5f3a43267371bb3f175653a2b8bd2dee8d2d441f22e64f01db89f2b23"
+    },
+    "early-lesson-voices/physics-2-hint-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "e4a130d0b53c5062c84e62c23336bb046f238f0c7189a3394653b8e363da8df4",
+      "locale": "en-GB",
+      "sha256": "a04516ce10b64faedb62aff501c2afa260075a7bb0f6f195b9c00da80cb89bec"
     },
     "early-lesson-voices/physics-2-explain-maya.mp3": {
       "teacher": "Maya",
       "source": "ebbde85d8945c227a46528f4e10a4e97eff9eb02265d56ea7d74b36a4b3b82ad",
+      "locale": "en-US",
       "sha256": "8dbe1472b0e7b8ea8a47841f9642672f8c601af1943dd98ca95542b6a36e8700"
+    },
+    "early-lesson-voices/physics-2-explain-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "ebbde85d8945c227a46528f4e10a4e97eff9eb02265d56ea7d74b36a4b3b82ad",
+      "locale": "en-GB",
+      "sha256": "8bd556ab8c46414d653bd3c8fc842b0a9b6c772f26ef104c11b962c81ae88a8d"
     },
     "early-lesson-voices/physics-2-first-maya.mp3": {
       "teacher": "Maya",
       "source": "927394b1f83fea2f604ed6b0bd2399f73b694e5eb84e007f1e822582d4603627",
+      "locale": "en-US",
       "sha256": "bbec90d1198904a421683f8d1d59f1013a1b92556134dd9cba4c2d872eaee2a9"
+    },
+    "early-lesson-voices/physics-2-first-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "927394b1f83fea2f604ed6b0bd2399f73b694e5eb84e007f1e822582d4603627",
+      "locale": "en-GB",
+      "sha256": "bcecf6d656e8d109f04f774875d2f52a6e9e6e8fe9a8fd438f97eb8ec0c9bbd3"
     },
     "early-lesson-voices/physics-2-second-maya.mp3": {
       "teacher": "Maya",
       "source": "c96e47a8a59390a566b8594b76f9b274ceb86e9fdbd62a6d4b9267fc357dd323",
+      "locale": "en-US",
       "sha256": "9c6525f6409a19cb91e3f4f5b760e33a497c44b6f4c848266aa1fa2d8e68d2f3"
+    },
+    "early-lesson-voices/physics-2-second-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "c96e47a8a59390a566b8594b76f9b274ceb86e9fdbd62a6d4b9267fc357dd323",
+      "locale": "en-GB",
+      "sha256": "e7b677017845fec72148ee5dafb7aa0faf7099bbb72b15e34ed93b9a341691a7"
     },
     "early-lesson-voices/physics-3-maya.mp3": {
       "teacher": "Maya",
       "source": "394e97fed551b52675f84f509989af4cd338d045fbc2b44f8509ada702cd7850",
+      "locale": "en-US",
       "sha256": "bfe44b1c368c91c02a6d0447c62b29dd643c02450b4b338018b44888abde6e6e"
+    },
+    "early-lesson-voices/physics-3-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "394e97fed551b52675f84f509989af4cd338d045fbc2b44f8509ada702cd7850",
+      "locale": "en-GB",
+      "sha256": "ce3a0f9f9a60a387668404f11af643030b2925325d5bccfcdc792bdb7d7f925c"
     },
     "early-lesson-voices/physics-3-ask-maya.mp3": {
       "teacher": "Maya",
       "source": "f046f7aca302da0099f07fdfc1515c4a57c30bcc57ac55e47db6c069267ab523",
+      "locale": "en-US",
       "sha256": "e444baa7c89499ea401756ab82e4eac294349d019a1c4c25d14fbd50d2b9fc54"
+    },
+    "early-lesson-voices/physics-3-ask-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "f046f7aca302da0099f07fdfc1515c4a57c30bcc57ac55e47db6c069267ab523",
+      "locale": "en-GB",
+      "sha256": "e679035c4af2d0a47c8717d6e4a57471b54743f4e328b48b373e21fe253606e7"
     },
     "early-lesson-voices/physics-3-hint-maya.mp3": {
       "teacher": "Maya",
       "source": "9ed5cfc985062db793a34a2d4290a9a3a7771922378add1e783c908cc61b4420",
+      "locale": "en-US",
       "sha256": "d20e13e1c8b8a8d51790366664082a8ba0dc117e516cdb9161a694555c5e7aee"
+    },
+    "early-lesson-voices/physics-3-hint-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "9ed5cfc985062db793a34a2d4290a9a3a7771922378add1e783c908cc61b4420",
+      "locale": "en-GB",
+      "sha256": "621dc133d03d1bf8d40d72ea0d3b467f22398f32a66f196eb453de14c085db32"
     },
     "early-lesson-voices/physics-3-explain-maya.mp3": {
       "teacher": "Maya",
       "source": "1d763bf7651b6354c25dcca76b64e9492a3168d5d86c6c1e4bec1ae14c634a24",
+      "locale": "en-US",
       "sha256": "7ad33637391bfafaa6270af22c5f10db8a6160a107dfeb49dc0d167a31cca880"
+    },
+    "early-lesson-voices/physics-3-explain-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "1d763bf7651b6354c25dcca76b64e9492a3168d5d86c6c1e4bec1ae14c634a24",
+      "locale": "en-GB",
+      "sha256": "4e99b8ef9041ce6a0c905eb4b8effdfbeae98f8c50331c00490766d8292501b7"
     },
     "early-lesson-voices/physics-3-first-maya.mp3": {
       "teacher": "Maya",
       "source": "fe75cdee5f1f8e0e11af23b88dc455acf9d7290b437170ecc54eabc8278d17a2",
+      "locale": "en-US",
       "sha256": "f0f155acc802bccaf7f59c3990e3fb3200aee3057069c838d2ba402ff1ec28f3"
+    },
+    "early-lesson-voices/physics-3-first-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "fe75cdee5f1f8e0e11af23b88dc455acf9d7290b437170ecc54eabc8278d17a2",
+      "locale": "en-GB",
+      "sha256": "e5989b11776d86ab331d067f20d2affebb63c8877d3f58defb1318da23681666"
     },
     "early-lesson-voices/physics-3-second-maya.mp3": {
       "teacher": "Maya",
       "source": "324707d6d2d95c4aacc8a9e2b8ec6c33b1f47de6aa32722c56143fced5de23ba",
+      "locale": "en-US",
       "sha256": "d53754ea1464f6a336c4d5ea182a7b5d4b641fac7a1d57e0ef9990d21ff787fa"
+    },
+    "early-lesson-voices/physics-3-second-maya-en-gb.mp3": {
+      "teacher": "Maya",
+      "source": "324707d6d2d95c4aacc8a9e2b8ec6c33b1f47de6aa32722c56143fced5de23ba",
+      "locale": "en-GB",
+      "sha256": "4a24366154163288cf6ae63a2404bdfb0247824a6cfee9e29dbfa7860d50b376"
     },
     "voices/daniel.mp3": {
       "teacher": "Daniel",
@@ -7787,182 +8039,434 @@
     "early-lesson-voices/science-1-daniel.mp3": {
       "teacher": "Daniel",
       "source": "971ec41c29b998059a6f70bcb3b9948e4ad51452cb814346cb888b6d7b520955",
+      "locale": "en-US",
       "sha256": "4078e292e4b124a66adedcc1037e232ea0455b1bdef730d2683846edf58b8ec9"
+    },
+    "early-lesson-voices/science-1-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "971ec41c29b998059a6f70bcb3b9948e4ad51452cb814346cb888b6d7b520955",
+      "locale": "en-GB",
+      "sha256": "ea18b0282dfc400f3b03a918807eee03a39527cfbe33e83100993388eb10e1b5"
     },
     "early-lesson-voices/science-1-ask-daniel.mp3": {
       "teacher": "Daniel",
       "source": "c919f83f1eee9da778f2b70d264c4b3ed835599e542e5838f8e4dff1a3229484",
+      "locale": "en-US",
       "sha256": "0d3349f5244df680c2918fb84f62fb875649322db5aeac1936950cc6badfe801"
+    },
+    "early-lesson-voices/science-1-ask-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "c919f83f1eee9da778f2b70d264c4b3ed835599e542e5838f8e4dff1a3229484",
+      "locale": "en-GB",
+      "sha256": "6259ec44c9a47637e72a4237b0b06c8aeb18ebe27baeff681f3d57dad242285c"
     },
     "early-lesson-voices/science-1-hint-daniel.mp3": {
       "teacher": "Daniel",
       "source": "b0bdc542e5d25b10ff96abf136ba3122db4e7bd3e49e380c65551ee7039d3180",
+      "locale": "en-US",
       "sha256": "a2b388e4ec3d9283d5d1b6201b0efd9b3549cb51597b8accb8581be4170d5f2b"
+    },
+    "early-lesson-voices/science-1-hint-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "b0bdc542e5d25b10ff96abf136ba3122db4e7bd3e49e380c65551ee7039d3180",
+      "locale": "en-GB",
+      "sha256": "683f14a4be448745eccab3210538f774469c9b2ce22719b036ed4482fa30b934"
     },
     "early-lesson-voices/science-1-explain-daniel.mp3": {
       "teacher": "Daniel",
       "source": "54905fb2e02acba5d3b168d1af6aa2a8962d6fcb771627b9cc00a91cc28ecff3",
+      "locale": "en-US",
       "sha256": "b49ebdcf3649cb534c6382dda58127e5c95db9c210bab6261cf615664a9e46e6"
+    },
+    "early-lesson-voices/science-1-explain-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "54905fb2e02acba5d3b168d1af6aa2a8962d6fcb771627b9cc00a91cc28ecff3",
+      "locale": "en-GB",
+      "sha256": "8cfbb19d7800ed93648a7ad1bbe167e5ce5240ad042a0f56d852628b4c3de1bc"
     },
     "early-lesson-voices/science-1-first-daniel.mp3": {
       "teacher": "Daniel",
       "source": "ba87e6eda146668a7cee85d40313b14b7775a267ad987a3bc2069400124eaad5",
+      "locale": "en-US",
       "sha256": "948dff84854cf46b09ef20313837f30c1fa6b4a8019ea9ee40425d78c61a213a"
+    },
+    "early-lesson-voices/science-1-first-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "ba87e6eda146668a7cee85d40313b14b7775a267ad987a3bc2069400124eaad5",
+      "locale": "en-GB",
+      "sha256": "c626650c58affe8ad4e73512434d909b043d23cb34c35afaa3097c97e67db449"
     },
     "early-lesson-voices/science-1-second-daniel.mp3": {
       "teacher": "Daniel",
       "source": "81de6be4c25cf6f8f6fda1537ded8880bb32be44f5d41877b22cb23663e9ee77",
+      "locale": "en-US",
       "sha256": "af4254a34680d613c8ca049668881688eaffff061048bb0063dc10a7cf2d58db"
+    },
+    "early-lesson-voices/science-1-second-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "81de6be4c25cf6f8f6fda1537ded8880bb32be44f5d41877b22cb23663e9ee77",
+      "locale": "en-GB",
+      "sha256": "628ddb8f1345f812a13b04d53e4afb0f001664fd608198ede01676c1ea2e64bd"
     },
     "early-lesson-voices/science-2-daniel.mp3": {
       "teacher": "Daniel",
       "source": "637383d1be5866ff7bd6162e2dcbb73f257a679b0826baf878657762f695fa07",
+      "locale": "en-US",
       "sha256": "b0969c162c5ee61cf9d653de70256a3ba4c6061c36051a9098753f877b7bc3a4"
+    },
+    "early-lesson-voices/science-2-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "637383d1be5866ff7bd6162e2dcbb73f257a679b0826baf878657762f695fa07",
+      "locale": "en-GB",
+      "sha256": "36b1f6bb4e60a4288e43bff5c415cd72b3b54ee1a3d9ea8910670658bb2d9de0"
     },
     "early-lesson-voices/science-2-ask-daniel.mp3": {
       "teacher": "Daniel",
       "source": "8b1ad7a14995a6a0cb9bf8034a963461504b70a6ecd439267a34dad7e89df28f",
+      "locale": "en-US",
       "sha256": "a13f7559c5b4abff30a5318f3cf76e142e7cb0b165a68403b633ef95bdd3435b"
+    },
+    "early-lesson-voices/science-2-ask-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "8b1ad7a14995a6a0cb9bf8034a963461504b70a6ecd439267a34dad7e89df28f",
+      "locale": "en-GB",
+      "sha256": "c91fbaa1b3968c5ede8b5e08f0d53b36e9060e00672039067f76df7906512eb8"
     },
     "early-lesson-voices/science-2-hint-daniel.mp3": {
       "teacher": "Daniel",
       "source": "a1d10e1b73005afa2a47602c48c7f6e378d52a0cf70d6a9f8ca2eaa7ab74e0e5",
+      "locale": "en-US",
       "sha256": "4baf62536351c2689369130a8c84d4bcdf1b74668e67b7bd022ada6ad6f56f99"
+    },
+    "early-lesson-voices/science-2-hint-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "a1d10e1b73005afa2a47602c48c7f6e378d52a0cf70d6a9f8ca2eaa7ab74e0e5",
+      "locale": "en-GB",
+      "sha256": "e2f8c8d53be93338cb650c9f08cb8378050f16365583388d73a5814ca0ecbbe7"
     },
     "early-lesson-voices/science-2-explain-daniel.mp3": {
       "teacher": "Daniel",
       "source": "35fa8819e4c33f664a5d6867cb22dfdeef6280a0c7dfd3d432d21124a8464d83",
+      "locale": "en-US",
       "sha256": "bff67476ee97e6059663819db41ebb95beec60baadc392b7649ef305b278495c"
+    },
+    "early-lesson-voices/science-2-explain-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "35fa8819e4c33f664a5d6867cb22dfdeef6280a0c7dfd3d432d21124a8464d83",
+      "locale": "en-GB",
+      "sha256": "fa06370cc88336c257439fc96c6ebec5377f1d909d424b8d556cb94f5ff13688"
     },
     "early-lesson-voices/science-2-first-daniel.mp3": {
       "teacher": "Daniel",
       "source": "d1ed7d404929fd54fadb25240888995f5ef92b9a706e36f17ed819f5bed73db9",
+      "locale": "en-US",
       "sha256": "1a05b54ac2de40ec6f5238ccbfc4e3879efcaacd81f991cd60ea250ef840226b"
+    },
+    "early-lesson-voices/science-2-first-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "d1ed7d404929fd54fadb25240888995f5ef92b9a706e36f17ed819f5bed73db9",
+      "locale": "en-GB",
+      "sha256": "386999d56b9348e355aa441ea87a37509cb70fc63422fd4f57daa6e8e9c6a4bf"
     },
     "early-lesson-voices/science-2-second-daniel.mp3": {
       "teacher": "Daniel",
       "source": "3d3b186731b1faa07c384664ff1a39a91adb500defdcd5e5f51d6070eeef6de2",
+      "locale": "en-US",
       "sha256": "4460017873696e7f7220b951cf92f43e7ba175133288c2cff935553e7b409812"
+    },
+    "early-lesson-voices/science-2-second-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "3d3b186731b1faa07c384664ff1a39a91adb500defdcd5e5f51d6070eeef6de2",
+      "locale": "en-GB",
+      "sha256": "10333976f2aa205e2f31476130ba1c4ece26be79060be99f845a09657a3e6268"
     },
     "early-lesson-voices/science-3-daniel.mp3": {
       "teacher": "Daniel",
       "source": "d9e29e3ddcb1c5e057332ae801ca6682e2f0ac1501a8bb5953ca03803d777c2c",
+      "locale": "en-US",
       "sha256": "3486a2e227b93649954e9b817639feffb4167055438066ce8307d66eca3dee3e"
+    },
+    "early-lesson-voices/science-3-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "d9e29e3ddcb1c5e057332ae801ca6682e2f0ac1501a8bb5953ca03803d777c2c",
+      "locale": "en-GB",
+      "sha256": "fb34b564f573dee3b0c1a9b40c0b0d4b684e55b9e53df8b918a4c316ba8ec21e"
     },
     "early-lesson-voices/science-3-ask-daniel.mp3": {
       "teacher": "Daniel",
       "source": "8958a6c6e905ed3a8a4735aeafa88f7436a545901d5d6a0a6800b5577c4effed",
+      "locale": "en-US",
       "sha256": "d9f4f58d2cae50fb2708e93a16c21f41bb64dd96f2cf67211674bd9650daaf64"
+    },
+    "early-lesson-voices/science-3-ask-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "8958a6c6e905ed3a8a4735aeafa88f7436a545901d5d6a0a6800b5577c4effed",
+      "locale": "en-GB",
+      "sha256": "712897bd49d15457a8742cdf7221f5e1c13a1e01e2cf533ab25ed7b5fecb142e"
     },
     "early-lesson-voices/science-3-hint-daniel.mp3": {
       "teacher": "Daniel",
       "source": "4dfed05bd31c29d285ebbea6845861e74acee8764a6c560907c2ca1512b49a88",
+      "locale": "en-US",
       "sha256": "809240e318404ffc309c2de55f40fd96f8bc232a2e4a3301fd3eabec6d38d032"
+    },
+    "early-lesson-voices/science-3-hint-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "4dfed05bd31c29d285ebbea6845861e74acee8764a6c560907c2ca1512b49a88",
+      "locale": "en-GB",
+      "sha256": "a7754b750998276fd008cc511b1fd9eda0b0e427ea87cb6952104620a3701cdd"
     },
     "early-lesson-voices/science-3-explain-daniel.mp3": {
       "teacher": "Daniel",
       "source": "6b19ceec35f68ef445825a31310915ed0cc18e5a35c7298338590131850be594",
+      "locale": "en-US",
       "sha256": "6519b665e20bc0844bbbea02f099dbb5360cdb6d0219c3a11e2dd967905cf6d6"
+    },
+    "early-lesson-voices/science-3-explain-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "6b19ceec35f68ef445825a31310915ed0cc18e5a35c7298338590131850be594",
+      "locale": "en-GB",
+      "sha256": "0229862cc220ca2e9efca1a9f43f6f3304f1b0dbad7217a461fbe4c2c8a8ff50"
     },
     "early-lesson-voices/science-3-first-daniel.mp3": {
       "teacher": "Daniel",
       "source": "f9bdaa913be93a346a02e7024989fb247d63b7c070b181d2b4f0be388ec1822b",
+      "locale": "en-US",
       "sha256": "ef780a5903b6fd1d5b22938816a461a6fd151a56be31650f6a25f0baad66ccc2"
+    },
+    "early-lesson-voices/science-3-first-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "f9bdaa913be93a346a02e7024989fb247d63b7c070b181d2b4f0be388ec1822b",
+      "locale": "en-GB",
+      "sha256": "21fb65bc56f65c7ce56afced6ac22b7cf2806bf4fe37d78bb0b1542df8122974"
     },
     "early-lesson-voices/science-3-second-daniel.mp3": {
       "teacher": "Daniel",
       "source": "914470ea1938d9fe8adfac59b66c35f3a63d39361d874f1d671f167e6e625236",
+      "locale": "en-US",
       "sha256": "83975aeeecd0ab7a4ed7641e5cba5be9e496014855f99479ec60e2490741135b"
+    },
+    "early-lesson-voices/science-3-second-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "914470ea1938d9fe8adfac59b66c35f3a63d39361d874f1d671f167e6e625236",
+      "locale": "en-GB",
+      "sha256": "687ac8b7d547c49c50a390839a4ea18f190250470d141e6ff27aa61d03ff0d72"
     },
     "early-lesson-voices/physics-1-daniel.mp3": {
       "teacher": "Daniel",
       "source": "efe4cca2c242943b0981ca85cfea79d551b4ed34eaae3ebdce60aeaa87866136",
+      "locale": "en-US",
       "sha256": "a9b23afb78d4570d5dceae4498054b7bfb8275f9377ae80008ca77678b6e6b43"
+    },
+    "early-lesson-voices/physics-1-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "efe4cca2c242943b0981ca85cfea79d551b4ed34eaae3ebdce60aeaa87866136",
+      "locale": "en-GB",
+      "sha256": "a83d1981cbe16d36c54df9b52c579099217eeb8f6895178d1ee153eea09c8fd1"
     },
     "early-lesson-voices/physics-1-ask-daniel.mp3": {
       "teacher": "Daniel",
       "source": "33bac97b0e8656004e924152ca51f0eb8ba44835520ff23309868bf14ae00793",
+      "locale": "en-US",
       "sha256": "254914e4c0f5bde5c5801d0eb47c1a7365593ffaae25e56fa3f588d92f546b08"
+    },
+    "early-lesson-voices/physics-1-ask-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "33bac97b0e8656004e924152ca51f0eb8ba44835520ff23309868bf14ae00793",
+      "locale": "en-GB",
+      "sha256": "a89f69d5963d0dd1c4ba2c9fd5d5fa0c3383a0f08365c8f41cef238f18e56037"
     },
     "early-lesson-voices/physics-1-hint-daniel.mp3": {
       "teacher": "Daniel",
       "source": "e3a0e0042162e3185081ee64cf9083019507ddf56fdd11e75f56cc0b3d591284",
+      "locale": "en-US",
       "sha256": "ecb0a0f7f75a6cdfe6e6b608cd4c4ba044d2f20c6a9b7ca1f3d31fbbc942fc7c"
+    },
+    "early-lesson-voices/physics-1-hint-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "e3a0e0042162e3185081ee64cf9083019507ddf56fdd11e75f56cc0b3d591284",
+      "locale": "en-GB",
+      "sha256": "6125728becf735785f0278fce4ee0614d591b423ca0a8159eb351b490e468f96"
     },
     "early-lesson-voices/physics-1-explain-daniel.mp3": {
       "teacher": "Daniel",
       "source": "51e1b14a613cf18780ce4c1689ff7d28768f92101b6b049780320f7ec5ad813d",
+      "locale": "en-US",
       "sha256": "660884449be9159ebf11be436bcf18918b18e23404445234e7295fde755bdcec"
+    },
+    "early-lesson-voices/physics-1-explain-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "51e1b14a613cf18780ce4c1689ff7d28768f92101b6b049780320f7ec5ad813d",
+      "locale": "en-GB",
+      "sha256": "a257a242cf06138ee5d9860f11feabc3f1e0ab81b1ea97f805a1c838f7b93930"
     },
     "early-lesson-voices/physics-1-first-daniel.mp3": {
       "teacher": "Daniel",
       "source": "4768fc33afdf57544669d9c0f9ac5c576c2aa021ae1eb18ec46a36fe7a8ca92d",
+      "locale": "en-US",
       "sha256": "488ba11a3aac75bd498f1b6d5f4d08a17c47869cfd583623441243dc2d7ea70e"
+    },
+    "early-lesson-voices/physics-1-first-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "4768fc33afdf57544669d9c0f9ac5c576c2aa021ae1eb18ec46a36fe7a8ca92d",
+      "locale": "en-GB",
+      "sha256": "26954b8317f9350dbac6fa7f6019d98db5b2c0d089e7e79b6f69365510b2043e"
     },
     "early-lesson-voices/physics-1-second-daniel.mp3": {
       "teacher": "Daniel",
       "source": "6f723828eb5b9307ce604b147ad0d15120debfc72fde65e10135361afbe1f129",
+      "locale": "en-US",
       "sha256": "690862b19f4c413433e2100fee48030ac13919331e3b1ecd0d75ecd2240167e1"
+    },
+    "early-lesson-voices/physics-1-second-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "6f723828eb5b9307ce604b147ad0d15120debfc72fde65e10135361afbe1f129",
+      "locale": "en-GB",
+      "sha256": "33d073d23c38b54265b4836f64a1a7d9a22bf99e6e0e7d9f8603277271ea83d0"
     },
     "early-lesson-voices/physics-2-daniel.mp3": {
       "teacher": "Daniel",
       "source": "49adf6529dc53d1e09aae3ef75a87818e15dd6f01f3b76d69559e4a568750f1d",
+      "locale": "en-US",
       "sha256": "26344b823c012ac694524087bfe29c546a21720f7924386772e548381f5d2f4b"
+    },
+    "early-lesson-voices/physics-2-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "49adf6529dc53d1e09aae3ef75a87818e15dd6f01f3b76d69559e4a568750f1d",
+      "locale": "en-GB",
+      "sha256": "2da520d2db598ca4f8e1fc1665da5b87e21dc51c3b3d3016c49af1ec69a093ef"
     },
     "early-lesson-voices/physics-2-ask-daniel.mp3": {
       "teacher": "Daniel",
       "source": "eb974cdf16b23b4a5a5a9b20692d9f29c13459cf654420be7bed2b4121e51eac",
+      "locale": "en-US",
       "sha256": "ca28d20036958a52a79782d429fa2671d77e63081d1edff6aab9b8b71b13e068"
+    },
+    "early-lesson-voices/physics-2-ask-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "eb974cdf16b23b4a5a5a9b20692d9f29c13459cf654420be7bed2b4121e51eac",
+      "locale": "en-GB",
+      "sha256": "840d3002b0e32425511cdcb7e0bc42a7444edabca2091864184718d4e1fc5421"
     },
     "early-lesson-voices/physics-2-hint-daniel.mp3": {
       "teacher": "Daniel",
       "source": "e4a130d0b53c5062c84e62c23336bb046f238f0c7189a3394653b8e363da8df4",
+      "locale": "en-US",
       "sha256": "545566cf45de174b5ab1070df8418ebf9d909a26fb6c4929c8345e5b5e347827"
+    },
+    "early-lesson-voices/physics-2-hint-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "e4a130d0b53c5062c84e62c23336bb046f238f0c7189a3394653b8e363da8df4",
+      "locale": "en-GB",
+      "sha256": "1f520195a28d5afb693b26bc99b000caa651f89ee911b74f520ca43413051ac0"
     },
     "early-lesson-voices/physics-2-explain-daniel.mp3": {
       "teacher": "Daniel",
       "source": "ebbde85d8945c227a46528f4e10a4e97eff9eb02265d56ea7d74b36a4b3b82ad",
+      "locale": "en-US",
       "sha256": "bb21cb0ad5fea773e2e10ab33171d18e8af57f64ccee3074b9cc9ea3f22afd05"
+    },
+    "early-lesson-voices/physics-2-explain-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "ebbde85d8945c227a46528f4e10a4e97eff9eb02265d56ea7d74b36a4b3b82ad",
+      "locale": "en-GB",
+      "sha256": "394de029b1c85c1a7f505fb2d9fa1aaed428442e70ba4569d346d22e9165b879"
     },
     "early-lesson-voices/physics-2-first-daniel.mp3": {
       "teacher": "Daniel",
       "source": "927394b1f83fea2f604ed6b0bd2399f73b694e5eb84e007f1e822582d4603627",
+      "locale": "en-US",
       "sha256": "310cde33b548b63ad457e0775b0c25ee3c4da4bde8c076d0dc655aca5447400e"
+    },
+    "early-lesson-voices/physics-2-first-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "927394b1f83fea2f604ed6b0bd2399f73b694e5eb84e007f1e822582d4603627",
+      "locale": "en-GB",
+      "sha256": "b15f7c47bf648f5ebe2df21d6ee21b9bd57bf218bc988750778ebbc67a15d3b5"
     },
     "early-lesson-voices/physics-2-second-daniel.mp3": {
       "teacher": "Daniel",
       "source": "c96e47a8a59390a566b8594b76f9b274ceb86e9fdbd62a6d4b9267fc357dd323",
+      "locale": "en-US",
       "sha256": "70b284b37e75563cc6395c2b6f68c43dc2f114290f81633d688854a0ef560c27"
+    },
+    "early-lesson-voices/physics-2-second-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "c96e47a8a59390a566b8594b76f9b274ceb86e9fdbd62a6d4b9267fc357dd323",
+      "locale": "en-GB",
+      "sha256": "3eb4e51b7766143e12f10010d34225e350541d727a912f15e11096075faefbe6"
     },
     "early-lesson-voices/physics-3-daniel.mp3": {
       "teacher": "Daniel",
       "source": "394e97fed551b52675f84f509989af4cd338d045fbc2b44f8509ada702cd7850",
+      "locale": "en-US",
       "sha256": "3e27f708293a151ff3333e72adf14dc66f6fbff342f3925fd8e9d6f5d6ae0aaa"
+    },
+    "early-lesson-voices/physics-3-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "394e97fed551b52675f84f509989af4cd338d045fbc2b44f8509ada702cd7850",
+      "locale": "en-GB",
+      "sha256": "280e24218ce30f4324e7a2a5f9a740bedaf5c82a21f3bed6a18d15f8d24568d6"
     },
     "early-lesson-voices/physics-3-ask-daniel.mp3": {
       "teacher": "Daniel",
       "source": "f046f7aca302da0099f07fdfc1515c4a57c30bcc57ac55e47db6c069267ab523",
+      "locale": "en-US",
       "sha256": "73c3013edc8f75a26bc05f899be725d4cddcf021727bce18a1250d6046e77f92"
+    },
+    "early-lesson-voices/physics-3-ask-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "f046f7aca302da0099f07fdfc1515c4a57c30bcc57ac55e47db6c069267ab523",
+      "locale": "en-GB",
+      "sha256": "c8f6ba8194605723ea5d921ea02ec38c5df67d53e9b72058d46d87f583f52f08"
     },
     "early-lesson-voices/physics-3-hint-daniel.mp3": {
       "teacher": "Daniel",
       "source": "9ed5cfc985062db793a34a2d4290a9a3a7771922378add1e783c908cc61b4420",
+      "locale": "en-US",
       "sha256": "514ae45d888600b73b148324513d1df0d2f99be1008484abee6689d0fe24b7fe"
+    },
+    "early-lesson-voices/physics-3-hint-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "9ed5cfc985062db793a34a2d4290a9a3a7771922378add1e783c908cc61b4420",
+      "locale": "en-GB",
+      "sha256": "68cc950e4219e57111241cf02b0f08091dae8bd7a4d265097cde3eeedeccd7db"
     },
     "early-lesson-voices/physics-3-explain-daniel.mp3": {
       "teacher": "Daniel",
       "source": "1d763bf7651b6354c25dcca76b64e9492a3168d5d86c6c1e4bec1ae14c634a24",
+      "locale": "en-US",
       "sha256": "90aaecc034127a19b7d1ceff6d9970ead1dd312cc693209743f747995b939fc9"
+    },
+    "early-lesson-voices/physics-3-explain-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "1d763bf7651b6354c25dcca76b64e9492a3168d5d86c6c1e4bec1ae14c634a24",
+      "locale": "en-GB",
+      "sha256": "9d12864e77ddb4daf9d8c3e6cc9e764b65b35edd72415bb88b158d50fccac3de"
     },
     "early-lesson-voices/physics-3-first-daniel.mp3": {
       "teacher": "Daniel",
       "source": "fe75cdee5f1f8e0e11af23b88dc455acf9d7290b437170ecc54eabc8278d17a2",
+      "locale": "en-US",
       "sha256": "49d93dbe52d03e67d203a8d0102dfe4d7fcc3f1a9ef7f3da465d62f0af1fccec"
+    },
+    "early-lesson-voices/physics-3-first-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "fe75cdee5f1f8e0e11af23b88dc455acf9d7290b437170ecc54eabc8278d17a2",
+      "locale": "en-GB",
+      "sha256": "20711ba9cdeb0dddb0f6d4fa82ae1382f8c63c96195e78f56c13f3412f64172f"
     },
     "early-lesson-voices/physics-3-second-daniel.mp3": {
       "teacher": "Daniel",
       "source": "324707d6d2d95c4aacc8a9e2b8ec6c33b1f47de6aa32722c56143fced5de23ba",
+      "locale": "en-US",
       "sha256": "57080e09331834300d226510553ef4822a999cdac01cd28fcf176dde1b9ad3e3"
+    },
+    "early-lesson-voices/physics-3-second-daniel-en-gb.mp3": {
+      "teacher": "Daniel",
+      "source": "324707d6d2d95c4aacc8a9e2b8ec6c33b1f47de6aa32722c56143fced5de23ba",
+      "locale": "en-GB",
+      "sha256": "7d468fc79d65456baa24ae600d56476d5197e8a1be9cb46861ce00b0383ab253"
     },
     "voices/anika.mp3": {
       "teacher": "Anika",
@@ -7979,182 +8483,434 @@
     "early-lesson-voices/science-1-anika.mp3": {
       "teacher": "Anika",
       "source": "971ec41c29b998059a6f70bcb3b9948e4ad51452cb814346cb888b6d7b520955",
+      "locale": "en-GB",
       "sha256": "944efca348490c5f01098f2e82594ada705cc0ef7ce258c3beade89b1cc7e3f2"
+    },
+    "early-lesson-voices/science-1-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "971ec41c29b998059a6f70bcb3b9948e4ad51452cb814346cb888b6d7b520955",
+      "locale": "en-US",
+      "sha256": "f464f4250805a0b07fce60dc61cfb49f939d839bc74a216ed03a1c3a726ba73e"
     },
     "early-lesson-voices/science-1-ask-anika.mp3": {
       "teacher": "Anika",
       "source": "c919f83f1eee9da778f2b70d264c4b3ed835599e542e5838f8e4dff1a3229484",
+      "locale": "en-GB",
       "sha256": "0d59fb3c59de392b0aad33d620615df0e91a6565ccf4717ccff63bd5fa82da0c"
+    },
+    "early-lesson-voices/science-1-ask-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "c919f83f1eee9da778f2b70d264c4b3ed835599e542e5838f8e4dff1a3229484",
+      "locale": "en-US",
+      "sha256": "2b3a43244da0fa12bd18217fe1157d1d648474026608eab3cc912ddb167125b7"
     },
     "early-lesson-voices/science-1-hint-anika.mp3": {
       "teacher": "Anika",
       "source": "b0bdc542e5d25b10ff96abf136ba3122db4e7bd3e49e380c65551ee7039d3180",
+      "locale": "en-GB",
       "sha256": "1647c87a89e457b8d0fbc83977dc112447b4d1f05ddb64ce6bbc1b4d9290694a"
+    },
+    "early-lesson-voices/science-1-hint-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "b0bdc542e5d25b10ff96abf136ba3122db4e7bd3e49e380c65551ee7039d3180",
+      "locale": "en-US",
+      "sha256": "2f97bcf874882f1636c52214be683316528b4aadb050152fad9b4735e7499d9e"
     },
     "early-lesson-voices/science-1-explain-anika.mp3": {
       "teacher": "Anika",
       "source": "54905fb2e02acba5d3b168d1af6aa2a8962d6fcb771627b9cc00a91cc28ecff3",
+      "locale": "en-GB",
       "sha256": "f302cbcc0ab6e57325fb3fc3acdd628d8c4f22cbabcbb5046439d3d20f1433ef"
+    },
+    "early-lesson-voices/science-1-explain-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "54905fb2e02acba5d3b168d1af6aa2a8962d6fcb771627b9cc00a91cc28ecff3",
+      "locale": "en-US",
+      "sha256": "1152cefc4040499d11c2cd399963a13d2ae6bb81e0faf65e250007d3268e0479"
     },
     "early-lesson-voices/science-1-first-anika.mp3": {
       "teacher": "Anika",
       "source": "ba87e6eda146668a7cee85d40313b14b7775a267ad987a3bc2069400124eaad5",
+      "locale": "en-GB",
       "sha256": "c37d1ce41752cc770a811ab42529b07fb0d9710761a548ec17489d5a780b469d"
+    },
+    "early-lesson-voices/science-1-first-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "ba87e6eda146668a7cee85d40313b14b7775a267ad987a3bc2069400124eaad5",
+      "locale": "en-US",
+      "sha256": "7b20e83a8b7191b78beec49829ee035e2e6b4298d1688073bee255eedc5ed868"
     },
     "early-lesson-voices/science-1-second-anika.mp3": {
       "teacher": "Anika",
       "source": "81de6be4c25cf6f8f6fda1537ded8880bb32be44f5d41877b22cb23663e9ee77",
+      "locale": "en-GB",
       "sha256": "f6c1a843bee8f169ef8f53b99c5fd8005a1a002e15f82fe612a57e01b48ab498"
+    },
+    "early-lesson-voices/science-1-second-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "81de6be4c25cf6f8f6fda1537ded8880bb32be44f5d41877b22cb23663e9ee77",
+      "locale": "en-US",
+      "sha256": "fe39aab698a61733be17b55a645aedf395a44f3806a2bb59342b0dc431d785db"
     },
     "early-lesson-voices/science-2-anika.mp3": {
       "teacher": "Anika",
       "source": "637383d1be5866ff7bd6162e2dcbb73f257a679b0826baf878657762f695fa07",
+      "locale": "en-GB",
       "sha256": "a98c2e11b6e48381e709ac7bb4dc81c41fd3ee78516526aac025b56dd5e389f7"
+    },
+    "early-lesson-voices/science-2-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "637383d1be5866ff7bd6162e2dcbb73f257a679b0826baf878657762f695fa07",
+      "locale": "en-US",
+      "sha256": "2cc88af83a56a26cc3314cab71987f68eedc44b094c4bda609259bf276201bcb"
     },
     "early-lesson-voices/science-2-ask-anika.mp3": {
       "teacher": "Anika",
       "source": "8b1ad7a14995a6a0cb9bf8034a963461504b70a6ecd439267a34dad7e89df28f",
+      "locale": "en-GB",
       "sha256": "9595d6283af792ac27b2b3936090b044d789d4d4d3210c7f502dab1f485823af"
+    },
+    "early-lesson-voices/science-2-ask-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "8b1ad7a14995a6a0cb9bf8034a963461504b70a6ecd439267a34dad7e89df28f",
+      "locale": "en-US",
+      "sha256": "f47a516d440291e3a507e496c81aa425a8ccf89098e0f38695f7f68d58b01c02"
     },
     "early-lesson-voices/science-2-hint-anika.mp3": {
       "teacher": "Anika",
       "source": "a1d10e1b73005afa2a47602c48c7f6e378d52a0cf70d6a9f8ca2eaa7ab74e0e5",
+      "locale": "en-GB",
       "sha256": "2effdc04bfcd957a7f39cf7e372933703a1b2535b851cc6a0e028355fbe014f7"
+    },
+    "early-lesson-voices/science-2-hint-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "a1d10e1b73005afa2a47602c48c7f6e378d52a0cf70d6a9f8ca2eaa7ab74e0e5",
+      "locale": "en-US",
+      "sha256": "52b23bf85e7ff658c53bffa4a0fc2957e6d0f72fdf7249764beee75758adadda"
     },
     "early-lesson-voices/science-2-explain-anika.mp3": {
       "teacher": "Anika",
       "source": "35fa8819e4c33f664a5d6867cb22dfdeef6280a0c7dfd3d432d21124a8464d83",
+      "locale": "en-GB",
       "sha256": "8bfed205540ed2fd4682fd7b398eff5233eee3067187d6568dd6bb8c25bd2db5"
+    },
+    "early-lesson-voices/science-2-explain-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "35fa8819e4c33f664a5d6867cb22dfdeef6280a0c7dfd3d432d21124a8464d83",
+      "locale": "en-US",
+      "sha256": "b4cff8c07eb52e6a6dd39734deb78db9c253f766d9771221d54556bdf47e0866"
     },
     "early-lesson-voices/science-2-first-anika.mp3": {
       "teacher": "Anika",
       "source": "d1ed7d404929fd54fadb25240888995f5ef92b9a706e36f17ed819f5bed73db9",
+      "locale": "en-GB",
       "sha256": "203c596fac7b7010208b94671efe31a626bdd61a98d72445ef64000dae29fee9"
+    },
+    "early-lesson-voices/science-2-first-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "d1ed7d404929fd54fadb25240888995f5ef92b9a706e36f17ed819f5bed73db9",
+      "locale": "en-US",
+      "sha256": "ef23b57a2f333b334035a5f61f585fb93bc64af2b34de1d38d5d5c1583b4802b"
     },
     "early-lesson-voices/science-2-second-anika.mp3": {
       "teacher": "Anika",
       "source": "3d3b186731b1faa07c384664ff1a39a91adb500defdcd5e5f51d6070eeef6de2",
+      "locale": "en-GB",
       "sha256": "88717c0b61cc823a39ed14dae88200bacfd52be2b5747f6ea867f40003c30572"
+    },
+    "early-lesson-voices/science-2-second-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "3d3b186731b1faa07c384664ff1a39a91adb500defdcd5e5f51d6070eeef6de2",
+      "locale": "en-US",
+      "sha256": "30e2fc7987806de78f542c17a0593227b1b2488b7022a05746d3bf1f5b743d09"
     },
     "early-lesson-voices/science-3-anika.mp3": {
       "teacher": "Anika",
       "source": "d9e29e3ddcb1c5e057332ae801ca6682e2f0ac1501a8bb5953ca03803d777c2c",
+      "locale": "en-GB",
       "sha256": "ab3130c746b2d69dad65569269c920411133ee626dca227c96350b75bb7f6c67"
+    },
+    "early-lesson-voices/science-3-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "d9e29e3ddcb1c5e057332ae801ca6682e2f0ac1501a8bb5953ca03803d777c2c",
+      "locale": "en-US",
+      "sha256": "28a00877c5b21465c8ece52a3a8ae64846a9d2a00feacd0b8bc5d10144e1b89f"
     },
     "early-lesson-voices/science-3-ask-anika.mp3": {
       "teacher": "Anika",
       "source": "8958a6c6e905ed3a8a4735aeafa88f7436a545901d5d6a0a6800b5577c4effed",
+      "locale": "en-GB",
       "sha256": "7ee7916f2de5bbf67ae23d156e045d1c49f62c7f27a9717f32327c6cd0df3b2b"
+    },
+    "early-lesson-voices/science-3-ask-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "8958a6c6e905ed3a8a4735aeafa88f7436a545901d5d6a0a6800b5577c4effed",
+      "locale": "en-US",
+      "sha256": "8adad82487a653c530b9a8776d9ecac61d101c353182da190238e7223e2fe562"
     },
     "early-lesson-voices/science-3-hint-anika.mp3": {
       "teacher": "Anika",
       "source": "4dfed05bd31c29d285ebbea6845861e74acee8764a6c560907c2ca1512b49a88",
+      "locale": "en-GB",
       "sha256": "0ddcafddf306849a84b23d23819bc2200c11ded7beb88713c0fd54d4906d2938"
+    },
+    "early-lesson-voices/science-3-hint-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "4dfed05bd31c29d285ebbea6845861e74acee8764a6c560907c2ca1512b49a88",
+      "locale": "en-US",
+      "sha256": "51df2fc61ea4170401d04458a1513a105a388b56ee7d40d98dc7be3ff246bfac"
     },
     "early-lesson-voices/science-3-explain-anika.mp3": {
       "teacher": "Anika",
       "source": "6b19ceec35f68ef445825a31310915ed0cc18e5a35c7298338590131850be594",
+      "locale": "en-GB",
       "sha256": "e1fca23eebc3ab7347f1206f98ea4f45e51bcad03703fc0b366c68c5ebf5cb9a"
+    },
+    "early-lesson-voices/science-3-explain-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "6b19ceec35f68ef445825a31310915ed0cc18e5a35c7298338590131850be594",
+      "locale": "en-US",
+      "sha256": "81f9b6e85b26030143852db3cc8a8d101e1da9405004035efba5330304f6683c"
     },
     "early-lesson-voices/science-3-first-anika.mp3": {
       "teacher": "Anika",
       "source": "f9bdaa913be93a346a02e7024989fb247d63b7c070b181d2b4f0be388ec1822b",
+      "locale": "en-GB",
       "sha256": "6f4bd2469bb1aadc42e1f5ff80cc2c0fac2908cee3e0568c3fd9bd3285d083ce"
+    },
+    "early-lesson-voices/science-3-first-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "f9bdaa913be93a346a02e7024989fb247d63b7c070b181d2b4f0be388ec1822b",
+      "locale": "en-US",
+      "sha256": "fa5b44f65d07f5f18000d7704825e4abc0a149177c6caf72c6893c2a6b75f4e9"
     },
     "early-lesson-voices/science-3-second-anika.mp3": {
       "teacher": "Anika",
       "source": "914470ea1938d9fe8adfac59b66c35f3a63d39361d874f1d671f167e6e625236",
+      "locale": "en-GB",
       "sha256": "ca44f45896ee45bae2370ad0c01842de8bd389b155cb6868f6369fa28e9e0af9"
+    },
+    "early-lesson-voices/science-3-second-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "914470ea1938d9fe8adfac59b66c35f3a63d39361d874f1d671f167e6e625236",
+      "locale": "en-US",
+      "sha256": "9741ef7396392c96ea0d7ed5a6e826005414c0753068efc6a5b8f2f82bebb8e8"
     },
     "early-lesson-voices/physics-1-anika.mp3": {
       "teacher": "Anika",
       "source": "efe4cca2c242943b0981ca85cfea79d551b4ed34eaae3ebdce60aeaa87866136",
+      "locale": "en-GB",
       "sha256": "64a5eeb7db9a8fe179914d8277b6a2cd7df7b121fd405116aa852b2bc5133a77"
+    },
+    "early-lesson-voices/physics-1-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "efe4cca2c242943b0981ca85cfea79d551b4ed34eaae3ebdce60aeaa87866136",
+      "locale": "en-US",
+      "sha256": "3877c89f90cb0d805b699c4201f370b99adcde663d22b612b3c05ccb18741d8b"
     },
     "early-lesson-voices/physics-1-ask-anika.mp3": {
       "teacher": "Anika",
       "source": "33bac97b0e8656004e924152ca51f0eb8ba44835520ff23309868bf14ae00793",
+      "locale": "en-GB",
       "sha256": "0e2053dd746d550fbeb5f550026634424cf5b79b97415e8e0bbb07ea21432600"
+    },
+    "early-lesson-voices/physics-1-ask-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "33bac97b0e8656004e924152ca51f0eb8ba44835520ff23309868bf14ae00793",
+      "locale": "en-US",
+      "sha256": "7eacf4ac4ee41aefb894646a2ecee20bcdc2bda99bf678d5e3626985738de5eb"
     },
     "early-lesson-voices/physics-1-hint-anika.mp3": {
       "teacher": "Anika",
       "source": "e3a0e0042162e3185081ee64cf9083019507ddf56fdd11e75f56cc0b3d591284",
+      "locale": "en-GB",
       "sha256": "b2b28726f309706a025dfe9b883c5e83904a55a5ab65af05f2749854aa6722c8"
+    },
+    "early-lesson-voices/physics-1-hint-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "e3a0e0042162e3185081ee64cf9083019507ddf56fdd11e75f56cc0b3d591284",
+      "locale": "en-US",
+      "sha256": "899c70210a00bfd1ba775f87db8bfb18d62dc58cd84258c6289cfef88e532835"
     },
     "early-lesson-voices/physics-1-explain-anika.mp3": {
       "teacher": "Anika",
       "source": "51e1b14a613cf18780ce4c1689ff7d28768f92101b6b049780320f7ec5ad813d",
+      "locale": "en-GB",
       "sha256": "4f420d9d1c5f6a3dda7960e941309742fea7ee92408057cd7938509f4ea6fdd4"
+    },
+    "early-lesson-voices/physics-1-explain-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "51e1b14a613cf18780ce4c1689ff7d28768f92101b6b049780320f7ec5ad813d",
+      "locale": "en-US",
+      "sha256": "bbafb4339e9affa8ce13bc7463163e33185e643d106a923f8846d00a14250deb"
     },
     "early-lesson-voices/physics-1-first-anika.mp3": {
       "teacher": "Anika",
       "source": "4768fc33afdf57544669d9c0f9ac5c576c2aa021ae1eb18ec46a36fe7a8ca92d",
+      "locale": "en-GB",
       "sha256": "5113f2f0a9e39ec3920aa41cf9635e3876674f01c59c7d0bc4f227fd5f15d03e"
+    },
+    "early-lesson-voices/physics-1-first-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "4768fc33afdf57544669d9c0f9ac5c576c2aa021ae1eb18ec46a36fe7a8ca92d",
+      "locale": "en-US",
+      "sha256": "313477c6830b7dd9c1c7da1c992678e38c85ce105f6ac0482dca9479a1d5e231"
     },
     "early-lesson-voices/physics-1-second-anika.mp3": {
       "teacher": "Anika",
       "source": "6f723828eb5b9307ce604b147ad0d15120debfc72fde65e10135361afbe1f129",
+      "locale": "en-GB",
       "sha256": "5bf124d5fa4b1e4ed91416543d17b614b2efca6720ffa7c4f6e44f123e1be236"
+    },
+    "early-lesson-voices/physics-1-second-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "6f723828eb5b9307ce604b147ad0d15120debfc72fde65e10135361afbe1f129",
+      "locale": "en-US",
+      "sha256": "5b66e1bca6a3961232713b488e699c9793e66df44e5737d74df7e00df92a0fd4"
     },
     "early-lesson-voices/physics-2-anika.mp3": {
       "teacher": "Anika",
       "source": "49adf6529dc53d1e09aae3ef75a87818e15dd6f01f3b76d69559e4a568750f1d",
+      "locale": "en-GB",
       "sha256": "2dbfb3f3aed1c542dd27ca632b13b92b2be84319645fc6850a51942f33059e42"
+    },
+    "early-lesson-voices/physics-2-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "49adf6529dc53d1e09aae3ef75a87818e15dd6f01f3b76d69559e4a568750f1d",
+      "locale": "en-US",
+      "sha256": "9ec781b06b9f8af347e1f6267db92c6743612655b3142be5aa3bfd3dbab0ef69"
     },
     "early-lesson-voices/physics-2-ask-anika.mp3": {
       "teacher": "Anika",
       "source": "eb974cdf16b23b4a5a5a9b20692d9f29c13459cf654420be7bed2b4121e51eac",
+      "locale": "en-GB",
       "sha256": "7fd18fecd400dcdcd8eb77798294bceb3ee68ef0878d50e6773a517fe7d8c6ae"
+    },
+    "early-lesson-voices/physics-2-ask-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "eb974cdf16b23b4a5a5a9b20692d9f29c13459cf654420be7bed2b4121e51eac",
+      "locale": "en-US",
+      "sha256": "834f019579a589da7343a9c6f83925fa8db035ea8caf577c42c038fc05db6e5b"
     },
     "early-lesson-voices/physics-2-hint-anika.mp3": {
       "teacher": "Anika",
       "source": "e4a130d0b53c5062c84e62c23336bb046f238f0c7189a3394653b8e363da8df4",
+      "locale": "en-GB",
       "sha256": "f3a0e1ed734f5d415b2564cb539904961027e18fb2f42ba6e1f30e1f8f5d9937"
+    },
+    "early-lesson-voices/physics-2-hint-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "e4a130d0b53c5062c84e62c23336bb046f238f0c7189a3394653b8e363da8df4",
+      "locale": "en-US",
+      "sha256": "024fb60e0e7f14b51e906c718dba4a2ab7ce5e67f5ce897f048b039cce59bdac"
     },
     "early-lesson-voices/physics-2-explain-anika.mp3": {
       "teacher": "Anika",
       "source": "ebbde85d8945c227a46528f4e10a4e97eff9eb02265d56ea7d74b36a4b3b82ad",
+      "locale": "en-GB",
       "sha256": "ab019a2dd8a7307dce72b9be23538cac6d269ab4d3a2601e36a0dc0f1a4d90c3"
+    },
+    "early-lesson-voices/physics-2-explain-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "ebbde85d8945c227a46528f4e10a4e97eff9eb02265d56ea7d74b36a4b3b82ad",
+      "locale": "en-US",
+      "sha256": "799fe19856dd2238ff62853aa9dab7716bf191bc9888b91bc20c82d0931c4216"
     },
     "early-lesson-voices/physics-2-first-anika.mp3": {
       "teacher": "Anika",
       "source": "927394b1f83fea2f604ed6b0bd2399f73b694e5eb84e007f1e822582d4603627",
+      "locale": "en-GB",
       "sha256": "0fa6c5ff04a68be0da4acf45a25c51335cb8dc30f0bb07dd0bb0af793893b6c6"
+    },
+    "early-lesson-voices/physics-2-first-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "927394b1f83fea2f604ed6b0bd2399f73b694e5eb84e007f1e822582d4603627",
+      "locale": "en-US",
+      "sha256": "3abb5033ca6250ea4dc3c96b419d48ce5d13a80c07279063b9262713e3aa7134"
     },
     "early-lesson-voices/physics-2-second-anika.mp3": {
       "teacher": "Anika",
       "source": "c96e47a8a59390a566b8594b76f9b274ceb86e9fdbd62a6d4b9267fc357dd323",
+      "locale": "en-GB",
       "sha256": "ec2f9e969b4ec76c77671fabde9a98a9a52df414ebca47bd4c8ef4b506861acc"
+    },
+    "early-lesson-voices/physics-2-second-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "c96e47a8a59390a566b8594b76f9b274ceb86e9fdbd62a6d4b9267fc357dd323",
+      "locale": "en-US",
+      "sha256": "18aa05c1ff391a5f4063fa5aa68b3892700f1a80c95e12f544b32c884352e156"
     },
     "early-lesson-voices/physics-3-anika.mp3": {
       "teacher": "Anika",
       "source": "394e97fed551b52675f84f509989af4cd338d045fbc2b44f8509ada702cd7850",
+      "locale": "en-GB",
       "sha256": "d79b8d49dfd9390a624bf1193f100aa141cf309fbd1d6501b389157fde87af15"
+    },
+    "early-lesson-voices/physics-3-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "394e97fed551b52675f84f509989af4cd338d045fbc2b44f8509ada702cd7850",
+      "locale": "en-US",
+      "sha256": "e134caac2f00b7f971afd63b99219ed057af079ddc8374c8ae41b56e3a52e35a"
     },
     "early-lesson-voices/physics-3-ask-anika.mp3": {
       "teacher": "Anika",
       "source": "f046f7aca302da0099f07fdfc1515c4a57c30bcc57ac55e47db6c069267ab523",
+      "locale": "en-GB",
       "sha256": "15f05cb6d7b6b4758d0f4b481a3bd71385309304a3a792ed84695f8e572cb32b"
+    },
+    "early-lesson-voices/physics-3-ask-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "f046f7aca302da0099f07fdfc1515c4a57c30bcc57ac55e47db6c069267ab523",
+      "locale": "en-US",
+      "sha256": "be5c193cfa2f0f3db6fa873107a4a25a5e71bdae7519ffd7e3706de412bcfc05"
     },
     "early-lesson-voices/physics-3-hint-anika.mp3": {
       "teacher": "Anika",
       "source": "9ed5cfc985062db793a34a2d4290a9a3a7771922378add1e783c908cc61b4420",
+      "locale": "en-GB",
       "sha256": "7090588a27ead96766aaaac2b60a62e03292526ea8625bf1c121850b080b5aaa"
+    },
+    "early-lesson-voices/physics-3-hint-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "9ed5cfc985062db793a34a2d4290a9a3a7771922378add1e783c908cc61b4420",
+      "locale": "en-US",
+      "sha256": "e886ebae6432e0659aa8b5d8ba894766f5bd1169b745bfb4953b4abd40dd7b35"
     },
     "early-lesson-voices/physics-3-explain-anika.mp3": {
       "teacher": "Anika",
       "source": "1d763bf7651b6354c25dcca76b64e9492a3168d5d86c6c1e4bec1ae14c634a24",
+      "locale": "en-GB",
       "sha256": "2f01c0d1a51f290fd02c58db323bd31e949a0f46a18727a4a7dd15284a65fd6e"
+    },
+    "early-lesson-voices/physics-3-explain-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "1d763bf7651b6354c25dcca76b64e9492a3168d5d86c6c1e4bec1ae14c634a24",
+      "locale": "en-US",
+      "sha256": "2c8a04261bad90e28f5e9196374808ee26f5c8c72b0275e277f4007e36cc3131"
     },
     "early-lesson-voices/physics-3-first-anika.mp3": {
       "teacher": "Anika",
       "source": "fe75cdee5f1f8e0e11af23b88dc455acf9d7290b437170ecc54eabc8278d17a2",
+      "locale": "en-GB",
       "sha256": "a2c3e987002fc7b9c8167bee92e2c921c537fe572d3e063b0730bb34218591de"
+    },
+    "early-lesson-voices/physics-3-first-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "fe75cdee5f1f8e0e11af23b88dc455acf9d7290b437170ecc54eabc8278d17a2",
+      "locale": "en-US",
+      "sha256": "ed98d6bd04786e67a818f17676a0799f66d2bf181ff60b669330a376b753faae"
     },
     "early-lesson-voices/physics-3-second-anika.mp3": {
       "teacher": "Anika",
       "source": "324707d6d2d95c4aacc8a9e2b8ec6c33b1f47de6aa32722c56143fced5de23ba",
+      "locale": "en-GB",
       "sha256": "bf3c0345b0f70a517ad15973cd4299acfa2dcea217632e74ebd12e06a6534609"
+    },
+    "early-lesson-voices/physics-3-second-anika-en-us.mp3": {
+      "teacher": "Anika",
+      "source": "324707d6d2d95c4aacc8a9e2b8ec6c33b1f47de6aa32722c56143fced5de23ba",
+      "locale": "en-US",
+      "sha256": "719dc75ba65c72ce6d8de5d9899db99e97df033d6305a0d2c7501e2c61ed6872"
     },
     "voices/robin.mp3": {
       "teacher": "Robin",
@@ -8171,182 +8927,434 @@
     "early-lesson-voices/science-1-robin.mp3": {
       "teacher": "Robin",
       "source": "971ec41c29b998059a6f70bcb3b9948e4ad51452cb814346cb888b6d7b520955",
+      "locale": "en-GB",
       "sha256": "d7f59986a4427fc3f85e2223ee01f2ba9dfe2916e90d63778bed5d4fcaab667f"
+    },
+    "early-lesson-voices/science-1-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "971ec41c29b998059a6f70bcb3b9948e4ad51452cb814346cb888b6d7b520955",
+      "locale": "en-US",
+      "sha256": "f91c1a647bc4cc520083bdc905a752c094ac5eefa2eced12be0d0bfe03015ad2"
     },
     "early-lesson-voices/science-1-ask-robin.mp3": {
       "teacher": "Robin",
       "source": "c919f83f1eee9da778f2b70d264c4b3ed835599e542e5838f8e4dff1a3229484",
+      "locale": "en-GB",
       "sha256": "47eef7adaf05c942d3508a3bed815d8c8666c18ed4bcaada7b6f4d0a62320e8e"
+    },
+    "early-lesson-voices/science-1-ask-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "c919f83f1eee9da778f2b70d264c4b3ed835599e542e5838f8e4dff1a3229484",
+      "locale": "en-US",
+      "sha256": "24a997f724fb1c27b577dc80b9eddd61a9ada4ffdf1f0b9c97146d25e6e4c55e"
     },
     "early-lesson-voices/science-1-hint-robin.mp3": {
       "teacher": "Robin",
       "source": "b0bdc542e5d25b10ff96abf136ba3122db4e7bd3e49e380c65551ee7039d3180",
+      "locale": "en-GB",
       "sha256": "9153e2d86c76832c35e0231ddc39966bbf37f47a9611576fa543521e09f1b7e9"
+    },
+    "early-lesson-voices/science-1-hint-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "b0bdc542e5d25b10ff96abf136ba3122db4e7bd3e49e380c65551ee7039d3180",
+      "locale": "en-US",
+      "sha256": "c17957bf7e56ef2ce5bcf7939d51c0475a20d6504e2df0ee5f8ba8e51b5c8369"
     },
     "early-lesson-voices/science-1-explain-robin.mp3": {
       "teacher": "Robin",
       "source": "54905fb2e02acba5d3b168d1af6aa2a8962d6fcb771627b9cc00a91cc28ecff3",
+      "locale": "en-GB",
       "sha256": "3c44e130a59732320a45def92343333b45c436fd863c72ffc751e1fba00ad873"
+    },
+    "early-lesson-voices/science-1-explain-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "54905fb2e02acba5d3b168d1af6aa2a8962d6fcb771627b9cc00a91cc28ecff3",
+      "locale": "en-US",
+      "sha256": "ed208977524d2460cb18f7ffc7b3a6b64a2cf161a64e262e0c559fd1d2436f7f"
     },
     "early-lesson-voices/science-1-first-robin.mp3": {
       "teacher": "Robin",
       "source": "ba87e6eda146668a7cee85d40313b14b7775a267ad987a3bc2069400124eaad5",
+      "locale": "en-GB",
       "sha256": "48e837718cf51abb3a3200c0c2ab9d8d9e770a32fbfaf57041ad1407471fa433"
+    },
+    "early-lesson-voices/science-1-first-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "ba87e6eda146668a7cee85d40313b14b7775a267ad987a3bc2069400124eaad5",
+      "locale": "en-US",
+      "sha256": "ce74698e1e974ec6f95a9061d6f4b048ac6cb61203075773cdaa9065f2981c1d"
     },
     "early-lesson-voices/science-1-second-robin.mp3": {
       "teacher": "Robin",
       "source": "81de6be4c25cf6f8f6fda1537ded8880bb32be44f5d41877b22cb23663e9ee77",
+      "locale": "en-GB",
       "sha256": "55ed8313b562c69857eff351bbb2e007deaa99021e5b3f904f32ce804d560a11"
+    },
+    "early-lesson-voices/science-1-second-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "81de6be4c25cf6f8f6fda1537ded8880bb32be44f5d41877b22cb23663e9ee77",
+      "locale": "en-US",
+      "sha256": "7812186b9fdf66f6089fe0317b70190f1ee2197d6744aaefd82e34aa5a35019b"
     },
     "early-lesson-voices/science-2-robin.mp3": {
       "teacher": "Robin",
       "source": "637383d1be5866ff7bd6162e2dcbb73f257a679b0826baf878657762f695fa07",
+      "locale": "en-GB",
       "sha256": "f094e38dc29311a9b040fe56e1abe8f7a20db83dedb003b7a5afae6cd2a46ead"
+    },
+    "early-lesson-voices/science-2-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "637383d1be5866ff7bd6162e2dcbb73f257a679b0826baf878657762f695fa07",
+      "locale": "en-US",
+      "sha256": "37eb81a6a28652572326fa568300e4ba45354d207b7885dd1b6c36728c116c0a"
     },
     "early-lesson-voices/science-2-ask-robin.mp3": {
       "teacher": "Robin",
       "source": "8b1ad7a14995a6a0cb9bf8034a963461504b70a6ecd439267a34dad7e89df28f",
+      "locale": "en-GB",
       "sha256": "9fda393994e4cca554737fc0e6b51a1e19bf2450181fe1e5f8071010bd06ce8c"
+    },
+    "early-lesson-voices/science-2-ask-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "8b1ad7a14995a6a0cb9bf8034a963461504b70a6ecd439267a34dad7e89df28f",
+      "locale": "en-US",
+      "sha256": "c39a8cf0478a1b39832714bbc7acd736e3665583c3d309685acbf317b71c3c15"
     },
     "early-lesson-voices/science-2-hint-robin.mp3": {
       "teacher": "Robin",
       "source": "a1d10e1b73005afa2a47602c48c7f6e378d52a0cf70d6a9f8ca2eaa7ab74e0e5",
+      "locale": "en-GB",
       "sha256": "d2d8bff2cdd712f154e4a012da224c85337f8be0a098eb82567f636bea7f21d3"
+    },
+    "early-lesson-voices/science-2-hint-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "a1d10e1b73005afa2a47602c48c7f6e378d52a0cf70d6a9f8ca2eaa7ab74e0e5",
+      "locale": "en-US",
+      "sha256": "bbb4677ac78d9f4ca664ab0c186c649c88e1660d833ce09b4c83749e14442475"
     },
     "early-lesson-voices/science-2-explain-robin.mp3": {
       "teacher": "Robin",
       "source": "35fa8819e4c33f664a5d6867cb22dfdeef6280a0c7dfd3d432d21124a8464d83",
+      "locale": "en-GB",
       "sha256": "faf56fe703e220cec3d58159cc187b1659e8c68646d7dd780ba6aea8efdbbeda"
+    },
+    "early-lesson-voices/science-2-explain-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "35fa8819e4c33f664a5d6867cb22dfdeef6280a0c7dfd3d432d21124a8464d83",
+      "locale": "en-US",
+      "sha256": "87f7a979aa00206519447e12ab1a2b967bd786f69bc055f0087c057a74b4c570"
     },
     "early-lesson-voices/science-2-first-robin.mp3": {
       "teacher": "Robin",
       "source": "d1ed7d404929fd54fadb25240888995f5ef92b9a706e36f17ed819f5bed73db9",
+      "locale": "en-GB",
       "sha256": "8c6d8cb52169e8adb53a4297985777820da6d017043ce3d12ad476c0fb88f594"
+    },
+    "early-lesson-voices/science-2-first-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "d1ed7d404929fd54fadb25240888995f5ef92b9a706e36f17ed819f5bed73db9",
+      "locale": "en-US",
+      "sha256": "a0d21b658bd65b46df1c369d6c56537483ad890673bdc20ec69c852153d20208"
     },
     "early-lesson-voices/science-2-second-robin.mp3": {
       "teacher": "Robin",
       "source": "3d3b186731b1faa07c384664ff1a39a91adb500defdcd5e5f51d6070eeef6de2",
+      "locale": "en-GB",
       "sha256": "d55471907c0758630a5e1bafdaee5d2bbd1ff12eb98542fe95fc807f729a2f20"
+    },
+    "early-lesson-voices/science-2-second-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "3d3b186731b1faa07c384664ff1a39a91adb500defdcd5e5f51d6070eeef6de2",
+      "locale": "en-US",
+      "sha256": "96d88ed43298047f29acb95bf0c858db0dead574ef7b98c7f5fbb87c71a87de0"
     },
     "early-lesson-voices/science-3-robin.mp3": {
       "teacher": "Robin",
       "source": "d9e29e3ddcb1c5e057332ae801ca6682e2f0ac1501a8bb5953ca03803d777c2c",
+      "locale": "en-GB",
       "sha256": "128df78eafa8edc00f764e89a7ee5a3255d61e5e5e183cc57d0b45a76cb3448a"
+    },
+    "early-lesson-voices/science-3-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "d9e29e3ddcb1c5e057332ae801ca6682e2f0ac1501a8bb5953ca03803d777c2c",
+      "locale": "en-US",
+      "sha256": "c8640de46a1c59a3d5f9a03e743521e316cd42e35522fe597f095e246cbc8647"
     },
     "early-lesson-voices/science-3-ask-robin.mp3": {
       "teacher": "Robin",
       "source": "8958a6c6e905ed3a8a4735aeafa88f7436a545901d5d6a0a6800b5577c4effed",
+      "locale": "en-GB",
       "sha256": "90eaa7c0115b559d2352cd554ec9029a73624a56ec899e9632b91c3ed989dc15"
+    },
+    "early-lesson-voices/science-3-ask-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "8958a6c6e905ed3a8a4735aeafa88f7436a545901d5d6a0a6800b5577c4effed",
+      "locale": "en-US",
+      "sha256": "df5ffdfb569ffec4ccec3afaf6758eaa4699cc5afd6988622c7e0c0d427d0002"
     },
     "early-lesson-voices/science-3-hint-robin.mp3": {
       "teacher": "Robin",
       "source": "4dfed05bd31c29d285ebbea6845861e74acee8764a6c560907c2ca1512b49a88",
+      "locale": "en-GB",
       "sha256": "106c95d37d46c7251d2a7944a2b0a2b8bf917b7c0efa2d9033421893f772524e"
+    },
+    "early-lesson-voices/science-3-hint-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "4dfed05bd31c29d285ebbea6845861e74acee8764a6c560907c2ca1512b49a88",
+      "locale": "en-US",
+      "sha256": "561335040a1a0ddf20f6a6a4d4eabaeb7c0494fe15dfc3918976ee404fd5578b"
     },
     "early-lesson-voices/science-3-explain-robin.mp3": {
       "teacher": "Robin",
       "source": "6b19ceec35f68ef445825a31310915ed0cc18e5a35c7298338590131850be594",
+      "locale": "en-GB",
       "sha256": "fc40dc11ef1930df7f4a7be01a532073afce97b1d1f7652fe379cd287da05147"
+    },
+    "early-lesson-voices/science-3-explain-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "6b19ceec35f68ef445825a31310915ed0cc18e5a35c7298338590131850be594",
+      "locale": "en-US",
+      "sha256": "2c319c1d58e7e4093b79e57708c3ac22766ca44dce3c75574dbe673ddedc8303"
     },
     "early-lesson-voices/science-3-first-robin.mp3": {
       "teacher": "Robin",
       "source": "f9bdaa913be93a346a02e7024989fb247d63b7c070b181d2b4f0be388ec1822b",
+      "locale": "en-GB",
       "sha256": "91c40692d9fbe5b646447779fd79ce08f4bc7b76380bae7a5b91959f5cd98f05"
+    },
+    "early-lesson-voices/science-3-first-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "f9bdaa913be93a346a02e7024989fb247d63b7c070b181d2b4f0be388ec1822b",
+      "locale": "en-US",
+      "sha256": "ba393d7c356f9a6785d925f6d73f461dfacfa6f1c24384c759290983499f6728"
     },
     "early-lesson-voices/science-3-second-robin.mp3": {
       "teacher": "Robin",
       "source": "914470ea1938d9fe8adfac59b66c35f3a63d39361d874f1d671f167e6e625236",
+      "locale": "en-GB",
       "sha256": "d43141cd0ca1407c91445956e1b1593272b74372c5ab0a2621d3e45d609e0eac"
+    },
+    "early-lesson-voices/science-3-second-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "914470ea1938d9fe8adfac59b66c35f3a63d39361d874f1d671f167e6e625236",
+      "locale": "en-US",
+      "sha256": "9f45ffadece3166a2ec1cd790b878490ef78c5be3f449ca01da5005e01842af4"
     },
     "early-lesson-voices/physics-1-robin.mp3": {
       "teacher": "Robin",
       "source": "efe4cca2c242943b0981ca85cfea79d551b4ed34eaae3ebdce60aeaa87866136",
+      "locale": "en-GB",
       "sha256": "a991c0e1f13a46ba3c4a628ef3c8131c8ab0033c9116673b0a964234df633afd"
+    },
+    "early-lesson-voices/physics-1-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "efe4cca2c242943b0981ca85cfea79d551b4ed34eaae3ebdce60aeaa87866136",
+      "locale": "en-US",
+      "sha256": "c21f5860368e3621ef08d0402b4f26536738bd752c78f1f5a16e6f4090c46ff4"
     },
     "early-lesson-voices/physics-1-ask-robin.mp3": {
       "teacher": "Robin",
       "source": "33bac97b0e8656004e924152ca51f0eb8ba44835520ff23309868bf14ae00793",
+      "locale": "en-GB",
       "sha256": "b3e05d00fd8b3cb653b9b7531847bb524c5b15c197e2ee5dce8de271808976d0"
+    },
+    "early-lesson-voices/physics-1-ask-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "33bac97b0e8656004e924152ca51f0eb8ba44835520ff23309868bf14ae00793",
+      "locale": "en-US",
+      "sha256": "8c61774a33ca272fb63f4ea8eb3197898f4ef3daa2aa78d99b38d45d58a2931d"
     },
     "early-lesson-voices/physics-1-hint-robin.mp3": {
       "teacher": "Robin",
       "source": "e3a0e0042162e3185081ee64cf9083019507ddf56fdd11e75f56cc0b3d591284",
+      "locale": "en-GB",
       "sha256": "313d2e28fd050dd28f31f97a67cfe8b4f5327346cb9dc6e99e28e509baf0f2c1"
+    },
+    "early-lesson-voices/physics-1-hint-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "e3a0e0042162e3185081ee64cf9083019507ddf56fdd11e75f56cc0b3d591284",
+      "locale": "en-US",
+      "sha256": "d38a5b70fb7d0b80412bb37f9626d5ce4714b66ecbda9559de69626989d7e829"
     },
     "early-lesson-voices/physics-1-explain-robin.mp3": {
       "teacher": "Robin",
       "source": "51e1b14a613cf18780ce4c1689ff7d28768f92101b6b049780320f7ec5ad813d",
+      "locale": "en-GB",
       "sha256": "9d6c3058c8d9a5ffc1c7f44b59141656fc03d3fb7b3d1397c9c64ca2f4fe581f"
+    },
+    "early-lesson-voices/physics-1-explain-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "51e1b14a613cf18780ce4c1689ff7d28768f92101b6b049780320f7ec5ad813d",
+      "locale": "en-US",
+      "sha256": "bc9aa2304b8a173b46f1b1faefac68df4f23db1b94821f48809488e29d4d7946"
     },
     "early-lesson-voices/physics-1-first-robin.mp3": {
       "teacher": "Robin",
       "source": "4768fc33afdf57544669d9c0f9ac5c576c2aa021ae1eb18ec46a36fe7a8ca92d",
+      "locale": "en-GB",
       "sha256": "b43f042d0bb8929a098923ae1bd2731d803387acb72d3ae06e2c88afee593546"
+    },
+    "early-lesson-voices/physics-1-first-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "4768fc33afdf57544669d9c0f9ac5c576c2aa021ae1eb18ec46a36fe7a8ca92d",
+      "locale": "en-US",
+      "sha256": "a11e3fe688aea912bc28f815d1425f9feecde141590c5fabc090f20575e891d4"
     },
     "early-lesson-voices/physics-1-second-robin.mp3": {
       "teacher": "Robin",
       "source": "6f723828eb5b9307ce604b147ad0d15120debfc72fde65e10135361afbe1f129",
+      "locale": "en-GB",
       "sha256": "84d694637f29e5c0f3ddaf1c312078e3222e02d53785362a256cc179e7c165d6"
+    },
+    "early-lesson-voices/physics-1-second-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "6f723828eb5b9307ce604b147ad0d15120debfc72fde65e10135361afbe1f129",
+      "locale": "en-US",
+      "sha256": "c0647f8d84c2eeba6dcd30307d58847a47a112e0249c9e18f1aede526499d17a"
     },
     "early-lesson-voices/physics-2-robin.mp3": {
       "teacher": "Robin",
       "source": "49adf6529dc53d1e09aae3ef75a87818e15dd6f01f3b76d69559e4a568750f1d",
+      "locale": "en-GB",
       "sha256": "c361cfd8eb046ee6272d808c234d994e0f40e9b81522d887df12f67825416d0c"
+    },
+    "early-lesson-voices/physics-2-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "49adf6529dc53d1e09aae3ef75a87818e15dd6f01f3b76d69559e4a568750f1d",
+      "locale": "en-US",
+      "sha256": "2d8f022e91c4447ee2635d0b10f86f6f97f71ef4c73dea8142ded6f24e066131"
     },
     "early-lesson-voices/physics-2-ask-robin.mp3": {
       "teacher": "Robin",
       "source": "eb974cdf16b23b4a5a5a9b20692d9f29c13459cf654420be7bed2b4121e51eac",
+      "locale": "en-GB",
       "sha256": "702dbaa7a3c17524664aa321f4d6b5b6d2c77494818e4be8a935d7902272742d"
+    },
+    "early-lesson-voices/physics-2-ask-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "eb974cdf16b23b4a5a5a9b20692d9f29c13459cf654420be7bed2b4121e51eac",
+      "locale": "en-US",
+      "sha256": "39940f38c254a600be4415bc696d01e70431fd2f0298f207fc5b5a949f756450"
     },
     "early-lesson-voices/physics-2-hint-robin.mp3": {
       "teacher": "Robin",
       "source": "e4a130d0b53c5062c84e62c23336bb046f238f0c7189a3394653b8e363da8df4",
+      "locale": "en-GB",
       "sha256": "ae835b9878b45dda2f21316b2bf02b81a44d50ba76bfbdd5b3ef9cf5f9033d18"
+    },
+    "early-lesson-voices/physics-2-hint-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "e4a130d0b53c5062c84e62c23336bb046f238f0c7189a3394653b8e363da8df4",
+      "locale": "en-US",
+      "sha256": "121b52ecf5dc3aaf7681d1ee7389371830d8776c2a7d7e1436237df07291dbc9"
     },
     "early-lesson-voices/physics-2-explain-robin.mp3": {
       "teacher": "Robin",
       "source": "ebbde85d8945c227a46528f4e10a4e97eff9eb02265d56ea7d74b36a4b3b82ad",
+      "locale": "en-GB",
       "sha256": "fe9d83ca3d664262311ef2c4b0951ac382a6b02b885b34a7379c87cf4a03a35a"
+    },
+    "early-lesson-voices/physics-2-explain-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "ebbde85d8945c227a46528f4e10a4e97eff9eb02265d56ea7d74b36a4b3b82ad",
+      "locale": "en-US",
+      "sha256": "8435390ec3ba22ec86468adbb610735e142fe23c7f695fbf3ebece30b2c9e833"
     },
     "early-lesson-voices/physics-2-first-robin.mp3": {
       "teacher": "Robin",
       "source": "927394b1f83fea2f604ed6b0bd2399f73b694e5eb84e007f1e822582d4603627",
+      "locale": "en-GB",
       "sha256": "b721336c404fce4b850c353fb67663272b3fa547856786044a113ef737537d96"
+    },
+    "early-lesson-voices/physics-2-first-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "927394b1f83fea2f604ed6b0bd2399f73b694e5eb84e007f1e822582d4603627",
+      "locale": "en-US",
+      "sha256": "f3c9455482d4fa28119a994a227ac1be3ec2699f36bbc9ee7c3638a5940ee186"
     },
     "early-lesson-voices/physics-2-second-robin.mp3": {
       "teacher": "Robin",
       "source": "c96e47a8a59390a566b8594b76f9b274ceb86e9fdbd62a6d4b9267fc357dd323",
+      "locale": "en-GB",
       "sha256": "a3d029453dc5eda6877852fbc6b5e9e49bed36225ae9f08a970b07520a9f118e"
+    },
+    "early-lesson-voices/physics-2-second-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "c96e47a8a59390a566b8594b76f9b274ceb86e9fdbd62a6d4b9267fc357dd323",
+      "locale": "en-US",
+      "sha256": "c69074eb2adf501540428f6b163a7d6e3cbf06dfd1c10d01bdb6adebabad8b35"
     },
     "early-lesson-voices/physics-3-robin.mp3": {
       "teacher": "Robin",
       "source": "394e97fed551b52675f84f509989af4cd338d045fbc2b44f8509ada702cd7850",
+      "locale": "en-GB",
       "sha256": "ebea498478e08a62498a35a0d7f48779722ab83c6172b154d01474b0757deb07"
+    },
+    "early-lesson-voices/physics-3-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "394e97fed551b52675f84f509989af4cd338d045fbc2b44f8509ada702cd7850",
+      "locale": "en-US",
+      "sha256": "ef57957765f136a33cf2c87d8749afe1eca17bb56e7bf329a9669ec46024d1f6"
     },
     "early-lesson-voices/physics-3-ask-robin.mp3": {
       "teacher": "Robin",
       "source": "f046f7aca302da0099f07fdfc1515c4a57c30bcc57ac55e47db6c069267ab523",
+      "locale": "en-GB",
       "sha256": "85021a1119caff052a5ae616fbc739c5a49400eb5a435db2e4ff7e9d32b89fda"
+    },
+    "early-lesson-voices/physics-3-ask-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "f046f7aca302da0099f07fdfc1515c4a57c30bcc57ac55e47db6c069267ab523",
+      "locale": "en-US",
+      "sha256": "ffa450ca29743dc8b4dfde5e1bc2ce6def1a219013c9eb4ab9c3e1ab260f1320"
     },
     "early-lesson-voices/physics-3-hint-robin.mp3": {
       "teacher": "Robin",
       "source": "9ed5cfc985062db793a34a2d4290a9a3a7771922378add1e783c908cc61b4420",
+      "locale": "en-GB",
       "sha256": "6ed662b195f1f6da71ae06ce1a9d0087e898f1728f71f1d3fd51fa6ccfc4543a"
+    },
+    "early-lesson-voices/physics-3-hint-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "9ed5cfc985062db793a34a2d4290a9a3a7771922378add1e783c908cc61b4420",
+      "locale": "en-US",
+      "sha256": "c1a7a5b5e894f4045e48d09e591a0a7a97d2a3f99bfd09178114322d8278fa6b"
     },
     "early-lesson-voices/physics-3-explain-robin.mp3": {
       "teacher": "Robin",
       "source": "1d763bf7651b6354c25dcca76b64e9492a3168d5d86c6c1e4bec1ae14c634a24",
+      "locale": "en-GB",
       "sha256": "f8ad3a194841b457d83a31c372ff034b5a2d16d171bf46efafbb1780ea641fb0"
+    },
+    "early-lesson-voices/physics-3-explain-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "1d763bf7651b6354c25dcca76b64e9492a3168d5d86c6c1e4bec1ae14c634a24",
+      "locale": "en-US",
+      "sha256": "96fe36f8103df94e70d46cf3c971c9a1bf0c1cc313c0903afbc51ca3647f8370"
     },
     "early-lesson-voices/physics-3-first-robin.mp3": {
       "teacher": "Robin",
       "source": "fe75cdee5f1f8e0e11af23b88dc455acf9d7290b437170ecc54eabc8278d17a2",
+      "locale": "en-GB",
       "sha256": "9899435d343e2a2bdf8ebeb67c08d934383e797d8f039831e91014d4a5121420"
+    },
+    "early-lesson-voices/physics-3-first-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "fe75cdee5f1f8e0e11af23b88dc455acf9d7290b437170ecc54eabc8278d17a2",
+      "locale": "en-US",
+      "sha256": "eeb24af3ecdfb86788bf4595597f7cabc27eeed3d093c70e8a1077ab51ee828f"
     },
     "early-lesson-voices/physics-3-second-robin.mp3": {
       "teacher": "Robin",
       "source": "324707d6d2d95c4aacc8a9e2b8ec6c33b1f47de6aa32722c56143fced5de23ba",
+      "locale": "en-GB",
       "sha256": "2027c39754ebd8c976192d502b7691535aa54add85ebb407d23572fffc4e369d"
+    },
+    "early-lesson-voices/physics-3-second-robin-en-us.mp3": {
+      "teacher": "Robin",
+      "source": "324707d6d2d95c4aacc8a9e2b8ec6c33b1f47de6aa32722c56143fced5de23ba",
+      "locale": "en-US",
+      "sha256": "b991784b5077f6e5e037e498ad83303ec0a7625e86df9b2b93caf77e0fbcc169"
     },
     "voices/samira.mp3": {
       "teacher": "Samira",
@@ -8363,182 +9371,434 @@
     "early-lesson-voices/science-1-samira.mp3": {
       "teacher": "Samira",
       "source": "971ec41c29b998059a6f70bcb3b9948e4ad51452cb814346cb888b6d7b520955",
+      "locale": "en-GB",
       "sha256": "bfe29582005ad9c9f483f9c37def9552210e01cee212ce34dd5a4bc83d5aff2e"
+    },
+    "early-lesson-voices/science-1-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "971ec41c29b998059a6f70bcb3b9948e4ad51452cb814346cb888b6d7b520955",
+      "locale": "en-US",
+      "sha256": "8aae3a617d787f23d563c35834375457e317ae66fd4d08361162412d0116e818"
     },
     "early-lesson-voices/science-1-ask-samira.mp3": {
       "teacher": "Samira",
       "source": "c919f83f1eee9da778f2b70d264c4b3ed835599e542e5838f8e4dff1a3229484",
+      "locale": "en-GB",
       "sha256": "1655ddf8fb17c96509e675c0de153b9a50a6e38bb8b7e56af46185b340105922"
+    },
+    "early-lesson-voices/science-1-ask-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "c919f83f1eee9da778f2b70d264c4b3ed835599e542e5838f8e4dff1a3229484",
+      "locale": "en-US",
+      "sha256": "040d9c73b68eed9ebe6c6860f0cc965ee0db95b5a76321ea13788aa982c0d561"
     },
     "early-lesson-voices/science-1-hint-samira.mp3": {
       "teacher": "Samira",
       "source": "b0bdc542e5d25b10ff96abf136ba3122db4e7bd3e49e380c65551ee7039d3180",
+      "locale": "en-GB",
       "sha256": "d8c4cbc88a056c710a6d976197ba021aa9431744ccd12a17f3657ddd1d57d274"
+    },
+    "early-lesson-voices/science-1-hint-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "b0bdc542e5d25b10ff96abf136ba3122db4e7bd3e49e380c65551ee7039d3180",
+      "locale": "en-US",
+      "sha256": "8da5c37797e289d123285ddb3fb106a42fadc8cf455d27baced07a6d497ac1d1"
     },
     "early-lesson-voices/science-1-explain-samira.mp3": {
       "teacher": "Samira",
       "source": "54905fb2e02acba5d3b168d1af6aa2a8962d6fcb771627b9cc00a91cc28ecff3",
+      "locale": "en-GB",
       "sha256": "6f8a3e0b3a3b022c9ca254789bd01ae5a87de364e39e36cb8d32a574481d08d5"
+    },
+    "early-lesson-voices/science-1-explain-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "54905fb2e02acba5d3b168d1af6aa2a8962d6fcb771627b9cc00a91cc28ecff3",
+      "locale": "en-US",
+      "sha256": "63337dfcd5795bad8b7eb330926c26eb6abd1653d64375dadaecd24bd51f065d"
     },
     "early-lesson-voices/science-1-first-samira.mp3": {
       "teacher": "Samira",
       "source": "ba87e6eda146668a7cee85d40313b14b7775a267ad987a3bc2069400124eaad5",
+      "locale": "en-GB",
       "sha256": "d74e1076a3cf03c05e8e45116a99472dc5c6395f0218f55067f4fd098e00ac72"
+    },
+    "early-lesson-voices/science-1-first-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "ba87e6eda146668a7cee85d40313b14b7775a267ad987a3bc2069400124eaad5",
+      "locale": "en-US",
+      "sha256": "ede191f41db10415c1ac0ac72624a91ba54864e1245f9d69519def7032a4ac3f"
     },
     "early-lesson-voices/science-1-second-samira.mp3": {
       "teacher": "Samira",
       "source": "81de6be4c25cf6f8f6fda1537ded8880bb32be44f5d41877b22cb23663e9ee77",
+      "locale": "en-GB",
       "sha256": "7ed2afd03f6dd9c907f546bd0a4d8fda5310f49683a22dcd99ad9afdf19c3675"
+    },
+    "early-lesson-voices/science-1-second-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "81de6be4c25cf6f8f6fda1537ded8880bb32be44f5d41877b22cb23663e9ee77",
+      "locale": "en-US",
+      "sha256": "c8150779f52020b4bcae10148bc8fea940f87e2815db886f779286564a749f05"
     },
     "early-lesson-voices/science-2-samira.mp3": {
       "teacher": "Samira",
       "source": "637383d1be5866ff7bd6162e2dcbb73f257a679b0826baf878657762f695fa07",
+      "locale": "en-GB",
       "sha256": "4aa3e059e1f695a84ba3aa71d7080802ddc6a3f196400a3815f6cfdd232f89e0"
+    },
+    "early-lesson-voices/science-2-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "637383d1be5866ff7bd6162e2dcbb73f257a679b0826baf878657762f695fa07",
+      "locale": "en-US",
+      "sha256": "7824b2e9927e30a9c5a8b865c356372e720f4707d1b205c1acc14c44dad915f7"
     },
     "early-lesson-voices/science-2-ask-samira.mp3": {
       "teacher": "Samira",
       "source": "8b1ad7a14995a6a0cb9bf8034a963461504b70a6ecd439267a34dad7e89df28f",
+      "locale": "en-GB",
       "sha256": "2329726ce8fbb4bd13adf9380e24cafb9a1b87f5c12da7265dece9ed4209a23b"
+    },
+    "early-lesson-voices/science-2-ask-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "8b1ad7a14995a6a0cb9bf8034a963461504b70a6ecd439267a34dad7e89df28f",
+      "locale": "en-US",
+      "sha256": "375819a94e1d7c79b39d238fd22791cea9028c6fb4d4154c76225139e917f10a"
     },
     "early-lesson-voices/science-2-hint-samira.mp3": {
       "teacher": "Samira",
       "source": "a1d10e1b73005afa2a47602c48c7f6e378d52a0cf70d6a9f8ca2eaa7ab74e0e5",
+      "locale": "en-GB",
       "sha256": "7c741385a0d427ddadce2542a60ef97c9b2bde54484c0eda2841facba552578c"
+    },
+    "early-lesson-voices/science-2-hint-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "a1d10e1b73005afa2a47602c48c7f6e378d52a0cf70d6a9f8ca2eaa7ab74e0e5",
+      "locale": "en-US",
+      "sha256": "0e90212fcec2a487a6d77d05871bc50ed53e76426f7dbd693429a5467cfef2c7"
     },
     "early-lesson-voices/science-2-explain-samira.mp3": {
       "teacher": "Samira",
       "source": "35fa8819e4c33f664a5d6867cb22dfdeef6280a0c7dfd3d432d21124a8464d83",
+      "locale": "en-GB",
       "sha256": "90dfdea122c9533a016333780ec34af367e60ea17059984e0f7c9554b3a8b1b5"
+    },
+    "early-lesson-voices/science-2-explain-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "35fa8819e4c33f664a5d6867cb22dfdeef6280a0c7dfd3d432d21124a8464d83",
+      "locale": "en-US",
+      "sha256": "49f24964f374588f1e3ca74f5ff435a8b519be05a8df0f52de39ecaef9b5130c"
     },
     "early-lesson-voices/science-2-first-samira.mp3": {
       "teacher": "Samira",
       "source": "d1ed7d404929fd54fadb25240888995f5ef92b9a706e36f17ed819f5bed73db9",
+      "locale": "en-GB",
       "sha256": "a313c0d2d787ace9e93e0704743aa82552b6544b4b072b23e3348f6b7f0d1ba4"
+    },
+    "early-lesson-voices/science-2-first-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "d1ed7d404929fd54fadb25240888995f5ef92b9a706e36f17ed819f5bed73db9",
+      "locale": "en-US",
+      "sha256": "d7bc8238c9a9c815fbe18bb0808f7a5a0038d9418f09ccb60dcdac74deea4350"
     },
     "early-lesson-voices/science-2-second-samira.mp3": {
       "teacher": "Samira",
       "source": "3d3b186731b1faa07c384664ff1a39a91adb500defdcd5e5f51d6070eeef6de2",
+      "locale": "en-GB",
       "sha256": "92fa4d003e2b5d83d522c74f61cb9be609b9e35ec8d4e11b319c508cdf19dbc7"
+    },
+    "early-lesson-voices/science-2-second-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "3d3b186731b1faa07c384664ff1a39a91adb500defdcd5e5f51d6070eeef6de2",
+      "locale": "en-US",
+      "sha256": "e732638e036c296a4f62378d7b1c5bd27cb4003b27fbb5def0fa950d3f1f4ca3"
     },
     "early-lesson-voices/science-3-samira.mp3": {
       "teacher": "Samira",
       "source": "d9e29e3ddcb1c5e057332ae801ca6682e2f0ac1501a8bb5953ca03803d777c2c",
+      "locale": "en-GB",
       "sha256": "33aef2269fdb680a47643de9715f02a26730d80512c783c26c3a342d2e23df5b"
+    },
+    "early-lesson-voices/science-3-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "d9e29e3ddcb1c5e057332ae801ca6682e2f0ac1501a8bb5953ca03803d777c2c",
+      "locale": "en-US",
+      "sha256": "6285589a49abc6e84ac3e6d790e1fcb646a6b353414a8438665c4532891abee3"
     },
     "early-lesson-voices/science-3-ask-samira.mp3": {
       "teacher": "Samira",
       "source": "8958a6c6e905ed3a8a4735aeafa88f7436a545901d5d6a0a6800b5577c4effed",
+      "locale": "en-GB",
       "sha256": "e4e037e15cdeda2a63639c7c2a62641b95d734f94f49a45641354b89e951ee06"
+    },
+    "early-lesson-voices/science-3-ask-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "8958a6c6e905ed3a8a4735aeafa88f7436a545901d5d6a0a6800b5577c4effed",
+      "locale": "en-US",
+      "sha256": "7fa42b272101744dcbfbd82c08554af4e9e03c11a4cd6160e7ebdbfc9085fac4"
     },
     "early-lesson-voices/science-3-hint-samira.mp3": {
       "teacher": "Samira",
       "source": "4dfed05bd31c29d285ebbea6845861e74acee8764a6c560907c2ca1512b49a88",
+      "locale": "en-GB",
       "sha256": "d38075930e00d23c259d1b5d26cff32fc5f8c5a24946ca522b620fe287ed814e"
+    },
+    "early-lesson-voices/science-3-hint-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "4dfed05bd31c29d285ebbea6845861e74acee8764a6c560907c2ca1512b49a88",
+      "locale": "en-US",
+      "sha256": "8321ab2d947e1ba27310d7b56eba6e8aa59a316c515360ad85b9bbb56e626eea"
     },
     "early-lesson-voices/science-3-explain-samira.mp3": {
       "teacher": "Samira",
       "source": "6b19ceec35f68ef445825a31310915ed0cc18e5a35c7298338590131850be594",
+      "locale": "en-GB",
       "sha256": "9d612c75df915904e59b3c839df75327010f68b3b7f823dd20e50406849ca319"
+    },
+    "early-lesson-voices/science-3-explain-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "6b19ceec35f68ef445825a31310915ed0cc18e5a35c7298338590131850be594",
+      "locale": "en-US",
+      "sha256": "aed1f72ae0a114680af44bbb3fe0d7eb3651ba7aa33bb330226346d7f987def9"
     },
     "early-lesson-voices/science-3-first-samira.mp3": {
       "teacher": "Samira",
       "source": "f9bdaa913be93a346a02e7024989fb247d63b7c070b181d2b4f0be388ec1822b",
+      "locale": "en-GB",
       "sha256": "19f948df52d7ffb5e480155d27e5402f77dd692b689fe41820d93bbe15b31c6b"
+    },
+    "early-lesson-voices/science-3-first-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "f9bdaa913be93a346a02e7024989fb247d63b7c070b181d2b4f0be388ec1822b",
+      "locale": "en-US",
+      "sha256": "54342dd8276ddc0a6bd232f11e5839d9e408d45c9b4609e7060712f043de212d"
     },
     "early-lesson-voices/science-3-second-samira.mp3": {
       "teacher": "Samira",
       "source": "914470ea1938d9fe8adfac59b66c35f3a63d39361d874f1d671f167e6e625236",
+      "locale": "en-GB",
       "sha256": "1ce851840444a05e99a4d23e751a27ba667f58c92232e9cbb2ab7f08c04da1df"
+    },
+    "early-lesson-voices/science-3-second-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "914470ea1938d9fe8adfac59b66c35f3a63d39361d874f1d671f167e6e625236",
+      "locale": "en-US",
+      "sha256": "1caf36b1b2450bfcb1f37dc72b8f6418ac3c7a6201bb74505dd7a7ea76491f34"
     },
     "early-lesson-voices/physics-1-samira.mp3": {
       "teacher": "Samira",
       "source": "efe4cca2c242943b0981ca85cfea79d551b4ed34eaae3ebdce60aeaa87866136",
+      "locale": "en-GB",
       "sha256": "d5b2de9ac835170d02d933f50e1d86ed3589d6ea4340d0b793c4c283f0324985"
+    },
+    "early-lesson-voices/physics-1-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "efe4cca2c242943b0981ca85cfea79d551b4ed34eaae3ebdce60aeaa87866136",
+      "locale": "en-US",
+      "sha256": "9b8a36be66ba9016e6b39191035fa9791ff5a2376492e1adad0598ef93cd3200"
     },
     "early-lesson-voices/physics-1-ask-samira.mp3": {
       "teacher": "Samira",
       "source": "33bac97b0e8656004e924152ca51f0eb8ba44835520ff23309868bf14ae00793",
+      "locale": "en-GB",
       "sha256": "ed59d2ae1fd6054941f939db77ca93e4b24a918f614aa8f52d2a93caf08be14a"
+    },
+    "early-lesson-voices/physics-1-ask-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "33bac97b0e8656004e924152ca51f0eb8ba44835520ff23309868bf14ae00793",
+      "locale": "en-US",
+      "sha256": "7be3e71f2d75786e2854263a7786aaedcb7b3839c955628d9c4edd2f68305eb1"
     },
     "early-lesson-voices/physics-1-hint-samira.mp3": {
       "teacher": "Samira",
       "source": "e3a0e0042162e3185081ee64cf9083019507ddf56fdd11e75f56cc0b3d591284",
+      "locale": "en-GB",
       "sha256": "255de32b825ad16eef1f3b8a3a66dfb31056e8b73fca3e3c2f173217363751d9"
+    },
+    "early-lesson-voices/physics-1-hint-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "e3a0e0042162e3185081ee64cf9083019507ddf56fdd11e75f56cc0b3d591284",
+      "locale": "en-US",
+      "sha256": "08f54a41bb27d1059fd40f2bbd5899f9b98348302a6e13f17d5f3b58532478d1"
     },
     "early-lesson-voices/physics-1-explain-samira.mp3": {
       "teacher": "Samira",
       "source": "51e1b14a613cf18780ce4c1689ff7d28768f92101b6b049780320f7ec5ad813d",
+      "locale": "en-GB",
       "sha256": "a59b9feb9d318024b848bf127759742ffdb3c8f837c44ae6d07488ca6e3ec880"
+    },
+    "early-lesson-voices/physics-1-explain-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "51e1b14a613cf18780ce4c1689ff7d28768f92101b6b049780320f7ec5ad813d",
+      "locale": "en-US",
+      "sha256": "6ed41b4ca757f93cc42407b7c4512cea545f9f32d72214162f65daeedfb30279"
     },
     "early-lesson-voices/physics-1-first-samira.mp3": {
       "teacher": "Samira",
       "source": "4768fc33afdf57544669d9c0f9ac5c576c2aa021ae1eb18ec46a36fe7a8ca92d",
+      "locale": "en-GB",
       "sha256": "5cdf1d59d51161eaa216ef457bebf7b311e8bfd0d8e834c9ac3ce324125e5bed"
+    },
+    "early-lesson-voices/physics-1-first-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "4768fc33afdf57544669d9c0f9ac5c576c2aa021ae1eb18ec46a36fe7a8ca92d",
+      "locale": "en-US",
+      "sha256": "7e2e12f052c04d6714ce5e01ac5457c4dc6470e9e510dcb172109b03f46d4d79"
     },
     "early-lesson-voices/physics-1-second-samira.mp3": {
       "teacher": "Samira",
       "source": "6f723828eb5b9307ce604b147ad0d15120debfc72fde65e10135361afbe1f129",
+      "locale": "en-GB",
       "sha256": "f93a9324f1e022ec2b415b2441948cd4f510b361f41ef06870c54a0b2b2fa03a"
+    },
+    "early-lesson-voices/physics-1-second-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "6f723828eb5b9307ce604b147ad0d15120debfc72fde65e10135361afbe1f129",
+      "locale": "en-US",
+      "sha256": "ee4fb7ff3faa58c39d56f61adeea147b708ae072e60958a8df80864be4bbbb8c"
     },
     "early-lesson-voices/physics-2-samira.mp3": {
       "teacher": "Samira",
       "source": "49adf6529dc53d1e09aae3ef75a87818e15dd6f01f3b76d69559e4a568750f1d",
+      "locale": "en-GB",
       "sha256": "77249c493c90de2d04346d52315411e9ae43f9294c6eb063e14f518f5ac545a5"
+    },
+    "early-lesson-voices/physics-2-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "49adf6529dc53d1e09aae3ef75a87818e15dd6f01f3b76d69559e4a568750f1d",
+      "locale": "en-US",
+      "sha256": "da8fc5a5917638f9c30cd3ec575994337e043d6e1c99f38406ff8579d2935d54"
     },
     "early-lesson-voices/physics-2-ask-samira.mp3": {
       "teacher": "Samira",
       "source": "eb974cdf16b23b4a5a5a9b20692d9f29c13459cf654420be7bed2b4121e51eac",
+      "locale": "en-GB",
       "sha256": "40562f49534443f9e9ec2945a54910e3ca16a20f38a1c18666cf3139aaa7f436"
+    },
+    "early-lesson-voices/physics-2-ask-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "eb974cdf16b23b4a5a5a9b20692d9f29c13459cf654420be7bed2b4121e51eac",
+      "locale": "en-US",
+      "sha256": "592ae96f046c22e16fb35d5c9aebda7b9808810eacded286508b4536ecdd59f5"
     },
     "early-lesson-voices/physics-2-hint-samira.mp3": {
       "teacher": "Samira",
       "source": "e4a130d0b53c5062c84e62c23336bb046f238f0c7189a3394653b8e363da8df4",
+      "locale": "en-GB",
       "sha256": "72f873706eabd2d56ddb9b3fea9bf0a1c2ced500b37eed71114515291950897f"
+    },
+    "early-lesson-voices/physics-2-hint-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "e4a130d0b53c5062c84e62c23336bb046f238f0c7189a3394653b8e363da8df4",
+      "locale": "en-US",
+      "sha256": "c5aaeb582377a5d3a45907ab8845013d7ef532e6372aa27a1a4e9cb27b1c64a6"
     },
     "early-lesson-voices/physics-2-explain-samira.mp3": {
       "teacher": "Samira",
       "source": "ebbde85d8945c227a46528f4e10a4e97eff9eb02265d56ea7d74b36a4b3b82ad",
+      "locale": "en-GB",
       "sha256": "262122daed88312de781da4b9f145327e700eb8459968e32e527646f98233459"
+    },
+    "early-lesson-voices/physics-2-explain-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "ebbde85d8945c227a46528f4e10a4e97eff9eb02265d56ea7d74b36a4b3b82ad",
+      "locale": "en-US",
+      "sha256": "3841de58d9e6b75056de251e8a6639c5fecb7c7d7b546fcc00df503ec1ba45c0"
     },
     "early-lesson-voices/physics-2-first-samira.mp3": {
       "teacher": "Samira",
       "source": "927394b1f83fea2f604ed6b0bd2399f73b694e5eb84e007f1e822582d4603627",
+      "locale": "en-GB",
       "sha256": "155839e726a39d7be3abe41dda1731fb2243a76f0a664969d20c03e89b9ec653"
+    },
+    "early-lesson-voices/physics-2-first-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "927394b1f83fea2f604ed6b0bd2399f73b694e5eb84e007f1e822582d4603627",
+      "locale": "en-US",
+      "sha256": "6a9df7873f6961e1de3dc25c14bc6bb1dd90b98d2bd166c3851ec37f507378d3"
     },
     "early-lesson-voices/physics-2-second-samira.mp3": {
       "teacher": "Samira",
       "source": "c96e47a8a59390a566b8594b76f9b274ceb86e9fdbd62a6d4b9267fc357dd323",
+      "locale": "en-GB",
       "sha256": "f65fc23d6fc669e9b35438f5d4fe049f51384c23f56ee43047bbdc9ecade52a0"
+    },
+    "early-lesson-voices/physics-2-second-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "c96e47a8a59390a566b8594b76f9b274ceb86e9fdbd62a6d4b9267fc357dd323",
+      "locale": "en-US",
+      "sha256": "7cdb462ce72400ea84562280c84363c39d0971a551405f3a378fe9e004d975ee"
     },
     "early-lesson-voices/physics-3-samira.mp3": {
       "teacher": "Samira",
       "source": "394e97fed551b52675f84f509989af4cd338d045fbc2b44f8509ada702cd7850",
+      "locale": "en-GB",
       "sha256": "533420721e61b81ebf0bb0b43442ee1c9163349fc5b41d32573e9e957e95e4d1"
+    },
+    "early-lesson-voices/physics-3-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "394e97fed551b52675f84f509989af4cd338d045fbc2b44f8509ada702cd7850",
+      "locale": "en-US",
+      "sha256": "5c2acf943ccffc27611617e4e67848af02c38838259b3fc4c599bfeff8e2265c"
     },
     "early-lesson-voices/physics-3-ask-samira.mp3": {
       "teacher": "Samira",
       "source": "f046f7aca302da0099f07fdfc1515c4a57c30bcc57ac55e47db6c069267ab523",
+      "locale": "en-GB",
       "sha256": "09104151ab76c663284be78405747f9105f7b7bd0b7556bde00af6803fe5334a"
+    },
+    "early-lesson-voices/physics-3-ask-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "f046f7aca302da0099f07fdfc1515c4a57c30bcc57ac55e47db6c069267ab523",
+      "locale": "en-US",
+      "sha256": "a39aaf720f99583702e8c900eb70eb849a38f20c70b8a273a29cf20d5669e666"
     },
     "early-lesson-voices/physics-3-hint-samira.mp3": {
       "teacher": "Samira",
       "source": "9ed5cfc985062db793a34a2d4290a9a3a7771922378add1e783c908cc61b4420",
+      "locale": "en-GB",
       "sha256": "b0c00136ff0f58714006fc07f7c0f6df2c1589364ca27f2073cb7b80ecad78ce"
+    },
+    "early-lesson-voices/physics-3-hint-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "9ed5cfc985062db793a34a2d4290a9a3a7771922378add1e783c908cc61b4420",
+      "locale": "en-US",
+      "sha256": "e2fc64b8fdc02673d505126b5ce395ec3abf66a974049bd8a9678f2231aa6f91"
     },
     "early-lesson-voices/physics-3-explain-samira.mp3": {
       "teacher": "Samira",
       "source": "1d763bf7651b6354c25dcca76b64e9492a3168d5d86c6c1e4bec1ae14c634a24",
+      "locale": "en-GB",
       "sha256": "ef19466acd13827300d7432b31e16278a808a00d6523a7e55bdf966f671b6fa7"
+    },
+    "early-lesson-voices/physics-3-explain-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "1d763bf7651b6354c25dcca76b64e9492a3168d5d86c6c1e4bec1ae14c634a24",
+      "locale": "en-US",
+      "sha256": "7db982991879a7464f096e79d4777480325f7440cd68f00bd03ecc9cd3c06009"
     },
     "early-lesson-voices/physics-3-first-samira.mp3": {
       "teacher": "Samira",
       "source": "fe75cdee5f1f8e0e11af23b88dc455acf9d7290b437170ecc54eabc8278d17a2",
+      "locale": "en-GB",
       "sha256": "576f43f4a1ba5f21f69b6f1f6bdda6787220643d0a54d2aa1c8aca05a84c01a8"
+    },
+    "early-lesson-voices/physics-3-first-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "fe75cdee5f1f8e0e11af23b88dc455acf9d7290b437170ecc54eabc8278d17a2",
+      "locale": "en-US",
+      "sha256": "38bdef9da288bc912e1d0fbf86a40a3e02c8d3a48561a351079e6223a972e14d"
     },
     "early-lesson-voices/physics-3-second-samira.mp3": {
       "teacher": "Samira",
       "source": "324707d6d2d95c4aacc8a9e2b8ec6c33b1f47de6aa32722c56143fced5de23ba",
+      "locale": "en-GB",
       "sha256": "a48200e4f4a731b0eab63ed6a00e0bc1e10277c47f1842c48a80917c25df11a8"
+    },
+    "early-lesson-voices/physics-3-second-samira-en-us.mp3": {
+      "teacher": "Samira",
+      "source": "324707d6d2d95c4aacc8a9e2b8ec6c33b1f47de6aa32722c56143fced5de23ba",
+      "locale": "en-US",
+      "sha256": "c32429aad3d1139eed5b124918c56b9451749b605bc5a85c3c8c7d772f60b18b"
     },
     "voices/rafael.mp3": {
       "teacher": "Rafael",
@@ -8555,182 +9815,434 @@
     "early-lesson-voices/science-1-rafael.mp3": {
       "teacher": "Rafael",
       "source": "971ec41c29b998059a6f70bcb3b9948e4ad51452cb814346cb888b6d7b520955",
+      "locale": "en-US",
       "sha256": "3d4cf89baf221d5126bd05128bcd5da69b387e14c586faae82ce62758dc43109"
+    },
+    "early-lesson-voices/science-1-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "971ec41c29b998059a6f70bcb3b9948e4ad51452cb814346cb888b6d7b520955",
+      "locale": "en-GB",
+      "sha256": "254683914afebc4ece556972e10efbac0f3754c8ce6db60c38b63966ee63e2c1"
     },
     "early-lesson-voices/science-1-ask-rafael.mp3": {
       "teacher": "Rafael",
       "source": "c919f83f1eee9da778f2b70d264c4b3ed835599e542e5838f8e4dff1a3229484",
+      "locale": "en-US",
       "sha256": "4eec96b3b935a5c5ff33be099fa1491bbaf91de73cdf76729f36fdeaf0d56e94"
+    },
+    "early-lesson-voices/science-1-ask-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "c919f83f1eee9da778f2b70d264c4b3ed835599e542e5838f8e4dff1a3229484",
+      "locale": "en-GB",
+      "sha256": "163d58322ab95e1a615e7660eb962d763dfced3a72af1e0c4fa3d1b82f412c5a"
     },
     "early-lesson-voices/science-1-hint-rafael.mp3": {
       "teacher": "Rafael",
       "source": "b0bdc542e5d25b10ff96abf136ba3122db4e7bd3e49e380c65551ee7039d3180",
+      "locale": "en-US",
       "sha256": "b9bea8da95e19edbdddf32bf7fa04d7481098c065764899688b755fabcad5608"
+    },
+    "early-lesson-voices/science-1-hint-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "b0bdc542e5d25b10ff96abf136ba3122db4e7bd3e49e380c65551ee7039d3180",
+      "locale": "en-GB",
+      "sha256": "dd502451077ea214dd6ad7b030903aebc9fd3859c4b49e402b8209ecbe9655b5"
     },
     "early-lesson-voices/science-1-explain-rafael.mp3": {
       "teacher": "Rafael",
       "source": "54905fb2e02acba5d3b168d1af6aa2a8962d6fcb771627b9cc00a91cc28ecff3",
+      "locale": "en-US",
       "sha256": "3c90b3df6166bd818e15355299af6daaeab0ee015fcdeaf18a4a9aa286784acd"
+    },
+    "early-lesson-voices/science-1-explain-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "54905fb2e02acba5d3b168d1af6aa2a8962d6fcb771627b9cc00a91cc28ecff3",
+      "locale": "en-GB",
+      "sha256": "0c300b40c3f03f71ee6a1ec0359093423407bb17ff63070d838d7e638def3afd"
     },
     "early-lesson-voices/science-1-first-rafael.mp3": {
       "teacher": "Rafael",
       "source": "ba87e6eda146668a7cee85d40313b14b7775a267ad987a3bc2069400124eaad5",
+      "locale": "en-US",
       "sha256": "5d2fa9e55fc13048d081081e7d72db496942643737de3ed8cb69d2743af2133a"
+    },
+    "early-lesson-voices/science-1-first-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "ba87e6eda146668a7cee85d40313b14b7775a267ad987a3bc2069400124eaad5",
+      "locale": "en-GB",
+      "sha256": "4e8a3521651e807d53a3d5ff292160e1a06d94fffff3db8603f6a888e5e7db94"
     },
     "early-lesson-voices/science-1-second-rafael.mp3": {
       "teacher": "Rafael",
       "source": "81de6be4c25cf6f8f6fda1537ded8880bb32be44f5d41877b22cb23663e9ee77",
+      "locale": "en-US",
       "sha256": "1f947d4a7653eef0e3b23510341d9eb2cbfc7ca6d6a0acbb5f9de942987becdf"
+    },
+    "early-lesson-voices/science-1-second-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "81de6be4c25cf6f8f6fda1537ded8880bb32be44f5d41877b22cb23663e9ee77",
+      "locale": "en-GB",
+      "sha256": "7da9df2f11f269be0720662d3eee17c79749a04c511c5d21f0ef94854e593aa0"
     },
     "early-lesson-voices/science-2-rafael.mp3": {
       "teacher": "Rafael",
       "source": "637383d1be5866ff7bd6162e2dcbb73f257a679b0826baf878657762f695fa07",
+      "locale": "en-US",
       "sha256": "450ae35a94337981c10893cdbdab965be8206c4f725fc2411bf4c145cf0c3a3e"
+    },
+    "early-lesson-voices/science-2-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "637383d1be5866ff7bd6162e2dcbb73f257a679b0826baf878657762f695fa07",
+      "locale": "en-GB",
+      "sha256": "5590a0f8d0f68ef026f4411dfdef906feebfc45f051137080722d74fe19d9913"
     },
     "early-lesson-voices/science-2-ask-rafael.mp3": {
       "teacher": "Rafael",
       "source": "8b1ad7a14995a6a0cb9bf8034a963461504b70a6ecd439267a34dad7e89df28f",
+      "locale": "en-US",
       "sha256": "c0aa49696326d2585bad09e92d4bdec1217aff29f337310940888cdb042fbb23"
+    },
+    "early-lesson-voices/science-2-ask-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "8b1ad7a14995a6a0cb9bf8034a963461504b70a6ecd439267a34dad7e89df28f",
+      "locale": "en-GB",
+      "sha256": "bafb6162c116681fb93cb6da3b563e748ffd187a91882cbba0f94ddc7214c99c"
     },
     "early-lesson-voices/science-2-hint-rafael.mp3": {
       "teacher": "Rafael",
       "source": "a1d10e1b73005afa2a47602c48c7f6e378d52a0cf70d6a9f8ca2eaa7ab74e0e5",
+      "locale": "en-US",
       "sha256": "bb05c1c5243386e0e5bd711ff9488797dcd752cf861b9db47f62576071f93f85"
+    },
+    "early-lesson-voices/science-2-hint-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "a1d10e1b73005afa2a47602c48c7f6e378d52a0cf70d6a9f8ca2eaa7ab74e0e5",
+      "locale": "en-GB",
+      "sha256": "5bd35c970493d97850fe77474044b9a7e64fe73a23d5203b58bd4d54efb3954e"
     },
     "early-lesson-voices/science-2-explain-rafael.mp3": {
       "teacher": "Rafael",
       "source": "35fa8819e4c33f664a5d6867cb22dfdeef6280a0c7dfd3d432d21124a8464d83",
+      "locale": "en-US",
       "sha256": "8808b379312fe8c2199572f1ddb73f4d153e1e10fb657a98067b845e65946e2d"
+    },
+    "early-lesson-voices/science-2-explain-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "35fa8819e4c33f664a5d6867cb22dfdeef6280a0c7dfd3d432d21124a8464d83",
+      "locale": "en-GB",
+      "sha256": "b1a6940b1e5ed74c26ce070ddc0506a38e0c20b620660c5bec905c5512f93fd7"
     },
     "early-lesson-voices/science-2-first-rafael.mp3": {
       "teacher": "Rafael",
       "source": "d1ed7d404929fd54fadb25240888995f5ef92b9a706e36f17ed819f5bed73db9",
+      "locale": "en-US",
       "sha256": "e156e1d0532ea00044d2bdeb872f87b8bab017d780ea12020cb5a0c17ef5e69f"
+    },
+    "early-lesson-voices/science-2-first-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "d1ed7d404929fd54fadb25240888995f5ef92b9a706e36f17ed819f5bed73db9",
+      "locale": "en-GB",
+      "sha256": "cc21cb198340b87bbf2e8be76cf5343272baf4c0957c3f92aa9b2939784515df"
     },
     "early-lesson-voices/science-2-second-rafael.mp3": {
       "teacher": "Rafael",
       "source": "3d3b186731b1faa07c384664ff1a39a91adb500defdcd5e5f51d6070eeef6de2",
+      "locale": "en-US",
       "sha256": "5a09b71a99b2993ae93378bdf7ae878d594c7fd3cc548b17ad7dba24c57b43c5"
+    },
+    "early-lesson-voices/science-2-second-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "3d3b186731b1faa07c384664ff1a39a91adb500defdcd5e5f51d6070eeef6de2",
+      "locale": "en-GB",
+      "sha256": "f1f9337c61aaba78a83035b8c163e2f30b5798f13e4736bb8fdf984408eafad2"
     },
     "early-lesson-voices/science-3-rafael.mp3": {
       "teacher": "Rafael",
       "source": "d9e29e3ddcb1c5e057332ae801ca6682e2f0ac1501a8bb5953ca03803d777c2c",
+      "locale": "en-US",
       "sha256": "bacfe566ce6c70067a48b1f27b52fd63ffd7b619081a7796cb98b05401693762"
+    },
+    "early-lesson-voices/science-3-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "d9e29e3ddcb1c5e057332ae801ca6682e2f0ac1501a8bb5953ca03803d777c2c",
+      "locale": "en-GB",
+      "sha256": "012538cc56d10ba971a89a12314f9ffcc8220c8d4f27ef256fd7bad35274d051"
     },
     "early-lesson-voices/science-3-ask-rafael.mp3": {
       "teacher": "Rafael",
       "source": "8958a6c6e905ed3a8a4735aeafa88f7436a545901d5d6a0a6800b5577c4effed",
+      "locale": "en-US",
       "sha256": "d5ef451c9f8731b47ed7ff08d86a9b2119f215252ff5dc6b506c4f15c6aea838"
+    },
+    "early-lesson-voices/science-3-ask-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "8958a6c6e905ed3a8a4735aeafa88f7436a545901d5d6a0a6800b5577c4effed",
+      "locale": "en-GB",
+      "sha256": "6f7f2cad0b093314521622e7807503ae907105dc4173cc44d00ab97b9f494e4f"
     },
     "early-lesson-voices/science-3-hint-rafael.mp3": {
       "teacher": "Rafael",
       "source": "4dfed05bd31c29d285ebbea6845861e74acee8764a6c560907c2ca1512b49a88",
+      "locale": "en-US",
       "sha256": "93baf578e3da8296269f374f4081fb5ffcd92c8b9674ca5bdd4414011d4e6843"
+    },
+    "early-lesson-voices/science-3-hint-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "4dfed05bd31c29d285ebbea6845861e74acee8764a6c560907c2ca1512b49a88",
+      "locale": "en-GB",
+      "sha256": "7cfa9210cb442e573b43fdb8559fa1d1a77033b5de0e1de2d66aac94d4c54b3d"
     },
     "early-lesson-voices/science-3-explain-rafael.mp3": {
       "teacher": "Rafael",
       "source": "6b19ceec35f68ef445825a31310915ed0cc18e5a35c7298338590131850be594",
+      "locale": "en-US",
       "sha256": "1bea23d440d084b63356c024ec4c360f2e4b10fa9f7d8fe2067720cc644da2ea"
+    },
+    "early-lesson-voices/science-3-explain-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "6b19ceec35f68ef445825a31310915ed0cc18e5a35c7298338590131850be594",
+      "locale": "en-GB",
+      "sha256": "03a26d4ee9c98a5880e51890f6102f08bd1dfa6c8d890c271780f66aedf85e1c"
     },
     "early-lesson-voices/science-3-first-rafael.mp3": {
       "teacher": "Rafael",
       "source": "f9bdaa913be93a346a02e7024989fb247d63b7c070b181d2b4f0be388ec1822b",
+      "locale": "en-US",
       "sha256": "0faf5ef668c599725d47664093373a3f5165b338c092117b6c51ca47b032d216"
+    },
+    "early-lesson-voices/science-3-first-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "f9bdaa913be93a346a02e7024989fb247d63b7c070b181d2b4f0be388ec1822b",
+      "locale": "en-GB",
+      "sha256": "1f21b892f2b7e7883e92b682ef21a5dbd29b9e67ec3ddc7cbb9ea6975b9e6f52"
     },
     "early-lesson-voices/science-3-second-rafael.mp3": {
       "teacher": "Rafael",
       "source": "914470ea1938d9fe8adfac59b66c35f3a63d39361d874f1d671f167e6e625236",
+      "locale": "en-US",
       "sha256": "c9796130e5d3ee4ae1aa5b7de736aa8d935d018ab57fb42e628510ac64f87890"
+    },
+    "early-lesson-voices/science-3-second-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "914470ea1938d9fe8adfac59b66c35f3a63d39361d874f1d671f167e6e625236",
+      "locale": "en-GB",
+      "sha256": "14076452cebb9140e79d259072e6bd1f254a15e3096b6a16898729e84779712f"
     },
     "early-lesson-voices/physics-1-rafael.mp3": {
       "teacher": "Rafael",
       "source": "efe4cca2c242943b0981ca85cfea79d551b4ed34eaae3ebdce60aeaa87866136",
+      "locale": "en-US",
       "sha256": "be46b6b0e0250f80134801bc3536b25662bf2b458fe3cc35e4f87c7c3485274e"
+    },
+    "early-lesson-voices/physics-1-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "efe4cca2c242943b0981ca85cfea79d551b4ed34eaae3ebdce60aeaa87866136",
+      "locale": "en-GB",
+      "sha256": "6a457c16564de34dcf95a9b28c7fed254a4f1562d7b1124104279789d26076fe"
     },
     "early-lesson-voices/physics-1-ask-rafael.mp3": {
       "teacher": "Rafael",
       "source": "33bac97b0e8656004e924152ca51f0eb8ba44835520ff23309868bf14ae00793",
+      "locale": "en-US",
       "sha256": "c1a192156a2a0e9c7e7a51a843c5b1b4768576c70e2914092b3cf63c2eb100aa"
+    },
+    "early-lesson-voices/physics-1-ask-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "33bac97b0e8656004e924152ca51f0eb8ba44835520ff23309868bf14ae00793",
+      "locale": "en-GB",
+      "sha256": "fe11031d111baea098c3cffe6e74e84b8c0dfdde5e25fb497256d3d523b3ccbc"
     },
     "early-lesson-voices/physics-1-hint-rafael.mp3": {
       "teacher": "Rafael",
       "source": "e3a0e0042162e3185081ee64cf9083019507ddf56fdd11e75f56cc0b3d591284",
+      "locale": "en-US",
       "sha256": "f403bc0739f72beeabbd14edfc494d876a973389f4ec46c852cca4f08355f138"
+    },
+    "early-lesson-voices/physics-1-hint-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "e3a0e0042162e3185081ee64cf9083019507ddf56fdd11e75f56cc0b3d591284",
+      "locale": "en-GB",
+      "sha256": "62b79d0a6aa5a3f5517eb675129839f29e9bf379885e193ecc54130fc928fd8b"
     },
     "early-lesson-voices/physics-1-explain-rafael.mp3": {
       "teacher": "Rafael",
       "source": "51e1b14a613cf18780ce4c1689ff7d28768f92101b6b049780320f7ec5ad813d",
+      "locale": "en-US",
       "sha256": "4fe644734496e30110b5cd43856a40dadcdba169dbc9181301b481c93e63f39a"
+    },
+    "early-lesson-voices/physics-1-explain-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "51e1b14a613cf18780ce4c1689ff7d28768f92101b6b049780320f7ec5ad813d",
+      "locale": "en-GB",
+      "sha256": "da2ce6c755d0cf68b0d2ac3919150bdd6bc32aea80ec4fd76ba1a5eeba5304f6"
     },
     "early-lesson-voices/physics-1-first-rafael.mp3": {
       "teacher": "Rafael",
       "source": "4768fc33afdf57544669d9c0f9ac5c576c2aa021ae1eb18ec46a36fe7a8ca92d",
+      "locale": "en-US",
       "sha256": "eac9e376238802b9b308a69951a2b64445cc25147b7a5e682059ff45e78ce13b"
+    },
+    "early-lesson-voices/physics-1-first-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "4768fc33afdf57544669d9c0f9ac5c576c2aa021ae1eb18ec46a36fe7a8ca92d",
+      "locale": "en-GB",
+      "sha256": "c522d7074812f580c67c8bc94366fb89369eb2f15bdc8b0dac7021a291c35feb"
     },
     "early-lesson-voices/physics-1-second-rafael.mp3": {
       "teacher": "Rafael",
       "source": "6f723828eb5b9307ce604b147ad0d15120debfc72fde65e10135361afbe1f129",
+      "locale": "en-US",
       "sha256": "9b5986de74419f00f1654c9d7861cb123db28d522cb7c43087a92d6ff1926658"
+    },
+    "early-lesson-voices/physics-1-second-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "6f723828eb5b9307ce604b147ad0d15120debfc72fde65e10135361afbe1f129",
+      "locale": "en-GB",
+      "sha256": "e9653b6ff3357dea8ffe6deaefbd56a75aa542fab3d401d5ce97e6069a4a349b"
     },
     "early-lesson-voices/physics-2-rafael.mp3": {
       "teacher": "Rafael",
       "source": "49adf6529dc53d1e09aae3ef75a87818e15dd6f01f3b76d69559e4a568750f1d",
+      "locale": "en-US",
       "sha256": "2f8feb31066b0b3bbe0418fcee140faf0f9f1225442b028fdfb85263c21ad673"
+    },
+    "early-lesson-voices/physics-2-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "49adf6529dc53d1e09aae3ef75a87818e15dd6f01f3b76d69559e4a568750f1d",
+      "locale": "en-GB",
+      "sha256": "8655fbdab799f9c16ab855454740dad9433b9ffb950d27f49ccee49aec05c003"
     },
     "early-lesson-voices/physics-2-ask-rafael.mp3": {
       "teacher": "Rafael",
       "source": "eb974cdf16b23b4a5a5a9b20692d9f29c13459cf654420be7bed2b4121e51eac",
+      "locale": "en-US",
       "sha256": "b968ada372a6b5beefb22a0d9f6bec3ba23ce41105477faba8f03821f6fcd5ca"
+    },
+    "early-lesson-voices/physics-2-ask-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "eb974cdf16b23b4a5a5a9b20692d9f29c13459cf654420be7bed2b4121e51eac",
+      "locale": "en-GB",
+      "sha256": "4eb63ea7ac8fdd2507caf8454df53cce35197cb658aa5af9a46a15dc8188415c"
     },
     "early-lesson-voices/physics-2-hint-rafael.mp3": {
       "teacher": "Rafael",
       "source": "e4a130d0b53c5062c84e62c23336bb046f238f0c7189a3394653b8e363da8df4",
+      "locale": "en-US",
       "sha256": "dc233a3b014302fa48a5ed61beeab926255dd1969de9574b4ea12245e883f1da"
+    },
+    "early-lesson-voices/physics-2-hint-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "e4a130d0b53c5062c84e62c23336bb046f238f0c7189a3394653b8e363da8df4",
+      "locale": "en-GB",
+      "sha256": "f3891a0268b1e8408e4145ec404576d41b92be13f53d0ed85e76616b62ae05e4"
     },
     "early-lesson-voices/physics-2-explain-rafael.mp3": {
       "teacher": "Rafael",
       "source": "ebbde85d8945c227a46528f4e10a4e97eff9eb02265d56ea7d74b36a4b3b82ad",
+      "locale": "en-US",
       "sha256": "03060b1a660eac1ec7a05a7f27e28226712595c61589eed412d45bfe0fb8c9df"
+    },
+    "early-lesson-voices/physics-2-explain-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "ebbde85d8945c227a46528f4e10a4e97eff9eb02265d56ea7d74b36a4b3b82ad",
+      "locale": "en-GB",
+      "sha256": "85ce27a884b6c85d8694d6cca960d3506e38639d87045d535f051135b948765b"
     },
     "early-lesson-voices/physics-2-first-rafael.mp3": {
       "teacher": "Rafael",
       "source": "927394b1f83fea2f604ed6b0bd2399f73b694e5eb84e007f1e822582d4603627",
+      "locale": "en-US",
       "sha256": "6e8d4254b2f6c189609dc07c6cfb108766cabcfa67de398852805a548be931c4"
+    },
+    "early-lesson-voices/physics-2-first-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "927394b1f83fea2f604ed6b0bd2399f73b694e5eb84e007f1e822582d4603627",
+      "locale": "en-GB",
+      "sha256": "8c28244ce833249bbfd119be86b6b806f4a1fde6baeabf5003c9b6babbf09f23"
     },
     "early-lesson-voices/physics-2-second-rafael.mp3": {
       "teacher": "Rafael",
       "source": "c96e47a8a59390a566b8594b76f9b274ceb86e9fdbd62a6d4b9267fc357dd323",
+      "locale": "en-US",
       "sha256": "c129db4e213a28647be6312ce22e8b581bdddb7fbbc69aa6cb0ca3b59e3b7bbd"
+    },
+    "early-lesson-voices/physics-2-second-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "c96e47a8a59390a566b8594b76f9b274ceb86e9fdbd62a6d4b9267fc357dd323",
+      "locale": "en-GB",
+      "sha256": "82b3d04ccf30903f9cc1f562234595194706d76fc65c74117e46bf36e121d126"
     },
     "early-lesson-voices/physics-3-rafael.mp3": {
       "teacher": "Rafael",
       "source": "394e97fed551b52675f84f509989af4cd338d045fbc2b44f8509ada702cd7850",
+      "locale": "en-US",
       "sha256": "8f1afdcf7a339a2c03b122a1db639aedd55990f5815a2b88d35f091a39d446ba"
+    },
+    "early-lesson-voices/physics-3-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "394e97fed551b52675f84f509989af4cd338d045fbc2b44f8509ada702cd7850",
+      "locale": "en-GB",
+      "sha256": "f105d3cbd5e6d312b5b5d7315dae135633dde14b9391b217b0cfd8471fd8905f"
     },
     "early-lesson-voices/physics-3-ask-rafael.mp3": {
       "teacher": "Rafael",
       "source": "f046f7aca302da0099f07fdfc1515c4a57c30bcc57ac55e47db6c069267ab523",
+      "locale": "en-US",
       "sha256": "6cc2af6bed56186edb690b8f047756c750185ca0764897825efbd40f221c086d"
+    },
+    "early-lesson-voices/physics-3-ask-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "f046f7aca302da0099f07fdfc1515c4a57c30bcc57ac55e47db6c069267ab523",
+      "locale": "en-GB",
+      "sha256": "7b7156faa7206ddfebcbe9b56491dde79fc3c05a6eaf8bd02abc40d0e30baf11"
     },
     "early-lesson-voices/physics-3-hint-rafael.mp3": {
       "teacher": "Rafael",
       "source": "9ed5cfc985062db793a34a2d4290a9a3a7771922378add1e783c908cc61b4420",
+      "locale": "en-US",
       "sha256": "ada51032aa59dcb169e7ddfea878b213f6e432e6dafd0e99408d1b079915dfa2"
+    },
+    "early-lesson-voices/physics-3-hint-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "9ed5cfc985062db793a34a2d4290a9a3a7771922378add1e783c908cc61b4420",
+      "locale": "en-GB",
+      "sha256": "62fe5859c064b5b44be175b3066df34010f0cfd02b1871461a8c898acb10556d"
     },
     "early-lesson-voices/physics-3-explain-rafael.mp3": {
       "teacher": "Rafael",
       "source": "1d763bf7651b6354c25dcca76b64e9492a3168d5d86c6c1e4bec1ae14c634a24",
+      "locale": "en-US",
       "sha256": "2b6d525af70d656694645be0489006b577ebb9e30e2e46e5cef3da3b6f65e696"
+    },
+    "early-lesson-voices/physics-3-explain-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "1d763bf7651b6354c25dcca76b64e9492a3168d5d86c6c1e4bec1ae14c634a24",
+      "locale": "en-GB",
+      "sha256": "e563d1d65f22d206e115a686f83687b064a247412d9b49915d9971c0648a37d8"
     },
     "early-lesson-voices/physics-3-first-rafael.mp3": {
       "teacher": "Rafael",
       "source": "fe75cdee5f1f8e0e11af23b88dc455acf9d7290b437170ecc54eabc8278d17a2",
+      "locale": "en-US",
       "sha256": "e398201c9a57e6d835363f487ce0d29c8d59acf448db1f495447effc0aba4d34"
+    },
+    "early-lesson-voices/physics-3-first-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "fe75cdee5f1f8e0e11af23b88dc455acf9d7290b437170ecc54eabc8278d17a2",
+      "locale": "en-GB",
+      "sha256": "21ffc2458b56a5a94400bf2830186bfc896bedee3b376cf343a2d0c7b5f7cc99"
     },
     "early-lesson-voices/physics-3-second-rafael.mp3": {
       "teacher": "Rafael",
       "source": "324707d6d2d95c4aacc8a9e2b8ec6c33b1f47de6aa32722c56143fced5de23ba",
+      "locale": "en-US",
       "sha256": "24abaf887a689c08d230bb5cd1cfcdebe764524992c8ff85e70da2555db0067c"
+    },
+    "early-lesson-voices/physics-3-second-rafael-en-gb.mp3": {
+      "teacher": "Rafael",
+      "source": "324707d6d2d95c4aacc8a9e2b8ec6c33b1f47de6aa32722c56143fced5de23ba",
+      "locale": "en-GB",
+      "sha256": "98365b7ae1d1db7487323897f37df0ec2bf0a445f40030a14630e0ba0c5606f6"
     },
     "voices/alex.mp3": {
       "teacher": "Alex",
@@ -8747,182 +10259,434 @@
     "early-lesson-voices/science-1-alex.mp3": {
       "teacher": "Alex",
       "source": "971ec41c29b998059a6f70bcb3b9948e4ad51452cb814346cb888b6d7b520955",
+      "locale": "en-GB",
       "sha256": "45653d8dc66a7cb7c2e45caf126331072cdb8dd58babea77578d80d9c309f3a4"
+    },
+    "early-lesson-voices/science-1-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "971ec41c29b998059a6f70bcb3b9948e4ad51452cb814346cb888b6d7b520955",
+      "locale": "en-US",
+      "sha256": "0147c8faeed3599d3824cf089ca88bd0cb873eeedbb5974b263e3f338a80fa52"
     },
     "early-lesson-voices/science-1-ask-alex.mp3": {
       "teacher": "Alex",
       "source": "c919f83f1eee9da778f2b70d264c4b3ed835599e542e5838f8e4dff1a3229484",
+      "locale": "en-GB",
       "sha256": "fbbc6812fe05a2e52708a70612f2960ff0e7a7854de9279972b9433346320768"
+    },
+    "early-lesson-voices/science-1-ask-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "c919f83f1eee9da778f2b70d264c4b3ed835599e542e5838f8e4dff1a3229484",
+      "locale": "en-US",
+      "sha256": "b60d8b9e6ecd1ef29ccd2014ab6b1ace1da75309b9fe68adc3ba058548c46308"
     },
     "early-lesson-voices/science-1-hint-alex.mp3": {
       "teacher": "Alex",
       "source": "b0bdc542e5d25b10ff96abf136ba3122db4e7bd3e49e380c65551ee7039d3180",
+      "locale": "en-GB",
       "sha256": "8d22c6ca5f821ac1ee12615fe27b1f834488b91361736688aafc74e6f4e59566"
+    },
+    "early-lesson-voices/science-1-hint-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "b0bdc542e5d25b10ff96abf136ba3122db4e7bd3e49e380c65551ee7039d3180",
+      "locale": "en-US",
+      "sha256": "5755537586b71dc48c0b60100fa134815119161023ce9eb716ee88329be118a7"
     },
     "early-lesson-voices/science-1-explain-alex.mp3": {
       "teacher": "Alex",
       "source": "54905fb2e02acba5d3b168d1af6aa2a8962d6fcb771627b9cc00a91cc28ecff3",
+      "locale": "en-GB",
       "sha256": "f99852b8c3850fc63a09e98781dc35e7c856d3b53c34d536e9e0cbaa6ab9c1ea"
+    },
+    "early-lesson-voices/science-1-explain-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "54905fb2e02acba5d3b168d1af6aa2a8962d6fcb771627b9cc00a91cc28ecff3",
+      "locale": "en-US",
+      "sha256": "69a815fd861411c6ad9137b6353f4de6a22dd7bbe0d4752d872be8ed06e62cda"
     },
     "early-lesson-voices/science-1-first-alex.mp3": {
       "teacher": "Alex",
       "source": "ba87e6eda146668a7cee85d40313b14b7775a267ad987a3bc2069400124eaad5",
+      "locale": "en-GB",
       "sha256": "720b25ede6615b5cead32d81d33a1f307b1f7957f433c4232988615785081e1c"
+    },
+    "early-lesson-voices/science-1-first-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "ba87e6eda146668a7cee85d40313b14b7775a267ad987a3bc2069400124eaad5",
+      "locale": "en-US",
+      "sha256": "5faf683d4874cae0eccaed2c8bc415cafe51e4f8151b8a1ca9577a7b910d8290"
     },
     "early-lesson-voices/science-1-second-alex.mp3": {
       "teacher": "Alex",
       "source": "81de6be4c25cf6f8f6fda1537ded8880bb32be44f5d41877b22cb23663e9ee77",
+      "locale": "en-GB",
       "sha256": "88d33a91ae6a0774eeecc8127eba95ac22972bae0aeb47a86dd7683ade66748a"
+    },
+    "early-lesson-voices/science-1-second-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "81de6be4c25cf6f8f6fda1537ded8880bb32be44f5d41877b22cb23663e9ee77",
+      "locale": "en-US",
+      "sha256": "c518a84331412270188fcb3bd3037a57d0461b0b05e1d04410d856dd112f88b5"
     },
     "early-lesson-voices/science-2-alex.mp3": {
       "teacher": "Alex",
       "source": "637383d1be5866ff7bd6162e2dcbb73f257a679b0826baf878657762f695fa07",
+      "locale": "en-GB",
       "sha256": "7565f898f765ce382cc8fc888fda362098be9864db203b2976228d2bd672068c"
+    },
+    "early-lesson-voices/science-2-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "637383d1be5866ff7bd6162e2dcbb73f257a679b0826baf878657762f695fa07",
+      "locale": "en-US",
+      "sha256": "9551b74aa91dbb773c637d1bf6465da38645ae6ceb5f520c57b922ad4d6e9173"
     },
     "early-lesson-voices/science-2-ask-alex.mp3": {
       "teacher": "Alex",
       "source": "8b1ad7a14995a6a0cb9bf8034a963461504b70a6ecd439267a34dad7e89df28f",
+      "locale": "en-GB",
       "sha256": "1703771cc740526cfe467bf7010cfdb977a7edcc398802c0b836404f874ee9f6"
+    },
+    "early-lesson-voices/science-2-ask-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "8b1ad7a14995a6a0cb9bf8034a963461504b70a6ecd439267a34dad7e89df28f",
+      "locale": "en-US",
+      "sha256": "96a97b4df66f2588680779c14d501540bfc60f8fa2bb53c3d7098baf6fda405c"
     },
     "early-lesson-voices/science-2-hint-alex.mp3": {
       "teacher": "Alex",
       "source": "a1d10e1b73005afa2a47602c48c7f6e378d52a0cf70d6a9f8ca2eaa7ab74e0e5",
+      "locale": "en-GB",
       "sha256": "dcf4e0352761b07d34246ce8afd45a534ed967539b547ef710957615b0526f68"
+    },
+    "early-lesson-voices/science-2-hint-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "a1d10e1b73005afa2a47602c48c7f6e378d52a0cf70d6a9f8ca2eaa7ab74e0e5",
+      "locale": "en-US",
+      "sha256": "4d4d4e66cf6ea70add746d1831ba7922cc3abc014fb316f40fa4529ac99d3138"
     },
     "early-lesson-voices/science-2-explain-alex.mp3": {
       "teacher": "Alex",
       "source": "35fa8819e4c33f664a5d6867cb22dfdeef6280a0c7dfd3d432d21124a8464d83",
+      "locale": "en-GB",
       "sha256": "d45f3d01a4615a9a0f8fc8f81333349a40c0be656471d9afb10fea4f14e03a2a"
+    },
+    "early-lesson-voices/science-2-explain-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "35fa8819e4c33f664a5d6867cb22dfdeef6280a0c7dfd3d432d21124a8464d83",
+      "locale": "en-US",
+      "sha256": "8046c8fc9df560c8553d6e4be17da17c92663194318efa12f561584bea638408"
     },
     "early-lesson-voices/science-2-first-alex.mp3": {
       "teacher": "Alex",
       "source": "d1ed7d404929fd54fadb25240888995f5ef92b9a706e36f17ed819f5bed73db9",
+      "locale": "en-GB",
       "sha256": "2cba58259bee576c82056a01b1df979e7e87901afcc4f82c50297e06eb5058fe"
+    },
+    "early-lesson-voices/science-2-first-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "d1ed7d404929fd54fadb25240888995f5ef92b9a706e36f17ed819f5bed73db9",
+      "locale": "en-US",
+      "sha256": "7e1d93d9edc5be3c69367ea9f886ad4a0803894721de7b63734a7899d4a2dc22"
     },
     "early-lesson-voices/science-2-second-alex.mp3": {
       "teacher": "Alex",
       "source": "3d3b186731b1faa07c384664ff1a39a91adb500defdcd5e5f51d6070eeef6de2",
+      "locale": "en-GB",
       "sha256": "0d93f8d634f9a8e7d5646a30f348db780589e9746169bab1f19144075cd60f40"
+    },
+    "early-lesson-voices/science-2-second-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "3d3b186731b1faa07c384664ff1a39a91adb500defdcd5e5f51d6070eeef6de2",
+      "locale": "en-US",
+      "sha256": "706549760ff2b3269ca3d0ec306f34cbf51c6317131793312e2b7672e48e8bba"
     },
     "early-lesson-voices/science-3-alex.mp3": {
       "teacher": "Alex",
       "source": "d9e29e3ddcb1c5e057332ae801ca6682e2f0ac1501a8bb5953ca03803d777c2c",
+      "locale": "en-GB",
       "sha256": "5797a08c40bc892ee9431fe47f8901ad48666e25789eb66881006dc28d973cf8"
+    },
+    "early-lesson-voices/science-3-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "d9e29e3ddcb1c5e057332ae801ca6682e2f0ac1501a8bb5953ca03803d777c2c",
+      "locale": "en-US",
+      "sha256": "fab3fa7492a633863f6602abf5bc22cb6811545fc5f6499c7086a387fbde2dfe"
     },
     "early-lesson-voices/science-3-ask-alex.mp3": {
       "teacher": "Alex",
       "source": "8958a6c6e905ed3a8a4735aeafa88f7436a545901d5d6a0a6800b5577c4effed",
+      "locale": "en-GB",
       "sha256": "12d6021a50f515ce8d105d7cb8f0cf5f8d89aa6675d94b1e6575e7fbc5467a47"
+    },
+    "early-lesson-voices/science-3-ask-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "8958a6c6e905ed3a8a4735aeafa88f7436a545901d5d6a0a6800b5577c4effed",
+      "locale": "en-US",
+      "sha256": "1114b94cbb6a8ce472221d0c0aac112e414ae4029780aa9e8435fecaa9ec6568"
     },
     "early-lesson-voices/science-3-hint-alex.mp3": {
       "teacher": "Alex",
       "source": "4dfed05bd31c29d285ebbea6845861e74acee8764a6c560907c2ca1512b49a88",
+      "locale": "en-GB",
       "sha256": "360a82ea1e9318c5117dbfd2cc843461137348086875cfa4ce5670a46fb56379"
+    },
+    "early-lesson-voices/science-3-hint-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "4dfed05bd31c29d285ebbea6845861e74acee8764a6c560907c2ca1512b49a88",
+      "locale": "en-US",
+      "sha256": "13abec07ca317fffe8083635666647333c9a3716ff73da2e43a2fb602892f801"
     },
     "early-lesson-voices/science-3-explain-alex.mp3": {
       "teacher": "Alex",
       "source": "6b19ceec35f68ef445825a31310915ed0cc18e5a35c7298338590131850be594",
+      "locale": "en-GB",
       "sha256": "5e5ba0cf75b0c762342d6857bdf2c76a4799a5183ae987a457f6c8780dd92442"
+    },
+    "early-lesson-voices/science-3-explain-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "6b19ceec35f68ef445825a31310915ed0cc18e5a35c7298338590131850be594",
+      "locale": "en-US",
+      "sha256": "881d475502882809ab99dd07ce7dd081ea62ba14da96ed9a8aa2bf6d4d3f4fc8"
     },
     "early-lesson-voices/science-3-first-alex.mp3": {
       "teacher": "Alex",
       "source": "f9bdaa913be93a346a02e7024989fb247d63b7c070b181d2b4f0be388ec1822b",
+      "locale": "en-GB",
       "sha256": "5a08471bdc596a8f445f087284cc15aa002db6ac510edee9b9463c2c7411401b"
+    },
+    "early-lesson-voices/science-3-first-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "f9bdaa913be93a346a02e7024989fb247d63b7c070b181d2b4f0be388ec1822b",
+      "locale": "en-US",
+      "sha256": "8318713b283c8c5b0eb63af395230a185fbf24f38080d0da7c345d0a0a0a7785"
     },
     "early-lesson-voices/science-3-second-alex.mp3": {
       "teacher": "Alex",
       "source": "914470ea1938d9fe8adfac59b66c35f3a63d39361d874f1d671f167e6e625236",
+      "locale": "en-GB",
       "sha256": "406a69ac10e16459b4aca6a1375e4ac00a7bcf5fa97fb32fb93842af0e38708e"
+    },
+    "early-lesson-voices/science-3-second-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "914470ea1938d9fe8adfac59b66c35f3a63d39361d874f1d671f167e6e625236",
+      "locale": "en-US",
+      "sha256": "cc25c1814dee328f7139058e61f0c32d1e8a5ffca2510f6597b59ceffa64014e"
     },
     "early-lesson-voices/physics-1-alex.mp3": {
       "teacher": "Alex",
       "source": "efe4cca2c242943b0981ca85cfea79d551b4ed34eaae3ebdce60aeaa87866136",
+      "locale": "en-GB",
       "sha256": "e98833aedefd03c4ed882a88f7aedb40891d7a7e0b598319fd949b65a4cc9289"
+    },
+    "early-lesson-voices/physics-1-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "efe4cca2c242943b0981ca85cfea79d551b4ed34eaae3ebdce60aeaa87866136",
+      "locale": "en-US",
+      "sha256": "d7ac3a0acc2727dcd18d5447e62bf917b8e08ab39227e7807d8a43abce385e23"
     },
     "early-lesson-voices/physics-1-ask-alex.mp3": {
       "teacher": "Alex",
       "source": "33bac97b0e8656004e924152ca51f0eb8ba44835520ff23309868bf14ae00793",
+      "locale": "en-GB",
       "sha256": "5149e201b64d0a0f8816b978879df11f996c461bebcfb4529ff963351fca7677"
+    },
+    "early-lesson-voices/physics-1-ask-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "33bac97b0e8656004e924152ca51f0eb8ba44835520ff23309868bf14ae00793",
+      "locale": "en-US",
+      "sha256": "302b1c8f46fa4807365bb8832578d89b1a66b30d63ee36e48a296e8b8acde6ec"
     },
     "early-lesson-voices/physics-1-hint-alex.mp3": {
       "teacher": "Alex",
       "source": "e3a0e0042162e3185081ee64cf9083019507ddf56fdd11e75f56cc0b3d591284",
+      "locale": "en-GB",
       "sha256": "d3f8fcad06e2f301d16fcbf0b7a2eb8bd07050d691f80a61aacd8297315be33e"
+    },
+    "early-lesson-voices/physics-1-hint-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "e3a0e0042162e3185081ee64cf9083019507ddf56fdd11e75f56cc0b3d591284",
+      "locale": "en-US",
+      "sha256": "592be3e3d2541bc2d5a46875db55b558524832829a49ffda94867783b7a2fe73"
     },
     "early-lesson-voices/physics-1-explain-alex.mp3": {
       "teacher": "Alex",
       "source": "51e1b14a613cf18780ce4c1689ff7d28768f92101b6b049780320f7ec5ad813d",
+      "locale": "en-GB",
       "sha256": "48a20befbcd914eaba47e60199e77167e489e29db3c54c4c5b2d071b23d2e44d"
+    },
+    "early-lesson-voices/physics-1-explain-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "51e1b14a613cf18780ce4c1689ff7d28768f92101b6b049780320f7ec5ad813d",
+      "locale": "en-US",
+      "sha256": "99cdac5ff8b8e476e5e56b4f41a311f36e662a2da2741d50edfeb506299a2278"
     },
     "early-lesson-voices/physics-1-first-alex.mp3": {
       "teacher": "Alex",
       "source": "4768fc33afdf57544669d9c0f9ac5c576c2aa021ae1eb18ec46a36fe7a8ca92d",
+      "locale": "en-GB",
       "sha256": "388c8231351cc2b3c1372e2c1043c4c7dcdff29c0ecd8923d98177cf3e7a8af8"
+    },
+    "early-lesson-voices/physics-1-first-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "4768fc33afdf57544669d9c0f9ac5c576c2aa021ae1eb18ec46a36fe7a8ca92d",
+      "locale": "en-US",
+      "sha256": "f13b92246bcf6e67be9365c9db1c2b1f1c6756a85d2cf4722e744dd6731ccf00"
     },
     "early-lesson-voices/physics-1-second-alex.mp3": {
       "teacher": "Alex",
       "source": "6f723828eb5b9307ce604b147ad0d15120debfc72fde65e10135361afbe1f129",
+      "locale": "en-GB",
       "sha256": "eac11cf40d91f543df6296d1bc637f3b37e9d10704fcafa0e29632d9ad204bf3"
+    },
+    "early-lesson-voices/physics-1-second-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "6f723828eb5b9307ce604b147ad0d15120debfc72fde65e10135361afbe1f129",
+      "locale": "en-US",
+      "sha256": "19d085e40c84d48f3dce1a916fd36096214c0742900cba7a2191e48c98e53303"
     },
     "early-lesson-voices/physics-2-alex.mp3": {
       "teacher": "Alex",
       "source": "49adf6529dc53d1e09aae3ef75a87818e15dd6f01f3b76d69559e4a568750f1d",
+      "locale": "en-GB",
       "sha256": "d5adb7b6f73082c5882bf178a8686f6a790ee89141cdb10ec5a1386ca3151e5e"
+    },
+    "early-lesson-voices/physics-2-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "49adf6529dc53d1e09aae3ef75a87818e15dd6f01f3b76d69559e4a568750f1d",
+      "locale": "en-US",
+      "sha256": "4e5cd8259bc393b42b99bf8abfbd7dc2f779e1063686d4a35e6ec8d640c806a3"
     },
     "early-lesson-voices/physics-2-ask-alex.mp3": {
       "teacher": "Alex",
       "source": "eb974cdf16b23b4a5a5a9b20692d9f29c13459cf654420be7bed2b4121e51eac",
+      "locale": "en-GB",
       "sha256": "6a4b5a69da614e3b8a19c3c3c41fbe8754d7ea8c1fd81eea11295ed00b74d2f7"
+    },
+    "early-lesson-voices/physics-2-ask-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "eb974cdf16b23b4a5a5a9b20692d9f29c13459cf654420be7bed2b4121e51eac",
+      "locale": "en-US",
+      "sha256": "c6b23b67e6ebb3fd72dd6b8c72628e759e8ef919f6adf2fba6f5d91edcf03a31"
     },
     "early-lesson-voices/physics-2-hint-alex.mp3": {
       "teacher": "Alex",
       "source": "e4a130d0b53c5062c84e62c23336bb046f238f0c7189a3394653b8e363da8df4",
+      "locale": "en-GB",
       "sha256": "1fe8041b4dfc7734da12aab21eb752c2d45073d2fc1d3ffd4ee6933326350719"
+    },
+    "early-lesson-voices/physics-2-hint-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "e4a130d0b53c5062c84e62c23336bb046f238f0c7189a3394653b8e363da8df4",
+      "locale": "en-US",
+      "sha256": "2636c407321bfdbec92ffe34732cc085fad598833a86de50589eed3f8ffa2e4d"
     },
     "early-lesson-voices/physics-2-explain-alex.mp3": {
       "teacher": "Alex",
       "source": "ebbde85d8945c227a46528f4e10a4e97eff9eb02265d56ea7d74b36a4b3b82ad",
+      "locale": "en-GB",
       "sha256": "cddb3ac18a067753ef92fa1fffe638ed965eaada0b6f1250cce9a341b6f1b636"
+    },
+    "early-lesson-voices/physics-2-explain-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "ebbde85d8945c227a46528f4e10a4e97eff9eb02265d56ea7d74b36a4b3b82ad",
+      "locale": "en-US",
+      "sha256": "b143f1613bb0484a64e48dc76a1aa09d4e99cc0a3a257b0236bd1cd97b353e48"
     },
     "early-lesson-voices/physics-2-first-alex.mp3": {
       "teacher": "Alex",
       "source": "927394b1f83fea2f604ed6b0bd2399f73b694e5eb84e007f1e822582d4603627",
+      "locale": "en-GB",
       "sha256": "1a6bfc96d1620894ae9f49df1a3a3691eb4ce98678dba6aa28ef14fb64cfab6c"
+    },
+    "early-lesson-voices/physics-2-first-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "927394b1f83fea2f604ed6b0bd2399f73b694e5eb84e007f1e822582d4603627",
+      "locale": "en-US",
+      "sha256": "842b20f4e72c8f59076db869b4a6dcc03e02d4387ad62f836b3f456599419a97"
     },
     "early-lesson-voices/physics-2-second-alex.mp3": {
       "teacher": "Alex",
       "source": "c96e47a8a59390a566b8594b76f9b274ceb86e9fdbd62a6d4b9267fc357dd323",
+      "locale": "en-GB",
       "sha256": "b66a19c9c040b470e977624f0d2820dd52d30d35106b0278fb1a88c183d83914"
+    },
+    "early-lesson-voices/physics-2-second-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "c96e47a8a59390a566b8594b76f9b274ceb86e9fdbd62a6d4b9267fc357dd323",
+      "locale": "en-US",
+      "sha256": "ace772f5b06d1591eb0297eb132e51e005facb8252392c2d4beb52c0999ce9b9"
     },
     "early-lesson-voices/physics-3-alex.mp3": {
       "teacher": "Alex",
       "source": "394e97fed551b52675f84f509989af4cd338d045fbc2b44f8509ada702cd7850",
+      "locale": "en-GB",
       "sha256": "759b2551c8c603f5537080400c383c815a579e1a36824fe208a3c8c216dd24a0"
+    },
+    "early-lesson-voices/physics-3-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "394e97fed551b52675f84f509989af4cd338d045fbc2b44f8509ada702cd7850",
+      "locale": "en-US",
+      "sha256": "41a3d6704bbf0fd05c0b48c2548e7ec29a4fb73ba6344bc611a6b721c503fe95"
     },
     "early-lesson-voices/physics-3-ask-alex.mp3": {
       "teacher": "Alex",
       "source": "f046f7aca302da0099f07fdfc1515c4a57c30bcc57ac55e47db6c069267ab523",
+      "locale": "en-GB",
       "sha256": "7d7308f94d160620a57ec89b3dee19be2f082230178fd98847f84df0602a12c3"
+    },
+    "early-lesson-voices/physics-3-ask-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "f046f7aca302da0099f07fdfc1515c4a57c30bcc57ac55e47db6c069267ab523",
+      "locale": "en-US",
+      "sha256": "f8bb07d39461acb081d2f3e276ca8b6f59cb1444f37d894bdf8b70863c74f3e6"
     },
     "early-lesson-voices/physics-3-hint-alex.mp3": {
       "teacher": "Alex",
       "source": "9ed5cfc985062db793a34a2d4290a9a3a7771922378add1e783c908cc61b4420",
+      "locale": "en-GB",
       "sha256": "4bb9ca90e884befba19a93286c7f3fcb040410b4c3dbf1144cb6b3495f652803"
+    },
+    "early-lesson-voices/physics-3-hint-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "9ed5cfc985062db793a34a2d4290a9a3a7771922378add1e783c908cc61b4420",
+      "locale": "en-US",
+      "sha256": "449e7f3395a6e870f47d6b7adf8640f1bf2dd1a472c5f8ea7f37d76e6fcab43c"
     },
     "early-lesson-voices/physics-3-explain-alex.mp3": {
       "teacher": "Alex",
       "source": "1d763bf7651b6354c25dcca76b64e9492a3168d5d86c6c1e4bec1ae14c634a24",
+      "locale": "en-GB",
       "sha256": "6d5b7c14d2037f95aa9a45b9fdeb8e7c4a7ce8119f774db1628612d939df1c0d"
+    },
+    "early-lesson-voices/physics-3-explain-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "1d763bf7651b6354c25dcca76b64e9492a3168d5d86c6c1e4bec1ae14c634a24",
+      "locale": "en-US",
+      "sha256": "f63757bd1aab05ce891fcbf1dea05d90a6f65a31ebef2301156438ef16e7e0fc"
     },
     "early-lesson-voices/physics-3-first-alex.mp3": {
       "teacher": "Alex",
       "source": "fe75cdee5f1f8e0e11af23b88dc455acf9d7290b437170ecc54eabc8278d17a2",
+      "locale": "en-GB",
       "sha256": "2ea4e1394e4a3df751a7889fddef2b9df913b3561fc24ccb09c56da94c0393da"
+    },
+    "early-lesson-voices/physics-3-first-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "fe75cdee5f1f8e0e11af23b88dc455acf9d7290b437170ecc54eabc8278d17a2",
+      "locale": "en-US",
+      "sha256": "285a20aa3413c2c73e228872ba619f93ec23cfb05b794bf1b0eabf5929b0b2b9"
     },
     "early-lesson-voices/physics-3-second-alex.mp3": {
       "teacher": "Alex",
       "source": "324707d6d2d95c4aacc8a9e2b8ec6c33b1f47de6aa32722c56143fced5de23ba",
+      "locale": "en-GB",
       "sha256": "34454ea298298416cf67f08f450fbf0d545185579892144a870f649dcaeb6b62"
+    },
+    "early-lesson-voices/physics-3-second-alex-en-us.mp3": {
+      "teacher": "Alex",
+      "source": "324707d6d2d95c4aacc8a9e2b8ec6c33b1f47de6aa32722c56143fced5de23ba",
+      "locale": "en-US",
+      "sha256": "29f850027236219d09a97634416d7b6016c0f64b52ce02b79595451951da49f2"
     },
     "voices/elena.mp3": {
       "teacher": "Elena",
@@ -8939,182 +10703,434 @@
     "early-lesson-voices/science-1-elena.mp3": {
       "teacher": "Elena",
       "source": "971ec41c29b998059a6f70bcb3b9948e4ad51452cb814346cb888b6d7b520955",
+      "locale": "en-US",
       "sha256": "46d93fdbad544cb235c276384a480c3f32c051099bc3364fbc693fed271eb234"
+    },
+    "early-lesson-voices/science-1-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "971ec41c29b998059a6f70bcb3b9948e4ad51452cb814346cb888b6d7b520955",
+      "locale": "en-GB",
+      "sha256": "02bad97260138d82aa3f9fdd25141a18343c42749e4ad541c2e50fccd0fd7868"
     },
     "early-lesson-voices/science-1-ask-elena.mp3": {
       "teacher": "Elena",
       "source": "c919f83f1eee9da778f2b70d264c4b3ed835599e542e5838f8e4dff1a3229484",
+      "locale": "en-US",
       "sha256": "db368550f6cb1595d2675fdee7a41eb61265d2041276da819227584c430ac31a"
+    },
+    "early-lesson-voices/science-1-ask-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "c919f83f1eee9da778f2b70d264c4b3ed835599e542e5838f8e4dff1a3229484",
+      "locale": "en-GB",
+      "sha256": "f60efef5d16415eeb07e4005ee494c06b0b03a1fcf45820eb24f650ea0a91d26"
     },
     "early-lesson-voices/science-1-hint-elena.mp3": {
       "teacher": "Elena",
       "source": "b0bdc542e5d25b10ff96abf136ba3122db4e7bd3e49e380c65551ee7039d3180",
+      "locale": "en-US",
       "sha256": "e2668496ca2226a85e80e23d7da7198b49ff0bbec1dc27c2c95a27a9f471850b"
+    },
+    "early-lesson-voices/science-1-hint-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "b0bdc542e5d25b10ff96abf136ba3122db4e7bd3e49e380c65551ee7039d3180",
+      "locale": "en-GB",
+      "sha256": "a3501806dd9930db7c1e193d31e0418955cc816cb8319abfdd5cc70c228159ac"
     },
     "early-lesson-voices/science-1-explain-elena.mp3": {
       "teacher": "Elena",
       "source": "54905fb2e02acba5d3b168d1af6aa2a8962d6fcb771627b9cc00a91cc28ecff3",
+      "locale": "en-US",
       "sha256": "54a86464c37b109cb4a0c503125ecdc253d2d6e0503e9b8fa3fe90394328dc6c"
+    },
+    "early-lesson-voices/science-1-explain-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "54905fb2e02acba5d3b168d1af6aa2a8962d6fcb771627b9cc00a91cc28ecff3",
+      "locale": "en-GB",
+      "sha256": "5f50742f7e5d8bf200a1c205c897fb32b22f00d6b2203fee98418b428203e5f3"
     },
     "early-lesson-voices/science-1-first-elena.mp3": {
       "teacher": "Elena",
       "source": "ba87e6eda146668a7cee85d40313b14b7775a267ad987a3bc2069400124eaad5",
+      "locale": "en-US",
       "sha256": "166f09043b81ebdb0924e435fd02249f0828655d3c37d880d9b9cedc12981be0"
+    },
+    "early-lesson-voices/science-1-first-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "ba87e6eda146668a7cee85d40313b14b7775a267ad987a3bc2069400124eaad5",
+      "locale": "en-GB",
+      "sha256": "7b4cf35ed74b056954e91a6ad473bb7cfae1531a5f44c28d57704b7e34f23129"
     },
     "early-lesson-voices/science-1-second-elena.mp3": {
       "teacher": "Elena",
       "source": "81de6be4c25cf6f8f6fda1537ded8880bb32be44f5d41877b22cb23663e9ee77",
+      "locale": "en-US",
       "sha256": "635ff0984db7978f339e4a652dd24430b9f82518a1bf8c48984b52f6a7eed340"
+    },
+    "early-lesson-voices/science-1-second-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "81de6be4c25cf6f8f6fda1537ded8880bb32be44f5d41877b22cb23663e9ee77",
+      "locale": "en-GB",
+      "sha256": "92ff4db1f387316cf1ed8486c59c509a08dafb81ffcb6726905b86779399be26"
     },
     "early-lesson-voices/science-2-elena.mp3": {
       "teacher": "Elena",
       "source": "637383d1be5866ff7bd6162e2dcbb73f257a679b0826baf878657762f695fa07",
+      "locale": "en-US",
       "sha256": "026f31b7cb34fb49bb5fa66c3c8f6fe834d714baedb48d9e4e11bfc91b76bc9a"
+    },
+    "early-lesson-voices/science-2-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "637383d1be5866ff7bd6162e2dcbb73f257a679b0826baf878657762f695fa07",
+      "locale": "en-GB",
+      "sha256": "0f4189f8b8fd09d6313a8b69cc5207a36a4ca9c57d22c9f6a56fcf1c670939fd"
     },
     "early-lesson-voices/science-2-ask-elena.mp3": {
       "teacher": "Elena",
       "source": "8b1ad7a14995a6a0cb9bf8034a963461504b70a6ecd439267a34dad7e89df28f",
+      "locale": "en-US",
       "sha256": "a888d39e253e1f38efe46c6c1a756517d1640a20e01b7898da2cefc4ee82ec75"
+    },
+    "early-lesson-voices/science-2-ask-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "8b1ad7a14995a6a0cb9bf8034a963461504b70a6ecd439267a34dad7e89df28f",
+      "locale": "en-GB",
+      "sha256": "e63f2ebb696b80261b5969a56be14472aa993aa8a7c1023b1cd8cf2ddeb2b6be"
     },
     "early-lesson-voices/science-2-hint-elena.mp3": {
       "teacher": "Elena",
       "source": "a1d10e1b73005afa2a47602c48c7f6e378d52a0cf70d6a9f8ca2eaa7ab74e0e5",
+      "locale": "en-US",
       "sha256": "2768252b968be1e21efc77cd5049d63f73aad674c1dd03c90f08583bdaf150ff"
+    },
+    "early-lesson-voices/science-2-hint-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "a1d10e1b73005afa2a47602c48c7f6e378d52a0cf70d6a9f8ca2eaa7ab74e0e5",
+      "locale": "en-GB",
+      "sha256": "1599421f1e97fe6a7162c79214d176518f292c57e2d26a97a7e777cc7a9b8cc2"
     },
     "early-lesson-voices/science-2-explain-elena.mp3": {
       "teacher": "Elena",
       "source": "35fa8819e4c33f664a5d6867cb22dfdeef6280a0c7dfd3d432d21124a8464d83",
+      "locale": "en-US",
       "sha256": "005a75e4b8a45befd2a8ba755ae5fa179f11b0ee0eb7a0864a36ad8350d061b4"
+    },
+    "early-lesson-voices/science-2-explain-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "35fa8819e4c33f664a5d6867cb22dfdeef6280a0c7dfd3d432d21124a8464d83",
+      "locale": "en-GB",
+      "sha256": "b1141a89e70970f6b94261f2981d49a49a366c892e5138a5afd7840ef1820569"
     },
     "early-lesson-voices/science-2-first-elena.mp3": {
       "teacher": "Elena",
       "source": "d1ed7d404929fd54fadb25240888995f5ef92b9a706e36f17ed819f5bed73db9",
+      "locale": "en-US",
       "sha256": "e32cb79cd9a4a21dc21b94ac69b2080dd4bf94a07d1272a09e3d7a70bb9e6420"
+    },
+    "early-lesson-voices/science-2-first-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "d1ed7d404929fd54fadb25240888995f5ef92b9a706e36f17ed819f5bed73db9",
+      "locale": "en-GB",
+      "sha256": "40402847f0683b2c5635c81b9d8703269ed52254cb92ff222edce15befc58095"
     },
     "early-lesson-voices/science-2-second-elena.mp3": {
       "teacher": "Elena",
       "source": "3d3b186731b1faa07c384664ff1a39a91adb500defdcd5e5f51d6070eeef6de2",
+      "locale": "en-US",
       "sha256": "77cb7fbdb0e6ba6532e673d8216c8dce5acc32d8c36adb01b9eb0dfd8a73e273"
+    },
+    "early-lesson-voices/science-2-second-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "3d3b186731b1faa07c384664ff1a39a91adb500defdcd5e5f51d6070eeef6de2",
+      "locale": "en-GB",
+      "sha256": "330159dbcc159a491a5d2bc7a75191c10b22d362f67efc50bd320e0ce8ff7ec6"
     },
     "early-lesson-voices/science-3-elena.mp3": {
       "teacher": "Elena",
       "source": "d9e29e3ddcb1c5e057332ae801ca6682e2f0ac1501a8bb5953ca03803d777c2c",
+      "locale": "en-US",
       "sha256": "2893037967529bb054790fae82365d68486640eb3f16a0ea8125081a309cc0ce"
+    },
+    "early-lesson-voices/science-3-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "d9e29e3ddcb1c5e057332ae801ca6682e2f0ac1501a8bb5953ca03803d777c2c",
+      "locale": "en-GB",
+      "sha256": "7b464381e38e702e02951dbb6f94b44ae0e584c8610b7cb59a93c82e36a0258d"
     },
     "early-lesson-voices/science-3-ask-elena.mp3": {
       "teacher": "Elena",
       "source": "8958a6c6e905ed3a8a4735aeafa88f7436a545901d5d6a0a6800b5577c4effed",
+      "locale": "en-US",
       "sha256": "dc4595fb57b61b985843bf37f5c71293b82f718fee781e027a461e744158f8b8"
+    },
+    "early-lesson-voices/science-3-ask-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "8958a6c6e905ed3a8a4735aeafa88f7436a545901d5d6a0a6800b5577c4effed",
+      "locale": "en-GB",
+      "sha256": "4f475750e6362bba42deedc703cbf88fcd254f3297ca0b7f4c18b4a93613bd98"
     },
     "early-lesson-voices/science-3-hint-elena.mp3": {
       "teacher": "Elena",
       "source": "4dfed05bd31c29d285ebbea6845861e74acee8764a6c560907c2ca1512b49a88",
+      "locale": "en-US",
       "sha256": "b2c14beaaafe5da9faa959009359e50801686418295c40fe3cd8390bd2e95295"
+    },
+    "early-lesson-voices/science-3-hint-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "4dfed05bd31c29d285ebbea6845861e74acee8764a6c560907c2ca1512b49a88",
+      "locale": "en-GB",
+      "sha256": "ae8264130b9383208f87e8cb690f4bf7a160cbf6cb116b1701825626878dcb61"
     },
     "early-lesson-voices/science-3-explain-elena.mp3": {
       "teacher": "Elena",
       "source": "6b19ceec35f68ef445825a31310915ed0cc18e5a35c7298338590131850be594",
+      "locale": "en-US",
       "sha256": "00e5eab5f3b4796c3e097589d86c8eab1e60293eeb3d4d62c85482293a091d41"
+    },
+    "early-lesson-voices/science-3-explain-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "6b19ceec35f68ef445825a31310915ed0cc18e5a35c7298338590131850be594",
+      "locale": "en-GB",
+      "sha256": "7893e3c51df2c17d7a33f3a42d103df21c8d9ac1f1032cd0a775f60c3f5aef6b"
     },
     "early-lesson-voices/science-3-first-elena.mp3": {
       "teacher": "Elena",
       "source": "f9bdaa913be93a346a02e7024989fb247d63b7c070b181d2b4f0be388ec1822b",
+      "locale": "en-US",
       "sha256": "af6ef46424dd2736b149a7fbd1c2ea339b9ba394979f04cf9c62b73093b193b5"
+    },
+    "early-lesson-voices/science-3-first-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "f9bdaa913be93a346a02e7024989fb247d63b7c070b181d2b4f0be388ec1822b",
+      "locale": "en-GB",
+      "sha256": "f834591db9617650d03a01ebc16ebd50981dd166c1b966b07e07f68be4fd3938"
     },
     "early-lesson-voices/science-3-second-elena.mp3": {
       "teacher": "Elena",
       "source": "914470ea1938d9fe8adfac59b66c35f3a63d39361d874f1d671f167e6e625236",
+      "locale": "en-US",
       "sha256": "cc59e36dcc670940df5fb0291642a301f639ee7c1338c4bb2b093f2b3c805e34"
+    },
+    "early-lesson-voices/science-3-second-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "914470ea1938d9fe8adfac59b66c35f3a63d39361d874f1d671f167e6e625236",
+      "locale": "en-GB",
+      "sha256": "28a506b21729155117997c18c9b96866e27c6b83b8e4e9598e12c80dfd57db01"
     },
     "early-lesson-voices/physics-1-elena.mp3": {
       "teacher": "Elena",
       "source": "efe4cca2c242943b0981ca85cfea79d551b4ed34eaae3ebdce60aeaa87866136",
+      "locale": "en-US",
       "sha256": "55493ddf91e1bdc8049c2daaec6a35aa839f4db57f66625f063a07622da15711"
+    },
+    "early-lesson-voices/physics-1-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "efe4cca2c242943b0981ca85cfea79d551b4ed34eaae3ebdce60aeaa87866136",
+      "locale": "en-GB",
+      "sha256": "26e0c0271eeec46f6cbe45f744b82627fe659b6b464f79dc6003f056fac25057"
     },
     "early-lesson-voices/physics-1-ask-elena.mp3": {
       "teacher": "Elena",
       "source": "33bac97b0e8656004e924152ca51f0eb8ba44835520ff23309868bf14ae00793",
+      "locale": "en-US",
       "sha256": "2270c7721ef5e35b2dbf5bb621e77693b4bdabd36575b872c20f2c60668fde44"
+    },
+    "early-lesson-voices/physics-1-ask-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "33bac97b0e8656004e924152ca51f0eb8ba44835520ff23309868bf14ae00793",
+      "locale": "en-GB",
+      "sha256": "01c272b100457c1433758653a0e7a92853c0d6835e27d5e05a00de263e371f0b"
     },
     "early-lesson-voices/physics-1-hint-elena.mp3": {
       "teacher": "Elena",
       "source": "e3a0e0042162e3185081ee64cf9083019507ddf56fdd11e75f56cc0b3d591284",
+      "locale": "en-US",
       "sha256": "8200dcdf8ff9a3444949c2f7468038af93062c9778446f3beb9cc4cd1f12cb17"
+    },
+    "early-lesson-voices/physics-1-hint-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "e3a0e0042162e3185081ee64cf9083019507ddf56fdd11e75f56cc0b3d591284",
+      "locale": "en-GB",
+      "sha256": "f8901bc6a09d9bebf8d7002d3c7a783be3b7f2ef5b5b321092c3ee87568fa1b6"
     },
     "early-lesson-voices/physics-1-explain-elena.mp3": {
       "teacher": "Elena",
       "source": "51e1b14a613cf18780ce4c1689ff7d28768f92101b6b049780320f7ec5ad813d",
+      "locale": "en-US",
       "sha256": "6c97f39cb7e17c6a5c18caf92f8d1d4f9a30c2c1af130d1d29906905878924fe"
+    },
+    "early-lesson-voices/physics-1-explain-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "51e1b14a613cf18780ce4c1689ff7d28768f92101b6b049780320f7ec5ad813d",
+      "locale": "en-GB",
+      "sha256": "81626e100840e2c241af6aef7cff23fc96e8e2fd0d0901a7ec7b423b44736e4c"
     },
     "early-lesson-voices/physics-1-first-elena.mp3": {
       "teacher": "Elena",
       "source": "4768fc33afdf57544669d9c0f9ac5c576c2aa021ae1eb18ec46a36fe7a8ca92d",
+      "locale": "en-US",
       "sha256": "e3d26dee1b2dfc602b92dfeced5b4d7c8bbf2da9e81817a863a00cd10d03f81c"
+    },
+    "early-lesson-voices/physics-1-first-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "4768fc33afdf57544669d9c0f9ac5c576c2aa021ae1eb18ec46a36fe7a8ca92d",
+      "locale": "en-GB",
+      "sha256": "fc00d2f21ac1e2412fcb7d08fd0e6f7e0d7101a294996bd89f350cf9787285b0"
     },
     "early-lesson-voices/physics-1-second-elena.mp3": {
       "teacher": "Elena",
       "source": "6f723828eb5b9307ce604b147ad0d15120debfc72fde65e10135361afbe1f129",
+      "locale": "en-US",
       "sha256": "1c1543f5ef4e00017f6398b5ea80e79410d059c3f8e0089279ce68428f40a826"
+    },
+    "early-lesson-voices/physics-1-second-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "6f723828eb5b9307ce604b147ad0d15120debfc72fde65e10135361afbe1f129",
+      "locale": "en-GB",
+      "sha256": "1a2519bd52a9554d487a50160148f8404bd27e7a28c73325e4b777d5a22a6763"
     },
     "early-lesson-voices/physics-2-elena.mp3": {
       "teacher": "Elena",
       "source": "49adf6529dc53d1e09aae3ef75a87818e15dd6f01f3b76d69559e4a568750f1d",
+      "locale": "en-US",
       "sha256": "d41586acc9e62aee612e3ba4d8d59391e44981cdf43335bc102b52c55a87874c"
+    },
+    "early-lesson-voices/physics-2-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "49adf6529dc53d1e09aae3ef75a87818e15dd6f01f3b76d69559e4a568750f1d",
+      "locale": "en-GB",
+      "sha256": "baa895194e0764f478eb6cfc987e17913ce430cfdf727a3feab7b10eb4ef2f92"
     },
     "early-lesson-voices/physics-2-ask-elena.mp3": {
       "teacher": "Elena",
       "source": "eb974cdf16b23b4a5a5a9b20692d9f29c13459cf654420be7bed2b4121e51eac",
+      "locale": "en-US",
       "sha256": "80f5706ad49f891ade68dba0b872a3e9852d9e054df1bea40aeb9080d208d734"
+    },
+    "early-lesson-voices/physics-2-ask-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "eb974cdf16b23b4a5a5a9b20692d9f29c13459cf654420be7bed2b4121e51eac",
+      "locale": "en-GB",
+      "sha256": "f375d4d30556d599c290a03db5fef1373e6017abd30f32ea09b90f5b3a7c3406"
     },
     "early-lesson-voices/physics-2-hint-elena.mp3": {
       "teacher": "Elena",
       "source": "e4a130d0b53c5062c84e62c23336bb046f238f0c7189a3394653b8e363da8df4",
+      "locale": "en-US",
       "sha256": "59552e172dddadc73bec0aa7ce476c5fa74cd0e68206cc351d0b009d914d7732"
+    },
+    "early-lesson-voices/physics-2-hint-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "e4a130d0b53c5062c84e62c23336bb046f238f0c7189a3394653b8e363da8df4",
+      "locale": "en-GB",
+      "sha256": "63e8ca465be52fd81342d3e771c40324abfed009aa48a101de736b69269224d6"
     },
     "early-lesson-voices/physics-2-explain-elena.mp3": {
       "teacher": "Elena",
       "source": "ebbde85d8945c227a46528f4e10a4e97eff9eb02265d56ea7d74b36a4b3b82ad",
+      "locale": "en-US",
       "sha256": "8b60870ae00d57631e1b51420379e58bc6291c207a00ab3e7b4391192639a952"
+    },
+    "early-lesson-voices/physics-2-explain-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "ebbde85d8945c227a46528f4e10a4e97eff9eb02265d56ea7d74b36a4b3b82ad",
+      "locale": "en-GB",
+      "sha256": "9ee1cc06f1799c93f49e07e8d33f38203c10ced953856c026d8ff25b5b4b539b"
     },
     "early-lesson-voices/physics-2-first-elena.mp3": {
       "teacher": "Elena",
       "source": "927394b1f83fea2f604ed6b0bd2399f73b694e5eb84e007f1e822582d4603627",
+      "locale": "en-US",
       "sha256": "bf81db8986881a948fcc8b089a2a0ac8f3fc7dbd4ddc08b6ea906015fec121bd"
+    },
+    "early-lesson-voices/physics-2-first-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "927394b1f83fea2f604ed6b0bd2399f73b694e5eb84e007f1e822582d4603627",
+      "locale": "en-GB",
+      "sha256": "c85341bd64d1d3117b5f763fd3d06fab436c35747c2af0bf1172c762a2209cf5"
     },
     "early-lesson-voices/physics-2-second-elena.mp3": {
       "teacher": "Elena",
       "source": "c96e47a8a59390a566b8594b76f9b274ceb86e9fdbd62a6d4b9267fc357dd323",
+      "locale": "en-US",
       "sha256": "17288134064fda3a608774d9f55727cbf58e72b10bd1648adef72672f1c38bdd"
+    },
+    "early-lesson-voices/physics-2-second-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "c96e47a8a59390a566b8594b76f9b274ceb86e9fdbd62a6d4b9267fc357dd323",
+      "locale": "en-GB",
+      "sha256": "6c898a4b9757975a74c61da1cb7996ab19e09e68b2e7890a083fe5fcafb170ec"
     },
     "early-lesson-voices/physics-3-elena.mp3": {
       "teacher": "Elena",
       "source": "394e97fed551b52675f84f509989af4cd338d045fbc2b44f8509ada702cd7850",
+      "locale": "en-US",
       "sha256": "379e55adfc80a0ffc29b39e90ef8cbabc41c0215160560765079682f99af7199"
+    },
+    "early-lesson-voices/physics-3-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "394e97fed551b52675f84f509989af4cd338d045fbc2b44f8509ada702cd7850",
+      "locale": "en-GB",
+      "sha256": "7086e26aa2757c6c365ac3ff283659dd850e4a79f88b7a21fbd93d32453fb27f"
     },
     "early-lesson-voices/physics-3-ask-elena.mp3": {
       "teacher": "Elena",
       "source": "f046f7aca302da0099f07fdfc1515c4a57c30bcc57ac55e47db6c069267ab523",
+      "locale": "en-US",
       "sha256": "9ba9ded7a53530a9cf1cccec70a200921d4073821e6815e00617dde0403ff75f"
+    },
+    "early-lesson-voices/physics-3-ask-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "f046f7aca302da0099f07fdfc1515c4a57c30bcc57ac55e47db6c069267ab523",
+      "locale": "en-GB",
+      "sha256": "cd394465e6a0afd26e1bd263db5b8b17132fe62c8056fc5885273eb3da0748bd"
     },
     "early-lesson-voices/physics-3-hint-elena.mp3": {
       "teacher": "Elena",
       "source": "9ed5cfc985062db793a34a2d4290a9a3a7771922378add1e783c908cc61b4420",
+      "locale": "en-US",
       "sha256": "65a94f83e02ea91e6726a8544ed9c043d0172d29cc9c36f9c8ed24df5b305924"
+    },
+    "early-lesson-voices/physics-3-hint-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "9ed5cfc985062db793a34a2d4290a9a3a7771922378add1e783c908cc61b4420",
+      "locale": "en-GB",
+      "sha256": "95a9b3b2d8d36513ed7f8029f29c8a751a202ba1e19d30c6d6ad682adb0adbcb"
     },
     "early-lesson-voices/physics-3-explain-elena.mp3": {
       "teacher": "Elena",
       "source": "1d763bf7651b6354c25dcca76b64e9492a3168d5d86c6c1e4bec1ae14c634a24",
+      "locale": "en-US",
       "sha256": "3f1aea2e1c4824f95b2d3a41ed3d66d1aceb1f868fc2ef7629b88fdc6e23cf07"
+    },
+    "early-lesson-voices/physics-3-explain-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "1d763bf7651b6354c25dcca76b64e9492a3168d5d86c6c1e4bec1ae14c634a24",
+      "locale": "en-GB",
+      "sha256": "0afd304b2cb88a3c19c01b1382c15b580594c79e16160023542771b1a5f64150"
     },
     "early-lesson-voices/physics-3-first-elena.mp3": {
       "teacher": "Elena",
       "source": "fe75cdee5f1f8e0e11af23b88dc455acf9d7290b437170ecc54eabc8278d17a2",
+      "locale": "en-US",
       "sha256": "abbbfff0c9b7273caea41c60da0a43852a8848b86817b57d23d261f312a414ec"
+    },
+    "early-lesson-voices/physics-3-first-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "fe75cdee5f1f8e0e11af23b88dc455acf9d7290b437170ecc54eabc8278d17a2",
+      "locale": "en-GB",
+      "sha256": "c53090865959fb03dfd068e7e5dca9c792bf75f2e46a7c303a704b1df0418ddf"
     },
     "early-lesson-voices/physics-3-second-elena.mp3": {
       "teacher": "Elena",
       "source": "324707d6d2d95c4aacc8a9e2b8ec6c33b1f47de6aa32722c56143fced5de23ba",
+      "locale": "en-US",
       "sha256": "5ed505fa3185301640d81b56b6fc96882fd9ba300c699af8ac7c7900df10d3dd"
+    },
+    "early-lesson-voices/physics-3-second-elena-en-gb.mp3": {
+      "teacher": "Elena",
+      "source": "324707d6d2d95c4aacc8a9e2b8ec6c33b1f47de6aa32722c56143fced5de23ba",
+      "locale": "en-GB",
+      "sha256": "98066045009d68ced1ff89de3babc7982597b8d1f63b1fa37288082ced9c7217"
     }
   },
   "flashcards": {
@@ -9154,7 +11170,7 @@
   "artwork": {
     "assets/teachers.webp": "7a16c4244b11178946afb37c0ff10a07de4168a0a4565410d5e5151526664f90",
     "teacher-stage-art.js": "fe8afb068f3e2f2dcd458ca02163bf6083c75c818866ae52da095ba25ce9590f",
-    "flashcards.js": "802c8d5ef71c593176ca907f7243ce83654132177d8e0d53a578700f0491b965",
+    "flashcards.js": "d2c80610af92a39e674807342f38724b68746808b51cdd40d6e9d26d54dece6d",
     "app/src-tauri/icons/icon.png": "ef81665bbfb2596cee4671ece8e7f380e9d023775badbf7f263756623d0e699b"
   }
 }

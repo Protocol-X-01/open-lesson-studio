@@ -18,7 +18,7 @@ const studioBoard = (() => {
     const word = bit => bit === '1' ? 'tap' : 'rest';
     return {
       title: countTaps ? 'Mark each tap' : 'Trace the beat',
-      guide: 'Follow the whole rhythm or move one beat at a time. Tap on a dot and keep time silently on a dash.',
+      guide: 'Play the rhythm from the start, or use Next beat and Previous beat to trace it. Tap on a dot and keep time silently on a dash.',
       beats,
       actions: ['Next beat','Previous beat'],
       ask: n => n===beats.length ? (countTaps ? 'Which marks belong in your total?' : 'Where did you keep time without tapping?') :

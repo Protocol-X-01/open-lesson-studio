@@ -87,15 +87,19 @@ export function expectedEmbedded(library,onClip) {
         const file = 'early-lesson-voices/'+course.subject.toLowerCase()+'-'+(i+1)+'-'+teacher.toLowerCase()+'.mp3';
         const block = 'early/'+course.subject+'/'+i;
         const context = {course:course.subject,title:lesson.title,lesson:i+1,region:'early-lessons',teacher};
-        add(file,{teacher,source:hash(JSON.stringify([lesson.title,lesson.spoken]))},
-          {...context,kind:'Lesson',text:lesson.spoken,block});
+        function addEarly(path,source,kind,text,block) {
+          const script = {...context,kind,text,block};
+          add(path,{teacher,source,locale:intro.speech.default},script);
+          const alternate = path.replace(/\.mp3$/,'-'+other.toLowerCase()+'.mp3');
+          add(alternate,{teacher,source,locale:other},{...script,voiceKey:other+'/'+teacher});
+        }
+        addEarly(file,hash(JSON.stringify([lesson.title,lesson.spoken])),'Lesson',lesson.spoken,block);
         const labels = {ask:'Question',hint:'Clue',explain:'Explanation',first:'First scene',second:'Second scene'};
         for (const part of ['ask','hint','explain','first','second']) {
           const line = lesson.picture[part];
           if (!line?.trim()) throw Error('Missing picture script for '+file);
           const path = file.replace('-'+teacher.toLowerCase()+'.mp3','-'+part+'-'+teacher.toLowerCase()+'.mp3');
-          add(path,{teacher,source:hash(JSON.stringify([lesson.title,part,line]))},
-            {...context,kind:labels[part],text:line,block:block+'/'+part});
+          addEarly(path,hash(JSON.stringify([lesson.title,part,line])),labels[part],line,block+'/'+part);
         }
       });
     }

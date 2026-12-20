@@ -108,6 +108,22 @@ with tempfile.TemporaryDirectory() as directory, sync_playwright() as pw:
             initial = observation.inner_text()
             assert expected not in initial, (name,index,initial)
             before = page.inner_html('#puzzle-sketch')
+            if name == 'Robin' and index < 2:
+                reply = page.inner_text('#tutor-answer')
+                page.evaluate('rhythmStarts.length = 0')
+                ask('Play the rhythm.')
+                assert page.inner_text('#play-rhythm') == 'Stop rhythm'
+                offsets = [0,.96,1.44] if index == 0 else [0,1.44]
+                page.wait_for_function('length => rhythmStarts.length === length',arg=len(offsets))
+                times = page.evaluate('rhythmStarts')
+                assert [round(t - times[0],2) for t in times] == offsets, times
+                ask('Stop rhythm.')
+                assert page.inner_text('#play-rhythm') == 'Play rhythm'
+                assert 'Rhythm stopped.' in page.inner_text('#puzzle-rhythm-status')
+                assert page.inner_text('#tutor-answer') == reply
+                assert choices.all_inner_texts() == answers
+                assert observation.inner_text() == initial
+                assert page.inner_html('#puzzle-sketch') == before
             if name == 'Robin' and index == 2:
                 assert page.locator('#beat-pattern span').all_inner_texts() == [
                     '1 Tap', '2 Rest', '3 Tap', '4 Rest', '5 Rest', '6 Tap']
@@ -139,7 +155,7 @@ with tempfile.TemporaryDirectory() as directory, sync_playwright() as pw:
                 assert page.evaluate('beatsSeen') == [
                     '1 Tap', '2 Rest', '3 Tap', '4 Rest', '5 Rest', '6 Tap']
                 assert page.evaluate('sketchBeats') == [1,2,3,4,5,6]
-                assert not page.inner_text('#puzzle-rhythm-status')
+                assert 'Rhythm finished.' in page.inner_text('#puzzle-rhythm-status')
                 assert not page.locator('#beat-pattern [aria-current]').count()
                 assert initial == observation.inner_text()
                 assert before == page.inner_html('#puzzle-sketch')
@@ -166,12 +182,13 @@ with tempfile.TemporaryDirectory() as directory, sync_playwright() as pw:
                   rhythmStarts.length = beatsSeen.length = sketchBeats.length = 0;
                 }""")
                 board_play.press('Enter')
+                fallback = 'Sound is unavailable. Follow the highlighted taps and rests.'
+                page.wait_for_function("(message) => document.querySelector('#puzzle-rhythm-status').textContent === message",arg=fallback)
                 page.wait_for_function("window.beatsSeen.length === 6")
                 page.wait_for_function("document.querySelector('#puzzle-play-rhythm').textContent === 'Play rhythm'")
                 assert page.evaluate('rhythmStarts') == []
                 assert page.evaluate('sketchBeats') == [1,2,3,4,5,6]
-                fallback = 'Sound is unavailable. Follow the highlighted taps and rests.'
-                assert page.inner_text('#puzzle-rhythm-status') == page.inner_text('#rhythm-status') == fallback
+                assert 'Visual rhythm finished.' in page.inner_text('#puzzle-rhythm-status')
                 assert page.inner_html('#puzzle-sketch') == manual_drawing
                 assert observation.inner_text() == manual_observation
                 page.evaluate('window.blockRhythmAudio = false')

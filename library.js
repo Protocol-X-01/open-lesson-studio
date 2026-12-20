@@ -8,12 +8,15 @@
   const stage = id('course-stage'), subject = id('course-subject');
   const coursePicker = id('course-picker'), coursePickerWrap = id('course-picker-wrap');
   const path = id('course-path');
-  const inPath = item => !path.value || item.path === path.value;
+  const sharedPictureCourse = item => item?.stage === 'early' && !item.path &&
+    item.lessons.every(lesson=>lesson.picture);
+  const inPath = item => !path.value || item.path === path.value || sharedPictureCourse(item);
+  const courseYear = item => item.year || stageNames[item.stage];
   // A stage can contain several years. Keep the underlying stage key for
   // notebooks, translations and links, and use the year only in this picker.
   const stageCode = () => stage.value.split(':')[0];
   const matchesStage = item => inPath(item) && item.stage === stageCode() &&
-    (!path.value || item.year === stage.selectedOptions[0]?.text);
+    (!path.value || courseYear(item) === stage.selectedOptions[0]?.text);
   const coursesFor = subjectName => courses.filter(item => matchesStage(item) && item.subject === subjectName).sort((a,b) => Number(!!a.path) - Number(!!b.path));
   const shelf = id('story-select'), edition = id('story-language');
   const family = id('family-mode'), target = id('study-language');
@@ -25,7 +28,7 @@
   const dirty = () => window.studioNotebooks.markDirty();
   function buildStageOptions() {
     id('path-description').textContent = path.value
-      ? 'Selected maths, English, science and computing units. Choose a year or grade to start. Switch to Full library for other subjects.'
+      ? 'Choose a year or grade for regional lessons. Both curricula include the same early science and physics pictures with their selected accent.'
       : 'Choose England or US for distinct courses with teacher feedback. The full library includes all stages and subjects.';
     const wanted = stage.value;
     stage.replaceChildren();
@@ -36,7 +39,7 @@
         stage.add(new Option(stageLabel(code),code));
         continue;
       }
-      const years = [...new Set(group.map(item => item.year))];
+      const years = [...new Set(group.map(courseYear))];
       const initial = years[0];
       for (const year of years.sort((a,b) => a.localeCompare(b,'en',{numeric:true}))) {
         stage.add(new Option(year, year === initial ? code : code + ':' + year));
@@ -1321,18 +1324,21 @@
     };
     update();
   }
+  function markCourseLanguage(course) {
+    const guidedLanguage = window.studioLocale.englishVoice();
+    const language = window.studioLocale.courseLanguage(course.path) || (sharedPictureCourse(course) ? guidedLanguage : '');
+    for (const name of ['course-title', 'course-overview', 'course-steps', 'course-lesson']) {
+      window.studioLocale.markLanguage(id(name), language);
+    }
+    for (const section of [document.querySelector('.hero'), id('study-intro'), id('guided-check')]) {
+      window.studioLocale.markLanguage(section, guidedLanguage);
+    }
+  }
   function renderCourse() {
     document.dispatchEvent(new Event('studio:course-change'));
     contextChanged();
     const course = currentCourse();
-    const language = window.studioLocale.courseLanguage(course.path);
-    for (const name of ['course-title', 'course-overview', 'course-steps', 'course-lesson']) {
-      window.studioLocale.markLanguage(id(name), language);
-    }
-    const guidedLanguage = window.studioLocale.englishVoice();
-    for (const section of [document.querySelector('.hero'), id('study-intro'), id('guided-check')]) {
-      window.studioLocale.markLanguage(section, guidedLanguage);
-    }
+    markCourseLanguage(course);
     const courseKey = key(course);
     currentStep = steps[courseKey] || 0;
     const lesson = course.lessons[currentStep];
@@ -1428,7 +1434,7 @@
     if (path.value) {
       const group = courses.filter(c => inPath(c) && c.stage === code);
       const target = group.find(c => key(c) === wantedCourse) || group.find(c => c.subject === wanted);
-      if (target) stage.value = Array.from(stage.options).find(o => o.text === target.year && o.value.split(':')[0] === code).value;
+      if (target) stage.value = Array.from(stage.options).find(o => o.text === courseYear(target) && o.value.split(':')[0] === code).value;
     }
     populateSubjects(wanted, wantedCourse);
     renderCourse();
@@ -1529,8 +1535,18 @@
   }));
   path.addEventListener('change', () => {
     const prior = stageCode();
+    const course = courses.find(item=>key(item) === coursePicker.value);
     buildStageOptions();
-    const code = Array.from(stage.options).some(o => o.value === prior) ? prior : 'ks2';
+    if (prior === 'early' && sharedPictureCourse(course)) {
+      stage.value = 'early';
+      populateSubjects(course.subject,key(course));
+      markCourseLanguage(course);
+      document.dispatchEvent(new Event('studio:course-accent-change'));
+      dirty();
+      return;
+    }
+    const retainedStage = (!path.value || prior !== 'early') && Array.from(stage.options).some(o => o.value === prior);
+    const code = retainedStage ? prior : 'ks2';
     const wanted = courses.some(c => inPath(c) && c.stage === code && c.subject === subject.value) ? subject.value : undefined;
     setStage(code, wanted);
     dirty();
@@ -1619,7 +1635,7 @@
     if (link.dataset.stage) { setStage(link.dataset.stage); dirty(); }
   }));
   function openCourse(course, step) {
-    path.value = course.path || '';
+    if (!sharedPictureCourse(course)) path.value = course.path || '';
     buildStageOptions();
     steps[key(course)] = step;
     setStage(course.stage, course.subject, key(course));

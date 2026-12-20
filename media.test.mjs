@@ -37,7 +37,7 @@ test('Embedded teacher clips retain the correct wording and page recording keys'
   const library = await readLibrary();
   const scripts = new Map();
   const expected = expectedEmbedded(library,(path,context)=>scripts.set(path,context));
-  assert.equal(scripts.size,304);
+  assert.equal(scripts.size,592);
   assert.ok([...scripts.values()].every(({text})=>text.trim()));
   const robin = library.teachers.Robin;
   const british = scripts.get('voices/robin.mp3');
@@ -51,6 +51,12 @@ test('Embedded teacher clips retain the correct wording and page recording keys'
   const question = scripts.get('early-lesson-voices/physics-2-ask-robin.mp3');
   assert.equal(question.block,'early/Physics/1/ask');
   assert.equal(question.text,physics.lessons[1].picture.ask);
+  const usQuestion = scripts.get('early-lesson-voices/physics-2-ask-robin-en-us.mp3');
+  assert.equal(usQuestion.block,question.block);
+  assert.equal(usQuestion.voiceKey,'en-US/Robin');
+  assert.equal(usQuestion.text,question.text);
+  assert.equal(expected['early-lesson-voices/physics-2-ask-robin.mp3'].locale,'en-GB');
+  assert.equal(expected['early-lesson-voices/physics-2-ask-robin-en-us.mp3'].locale,'en-US');
 });
 
 test('A changed script, replaced audio, missing track or ambiguous key requires review', () => {

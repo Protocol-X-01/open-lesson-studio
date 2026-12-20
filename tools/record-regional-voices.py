@@ -38,6 +38,20 @@ def scripts(courses, curriculum):
             yield f"u__{subject}__{i}__en-gb", "Maya", "en-GB", passage
 
 
+def early_alternates(courses):
+    for course in courses:
+        if course["stage"] != "early" or course["subject"] not in ("Physics", "Science"):
+            continue
+        for number, lesson in enumerate(course["lessons"], 1):
+            stem = f"{course['subject'].lower()}-{number}-"
+            parts = {"": lesson["spoken"], **{part+"-": lesson["picture"][part]
+                     for part in ("ask", "hint", "explain", "first", "second")}}
+            for teacher, (_, default, _) in VOICES.items():
+                locale = "en-US" if default == "en-gb" else "en-GB"
+                for part, text in parts.items():
+                    yield stem + part + teacher.lower() + "-" + locale.lower(), teacher, locale, text
+
+
 def open_voice(output):
     global engine, directory
     engine = Speech(threads=1)
@@ -63,6 +77,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path, help="New staging directory for MP3s and the manifest patch")
     parser.add_argument("--workers", type=int, default=3)
+    parser.add_argument("--early-alternates", action="store_true",
+                        help="Render the alternate accent of each early science and physics recording")
     args = parser.parse_args()
     if not 1 <= args.workers <= 8:
         parser.error("Use one to eight workers.")
@@ -72,7 +88,7 @@ def main():
         "import {readLibrary} from './library-data.mjs'; import {readCurriculum} from './build.mjs';"
         "console.log(JSON.stringify([(await readLibrary()).courses,await readCurriculum()]));",
     ], cwd=ROOT))
-    tasks = list(scripts(*sources))
+    tasks = list(early_alternates(sources[0]) if args.early_alternates else scripts(*sources))
     entries = {}
     with ProcessPoolExecutor(max_workers=args.workers, initializer=open_voice, initargs=(args.output.resolve(),)) as pool:
         for key, track in pool.map(record, tasks):

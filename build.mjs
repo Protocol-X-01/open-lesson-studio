@@ -167,32 +167,19 @@ export async function buildPage() {
     readFile(new URL('assets/teachers.webp', root)),
     readCurriculum(), readLibrary(),
   ]);
+  const {expectedEmbedded,verifyMedia} = await import('./tools/media-index.mjs');
   const voices = {};
-  for (const [name, {speech}] of Object.entries(library.teachers)) {
-    const other = speech.default === 'en-GB' ? 'en-US' : 'en-GB';
-    for (const [key, stem] of [[name,name.toLowerCase()], [other+'/'+name,name.toLowerCase()+'-'+other.toLowerCase()]]) {
-      const audio = await readFile(new URL('assets/voices/' + stem + '.mp3', root));
-      voices[key] = 'data:audio/mpeg;base64,' + audio.toString('base64');
-    }
-  }
   const earlyLessonAudio = {};
-  for (const course of library.courses.filter(item => item.stage === 'early' && ['Science', 'Physics'].includes(item.subject))) {
-    for (const [i] of course.lessons.entries()) {
-      const stem = course.subject.toLowerCase() + '-' + (i + 1) + '-';
-      for (const part of ['', 'ask', 'hint', 'explain', 'first', 'second']) {
-        const key = 'early/' + course.subject + '/' + i + (part ? '/' + part : '');
-        const prefix = stem + (part ? part + '-' : '');
-        earlyLessonAudio[key] = Object.fromEntries(await Promise.all(
-          Object.keys(library.teachers).map(async name => {
-            const file = new URL('assets/early-lesson-voices/' + prefix + name.toLowerCase() + '.mp3', root);
-            const audio = await readFile(file);
-            return [name, 'data:audio/mpeg;base64,' + audio.toString('base64')];
-          })
-        ));
-      }
-    }
+  const embedded = [];
+  expectedEmbedded(library,(path,clip)=>embedded.push([path,clip]));
+  const recordings = await Promise.all(embedded.map(async ([path,clip]) => {
+    const audio = await readFile(new URL('assets/'+path,root));
+    return [clip,'data:audio/mpeg;base64,'+audio.toString('base64')];
+  }));
+  for (const [clip,data] of recordings) {
+    if (clip.region === 'greetings') voices[clip.block] = data;
+    else (earlyLessonAudio[clip.block] ??= {})[clip.voiceKey || clip.teacher] = data;
   }
-  const {verifyMedia} = await import('./tools/media-index.mjs');
   const keys = await verifyMedia(library, curriculum);
   const lessonVoiceFiles = Object.fromEntries(keys.map(key => [key, 'assets/lesson-voices/' + key + '.mp3']));
   const inputs = Object.fromEntries(sources);
