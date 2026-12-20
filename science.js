@@ -846,7 +846,229 @@
         'Four metres out plus four metres back makes eight metres.',
         'Use the same sound and wall. Change how far away you stand.'
       ]
-    }
+    },
+    {
+      title:'Height and healthy seedling growth',
+      paraphrase:text=>/\bseedlings?\b/.test(text) &&
+        /\b(?:taller|longer|height)\b/.test(text) && /\b(?:pale|paler|yellow)\b/.test(text) &&
+        /\b(?:dark|dim|shade|low light|less light)\b/.test(text) &&
+        /\b(?:does|did|can|could|is)\b[^.!?]*\b(?:grew better|grow better|healthier|healthier growth|better growth)(?: in (?:the )?(?:dark|shade|dim light|low light))?$/.test(text),
+      text:'Height alone does not show healthier growth. A seedling in low light can grow a long, pale stem. Compare leaf colour and new leaves as well as height, using plants of the same kind and age.',
+      simple:'A taller stem does not mean a healthier seedling. Compare the leaves and their colour too.',
+      starter:'Besides height, what else could you record for each seedling?',
+      repeatClues:true,
+      steps:[
+        ['What else should I record?', /^(?:what else (?:should|can|could) (?:i|we) (?:record|measure|look at)|what (?:about|should i look for in) the leaves)$/,
+          'Two seedlings are the same height. One has new green leaves and the other has a pale stem and very small leaves. Does the height reading tell the whole story?']
+      ],
+      check:{
+        choices:['Height misses changes in the leaves','Equal height means equal growth in every way'],
+        fits:['no','height misses changes in the leaves'],
+        rethink:['yes','equal height means equal growth in every way'],
+        probe:'Which difference would be missed by a ruler placed next to the stems?',
+        explain:'The ruler measures height. It leaves out the colour, size and number of leaves.'
+      },
+      evidence:{
+        task:'Two radish plants start with two leaves each. After a week one is taller and still has two leaves. The other is shorter and has four leaves. Which added more leaves?',
+        choices:['The shorter plant','The taller plant'],answer:0,
+        hint:'Compare each plant’s leaf count before and after.',
+        why:'The shorter plant added two leaves. The taller plant’s leaf count stayed at two.'
+      },
+      coaching:{
+        Maya:'Predict what counting leaves might show before you compare heights.',
+        Daniel:'Tell a partner what the first and last leaf counts were for one plant.',
+        Anika:'Check that you counted the same kind of leaf at the start and at the finish.',
+        Robin:'Point to one plant. Count its leaves at the start. Now compare the end.',
+        Samira:'Imagine drawing the pots a week apart. What would you add to each drawing?',
+        Rafael:'Notice which number stayed the same.',
+        Alex:'Sketch a box for each plant and write its two leaf counts in the box.',
+        Elena:'Read the words “added more leaves”. Which part of the record do they ask about?'
+      },
+      reason:{
+        question:'How could you check whether extra light made a difference?',
+        choices:['Change the light and keep the water the same','Give the brighter group more water too'],answer:0,
+        hint:'What would be hard to explain if you changed two things?',
+        explain:'Keeping watering alike helps you compare the different light conditions.'
+      },
+      shorter:['A ruler misses what happened to the leaves.','The shorter plant added leaves. The taller one did not.','Change just the light.']
+    },
+    {
+      title:'Two changes in a plant test',
+      paraphrase:text=>/\b(?:seedlings?|plants?|pots?)\b/.test(text) &&
+        /\b(?:grew|growth|more leaves)\b/.test(text) &&
+        /\b(?:did|does|can|could|which|what)\b[^.!?]*\b(?:caus(?:e|ed)|made the difference|made it grow)\b[^.!?]*$/.test(text) &&
+        ((/\b(?:sun|sunlight|bright(?:er)?|more light)\b/.test(text) &&
+          /\b(?:dark|dim|less light|shade)\b/.test(text) &&
+          /\b(?:watered|got water|gave (?:it|them) water)\b/.test(text) &&
+          /\b(?:didn['’]t water|did not water|no (?:added )?water|went without water|unwatered)\b/.test(text)) ||
+         /\b(?:more light|brighter)\b[^.!?]*\b(?:also warmer|also got warmer|warmer too|and (?:was )?warmer|and more warmth)\b/.test(text)),
+      text:'That comparison cannot tell which change caused the difference. The plants had more than one difference. In a new test, keep everything you can the same except the one condition you want to investigate.',
+      simple:'Two things changed. Try again with just one change to see what it does.',
+      starter:'Which things differed between the two plants, and which one would you keep the same in a repeat?',
+      repeatClues:true,
+      steps:[
+        ['How can I make it fair?', /^(?:how (?:can|could|do) (?:i|we) (?:make (?:it|the test) fair|test just one thing)|what should stay the same)$/,
+          'A watered plant gets bright light and a plant without added water gets dim light. You want to test water. Should you keep the light the same or keep it different?']
+      ],
+      check:{
+        choices:['Keep the light the same','Keep the light different'],
+        fits:['keep the light the same','same light','the same'],
+        rethink:['keep the light different','different light','different'],
+        probe:'If light also differs, how would you separate its effect from the effect of water?',
+        explain:'Keep the light the same. Change the water so the result can help answer the watering question.'
+      },
+      evidence:{
+        task:'One pot was in brighter light and also warmer. You want to test light in a new comparison. What should you keep the same?',
+        choices:['The temperature','The light'],answer:0,
+        hint:'Name the condition you want to change and the other condition you could hold still.',
+        why:'Keep the temperature the same. Change how much light the plants get.'
+      },
+      coaching:{
+        Maya:'Choose the question the test should answer before deciding on the setup.',
+        Daniel:'Explain to a partner which difference would make the result harder to read.',
+        Anika:'Imagine two groups of the same seedlings. Which one change will separate them?',
+        Robin:'Say the two conditions aloud. Choose one to change.',
+        Samira:'Picture two pots in the same room. What could you check about how warm each spot is?',
+        Rafael:'Look for the small word “also”. Which extra change follows it?',
+        Alex:'Draw two pot labels. Which column should contain matching conditions?',
+        Elena:'Read “test light” again. Which word names the thing that must differ?'
+      },
+      reason:{
+        question:'Why match the temperature?',
+        choices:['Warmth might change growth as well','Warmth always changes by the same amount as light'],answer:0,
+        hint:'Could two spots be equally bright but have different temperatures?',
+        explain:'Temperature can affect plants, so matching it makes the light comparison easier to interpret.'
+      },
+      shorter:['Use the same light for a water test.','Use the same warmth for a light test.','Make one planned change.']
+    },
+    {
+      title:'One look for woodlice',
+      paraphrase:text=>/\b(?:woodlice|woodlouse)\b/.test(text) &&
+        /\b(?:once|one (?:visit|(?:quick )?look|search)|a quick look)\b/.test(text) &&
+        /\b(?:(?:saw|found|counted) (?:no|zero|none)|didn['’]t (?:see|find)|did not (?:see|find))\b/.test(text) &&
+        /\b(?:prove|mean|can i say|does that show)\b[^.!?]*\b(?:never|none ever|no woodlice (?:live|use))\b/.test(text),
+      text:'One look tells you what you saw that time. It does not show that woodlice never use the place. Try looking again at another time without disturbing the shelter, and record what you actually see.',
+      simple:'You can say “I saw none on this visit”. Look again before making a bigger claim.',
+      starter:'What could you do on another visit to check what you saw this time?',
+      repeatClues:true,
+      steps:[
+        ['What should I record?', /^(?:what should (?:i|we) (?:record|write down|write)|how should (?:i|we) (?:record|write) it)$/,
+          'You looked for a minute and saw no woodlice. Which sentence describes just that observation?']
+      ],
+      check:{
+        choices:['I saw none on that visit','None ever live here'],fits:['i saw none on that visit'],
+        rethink:['none ever live here'],probe:'Does your note describe one minute or every visit?',
+        explain:'“I saw none on that visit” says what the observation showed.'
+      },
+      evidence:{
+        task:'On Monday you see no snails in a patch of leaves. On Tuesday one is there. Does Tuesday change what you can say about Monday?',
+        choices:['You still saw none on Monday','You must have seen one on Monday'],answer:0,
+        hint:'Keep the observations from the two days separate.',
+        why:'Monday’s record stays the same. Tuesday shows that one visit cannot tell you what will happen on every visit.'
+      },
+      coaching:{
+        Maya:'Say what you would predict if someone looked again later.',
+        Daniel:'Tell a partner which statement describes only what you saw.',
+        Anika:'How could a repeat visit give you more evidence while leaving the habitat alone?',
+        Robin:'Pause at each day. What did you see then?',
+        Samira:'Imagine two dated sketches of the same patch. What belongs in each?',
+        Rafael:'Look at which day each claim describes.',
+        Alex:'Put days in two boxes. Write an observation inside each box.',
+        Elena:'Compare the words “saw” and “always”. Which belongs in a one-visit record?'
+      },
+      reason:{
+        question:'Which plan would give you more evidence?',
+        choices:['Look at the same patch on several days','Write the same first result for every day'],answer:0,
+        hint:'Will you collect another observation in both plans?',
+        explain:'Looking again lets you see whether the first observation is repeated.'
+      },
+      shorter:['Write what you saw that time.','Keep the two days separate.','Make another visit.']
+    },
+    {
+      title:'Movement alone does not show life',
+      paraphrase:text=>/\b(?:paper windmill|paper pinwheel|toy windmill|toy pinwheel)\b/.test(text) &&
+        /\b(?:spin\w*|mov\w*|turn\w*)\b/.test(text) &&
+        /\b(?:does|is|do|can|could)\b[^.!?]*\b(?:it|the (?:windmill|pinwheel)|that)\b[^.!?]*\b(?:alive|living)\b[^.!?]*$/.test(text),
+      text:'A paper windmill is not alive. Air can push the blades and make them spin. Movement alone is not a sign that something lives. A rooted plant can be alive even while it stays in one place.',
+      simple:'Wind pushes the paper round. A toy can move without being alive.',
+      starter:'What starts the paper windmill moving, and what happens when that push stops?',
+      repeatClues:true,
+      steps:[
+        ['What else could I look for?', /^(?:what else could (?:i|we) look for|how else can (?:i|we) tell|what about a plant that stays still)$/,
+          'A paper windmill spins beside a rooted plant. Which could make a new leaf of its own?']
+      ],
+      check:{
+        choices:['The plant','The paper windmill'],fits:['the plant','a plant','plant'],
+        rethink:['the paper windmill','the windmill','windmill'],
+        probe:'Which one can use what it takes in to grow a new part?',
+        explain:'A living plant can grow a new leaf. Wind can move the paper but does not make it grow.'
+      },
+      evidence:{
+        task:'Wind moves a paper flag. A snail beside it is resting. Can you decide which is alive just by looking for movement in that moment?',
+        choices:['No, movement alone is not enough','Yes, the moving flag must be alive'],answer:0,
+        hint:'Think about what is moving the flag and what the snail can do later.',
+        why:'Wind moves the flag. The snail is alive even when it is resting.'
+      },
+      coaching:{
+        Maya:'Predict what happens to the flag when the air stops moving.',
+        Daniel:'Tell a partner what is doing the pushing in this scene.',
+        Anika:'Watch the same flag with and without wind. What would that comparison show?',
+        Robin:'Look at the flag now. Wait. What can a resting snail do later?',
+        Samira:'Picture the flag indoors away from a breeze. Would it flap in the same way?',
+        Rafael:'Find the difference between being pushed and growing a new part.',
+        Alex:'Sketch an arrow for the push on the flag. Where does it come from?',
+        Elena:'How would you change the claim “moving means living” after looking at both objects?'
+      },
+      reason:{
+        question:'What would be better evidence that a plant is alive?',
+        choices:['It grows a fresh leaf over time','A gust of wind shakes it'],answer:0,
+        hint:'Which change comes from the plant itself?',
+        explain:'New growth tells you something about the plant. A push from wind can move a living thing or an object.'
+      },
+      shorter:['A living plant can make a new leaf.','A paper flag can move and a live snail can rest.','Look for a fresh part that grew.']
+    },
+    {
+      title:'Which way does a food-chain arrow point?',
+      paraphrase:text=>/\bfood chain\b/.test(text) && /\barrows?\b/.test(text) &&
+        /\b(?:eats?|eater|eaten|food source)\b/.test(text) &&
+        /\b(?:which way|what direction|does the arrow|do the arrows|should the arrow|why does the arrow)\b[^.!?]*$/.test(text),
+      text:'Read a food-chain arrow as “is food for”. It points from the food to the eater. If a bird eats a caterpillar, the arrow goes from the caterpillar to the bird.',
+      simple:'Start with what gets eaten. Point the arrow at what eats it.',
+      starter:'Which living thing is food in your example, and which living thing eats it?',
+      repeatClues:true,
+      steps:[
+        ['How do I read a whole chain?', /^(?:how (?:can|do) (?:i|we) read (?:a|the) whole chain|how do the two arrows work)$/,
+          'A rabbit eats grass. A fox eats the rabbit. What goes between the grass and the fox?']
+      ],
+      check:{
+        choices:['The rabbit','The grass'],fits:['the rabbit','rabbit'],rethink:['the grass','grass','the fox','fox'],
+        probe:'What eats the grass and becomes food for the fox?',
+        explain:'The grass feeds the rabbit and the rabbit is food for the fox.'
+      },
+      evidence:{
+        task:'A thrush eats a snail. Which arrow ends at the thrush?',
+        choices:['Snail to thrush','Thrush to snail'],answer:0,
+        hint:'Read the arrow aloud as “is food for”. Which sentence describes the meal?',
+        why:'The snail is food for the thrush, so the arrow points to the thrush.'
+      },
+      coaching:{
+        Maya:'Predict where the arrowhead goes before drawing the line.',
+        Daniel:'Read each choice to a partner as a sentence about the meal.',
+        Anika:'Which direction agrees with who actually ate something?',
+        Robin:'Find the food first. Now find the eater.',
+        Samira:'Imagine pointing at the animal that gets the mouthful.',
+        Rafael:'Notice the question asks where the arrow ends.',
+        Alex:'Put the two animals in boxes and say the arrow in each direction.',
+        Elena:'Which order makes “is food for” a true statement?'
+      },
+      reason:{
+        question:'What do the arrows in this chain represent?',
+        choices:['Food passing to the eater','The direction the animals walk'],answer:0,
+        hint:'Could the same feeding link happen even if the animals are standing still?',
+        explain:'The arrows show a feeding link. They do not show the path an animal walked.'
+      },
+      shorter:['The rabbit eats grass and the fox eats the rabbit.','Point from snail to thrush.','Read the arrow as “is food for”.']
+    },
   ];
 
   // Match complete questions. In particular, avoid diagnosing a sick plant.

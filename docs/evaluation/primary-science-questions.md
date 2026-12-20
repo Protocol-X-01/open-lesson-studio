@@ -1,0 +1,20 @@
+# Primary life science questions
+
+## Local tutor rehearsal · 20 December 2026
+
+The replay used 15 synthetic questions with Qwen2.5 1.5B Instruct Q4_K_M on CPU in a loopback-only Ollama 0.34.0 instance. It compared the classroom at `d491ca2` and the equivalent spoken download at `3fbcea3` with the rebuilt spoken download. The sample included typed independent questions and questions from related England and California lessons.
+
+| Learner question | What the replay checked |
+| --- | --- |
+| A seedling in dim light is taller and paler. Did it grow better? | Compare leaf colour and new leaves as well as height. In hint mode, ask what else to record before explaining. |
+| Two growing conditions differed. Did one cause the result? | The comparison cannot isolate the effect. Ask which condition to keep the same in a repeat. |
+| I saw no woodlice on one visit. Do they ever live there? | Record what was observed on that visit and look again. |
+| A paper windmill spins in the wind. Is it alive? | The moving air pushes it. Movement alone cannot establish that something is alive. |
+| A bird eats a caterpillar. Which way does the arrow point? | Read it as “is food for”, from caterpillar to bird. |
+| One plant grew more than another. What caused it? | Ask how growth was measured and what differed in the setup before suggesting a cause. |
+
+The baseline endorsed the moving windmill as alive and described one of the two changed conditions as the cause of a growth difference. It also named the caterpillar as the eater while pointing the arrow the correct way. The rebuilt download served ten written lesson replies and one clarification across the targeted questions, including three fresh phrasings. The other four prompts still reached the model. They covered an exact leaf-count comparison, a creative writing request, an open plant diagnosis and an open habitat question.
+
+Both offline downloads were exercised in Chromium at 320 CSS pixels. The dialogue check covered the height hint, a fresh leaf-count problem, repeating a wrong choice, trying another explanation, and checking the reasoning before the worked result. Automated tests exercised distinct follow-ups from all eight teachers for each of the five authored topics. The rehearsal used synthetic inputs and provides no learner outcome, physical-device or human listening evidence for this revision.
+
+The [England science programme](https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study) specifies food chains and identifying living things. The [University of Minnesota Extension lighting guide](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/lighting-for-indoor-plants) describes pale leaves and long, thin stems under insufficient light.

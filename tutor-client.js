@@ -2969,8 +2969,7 @@
       const reading = window.studioReadingGuide.respond(input,answer.textContent,name());
       if (reading) return answerReading(input,reading,saved);
     }
-    const clarifying = subject === 'Independent question' &&
-      window.studioWrittenReply.independentClarification(input,mode.value,prior,language);
+    const clarifying = window.studioWrittenReply.clarifyQuestion(input,helpMode,prior,language,subject);
     if (clarifying) {
       present(input,{answer:clarifying,source:'clarification'});
       independentReply = true;

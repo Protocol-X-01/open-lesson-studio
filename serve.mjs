@@ -329,7 +329,7 @@ function planReply({ question, subject, teacher, level, pace, previous, language
     challenge: 'Create one new practice question applying this idea in a different setting. Give all facts needed to solve it in at most two short setup sentences, then ask one question. End at the question. Do not give a hint, answer or worked solution.',
   }[modelMode];
   const independent = subject === 'Independent question' && modelMode === 'auto';
-  const clarification = independent && writtenReply.independentClarification(question,mode,previous,language);
+  const clarification = writtenReply.clarifyQuestion(question,modelMode,previous,language,subject);
   if (clarification) return {written:clarification,source:'clarification'};
   const system = [
     'You are a friendly educational tutor. The learner may ask about any subject.',

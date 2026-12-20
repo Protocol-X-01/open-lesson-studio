@@ -212,14 +212,17 @@ function lengthComparison(input, mode, previous) {
 
 // Ask for the missing reference only when the whole independent question
 // fits. A lesson, a supplied exchange, or a named example can answer "it".
-function independentClarification(input, mode, previous, language) {
+function clarifyQuestion(input, mode, previous, language, subject) {
   if (mode !== 'auto' || previous || (language && !/^english$/i.test(language))) return;
   const text = input.toLowerCase().trim().replace(/[’']/g,"'").replace(/[?.!]+$/, '')
     .replace(/\s+/g, ' ').replace(/^please,? /, '').replace(/,? please$/, '');
   const moving = /^(?:why|how) (?:did|does|would) (?:it|that|this) (?:stop moving|stop|slow down|speed up|start moving)(?: (?:when|after) (?:i|you|we) (?:did|do|tried|try|changed|change) (?:it|that|this))?$/;
   const trying = /^(?:would|could|will|can) (?:it|that|this) (?:still )?work(?: (?:if|when) (?:i|we|you) (?:(?:only|just) )?(?:move|moved|change|changed|remove|removed|use|used) (?:it|that|this|one|one of them|both|the other one))?$/;
   const comparing = /^(?:which(?: one)? (?:is|was|would be) (?:better|best|worse|bigger|larger|smaller|longer|shorter|more useful)|which (?:one )?(?:would|should) (?:i|we) (?:pick|choose|use))$/;
+  const plantComparison = /^(?:(?:the (?:first|second|other)|one) (?:plant|seedling) grew (?:more|less|faster|slower) than (?:the (?:first|second|other)(?: (?:one|plant|seedling))?|another (?:plant|seedling)))[.!]? (?:what caused (?:it|that|the difference)|why did (?:it|that) happen)$/;
   const explaining = /^(?:(?:why|how) (?:did|does|would) (?:it|that|this) (?:happen|work)|what (?:does (?:it|that|this) mean|did you mean by (?:it|that|this)|do you mean by (?:it|that|this))|why (?:is|was) (?:it|that|this) (?:wrong|right)|(?:can|could) you explain (?:it|that|this))$/;
+  if (plantComparison.test(text)) return 'How did you measure growth, and what was different about how you grew the two plants?';
+  if (subject !== 'Independent question') return;
   if (moving.test(text)) return 'What was moving, and what changed just before it moved differently?';
   if (trying.test(text)) return 'What are you trying to do, and what would you move, change or use?';
   if (comparing.test(text)) return 'What are you comparing, and what do you want to find out about them?';
@@ -2127,7 +2130,7 @@ writtenReply.asksForHint = asksForHint;
 writtenReply.hintQuestion = hintQuestion;
 writtenReply.hintFallback = hintFallback;
 writtenReply.lengthComparison = lengthComparison;
-writtenReply.independentClarification = independentClarification;
+writtenReply.clarifyQuestion = clarifyQuestion;
 writtenReply.definition = definition;
 if (typeof module !== 'undefined') module.exports = writtenReply;
 else window.studioWrittenReply = writtenReply;

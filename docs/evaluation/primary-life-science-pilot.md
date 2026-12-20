@@ -39,6 +39,8 @@ The refreshed downloads passed both course journeys again after the [guided feed
 
 The [Android rehearsal](android/primary-science-3fbcea3.md) checks the first lesson in each course, bundled narration, regional read-aloud requests, saving and restoring both reviews, and TalkBack on an offline 16 KB emulator.
 
+The [local tutor rehearsal](primary-science-questions.md) tests related misconceptions and follow-up questions in the browser downloads.
+
 | Browser download | SHA-256 |
 | --- | --- |
 | Open-Lesson-Studio-offline.zip | `bbb8b3c33e6466cf98913623054c372abcd5a569184e976874d24c6fd4e3e6ca` |

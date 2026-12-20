@@ -260,6 +260,7 @@ test('independent references get a clarification without sending a model request
     ['Which one is better?',/What are you comparing/],
     ['What do you mean by that?',/What event, idea or words/],
     ['Why did that happen?',/What event, idea or words/],
+    ['The second plant grew more than the first. What caused it?',/How did you measure growth.*what was different/],
   ];
   for (const [question,prompt] of probes) {
     const response = await post({...input,subject,question});
@@ -269,6 +270,10 @@ test('independent references get a clarification without sending a model request
     assert.equal(result.source,'clarification');
     assert.match(result.answer,prompt);
   }
+  const plant = await post({...input,subject:'course/us-grade2-plant-tests/0',
+    question:'One seedling grew faster than the other. What caused the difference?'});
+  assert.equal(plant.status,200);
+  assert.equal((await plant.json()).source,'clarification');
   assert.equal(calls.length,0);
   const question = 'Which one is better for a rainy walk, a paper hat or a waterproof hat?';
   assert.equal((await post({...input,subject,question})).status,200);

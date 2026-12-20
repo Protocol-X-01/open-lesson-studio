@@ -76,6 +76,47 @@ test('two fair independent rolls count ordered pairs and keep the practice answe
     /first pile supplied 1.*first pile supplied 3/);
 });
 
+test('primary life science questions use evidence, retries and fresh examples', () => {
+  const cases = [
+    ['The seedling by the window is short and green. The seedling in dim light is longer and pale. Does the longer stem prove it is healthier?',
+      /Height alone does not show healthier growth/, /Besides height/, 'What else should I record?'],
+    ['One pot got more light and was also warmer. The seedlings made more leaves. Can I tell if light caused the difference?',
+      /cannot tell which change caused the difference/, /Which things differed/, 'How can I make it fair?'],
+    ['I saw zero woodlice during one quick look under a log. Can I say none ever live there?',
+      /does not show that woodlice never use the place/, /another visit/, 'What should I record?'],
+    ['My paper windmill spins when the wind blows. Is the windmill alive because it moves?',
+      /paper windmill is not alive/, /What starts the paper windmill moving/, 'What else could I look for?'],
+    ['A bird eats a caterpillar. In a food chain, does the arrow point from the bird to the caterpillar because the bird did the eating?',
+      /goes from the caterpillar to the bird/, /Which living thing is food/, 'How do I read a whole chain?'],
+  ];
+  const teachers = ['Maya','Daniel','Anika','Robin','Samira','Rafael','Alex','Elena'];
+  for (const [question, answer, clue, next] of cases) {
+    const entry = scienceReply.lookup(question);
+    assert.match(entry?.text,answer);
+    const hint = scienceReply.starter(question,true);
+    assert.match(hint?.text,clue);
+    assert.doesNotMatch(hint.text,answer);
+    const task = scienceReply.lookup(next,entry.text);
+    const trial = scienceReply.lookup('Test my idea',task.text);
+    const [right,wrong] = trial.choices;
+    const retry = scienceReply.lookup(wrong,trial.text);
+    assert.equal(scienceReply.lookup(wrong,retry.text).text,retry.text);
+    const methods = teachers.map(teacher=>scienceReply.lookup('Another way',retry.text,teacher)?.text);
+    assert.ok(methods.every(Boolean));
+    assert.equal(new Set(methods).size,teachers.length);
+    const worked = scienceReply.lookup(right,retry.text);
+    const reasoning = scienceReply.lookup('Check my reasoning',worked.text);
+    const reasonRetry = scienceReply.lookup(reasoning.choices[1],reasoning.text);
+    assert.equal(scienceReply.lookup(reasoning.choices[1],reasonRetry.text).text,reasonRetry.text);
+    assert.ok(scienceReply.lookup(reasoning.choices[0],reasonRetry.text)?.text);
+  }
+  for (const question of ['My garden plant has pale leaves. What is wrong with it?',
+    'Why might I look for woodlice under fallen leaves?',
+    'Write one short sentence about an imaginary garden where leaves are made of paper.']) {
+    assert.equal(scienceReply.lookup(question),undefined);
+  }
+});
+
 test('warming and phase-change prompts use authored investigation and transfer feedback', () => {
   const cases = [
     ['At 0 degrees Celsius, can water and ice be present together? Would adding more heat mean the mixture must start getting warmer straight away?',
