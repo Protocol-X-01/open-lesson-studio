@@ -2,6 +2,12 @@
 
 The [software licence](../LICENSE), [scope notice](../NOTICE) and [media credits](../MEDIA-NOTICES.txt) appear in the offline classroom footer and both ZIPs. Only the original software is offered under Apache-2.0. Free access to learning materials does not establish permission to redistribute them.
 
+## England and California recordings
+
+The media inventory records the speaker and accent for regional lesson audio. Each regional subject has a named narrator. Teacher comparisons retain the individual speakers and follow the course accent. The offline greeting and English flashcard recordings have both accent options. With the pinned local speech pack, `python tools/record-regional-voices.py STAGING_DIRECTORY` recreates the regional additions in a separate directory for review. Listen to the intended teacher, accent and lesson vocabulary before approving those recordings.
+
+The offline Chromium check decoded and matched all 304 embedded teacher clips and 703 flashcard clips. The updated downloads carry 1,358 separate lesson tracks. The rollout replaced 277 recordings and added 72 British-English guided recordings, eight alternate greetings and 91 American-English card words. Browser checks exercised both curriculum choices, the same selected teacher, guided playback and the device-voice accent filter. Human listening and physical Android playback of these variants remain open.
+
 The `1424bb7` private rehearsal binds the circuits and momentum APK, AAB and both browser downloads to one inventory. All 3,507 rows await decisions, including the 13 additions for this classroom. All 221 previously collected native dependency source texts matched. [Native rehearsal and rights inventory](evaluation/android/physics-1424bb7.md#release-review)
 
 The browser downloads at `b4273ad` add six circuit and momentum lessons, six recorded narrations and one source file in the spoken ZIP. The other 3,215 browser rights rows match the privately frozen `81cb62d` rehearsal, including all 1,264 earlier tracks. Keep the new written material and recordings in review with the associated voice pack evidence. [Exact browser comparison](evaluation/browser-rights-b4273ad.json) · [Science rehearsal](evaluation/upper-secondary-physics.md)

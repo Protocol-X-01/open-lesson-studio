@@ -167,10 +167,14 @@ export async function buildPage() {
     readFile(new URL('assets/teachers.webp', root)),
     readCurriculum(), readLibrary(),
   ]);
-  const voices = Object.fromEntries(await Promise.all(Object.keys(library.teachers).map(async name => {
-    const audio = await readFile(new URL('assets/voices/' + name.toLowerCase() + '.mp3', root));
-    return [name, 'data:audio/mpeg;base64,' + audio.toString('base64')];
-  })));
+  const voices = {};
+  for (const [name, {speech}] of Object.entries(library.teachers)) {
+    const other = speech.default === 'en-GB' ? 'en-US' : 'en-GB';
+    for (const [key, stem] of [[name,name.toLowerCase()], [other+'/'+name,name.toLowerCase()+'-'+other.toLowerCase()]]) {
+      const audio = await readFile(new URL('assets/voices/' + stem + '.mp3', root));
+      voices[key] = 'data:audio/mpeg;base64,' + audio.toString('base64');
+    }
+  }
   const earlyLessonAudio = {};
   for (const course of library.courses.filter(item => item.stage === 'early' && ['Science', 'Physics'].includes(item.subject))) {
     for (const [i] of course.lessons.entries()) {

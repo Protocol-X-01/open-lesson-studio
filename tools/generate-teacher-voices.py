@@ -12,7 +12,7 @@ import numpy as np
 import onnxruntime as ort
 from kokoro_onnx import Kokoro
 
-from speech_models import MODEL_FILES, ROOT, VOICES, use_local_dictionaries
+from speech_models import MODEL_FILES, ROOT, VOICES, teacher_voice, use_local_dictionaries
 
 
 def main():
@@ -22,6 +22,7 @@ def main():
     mode.add_argument("--pictures", action="store_true", help="Render picture questions, hints and explanations.")
     mode.add_argument("--early-lessons", action="store_true", help="Render the six child-facing science activities.")
     mode.add_argument("--describe", choices=["first","second"], help="Record one scene per activity for all teachers.")
+    mode.add_argument("--regional-greetings", action="store_true", help="Record each teacher in their alternate English accent.")
     args = parser.parse_args()
     model_directory = args.model_directory.resolve()
     use_local_dictionaries()
@@ -53,13 +54,20 @@ def main():
                        for course in courses for number, lesson in enumerate(course["lessons"], 1)
                        for part in parts for teacher in VOICES]
         output = ROOT / "assets/early-lesson-voices"
+    elif args.regional_greetings:
+        scripts = []
+        for teacher, data in introductions.items():
+            region = "en-US" if VOICES[teacher][1] == "en-gb" else "en-GB"
+            scripts.append((teacher, teacher.lower() + "-" + region.lower(), teacher + " says hello", data["hello"]))
+        output = ROOT / "assets/voices"
     else:
         scripts = [(teacher, teacher.lower(), teacher + " says hello", data["hello"]) for teacher, data in introductions.items()]
         output = ROOT / "assets/voices"
     output.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=output) as staging:
         for teacher, stem, title, script in scripts:
-            voice, locale, speed = VOICES[teacher]
+            region = stem[-5:].upper().replace("EN-", "en-") if args.regional_greetings else None
+            voice, locale, speed = teacher_voice(teacher, region)
             samples, rate = narrator.create(script, voice=voice, speed=speed, lang=locale)
             if not np.isfinite(samples).all() or len(samples) < 2 * rate:
                 raise ValueError("Incomplete recording for " + teacher)

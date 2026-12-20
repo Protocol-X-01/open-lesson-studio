@@ -21,5 +21,13 @@
     us = Boolean(value);
     if (!silent) document.dispatchEvent(new Event('studio:locale-change'));
   }
-  window.studioLocale = { localize, setUS, spelling, get us() { return us; } };
+  function englishVoice(course = '') {
+    if (course.startsWith('england-')) return 'en-GB';
+    if (course.startsWith('us-')) return 'en-US';
+    const curriculum = document.getElementById('course-path')?.value;
+    if (curriculum === 'england') return 'en-GB';
+    if (curriculum === 'us') return 'en-US';
+    return '';
+  }
+  window.studioLocale = { localize, setUS, spelling, englishVoice, get us() { return us; } };
 })();

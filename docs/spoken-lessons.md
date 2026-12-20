@@ -1,6 +1,10 @@
 # Learn by speaking
 
-Choose a teacher and hear them teach in the same voice you heard in their greeting. To try it straight away, open **School courses → Early years → Physics → Make a shadow appear**, then choose **Read activity aloud**. Try moving the coaster as the teacher asks what changes. All six early science and physics activities have recordings in every teacher’s voice, even when you just open the classroom HTML.
+Choose a teacher to lead your conversation. England’s curriculum uses British English for greetings, English flashcards and lesson speech. California’s curriculum uses American English. Each teacher has a synthetic voice for each accent. In the full library, greetings use each teacher’s usual voice.
+
+Regional lessons show the teacher who recorded them. Anika, Alex, Samira and Robin narrate science, maths, English and computing in England. Daniel, Maya, Elena and Rafael narrate those subjects in California. Your chosen teacher still leads the written discussion. Someone you invite to compare an idea speaks their own part. With the local speech pack installed, spoken teacher replies use the selected teacher and curriculum accent. Read-aloud from the browser or Android system voice is identified separately.
+
+To try a lesson recorded by every teacher, open **School courses → Early years → Physics → Make a shadow appear** in the full library, then choose **Read activity aloud**. Try moving the coaster as the teacher asks what changes. All six early science and physics activities have recordings in every teacher’s voice, even when you just open the classroom HTML.
 
 ## Point and play
 
@@ -20,9 +24,9 @@ The picture discussion uses written responses for supported questions and choice
 
 ## Listen without a voice pack
 
-Bundled recordings play without an installed device voice. For other English text such as puzzle clues and review choices, the standalone classroom looks for a voice that the browser marks as local. It prefers your default English voice if it meets that condition. A device voice can sound different from the teacher. The local server can also use this fallback if the voice pack is unavailable before playback starts. Microphone transcript replay stays with the classroom server.
+Bundled recordings play without an installed device voice. For other English text such as puzzle clues and review choices, the standalone classroom looks for a voice that the browser marks as local. It looks for a local voice that matches the curriculum accent. In the full library it prefers your default local English voice. A device voice can sound different from the teacher. The local server can also use this fallback if the voice pack is unavailable before playback starts. Microphone transcript replay stays with the classroom server.
 
-The Android app can read other English text through an installed offline Android voice. If you see **No offline English voice found**, you can read along or install an offline English voice in your device’s text-to-speech settings. In a browser, you can also try again after its voice list loads. Only voices marked as local are used. A device voice service has its own settings and privacy policy.
+The Android app can read other English text through an installed offline Android voice. If a matching offline voice is missing, you can read along or install a voice for that accent in your device’s text-to-speech settings. In a browser, you can also try again after its voice list loads. Only voices marked as local are used. A device voice service has its own settings and privacy policy.
 
 ## Speak back to a teacher
 

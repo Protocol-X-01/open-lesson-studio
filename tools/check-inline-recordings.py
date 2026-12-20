@@ -33,7 +33,9 @@ with sync_playwright() as pw:
         const initial = count();
         const embedded = {}, cards = {};
         for (const [name, url] of Object.entries(studioTeacherVoices)) {
-            embedded['voices/'+name.toLowerCase()+'.mp3'] = await decode(url.split(',')[1]);
+            const [locale, teacher] = name.includes('/') ? name.split('/') : ['', name];
+            const filename = teacher.toLowerCase() + (locale ? '-'+locale.toLowerCase() : '');
+            embedded['voices/'+filename+'.mp3'] = await decode(url.split(',')[1]);
         }
         for (const [key, group] of Object.entries(studioEarlyLessonAudio)) {
             const [, subject, i, part] = key.split('/');

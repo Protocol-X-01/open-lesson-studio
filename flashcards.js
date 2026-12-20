@@ -217,11 +217,16 @@
   function getCard() { return decks[deckPicker.value].cards[index]; }
 
   function localVoice(lang) {
-    return window.speechSynthesis?.getVoices().find(v => v.localService === true && v.lang.toLowerCase().split(/[-_]/)[0] === lang);
+    const region = lang === 'en' && window.studioLocale.englishVoice();
+    return window.speechSynthesis?.getVoices().find(v => {
+      const locale = v.lang.toLowerCase().replaceAll('_','-');
+      return v.localService === true && (region ? locale === region.toLowerCase() : locale.split('-')[0] === lang);
+    });
   }
 
   function wordClip(card, lang) {
-    return typeof studioFirstCardAudio === 'undefined' ? '' : studioFirstCardAudio[lang]?.[card.words[lang]];
+    const voice = lang === 'en' && window.studioLocale.englishVoice() === 'en-US' ? 'en-US' : lang;
+    return typeof studioFirstCardAudio === 'undefined' ? '' : studioFirstCardAudio[voice]?.[card.words[lang]];
   }
 
   function syncVoice() {
@@ -363,6 +368,7 @@
   }
   hear.addEventListener('click',speakWord);
   window.speechSynthesis?.addEventListener('voiceschanged',syncVoice);
+  document.addEventListener('studio:course-change', () => { stopSound(); syncVoice(); });
 
   function makePattern(context, kind) {
     const rate = 22050;

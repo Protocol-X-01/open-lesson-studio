@@ -1,17 +1,17 @@
 # Teacher voices
 
-Each MP3 speaks the teacher’s English greeting from [the introduction scripts](../../teacher-introductions.json). Eight stock synthetic voices were rendered locally with Kokoro v1.0. The classroom can play the resulting files offline.
+Each MP3 speaks the teacher’s English greeting from [the introduction scripts](../../teacher-introductions.json). Each teacher has two stock synthetic voices rendered locally with Kokoro v1.0. The classroom can play the resulting files offline.
 
-| Teacher | Kokoro voice |
-| --- | --- |
-| Maya | `af_heart` |
-| Daniel | `am_michael` |
-| Anika | `bf_isabella` |
-| Robin | `bm_george` |
-| Samira | `bf_emma` |
-| Rafael | `am_fenrir` |
-| Alex | `bm_fable` |
-| Elena | `af_bella` |
+| Teacher | British English | American English |
+| --- | --- | --- |
+| Maya | `bf_lily` | `af_heart` |
+| Daniel | `bm_daniel` | `am_michael` |
+| Anika | `bf_isabella` | `af_nova` |
+| Robin | `bm_george` | `am_adam` |
+| Samira | `bf_emma` | `af_sarah` |
+| Rafael | `bm_lewis` | `am_fenrir` |
+| Alex | `bm_fable` | `am_eric` |
+| Elena | `bf_alice` | `af_bella` |
 
 Hexgrad distributes the model weights under Apache 2.0. The model card credits the training sources, including the SIWIS and Koniwa datasets. The ONNX runtime wrapper is MIT-licensed. [Kokoro model card and credits](https://huggingface.co/hexgrad/Kokoro-82M) · [Voice catalogue](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md) · [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx)
 
@@ -23,7 +23,7 @@ Download `kokoro-v1.0.int8.onnx` and `voices-v1.0.bin` from the [v1.0 model rele
 python tools/generate-teacher-voices.py /path/to/model-directory
 ```
 
-The generator records mono MP3s at 24 kHz with a common dialogue loudness target. The scripts and voice assignments can be edited independently.
+The generator records mono MP3s at 24 kHz with a common dialogue loudness target. Run the same command with `--regional-greetings` to record the alternate accent for each teacher.
 
 Use the same command with `--early-lessons` to record the six child-facing early science and physics scripts in each teacher’s voice. The 48 MP3s are stored in `assets/early-lesson-voices/`. [Spoken lesson setup](../../docs/spoken-lessons.md)
 

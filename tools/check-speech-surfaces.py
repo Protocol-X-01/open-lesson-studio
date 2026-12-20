@@ -23,20 +23,57 @@ window.studioNativeVoice={
   }
 };
 """
+recordings_setup = """
+window.playedClips = [];
+const play = HTMLMediaElement.prototype.play;
+HTMLMediaElement.prototype.play = function () {
+  playedClips.push(this.src);
+  return play.call(this);
+};
+"""
+
+
+def check_regional_clips(page, requested):
+    page.locator('#choose-teacher').press('Enter')
+    page.locator('#teachers [data-teacher=Robin]').press('Enter')
+    expect(page.locator('#teacher-name')).to_have_text('Robin')
+    page.locator('#stage-close').press('Enter')
+    page.locator('#first-cards > summary').press('Enter')
+    for path, teacher_clip, card_language in [('england','Robin','en'), ('us','en-US/Robin','en-US')]:
+        page.select_option('#course-path', path)
+        page.locator('#open-teacher-stage').press('Enter')
+        page.locator('#stage-voice').press('Enter')
+        assert page.evaluate('(key) => playedClips.at(-1) === studioTeacherVoices[key]', teacher_clip)
+        page.locator('#stage-close').press('Enter')
+        page.locator('#first-card-speak').press('Enter')
+        assert page.evaluate("""(locale) => Object.values(studioFirstCardAudio[locale])
+            .some(clip => playedClips.at(-1) === 'data:audio/mpeg;base64,' + clip)""", card_language)
+        read = page.locator('.hero [data-read-lesson=guided]')
+        read.press('Enter')
+        expect(page.locator('#hero-speech-status')).to_have_text('Playing the lesson recording with Maya.')
+        assert requested[-1].split('/')[-1].startswith('u__')
+        assert requested[-1].endswith('__en-gb.mp3') == (path == 'england')
+        read.press('Enter')
+        expect(page.locator('#teacher-name')).to_have_text('Robin')
+
+
 with sync_playwright() as pw:
     browser=pw.chromium.launch(executable_path='/usr/bin/chromium')
     for origin in ('http://tauri.localhost','https://lesson.example'):
         page=browser.new_page()
         errors=[]
         page.on('pageerror',lambda err: errors.append(str(err)))
+        page.add_init_script(recordings_setup)
         if 'tauri' in origin: page.add_init_script(native_setup)
         else: page.add_init_script("Object.defineProperty(window,'speechSynthesis',{value:undefined});")
         recording_unavailable = False
+        requested = []
         def route_asset(route):
             name=route.request.url.removeprefix(origin+'/')
             if not name:
                 route.fulfill(path=html,content_type='text/html')
             elif name.startswith('assets/lesson-voices/') and (root/name).is_file():
+                requested.append(name)
                 if recording_unavailable:
                     route.fulfill(status=404)
                 else:
@@ -47,9 +84,11 @@ with sync_playwright() as pw:
         page.goto(origin)
         page.locator('#welcome-skip').press('Enter')
         page.locator('a[href="#school-courses"]:not([data-stage])').press('Enter')
+        check_regional_clips(page, requested)
         page.evaluate("studioLibrary.openCourse(schoolLibrary.courses.find(c=>c.id==='england-ks4-circuits'),2)")
+        expect(page.locator('#course-narrator')).to_have_text('Lesson recording with Anika.')
         page.locator('button[data-read-lesson=course]').press('Enter')
-        expect(page.locator('#course-speech-status')).to_have_text('Playing the lesson recording.')
+        expect(page.locator('#course-speech-status')).to_have_text('Playing the lesson recording with Anika.')
         page.locator('button[data-read-lesson=course]').press('Enter')
         recording_unavailable = True
         page.locator('button[data-read-lesson=course]').press('Enter')
@@ -62,12 +101,12 @@ with sync_playwright() as pw:
         status=page.locator('#tutor-speech-status')
         if 'tauri' in origin:
             expect(status).to_have_text('Reading with an offline device voice.')
-            assert page.evaluate('voiceCalls[0].text.length > 0')
+            assert page.evaluate("voiceCalls[0].text.length > 0 && voiceCalls[0].locale === 'en-GB'")
             page.locator('#hear-tutor').press('Enter')
             assert page.evaluate('voiceCalls[1].stop === voiceCalls[0].id')
             page.evaluate('window.missingVoice=true')
             page.locator('#hear-tutor').press('Enter')
-            expect(status).to_contain_text('No offline English voice found.')
+            expect(status).to_contain_text('No offline British English voice found.')
             assert status.locator('a').count()==0
         else:
             expect(status).to_contain_text('This device has no voice available to read this text.')

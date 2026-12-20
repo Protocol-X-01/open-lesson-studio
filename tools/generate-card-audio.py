@@ -16,12 +16,18 @@ ROOT = Path(__file__).resolve().parents[1]
 decks = json.loads(subprocess.check_output(
     ['node', '-p', "JSON.stringify(require('./flashcards.js'))"], cwd=ROOT
 ))
-voices = {'en': 'en-gb', 'es': 'es', 'zh': 'cmn', 'hi': 'hi', 'pt-BR': 'pt-br', 'it': 'it', 'ja': 'ja'}
+voices = {'en': 'en-gb', 'en-US': 'en-us', 'es': 'es', 'zh': 'cmn', 'hi': 'hi', 'pt-BR': 'pt-br', 'it': 'it', 'ja': 'ja'}
 selected = [arg for arg in sys.argv[1:] if arg in voices] or list(voices)
+
+
+def word_language(language):
+    return 'en' if language == 'en-US' else language
+
+
 words = sorted({
-    (language, card['words'][language])
+    (language, card['words'][word_language(language)])
     for deck in decks.values() for card in deck['cards']
-    for language in selected if card['words'].get(language)
+    for language in selected if card['words'].get(word_language(language))
 })
 
 def record(item):

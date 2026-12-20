@@ -96,12 +96,16 @@ async function serveSpeech(req, res, signal, worker, teachers) {
   if (speaking) {
     if (!/^application\/json(?:\s*;\s*charset=utf-8)?$/i.test(type)) throw failure(415, 'Send a JSON speech request.');
     const input = await boundedJson(req, maxInput);
-    if (!input || typeof input !== 'object' || Array.isArray(input) || Object.keys(input).length !== 2 ||
+    if (!input || typeof input !== 'object' || Array.isArray(input) ||
+        Object.keys(input).some(key => !['teacher','text','locale'].includes(key)) ||
+        (Object.hasOwn(input,'locale') && !['en-GB','en-US'].includes(input.locale)) ||
         typeof input.teacher !== 'string' || !Object.hasOwn(teachers, input.teacher) ||
         typeof input.text !== 'string' || !input.text.trim() || Array.from(input.text).length > 1400) {
       throw failure(400, 'Choose a classroom teacher and up to 1,400 characters to speak.');
     }
-    const reply = await worker.run({ op: 'speak', teacher: input.teacher, text: input.text.trim() }, signal);
+    const speech = {op:'speak', teacher:input.teacher, text:input.text.trim()};
+    if (input.locale) speech.locale = input.locale;
+    const reply = await worker.run(speech, signal);
     const bytes = typeof reply.audio === 'string' ? Buffer.from(reply.audio, 'base64') : Buffer.alloc(0);
     if (!pcmWave(bytes, 24000)) throw failure(502, 'The local teacher did not return playable audio.');
     res.writeHead(200, { 'Content-Type': 'audio/wav', 'Content-Length': bytes.length });

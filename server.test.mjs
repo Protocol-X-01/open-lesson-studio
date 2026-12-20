@@ -55,6 +55,17 @@ test('speech routes accept same-origin, bounded teacher text and PCM audio witho
   assert.equal((await post('transcribe', sampleWave(24000), 'audio/wav')).status, 400);
   assert.equal((await post('transcribe', sampleWave(16000, 45 * 16000 + 1), 'audio/wav')).status, 413);
   assert.equal(calls.length, 3);
+  for (const locale of ['en-GB', 'en-US']) {
+    const response = await post('speak', JSON.stringify({ teacher: 'Robin', text: 'Keep the beat.', locale }));
+    assert.equal(response.status, 200);
+    await response.arrayBuffer();
+    assert.deepEqual(calls.at(-1), { op: 'speak', teacher: 'Robin', text: 'Keep the beat.', locale });
+  }
+  for (const locale of ['en', 'en-AU', '', null, ['en-GB']]) {
+    const response = await post('speak', JSON.stringify({ teacher: 'Robin', text: 'Keep the beat.', locale }));
+    assert.equal(response.status, 400);
+  }
+  assert.equal(calls.length, 5);
   const choice = await fetch(base + '/api/speech/transcribe', {method:'POST',body:sampleWave(16000),
     headers:{Origin:base, 'Content-Type':'audio/wav','Content-Language':'en'}});
   assert.equal(choice.status,200);

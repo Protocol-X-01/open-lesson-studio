@@ -28,7 +28,8 @@ speechSynthesis.speak = u => calls.push(u);
 
 def puzzle(url):
     page.goto(url + '#meet-teachers')
-    page.click('#welcome-skip')
+    if page.locator('#welcome-skip').is_visible():
+        page.click('#welcome-skip')
     page.click('#choose-teacher')
     page.click('#teachers [data-teacher=Maya]')
     page.click('#teacher-game')
@@ -78,6 +79,21 @@ with sync_playwright() as pw:
     js('calls[0].onend()')
     assert js('calls.length') == 1
     print('Remote, unknown and other-language voices skipped. Delay, cancellation, removal, error and ordered playback passed.')
+    puzzle(args.page.resolve().as_uri())
+    for path,locale,voice in [('england','British English','uk'),('us','American English','offline')]:
+        js("path => { const picker = document.getElementById('course-path'); picker.value = path;"
+           " picker.dispatchEvent(new Event('change')); }",path)
+        wrong = 'offline' if voice == 'uk' else 'uk'
+        js(f'change([remote,{wrong}]); calls.length = 0')
+        button.click()
+        page.wait_for_function("locale => document.getElementById('tutor-speech-status').textContent"
+                               ".includes('No offline ' + locale + ' voice')",arg=locale,timeout=5000)
+        assert js('calls.length') == 0
+        js(f'change([remote,offline,uk])')
+        button.click()
+        assert js(f'calls.length===1 && calls[0].voice==={voice}')
+        button.click()
+    print('England and California used their own installed accents and skipped the other accent.')
     if args.port:
         origin = f'http://127.0.0.1:{args.port}'
         page.route('**/api/speech/status', lambda route: route.fulfill(json={'stt':True, 'tts':True}))

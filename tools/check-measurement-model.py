@@ -33,9 +33,10 @@ with sync_playwright() as pw:
     move = model.locator('#measurement-move')
     observation = model.locator('[role=status]')
 
-    def hear(track, state):
+    def hear(track, state, narrator):
         describe.press('Enter')
-        expect(page.locator('#course-speech-status')).to_have_text('Playing the lesson recording.')
+        expect(page.locator('#course-narrator')).to_contain_text(narrator)
+        expect(page.locator('#course-speech-status')).to_contain_text('Playing the lesson recording')
         expect(describe).to_have_attribute('aria-pressed','true')
         assert page.evaluate("measurementClips.at(-1).currentSrc").endswith(f'{track}__measure_{state}.mp3')
 
@@ -46,9 +47,9 @@ with sync_playwright() as pw:
     def bottoms():
         return page.locator('.measurement-cup').evaluate_all("cups=>cups.map(cup=>cup.getBoundingClientRect().bottom)")
 
-    for path,year,lesson,track in [
-        ('england','Year 1',0,'c__england-year1-measure__0'),
-        ('us','Grade 1',2,'c__us-grade1-length__2'),
+    for path,year,lesson,track,narrator in [
+        ('england','Year 1',0,'c__england-year1-measure__0','Alex'),
+        ('us','Grade 1',2,'c__us-grade1-length__2','Maya'),
     ]:
         page.select_option('#course-path',path)
         page.select_option('#course-stage',label=year)
@@ -62,7 +63,7 @@ with sync_playwright() as pw:
             assert bottoms()[0] < bottoms()[1]
         else:
             assert gaps()[1] > 10 and gaps()[0] == gaps()[2] == 0
-        hear(track,0)
+        hear(track,0,narrator)
         describe.press('Shift+Tab')
         expect(move).to_be_focused()
         page.keyboard.press('Enter')
@@ -79,7 +80,7 @@ with sync_playwright() as pw:
             assert path_edge['x']+path_edge['width'] - far_tile['x']-far_tile['width'] > 10
         page.keyboard.press('Tab')
         expect(describe).to_be_focused()
-        hear(track,1)
+        hear(track,1,narrator)
         assert page.evaluate('studioReview.snapshot()') == before
         assert page.evaluate('document.body.scrollWidth <= innerWidth')
         page.locator('#course-steps button').nth(1).click()

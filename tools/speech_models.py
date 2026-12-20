@@ -1,5 +1,6 @@
 """Model identities and teacher voices shared by recording, setup and playback."""
 
+import json
 import os
 from pathlib import Path
 
@@ -9,16 +10,19 @@ MODEL_FILES = {
     "kokoro-v1.0.int8.onnx": "6e742170d309016e5891a994e1ce1559c702a2ccd0075e67ef7157974f6406cb",
     "voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
 }
-VOICES = {
-    "Maya": ("af_heart", "en-us", 0.94),
-    "Daniel": ("am_michael", "en-us", 0.95),
-    "Anika": ("bf_isabella", "en-gb", 0.93),
-    "Robin": ("bm_george", "en-gb", 0.94),
-    "Samira": ("bf_emma", "en-gb", 0.94),
-    "Rafael": ("am_fenrir", "en-us", 0.93),
-    "Alex": ("bm_fable", "en-gb", 0.96),
-    "Elena": ("af_bella", "en-us", 0.93),
+SPEECH_PROFILES = {
+    name: teacher["speech"]
+    for name, teacher in json.loads((ROOT / "teacher-introductions.json").read_text(encoding="utf-8")).items()
 }
+
+
+def teacher_voice(teacher, region=None):
+    profile = SPEECH_PROFILES[teacher]
+    locale = region if region is not None else profile["default"]
+    return profile[locale], locale.lower(), profile["speed"]
+
+
+VOICES = {teacher: teacher_voice(teacher) for teacher in SPEECH_PROFILES}
 
 ASR_FILES = {
     "config.json": "a73a28cdfe1c43ccc7202fa333d1f89c202477271407ae9a7f19afa52039cac8",

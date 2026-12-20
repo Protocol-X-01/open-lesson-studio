@@ -17,12 +17,15 @@ function createTeacherVoicePlayer(recordings, onChange) {
     }
     stop();
     const failedMessage = name + '’s greeting could not play. Tap the speaker to try again.';
-    if (!recordings[name]) {
+    const region = window.studioLocale.englishVoice();
+    const alternate = region && region !== studioTeacherIntroductions[name]?.speech?.default;
+    const recording = recordings[alternate ? region+'/'+name : name];
+    if (!recording) {
       onChange('', failedMessage);
       return;
     }
     document.dispatchEvent(new CustomEvent('studio:audio-start', {detail: 'teacher'}));
-    const audio = new Audio(recordings[name]);
+    const audio = new Audio(recording);
     current = {name, audio};
     audio.onended = () => { if (current?.audio === audio) stop(); };
     audio.onerror = () => { if (current?.audio === audio) stop(failedMessage); };
@@ -30,6 +33,7 @@ function createTeacherVoicePlayer(recordings, onChange) {
     audio.play().catch(() => { if (current?.audio === audio) stop(failedMessage); });
   }
   document.addEventListener('studio:audio-start', event => { if (event.detail !== 'teacher') stop(); });
+  document.addEventListener('studio:course-change', () => stop());
   document.addEventListener('visibilitychange', () => { if (document.hidden) stop(); });
   window.addEventListener('pagehide', () => stop());
   return {stop, toggle};

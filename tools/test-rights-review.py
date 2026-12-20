@@ -32,7 +32,11 @@ class Review(unittest.TestCase):
         tracks = {name for group,name,_,_ in items if group=='tracks'}
         self.assertEqual({name for name in tracks if '__measure_' in name},measurement_tracks)
         self.assertEqual({name for name in tracks if '__approach_' in name},approach_tracks)
-        self.assertEqual(counts['tracks'],counts['course']+counts['guided']+len(measurement_tracks)+len(approach_tracks))
+        guided_tracks = {name for name in tracks if '/u__' in name}
+        british_guided = {name for name in guided_tracks if name.endswith('__en-gb.mp3')}
+        self.assertEqual(len(british_guided),counts['guided'])
+        self.assertEqual({name.replace('__en-gb.mp3','.mp3') for name in british_guided},guided_tracks-british_guided)
+        self.assertEqual(counts['tracks'],counts['course']+len(guided_tracks)+len(measurement_tracks)+len(approach_tracks))
         self.assertEqual(counts['reading'],54)
         self.assertEqual(counts['teacher introduction'],8)
         sources = {name for group,name,_,_ in items if group=='classroom source'}
@@ -42,7 +46,10 @@ class Review(unittest.TestCase):
         for teacher,intro in intros.items():
             self.assertIn(('teacher introduction','teacher-introductions.json#'+teacher,
                            teacher,native.digest(review.encoded(intro))),items)
-        self.assertEqual(counts['card'],612)
+        self.assertEqual(counts['card'],703)
+        card_names = {name for group,name,_,_ in items if group=='card'}
+        self.assertEqual({name.removeprefix('first-card-audio.js#en/') for name in card_names if '#en/' in name},
+                         {name.removeprefix('first-card-audio.js#en-US/') for name in card_names if '#en-US/' in name})
         self.assertEqual(counts['launcher'],15)
         self.assertEqual(counts['store'],13)
         self.assertEqual(list(review.classroom_items(include_android=False)),

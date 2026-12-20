@@ -10,7 +10,8 @@ import org.json.JSONException
 import org.json.JSONObject
 
 internal class ClassroomVoice(private val context: Context) {
-  private data class Request(val id: String, val text: String, val reply: JavaScriptReplyProxy) {
+  private data class Request(val id: String, val text: String, val country: String?,
+                             val reply: JavaScriptReplyProxy) {
     fun report(status: String) = reply.postMessage("$id:$status")
   }
 
@@ -29,9 +30,15 @@ internal class ClassroomVoice(private val context: Context) {
     }
     val id = command.optString("id")
     val text = command.optString("text")
+    val country = when (command.optString("locale")) {
+      "" -> null
+      "en-GB" -> "GB"
+      "en-US" -> "US"
+      else -> return
+    }
     if (!token.matches(id) || text.isBlank() || text.length > TextToSpeech.getMaxSpeechInputLength()) return
     stop()
-    request = Request(id, text, reply)
+    request = Request(id, text, country, reply)
     if (engine == null) {
       engine = TextToSpeech(context) { status ->
         handler.post {
@@ -51,7 +58,8 @@ internal class ClassroomVoice(private val context: Context) {
     val current = request ?: return
     val tts = engine ?: return
     val installed = tts.voices.orEmpty().filter { voice ->
-      voice.locale.language == "en" && !voice.isNetworkConnectionRequired &&
+      voice.locale.language == "en" && (current.country == null || voice.locale.country == current.country) &&
+        !voice.isNetworkConnectionRequired &&
         TextToSpeech.Engine.KEY_FEATURE_NOT_INSTALLED !in voice.features.orEmpty()
     }
     val voice = installed.firstOrNull { it == tts.defaultVoice } ?: installed.minByOrNull { it.name }

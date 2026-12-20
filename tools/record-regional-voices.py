@@ -1,0 +1,87 @@
+"""Render regional lesson narration and any comparisons that change accent."""
+
+import argparse
+import base64
+from concurrent.futures import ProcessPoolExecutor
+import json
+from pathlib import Path
+import subprocess
+
+from lesson_speech import Speech
+from speech_models import ROOT, VOICES
+
+
+def scripts(courses, curriculum):
+    for course in courses:
+        region = course.get("path")
+        if region not in ("england", "us"):
+            continue
+        locale = "en-GB" if region == "england" else "en-US"
+        original_voice = "Anika" if region == "england" else "Maya"
+        for step, lesson in enumerate(course["lessons"]):
+            key = f"c__{course['id']}__{step}"
+            passage = lesson.get("spoken") or ". ".join(
+                [lesson["title"], lesson["teach"].rstrip("."), lesson["try"]]
+            )
+            teacher = course["narrator"]
+            if teacher != original_voice:
+                yield key, teacher, locale, passage
+                for state, line in enumerate(lesson.get("measurementModel", {}).get("observations", [])):
+                    yield f"{key}__measure_{state}", teacher, locale, line
+            for index, inquiry in enumerate(lesson.get("inquiries", [])):
+                for teacher, prompt in inquiry.get("approaches", {}).items():
+                    if VOICES[teacher][1] != locale.lower():
+                        yield f"{key}__approach_{index}_{teacher.lower()}", teacher, locale, f"{teacher} here. {prompt}"
+    for subject, units in curriculum.items():
+        for i, unit in enumerate(units):
+            passage = " ".join(unit[field] for field in ("title", "question", "teaching", "example"))
+            yield f"u__{subject}__{i}__en-gb", "Maya", "en-GB", passage
+
+
+def open_voice(output):
+    global engine, directory
+    engine = Speech(threads=1)
+    directory = output
+
+
+def record(task):
+    key, teacher, locale, text = task
+    target = directory / (key + ".mp3")
+    wav = engine.speak(teacher, text, locale)["audio"]
+    subprocess.run([
+        "ffmpeg", "-v", "error", "-nostdin", "-i", "pipe:0", "-b:a", "24k",
+        "-metadata", "artist=" + teacher, "-metadata", "comment=" + locale,
+        str(target),
+    ], input=base64.b64decode(wav), check=True)
+    duration = subprocess.check_output([
+        "ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(target),
+    ], text=True)
+    return key, {"file": target.name, "bytes": target.stat().st_size, "seconds": round(float(duration), 3)}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("output", type=Path, help="New staging directory for MP3s and the manifest patch")
+    parser.add_argument("--workers", type=int, default=3)
+    args = parser.parse_args()
+    if not 1 <= args.workers <= 8:
+        parser.error("Use one to eight workers.")
+    args.output.mkdir(parents=True)
+    sources = json.loads(subprocess.check_output([
+        "node", "--input-type=module", "-e",
+        "import {readLibrary} from './library-data.mjs'; import {readCurriculum} from './build.mjs';"
+        "console.log(JSON.stringify([(await readLibrary()).courses,await readCurriculum()]));",
+    ], cwd=ROOT))
+    tasks = list(scripts(*sources))
+    entries = {}
+    with ProcessPoolExecutor(max_workers=args.workers, initializer=open_voice, initargs=(args.output.resolve(),)) as pool:
+        for key, track in pool.map(record, tasks):
+            entries[key] = track
+            if len(entries) % 30 == 0:
+                print(f"Recorded {len(entries)} of {len(tasks)} regional tracks.", flush=True)
+    (args.output / "manifest.json").write_text(json.dumps(entries, indent=1) + "\n")
+    print(f"Recorded and indexed {len(entries)} regional tracks.", flush=True)
+
+
+if __name__ == "__main__":
+    main()

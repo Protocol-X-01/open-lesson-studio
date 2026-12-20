@@ -83,7 +83,8 @@
             <span class="eyebrow">Guided lesson</span>
             <h1 id="lesson-title"></h1>
             <p id="lesson-question"></p>
-            <button type="button" data-read-lesson="guided"><span aria-hidden="true">🔊</span> <span>Read lesson aloud</span></button>
+            <button type="button" data-read-lesson="guided" aria-describedby="guided-narrator"><span aria-hidden="true">🔊</span> <span>Read lesson aloud</span></button>
+            <p id="guided-narrator">Lesson recording with Maya.</p>
             <p id="hero-speech-status" class="speech-status" role="status"></p>
             <button type="button" id="open-teacher-stage" aria-controls="teacher-stage" aria-expanded="false">Meet your teacher</button>
           </div>
@@ -286,9 +287,10 @@
               <p id="course-position"></p><h3 id="course-lesson-title" tabindex="-1"></h3>
               <p id="course-teach"></p>
               <div class="speech-actions">
-                <button type="button" data-read-lesson="course"><span aria-hidden="true">🔊</span> <span>Read activity aloud</span></button>
+                <button type="button" data-read-lesson="course" aria-describedby="course-narrator"><span aria-hidden="true">🔊</span> <span>Read activity aloud</span></button>
                 <button type="button" hidden data-speak-answer="course"><span aria-hidden="true">🎙</span> Speak an answer</button>
               </div>
+              <p id="course-narrator" hidden></p>
               <details id="course-spoken-words" hidden><summary>Words you’ll hear</summary><p></p></details>
               <p id="course-speech-status" class="speech-status" role="status"></p>
               <section id="picture-play" aria-labelledby="picture-title" hidden>

@@ -303,7 +303,7 @@
     });
   }
   function readWithDeviceVoice(session, parts) {
-    const {button, output, abort} = session;
+    const {button, output, abort, voiceLocale} = session;
     const synth = window.speechSynthesis;
     const passages = chunks(parts);
     let index = 0;
@@ -319,7 +319,7 @@
     function unavailable() {
       if (playing !== session) return;
       stopReading();
-      output.textContent = 'No offline English voice found. You can read along or install an English voice on this device and try again.';
+      output.textContent = missingDeviceVoice(voiceLocale);
     }
     function next() {
       if (playing !== session) return;
@@ -331,7 +331,8 @@
       try {
         // The platform default may use a network service. Check each passage
         // in case the selected voice disappears while the lesson is playing.
-        const voices = synth.getVoices().filter(v => v.localService === true && /^en(?:[-_]|$)/i.test(v.lang));
+        const voices = synth.getVoices().filter(v => v.localService === true &&
+          (voiceLocale ? v.lang.toLowerCase().replaceAll('_','-') === voiceLocale.toLowerCase() : /^en(?:[-_]|$)/i.test(v.lang)));
         const voice = voices.find(v => v.default) || voices.find(v => /^en[-_]GB$/i.test(v.lang)) || voices[0];
         if (!voice) {
           if (index) return unavailable();
@@ -359,6 +360,10 @@
     synth.addEventListener('voiceschanged', next);
     next();
   }
+  function missingDeviceVoice(locale) {
+    const accent = locale === 'en-GB' ? 'British English' : locale === 'en-US' ? 'American English' : 'English';
+    return 'No offline ' + accent + ' voice found. You can read along or install a matching voice in device settings.';
+  }
   let nativeSpeechId = 0;
   function readWithNativeVoice(session, parts) {
     const {button, output} = session;
@@ -378,7 +383,7 @@
       session.voiceTimeout = setTimeout(() => {
         if (playing === session) finish('The device voice did not start. Try again or read along on screen.');
       }, 10000);
-      nativeVoice.postMessage(JSON.stringify({id:session.nativeId,text:passages[index++]}));
+      nativeVoice.postMessage(JSON.stringify({id:session.nativeId,text:passages[index++],locale:session.voiceLocale}));
     }
     nativeVoice.onmessage = event => {
       if (playing !== session || typeof event.data !== 'string') return;
@@ -387,7 +392,7 @@
       clearTimeout(session.voiceTimeout);
       if (result === 'started') output.textContent = 'Reading with an offline device voice.';
       else if (result === 'finished') next();
-      else if (result === 'unavailable') finish('No offline English voice found. Install an offline English voice in Android settings to read this text aloud.');
+      else if (result === 'unavailable') finish(missingDeviceVoice(session.voiceLocale));
       else finish('The device voice stopped. Try again or read along on screen.');
     };
     output.textContent = 'Getting the device voice ready…';
@@ -424,10 +429,11 @@
     }
     const output = scope === 'review' ? status : button?.closest('.hero') ? id('hero-speech-status') : id(scope + '-speech-status');
     const teacher = words('teacher-name');
+    const voiceLocale = window.studioLocale.englishVoice(course);
     const recordings = Array.isArray(clip) ? clip : clip ? [{url:clip,teacher}] : [];
     if (!recordings.length && !local) {
       if (nativeVoice || window.speechSynthesis) {
-        const deviceSession = {scope, button, output, abort: new AbortController(), context: null, source: null};
+        const deviceSession = {scope, button, output, voiceLocale, abort: new AbortController(), context: null, source: null};
         playing = deviceSession;
         ownAudio();
         if (nativeVoice) readWithNativeVoice(deviceSession, parts);
@@ -441,7 +447,7 @@
       recordings.every(recording => recording.url.startsWith('assets/lesson-voices/'));
     if (!relative && !AudioPlayer) { output.textContent = 'This browser cannot play classroom audio.'; return; }
     ownAudio();
-    const session = {scope, button, output, abort:new AbortController(), context:null, source:null};
+    const session = {scope, button, output, voiceLocale, abort:new AbortController(), context:null, source:null};
     playing = session;
     try {
       if (!relative) {
@@ -456,7 +462,8 @@
         const {url = '', node} = passage;
         session.speaking?.removeAttribute('data-speaking');
         const status = node ? passage.teacher + ' is reading aloud.' :
-          url.startsWith('assets/') ? 'Playing the lesson recording.' : teacher + ' is reading aloud.';
+          url.startsWith('assets/') ? (passage.teacher === teacher ? 'Playing the lesson recording.' :
+            'Playing the lesson recording with ' + passage.teacher + '.') : teacher + ' is reading aloud.';
         const announce = () => {
           session.speaking = node;
           node?.setAttribute('data-speaking','');
@@ -475,8 +482,10 @@
           if (!response.ok) throw new Error('The classroom voice file is missing.');
           bytes = await response.arrayBuffer();
         } else {
+          const request = {teacher, text:passage.text};
+          if (voiceLocale) request.locale = voiceLocale;
           const response = await fetch('/api/speech/speak', {method:'POST', headers:{'Content-Type':'application/json'},
-            body:JSON.stringify({teacher, text:passage.text}), signal:session.abort.signal, cache:'no-store', redirect:'error'});
+            body:JSON.stringify(request), signal:session.abort.signal, cache:'no-store', redirect:'error'});
           if (playing !== session) return;
           // Only switch before any audio plays. Keep microphone transcripts
           // inside the voice classroom even when its synthesiser is offline.
@@ -528,12 +537,17 @@
   function bundledClip(kind, path) {
     if ((kind === 'course' || kind === 'course-measurement') && path) {
       const cut = path.lastIndexOf('/');
-      const key = 'c__' + slugKey(path.slice(0, cut)) + '__' + path.slice(cut + 1);
-      if (kind === 'course-measurement') return studioLessonVoiceFiles[key+'__measure_'+id('measurement-model').dataset.state] || '';
-      return studioLessonVoiceFiles[key] || '';
+      const course = slugKey(path.slice(0, cut));
+      const measure = kind === 'course-measurement' ? '__measure_' + id('measurement-model').dataset.state : '';
+      const key = 'c__' + course + '__' + path.slice(cut + 1) + measure;
+      const url = studioLessonVoiceFiles[key];
+      const teacher = window.studioLibrary.currentCourse().narrator || 'Maya';
+      return url ? [{url,teacher}] : '';
     }
     if (kind === 'guided') {
-      return studioLessonVoiceFiles['u__' + id('subject-picker').value + '__' + id('level').value] || '';
+      const region = window.studioLocale.englishVoice() === 'en-GB' ? '__en-gb' : '';
+      const url = studioLessonVoiceFiles['u__' + id('subject-picker').value + '__' + id('level').value + region];
+      return url ? [{url,teacher:'Maya'}] : '';
     }
     return '';
   }
@@ -991,6 +1005,16 @@
     if (id('speak-replies').checked) read('tutor',id('hear-tutor'),[detail],'',true);
   });
   document.addEventListener('studio:class-close', () => leave('tutor'));
+  let curriculumAccent = '';
+  document.addEventListener('studio:course-change', () => {
+    const next = window.studioLocale.englishVoice();
+    if (next !== curriculumAccent && playing && playing.scope !== 'course') {
+      const {output} = playing;
+      stopReading();
+      output.textContent = '';
+    }
+    curriculumAccent = next;
+  });
   for (const scope of scopes) document.addEventListener('studio:' + scope + '-change', () => leave(scope));
   document.addEventListener('studio:teacher', () => leave());
   window.addEventListener('studio:notebook-change', () => leave());

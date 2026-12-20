@@ -1039,6 +1039,9 @@
     id('course-title').textContent = localize(course.title);
     id('course-position').textContent = 'Lesson ' + (currentStep + 1) + ' of ' + course.lessons.length;
     id('course-lesson-title').textContent = localize(lesson.title);
+    const narrator = id('course-narrator');
+    narrator.hidden = !course.narrator;
+    narrator.textContent = course.narrator ? 'Lesson recording with ' + course.narrator + '.' : '';
     if (lesson.picture) identifyTeacher();
     window.studioPictures(lesson.picture, tutorContext(course,currentStep).subject);
     const shadowModel = id('shadow-model');

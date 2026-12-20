@@ -212,6 +212,12 @@ export async function readLibrary() {
   const teachers = JSON.parse(await readFile(new URL('teacher-introductions.json', root), 'utf8'));
   for (const [name, introduction] of Object.entries(teachers)) {
     for (const field of ['hello', 'question', 'answer']) requireText(introduction[field], name + ' ' + field);
+    const speech = introduction.speech;
+    if (!['en-GB','en-US'].includes(speech?.default) ||
+        !/^b[fm]_[a-z]+$/.test(speech['en-GB']) || !/^a[fm]_[a-z]+$/.test(speech['en-US']) ||
+        !Number.isFinite(speech.speed) || speech.speed < 0.8 || speech.speed > 1.2) {
+      throw Error('Invalid speech profile for '+name);
+    }
   }
   const seen = new Set();
   for (const course of courses) {
@@ -620,6 +626,15 @@ export async function readLibrary() {
     for (const edition of Object.values(book.editions)) {
       for (const key of ['title','body','question']) requireText(edition[key], book.id);
     }
+  }
+  const narrators = {
+    england: {Mathematics:'Alex', English:'Samira', Science:'Anika', Computing:'Robin'},
+    us: {Mathematics:'Maya', English:'Elena', Science:'Daniel', Computing:'Rafael'}
+  };
+  for (const course of courses) {
+    if (!course.path) continue;
+    course.narrator = narrators[course.path]?.[course.subject];
+    if (!Object.hasOwn(teachers,course.narrator)) throw Error('Missing narrator for '+courseKey(course));
   }
   return {courses, books, teachers};
 }

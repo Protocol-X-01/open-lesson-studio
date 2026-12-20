@@ -14,7 +14,7 @@ import sys
 import textwrap
 import wave
 
-from speech_models import ASR_FILES, MODEL_FILES, ROOT, VOICES, use_local_dictionaries
+from speech_models import ASR_FILES, MODEL_FILES, ROOT, VOICES, teacher_voice, use_local_dictionaries
 
 MAX_TEXT = 1400
 MAX_SECONDS = 45
@@ -98,9 +98,10 @@ def counted_phrase(text):
 
 
 class Speech:
-    def __init__(self):
+    def __init__(self, *, threads=2):
         self.narrator = None
         self.listener = None
+        self.threads = threads
         self.refresh()
 
     def refresh(self):
@@ -109,8 +110,10 @@ class Speech:
         self.stt_ready = self.listener is not None or available(
             MODELS / "asr", ASR_FILES, ("faster_whisper", "numpy", "onnxruntime"))
 
-    def speak(self, teacher, text):
+    def speak(self, teacher, text, region=None):
         if not isinstance(teacher, str) or teacher not in VOICES or not isinstance(text, str):
+            raise ValueError()
+        if region not in (None, "en-GB", "en-US"):
             raise ValueError()
         if not 0 < len(text) <= MAX_TEXT or not text.strip():
             raise ValueError()
@@ -124,7 +127,7 @@ class Speech:
                 use_local_dictionaries()
                 ort.disable_telemetry_events()
                 config = ort.SessionOptions()
-                config.intra_op_num_threads = 2
+                config.intra_op_num_threads = self.threads
                 config.inter_op_num_threads = 1
                 model = ort.InferenceSession(str(MODELS / "kokoro-v1.0.int8.onnx"), config,
                                              providers=["CPUExecutionProvider"])
@@ -134,7 +137,7 @@ class Speech:
                 raise Unavailable() from exc
         import numpy as np
 
-        voice, locale, speed = VOICES[teacher]
+        voice, locale, speed = teacher_voice(teacher, region)
         phonemes = self.narrator.tokenizer.phonemize(text, locale)
         # Kokoro otherwise truncates an individual clause longer than its 510-token window.
         passages = textwrap.wrap(phonemes, width=490, break_on_hyphens=False)
@@ -236,7 +239,7 @@ class Speech:
             self.refresh()
             return {"tts": self.tts_ready, "stt": self.stt_ready, "ready": self.tts_ready and self.stt_ready}
         if operation == "speak":
-            return self.speak(request.get("teacher"), request.get("text"))
+            return self.speak(request.get("teacher"), request.get("text"), request.get("locale"))
         if operation == "transcribe":
             return self.transcribe(request.get("audio"), "en" if request.get("language") == "en" else None,
                                    digit=request.get("digit") is True, topic=request.get("topic"))

@@ -14,25 +14,32 @@ const slug = key => key.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+
 
 export function expectedTracks(library,curriculum) {
   const tracks = {};
-  function add(key,source,teacher) {
+  function add(key,source,teacher,locale) {
     if (Object.hasOwn(tracks,key)) throw Error('Ambiguous narration key '+key);
     tracks[key] = {teacher,source:hash(JSON.stringify(source))};
+    if (locale) tracks[key].locale = locale;
   }
   for (const course of library.courses) {
     course.lessons.forEach(({title,teach,try:task,spoken,measurementModel,inquiries},i) => {
       const key = 'c__'+slug(courseKey(course))+'__'+i;
-      const teacher = course.path === 'england' ? 'Anika' : 'Maya';
-      add(key,[title,teach,task,spoken],teacher);
-      measurementModel?.observations.forEach((line,state) => add(key+'__measure_'+state,line,teacher));
+      const teacher = course.narrator || 'Maya';
+      const locale = course.path === 'england' ? 'en-GB' : course.path === 'us' ? 'en-US' : '';
+      const script = [title,teach,task,spoken];
+      add(key,script,teacher,locale);
+      measurementModel?.observations.forEach((line,state) => add(key+'__measure_'+state,line,teacher,locale));
       inquiries?.forEach((inquiry,index) => {
         for (const [speaker,prompt] of Object.entries(inquiry.approaches || {})) {
-          add(key+'__approach_'+index+'_'+speaker.toLowerCase(),speaker+' here. '+prompt,speaker);
+          add(key+'__approach_'+index+'_'+speaker.toLowerCase(),speaker+' here. '+prompt,speaker,locale);
         }
       });
     });
   }
   for (const [key,units] of Object.entries(curriculum)) {
-    units.forEach((unit,i) => add('u__'+key+'__'+i,unit,'Maya'));
+    units.forEach((unit,i) => {
+      const track = 'u__'+key+'__'+i;
+      add(track,unit,'Maya','en-US');
+      add(track+'__en-gb',[unit.title,unit.question,unit.teaching,unit.example],'Maya','en-GB');
+    });
   }
   return tracks;
 }
@@ -59,7 +66,10 @@ export async function mediaIndex(library,curriculum) {
   sameKeys(new Set(Object.keys(manifest)),new Set(Object.keys(tracks)),'manifest track');
   const embedded = {};
   for (const [teacher,intro] of Object.entries(library.teachers)) {
-    embedded['voices/'+teacher.toLowerCase()+'.mp3'] = {teacher,source:hash(intro.hello)};
+    const greeting = 'voices/'+teacher.toLowerCase();
+    const other = intro.speech.default === 'en-GB' ? 'en-US' : 'en-GB';
+    embedded[greeting+'.mp3'] = {teacher,source:hash(intro.hello),locale:intro.speech.default};
+    embedded[greeting+'-'+other.toLowerCase()+'.mp3'] = {teacher,source:hash(intro.hello),locale:other};
     for (const course of library.courses.filter(c => c.stage === 'early' && ['Physics','Science'].includes(c.subject))) {
       course.lessons.forEach((lesson,i) => {
         const file = 'early-lesson-voices/'+course.subject.toLowerCase()+'-'+(i+1)+'-'+teacher.toLowerCase()+'.mp3';
@@ -95,9 +105,9 @@ export async function mediaIndex(library,curriculum) {
   const clips = JSON.parse((await read('first-card-audio.js')).toString().match(/const studioFirstCardAudio = (\{.*\});/s)[1]);
   const cards = Object.values(decks).flatMap(d=>d.cards);
   const flashcards = {};
-  sameKeys(new Set(Object.keys(clips)),new Set(['en','hi','es','zh','pt-BR','it','ja']),'card language');
+  sameKeys(new Set(Object.keys(clips)),new Set(['en','en-US','hi','es','zh','pt-BR','it','ja']),'card language');
   for (const [language,items] of Object.entries(clips)) {
-    const words = new Set(cards.map(c=>c.words[language]).filter(Boolean));
+    const words = new Set(cards.map(c=>c.words[language === 'en-US' ? 'en' : language]).filter(Boolean));
     sameKeys(new Set(Object.keys(items)),words,'card word in '+language);
     flashcards[language] = {words:words.size,sha256:hash(JSON.stringify(items))};
   }

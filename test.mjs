@@ -69,16 +69,19 @@ test('a delayed audio failure cannot interrupt the next teacher’s greeting', a
     pause() { this.paused = true; }
   }
   const source = await readFile(new URL('teacher-voice.js', root), 'utf8');
+  const window = Object.assign(new EventTarget(), {studioLocale:{englishVoice:() => 'en-GB'}});
+  const {teachers:studioTeacherIntroductions} = await readLibrary();
   const createPlayer = new Script(source + '\ncreateTeacherVoicePlayer').runInNewContext({
-    Audio, CustomEvent, document: new EventTarget(), window: new EventTarget(),
+    Audio, CustomEvent, document: new EventTarget(), window, studioTeacherIntroductions,
   });
   let active;
-  const player = createPlayer({Maya: 'first', Samira: 'second'}, name => { active = name; });
+  const player = createPlayer({'en-GB/Maya': 'first', Samira: 'second'}, name => { active = name; });
   assert.equal(tracks.length, 0);
   player.toggle('Maya');
   player.toggle('Samira');
   tracks[0].rejectPlay(new Error('Superseded play request'));
   await Promise.resolve();
+  assert.equal(tracks[0].src, 'first');
   assert.equal(tracks[0].paused, true);
   assert.equal(tracks[1].src, 'second');
   assert.equal(active, 'Samira');
