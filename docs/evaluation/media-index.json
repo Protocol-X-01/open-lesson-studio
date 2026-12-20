@@ -5115,6 +5115,138 @@
       "locale": "en-US",
       "sha256": "550075dd001970c91fad7fae7f944ef6ceb1515a3648141cd42fd069c80839ca"
     },
+    "c__england-ks3-fair-spinner__0": {
+      "teacher": "Alex",
+      "source": "e24ec433db1b3c6a6121b2402e59d595454d08d4347964004e089f2054e75684",
+      "locale": "en-GB",
+      "sha256": "e330fccc030613f7bdabf424572fb511ce3b9f1d63a36a8b525633a1a74618f0"
+    },
+    "c__england-ks3-fair-spinner__0__approach_0_maya": {
+      "teacher": "Maya",
+      "source": "fce5140c69e88f3b9cfe906dbd2cce528276f59ad2689ab7b9d112dc9d8d0224",
+      "locale": "en-GB",
+      "sha256": "c37ee394f78ff176beb5bca760c45209474b88b4915a8c1dc1ee28adca68cb22"
+    },
+    "c__england-ks3-fair-spinner__0__approach_0_daniel": {
+      "teacher": "Daniel",
+      "source": "bcf968b467c8f680bd739fb4e513a0c59f68285141f284bc3cb38200c7b3632c",
+      "locale": "en-GB",
+      "sha256": "295a0eecfbc34879764b35bb1c586afb4bc1fc3d28c8c0585dfcb9616173a80a"
+    },
+    "c__england-ks3-fair-spinner__0__approach_0_anika": {
+      "teacher": "Anika",
+      "source": "2998eb7732361e06b6ca1fa89a47ca0e7d433b9e0879011221999cafac926f46",
+      "locale": "en-GB",
+      "sha256": "4502ea27048382ff1413816c4191dbd4b234df1cc76c5b14d8779a1d25714b61"
+    },
+    "c__england-ks3-fair-spinner__0__approach_0_robin": {
+      "teacher": "Robin",
+      "source": "bd89e8593c679d1ac936b5e278458a5d239c3f7fe5fa74757f218f240c4023ab",
+      "locale": "en-GB",
+      "sha256": "0fa4a39f9397ef052795f8f8fc79a7951b146956ca88a8961bf1055c2da49764"
+    },
+    "c__england-ks3-fair-spinner__0__approach_0_samira": {
+      "teacher": "Samira",
+      "source": "f61c59b9647ca32f5e16ca69b8c57d5375afcd9b9cb7d2a4af6b3e33554e79a9",
+      "locale": "en-GB",
+      "sha256": "fa307160bbada2a30b121be0a6dcd37752c40f538ccad8263d9f5c875145dc10"
+    },
+    "c__england-ks3-fair-spinner__0__approach_0_rafael": {
+      "teacher": "Rafael",
+      "source": "4107aba9d67a2a18cd00407b8558ec151d778a2b5e8bba27d32e5deb90e7f9af",
+      "locale": "en-GB",
+      "sha256": "0c4cbadefa3a53fdcfb84bdd2e83ffb357ce5e928fa7c594a2e192fca6c96dc7"
+    },
+    "c__england-ks3-fair-spinner__0__approach_0_alex": {
+      "teacher": "Alex",
+      "source": "7c2c843035f7861490a44ae50941dc8a95806b32e5470ff373a8c9158a4f616f",
+      "locale": "en-GB",
+      "sha256": "b32948eaed2863dabd27d0dd4ef0f8b4dee97935ef5091cd5bd12c64322488a6"
+    },
+    "c__england-ks3-fair-spinner__0__approach_0_elena": {
+      "teacher": "Elena",
+      "source": "38e2d70e1d7aa61262f31c31b972386620e7eb4c25e9c8dece249f96d4552aa3",
+      "locale": "en-GB",
+      "sha256": "1d1d405e893666569c509979d7e2fe6e9097b9010614a48444245819a2936e2c"
+    },
+    "c__england-ks3-fair-spinner__1": {
+      "teacher": "Alex",
+      "source": "f92cbc152ab22007ae52af96fc7b39f25c8c0979e2a9cb248bb30f5709ac8221",
+      "locale": "en-GB",
+      "sha256": "f1790a24da394baf39f76dd75ab07fadb36ac525baaa471d1e3bbdf2118d8201"
+    },
+    "c__england-ks3-fair-spinner__2": {
+      "teacher": "Alex",
+      "source": "f260b4df80f3f37983e41c2f3730113fe7869e89344b633350ea43393f7cc56b",
+      "locale": "en-GB",
+      "sha256": "ea4c37ee4ec562b0b34ec9c71fd5af093e97a05659e92468e17e15d77514f79f"
+    },
+    "c__us-grade7-chance-models__0": {
+      "teacher": "Maya",
+      "source": "675a46abac356b7b645e2cfd9752ee24de6b4a65447e24a14bab7bcff6c408dc",
+      "locale": "en-US",
+      "sha256": "b18b877f31afc6eaee92ddfe36991466eef198724a12fa2297cab0d7cc52285f"
+    },
+    "c__us-grade7-chance-models__1": {
+      "teacher": "Maya",
+      "source": "a61cd4e96bf242f93075c800205bba668e39608f7bd4b5ce2ebc428498a14818",
+      "locale": "en-US",
+      "sha256": "683d8185fbffc6f418dc19c2333ba8f62789380f7314675ac123535942715177"
+    },
+    "c__us-grade7-chance-models__2": {
+      "teacher": "Maya",
+      "source": "a5e0a30dc0a02f3828cec4938da445edbd95ac724dcbc553fe688ec9191041ee",
+      "locale": "en-US",
+      "sha256": "344904483fcfbe3a0ab592ea3f8a9cb8a7506daa272d0e8dc262ef80893a5b87"
+    },
+    "c__us-grade7-chance-models__2__approach_0_maya": {
+      "teacher": "Maya",
+      "source": "d4e5c76f721a29a039c28fe4617e05b9817d614f844fa91a53782558143fa98f",
+      "locale": "en-US",
+      "sha256": "57a3389ec4b69cc4bcf3e83ae9f0a9f14744c4d5804cb6d6233848be291e91fd"
+    },
+    "c__us-grade7-chance-models__2__approach_0_daniel": {
+      "teacher": "Daniel",
+      "source": "59b20560bcab89f2f407100bd27b712ff1338f3bc8fc91a1e596df3ceacaf198",
+      "locale": "en-US",
+      "sha256": "8f332334b4e54e52edfd17810fc09106ef279e62e39e099dca7d50cfbc441747"
+    },
+    "c__us-grade7-chance-models__2__approach_0_anika": {
+      "teacher": "Anika",
+      "source": "8217ccb6b953f0607320cdfa1082425dfa0611476bfb5aa1a11e9c66a42479b5",
+      "locale": "en-US",
+      "sha256": "81c201ba516eb8233cdbe004ec3c3894bd7bab8b7998e6c4d495d170bba73763"
+    },
+    "c__us-grade7-chance-models__2__approach_0_robin": {
+      "teacher": "Robin",
+      "source": "5dfbcf93557f69ca5fc9a35c2d8a1a5b301f195b9f77d82397313c2d027b7caf",
+      "locale": "en-US",
+      "sha256": "1ec57f53b3d8ee07d17b29909742592fca83ae56bb079f25538a8f0ba0a817c2"
+    },
+    "c__us-grade7-chance-models__2__approach_0_samira": {
+      "teacher": "Samira",
+      "source": "a4da6b8700e168efa76bedf6fe9f71a778a9a011e5f92046993562a158ae611e",
+      "locale": "en-US",
+      "sha256": "1294fb1f91a0db9834eb29d6ce019fbd978a9b71227472272e4d200abd7526bb"
+    },
+    "c__us-grade7-chance-models__2__approach_0_rafael": {
+      "teacher": "Rafael",
+      "source": "fcca028733dadd83a75c556830a2b0e0c2f9945a154ef82a2f615fe373e7a652",
+      "locale": "en-US",
+      "sha256": "cbba8086b898ec7f9027b1362acdcf1f657e211793dc9c9858add60907bf26ca"
+    },
+    "c__us-grade7-chance-models__2__approach_0_alex": {
+      "teacher": "Alex",
+      "source": "a7fd0a9f7516f17ddfc2ff67899c8a1375c570ab688c37c514ef5565ed899b37",
+      "locale": "en-US",
+      "sha256": "d097e0e502766134a048495cf1605b108015bf4e2eb33419d3e16c5a441f9f0f"
+    },
+    "c__us-grade7-chance-models__2__approach_0_elena": {
+      "teacher": "Elena",
+      "source": "541b6edd41a923c99d3ca9ad57836e8eb5599a91be34a37f75691afaf3c289b6",
+      "locale": "en-US",
+      "sha256": "3b8289aa90057d438b999b870c29e0fd27ca7fb0c1dcfac4ca5254615a358b7c"
+    },
     "c__ks1-mathematics__0": {
       "teacher": "Maya",
       "source": "9a0122b29a959696a3ab8721580ff7ce6c4ff1d99c42b2a47493709d2aeb629b",

@@ -30,6 +30,7 @@ The US pathway uses selected California [mathematics standards](https://www.cde.
 | Mathematics | [Year 3 · Plan a paper gallery](docs/subjects/mathematics.md#course-ks2-plan-a-paper-gallery) | [Grade 3 · Tile a community art room](docs/subjects/mathematics.md#course-ks2-tile-a-community-art-room) |
 | Mathematics | Year 5 · railway timetables | Grade 5 · volume and packing |
 | Mathematics | Key Stage 3 · scale maps | Grade 7 · rates and proportionality |
+| Mathematics | [Key Stage 3 · Test a school-fair spinner](docs/subjects/mathematics.md#course-ks3-test-a-school-fair-spinner) | [Grade 7 · Model a chance experiment](docs/subjects/mathematics.md#course-ks3-model-a-chance-experiment) |
 | Mathematics | [Key Stage 3 · Balance the theatre workshop](docs/subjects/mathematics.md#course-ks3-balance-the-theatre-workshop) | [Grade 8 · Read the park and aquarium logs](docs/subjects/mathematics.md#course-ks3-read-the-park-and-aquarium-logs) |
 | Mathematics | Key Stage 4 · survey statistics | High school · linear models |
 | Mathematics | [Key Stage 4 · Design a model arch](docs/subjects/mathematics.md#course-ks4-design-a-model-arch) | [Algebra I · Forecast demand for a community library](docs/subjects/mathematics.md#course-ks4-forecast-demand-for-a-community-library) |

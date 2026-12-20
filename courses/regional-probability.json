@@ -1,0 +1,1148 @@
+[
+  {
+    "id": "england-ks3-fair-spinner",
+    "path": "england",
+    "year": "Key Stage 3",
+    "subject": "Mathematics",
+    "stage": "ks3",
+    "title": "Test a school-fair spinner",
+    "reference": "Key Stage 3 mathematics · probability models, sets and observed frequency",
+    "lessons": [
+      {
+        "title": "Count sectors, not colours",
+        "teach": "A school fair spinner has eight equal sectors. Three are marked star, two are marked wave and three are marked leaf. In a fair spin each sector has a one in eight chance. Add the sector chances for an event. A wave has chance two eighths, or one quarter. The probabilities of star, wave and leaf together add to one.",
+        "try": "On this spinner, what is the chance of landing on a star or a wave?",
+        "check": "Five eighths. Three star sectors and two wave sectors make five of the eight sectors. A spin cannot land on both labels at once.",
+        "coach": {
+          "answer": "Five eighths",
+          "reason": "Three star sectors and two wave sectors make five of the eight sectors. A spin cannot land on both labels at once.",
+          "retry": {
+            "Two thirds": "Are the three labels equally likely, or are the individual sectors equally likely?",
+            "Three eighths": "Have you counted both labels in the question?"
+          },
+          "rethink": {
+            "Two thirds": "Draw one mark for each sector. Some labels get more marks than others.",
+            "Three eighths": "Underline the two labels and tally them separately before combining the counts."
+          },
+          "extend": "Find the chance of landing on a leaf and check that it completes the total.",
+          "hint": "Count the sectors for either named label, then count all sectors for the denominator.",
+          "selfCheck": "All outcome probabilities together must add to one.",
+          "concept": {
+            "terms": [
+              "sector",
+              "outcome"
+            ],
+            "meaning": "A sector is one wedge of the spinner. An outcome is one possible result of a spin."
+          },
+          "transfer": "A second fair spinner has ten equal sectors. Four say rain, one says sun and five say cloud. Find the chance of sun or cloud and explain.",
+          "transferHint": "Count both named labels among the ten equal sectors.",
+          "worked": "Sun or cloud occupies one plus five sectors, so the chance is six tenths, or three fifths. The rain sectors are the four remaining sectors.",
+          "method": {
+            "prompt": "What should go below the fraction bar when counting equal spinner sectors?",
+            "answer": "All equally likely sectors",
+            "alternative": "The number of different labels",
+            "clue": "Which does the pointer physically land on?",
+            "reason": "The denominator counts every equally likely sector.",
+            "countercheck": "If five sectors share a label, do those sectors merge into one?",
+            "practice": {
+              "prompt": "Four equal sectors show three circles and one square. Does a square have chance one quarter or one half?",
+              "answer": "One quarter",
+              "alternative": "One half",
+              "clue": "Count every sector, even the ones with the same picture.",
+              "reason": "One of four equally likely sectors is a square.",
+              "rethink": "Sketch four wedges and mark only the square wedge.",
+              "aliases": {
+                "answer": [
+                  "One quarter"
+                ],
+                "alternative": [
+                  "One half"
+                ]
+              }
+            }
+          },
+          "discussion": {
+            "connect": "Explain why labels and sectors give different counts. Then consider what changed on the second spinner.",
+            "ideas": [
+              {
+                "label": "Equal sectors",
+                "terms": [
+                  "sectors",
+                  "wedges"
+                ],
+                "ask": "What must be alike for each sector to have the same chance?"
+              },
+              {
+                "label": "Complements",
+                "terms": [
+                  "remaining",
+                  "neither"
+                ],
+                "ask": "What do the remaining sectors contribute to the total?"
+              }
+            ],
+            "test": {
+              "claim": "An AI says that a spinner with three different labels must give each label a one-third chance.",
+              "prompt": "Which spinner would test that claim?",
+              "answer": "Eight equal sectors with labels in groups of three, two and three",
+              "alternative": "Three equal sectors with one of each label",
+              "clue": "Which arrangement gives one label fewer sectors than another?",
+              "reason": "The eight-sector spinner has unequal numbers of sectors per label, so the label probabilities cannot all match.",
+              "countercheck": "If each label occupied the same number of equal sectors, would its chance still be different?"
+            }
+          }
+        },
+        "review": {
+          "prompt": "A fair spinner has six equal sectors. Four are green and two are blue. What is the blue chance?",
+          "answer": "One third",
+          "alternatives": [
+            "One half",
+            "Two thirds"
+          ],
+          "hint": "Do the colour names or the sector counts determine the chance?",
+          "choiceHints": {
+            "One half": "Do the colour names or the sector counts determine the chance?",
+            "Two thirds": "Which colour occupies four sectors?"
+          },
+          "explanation": "Blue occupies two of six sectors, so its chance is one third.",
+          "reasoning": {
+            "prompt": "What makes the denominator six?",
+            "answer": "Every sector is equally likely",
+            "alternative": "There are two colour names",
+            "probe": "What can the pointer land on at the end of one spin?",
+            "wording": {
+              "answer": [
+                "Every sector is equally likely"
+              ],
+              "alternative": [
+                "There are two colour names"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A fair spinner has ten equal sectors and three are yellow. What is the chance of not yellow?",
+            "answer": "Seven tenths",
+            "alternatives": [
+              "Three tenths",
+              "One tenth"
+            ],
+            "hint": "Did the question ask for yellow or for its complement?",
+            "choiceHints": {
+              "Three tenths": "Did the question ask for yellow or for its complement?",
+              "One tenth": "How many sectors are outside the yellow group?"
+            },
+            "explanation": "Seven of ten sectors are outside yellow, giving seven tenths.",
+            "reasoning": {
+              "prompt": "What does not yellow include?",
+              "answer": "All the other sectors",
+              "alternative": "A single selected sector",
+              "probe": "Can a sector outside yellow have more than one possible label in this question?",
+              "wording": {
+                "answer": [
+                  "All the other sectors"
+                ],
+                "alternative": [
+                  "A single selected sector"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "A fair spinner has twelve equal sectors. Nine show a box. What is the chance of any other symbol?",
+            "answer": "One quarter",
+            "alternatives": [
+              "Three quarters",
+              "One twelfth"
+            ],
+            "hint": "Which event uses nine sectors?",
+            "choiceHints": {
+              "Three quarters": "Which event uses nine sectors?",
+              "One twelfth": "Have you counted every sector without a box?"
+            },
+            "explanation": "Three of twelve sectors do not show a box, so the chance is one quarter.",
+            "reasoning": {
+              "prompt": "Why can we subtract the box chance from one?",
+              "answer": "The two events cover every sector without overlap",
+              "alternative": "Both events use the same number of sectors",
+              "probe": "Could one sector be in both events?",
+              "wording": {
+                "answer": [
+                  "The two events cover every sector without overlap"
+                ],
+                "alternative": [
+                  "Both events use the same number of sectors"
+                ]
+              }
+            }
+          }
+        },
+        "alignment": {
+          "standard": "KS3 probability · equally likely outcomes and complements",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "evidence": "Use equal sectors to find a combined probability and its complement.",
+          "gap": "Compare drawings with equal and unequal sector angles using measured angles."
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Why do the sectors matter more than the labels?"
+            ],
+            "first": "The pointer lands on a sector. A label printed more often has more ways to occur. Which parts of the spinner should you count first?",
+            "again": "Try giving a single label three of four equal sectors. How would its chance compare with the other label?",
+            "approaches": {
+              "Maya": "Predict the result of giving one sector a different label. Which probability rises?",
+              "Daniel": "Explain the starting spinner to someone who can count the sectors but cannot see their labels. What else do they need to know?",
+              "Anika": "Try drawing a very narrow wave sector. Would counting sectors still give the right model?",
+              "Robin": "Count sectors first. Pause. Which marks belong to the event?",
+              "Samira": "Imagine the pointer stopping in three separate places that all say star. How many chances did we count?",
+              "Rafael": "Find one wedge of the same size as the others. What unit of chance can it represent?",
+              "Alex": "Sketch eight wedges and shade the ones marked wave. How would you label the whole circle?",
+              "Elena": "Read the word “or” in the question. Which labels should be in your tally?"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Count an overlap once",
+        "teach": "A club lists twenty-four pupils. Twelve chose a craft activity and ten chose music. Five pupils appear on both lists. Adding twelve and ten counts those five pupils twice. Subtract the overlap once to get seventeen pupils who chose at least one activity. A pupil selected uniformly from this list has a seventeen in twenty-four chance of belonging to the combined group.",
+        "try": "A register has twenty pupils. Nine picked art, eight picked drama, and three picked both. How many picked art or drama, including those who picked both?",
+        "check": "Fourteen pupils. Nine plus eight is seventeen. Three names were counted twice, so subtract three to get fourteen distinct pupils.",
+        "coach": {
+          "answer": "Fourteen pupils",
+          "reason": "Nine plus eight is seventeen. Three names were counted twice, so subtract three to get fourteen distinct pupils.",
+          "retry": {
+            "Seventeen pupils": "How often does a name on both lists appear in the sum?",
+            "Eleven pupils": "Should a pupil who picked both disappear from the combined group?"
+          },
+          "rethink": {
+            "Seventeen pupils": "Put a dot into the overlap on your sketch and trace how often each list visits it.",
+            "Eleven pupils": "Make three spaces for art only, both and drama only. The overlap still belongs in the total."
+          },
+          "extend": "Find the number of pupils who picked neither and label it outside both groups.",
+          "hint": "Locate the overlap first. Count each name at most once.",
+          "selfCheck": "Adding disjoint parts should give the full group size.",
+          "concept": {
+            "terms": [
+              "overlap",
+              "union"
+            ],
+            "meaning": "The overlap contains items belonging to both sets. The union contains all items belonging to at least one set."
+          },
+          "transfer": "In a class of thirty, fourteen pupils cycle, eleven walk and four do both in a typical week. A pupil is selected at random from the class. Find the chance that they do at least one of those things.",
+          "transferHint": "Count the distinct pupils who do at least one, then compare with the full class.",
+          "worked": "Fourteen plus eleven minus four gives twenty-one distinct pupils. The chance is twenty-one out of thirty, or seven tenths.",
+          "method": {
+            "prompt": "Why subtract the overlap once when adding the two group sizes?",
+            "answer": "It was counted twice",
+            "alternative": "It is outside both groups",
+            "clue": "Trace one name that appears on both lists.",
+            "reason": "Counting each list includes an overlapping name once per list.",
+            "countercheck": "What would subtracting an overlapping pupil twice do to their count?",
+            "practice": {
+              "prompt": "A club has six coders and five artists, including two who do both. Do nine or eleven people do at least one activity?",
+              "answer": "Nine",
+              "alternative": "Eleven",
+              "clue": "Track where the two people who do both were counted.",
+              "reason": "Six plus five minus two counts nine distinct people.",
+              "rethink": "Split the lists into coder only, both and artist only.",
+              "aliases": {
+                "answer": [
+                  "Nine"
+                ],
+                "alternative": [
+                  "Eleven"
+                ]
+              }
+            }
+          },
+          "discussion": {
+            "connect": "Separate the overlap from the rest, then explain who remains in the combined set.",
+            "ideas": [
+              {
+                "label": "Overlap",
+                "terms": [
+                  "overlap",
+                  "both"
+                ],
+                "ask": "Where would a pupil who picked both belong?"
+              },
+              {
+                "label": "Outside",
+                "terms": [
+                  "outside",
+                  "neither"
+                ],
+                "ask": "Which pupils belong in the register but outside the combined group?"
+              }
+            ],
+            "test": {
+              "claim": "An AI says art or drama must mean only art or only drama in this question.",
+              "prompt": "Which observation challenges that interpretation?",
+              "answer": "A pupil who picked both meets art or drama",
+              "alternative": "A pupil who picked only art meets art or drama",
+              "clue": "The question explicitly includes both. What happens to a pupil with two ticks?",
+              "reason": "The inclusive wording keeps pupils who picked both. An art-only pupil fits either interpretation.",
+              "countercheck": "How would you write the question if you meant exactly one activity?"
+            }
+          }
+        },
+        "review": {
+          "prompt": "Ten swimmers and seven cyclists include three people who do both. How many people do at least one?",
+          "answer": "Fourteen people",
+          "alternatives": [
+            "Seventeen people",
+            "Eleven people"
+          ],
+          "hint": "How often are the three shared people in the sum?",
+          "choiceHints": {
+            "Seventeen people": "How often are the three shared people in the sum?",
+            "Eleven people": "Should the overlap still count once?"
+          },
+          "explanation": "Ten plus seven minus three gives fourteen distinct people.",
+          "reasoning": {
+            "prompt": "Why subtract the shared count once?",
+            "answer": "Both lists included it",
+            "alternative": "One list omitted it",
+            "probe": "Where does a shared name appear when the lists are added?",
+            "wording": {
+              "answer": [
+                "Both lists included it"
+              ],
+              "alternative": [
+                "One list omitted it"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "Of twenty pupils, eight joined singing and six joined dancing, with two in both groups. How many pupils joined neither?",
+            "answer": "Eight pupils",
+            "alternatives": [
+              "Six pupils",
+              "Twelve pupils"
+            ],
+            "hint": "How many joined at least one after accounting for the overlap?",
+            "choiceHints": {
+              "Six pupils": "How many joined at least one after accounting for the overlap?",
+              "Twelve pupils": "Did you stop after counting the union?"
+            },
+            "explanation": "Twelve joined at least one. Twenty minus twelve leaves eight outside both groups.",
+            "reasoning": {
+              "prompt": "Why use the full class total?",
+              "answer": "Neither describes people outside the union",
+              "alternative": "Neither is the same as joining both",
+              "probe": "Where would you put a pupil with no activities in your sketch?",
+              "wording": {
+                "answer": [
+                  "Neither describes people outside the union"
+                ],
+                "alternative": [
+                  "Neither is the same as joining both"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "Fifteen people answered a survey. Seven chose blue, six chose silver and three chose both. What is the chance that a randomly chosen person picked at least one?",
+            "answer": "Two thirds",
+            "alternatives": [
+              "Thirteen fifteenths",
+              "One fifth"
+            ],
+            "hint": "Are people who picked both included twice in that fraction?",
+            "choiceHints": {
+              "Thirteen fifteenths": "Are people who picked both included twice in that fraction?",
+              "One fifth": "Does at least one mean only the people in the overlap?"
+            },
+            "explanation": "Ten of fifteen people chose at least one because seven plus six minus three gives ten.",
+            "reasoning": {
+              "prompt": "What goes in the numerator?",
+              "answer": "The number of distinct people in the union",
+              "alternative": "The number in the overlap only",
+              "probe": "Which groups on your sketch are inside the event?",
+              "wording": {
+                "answer": [
+                  "The number of distinct people in the union"
+                ],
+                "alternative": [
+                  "The number in the overlap only"
+                ]
+              }
+            }
+          }
+        },
+        "alignment": {
+          "standard": "KS3 probability · enumerate sets and unions",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "evidence": "Use the overlap to count a union before using it in a probability.",
+          "gap": "Draw a Venn diagram from independently collected categories and distinguish inclusive or from exactly one."
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "How do I count people who chose both?"
+            ],
+            "first": "Place each shared name in the overlap. Why would copying it to two separate regions change your total?",
+            "again": "Try tallying only art, both and only drama. Which region should be included in the union just once?"
+          }
+        ]
+      },
+      {
+        "title": "Judge a spinner from repeated trials",
+        "teach": "A fair spinner is designed to land on star half the time. In a small batch of twelve spins, a learner records eight stars. The observed fraction is eight twelfths. A small batch can differ from one half by chance alone. Compare batches made under the same conditions and keep their sizes when you combine them.",
+        "try": "A second batch has 22 stars in 48 spins. Combining it with the first batch of eight stars in twelve spins, what fraction of all spins were stars?",
+        "check": "One half. Eight plus twenty-two is thirty stars. Twelve plus forty-eight is sixty spins. Thirty out of sixty is one half. This result fits the model without proving the spinner is fair.",
+        "coach": {
+          "answer": "One half",
+          "reason": "Eight plus twenty-two is thirty stars. Twelve plus forty-eight is sixty spins. Thirty out of sixty is one half. This result fits the model without proving the spinner is fair.",
+          "retry": {
+            "One third": "Have you added the stars from both batches?",
+            "Average the two batch percentages": "Do the two percentages represent the same number of spins?"
+          },
+          "rethink": {
+            "One third": "Place one tally for each batch in a numerator column before adding.",
+            "Average the two batch percentages": "Make separate columns for stars and total spins. Compare the batch sizes."
+          },
+          "extend": "Plan another two equal-sized batches and compare their relative frequencies.",
+          "hint": "Combine the success counts and the trial counts separately.",
+          "selfCheck": "Any claim about fairness should allow for chance variation and the test conditions.",
+          "concept": {
+            "terms": [
+              "relative frequency",
+              "fair model"
+            ],
+            "meaning": "Relative frequency is the observed count for an event divided by the total number of trials."
+          },
+          "transfer": "A coin lands heads 9 times in 10 tosses, then 18 times in the next 40. What is the combined relative frequency, and does it alone prove the coin is biased?",
+          "transferHint": "Use every toss in the denominator and consider what variation can do.",
+          "worked": "Twenty-seven heads occurred in fifty tosses, giving twenty-seven fiftieths. These observations alone do not prove bias.",
+          "method": {
+            "prompt": "How do you combine batches of different sizes?",
+            "answer": "Add the counts before dividing",
+            "alternative": "Average the two percentages",
+            "clue": "One batch contains more trials. How can each individual trial count once?",
+            "reason": "The sum of the counts uses every trial exactly once.",
+            "countercheck": "If the first batch were much smaller, should its percentage carry the same weight?",
+            "practice": {
+              "prompt": "One batch has 2 successes in 4 tries and a second has 4 successes in 6 tries. Is the combined fraction six tenths or six sixths?",
+              "answer": "Six tenths",
+              "alternative": "Six sixths",
+              "clue": "Find the total of both batch sizes.",
+              "reason": "There were six successes across ten trials.",
+              "rethink": "Use one column for successes and another for all tries.",
+              "aliases": {
+                "answer": [
+                  "Six tenths"
+                ],
+                "alternative": [
+                  "Six sixths"
+                ]
+              }
+            }
+          },
+          "discussion": {
+            "connect": "Explain how batch size changes the interpretation of a relative frequency.",
+            "ideas": [
+              {
+                "label": "Trials",
+                "terms": [
+                  "trials",
+                  "batch"
+                ],
+                "ask": "Why should you retain both batch sizes?"
+              },
+              {
+                "label": "Chance",
+                "terms": [
+                  "chance",
+                  "variation"
+                ],
+                "ask": "Could an unbiased spinner still produce a lopsided batch?"
+              }
+            ],
+            "test": {
+              "claim": "An AI says a fair spinner with a one-half star chance always produces exactly five stars in every ten spins.",
+              "prompt": "Which result could happen under the fair model?",
+              "answer": "Six stars in ten spins",
+              "alternative": "Exactly five stars is guaranteed",
+              "clue": "Think about ten independent spins, and distinguish an expectation from a guarantee.",
+              "reason": "Six stars can occur in a short batch even when the probability is one half.",
+              "countercheck": "Would the result of one spin fix the result of the next spin?"
+            }
+          }
+        },
+        "review": {
+          "prompt": "A spin log contains 3 stars in 5 spins and 7 stars in 15 spins. What fraction of all spins were stars?",
+          "answer": "One half",
+          "alternatives": [
+            "Three fifths",
+            "Seven fifteenths"
+          ],
+          "hint": "Have you included trials from the second batch?",
+          "choiceHints": {
+            "Three fifths": "Have you included trials from the second batch?",
+            "Seven fifteenths": "Have you included trials from the first batch?"
+          },
+          "explanation": "Ten stars in twenty spins gives one half.",
+          "reasoning": {
+            "prompt": "What should you combine first?",
+            "answer": "Success counts and trial counts",
+            "alternative": "The colour names from each batch",
+            "probe": "Which values measure how many experiments actually happened?",
+            "wording": {
+              "answer": [
+                "Success counts and trial counts"
+              ],
+              "alternative": [
+                "The colour names from each batch"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A spinner thought to have a one-half chance of blue returns blue in 6 out of 10 spins. What does that establish?",
+            "answer": "Six blue outcomes occurred in this batch",
+            "alternatives": [
+              "The spinner is proved unfair",
+              "The true probability is exactly six tenths"
+            ],
+            "hint": "Could random variation produce this batch even with a fair spinner?",
+            "choiceHints": {
+              "The spinner is proved unfair": "Could random variation produce this batch even with a fair spinner?",
+              "The true probability is exactly six tenths": "Is an observed fraction guaranteed to equal the model chance?"
+            },
+            "explanation": "The observation describes the batch. It neither proves bias nor fixes the exact chance.",
+            "reasoning": {
+              "prompt": "What would improve the evidence?",
+              "answer": "Repeat under matching conditions",
+              "alternative": "Discard all the nonblue outcomes",
+              "probe": "How could you get more observations from a comparable process?",
+              "wording": {
+                "answer": [
+                  "Repeat under matching conditions"
+                ],
+                "alternative": [
+                  "Discard all the nonblue outcomes"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "You get 4 heads in 8 tosses and then 14 heads in 22 more. What is the combined relative frequency?",
+            "answer": "Three fifths",
+            "alternatives": [
+              "One half",
+              "Fourteen twenty-seconds"
+            ],
+            "hint": "Are you reporting only the first batch?",
+            "choiceHints": {
+              "One half": "Are you reporting only the first batch?",
+              "Fourteen twenty-seconds": "What happened to the head count from the first batch?"
+            },
+            "explanation": "Eighteen heads in thirty tosses gives three fifths.",
+            "reasoning": {
+              "prompt": "What goes in the denominator?",
+              "answer": "All tosses from both batches",
+              "alternative": "Only tosses that gave heads",
+              "probe": "Is a tail still part of the observed sample?",
+              "wording": {
+                "answer": [
+                  "All tosses from both batches"
+                ],
+                "alternative": [
+                  "Only tosses that gave heads"
+                ]
+              }
+            }
+          }
+        },
+        "alignment": {
+          "standard": "KS3 probability · record and evaluate outcome frequencies",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "evidence": "Pool unequal trial batches and explain why short runs need not match a fair model.",
+          "gap": "Collect new batches with a controlled spinning procedure and compare possible sources of bias."
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Does a run of stars prove the spinner is unfair?"
+            ],
+            "first": "A small batch can vary. What repeated observation would help you investigate instead of deciding from one run?",
+            "again": "Keep the spinner and how it is spun the same. Why is it useful to record the individual batch sizes?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "us-grade7-chance-models",
+    "path": "us",
+    "year": "Grade 7",
+    "subject": "Mathematics",
+    "stage": "ks3",
+    "title": "Model a chance experiment",
+    "reference": "California Grade 7 · evidence from trials, compound outcomes and simulation",
+    "lessons": [
+      {
+        "title": "Build a model from cup drops",
+        "teach": "A class drops the same paper cup twenty times onto a flat mat. It lands on its side 14 times, rim down 4 times and base down twice. A model based on this sample assigns shares of 14 out of 20, 4 out of 20 and 2 out of 20. Having three outcomes does not make each one equally likely. These shares are estimates from this setup.",
+        "try": "Use the recorded counts to estimate the chance of landing base down.",
+        "check": "One tenth. The base landed down twice in twenty drops. Two twentieths reduces to one tenth.",
+        "coach": {
+          "answer": "One tenth",
+          "reason": "The base landed down twice in twenty drops. Two twentieths reduces to one tenth.",
+          "retry": {
+            "One third": "Does the record show the three outcomes happening equally often?",
+            "One fifth": "Which number belongs to the base-down row?"
+          },
+          "rethink": {
+            "One third": "Draw one tally mark per drop and group the marks by outcome.",
+            "One fifth": "Write the base count on top and the number of all drops below it."
+          },
+          "extend": "Predict the approximate number of side landings in forty more drops using the same model.",
+          "hint": "Divide the count for the named landing by the total number of drops.",
+          "selfCheck": "The estimates for side, rim and base together should add to one.",
+          "concept": {
+            "terms": [
+              "probability model",
+              "non-uniform"
+            ],
+            "meaning": "A probability model assigns a chance to each possible outcome. A non-uniform model gives different chances to some outcomes."
+          },
+          "transfer": "A different cup lands open end down 9 times in 30 drops. Use that sample to estimate the chance and predict about how many in 60 drops.",
+          "transferHint": "Keep the recorded count separate from the total, then scale the trial count.",
+          "worked": "Nine thirtieths is three tenths. In sixty comparable drops, that estimate predicts about eighteen open-end-down landings, with variation expected.",
+          "method": {
+            "prompt": "Which information determines an estimate from this cup experiment?",
+            "answer": "The recorded counts for the outcomes",
+            "alternative": "The number of names for the outcomes",
+            "clue": "Could one position happen more often than the others?",
+            "reason": "The model uses relative frequencies from the observations.",
+            "countercheck": "Would merely renaming side as horizontal change the estimate?",
+            "practice": {
+              "prompt": "A toy lands face up on 6 of 15 drops. Is the estimate two fifths or three fifths?",
+              "answer": "Two fifths",
+              "alternative": "Three fifths",
+              "clue": "Use the six successful drops in the numerator.",
+              "reason": "Six fifteenths reduces to two fifths.",
+              "rethink": "Separate face-up marks from all other results.",
+              "aliases": {
+                "answer": [
+                  "Two fifths"
+                ],
+                "alternative": [
+                  "Three fifths"
+                ]
+              }
+            }
+          },
+          "discussion": {
+            "connect": "Explain why naming possible outcomes does not establish an equal probability model.",
+            "ideas": [
+              {
+                "label": "Observed count",
+                "terms": [
+                  "observed",
+                  "counts"
+                ],
+                "ask": "Which row would you use to estimate the base-down landing?"
+              },
+              {
+                "label": "Variation",
+                "terms": [
+                  "variation",
+                  "repeat"
+                ],
+                "ask": "What might differ if a second batch used the same procedure?"
+              }
+            ],
+            "test": {
+              "claim": "An AI says that rim, side and base landings must each have probability one third because there are three outcomes.",
+              "prompt": "Which evidence would help check that model?",
+              "answer": "Keep a tally of repeated drops",
+              "alternative": "Rename the three outcomes",
+              "clue": "Use evidence from the actual cup.",
+              "reason": "Repeated tallies can show whether an equal model fits the observed setup.",
+              "countercheck": "Might short batches differ even if the same model applies?"
+            }
+          }
+        },
+        "review": {
+          "prompt": "A cup lands on its side 18 times in 30 drops. What is the estimated side probability?",
+          "answer": "Three fifths",
+          "alternatives": [
+            "One third",
+            "Two fifths"
+          ],
+          "hint": "Does the number of possible labels tell us how often one occurred?",
+          "choiceHints": {
+            "One third": "Does the number of possible labels tell us how often one occurred?",
+            "Two fifths": "Which fraction would describe the other drops?"
+          },
+          "explanation": "Eighteen out of thirty simplifies to three fifths.",
+          "reasoning": {
+            "prompt": "What does the denominator represent?",
+            "answer": "Every drop in the sample",
+            "alternative": "Only the drops landing on the side",
+            "probe": "Where are the non-side drops counted?",
+            "wording": {
+              "answer": [
+                "Every drop in the sample"
+              ],
+              "alternative": [
+                "Only the drops landing on the side"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A folded card lands on its marked side 4 times in 20 tosses. What is the estimated probability of that landing?",
+            "answer": "One fifth",
+            "alternatives": [
+              "One half",
+              "Four fifths"
+            ],
+            "hint": "Can two possible outcomes have different chances?",
+            "choiceHints": {
+              "One half": "Can two possible outcomes have different chances?",
+              "Four fifths": "Which share describes all the other tosses?"
+            },
+            "explanation": "Four of the twenty tosses gave the marked side, so the sample estimate is one fifth.",
+            "reasoning": {
+              "prompt": "Why call this an estimate?",
+              "answer": "A new batch may have a different frequency",
+              "alternative": "The observed fraction is a permanent guarantee",
+              "probe": "Could chance variation change the next tally?",
+              "wording": {
+                "answer": [
+                  "A new batch may have a different frequency"
+                ],
+                "alternative": [
+                  "The observed fraction is a permanent guarantee"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "A cup lands rim down 6 times, base down 3 times and on its side 15 times. What is the estimated chance of a base-down landing?",
+            "answer": "One eighth",
+            "alternatives": [
+              "One fourth",
+              "One third"
+            ],
+            "hint": "Which outcome occurred six times?",
+            "choiceHints": {
+              "One fourth": "Which outcome occurred six times?",
+              "One third": "Were the three observed counts equal?"
+            },
+            "explanation": "The base is down in three of the twenty-four trials. Three twenty-fourths is one eighth.",
+            "reasoning": {
+              "prompt": "Why does the denominator include the other landings?",
+              "answer": "Every recorded drop was a trial",
+              "alternative": "Only the rare landings were trials",
+              "probe": "What action was repeated for each entry in the record?",
+              "wording": {
+                "answer": [
+                  "Every recorded drop was a trial"
+                ],
+                "alternative": [
+                  "Only the rare landings were trials"
+                ]
+              }
+            }
+          }
+        },
+        "alignment": {
+          "standard": "7.SP.7.b",
+          "source": "https://www2.cde.ca.gov/cacs/id/web/509",
+          "evidence": "Build an approximate non-uniform model from a frequency tally.",
+          "gap": "Collect and compare trials using a physical cup and controlled release conditions."
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Why are the cup outcomes not equally likely?"
+            ],
+            "first": "Look at how often each landing occurred. How would the tally look if the three outcomes had exactly equal observed frequencies?",
+            "again": "Treat the counts as evidence about this setup. Which parts of the dropping procedure would you keep the same for a repeat?"
+          }
+        ]
+      },
+      {
+        "title": "List ordered spinner outcomes",
+        "teach": "Two independent fair spinners each show 1, 2 or 3. Record the first spinner, then the second. The pair 1 then 3 and the pair 3 then 1 are distinct outcomes. There are three second-spin possibilities for every first-spin result, giving nine equally likely ordered pairs. To find a sum of four, count 1 then 3, 2 then 2 and 3 then 1.",
+        "try": "What is the probability that the sum of the two spins is four?",
+        "check": "One third. Three of nine ordered pairs give four. Three ninths is one third.",
+        "coach": {
+          "answer": "One third",
+          "reason": "Three of nine ordered pairs give four. Three ninths is one third.",
+          "retry": {
+            "Two ninths": "Did you record both orders of 1 and 3?",
+            "One fifth": "Are the five possible sums equally likely?"
+          },
+          "rethink": {
+            "Two ninths": "Draw four as a sum using the first spinner as the row label and check each suitable row.",
+            "One fifth": "Make a grid of the two spins and tally how often each sum appears."
+          },
+          "extend": "Write down every ordered pair that gives an odd sum.",
+          "hint": "Hold the first spin fixed and list all possible second spins before moving to the next row.",
+          "selfCheck": "The grid should have three cells in every row and three rows.",
+          "concept": {
+            "terms": [
+              "ordered pair",
+              "sample space"
+            ],
+            "meaning": "A sample space lists the possible outcomes. An ordered pair identifies both results and which spinner gave each one."
+          },
+          "transfer": "A fair spinner has A and B on equal halves. Another fair spinner has 1, 2 and 3 on equal thirds. The spins are independent. What is the chance of A with an odd number?",
+          "transferHint": "List outcomes with the letter first. Count the ones that include A and an odd number.",
+          "worked": "A1 and A3 match. There are six equally likely letter-number pairs, so two sixths is one third.",
+          "method": {
+            "prompt": "When making a complete list, what do you write for each possible first spin?",
+            "answer": "Every possible second spin",
+            "alternative": "Only the same number again",
+            "clue": "Can the other spinner produce a different number?",
+            "reason": "Each first result can be followed by any of the second results.",
+            "countercheck": "If the second spinner gains a label, which rows of the table grow?",
+            "practice": {
+              "prompt": "A fair coin and a fair two-sector spinner are independent. The spinner shows X or Y. How many ordered outcomes are possible?",
+              "answer": "Four",
+              "alternative": "Two",
+              "clue": "With heads fixed, can you still get either X or Y?",
+              "reason": "Heads and tails each pair with X and Y, giving four outcomes.",
+              "rethink": "Draw one line for heads and one for tails, then split both lines.",
+              "aliases": {
+                "answer": [
+                  "Four"
+                ],
+                "alternative": [
+                  "Two"
+                ]
+              }
+            }
+          },
+          "discussion": {
+            "connect": "Explain why the two spinners have distinct roles in each outcome.",
+            "ideas": [
+              {
+                "label": "Order",
+                "terms": [
+                  "order",
+                  "first"
+                ],
+                "ask": "What does the first entry of a pair describe?"
+              },
+              {
+                "label": "Coverage",
+                "terms": [
+                  "grid",
+                  "pairs"
+                ],
+                "ask": "How can you check that the list includes every possibility?"
+              }
+            ],
+            "test": {
+              "claim": "An AI counts 1 then 3 and 3 then 1 as one outcome in the grid.",
+              "prompt": "Which record would check that claim?",
+              "answer": "Put each pair in a different first-spin row",
+              "alternative": "Hide the first spinner result",
+              "clue": "Change only which spinner shows the 1.",
+              "reason": "The first spinner has a different result in the two pairs, so they occupy different rows.",
+              "countercheck": "Do the two outcomes have the same sum even though they are different outcomes?"
+            }
+          }
+        },
+        "review": {
+          "prompt": "Two independent fair two-sector spinners show 1 or 2. What is the chance of a sum of three?",
+          "answer": "One half",
+          "alternatives": [
+            "One quarter",
+            "Three quarters"
+          ],
+          "hint": "Is there another order that gives the same sum?",
+          "choiceHints": {
+            "One quarter": "Is there another order that gives the same sum?",
+            "Three quarters": "Which equal-number pairs also give three, if any?"
+          },
+          "explanation": "The pairs 1 then 2 and 2 then 1 give three. Two of four is one half.",
+          "reasoning": {
+            "prompt": "Why list both pairs?",
+            "answer": "The first spinner result differs",
+            "alternative": "The pairs give different sums",
+            "probe": "Does swapping the numbers change the row in the grid?",
+            "wording": {
+              "answer": [
+                "The first spinner result differs"
+              ],
+              "alternative": [
+                "The pairs give different sums"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "Two independent fair spinners each show 1, 2 or 3. What is the chance of a sum of six?",
+            "answer": "One ninth",
+            "alternatives": [
+              "One third",
+              "One fifth"
+            ],
+            "hint": "How many pairs are possible from two spins?",
+            "choiceHints": {
+              "One third": "How many pairs are possible from two spins?",
+              "One fifth": "Does every possible sum occur equally often?"
+            },
+            "explanation": "Only 3 then 3 gives six. There is one matching pair out of nine.",
+            "reasoning": {
+              "prompt": "What is the whole sample space?",
+              "answer": "Every ordered pair of spins",
+              "alternative": "Only the list of different sums",
+              "probe": "How many second results fit alongside each first result?",
+              "wording": {
+                "answer": [
+                  "Every ordered pair of spins"
+                ],
+                "alternative": [
+                  "Only the list of different sums"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "One independent fair spinner shows A, B or C. The other fair spinner shows 1 or 2. What is the chance of B2?",
+            "answer": "One sixth",
+            "alternatives": [
+              "One third",
+              "One half"
+            ],
+            "hint": "Did you include both number outcomes for each letter?",
+            "choiceHints": {
+              "One third": "Did you include both number outcomes for each letter?",
+              "One half": "Did you include all three possible letters for each number?"
+            },
+            "explanation": "B2 is one of six equally likely pairs.",
+            "reasoning": {
+              "prompt": "How can the learner check the total number of pairs?",
+              "answer": "List both numbers beside every letter",
+              "alternative": "Add the labels without pairing them",
+              "probe": "What must be added to each letter in a complete list?",
+              "wording": {
+                "answer": [
+                  "List both numbers beside every letter"
+                ],
+                "alternative": [
+                  "Add the labels without pairing them"
+                ]
+              }
+            }
+          }
+        },
+        "alignment": {
+          "standard": "7.SP.8.b",
+          "source": "https://www2.cde.ca.gov/cacs/id/web/511",
+          "evidence": "Enumerate ordered outcomes and identify pairs in a compound event.",
+          "gap": "Draw a tree and a table for unequal spinner sizes and compare how each shows the chosen event."
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Why do reversed spinner results count separately?"
+            ],
+            "first": "The two positions tell you which spinner showed which number. Where would the two records appear on a grid?",
+            "again": "Compare two pairs with the same sum but different first results. What information would you lose if you wrote down only the sum?"
+          }
+        ]
+      },
+      {
+        "title": "Simulate a high total",
+        "teach": "Roll two independent fair six-sided number cubes. Count a trial as a success when the sum is at least ten. The successful ordered pairs are 4 and 6, 5 and 5, 5 and 6, 6 and 4, 6 and 5, and 6 and 6. They make six out of thirty-six equally likely outcomes, or one sixth. For sixty simulated trials, expect about ten successes. The observed count can differ from ten.",
+        "try": "In sixty trials the simulator reports 12 successes. What is the observed fraction?",
+        "check": "One fifth. The observed fraction is twelve out of sixty, which simplifies to one fifth. The model chance of one sixth is an expectation for the process, not this recorded fraction.",
+        "coach": {
+          "answer": "One fifth",
+          "reason": "The observed fraction is twelve out of sixty, which simplifies to one fifth. The model chance of one sixth is an expectation for the process, not this recorded fraction.",
+          "retry": {
+            "One sixth": "Which value comes from counting the recorded successes?",
+            "One twelfth": "What does the denominator need to count?"
+          },
+          "rethink": {
+            "One sixth": "Make one column for the model and another for the experiment.",
+            "One twelfth": "Circle the success count and underline the total number of trials."
+          },
+          "extend": "Run another batch and compare the combined fraction with the model and with the first batch.",
+          "hint": "Use the observed success count as the numerator and all trials as the denominator.",
+          "selfCheck": "Compare the model and the observed fraction without treating either as a guarantee for the next batch.",
+          "concept": {
+            "terms": [
+              "simulation",
+              "relative frequency"
+            ],
+            "meaning": "A simulation uses a process such as random numbers to imitate trials. Relative frequency divides observed successes by total trials."
+          },
+          "transfer": "A different simulation rolls an independent fair pair of number cubes and counts a success only when their sum is twelve. Predict about how many successes to expect in thirty-six trials. Explain.",
+          "transferHint": "List the ordered pairs whose sum reaches twelve, then consider all possible pairs.",
+          "worked": "Only 6 and 6 makes twelve. The probability is one thirty-sixth, so expect about one success in thirty-six trials. The actual number can vary.",
+          "method": {
+            "prompt": "What has to be generated in each trial of the simulation?",
+            "answer": "Two separate fair cube results",
+            "alternative": "One equally likely sum from 2 through 12",
+            "clue": "Do all sums have the same number of ways to occur?",
+            "reason": "Two independent numbers preserve the different numbers of ways to produce each sum.",
+            "countercheck": "Can adding two fair cube results make every possible sum equally likely?",
+            "practice": {
+              "prompt": "A trial rolls two independent fair number cubes. A success needs a sum of two. Is one pair or two pairs successful?",
+              "answer": "One pair",
+              "alternative": "Two pairs",
+              "clue": "What is the smallest number a cube can show?",
+              "reason": "Only 1 and 1 gives a sum of two.",
+              "rethink": "List the ways to reach two starting with the lowest first roll.",
+              "aliases": {
+                "answer": [
+                  "One pair"
+                ],
+                "alternative": [
+                  "Two pairs"
+                ]
+              }
+            }
+          },
+          "discussion": {
+            "connect": "Explain why a model count and an observed count can differ.",
+            "ideas": [
+              {
+                "label": "Expectation",
+                "terms": [
+                  "expect",
+                  "expected"
+                ],
+                "ask": "How did you get the model prediction for the batch?"
+              },
+              {
+                "label": "Experiment",
+                "terms": [
+                  "observed",
+                  "trials"
+                ],
+                "ask": "Which fraction summarizes the trials already run?"
+              }
+            ],
+            "test": {
+              "claim": "An AI says the simulation should choose the total uniformly between 2 and 12 because there are eleven totals.",
+              "prompt": "Which comparison exposes the fault?",
+              "answer": "There are more pairs that make seven than make two",
+              "alternative": "There are eleven different totals",
+              "clue": "List the pairs giving one middle sum and one end sum.",
+              "reason": "Seven has six ordered pairs and two has one, so equal chances for each total would be a different model.",
+              "countercheck": "Which should be generated at random here, the individual results or a preselected total?"
+            }
+          }
+        },
+        "review": {
+          "prompt": "A simulation of two number cubes produces 8 trials with sum at least ten out of 48 trials. What is the observed fraction?",
+          "answer": "One sixth",
+          "alternatives": [
+            "One eighth",
+            "One fourth"
+          ],
+          "hint": "What must go below the fraction bar?",
+          "choiceHints": {
+            "One eighth": "What must go below the fraction bar?",
+            "One fourth": "Which pair of numbers gives the observed fraction?"
+          },
+          "explanation": "Eight out of forty-eight simplifies to one sixth.",
+          "reasoning": {
+            "prompt": "What would you need to compare this with a model?",
+            "answer": "A model based on the possible ordered pairs",
+            "alternative": "Only the final successful roll",
+            "probe": "Where can you find all the ways the event could occur?",
+            "wording": {
+              "answer": [
+                "A model based on the possible ordered pairs"
+              ],
+              "alternative": [
+                "Only the final successful roll"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A model event has probability one fifth. About how many successes would you predict in forty simulated trials?",
+            "answer": "Eight successes",
+            "alternatives": [
+              "Five successes",
+              "Twenty successes"
+            ],
+            "hint": "Does the denominator alone tell you the predicted number?",
+            "choiceHints": {
+              "Five successes": "Does the denominator alone tell you the predicted number?",
+              "Twenty successes": "What fraction of forty is one fifth?"
+            },
+            "explanation": "One fifth of forty is eight. The recorded count may be different.",
+            "reasoning": {
+              "prompt": "What does this prediction describe?",
+              "answer": "An expected count under the model",
+              "alternative": "An exact count for every run",
+              "probe": "Can two batches generated the same way give different results?",
+              "wording": {
+                "answer": [
+                  "An expected count under the model"
+                ],
+                "alternative": [
+                  "An exact count for every run"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "A simulation reports 15 successes in 60 runs. What is the observed frequency as a fraction?",
+            "answer": "One quarter",
+            "alternatives": [
+              "One fifteenth",
+              "Three quarters"
+            ],
+            "hint": "Does the success count belong above or below the bar?",
+            "choiceHints": {
+              "One fifteenth": "Does the success count belong above or below the bar?",
+              "Three quarters": "Is the question asking for successes or failures?"
+            },
+            "explanation": "Fifteen out of sixty simplifies to a quarter.",
+            "reasoning": {
+              "prompt": "Why is it called observed?",
+              "answer": "It uses the trials already recorded",
+              "alternative": "It predicts every future trial",
+              "probe": "Which data were counted to form the fraction?",
+              "wording": {
+                "answer": [
+                  "It uses the trials already recorded"
+                ],
+                "alternative": [
+                  "It predicts every future trial"
+                ]
+              }
+            }
+          }
+        },
+        "alignment": {
+          "standard": "7.SP.8.c",
+          "source": "https://www2.cde.ca.gov/cacs/id/web/512",
+          "evidence": "Run independent simulated trials for a compound event and compare model and observed frequency.",
+          "gap": "Design a simulation for a different event and justify the chosen random inputs and number of trials."
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Why not choose an equally likely sum?"
+            ],
+            "first": "Think about a total of two and a total of seven. How many ordered pairs produce each one?",
+            "again": "Build the simulation from two fair cube results. What should you count as one trial?",
+            "approaches": {
+              "Maya": "Predict a total for which the two methods would disagree. How could you test it?",
+              "Daniel": "How would you explain a simulated trial to someone who can generate random integers?",
+              "Anika": "Try listing every way to make three. How would a uniform total generator treat those ways?",
+              "Robin": "Read each cube. Add. Repeat. When do you count one trial?",
+              "Samira": "Picture a grid of the two cubes. Where would a total of two show up?",
+              "Rafael": "Spot the totals with the fewest pairs. What would an unfair model do with them?",
+              "Alex": "Sketch a row and a column for the two results. How does a cell become one trial?",
+              "Elena": "Read “at least ten”. Which smaller total is the last one you would exclude?"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

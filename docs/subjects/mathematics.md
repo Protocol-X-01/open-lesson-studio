@@ -24,6 +24,8 @@
 - [US · California · Grade 7 · Investigate a school fundraiser](#course-ks3-grade-7-investigate-a-school-fundraiser)
 - [England · Balance the theatre workshop](#course-ks3-balance-the-theatre-workshop)
 - [US · California · Read the park and aquarium logs](#course-ks3-read-the-park-and-aquarium-logs)
+- [England · Test a school-fair spinner](#course-ks3-test-a-school-fair-spinner)
+- [US · California · Model a chance experiment](#course-ks3-model-a-chance-experiment)
 - [GCSE / Key Stage 4 · Standard form in calculations](#course-ks4)
 - [GCSE / Key Stage 4 · Orders of magnitude and estimates](#course-ks4-orders-of-magnitude-and-estimates)
 - [GCSE / Key Stage 4 · Compare two linear prices](#course-ks4-compare-two-linear-prices)
@@ -4679,6 +4681,472 @@ Do those readings tell you what changed per minute?
 Compare gains over equal time intervals
 
 The first reading depends on when it was taken, the initial volume and any water added. Rate is the increase in the same time interval.
+
+</details>
+
+<a name="course-ks3-test-a-school-fair-spinner"></a>
+## England · Test a school-fair spinner
+
+Key Stage 3 mathematics · probability models, sets and observed frequency
+
+<a name="course-ks3-test-a-school-fair-spinner-lesson-1"></a>
+### 1. Count sectors, not colours
+
+A school fair spinner has eight equal sectors. Three are marked star, two are marked wave and three are marked leaf. In a fair spin each sector has a one in eight chance. Add the sector chances for an event. A wave has chance two eighths, or one quarter. The probabilities of star, wave and leaf together add to one.
+
+**Try it**
+
+On this spinner, what is the chance of landing on a star or a wave?
+
+- Five eighths
+- Three eighths
+- Two thirds
+
+<details>
+<summary>Give me a hint</summary>
+
+Count the sectors for either named label, then count all sectors for the denominator.
+
+</details>
+
+<details>
+<summary>Why do the sectors matter more than the labels?</summary>
+
+The pointer lands on a sector. A label printed more often has more ways to occur. Which parts of the spinner should you count first?
+
+Try giving a single label three of four equal sectors. How would its chance compare with the other label?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Five eighths. Three star sectors and two wave sectors make five of the eight sectors. A spin cannot land on both labels at once.
+
+</details>
+
+**Explain your thinking**
+
+Find the chance of landing on a leaf and check that it completes the total.
+
+**Try it in a new situation**
+
+A second fair spinner has ten equal sectors. Four say rain, one says sun and five say cloud. Find the chance of sun or cloud and explain.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Sun or cloud occupies one plus five sectors, so the chance is six tenths, or three fifths. The rain sectors are the four remaining sectors.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says that a spinner with three different labels must give each label a one-third chance.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Eight equal sectors with labels in groups of three, two and three
+- Three equal sectors with one of each label
+
+<details>
+<summary>Give me a clue</summary>
+
+Which arrangement gives one label fewer sectors than another?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Eight equal sectors with labels in groups of three, two and three
+
+The eight-sector spinner has unequal numbers of sectors per label, so the label probabilities cannot all match.
+
+</details>
+
+<a name="course-ks3-test-a-school-fair-spinner-lesson-2"></a>
+### 2. Count an overlap once
+
+A club lists twenty-four pupils. Twelve chose a craft activity and ten chose music. Five pupils appear on both lists. Adding twelve and ten counts those five pupils twice. Subtract the overlap once to get seventeen pupils who chose at least one activity. A pupil selected uniformly from this list has a seventeen in twenty-four chance of belonging to the combined group.
+
+**Try it**
+
+A register has twenty pupils. Nine picked art, eight picked drama, and three picked both. How many picked art or drama, including those who picked both?
+
+- Eleven pupils
+- Fourteen pupils
+- Seventeen pupils
+
+<details>
+<summary>Give me a hint</summary>
+
+Locate the overlap first. Count each name at most once.
+
+</details>
+
+<details>
+<summary>How do I count people who chose both?</summary>
+
+Place each shared name in the overlap. Why would copying it to two separate regions change your total?
+
+Try tallying only art, both and only drama. Which region should be included in the union just once?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Fourteen pupils. Nine plus eight is seventeen. Three names were counted twice, so subtract three to get fourteen distinct pupils.
+
+</details>
+
+**Explain your thinking**
+
+Find the number of pupils who picked neither and label it outside both groups.
+
+**Try it in a new situation**
+
+In a class of thirty, fourteen pupils cycle, eleven walk and four do both in a typical week. A pupil is selected at random from the class. Find the chance that they do at least one of those things.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Fourteen plus eleven minus four gives twenty-one distinct pupils. The chance is twenty-one out of thirty, or seven tenths.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says art or drama must mean only art or only drama in this question.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- A pupil who picked both meets art or drama
+- A pupil who picked only art meets art or drama
+
+<details>
+<summary>Give me a clue</summary>
+
+The question explicitly includes both. What happens to a pupil with two ticks?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+A pupil who picked both meets art or drama
+
+The inclusive wording keeps pupils who picked both. An art-only pupil fits either interpretation.
+
+</details>
+
+<a name="course-ks3-test-a-school-fair-spinner-lesson-3"></a>
+### 3. Judge a spinner from repeated trials
+
+A fair spinner is designed to land on star half the time. In a small batch of twelve spins, a learner records eight stars. The observed fraction is eight twelfths. A small batch can differ from one half by chance alone. Compare batches made under the same conditions and keep their sizes when you combine them.
+
+**Try it**
+
+A second batch has 22 stars in 48 spins. Combining it with the first batch of eight stars in twelve spins, what fraction of all spins were stars?
+
+- Average the two batch percentages
+- One half
+- One third
+
+<details>
+<summary>Give me a hint</summary>
+
+Combine the success counts and the trial counts separately.
+
+</details>
+
+<details>
+<summary>Does a run of stars prove the spinner is unfair?</summary>
+
+A small batch can vary. What repeated observation would help you investigate instead of deciding from one run?
+
+Keep the spinner and how it is spun the same. Why is it useful to record the individual batch sizes?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+One half. Eight plus twenty-two is thirty stars. Twelve plus forty-eight is sixty spins. Thirty out of sixty is one half. This result fits the model without proving the spinner is fair.
+
+</details>
+
+**Explain your thinking**
+
+Plan another two equal-sized batches and compare their relative frequencies.
+
+**Try it in a new situation**
+
+A coin lands heads 9 times in 10 tosses, then 18 times in the next 40. What is the combined relative frequency, and does it alone prove the coin is biased?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Twenty-seven heads occurred in fifty tosses, giving twenty-seven fiftieths. These observations alone do not prove bias.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says a fair spinner with a one-half star chance always produces exactly five stars in every ten spins.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Exactly five stars is guaranteed
+- Six stars in ten spins
+
+<details>
+<summary>Give me a clue</summary>
+
+Think about ten independent spins, and distinguish an expectation from a guarantee.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Six stars in ten spins
+
+Six stars can occur in a short batch even when the probability is one half.
+
+</details>
+
+<a name="course-ks3-model-a-chance-experiment"></a>
+## US · California · Model a chance experiment
+
+California Grade 7 · evidence from trials, compound outcomes and simulation
+
+<a name="course-ks3-model-a-chance-experiment-lesson-1"></a>
+### 1. Build a model from cup drops
+
+A class drops the same paper cup twenty times onto a flat mat. It lands on its side 14 times, rim down 4 times and base down twice. A model based on this sample assigns shares of 14 out of 20, 4 out of 20 and 2 out of 20. Having three outcomes does not make each one equally likely. These shares are estimates from this setup.
+
+**Try it**
+
+Use the recorded counts to estimate the chance of landing base down.
+
+- One fifth
+- One tenth
+- One third
+
+<details>
+<summary>Give me a hint</summary>
+
+Divide the count for the named landing by the total number of drops.
+
+</details>
+
+<details>
+<summary>Why are the cup outcomes not equally likely?</summary>
+
+Look at how often each landing occurred. How would the tally look if the three outcomes had exactly equal observed frequencies?
+
+Treat the counts as evidence about this setup. Which parts of the dropping procedure would you keep the same for a repeat?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+One tenth. The base landed down twice in twenty drops. Two twentieths reduces to one tenth.
+
+</details>
+
+**Explain your thinking**
+
+Predict the approximate number of side landings in forty more drops using the same model.
+
+**Try it in a new situation**
+
+A different cup lands open end down 9 times in 30 drops. Use that sample to estimate the chance and predict about how many in 60 drops.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Nine thirtieths is three tenths. In sixty comparable drops, that estimate predicts about eighteen open-end-down landings, with variation expected.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says that rim, side and base landings must each have probability one third because there are three outcomes.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Keep a tally of repeated drops
+- Rename the three outcomes
+
+<details>
+<summary>Give me a clue</summary>
+
+Use evidence from the actual cup.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Keep a tally of repeated drops
+
+Repeated tallies can show whether an equal model fits the observed setup.
+
+</details>
+
+<a name="course-ks3-model-a-chance-experiment-lesson-2"></a>
+### 2. List ordered spinner outcomes
+
+Two independent fair spinners each show 1, 2 or 3. Record the first spinner, then the second. The pair 1 then 3 and the pair 3 then 1 are distinct outcomes. There are three second-spin possibilities for every first-spin result, giving nine equally likely ordered pairs. To find a sum of four, count 1 then 3, 2 then 2 and 3 then 1.
+
+**Try it**
+
+What is the probability that the sum of the two spins is four?
+
+- One fifth
+- One third
+- Two ninths
+
+<details>
+<summary>Give me a hint</summary>
+
+Hold the first spin fixed and list all possible second spins before moving to the next row.
+
+</details>
+
+<details>
+<summary>Why do reversed spinner results count separately?</summary>
+
+The two positions tell you which spinner showed which number. Where would the two records appear on a grid?
+
+Compare two pairs with the same sum but different first results. What information would you lose if you wrote down only the sum?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+One third. Three of nine ordered pairs give four. Three ninths is one third.
+
+</details>
+
+**Explain your thinking**
+
+Write down every ordered pair that gives an odd sum.
+
+**Try it in a new situation**
+
+A fair spinner has A and B on equal halves. Another fair spinner has 1, 2 and 3 on equal thirds. The spins are independent. What is the chance of A with an odd number?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+A1 and A3 match. There are six equally likely letter-number pairs, so two sixths is one third.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI counts 1 then 3 and 3 then 1 as one outcome in the grid.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Hide the first spinner result
+- Put each pair in a different first-spin row
+
+<details>
+<summary>Give me a clue</summary>
+
+Change only which spinner shows the 1.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Put each pair in a different first-spin row
+
+The first spinner has a different result in the two pairs, so they occupy different rows.
+
+</details>
+
+<a name="course-ks3-model-a-chance-experiment-lesson-3"></a>
+### 3. Simulate a high total
+
+Roll two independent fair six-sided number cubes. Count a trial as a success when the sum is at least ten. The successful ordered pairs are 4 and 6, 5 and 5, 5 and 6, 6 and 4, 6 and 5, and 6 and 6. They make six out of thirty-six equally likely outcomes, or one sixth. For sixty simulated trials, expect about ten successes. The observed count can differ from ten.
+
+**Try it**
+
+In sixty trials the simulator reports 12 successes. What is the observed fraction?
+
+- One fifth
+- One sixth
+- One twelfth
+
+<details>
+<summary>Give me a hint</summary>
+
+Use the observed success count as the numerator and all trials as the denominator.
+
+</details>
+
+<details>
+<summary>Why not choose an equally likely sum?</summary>
+
+Think about a total of two and a total of seven. How many ordered pairs produce each one?
+
+Build the simulation from two fair cube results. What should you count as one trial?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+One fifth. The observed fraction is twelve out of sixty, which simplifies to one fifth. The model chance of one sixth is an expectation for the process, not this recorded fraction.
+
+</details>
+
+**Explain your thinking**
+
+Run another batch and compare the combined fraction with the model and with the first batch.
+
+**Try it in a new situation**
+
+A different simulation rolls an independent fair pair of number cubes and counts a success only when their sum is twelve. Predict about how many successes to expect in thirty-six trials. Explain.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Only 6 and 6 makes twelve. The probability is one thirty-sixth, so expect about one success in thirty-six trials. The actual number can vary.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says the simulation should choose the total uniformly between 2 and 12 because there are eleven totals.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- There are eleven different totals
+- There are more pairs that make seven than make two
+
+<details>
+<summary>Give me a clue</summary>
+
+List the pairs giving one middle sum and one end sum.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+There are more pairs that make seven than make two
+
+Seven has six ordered pairs and two has one, so equal chances for each total would be a different model.
 
 </details>
 

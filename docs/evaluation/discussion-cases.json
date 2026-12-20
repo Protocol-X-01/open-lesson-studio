@@ -223,5 +223,29 @@
   "Keep missing counts visible": [
     "A zero tells me a number was recorded.",
     "The blank could change the decision."
+  ],
+  "Count sectors, not colours": [
+    "I would count the wedges with the same label.",
+    "I could group the remaining colours together."
+  ],
+  "Count an overlap once": [
+    "Two ticks put a pupil in the overlap.",
+    "Other pupils stay outside the combined group."
+  ],
+  "Judge a spinner from repeated trials": [
+    "The second batch had more spins.",
+    "Variation could explain part of the difference."
+  ],
+  "Build a model from cup drops": [
+    "I can use the counts from the cup experiment.",
+    "I would repeat the drop procedure with the same cup."
+  ],
+  "List ordered spinner outcomes": [
+    "The order matters because the spinners have different labels.",
+    "I can check the pairs in a table."
+  ],
+  "Simulate a high total": [
+    "I expect about ten high totals if we run sixty times.",
+    "The observed fraction might differ from the model."
   ]
 }

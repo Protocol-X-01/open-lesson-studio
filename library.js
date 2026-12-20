@@ -565,9 +565,37 @@
     });
   }
 
-  // Each experiment uses only example data. Replacing the controls clears
-  // the exercise on retry, lesson change and notebook switch.
-  function computingExperiment() {
+  function simulateCubeTotals(add,button,tell) {
+    add('summary','Simulate two number cubes');
+    add('p','Each trial rolls two independent fair cubes. Count a success when the sum is at least 10. Predict the count before running 60 trials.');
+    let trials = 0, successes = 0;
+    const cube = () => 1 + Math.floor(Math.random() * 6);
+    function run(size) {
+      let first, second, hits = 0;
+      for (let i=0;i<size;i++) {
+        first = cube();
+        second = cube();
+        if (first+second >= 10) hits++;
+      }
+      trials += size;
+      successes += hits;
+      const latest = size === 1 ? 'Rolled '+first+' and '+second+'. The sum is '+(first+second)+'. ' : '';
+      const batch = size === 1 ? 'This roll '+(hits ? 'met' : 'did not meet')+' the target.' :
+        'This batch had '+hits+' successes in '+size+' trials.';
+      tell(latest+batch+' Running total: '+successes+' out of '+trials+
+        (trials===1 ? ' trial.' : ' trials.')+' Model chance: 1 out of 6 per trial.');
+    }
+    button('Roll once',() => run(1));
+    button('Run 60 trials',() => run(60));
+    button('Reset trials',() => {
+      trials = successes = 0;
+      tell('No trials yet. Each batch starts with the same model.');
+    });
+    tell('No trials yet.');
+  }
+
+  // Replacing the controls clears example data on retry, lesson change and notebook switch.
+  function courseExperiment() {
     const panel = id('computing-lab');
     panel.replaceChildren();
     panel.hidden = true;
@@ -579,7 +607,8 @@
     const pickupTest = course.id === 'us-ks4-library-pickup' && currentStep === 2;
     const cueLogic = course.id === 'england-ks4-theatre-cues' && currentStep === 0;
     const pickupTrace = course.id === 'us-ks4-library-pickup' && currentStep === 0;
-    if (!cueLogic && !pickupTrace && !cueTest && !priorityTest && !capacityTest && !pickupTest &&
+    const cubeSimulation = course.id === 'us-grade7-chance-models' && currentStep === 2;
+    if (!cubeSimulation && !cueLogic && !pickupTrace && !cueTest && !priorityTest && !capacityTest && !pickupTest &&
         !['england-ks2-computing','us-ks2-computing','england-ks3-computing','us-ks3-computing'].includes(course.id)) return;
     panel.hidden = false;
     function add(tag,text,parent = panel) {
@@ -597,7 +626,9 @@
     const output = document.createElement('p');
     output.setAttribute('role','status');
     const tell = text => { output.textContent = text; };
-    if (cueLogic || pickupTrace) {
+    if (cubeSimulation) {
+      simulateCubeTotals(add,button,tell);
+    } else if (cueLogic || pickupTrace) {
       const discussButton = document.createElement('button');
       discussButton.id = 'discuss-computing-run';
       discussButton.type = 'button';
@@ -911,7 +942,7 @@
         id('coach-hint').hidden = true;
         id('transfer-task').textContent = localize(coach.transfer);
         id('transfer-worked').textContent = localize(coach.worked);
-        computingExperiment();
+        courseExperiment();
         scienceExperiment();
         id('transfer').hidden = again.hidden = false;
         next.hidden = currentStep === 2;

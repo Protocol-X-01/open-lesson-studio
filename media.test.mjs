@@ -16,9 +16,9 @@ test('All lesson recordings match the media inventory, including all 27 large-nu
   assert.equal(scripts.get('c__england-ks4-theatre-cues__1__approach_0_robin').region,'england');
   assert.match(scripts.get('c__england-ks4-theatre-cues__1__approach_0_robin').text,/^Robin here\. /);
   assert.equal(scripts.get('c__us-ks4-library-pickup__0').region,'us');
-  assert.equal(keys.length,1380);
+  assert.equal(keys.length,1402);
   assert.equal(keys.filter(key => key.startsWith('u__') && key.endsWith('__en-gb')).length,72);
-  assert.equal(keys.filter(key => key.includes('__approach_')).length,392);
+  assert.equal(keys.filter(key => key.includes('__approach_')).length,408);
   assert.ok(!keys.some(key => key.includes('maths-ks1-thousand')));
   const numbers = JSON.parse(await readFile(new URL('./courses/large-numbers.json',import.meta.url),'utf8'));
   assert.equal(numbers.length,9);

@@ -17,13 +17,13 @@ These counts cover the full school and further study course library. A transfer 
 | Early years | 30 | 0 | 0 | 0 | 0 | 6 | 24 |
 | Key Stage 1 | 75 | 24 | 27 | 27 | 18 | 0 | 48 |
 | Key Stage 2 | 111 | 48 | 63 | 63 | 30 | 0 | 48 |
-| Key Stage 3 | 99 | 30 | 33 | 33 | 24 | 0 | 66 |
+| Key Stage 3 | 105 | 36 | 39 | 39 | 24 | 0 | 66 |
 | GCSE / Key Stage 4 | 186 | 36 | 42 | 42 | 18 | 0 | 144 |
 | Post-16 | 69 | 0 | 9 | 9 | 0 | 0 | 60 |
 | Adult & community | 108 | 0 | 0 | 0 | 0 | 0 | 108 |
 | Undergraduate | 81 | 0 | 0 | 0 | 0 | 0 | 81 |
 | Master’s | 81 | 0 | 0 | 0 | 0 | 0 | 81 |
-| Total | 840 | 138 | 174 | 174 | 90 | 6 | 660 |
+| Total | 846 | 144 | 180 | 180 | 90 | 6 | 660 |
 
 For shared practice, try [Count to a thousand](subjects/mathematics.md#course-ks2), [Millions, read and compared](subjects/mathematics.md#course-ks2-millions-read-and-compared), [How big is a million?](subjects/mathematics.md#course-ks2-how-big-is-a-million), [Billions, trillions and beyond](subjects/mathematics.md#course-ks3), [Standard form in calculations](subjects/mathematics.md#course-ks4), [Orders of magnitude and estimates](subjects/mathematics.md#course-ks4-orders-of-magnitude-and-estimates), [Astronomical and atomic numbers](subjects/science.md#course-post16), [Bytes to petabytes](subjects/computing.md#course-post16), [Named giants and combinatorial explosion](subjects/mathematics.md#course-post16), [Make ten and use it](subjects/mathematics.md#course-ks1), [Share one whole](subjects/mathematics.md#course-ks2-share-one-whole), [Follow water as it changes](subjects/science.md#course-ks2). These activities carry no regional standards claim.
 
@@ -418,6 +418,22 @@ Choose **Check an AI claim** in **Recover a missing weekly multiplier** to make 
 | [Compare two runs of the same cart](subjects/science.md#course-ks2-follow-energy-through-a-toy-lab-lesson-1) | [4-PS3-1](https://www2.cde.ca.gov/cacs/id/web/29030) | Compare repeated slide distances at three arrival speeds and explain why the surface must stay fixed. | Collect your own runs, verify the order of arrival speeds and compare with the invented readings. |
 | [Ask a question about a collision](subjects/science.md#course-ks2-follow-energy-through-a-toy-lab-lesson-2) | [4-PS3-3](https://www2.cde.ca.gov/cacs/science?page=6) | Predict and test how a change before an impact affects motion after it. | Collect repeat observations with varied incoming speeds and compare outcomes on two surfaces. |
 | [Find evidence across an air gap](subjects/science.md#course-ks2-follow-energy-through-a-toy-lab-lesson-3) | [4-PS3-2 · light transfer](https://www2.cde.ca.gov/cacs/id/web/29031) | Connect a change in a light path to an observed effect across a gap. | Collect observations of sound, heat and electric-current transfer in separate investigations. |
+
+## England · Mathematics · Test a school-fair spinner
+
+| Lesson | Standard or topic | What to look for | Further practice |
+| --- | --- | --- | --- |
+| [Count sectors, not colours](subjects/mathematics.md#course-ks3-test-a-school-fair-spinner-lesson-1) | [KS3 probability · equally likely outcomes and complements](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study) | Use equal sectors to find a combined probability and its complement. | Compare drawings with equal and unequal sector angles using measured angles. |
+| [Count an overlap once](subjects/mathematics.md#course-ks3-test-a-school-fair-spinner-lesson-2) | [KS3 probability · enumerate sets and unions](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study) | Use the overlap to count a union before using it in a probability. | Draw a Venn diagram from independently collected categories and distinguish inclusive or from exactly one. |
+| [Judge a spinner from repeated trials](subjects/mathematics.md#course-ks3-test-a-school-fair-spinner-lesson-3) | [KS3 probability · record and evaluate outcome frequencies](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study) | Pool unequal trial batches and explain why short runs need not match a fair model. | Collect new batches with a controlled spinning procedure and compare possible sources of bias. |
+
+## US · California · Mathematics · Model a chance experiment
+
+| Lesson | Standard or topic | What to look for | Further practice |
+| --- | --- | --- | --- |
+| [Build a model from cup drops](subjects/mathematics.md#course-ks3-model-a-chance-experiment-lesson-1) | [7.SP.7.b](https://www2.cde.ca.gov/cacs/id/web/509) | Build an approximate non-uniform model from a frequency tally. | Collect and compare trials using a physical cup and controlled release conditions. |
+| [List ordered spinner outcomes](subjects/mathematics.md#course-ks3-model-a-chance-experiment-lesson-2) | [7.SP.8.b](https://www2.cde.ca.gov/cacs/id/web/511) | Enumerate ordered outcomes and identify pairs in a compound event. | Draw a tree and a table for unequal spinner sizes and compare how each shows the chosen event. |
+| [Simulate a high total](subjects/mathematics.md#course-ks3-model-a-chance-experiment-lesson-3) | [7.SP.8.c](https://www2.cde.ca.gov/cacs/id/web/512) | Run independent simulated trials for a compound event and compare model and observed frequency. | Design a simulation for a different event and justify the chosen random inputs and number of trials. |
 
 ## England · Science · Test a circuit model
 
