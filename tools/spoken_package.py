@@ -70,13 +70,17 @@ def verify_archive(output, files):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--output", type=Path, default=ROOT / "examples/Spoken-Classroom.zip")
-    parser.add_argument("--both", action="store_true", help="Also build the standalone offline HTML download")
+    parser.add_argument("--output", type=Path, help="Output ZIP path, defaulting to the selected edition in examples/")
+    editions = parser.add_mutually_exclusive_group()
+    editions.add_argument("--both", action="store_true", help="Also build the standalone offline HTML download")
+    editions.add_argument("--offline", action="store_true", help="Build or check only the standalone offline HTML download")
     parser.add_argument("--check", action="store_true", help="Compare existing downloads with the built classroom and runtime files without writing")
     args = parser.parse_args()
-    package(args.output, check=args.check)
+    output = args.output or ROOT / "examples" / (
+        "Open-Lesson-Studio-offline.zip" if args.offline else "Spoken-Classroom.zip")
+    package(output, offline=args.offline, check=args.check)
     if args.both:
-        package(args.output.with_name("Open-Lesson-Studio-offline.zip"), offline=True, check=args.check)
+        package(output.with_name("Open-Lesson-Studio-offline.zip"), offline=True, check=args.check)
 
 
 def write_archive(output, files):

@@ -114,8 +114,8 @@ def browser_distribution(folder, revision, page, items, *, loose_notices=False):
         files = runtime if html == 'index.html' else {key:runtime[key] for key in (*credits,*tracks)}
         spoken.verify_archive(path, {html:page, **files})
         hashes[name] = rehearsal.digest(path)
-        require(hashes[name] == digest(rehearsal.archived(revision, 'examples/'+name)),
-                'Different archive from source revision '+name)
+    for name, matches in rehearsal.check_browser_downloads(revision, folder).items():
+        require(matches, 'Different archive from source revision '+name)
     sources = {name:key for group,name,_,key in items if group == 'classroom source'}
     origins = {'START HERE.txt':'docs/spoken-quickstart.txt',
                'Start classroom.command':'tools/spoken_package.py (Unix)',

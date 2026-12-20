@@ -7,6 +7,7 @@ from importlib import import_module
 import json
 from pathlib import Path
 import subprocess
+from tempfile import TemporaryDirectory
 
 review = import_module('prepare-rights-review')
 read_inventory = import_module('compare-rights-review').read_inventory
@@ -29,7 +30,10 @@ def browser_delta(review_folder, expected_summary, rehearsal_folder):
     review.require(clean.returncode == 0, 'Use a clean checkout of the browser revision being compared')
     page = review.verified_page()
     items = list(review.classroom_items(include_android=False))
-    downloads = review.browser_distribution(review.ROOT/'examples', revision, page, items)
+    with TemporaryDirectory() as work:
+        folder = Path(work)
+        review.rehearsal.build_browser_downloads(revision,folder)
+        downloads = review.browser_distribution(folder,revision,page,items)
     after = {(group, review.cell(name)): (review.cell(label), key) for group, name, label, key in items}
     review.require(len(after) == len(items), 'Duplicate current browser review row')
 

@@ -1,10 +1,13 @@
 """Freeze one local, unsigned build and its evidence outside the replaceable build directory."""
 import argparse
+from contextlib import contextmanager
 import hashlib
 import json
 from pathlib import Path
 import shutil
 import subprocess
+import sys
+import tarfile
 import tempfile
 from zipfile import ZipFile
 
@@ -23,11 +26,55 @@ def archived(revision, name):
     return subprocess.check_output(['git','show',f'{revision}:{name}'],cwd=ROOT)
 
 
+@contextmanager
+def browser_recipe(revision):
+    paths = ['examples/'+name for name in BROWSER]
+    tracked = subprocess.check_output(['git','ls-tree','--name-only',revision,'--',*paths],
+                                      cwd=ROOT,text=True).splitlines()
+    if set(tracked) == set(paths):
+        yield None
+        return
+    if tracked:
+        raise ValueError(f'{revision} contains only one of the two browser downloads')
+    with tempfile.TemporaryDirectory() as folder:
+        with subprocess.Popen(['git','archive',revision],cwd=ROOT,stdout=subprocess.PIPE) as process:
+            with tarfile.open(fileobj=process.stdout,mode='r|') as archive:
+                archive.extractall(folder,filter='data')
+            if process.wait():
+                raise ValueError(f'Could not export {revision}')
+        yield Path(folder)/'tools/spoken_package.py'
+
+
+def build_browser_downloads(revision, folder):
+    with browser_recipe(revision) as recipe:
+        if recipe is None:
+            for name in BROWSER:
+                (folder/name).write_bytes(archived(revision,'examples/'+name))
+        else:
+            subprocess.run([sys.executable,recipe,'--both','--output',
+                            folder/'Spoken-Classroom.zip'],check=True)
+
+
+def check_browser_downloads(revision, folder):
+    matches = {}
+    with browser_recipe(revision) as recipe:
+        for name,html in BROWSER.items():
+            path = folder/name
+            if recipe is None:
+                matches[name] = digest(path) == hashlib.sha256(archived(revision,'examples/'+name)).hexdigest()
+            else:
+                command = [sys.executable,recipe,'--check','--output',path]
+                if html != 'index.html':
+                    command.append('--offline')
+                matches[name] = subprocess.run(command,capture_output=True).returncode == 0
+    return matches
+
+
 def freeze(folder, revision, packages, comparison, outputs=ROOT/OUTPUTS):
     page = hashlib.sha256(archived(revision, 'index.html')).hexdigest()
+    build_browser_downloads(revision, folder)
     for name, html in BROWSER.items():
         target = folder/name
-        target.write_bytes(archived(revision, 'examples/'+name))
         with ZipFile(target) as archive:
             if archive.namelist().count(html) != 1 or hashlib.sha256(archive.read(html)).hexdigest() != page:
                 raise ValueError(f'{name} does not contain the classroom from {revision}')

@@ -43,6 +43,8 @@ node --test test.mjs server.test.mjs profiles.test.mjs
 
 The build embeds the teacher portraits, authored lessons, styles and interactions in the single HTML file. Each lesson has a worked example, two multiple-choice checks with specific feedback, a teach-back prompt, two self-check criteria and a takeaway. The tests validate the lesson structure, offline packaging and local tutor request handling.
 
+Both ZIPs are generated in `examples/` for local use. The Pages workflow builds the same two editions under `downloads/` with a `SHA256SUMS` file. To prepare the site locally, run `bash tools/stage-pages.sh` with a new output directory. Android rehearsals build the browser downloads from the same pinned Git revision and keep the hashes of the frozen files. Rehearsals from older revisions still use their committed archives.
+
 
 **Language choices.** The six books have complete offline editions in English, Spanish, French and Arabic. The course texts are written in English. You can name another written language for replies and translations with a compatible local chat model. A translation sends only the library selection and requested language to the local server. Your personal notes stay in your notebook. Output quality and language coverage depend on the installed model.
 

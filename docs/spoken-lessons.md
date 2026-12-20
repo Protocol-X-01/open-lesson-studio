@@ -32,7 +32,7 @@ The Android app can read other English text through an installed offline Android
 
 The microphone buttons appear when the local classroom reports a listening pack and your browser supports recording. In the standalone HTML and Android app, listen to the recordings, choose an answer or type your own. If you install the listening pack while a lesson is open, reload the classroom to check again.
 
-1. [Download the spoken classroom](../examples/Spoken-Classroom.zip?raw=1) and extract the whole folder. A grown-up can help with the first setup. The computer needs **Node.js 22 or later** and **Python 3.12 or 3.13**.
+1. [Download the spoken classroom](https://protocol-x-01.github.io/open-lesson-studio/downloads/Spoken-Classroom.zip) and extract the whole folder. A grown-up can help with the first setup. The computer needs **Node.js 22 or later** and **Python 3.12 or 3.13**.
 2. On Windows, open **Start classroom.cmd**. On macOS or Linux, open a terminal in the extracted folder and run `sh "Start classroom.command"`. Agree to the first-time download of about 200 MB of models plus the software to run them. Keep this folder for next time.
 3. The launcher opens the classroom in a browser. If needed, open the local address it prints. Choose your teacher and press **Read lesson aloud** or **Read activity aloud**. In a guided lesson, **Hear the question** repeats the choices.
 4. Choose **Speak an answer** and **Start microphone**. Allow microphone access in the browser. Speak, then choose **Finish speaking**. The microphone also stops after 40 seconds.

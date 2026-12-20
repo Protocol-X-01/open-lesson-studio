@@ -281,4 +281,4 @@ A tiny folded note could fit too. What makes you think Pip might want to leave a
 
 In the classroom, choose **Samira**. Select **Wave hello** to repeat her greeting. [Open Samira’s animated greeting](images/samira-waves.gif) · [Explore pace settings and learner notebooks](../docs/classroom.md)
 
-[Download the offline classroom](../examples/Open-Lesson-Studio-offline.zip?raw=1) · [Back to the project](../README.md)
+[Download the offline classroom](https://protocol-x-01.github.io/open-lesson-studio/downloads/Open-Lesson-Studio-offline.zip) · [Back to the project](../README.md)

@@ -4,6 +4,7 @@ import io
 import json
 import csv
 from pathlib import Path
+import subprocess
 from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import Mock, patch
@@ -36,7 +37,13 @@ class Review(unittest.TestCase):
         british_guided = {name for name in guided_tracks if name.endswith('__en-gb.mp3')}
         self.assertEqual(len(british_guided),counts['guided'])
         self.assertEqual({name.replace('__en-gb.mp3','.mp3') for name in british_guided},guided_tracks-british_guided)
-        self.assertEqual(counts['tracks'],counts['course']+len(guided_tracks)+len(measurement_tracks)+len(approach_tracks))
+        science = json.loads(subprocess.check_output(['node','-p',
+            "JSON.stringify(require('./science.js').approachRecordings().map(item=>item.key))"],cwd=review.ROOT))
+        science_tracks = {f'assets/lesson-voices/{key}__{locale}.mp3'
+                          for key in science for locale in ('en-gb','en-us')}
+        self.assertEqual({name for name in tracks if '/science__' in name},science_tracks)
+        self.assertEqual(counts['tracks'],counts['course']+len(guided_tracks)+len(measurement_tracks)+
+                         len(approach_tracks)+len(science_tracks))
         self.assertEqual(counts['reading'],54)
         self.assertEqual(counts['teacher introduction'],8)
         sources = {name for group,name,_,_ in items if group=='classroom source'}
@@ -83,7 +90,9 @@ class Review(unittest.TestCase):
                 review.spoken.write_archive(folder/name, {html:page,**files})
                 archives['examples/'+name] = (folder/name).read_bytes()
             def verify(items):
-                with patch.object(freeze,'archived',side_effect=lambda revision,name: archives[name]):
+                with (patch.object(freeze,'archived',side_effect=lambda revision,name: archives[name]),
+                      patch.object(freeze.subprocess,'check_output',return_value=
+                                   'examples/Open-Lesson-Studio-offline.zip\nexamples/Spoken-Classroom.zip\n')):
                     return review.distribution(folder,packages,page,items)
             rows = tracks.copy()
             self.assertEqual(len(verify(rows)['sha256']),4)
@@ -127,6 +136,7 @@ class Review(unittest.TestCase):
                   patch.object(delta.subprocess,'run',return_value=Mock(returncode=0)),
                   patch.object(review,'verified_page',return_value=b'classroom'),
                   patch.object(review,'classroom_items',return_value=[('classroom source','algebra.js','Algebra',new)]),
+                  patch.object(review.rehearsal,'build_browser_downloads'),
                   patch.object(review,'browser_distribution',return_value={})):
                 result = delta.browser_delta(folder,pinned,folder)
                 self.assertEqual(result['totals'],{'changed':1})
@@ -135,6 +145,36 @@ class Review(unittest.TestCase):
                 (folder/'Spoken-Classroom.zip').write_bytes(b'altered download')
                 with self.assertRaisesRegex(ValueError,'Baseline browser download differs'):
                     delta.browser_delta(folder,pinned,folder)
+
+    def test_generated_downloads_use_committed_inputs_and_verify_each_edition(self):
+        freeze = review.rehearsal
+        with TemporaryDirectory() as temp:
+            folder = Path(temp)
+            source = folder/'source'
+            source.mkdir()
+            output = folder/'downloads'
+            for name in (*review.spoken.RUNTIME,'docs/spoken-quickstart.txt','index.html'):
+                file = source/name
+                file.parent.mkdir(parents=True,exist_ok=True)
+                file.write_text(name)
+            (source/'tools/spoken_package.py').write_bytes(Path(review.spoken.__file__).read_bytes())
+            subprocess.run(['git','init','-q'],cwd=source,check=True)
+            subprocess.run(['git','add','.'],cwd=source,check=True)
+            subprocess.run(['git','-c','user.name=Test','-c','user.email=test@example.com',
+                            'commit','-qm','Browser recipe'],cwd=source,check=True)
+            revision = subprocess.check_output(['git','rev-parse','HEAD'],cwd=source,text=True).strip()
+            (source/'index.html').write_text('dirty, unrelated page')
+            with patch.object(freeze,'ROOT',source):
+                freeze.build_browser_downloads(revision,output)
+                self.assertEqual(freeze.check_browser_downloads(revision,output),
+                                 {name:True for name in freeze.BROWSER})
+                offline = output/'Open-Lesson-Studio-offline.zip'
+                with ZipFile(offline) as archive:
+                    self.assertEqual(archive.read('Open-Lesson-Studio.html'),b'index.html')
+                with ZipFile(offline,'a') as archive:
+                    archive.writestr('unexpected.txt','extra')
+                self.assertEqual(freeze.check_browser_downloads(revision,output),
+                                 {'Open-Lesson-Studio-offline.zip':False,'Spoken-Classroom.zip':True})
 
     def test_csv_literals(self):
         for label in ('=x','-7','  @x','+SUM()'):

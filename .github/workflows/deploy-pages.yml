@@ -22,16 +22,18 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - name: Configure Pages
         uses: actions/configure-pages@v5
         with:
           enablement: true
       - name: Assemble site
-        run: |
-          mkdir -p _site
-          cp index.html _site/index.html
-          if [ -f privacy.html ]; then cp privacy.html _site/privacy.html; fi
-          if [ -d assets/lesson-voices ]; then mkdir -p _site/assets; cp -r assets/lesson-voices _site/assets/; fi
+        run: bash tools/stage-pages.sh _site
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

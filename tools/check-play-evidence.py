@@ -12,7 +12,7 @@ from spoken_package import RUNTIME
 
 ROOT = Path(__file__).resolve().parents[1]
 rights = import_module('check-rights-decisions')
-BROWSER = ('Open-Lesson-Studio-offline.zip', 'Spoken-Classroom.zip')
+downloads = import_module('assemble-rehearsal')
 REVIEWED_PATHS = (
     'index.html', 'template.html', 'privacy.html', ':(top,glob)*.js', ':(top,glob)*.css',
     'app', 'assets', 'courses', 'curriculum', *RUNTIME,
@@ -42,13 +42,9 @@ def inspect(rehearsal, inventory, summary, public_policy, revision):
     baseline = recorded['revision']
     if summary.read_bytes() != summary_bytes:
         raise ValueError('The retained summary changed during verification.')
-    pinned = json.loads(summary_bytes)
     differences = git('diff', '--name-only', '--no-renames', baseline, revision, '--', *REVIEWED_PATHS)
     files_changed = differences.splitlines()
-    archive_matches = {
-        name: git_digest(revision, 'examples/'+name) == pinned['distribution']['sha256'][name]
-        for name in BROWSER
-    }
+    archive_matches = downloads.check_browser_downloads(revision,rehearsal)
     candidate_policy = git_digest(baseline, 'privacy.html')
     intended_policy = git_digest(revision, 'privacy.html')
     with public_policy.open('rb') as stream:

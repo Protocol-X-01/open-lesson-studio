@@ -7,6 +7,9 @@ __pycache__/
 app/node_modules/
 app/dist/
 app/src-tauri/target/
+/_site/
+/examples/Open-Lesson-Studio-offline.zip
+/examples/Spoken-Classroom.zip
 
 app/src-tauri/gen/schemas/android-schema.json
 app/src-tauri/gen/schemas/mobile-schema.json

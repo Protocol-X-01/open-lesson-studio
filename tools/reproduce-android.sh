@@ -27,9 +27,6 @@ git archive "$revision" | tar -x -C "$scratch"
 (
     cd "$scratch"
     unset CARGO_TARGET_DIR CARGO_BUILD_TARGET_DIR
-    if [[ -n "$destination" ]]; then
-        python3 tools/spoken_package.py --both --check
-    fi
     bash tools/build-android.sh
 ) >&2
 python3 tools/compare-android.py "$outputs" "$scratch/$outputs" | tee "$scratch/comparison.json"
