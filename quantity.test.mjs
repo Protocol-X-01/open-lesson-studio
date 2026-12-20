@@ -83,6 +83,17 @@ test('original prices undo each explicit percentage in reverse order', () => {
   assert.equal(solve(dollars.replace('What was the original price?', 'How much tax was paid?')),undefined);
 });
 
+test('complete reverse-price questions accept spoken clause separators and explicit currencies', () => {
+  const heard = 'The price was reduced by 20%, it now costs £80, find the original price.';
+  assert.match(reply(heard,'auto'), /original price is £100\b/);
+  assert.match(reply(heard.replace('£80','84 pounds'),'auto'), /original price is £105\b/);
+  assert.match(reply(heard.replace('£80','84 dollars'),'auto'), /original price is \$105\b/);
+  assert.match(reply(heard.replace('£80','£ 84'),'auto'), /original price is £105\b/);
+  for (const incomplete of ['80', '£80 dollars', '84 pounds or 80 pounds', 'approximately 80 pounds']) {
+    assert.equal(solve(heard.replace('£80',incomplete)),undefined);
+  }
+});
+
 test('dimension checks and conversions use the right power and compatible units', () => {
   for (const [question,answer] of [
     ['How many square centimetres are in 0.25 square metres?', '2500'],

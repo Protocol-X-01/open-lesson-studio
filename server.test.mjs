@@ -591,6 +591,9 @@ test('framed calculation and observation clues use the written tutor without sen
   assert.equal(reverseHint.source,'calculation');
   assert.match(reverseHint.answer,/before undoing the first change/);
   assert.doesNotMatch(reverseHint.answer,/£120|£108/);
+  const confirmed = await ask('The price was reduced by 20%, it now costs 84 pounds, find the original price.');
+  assert.equal(confirmed.source,'calculation');
+  assert.match(confirmed.answer,/original price is £105\b/);
   assert.equal(calls.length,0);
 });
 

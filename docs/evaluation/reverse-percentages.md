@@ -6,7 +6,7 @@ In **California Grade 7 → Investigate a school fundraiser → Estimate a tip**
 
 Offline Chromium at 320 CSS pixels with 200% text passed the question and hint with all eight teachers in each extracted download. The California review passed a wrong answer, a targeted clue, a revised answer, a reason correction, and a one-day review interval after help. Independent questions left the review schedule untouched.
 
-A loopback model fixture received all four calculation probes from the preceding spoken archive. The current spoken archive answered all four through its written calculator. It also gave hints without either worked price in hint and check mode. These six requests made zero calls to the fixture. All 233 Node tests, the archive checks and the classroom media check passed. This rehearsal measured routing and written feedback. Listening, Android packaging for this revision and independent learner outcomes still require checks.
+A loopback model fixture received all four calculation probes from the preceding spoken archive. The written-practice revision `47ca2db` answered all four through its written calculator. It also gave hints without either worked price in hint and check mode. These six requests made zero calls to the fixture. All 233 Node tests, the archive checks and the classroom media check passed. This rehearsal measured routing and written feedback. A later run used real local speech models with synthetic learner recordings. [Spoken price rehearsal](reverse-percentages-speech.md)
 
 | Browser archive | SHA-256 |
 | --- | --- |

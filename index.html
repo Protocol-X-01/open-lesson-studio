@@ -9978,16 +9978,18 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
   }
 
   const priceChange = '(increased|raised|reduced|decreased) by ('+number+') *(?:%|percent|per cent)';
+  const priceAmount = '(?:([$£]) ?('+number+')|('+number+') (pounds?|dollars?))';
   const originalPrice = new RegExp(
     '^(?:a|the) price was '+priceChange+
     '(?:,? then '+priceChange+' on the (?:new|resulting) price)?'+
-    '[.!] (?:the final price is|it now costs) ([$£])('+number+')[.!] '+
+    '[.!;,] (?:the final price is|it now costs) '+priceAmount+'[.!;,] '+
     '(?:what (?:was|is) the original price|find the original price)$');
 
   function reversePrice(text) {
     const match = text.match(originalPrice);
     if (!match) return;
-    const [,first,firstRate,second,secondRate,currency,finalPrice] = match;
+    const [,first,firstRate,second,secondRate,symbol,labelled,spoken,currencyWord] = match;
+    const currency = symbol || (currencyWord.startsWith('pound') ? '£' : '$');
     const hundred = ratio(100n), one = ratio(1n);
     const changes = [[first,firstRate]];
     if (second) changes.push([second,secondRate]);
@@ -9998,7 +10000,7 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
     const hint = second ?
       'Start with the final price. What fraction of the earlier price does the final price represent? Divide by that fraction before undoing the first change.' :
       'What fraction of the original price does the final price represent? Divide the final price by that fraction to recover the whole.';
-    const final = decimal(finalPrice);
+    const final = decimal(labelled || spoken);
     if (multipliers.some(multiplier=>multiplier.n < 0n)) {
       return {sum:'Check the reduction.',check:'A reduction greater than 100% cannot describe a non-negative price.',hint};
     }
