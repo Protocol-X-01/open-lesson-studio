@@ -51,3 +51,16 @@ All four upper-secondary computing labs passed keyboard checks in both extracted
 | --- | --- |
 | Open-Lesson-Studio-offline.zip | `ac4a7afc4a58e3788256158aad4dda2d7b6653c9c4d85a68ea0ea1220894ac0d` |
 | Spoken-Classroom.zip | `cf049a1c491f0b765a17c151e6e2598535748644c92f4e83ae180d3a3c8a13ec` |
+
+## Test a Boolean rule and trace a learner’s own list
+
+In England’s **Translate a cue into logic**, learners choose whether the final term is Paused or NOT Paused, run one input or all eight combinations, and compare observed outputs with the lighting policy. The reversed term changes exactly the two rows where Rehearsal and Ready are both on. Changing the term clears results from the previous rule so learners can rerun the same inputs.
+
+In California’s **Process every pickup slot**, learners enter their own list with up to eight counts and step through it one slot at a time. The trace records each addition and the running total. A zero-count slot takes one iteration. An empty list takes none. Both return zero when they contain no bags. A blank inside a list or an invalid count stops the trace at input validation.
+
+Chromium exercised all six labs in both extracted offline downloads at 320 CSS pixels, including 200 percent text reflow. Tests covered all eight logic rows, the two faulty rows, empty and eight-slot lists, invalid entries, keyboard activation, resets and preservation of the notes and review schedule. Orca requested both complete logic test results, the running total after two slots and the empty-list result. All 227 Node tests and both archive inventories passed. Learners can edit the rule and inputs within the labs. Writing independent implementations and observing real learners using these two activities remain open.
+
+| Download from this rehearsal | SHA-256 |
+| --- | --- |
+| Open-Lesson-Studio-offline.zip | `7d3edd97ae2e6ee7ca2b45b89a57b22f281d32dd6d228bbc2fd8201012d4fe0e` |
+| Spoken-Classroom.zip | `55cdef19455d044507f033dc4b1a17005ac76b99b7d3bd3a5384ef4dbd5415c3` |

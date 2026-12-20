@@ -7278,6 +7278,107 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
     };
     update();
   }
+  function cueLogicExperiment(add,button,tell) {
+    add('summary','Test your lighting rule');
+    add('p','The cue should light only when Rehearsal and Ready are on and Paused is off. Choose how the rule uses Paused. Predict an output before running the case.');
+    const inputs = add('select','',add('label','Rehearsal, Ready and Paused'));
+    const cases = Array.from({length:8},(_,index)=>[4,2,1].map(weight=>Boolean(index & weight)));
+    const label = flags => flags.map(on=>on?'On':'Off').join(', ');
+    for (const [index,flags] of cases.entries()) inputs.add(new Option(label(flags),String(index)));
+    inputs.selectedIndex = 7;
+    const pauseTerm = add('select','',add('label','Third term after Rehearsal AND Ready'));
+    pauseTerm.add(new Option('NOT Paused','negated'));
+    pauseTerm.add(new Option('Paused','direct'));
+    const results = new Map();
+    function showRows() {
+      renderFigure({kind:'table',caption:'Rehearsal, Ready and Paused test record',rowHeaders:true,
+        columns:['Input flags','Target','Actual'],
+        rows:cases.map((flags,index)=>[label(flags),...(results.get(index) || ['—','Untested'])])},table);
+    }
+    function evaluateCase(index) {
+      const [rehearsal,ready,paused] = cases[index];
+      const third = pauseTerm.value === 'negated' ? !paused : paused;
+      const actual = rehearsal && ready && third ? 'Lights' : 'Dark';
+      // The policy permits only the On, On, Off row.
+      const target = index === 6 ? 'Lights' : 'Dark';
+      results.set(index,[target,actual]);
+      return {target,actual,third};
+    }
+    button('Run this case',() => {
+      const index = Number(inputs.value);
+      const {target,actual,third} = evaluateCase(index);
+      showRows();
+      tell('Inputs '+label(cases[index])+'. '+pauseTerm.selectedOptions[0].text+' is '+third+'. The cue '+(actual === 'Lights' ? 'lights' : 'stays dark')+
+        '. '+(actual === target ? 'Matches the target.' : 'Target: '+target+'. This case exposes a fault.'));
+    });
+    button('Run all eight cases',() => {
+      const mismatches = cases.map((_,index)=>evaluateCase(index)).filter(result=>result.target!==result.actual).length;
+      showRows();
+      tell(mismatches ? mismatches+' of eight outputs disagree with the target.' : 'All eight outputs match the target.');
+    });
+    inputs.onchange = () => tell('');
+    pauseTerm.onchange = () => {
+      results.clear();
+      showRows();
+      tell('The rule changed. Rerun the cases to check its outputs.');
+    };
+    const table = add('div','');
+    showRows();
+  }
+
+  function pickupTraceExperiment(add,button,tell) {
+    add('summary','Trace your pickup list');
+    add('p','Enter up to eight counts from 0 to 99, separated by commas. Try a list containing zero, a longer list and an empty list. Predict the total before you trace it.');
+    const field = add('input','',add('label','Pickup counts in order'));
+    field.value = '2, 0, 5';
+    field.autocomplete = 'off';
+    field.maxLength = 64;
+    let counts, total, rows;
+    function clearTrace(message = '') {
+      counts = undefined;
+      rows = [['Start','—','0']];
+      total = 0;
+      field.removeAttribute('aria-invalid');
+      showRows();
+      tell(message);
+    }
+    function showRows() {
+      renderFigure({kind:'table',caption:'Pickup loop trace',rowHeaders:true,
+        columns:['Slot','Bags','Total'],rows},table);
+    }
+    function readCounts() {
+      const text = field.value.trim();
+      const parts = text ? text.split(',').map(part=>part.trim()) : [];
+      const invalid = parts.findIndex(part=>!/^\d{1,2}$/.test(part));
+      if (parts.length > 8 || invalid !== -1) {
+        field.setAttribute('aria-invalid','true');
+        tell(parts.length > 8 ? 'Enter up to eight counts.' : 'Slot '+(invalid+1)+' needs a whole number from 0 to 99.');
+        return;
+      }
+      return parts.map(Number);
+    }
+    function trace(remaining) {
+      counts ??= readCounts();
+      if (!counts) return;
+      const previous = rows.length-1;
+      const end = remaining ? counts.length : Math.min(previous+1,counts.length);
+      for (let slot = previous; slot < end; slot++) {
+        total += counts[slot];
+        rows.push([String(slot+1),String(counts[slot]),String(total)]);
+      }
+      showRows();
+      if (!counts.length) tell('The list is empty. The loop ran zero times and returned 0.');
+      else if (end === counts.length) tell('Processed '+end+' of '+counts.length+' slots. The loop returns '+total+'.');
+      else tell('Slot '+end+' adds '+counts[end-1]+'. The running total is '+total+'.');
+    }
+    button('Trace one slot',() => trace(false));
+    button('Run remaining slots',() => trace(true));
+    button('Restart trace',() => clearTrace('Trace restarted from zero.'));
+    field.oninput = () => clearTrace();
+    const table = add('div','');
+    clearTrace();
+  }
+
   function theatreExperiment(add,button,tell,priority) {
     add('summary',priority ? 'Repair the cue priority' : 'Run the cue tests');
     add('p',priority ? 'The Paused flag should take priority. Start with Ready checked first. Run a case, change the branch order, then check the same inputs again.' :
@@ -7392,7 +7493,9 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
     const priorityTest = course.id === 'england-ks4-theatre-cues' && currentStep === 2;
     const capacityTest = course.id === 'us-ks4-library-pickup' && currentStep === 1;
     const pickupTest = course.id === 'us-ks4-library-pickup' && currentStep === 2;
-    if (!cueTest && !priorityTest && !capacityTest && !pickupTest &&
+    const cueLogic = course.id === 'england-ks4-theatre-cues' && currentStep === 0;
+    const pickupTrace = course.id === 'us-ks4-library-pickup' && currentStep === 0;
+    if (!cueLogic && !pickupTrace && !cueTest && !priorityTest && !capacityTest && !pickupTest &&
         !['england-ks2-computing','us-ks2-computing','england-ks3-computing','us-ks3-computing'].includes(course.id)) return;
     panel.hidden = false;
     function add(tag,text,parent = panel) {
@@ -7410,7 +7513,11 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
     const output = document.createElement('p');
     output.setAttribute('role','status');
     const tell = text => { output.textContent = text; };
-    if (cueTest || priorityTest) {
+    if (cueLogic) {
+      cueLogicExperiment(add,button,tell);
+    } else if (pickupTrace) {
+      pickupTraceExperiment(add,button,tell);
+    } else if (cueTest || priorityTest) {
       theatreExperiment(add,button,tell,priorityTest);
     } else if (capacityTest) {
       capacityExperiment(add,button,tell);
