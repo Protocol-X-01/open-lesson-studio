@@ -131,13 +131,14 @@ with sync_playwright() as pw:
     evidence_reviews = os.environ.get("EVIDENCE_REVIEW_ORCA") == "1"
     delayed_quantities = os.environ.get("DELAYED_QUANTITIES_ORCA") == "1"
     upper_predictions = os.environ.get("UPPER_PREDICTIONS_ORCA") == "1"
+    probability = os.environ.get("PROBABILITY_ORCA") == "1"
     tutor_recovery = os.environ.get("TUTOR_RECOVERY_ORCA") == "1"
     worked_review = os.environ.get("WORKED_REVIEW_ORCA") == "1"
     clarify_question = os.environ.get("CLARIFY_QUESTION_ORCA") == "1"
     if (clarify_question or worked_review or reflection or computing_questions or computing_examples or science_examples or
             primary_examples or energy_examples or choice_examples or first_science or measurement_models or
             teacher_approaches or cart_runs or sound_path or evidence_reviews or delayed_quantities or upper_predictions or
-            tutor_recovery) and not port:
+            probability or tutor_recovery) and not port:
         page.context.set_offline(True)
     if tutor_recovery:
         origin = "http://127.0.0.1:4178/"
@@ -206,6 +207,90 @@ with sync_playwright() as pw:
         wait_for_speech(message,start)
         assert page.locator("#tutor-question:focus").input_value() == question
         print(message,flush=True)
+        browser.close()
+        raise SystemExit(0)
+
+    if probability:
+        import json
+        courses = json.loads(Path("courses/regional-probability.json").read_text())
+        page.click("#welcome-skip")
+        page.click("a[href=\x22#school-courses\x22]:not([data-stage])")
+        board = page.locator("#tutor-answer")
+
+        def heard_button(label,start):
+            for _ in range(30):
+                recent = announcements()[start:]
+                if any(line.removesuffix(" push button").removesuffix(" button") == label for line in recent):
+                    return
+                sleep(.25)
+            raise AssertionError(("Choice was not announced",label,recent[-12:]))
+
+        def heard_board(expected,start):
+            message = board.inner_text()
+            assert expected in message, message
+            wait_for_speech(message,start)
+            print(message,flush=True)
+
+        for course,index,attempt in [
+            (courses[0],0,"6/10 because I counted labels"),
+            (courses[1],2,"1 because all totals match"),
+        ]:
+            coach = course["lessons"][index]["coach"]
+            step = coach["reasoningStep"]
+            variation = coach["transferMethod"]
+            page.evaluate("([course,index])=>studioLibrary.openCourse(course,index)",[course,index])
+            for option in [coach["answer"],coach["method"]["answer"]]:
+                page.locator("#coach-choices").get_by_role("button",name=option,exact=True).click()
+            tab("transfer-discuss")
+            start = len(announcements())
+            key("Return")
+            heard_board(coach["transfer"],start)
+            start = len(announcements())
+            ask(attempt)
+            heard_board(step["prompt"],start)
+            choices = page.locator("#teacher-decisions [data-spoken-choice]").all_inner_texts()
+            assert set(choices) == {step["answer"],step["alternative"]}
+            for label in choices:
+                start = len(announcements())
+                key("Tab")
+                assert page.evaluate("document.activeElement.textContent") == label
+                heard_button(label,start)
+                print(label,flush=True)
+            if choices[-1] != step["alternative"]:
+                key("Shift+Tab")
+            start = len(announcements())
+            key("Return")
+            heard_board(step["clue"],start)
+            assert page.locator("#teacher-decisions [data-spoken-choice]").all_inner_texts() == choices
+            assert step["reason"] not in board.inner_text()
+            start = len(announcements())
+            pick(step["answer"])
+            heard_board(variation["prompt"],start)
+            start = len(announcements())
+            pick(variation["answer"])
+            heard_board(variation["reason"],start)
+            key("Escape")
+            assert page.locator("#transfer-discuss:focus").count()
+            print(course["path"],"retained choice order and returned focus to the lesson",flush=True)
+        lab = page.locator("#computing-lab")
+        page.evaluate("Math.random = () => .99")
+        lab.locator("summary").focus()
+        key("Return")
+        for tabs,label,expected in [
+            (2,"Run 60 trials","This batch had 60 successes in 60 trials."),
+            (1,"Reset trials","No trials yet."),
+        ]:
+            target = lab.get_by_role("button",name=label,exact=True)
+            for _ in range(tabs):
+                key("Tab")
+            assert target.evaluate("node=>node===document.activeElement"), label
+            start = len(announcements())
+            key("Return")
+            message = lab.get_by_role("status").inner_text()
+            assert expected in message, message
+            wait_for_speech(message,start)
+            assert target.evaluate("node=>node===document.activeElement"), label
+            print(message,flush=True)
         browser.close()
         raise SystemExit(0)
 
