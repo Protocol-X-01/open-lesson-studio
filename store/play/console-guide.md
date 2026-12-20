@@ -5,7 +5,7 @@
 | Milestone | Evidence |
 | --- | --- |
 | Developer account verification | The account owner reported verification on 15 December 2026 and confirmed on 20 December that the developer account was available. |
-| App testing | Applicability and progress unknown. Check the app dashboard in [Play Console](https://play.google.com/console/) for account type, testing track and continuous opt-in progress. |
+| App testing | The browser session checked on 20 December opened developer signup and a two-step verification prompt. Check the app dashboard under the existing verified developer account for account type, testing track and continuous opt-in progress. [Play Console](https://play.google.com/console/) |
 | Production access | No approval or submission recorded here. Local emulator installs do not establish Play testing progress. |
 
 For personal accounts created after 13 November 2023, open the app dashboard and check production access. Google requires at least **12 testers** continuously opted into a closed test for the preceding **14 days** when you apply. Internal testing is useful for smoke tests and does not count towards this requirement. Invite extra participants to allow for dropouts. Check the Console counter before applying. Access requires review. See [Google’s testing requirements](https://support.google.com/googleplay/android-developer/answer/14151465?hl=en).
@@ -13,10 +13,25 @@ For personal accounts created after 13 November 2023, open the app dashboard and
 ## Verify the candidate before inviting testers
 
 - Confirm the application ID is `org.openlessonstudio.classroom`. Check the highest version code already uploaded. Choose a higher unused code for an update. Keep the upload keystore, passwords and signing properties outside Git. Confirm the certificate against the Console.
+- Google lists API 36 as the current minimum target for new and updated phone apps. The `f6d60f3` rehearsal targeted API 37. The reviewed bundle also passed both ARM ELF checks and ran offline on a 16 KB emulator. The source has changed since that rehearsal. [Android target API requirement](https://developer.android.com/google/play/requirements/target-sdk) · [Ordered rolls on Android](../../docs/evaluation/android/ordered-rolls-f6d60f3.md)
 - The archived 1.0.0 bundle (1000000) requests 16 KB ZIP alignment but the ARM64 library has 4 KB ELF LOAD alignment. The [local unsigned rebuild of 0bb44a5](../../docs/evaluation/android/maths-0bb44a5.md) passed alignment checks and ran offline on a 16 KB emulator. It retains the old version code. Check the **final** signed AAB with `jarsigner -verify`, `bundletool validate` and `bundletool dump config`. Require PAGE_ALIGNMENT_16K and inspect every arm64-v8a .so with `readelf -lW` for LOAD alignments of at least 0x4000. Exercise a Play-delivered build on a [16 KB device or emulator](https://developer.android.com/guide/practices/page-sizes).
 - Stage the current classroom before building. Check bundled voices in airplane mode. Verify download size per device in App Bundle Explorer. Check Android backup and restore behaviour for saved notebooks.
 - The [unsigned rehearsal of `3bfae96`](../../docs/evaluation/android/matter-sensors-3bfae96.md) passed the 16 KB package checks and ran both sensor plots offline on a 16 KB emulator with temporary test signatures. The [earlier `f8e326d` rehearsal](../../docs/evaluation/android/maths-f8e326d.md) launched on a physical phone with 4 KB pages.
 - Review [listing.md](listing.md), artwork, screenshots and the [privacy evidence](privacy-evidence.md) against this exact build. Confirm the developer contact. Complete the audience, Families, content rating, ads and Data safety forms from observed behaviour, including external links, device voices, permissions and third-party components. Do not assume automatic eligibility or a particular age rating.
+
+## Check the release evidence against the intended source
+
+Save a fresh successful response from the privacy URL. The command compares those bytes with the rehearsal and intended source policies. It also checks both frozen browser downloads against the intended committed source, reports changes to reviewed build and listing inputs, and runs the rights audit against its separately retained summary.
+
+```sh
+curl --fail --silent --show-error --max-time 30 \
+  https://protocol-x-01.github.io/open-lesson-studio/privacy.html \
+  --output "$PUBLIC_POLICY_COPY"
+python3 tools/check-play-evidence.py "$REHEARSAL" "$RIGHTS_INVENTORY" \
+  "$RETAINED_RIGHTS_SUMMARY" "$PUBLIC_POLICY_COPY"
+```
+
+The intended revision defaults to local `HEAD`. Use `--revision` for a specific committed release. Exit status 1 reports a mismatch or pending rights decisions. Status 0 covers these local comparisons. The Play account, testing track, final signed bundle and Console declarations need their own evidence.
 
 ## Compare a signed bundle with its reviewed build
 
@@ -59,4 +74,4 @@ For each report keep steps, expected and observed results, fix version and retes
 
 Resolve and record the outstanding media and dependency checks for the exact bundle and store materials before distribution. Run the rights decision check with the private review folder, separately retained summary and four frozen downloads. [Media and dependency checks](../../docs/media.md)
 
-The `daebcf6` rehearsal binds both browser downloads and the reproducible unsigned Android build to the classroom with the physics investigation self-checks. All 3,523 rights rows await review. Recheck the final distribution when allocating the version and signing the upload. [Android rehearsal](../../docs/evaluation/android/investigations-daebcf6.md) · [Rights inventory summary](../../docs/evaluation/android/investigations-daebcf6-rights-summary.json)
+The `f6d60f3` rehearsal binds both browser downloads and the reproducible unsigned Android build to the ordered-roll classroom. Its audit on 20 December reported 4,040 entries awaiting decisions. Refresh the inventory on the final distribution before signing the upload. [Android rehearsal](../../docs/evaluation/android/ordered-rolls-f6d60f3.md)
