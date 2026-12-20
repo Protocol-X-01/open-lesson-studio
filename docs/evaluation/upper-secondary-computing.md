@@ -10,3 +10,16 @@ The six recordings were rendered using the pinned local Kokoro speech pack. The 
 | --- | --- |
 | Open-Lesson-Studio-offline.zip | `8b3bb391ae9f0e7445c2f7786ff2f5acc0403a67bc88f2db5e722ac62ca19fb2` |
 | Spoken-Classroom.zip | `825410c45ee88c9aff9cff193875d696a215c23be2a46eaa2aa3f41a2a7897bb` |
+
+## Comparing two rules and checking a missing count
+
+In **Find the test that catches a fault**, learners first look for a row where an OR rule disagrees with a version that reads only one input. The follow-up changes the intended rule and the fault. Learners count the rows that expose a cue that runs every time. In **Keep missing counts visible**, learners work out the greatest possible load and then the actual load when the count arrives. The eight teachers ask different questions about each idea.
+
+Six new phrasings missed the written inquiry in the earlier build. All six reached it in this build, while the four submitted statements or unrelated questions stayed outside the inquiry. In both fully extracted downloads, Chromium checked all eight teachers on each route at 320 CSS pixels. Each wrong number received a clue before the worked explanation. Returning to the unfinished method restored its choices in the original order and kept the review schedule intact. The browser played each teacher’s bundled recording using the course’s regional voice files. The extracted spoken server repeated the inquiry, follow-ups and numeric checks for all 16 teacher and lesson combinations without calling a model.
+
+The 219 Node tests, both archive inventories and the media inventory passed. The 16 comparison recordings are the existing clips from `dd9141f`. These checks cover typed input, authored feedback and playback routing. Independent learner observations, microphone recognition, listening on a physical Android handset and generated replies to questions outside the written inquiries need separate evidence.
+
+| Download from this rehearsal | SHA-256 |
+| --- | --- |
+| Open-Lesson-Studio-offline.zip | `a6cc4b5b2b3e0737f690a3341e617bf0e81041e1572c049445f8d91a3cff9136` |
+| Spoken-Classroom.zip | `b1eb151d5505e02328501a6282a119f89f5f6b24875dce0614f196ab0e299de6` |

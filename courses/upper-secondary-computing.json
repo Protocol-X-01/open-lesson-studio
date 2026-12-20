@@ -369,7 +369,8 @@
               "If one test passes, does that prove the program is right?",
               "A test passed with both flags true. Do we need another test?",
               "Why do both rules pass the same test?",
-              "How do I choose a test that shows the difference?"
+              "How do I choose a test that shows the difference?",
+              "How can I tell whether it uses AND or OR?"
             ],
             "cues": [
               [
@@ -379,7 +380,9 @@
                 "one test passed",
                 "one test passes",
                 "a passing test",
-                "same test"
+                "same test",
+                "only test",
+                "both switches were on"
               ],
               [
                 "test",
@@ -387,7 +390,9 @@
                 "prove",
                 "rule",
                 "program",
-                "rules"
+                "rules",
+                "code",
+                "tell them apart"
               ]
             ],
             "first": "Write what each proposed rule predicts for the test that passed. If the outputs agree, the observation fits either rule. What input could make their predictions separate?",
@@ -416,6 +421,20 @@
                   "4": "Start with both inputs false. Write the two outputs and decide whether that row distinguishes the rules."
                 },
                 "worked": "One row detects the fault. When A is false and B is true, the OR rule gives true and the faulty version gives false. The other three rows agree."
+              },
+              {
+                "prompt": "A different cue should run only when both the door switch and the ready switch are on. This faulty version runs the cue on every row. Across the four rows, how many would reveal the fault?",
+                "answer": 3,
+                "units": [
+                  "row",
+                  "rows"
+                ],
+                "clue": "Write the intended result beside each pair of switch settings. Compare each result with the faulty version, which always runs the cue.",
+                "retry": {
+                  "1": "Check the row where both switches are on. Is that a row where the versions disagree, or where they agree?",
+                  "4": "Try both switches on. What would each version do on that row?"
+                },
+                "worked": "Three rows reveal the fault. The intended rule and the faulty version agree when both switches are on. On each other row, only the faulty version runs the cue."
               }
             ]
           }
@@ -1149,21 +1168,26 @@
               "Why can’t I count a blank as zero?",
               "What if a blank really means zero?",
               "Can I say the cart fits before the missing count arrives?",
-              "What’s the difference between a zero and a blank?"
+              "What’s the difference between a zero and a blank?",
+              "Does no number mean no bags?"
             ],
             "cues": [
               [
                 "blank",
                 "missing count",
                 "unknown count",
-                "empty field"
+                "empty field",
+                "empty entry",
+                "slot is unreported"
               ],
               [
                 "zero",
                 "fits",
                 "fit",
                 "capacity",
-                "cart"
+                "cart",
+                "no bags",
+                "have room"
               ]
             ],
             "first": "Read the entries as evidence. A written zero gives you a count. A blank leaves the count unknown. Which part of the cart decision could change when you fill that field?",

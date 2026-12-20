@@ -444,6 +444,48 @@ test('teacher approaches stay with their inquiry and return to the shared explan
   assert.equal(combinations,392);
 });
 
+test('upper-secondary computing recognises unfamiliar questions and checks new values without revealing them', () => {
+  const routes = [
+    {
+      title:'Find the test that catches a fault',
+      questions:[
+        'Both versions worked when both switches were on. How can I tell them apart?',
+        'Can I trust the code if it passed its only test?',
+        'How can I tell whether it uses AND or OR?'
+      ],
+      unrelated:['One passing test proves my program is right.','Where do we store the code?'],
+      guesses:['two rows','one row'],
+      answers:['one row','three rows']
+    },
+    {
+      title:'Keep missing counts visible',
+      questions:[
+        'Can we count an empty entry as no bags?',
+        'How do I know whether we have room if a slot is unreported?',
+        'Does no number mean no bags?'
+      ],
+      unrelated:['I counted the missing slot as zero.','Will an empty entry in the book title leave room for an author?'],
+      guesses:['five bags','eight bags'],
+      answers:['eight bags','six bags']
+    }
+  ];
+  for (const {title,questions,unrelated,guesses,answers} of routes) {
+    const lesson = lessons.find(item => item.title === title);
+    const [inquiry] = lesson.inquiries;
+    for (const question of questions) {
+      assert.equal(reply.lessonInquiry(lesson,question)?.text,inquiry.first,question);
+    }
+    for (const statement of unrelated) assert.equal(reply.lessonInquiry(lesson,statement),undefined,statement);
+    for (const [index,step] of inquiry.practice.entries()) {
+      const guess = reply.lessonInquiry(lesson,guesses[index],step.prompt).text;
+      assert.ok(guess.endsWith(step.prompt));
+      assert.ok(!guess.includes(step.worked));
+      const expected = [step.worked,inquiry.practice[index+1]?.prompt].filter(Boolean).join(' ');
+      assert.equal(reply.lessonInquiry(lesson,answers[index],guess).text,expected);
+    }
+  }
+});
+
 test('new primary maths inquiries recognise unfamiliar questions without taking over submitted answers', () => {
   const probes = [
     ['Compare one piece','With equal ribbons would a quarter be bigger than an eighth?', 'With equal ribbons my result is one quarter.'],
