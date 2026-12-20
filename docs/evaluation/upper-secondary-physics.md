@@ -31,3 +31,5 @@ The [browser rights comparison](browser-rights-f3e20b4.json) pins both tested ar
 Use **Check your investigation** after trying the table to see a worked comparison and a follow-up test. The read-aloud control is separate from the investigation instructions. Both extracted archives passed keyboard and accessibility-tree checks for opening and resetting the disclosure. A simulated local voice received the worked values only after an explicit read-aloud request. The scope of the axe scan covered the expanded investigations at 320 and 1280 CSS pixels.
 
 Each archive produced 12 browser PDFs covering blank and personal workbooks in A4, A5 and US Letter. The work pages contained the investigation prompts and the answer pages contained the worked reasoning. Personal working stayed on the work pages of the personal copies. These exports exercise offline Chromium. The new self-check still needs native Android and listener evaluation.
+
+The [self-check archive inventory](browser-rights-e33c92c.json) binds both download hashes to the source and identifies the changes since the frozen Android rehearsal without recording any rights decisions.

@@ -1,0 +1,181 @@
+{
+  "scope": "Browser downloads only. This comparison records no rights decisions.",
+  "baseline": {
+    "revision": "1424bb7e6407148c80d96ea4dcafced5858e399c",
+    "inventory_sha256": "2f141a45a5300475ba5704aba65b54889a11481f0965f4a0e6531cab81b05095"
+  },
+  "current": {
+    "revision": "e33c92cf0801c73a52ab7253d8527bebacee762c",
+    "html_sha256": "8f39a78c94dae1589825f383b9a9a0711276362a134c7116b4d9565238490ae7",
+    "sha256": {
+      "Open-Lesson-Studio-offline.zip": "3c5f8c6dc859fae454e85da22e431d1f5d3706fe67c951a2fae3ddac601198c2",
+      "Spoken-Classroom.zip": "706c9a472d539060f32b8d329acdce838660201886f17842b8566ee91a4a0e22"
+    }
+  },
+  "totals": {
+    "same": 3220,
+    "changed": 8,
+    "added": 16
+  },
+  "groups": {
+    "art": {
+      "same": 4
+    },
+    "card": {
+      "same": 612
+    },
+    "classroom source": {
+      "same": 25,
+      "changed": 4
+    },
+    "course": {
+      "same": 832,
+      "changed": 2
+    },
+    "download notice": {
+      "same": 3
+    },
+    "embedded": {
+      "same": 296
+    },
+    "guided": {
+      "same": 72
+    },
+    "reading": {
+      "same": 54
+    },
+    "spoken download": {
+      "same": 44,
+      "changed": 2
+    },
+    "teacher introduction": {
+      "same": 8
+    },
+    "tracks": {
+      "same": 1270,
+      "added": 16
+    }
+  },
+  "changes": [
+    {
+      "group": "classroom source",
+      "source": "lesson-speech.js",
+      "status": "changed"
+    },
+    {
+      "group": "classroom source",
+      "source": "library.js",
+      "status": "changed"
+    },
+    {
+      "group": "classroom source",
+      "source": "template.html",
+      "status": "changed"
+    },
+    {
+      "group": "classroom source",
+      "source": "worksheet.js",
+      "status": "changed"
+    },
+    {
+      "group": "course",
+      "source": "courses/upper-physical.json#0/lessons/2",
+      "status": "changed"
+    },
+    {
+      "group": "course",
+      "source": "courses/upper-physical.json#1/lessons/2",
+      "status": "changed"
+    },
+    {
+      "group": "spoken download",
+      "source": "courses/upper-physical.json",
+      "status": "changed"
+    },
+    {
+      "group": "spoken download",
+      "source": "library-data.mjs",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-circuits__2__approach_0_alex.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-circuits__2__approach_0_anika.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-circuits__2__approach_0_daniel.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-circuits__2__approach_0_elena.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-circuits__2__approach_0_maya.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-circuits__2__approach_0_rafael.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-circuits__2__approach_0_robin.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-circuits__2__approach_0_samira.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-hs-momentum__2__approach_0_alex.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-hs-momentum__2__approach_0_anika.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-hs-momentum__2__approach_0_daniel.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-hs-momentum__2__approach_0_elena.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-hs-momentum__2__approach_0_maya.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-hs-momentum__2__approach_0_rafael.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-hs-momentum__2__approach_0_robin.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-hs-momentum__2__approach_0_samira.mp3",
+      "status": "added"
+    }
+  ]
+}
