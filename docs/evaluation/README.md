@@ -4,6 +4,8 @@ The GCSE quadratic graphs and California Algebra I growth courses have a separat
 
 The circuits and momentum courses have [rotating learner cards and an observer protocol](upper-secondary-physics-pilot.md) for evaluating calculation, reasoning from evidence, uncertainty and experimental design.
 
+The England theatre-cue and California pickup-planner courses have [rotating transfer cards and an observer key](upper-secondary-computing-pilot.md) for checking program reasoning before a lesson, immediately after it and on a later visit.
+
 The teacher-comparison pilot uses fresh heights, measurement and editing tasks to check when learners trust a conclusion and when they ask for more evidence. The facilitator can rehearse all three routes with either Maya’s prompt or the comparison with Daniel. [Teacher comparison protocol](teacher-comparison-pilot.md)
 
 Each of eight maths courses contributed one task. Each teacher received a request for a hint followed by a known wrong choice with the previous exchange included. Only synthetic questions were used. This is one run with default sampling. Differences between teachers cannot be inferred because they received different tasks.

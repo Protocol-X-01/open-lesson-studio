@@ -1,0 +1,26 @@
+# Upper-secondary computing observer key
+
+Keep this sheet separate from the learner cards. Accept equivalent words, diagrams, tables or pseudocode. In the tables, **on** means true.
+
+| Route and card | Expected result | What a justified answer demonstrates |
+| --- | --- | --- |
+| Rule A | Hot AND Power AND NOT Maintenance. If Hot and Power are on and Maintenance is off, the intended fan runs and the faulty fan stays off. | Both enabling conditions are needed, and maintenance blocks the fan. Both enabling conditions on and Maintenance on also expose the fault, with the outputs reversed. |
+| Rule B | Scheduled AND Shut AND NOT Stop. If Scheduled and Shut are on and Stop is off, the intended lamp lights and the faulty lamp stays dark. | Both enabling conditions are needed, and Stop blocks the lamp. Both enabling conditions on and Stop on also expose the fault, with the outputs reversed. |
+| Rule C | Dry AND Tank ready AND NOT Frost. If Dry and Tank ready are on and Frost is off, the intended pump runs and the faulty pump stays off. | Both enabling conditions are needed, and frost blocks the pump. Both enabling conditions on and Frost on also expose the fault, with the outputs reversed. |
+| Fault A | One button on exposes the fault. Intended ON and faulty OFF. Both off agree on OFF. Both on agree on ON. | A test isolates the fault when predictions differ. A passing case establishes agreement for that input only. |
+| Fault B | One signal on exposes the fault. Intended STOP and faulty MOVE. Both off agree on STOP. Both on agree on MOVE. | A single signal is insufficient. A shared result cannot distinguish the implementations. |
+| Fault C | Front off and rear on expose the fault. Intended RING and faulty SILENT. Both off agree on SILENT. Both on or front only agree on RING. | The test selects the overlooked rear input without activating the front. A passing result covers the case tested. |
+| Priority A | Both on give OPEN under the current rule and LOCKED after repair. Locked only gives LOCKED, Requested only OPEN, neither WAIT. | The lock check must run first because the program stops at its first match. The other three cases keep their intended results. |
+| Priority B | Both on give POINT under the current rule and CLEAR after repair. Reset only gives CLEAR, Scored only POINT, neither HOLD. | The reset check must run first because the program stops at its first match. The other three cases keep their intended results. |
+| Priority C | Both on give GO under the current rule and STOP after repair. Stop only gives STOP, Green only GO, neither WAIT. | The stop check must run first because the program stops at its first match. The other three cases keep their intended results. |
+| Trace A | Running totals 5, 5, 8, 10. An empty list returns 0 after zero iterations. A one-item list containing 0 returns 0 after one iteration. | The trace carries the previous total through a zero addition. An empty collection and a zero-valued entry have different iteration counts. |
+| Trace B | Running totals 0, 4, 7, 12. An empty list returns 0 after zero iterations. A one-item list containing 0 returns 0 after one iteration. | The first zero is still an item to visit. Later additions use the running total. The two zero-result cases have different iteration counts. |
+| Trace C | Running totals 2, 8, 12, 12. An empty list returns 0 after zero iterations. A one-item list containing 0 returns 0 after one iteration. | The last zero still takes an iteration and preserves the previous total. A zero result alone cannot reveal how many items were visited. |
+| Capacity A | Sum returns 6. Check room with 6 returns Fits. A direct input of 7 returns Extra box. | The sum is the input to the second procedure. At the limit it fits. A direct input above 6 isolates whether the capacity procedure can reject a total. |
+| Capacity B | Sum returns 8. Check room with 8 returns Fits. A direct input of 9 returns Extra tray. | The sum is the input to the second procedure. At the limit it fits. A direct input above 8 isolates whether the capacity procedure can reject a total. |
+| Capacity C | Sum returns 7. Check room with 7 returns Fits. A direct input of 8 returns Extra cart. | The sum is the input to the second procedure. At the limit it fits. A direct input above 7 isolates whether the capacity procedure can reject a total. |
+| Missing A | Identify the 3 p.m. count as missing and withhold the capacity decision. With 2 entered, total 6 and fits. | Zero is a known count that adds nothing. A blank is unknown, so the final total and decision must wait. |
+| Missing B | Identify the 9 a.m. count as missing and withhold the capacity decision. With 4 entered, total 9 and exceeds capacity. | Zero is a known count that adds nothing. A blank is unknown, so the final total and decision must wait. |
+| Missing C | Identify the 3 p.m. count as missing and withhold the capacity decision. With 1 entered, total 7 and fits. | Zero is a known count that adds nothing. A blank is unknown, so the final total and decision must wait. |
+
+For capacity cards, accept any direct total over the stated limit with the expected extra container. For missing counts, accept an explicitly labelled subtotal of known entries if the learner still withholds the final decision.

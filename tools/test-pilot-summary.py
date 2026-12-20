@@ -39,6 +39,13 @@ def physics_session(code, route, slot, cards):
     return rows
 
 
+def computing_session(code, route, slot, cards):
+    rows = session(code, route, slot, cards)
+    for row in rows:
+        row['build'] = 'a2512a755ee34afc1da94fd6a0b626e655307afe'
+    return rows
+
+
 class PilotSummaryTest(unittest.TestCase):
     def parse(self,rows,protocol='matter',*,fields=None):
         if fields is None:
@@ -78,11 +85,11 @@ class PilotSummaryTest(unittest.TestCase):
         self.assertNotIn('T001',str(groups))
 
     def test_each_route_covers_three_card_rotations(self):
-        for protocol in ('matter','maths','physics'):
+        for protocol in ('matter','maths','physics','computing'):
             with self.subTest(protocol=protocol):
                 rows = []
                 routes = sorted(pilot.PROTOCOLS[protocol][0])
-                make_session = physics_session if protocol == 'physics' else session
+                make_session = {'physics': physics_session, 'computing': computing_session}.get(protocol,session)
                 for route_number, route in enumerate(routes):
                     for slot, cards in enumerate(pilot.CARDS,1):
                         rows.extend(make_session(f'T{3*route_number+slot:03d}',route,slot,cards))
@@ -93,6 +100,25 @@ class PilotSummaryTest(unittest.TestCase):
                     for phase in pilot.PHASES:
                         self.assertEqual(group['phases'][phase]['assigned'],3)
                         self.assertEqual(group['phases'][phase]['completed_by_card'],{'A':1,'B':1,'C':1})
+
+    def test_computing_keeps_results_and_reasons_separate(self):
+        recorded = computing_session('T001','trace',1,'ABC')
+        recorded[0]['reason'] = 'partial'
+        recorded[1]['answer_exposed'] = 'yes'
+        recorded[2].update(days='', status='missed', claim='', reason='', support='',
+                           intervening_practice='unknown')
+        prompted = computing_session('T002','trace',2,'BCA')
+        prompted[1]['support'] = 'prompted'
+        group, = pilot.summarize(self.parse(recorded+prompted,'computing'),'computing')
+        self.assertEqual(group['phases']['before']['claim'],{'correct':2})
+        self.assertEqual(group['phases']['before']['independent_correct_and_justified'],1)
+        self.assertEqual(group['paired_with_before']['immediate']['transitions'],
+                         {'not_met_to_met':1,'excluded':1})
+        self.assertEqual(group['paired_with_before']['immediate']['lesson_answer_exposure_in_pairs'],{'yes':1})
+        self.assertEqual(group['phases']['delayed']['status'],{'missed':1,'done':1})
+        self.assertEqual(group['paired_with_immediate']['delayed']['transitions'],{'excluded':2})
+        with self.assertRaisesRegex(ValueError,'classroom revision hash'):
+            self.parse(session('T003','trace',3,'CAB'),'computing')
 
     def test_physics_tracks_separate_skills_in_independent_pairs(self):
         observed = physics_session('T001','circuits',1,'ABC')

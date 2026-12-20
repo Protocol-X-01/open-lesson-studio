@@ -26,6 +26,7 @@ PROTOCOLS = {
     'matter': ({'barriers', 'solution', 'sequence', 'residue', 'mixing', 'freezing', 'boundary', 'resolution'}, 1),
     'maths': ({'balance', 'brackets', 'equate', 'cancel', 'mapping', 'initial', 'rate', 'interval'}, 1),
     'physics': ({'circuits', 'momentum'}, 1),
+    'computing': ({'rule', 'fault', 'priority', 'trace', 'capacity', 'missing'}, 1),
 }
 SCORES = {
     'claim': {'correct', 'incorrect', 'unclear'},
@@ -55,7 +56,7 @@ def read_sessions(path, protocol='teacher-comparison'):
 
             require(set(row) == set(rows.fieldnames) and None not in row.values(), 'Wrong number of fields.')
             require(re.fullmatch(r'T[0-9]{3,}', row['session']), 'Use a local code such as T001.')
-            revision = r'[0-9a-f]{40}' if physics else r'[0-9a-f]{7,40}'
+            revision = r'[0-9a-f]{40}' if protocol in {'physics', 'computing'} else r'[0-9a-f]{7,40}'
             require(re.fullmatch(revision, row['build']), 'Use the classroom revision hash.')
             for key, values in options.items():
                 require(row[key] in values, f'Invalid {key}.')
