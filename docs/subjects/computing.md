@@ -1403,6 +1403,15 @@ Work out both outputs for a test before choosing it.
 </details>
 
 <details>
+<summary>If one test passes, does that prove the program is right?</summary>
+
+Write what each proposed rule predicts for the test that passed. If the outputs agree, the observation fits either rule. What input could make their predictions separate?
+
+A pass tells you the actual output agreed with your expected output for that input. To check a proposed fault, predict both outcomes before choosing a new input. Keep any cases you have not checked visible in your test table.
+
+</details>
+
+<details>
 <summary>Check your thinking</summary>
 
 Button true and Timer false. With only Button true, OR runs the cue and AND does not. Both versions run when both inputs are true.
@@ -1672,6 +1681,15 @@ At 3 p.m. the count is blank. At 4 p.m. the count is zero. Which slot should the
 <summary>Give me a hint</summary>
 
 Ask which count is known, even when the value means no bags.
+
+</details>
+
+<details>
+<summary>Why can’t I count a blank as zero?</summary>
+
+Read the entries as evidence. A written zero gives you a count. A blank leaves the count unknown. Which part of the cart decision could change when you fill that field?
+
+Use the recorded counts for a subtotal and ask for the missing count by naming its time slot. If you know a genuine upper bound for the missing count, you can test what fits even at that bound. Keep the bound distinct from the final load.
 
 </details>
 

@@ -362,7 +362,64 @@
           "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-computing-programmes-of-study/national-curriculum-in-england-computing-programmes-of-study",
           "evidence": "Create a discriminating test and compare expected and actual Boolean results.",
           "gap": "Run a full test matrix against two small implementations and record the failed cases."
-        }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "If one test passes, does that prove the program is right?",
+              "A test passed with both flags true. Do we need another test?",
+              "Why do both rules pass the same test?",
+              "How do I choose a test that shows the difference?"
+            ],
+            "cues": [
+              [
+                "both true",
+                "both flags true",
+                "one passing test",
+                "one test passed",
+                "one test passes",
+                "a passing test",
+                "same test"
+              ],
+              [
+                "test",
+                "tests",
+                "prove",
+                "rule",
+                "program",
+                "rules"
+              ]
+            ],
+            "first": "Write what each proposed rule predicts for the test that passed. If the outputs agree, the observation fits either rule. What input could make their predictions separate?",
+            "approaches": {
+              "Maya": "Predict what changing just one flag might do. Which flag could you change while leaving the other true?",
+              "Daniel": "Explain to a partner how you would know which rule ran. What two different outputs would the same test need to allow?",
+              "Anika": "Try to rule out the faulty version. Can you find a case where it would fail even though the intended rule passes?",
+              "Robin": "Say the inputs first. Pause. Say the output for each rule. Which pair of outputs could you tell apart?",
+              "Samira": "Imagine two rehearsal boards beside each other. Which switches could you set alike so the boards show different signals?",
+              "Rafael": "Keep your eye on the flag that changes. What could the program do differently after that single change?",
+              "Alex": "Sketch two columns headed OR and AND. What would you write in each column for a pair with only one true flag?",
+              "Elena": "Read “both rules passed this test”. Which words limit that statement to the evidence you actually have?"
+            },
+            "again": "A pass tells you the actual output agreed with your expected output for that input. To check a proposed fault, predict both outcomes before choosing a new input. Keep any cases you have not checked visible in your test table.",
+            "practice": [
+              {
+                "prompt": "A display should show A OR B. A faulty version reads only A and ignores B. Across the four rows of a truth table, how many rows give different outputs?",
+                "answer": 1,
+                "units": [
+                  "row",
+                  "rows"
+                ],
+                "clue": "Keep A fixed, then try both values of B. Repeat with the other value of A.",
+                "retry": {
+                  "2": "Look again at the rows where A is true. Does changing B alter the OR output there?",
+                  "4": "Start with both inputs false. Write the two outputs and decide whether that row distinguishes the rules."
+                },
+                "worked": "One row detects the fault. When A is false and B is true, the OR rule gives true and the faulty version gives false. The other three rows agree."
+              }
+            ]
+          }
+        ]
       },
       {
         "title": "Repair a priority rule",
@@ -1085,7 +1142,73 @@
           "source": "https://www2.cde.ca.gov/cacs/id/web/215",
           "evidence": "Use missing-value cases to refine the behavior and propose a readable correction message.",
           "gap": "Implement validation, then test the revised interaction with keyboard and screen reader users."
-        }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Why can’t I count a blank as zero?",
+              "What if a blank really means zero?",
+              "Can I say the cart fits before the missing count arrives?",
+              "What’s the difference between a zero and a blank?"
+            ],
+            "cues": [
+              [
+                "blank",
+                "missing count",
+                "unknown count",
+                "empty field"
+              ],
+              [
+                "zero",
+                "fits",
+                "fit",
+                "capacity",
+                "cart"
+              ]
+            ],
+            "first": "Read the entries as evidence. A written zero gives you a count. A blank leaves the count unknown. Which part of the cart decision could change when you fill that field?",
+            "approaches": {
+              "Maya": "Predict the result if the missing slot turns out to have bags. Could you invent a value that changes whether the cart fits?",
+              "Daniel": "Tell a partner what you know about the recorded slots. Which statement can you make before you know the complete load?",
+              "Anika": "Test the shortcut with two possible values for the blank. Could it make the same decision for both when the actual planner should differ?",
+              "Robin": "Read each entry in order. Pause at the gap. Which entry needs a question before you can finish?",
+              "Samira": "Picture a cart with a few spaces left. What might arrive from the time slot whose bag count is still missing?",
+              "Rafael": "Look at the entry rather than the subtotal. What written evidence would let you replace the blank with a confirmed zero?",
+              "Alex": "Draw a column for known bags and one for the unknown slot. Which part of your drawing can you already add?",
+              "Elena": "A label says “subtotal from recorded slots”. Which words tell someone that there may still be bags to count?"
+            },
+            "again": "Use the recorded counts for a subtotal and ask for the missing count by naming its time slot. If you know a genuine upper bound for the missing count, you can test what fits even at that bound. Keep the bound distinct from the final load.",
+            "practice": [
+              {
+                "prompt": "The recorded pickups total 5 bags. The missing slot has a confirmed maximum of 3 bags. What is the greatest possible load?",
+                "answer": 8,
+                "units": [
+                  "bag",
+                  "bags"
+                ],
+                "clue": "Combine the subtotal with the largest count this missing slot could contribute.",
+                "retry": {
+                  "3": "That is the upper bound for one slot. Which other bags are already known?",
+                  "5": "That includes only the recorded slots. What is the largest allowed value for the missing slot?"
+                },
+                "worked": "The greatest possible load is 8 bags. Five are recorded and at most three can come from the missing slot."
+              },
+              {
+                "prompt": "The coordinator now confirms 1 bag for the missing slot. What is the actual load?",
+                "answer": 6,
+                "units": [
+                  "bag",
+                  "bags"
+                ],
+                "clue": "Use the confirmed count and keep the recorded subtotal.",
+                "retry": {
+                  "8": "The largest possible value is useful before the count comes in. Which value did the coordinator just confirm?"
+                },
+                "worked": "The actual load is 6 bags. Add the confirmed one bag to the five already recorded. The earlier result was an upper bound."
+              }
+            ]
+          }
+        ]
       }
     ]
   }
