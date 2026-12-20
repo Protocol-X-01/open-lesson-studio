@@ -1,5 +1,7 @@
 # Android rehearsals
 
+The `945dc7c` rehearsal reproduces the packages for the community hall course and checks its sterling replies, saved next-day review and TalkBack requests. [Community hall course on Android](hall-course-945dc7c.md)
+
 The `475fe7d` rehearsal checks reverse-price questions in both phone browser downloads and packages the same classroom for Android 16. [Reverse prices on Android](reverse-prices-475fe7d.md)
 
 The `f6d60f3` rehearsal reproduces the unsigned packages and checks the ordered-roll lesson and its spinner and card transfers on offline Android 16. [Ordered rolls on Android](ordered-rolls-f6d60f3.md)
