@@ -360,8 +360,8 @@
         "alignment": {
           "standard": "KS4 · analyse and test a computational rule",
           "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-computing-programmes-of-study/national-curriculum-in-england-computing-programmes-of-study",
-          "evidence": "Create a discriminating test and compare expected and actual Boolean results.",
-          "gap": "Run a full test matrix against two small implementations and record the failed cases."
+          "evidence": "Predict and run all four inputs against the intended and faulty rules, then identify the cases where the outputs disagree.",
+          "gap": "Write a second faulty version, automate the four comparisons and explain when passing cases fail to expose a fault."
         },
         "inquiries": [
           {
@@ -1159,8 +1159,8 @@
         "alignment": {
           "standard": "9-12.AP.20",
           "source": "https://www2.cde.ca.gov/cacs/id/web/215",
-          "evidence": "Use missing-value cases to refine the behavior and propose a readable correction message.",
-          "gap": "Implement validation, then test the revised interaction with keyboard and screen reader users."
+          "evidence": "Run blank, zero and invalid-value cases, then check the named field messages and the final capacity decision.",
+          "gap": "Implement the validation in a new planner and observe independent keyboard and screen reader users completing the task."
         },
         "inquiries": [
           {

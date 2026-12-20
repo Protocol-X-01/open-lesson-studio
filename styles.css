@@ -1024,6 +1024,7 @@ dialog button { min-width:0; max-width:100%; overflow-wrap:anywhere }
 
 #computing-lab { margin-block:.8rem; padding:.75rem; border-radius:.7rem; background:var(--white) }
 #computing-lab table { width:100%; border-collapse:collapse; margin-block:.8rem; table-layout:auto; overflow-wrap:anywhere }
+#cue-test-results table { table-layout:fixed }
 #computing-lab th, #computing-lab td { border:1px solid currentColor; padding:.25rem; text-align:left }
 .arrival-bar { display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:2px; max-width:24rem }
 .arrival-bar span { background:var(--forest); border:1px solid currentColor; height:1rem }
@@ -1032,6 +1033,10 @@ dialog button { min-width:0; max-width:100%; overflow-wrap:anywhere }
 #computing-lab [aria-pressed="true"] { color:white; background:var(--forest) }
 #computing-lab p { margin-block:.55rem; white-space:pre-line }
 #computing-lab [role="status"] { font-weight:600 }
+#computing-lab label { display:block; margin-block:.55rem }
+#computing-lab input, #computing-lab select { display:block; max-width:100%; min-height:44px }
+#computing-lab input { width:100%; max-width:14rem }
+#computing-lab [aria-invalid="true"] { outline:2px solid currentColor; outline-offset:2px }
 
 .lesson-figure svg{display:block;width:100%;max-width:32rem;margin:auto;fill:currentColor;font:13px sans-serif;text-anchor:middle}
 .lesson-figure table{width:100%;max-width:32rem;margin:1em auto;border-collapse:collapse;table-layout:fixed;overflow-wrap:anywhere}

@@ -23,3 +23,18 @@ The 219 Node tests, both archive inventories and the media inventory passed. The
 | --- | --- |
 | Open-Lesson-Studio-offline.zip | `a6cc4b5b2b3e0737f690a3341e617bf0e81041e1572c049445f8d91a3cff9136` |
 | Spoken-Classroom.zip | `b1eb151d5505e02328501a6282a119f89f5f6b24875dce0614f196ab0e299de6` |
+
+## Run a test inside each course
+
+After checking the method in **Find the test that catches a fault**, open **Run the cue tests**. The simulator executes the intended OR rule and the faulty AND rule for a chosen pair of inputs. A four-row record tracks which cases have been run. Two mixed-input cases expose the fault. Running the same case twice leaves the coverage count intact.
+
+After checking the method in **Keep missing counts visible**, open **Test the pickup planner**. Learners can enter known zeros, leave blanks, and try invalid entries. The planner names the affected slots and waits for corrections before calculating capacity. A load of exactly seven bags fits the sample cart. A larger load exceeds its limit.
+
+Both exact offline downloads passed keyboard checks at 320 CSS pixels, including 200 percent text, clearing and retrying the experiments, and preserving learner notes and review state. The initial cue table needed fixed column sizing to fit enlarged text. Orca requested the fault result and the named missing-slot message after keyboard activation. The 225 Node tests, both archives, the catalogue and the media inventory passed.
+
+These activities run fixed implementations on example inputs. The coverage map leaves room for learners to write their own implementations and observe independent keyboard and screen reader users. The new labs still need physical Android and participant checks.
+
+| Download from this rehearsal | SHA-256 |
+| --- | --- |
+| Open-Lesson-Studio-offline.zip | `da6252302c9ed7964cca566a8fe2078ec2667eec9dd19a5a1760cf1babb4dfb1` |
+| Spoken-Classroom.zip | `26271f44c1a685bf35d937df8385513d8c39fdcf6e975bad5a28664103a90284` |

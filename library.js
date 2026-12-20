@@ -360,12 +360,15 @@
     panel.hidden = true;
     panel.open = false;
     const course = currentCourse();
-    if (!['england-ks2-computing','us-ks2-computing','england-ks3-computing','us-ks3-computing'].includes(course.id)) return;
+    const cueTest = course.id === 'england-ks4-theatre-cues' && currentStep === 1;
+    const pickupTest = course.id === 'us-ks4-library-pickup' && currentStep === 2;
+    if (!cueTest && !pickupTest &&
+        !['england-ks2-computing','us-ks2-computing','england-ks3-computing','us-ks3-computing'].includes(course.id)) return;
     panel.hidden = false;
-    function add(tag,text) {
+    function add(tag,text,parent = panel) {
       const node = document.createElement(tag);
       node.textContent = text;
-      panel.append(node);
+      parent.append(node);
       return node;
     }
     function button(label,act) {
@@ -377,7 +380,89 @@
     const output = document.createElement('p');
     output.setAttribute('role','status');
     const tell = text => { output.textContent = text; };
-    if (course.id === 'england-ks3-computing' && currentStep < 2) {
+    if (cueTest) {
+      add('summary','Run the cue tests');
+      add('p','Predict both outputs before running a case. The intended rule uses OR. The faulty rule uses AND. Find every case that exposes the fault.');
+      const cases = [[false,false],[false,true],[true,false],[true,true]];
+      const results = new Map();
+      const state = on => on ? 'On' : 'Off';
+      const cue = on => on ? 'Run cue' : 'Keep cue off';
+      const select = add('select','',add('label','Test inputs'));
+      for (const [index,[advance,timer]] of cases.entries()) {
+        select.add(new Option('Advance button '+state(advance)+', timer '+state(timer),String(index)));
+      }
+      const run = button('Run this case',() => {
+        const index = Number(select.value);
+        const [advance,timer] = cases[index];
+        const intended = advance || timer;
+        const faulty = advance && timer;
+        results.set(index,[cue(intended),cue(faulty),intended === faulty ? 'Agree' : 'Fault detected']);
+        drawCases();
+        tell(select.selectedOptions[0].text+'. Intended result. '+cue(intended)+'. Faulty result. '+cue(faulty)+
+          '. '+(intended === faulty ? 'The outputs agree.' : 'This case exposes the fault.')+' Tested '+results.size+' of four cases.');
+      });
+      run.setAttribute('aria-controls','cue-test-results');
+      button('Clear test results',() => {
+        results.clear();
+        select.selectedIndex = 0;
+        drawCases();
+        tell('Test results cleared. Choose a case to run.');
+      });
+      const table = add('div','');
+      table.id = 'cue-test-results';
+      function drawCases() {
+        renderFigure({
+          kind:'table',caption:'Cue test record',columns:['Advance button','Timer','Intended OR','Faulty AND','Result'],
+          rows:cases.map(([advance,timer],index) =>
+            [state(advance),state(timer),...(results.get(index) || ['—','—','Untested'])])
+        },table);
+      }
+      drawCases();
+    } else if (pickupTest) {
+      add('summary','Test the pickup planner');
+      add('p','The cart holds 7 bags. Change the pickup counts to test the validation. Leave a slot empty to represent a missing count.');
+      const form = add('form','');
+      form.autocomplete = 'off';
+      const fields = [['3 p.m.','2'],['4 p.m.',''],['5 p.m.','1']].map(([name,value],index) => {
+        const label = add('label',name+' bag count',form);
+        const field = add('input','',label);
+        field.inputMode = 'numeric';
+        field.maxLength = 12;
+        field.value = value;
+        const error = add('span','',form);
+        error.id = 'pickup-error-'+index;
+        field.setAttribute('aria-describedby',error.id);
+        field.oninput = () => {
+          field.removeAttribute('aria-invalid');
+          error.textContent = '';
+          tell('');
+        };
+        return {name,field,error};
+      });
+      const submit = add('button','Check the counts',form);
+      submit.type = 'submit';
+      form.onsubmit = event => {
+        event.preventDefault();
+        const issues = [];
+        let sum = 0;
+        for (const {name,field,error} of fields) {
+          const value = field.value.trim();
+          const count = Number(value);
+          const hint = !value ? 'Enter the missing count.' :
+            !/^\d{1,12}$/.test(value) ? 'Enter a whole number from zero to 999,999,999,999.' : '';
+          error.textContent = hint;
+          if (hint) {
+            issues.push(name+' '+hint);
+            field.setAttribute('aria-invalid','true');
+          } else {
+            field.removeAttribute('aria-invalid');
+            sum += count;
+          }
+        }
+        tell(issues.length ? 'Capacity decision on hold. '+issues.join(' ') :
+          'Total '+sum+' '+(sum === 1 ? 'bag' : 'bags')+'. '+(sum <= 7 ? 'Fits the cart.' : 'Exceeds the 7-bag limit.'));
+      };
+    } else if (course.id === 'england-ks3-computing' && currentStep < 2) {
       const tickets = currentStep === 1;
       add('summary', tickets ? 'Extend the ticket printer' : 'Switch and swap the lamps');
       add('p', tickets ? 'Try to reach sixteen. Turn on each weight, then add another position if you need it.' :
