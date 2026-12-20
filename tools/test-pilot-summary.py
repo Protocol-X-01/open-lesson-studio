@@ -46,6 +46,13 @@ def computing_session(code, route, slot, cards):
     return rows
 
 
+def probability_session(code, route, slot, cards):
+    rows = session(code, route, slot, cards)
+    for row in rows:
+        row['build'] = '09739194075006072bbac14953dba68e67058684'
+    return rows
+
+
 class PilotSummaryTest(unittest.TestCase):
     def parse(self,rows,protocol='matter',*,fields=None):
         if fields is None:
@@ -85,11 +92,12 @@ class PilotSummaryTest(unittest.TestCase):
         self.assertNotIn('T001',str(groups))
 
     def test_each_route_covers_three_card_rotations(self):
-        for protocol in ('matter','maths','physics','computing'):
+        for protocol in ('matter','maths','physics','computing','probability'):
             with self.subTest(protocol=protocol):
                 rows = []
                 routes = sorted(pilot.PROTOCOLS[protocol][0])
-                make_session = {'physics': physics_session, 'computing': computing_session}.get(protocol,session)
+                make_session = {'physics': physics_session, 'computing': computing_session,
+                                'probability': probability_session}.get(protocol,session)
                 for route_number, route in enumerate(routes):
                     for slot, cards in enumerate(pilot.CARDS,1):
                         rows.extend(make_session(f'T{3*route_number+slot:03d}',route,slot,cards))
@@ -119,6 +127,23 @@ class PilotSummaryTest(unittest.TestCase):
         self.assertEqual(group['paired_with_immediate']['delayed']['transitions'],{'excluded':2})
         with self.assertRaisesRegex(ValueError,'classroom revision hash'):
             self.parse(session('T003','trace',3,'CAB'),'computing')
+
+    def test_probability_requires_reasoning_and_keeps_missed_visits(self):
+        recorded = probability_session('T001','simulation',1,'ABC')
+        recorded[0]['reason'] = 'partial'
+        recorded[2].update(days='', status='missed', claim='', reason='', support='',
+                           intervening_practice='unknown')
+        assisted = probability_session('T002','simulation',2,'BCA')
+        assisted[1]['support'] = 'prompted'
+        group, = pilot.summarize(self.parse(recorded+assisted,'probability'),'probability')
+        self.assertEqual(group['phases']['before']['claim'],{'correct':2})
+        self.assertEqual(group['phases']['before']['independent_correct_and_justified'],1)
+        self.assertEqual(group['phases']['delayed']['status'],{'missed':1,'done':1})
+        self.assertEqual(group['paired_with_before']['immediate']['transitions'],
+                         {'not_met_to_met':1,'excluded':1})
+        recorded[0]['build'] = recorded[0]['build'][:7]
+        with self.assertRaisesRegex(ValueError,'classroom revision hash'):
+            self.parse(recorded,'probability')
 
     def test_physics_tracks_separate_skills_in_independent_pairs(self):
         observed = physics_session('T001','circuits',1,'ABC')

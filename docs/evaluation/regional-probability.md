@@ -18,6 +18,8 @@ Every lesson has a separate transfer task, a worked explanation, three variants 
 
 The simulation test used controlled random inputs to check counting and state. Human listening for these recordings, use on a physical Android device, and independent educator and learner evaluation remain open for this revision.
 
+The [private probability evaluation](regional-probability-pilot.md) includes rotating baseline, immediate and delayed transfer cards and a separate scoring key.
+
 ## Transfer feedback rehearsal
 
 A correct probability can come from a faulty explanation. In each new lesson, a result with a reason now opens an authored method question before an additional application. Two common wrong results lead to distinct clues and second explanations. A guess can still get a clue. Learners can choose the fictional AI claim separately, and can open the full working when they want it.
