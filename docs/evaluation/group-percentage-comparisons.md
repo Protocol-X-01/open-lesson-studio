@@ -22,3 +22,16 @@ The overall percentage uses all the correct answers over all the answers. For 8 
 In one replay of the preceding `945dc7c` spoken download, local Qwen 2.5 1.5B computed the raw-count example correctly. It supplied 80% for a case missing group sizes and 35% for the equivalent case with rates of 80% and 60% and group sizes of 10 and 30. The rebuilt download used the written route for these cases and six additional checks. Hints and check prompts asked about the counts and totals without giving the result. A separate creative prompt still reached the local model.
 
 From the worked explanation, **Try a new combined rate** opens a fresh table. Averaging the group percentages and using only the bigger group each elicit a different clue. The reason check comes before the explanation. Both extracted downloads passed this exchange with all eight teachers at 320 CSS pixels and 200% text, including tentative and revised answers and unchanged review schedules. All 239 Node tests passed. The replay used synthetic typed inputs. Human learning outcomes, new speech input and native Android for this addition still need their own checks.
+
+### Choice accessibility and physical Android browser check
+
+At `3f300a1`, the question field names all three positions in the rate practice and returns to two positions for the reason check. All three rates are available to the speech controls. Linux Orca announced both field labels, the clue for the third answer, the reasoning question and correction, the worked explanation and the request for missing totals. Chromium exposed the table caption, column headers, row headers and values in its accessibility tree. The Orca evidence records speech requests with host audio isolated.
+
+The [keyboard regression](../../tools/check-accessibility.py) passed at 320 and 1280 CSS pixels. It checks the field’s accessible name, all three speech-control options, the table row header, and the two-choice transition. All eight offline teacher journeys also passed in each exact archive.
+
+Both downloads passed Robin’s route on a physical Android 15 handset with 4 KB pages, Chrome 159, a 406 CSS-pixel viewport and 200% text. The temporary USB loopback tab checked the table, three speech-control choices, typed revisions, the worked 32 out of 40 calculation, a request for missing group sizes and unchanged review state. The tab blocked external requests. Native Android, TalkBack, microphone recognition and audible voice playback still need checks for this revision.
+
+| Browser archive at `3f300a1` | SHA-256 |
+| --- | --- |
+| Open-Lesson-Studio-offline.zip | `02e1d9d008394d914fbfc96b19949673ab27790d453cf63248aa1da022f93948` |
+| Spoken-Classroom.zip | `16c62c7a807fd40e4c999d6af040841bc02fd533296665a3f2b1830b57f13e8c` |

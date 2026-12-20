@@ -47,6 +47,15 @@ def activate(selector):
     press('Enter')
 
 
+def choose_course_stage(label):
+    press('Home')
+    for _ in range(page.locator('#course-stage option').count()):
+        if page.inner_text('#course-stage option:checked') == label:
+            return
+        press('ArrowDown')
+    raise AssertionError('Cannot select course stage ' + label)
+
+
 with sync_playwright() as pw:
     browser = pw.chromium.launch(executable_path=shutil.which('chromium'))
     for width in [320, 1280]:
@@ -103,6 +112,22 @@ with sync_playwright() as pw:
         activate('#ask-tutor')
         expect_focus('#teacher-reply')
         assert '36' in page.inner_text('#tutor-answer')
+        tab_to('#tutor-question')
+        page.keyboard.type('Group A got 8 correct out of 10. Group B got 18 correct out of 30. What percentage were correct overall?')
+        activate('#ask-tutor')
+        tab_to('#teacher-decisions button:nth-child(2)')
+        assert page.locator(':focus').inner_text() == 'Try a new combined rate'
+        press('Enter')
+        expect_focus('#teacher-reply')
+        assert page.get_by_role('textbox', name='Choose first, second or third, or ask a question', exact=True).is_visible()
+        options = page.locator('#teacher-decisions [data-spoken-choice]')
+        assert options.all_inner_texts() == ['80%', '70%', '90%']
+        assert page.locator('#teacher-figure').get_by_role('rowheader', name='D').is_visible()
+        scan('combined-rate practice')
+        activate('#teacher-decisions [data-spoken-choice]')
+        expect_focus('#teacher-reply')
+        assert page.get_by_role('textbox', name='Choose first or second, or ask a question', exact=True).is_visible()
+        assert options.count() == 2
         press('Escape')
         expect_focus('#open-teacher-stage')
         activate('#choose-teacher')
@@ -115,9 +140,7 @@ with sync_playwright() as pw:
         press('End')
         assert page.input_value('#course-path') == 'us'
         tab_to('#course-stage')
-        press('End')
-        press('ArrowUp')
-        assert page.inner_text('#course-stage option:checked') == 'Grades 9–10'
+        choose_course_stage('Grades 9–10')
         activate('#course-steps button:nth-child(3)')
         assert 'Check the source trail' in page.inner_text('#course-lesson-title')
         activate('#course-discuss')
@@ -150,8 +173,7 @@ with sync_playwright() as pw:
         press('ArrowDown')
         assert page.input_value('#course-path') == 'england'
         tab_to('#course-stage')
-        press('Home')
-        assert page.inner_text('#course-stage option:checked') == 'Year 1'
+        choose_course_stage('Year 1')
         tab_to('#course-subject')
         press('m')
         assert page.input_value('#course-subject') == 'Mathematics'
@@ -166,8 +188,7 @@ with sync_playwright() as pw:
         assert page.input_value('#course-subject') == 'Science'
         scan('Year 1 science')
         tab_to('#course-stage', backwards=True)
-        press('ArrowDown')
-        assert page.inner_text('#course-stage option:checked') == 'Year 2'
+        choose_course_stage('Year 2')
         tab_to('#course-subject')
         press('e')
         assert page.input_value('#course-subject') == 'English'
@@ -385,7 +406,7 @@ with sync_playwright() as pw:
             ('england-ks4-mathematics/1',0,'11 minutes','Six jumps','Half their sum'),
             ('us-ks4-mathematics/1',1,'−4 gallons per minute','A pool','negative 3 gallons'),
             ('england-ks3-mathematics/1',2,'The drawing needs 1 cm more','30 metre stage','line needs 6 cm'),
-            ('us-ks3-mathematics/2',2,'$40','helmet','One fifth of $90'),
+            ('us-ks3-mathematics/2',2,'$150','$64 jacket','then use the $5 coupon'),
             ('us-ks2-mathematics/1',0,'54 cubic inches','7 cubes','28 cubic inches'),
             ('us-ks2-mathematics/1',1,'6 layers','40 cubes','5 layers'),
             ('us-ks2-mathematics/1',2,'3 inches','40 cubic inches','10 square inches'),
@@ -403,10 +424,13 @@ with sync_playwright() as pw:
             tab_to('#review-first')
             press('Space')
             tab_to('#review-options button')
-            for _ in range(2):
+            review_options = page.locator('#review-options button')
+            for _ in range(review_options.count()):
                 if page.locator(':focus').inner_text() == answer:
                     break
                 press('Tab')
+            else:
+                raise AssertionError((course, variant, answer, review_options.all_inner_texts()))
             press('Enter')
             expect_focus('#review-writing')
             page.keyboard.type('My sketch')
