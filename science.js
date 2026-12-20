@@ -26,7 +26,121 @@
           ' Yes, the '+comparedTo+' chance is twice the '+other+' chance.' :
           ' No, the '+comparedTo+' chance is not twice the '+other+' chance.') : '');
   }
+  const rollTotals = new Map([...beadNumber,'ten','eleven','twelve'].map((word,n)=>[word,n]));
+  const rollTotal = value => /^-?\d{1,2}$/.test(value) ? Number(value) : rollTotals.get(value);
+  const sixFaces = [1,2,3,4,5,6];
+  const rollPairs = sixFaces.flatMap(first=>sixFaces.map(second=>[first,second]));
+
+  // Bind the calculation to two independent rolls on faces 1–6.
+  // Counting pairs gives probabilities only when the faces are fair.
+  function pairQuestion(text) {
+    const setup = text.match(/^(?:(?:i|we) roll two (fair|loaded|biased) (?:six[- ]sided dice|number cubes) independently|two (fair|loaded|biased) (?:six[- ]sided dice|number cubes) are rolled independently|(?:i|we) roll two independent (fair|loaded|biased) (?:six[- ]sided dice|number cubes))[.!] (.+)$/);
+    if (!setup) return;
+    const question = setup[4];
+    const weighted = !setup.slice(1,4).includes('fair');
+    const count = question.match(/^(?:what is the (?:chance|probability) that their sum is|how likely is a total of) (?:(at least|at most|exactly) )?(-?\d{1,2}|[a-z]+)$/);
+    if (count) {
+      const total = rollTotal(count[2]);
+      if (total === undefined) return;
+      return {total,weighted,comparison:count[1] || 'exactly'};
+    }
+    const compare = question.match(/^are totals of (-?\d{1,2}|[a-z]+) and (-?\d{1,2}|[a-z]+) equally likely$/);
+    if (compare) {
+      const totals = compare.slice(1).map(rollTotal);
+      if (totals.every(total=>total !== undefined)) return {totals,weighted};
+      return;
+    }
+    const order = question.match(/^why do rolling ([1-6]) then ([1-6]) and rolling ([1-6]) then ([1-6]) count as different outcomes$/);
+    if (order && order[1] === order[4] && order[2] === order[3]) return {order:order.slice(1,3)};
+  }
+
+  function pairExplanation(text) {
+    const {total,comparison,totals,order,weighted} = pairQuestion(text);
+    if (order) {
+      const [first,second] = order;
+      return first === second ? 'Both descriptions show the same result on each roll. Swapping two equal numbers leaves the same pair.' :
+        'The first roll is '+first+' in one outcome and '+second+' in the other. The sums match, but the recorded first and second results differ.';
+    }
+    const matching = (target,kind) => rollPairs.filter(([first,second])=>{
+      const sum = first+second;
+      return kind === 'at least' ? sum >= target : kind === 'at most' ? sum <= target : sum === target;
+    });
+    const missing = 'For loaded dice, the possible pairs can have different chances. To calculate the probability, we need the chance of each face on each die.';
+    if (totals) {
+      const [a,b] = totals;
+      const first = matching(a).length, second = matching(b).length;
+      if (weighted) {
+        if (a===b) return 'Both descriptions name the same total, so their chances are equal.';
+        if (!first && !second) return 'Both totals are impossible. The smallest sum is 2 and the largest is 12.';
+        return missing;
+      }
+      if (first === second) {
+        return 'Yes. Totals of '+a+' and '+b+' each occur in '+first+' out of 36 equally likely ordered pairs.';
+      }
+      return 'No. A total of '+a+' occurs in '+first+' out of 36 ordered pairs. A total of '+b+
+        ' occurs in '+second+' out of 36, so '+(first>second ? a : b)+' is more likely.';
+    }
+    const pairs = matching(total,comparison);
+    const label = (comparison === 'exactly' ? '' : comparison+' ')+total;
+    if (weighted) {
+      if (pairs.length === rollPairs.length) return 'A total of '+label+' is certain. Every possible pair satisfies the condition.';
+      if (!pairs.length) return 'A total of '+label+' is impossible. The smallest sum is 2 and the largest is 12.';
+      return missing;
+    }
+    let explanation = 'A total of '+label+' occurs in '+pairs.length+' out of 36 equally likely ordered pairs.';
+    if (pairs.length && pairs.length <= 6) {
+      explanation += ' The matching pairs are '+pairs.map(pair=>'('+pair.join(', ')+')').join(', ')+'.';
+    } else if (!pairs.length) {
+      explanation += ' The smallest possible sum is 2 and the largest is 12.';
+    }
+    return explanation;
+  }
   const everyday = [
+    {
+      title:'Count both rolls',
+      paraphrase:text=>Boolean(pairQuestion(text)),
+      text:'Keep the first and second results in separate positions when you list the possibilities.',
+      simple:'Write each roll in its own place.',
+      opening:pairExplanation,
+      starter:'If you put the first result on the rows and the second on the columns, what would make the matching cells equally likely?',
+      steps:[
+        ['Compare two spinner totals', /^(?:compare two spinner totals|how (?:can|could) i test (?:this|that))$/,
+          'Two independent fair spinners are each labelled from 1 to 4. Which total is more likely, 4 or 5?']
+      ],
+      check:{
+        choices:['Total 5 is more likely','Total 4 is more likely'],
+        fits:['total 5 is more likely','five','5'],
+        rethink:['total 4 is more likely','four','4','equally likely'],
+        probe:'Take one first-spinner value at a time. Ask whether the other spinner can finish the total.',
+        explain:'There are four ordered pairs for 5 and three for 4. Each pair has the same chance, so 5 is more likely.'
+      },
+      evidence:{
+        task:'There are two identical piles of cards numbered 1, 2 and 3. You choose one card at random from each pile, independently. Is a sum of 2 or 4 more likely?',
+        choices:['A sum of 4 is more likely','A sum of 2 is more likely'],answer:0,
+        hint:'List the two sums separately. Check which card in the second pile would complete each sum for a given first card.',
+        why:'There are nine equally likely pairs. Only (1, 1) gives 2. The pairs (1, 3), (2, 2) and (3, 1) give 4, so 4 is more likely.'
+      },
+      coaching:{
+        Maya:'Start each list with the lowest possible first card.',
+        Daniel:'Read one pair aloud with the pile name before each number.',
+        Anika:'Check whether reversing a pair still makes the same total.',
+        Robin:'Say the first card. Pause. Ask what the second card would need to be.',
+        Samira:'Imagine laying one card from each pile on two marked spaces.',
+        Rafael:'Notice which of the two piles each number comes from.',
+        Alex:'Sketch a grid with a row for each first card and a column for each second card.',
+        Elena:'Underline “one card from each pile”. How will your list show both choices?'
+      },
+      reason:{
+        question:'Why do (1, 3) and (3, 1) count as different outcomes when the sum is the same?',
+        choices:['The piles supply different cards in the two outcomes','Only the sum tells us what the two piles supplied'],answer:0,
+        hint:'Which card did the first pile supply in each pair?',
+        explain:'In (1, 3) the first pile supplied 1. In (3, 1) the first pile supplied 3. That difference matters when counting equally likely pairs.'
+      },
+      repeatClues:true,
+      shorter:['More equally likely pairs make 5 than make 4.',
+        'There are three ways to make 4 and one way to make 2.',
+        'The card from the first pile changes when you swap the numbers.']
+    },
     {
       title:'What changes the next chance?',
       paraphrase: text=>Object.values(coinStreakQuestions).some(pattern=>pattern.test(text)) || Boolean(beadDraw(text)),

@@ -35,6 +35,47 @@ test('independent tosses and changed bags give scoped chances, clues and fresh p
   assert.match(why.text,/same fair coin keeps the same chances/);
 });
 
+test('two fair independent rolls count ordered pairs and keep the practice answer open', () => {
+  const setup = 'I roll two fair six-sided dice independently. ';
+  const query = setup+'What is the probability that their sum is 10?';
+  const initial = scienceReply.lookup(query);
+  assert.match(initial.text,/total of 10 occurs in 3 out of 36.*\(4, 6\), \(5, 5\), \(6, 4\)/);
+  assert.match(scienceReply(setup+'What is the probability that their sum is at least 9?'),/10 out of 36/);
+  assert.match(scienceReply('Two fair number cubes are rolled independently. How likely is a total of at most four?'),/6 out of 36/);
+  assert.match(scienceReply(setup+'Are totals of three and eight equally likely?'),/3 occurs in 2.*8 occurs in 5.*8 is more likely/);
+  assert.match(scienceReply(setup+'Are totals of 6 and 8 equally likely?'),/each occur in 5/);
+  assert.match(scienceReply(setup+'What is the probability that their sum is 13?'),/0 out of 36/);
+  assert.match(scienceReply(setup+'Why do rolling 2 then 5 and rolling 5 then 2 count as different outcomes?'),/first roll is 2 in one outcome and 5 in the other/);
+  const loaded = 'I roll two loaded six-sided dice independently. ';
+  assert.match(scienceReply(loaded+'What is the probability that their sum is 10?'),/need the chance of each face/);
+  assert.match(scienceReply(loaded+'What is the probability that their sum is 14?'),/impossible/);
+  assert.match(scienceReply(loaded+'What is the probability that their sum is at least 2?'),/certain/);
+  assert.doesNotMatch(scienceReply(loaded+'Are totals of 7 and 8 equally likely?'),/out of 36/);
+  for (const condition of ['I roll two fair six-sided dice, with the second roll copied from the first. ',
+    'I roll three fair six-sided dice independently. ']) {
+    assert.equal(scienceReply(condition+'What is the probability that their sum is 10?'),undefined);
+  }
+  assert.equal(scienceReply.starter(query,true).kind,'hint');
+  assert.doesNotMatch(scienceReply.starter(query,true).text,/36|3 out of|\(4, 6\)/);
+  assert.equal(scienceReply.lookup('Compare two spinner totals'),undefined);
+  const first = scienceReply.lookup('Compare two spinner totals',initial.text);
+  const revision = scienceReply.lookup('Total 4 is more likely',first.text);
+  assert.doesNotMatch(revision.text,/three|four ordered pairs/);
+  const transfer = scienceReply.lookup('Test my idea',first.text);
+  const clue = scienceReply.lookup('A sum of 2 is more likely',transfer.text);
+  assert.equal(scienceReply.lookup('A sum of 2 is more likely',clue.text).text,clue.text);
+  assert.doesNotMatch(clue.text,/\(1, 3\)|nine equally likely/);
+  const teachers = ['Maya','Daniel','Anika','Robin','Samira','Rafael','Alex','Elena'];
+  const methods = teachers.map(teacher=>scienceReply.lookup('Another way',clue.text,teacher).text);
+  assert.equal(new Set(methods).size,teachers.length);
+  for (const method of methods) assert.doesNotMatch(method,/\(1, 3\)|nine equally likely/);
+  const worked = scienceReply.lookup('A sum of 4 is more likely',clue.text);
+  assert.match(worked.text,/\(1, 3\), \(2, 2\) and \(3, 1\)/);
+  const reason = scienceReply.lookup('Check my reasoning',worked.text);
+  assert.match(scienceReply.lookup('The piles supply different cards in the two outcomes',reason.text).text,
+    /first pile supplied 1.*first pile supplied 3/);
+});
+
 test('warming and phase-change prompts use authored investigation and transfer feedback', () => {
   const cases = [
     ['At 0 degrees Celsius, can water and ice be present together? Would adding more heat mean the mixture must start getting warmer straight away?',

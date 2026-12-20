@@ -1,5 +1,7 @@
 # Chances after a toss or draw
 
+A later [two-roll rehearsal](ordered-rolls.md) checks sums, ordered pairs and the distinction between fair and loaded dice.
+
 Seven synthetic questions ran against classroom revision `df6b347` with Qwen 2.5 1.5B Q4_K_M on the loopback Ollama server. The run used an isolated CPU runner and cloud access was disabled. Each generated reply was a single unseeded sample.
 
 | Probe | Baseline reply | Written explanation |
