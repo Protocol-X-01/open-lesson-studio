@@ -14,7 +14,7 @@ One plant stands on a low bench. Another plant stands on the ground. The plant o
 
 ### C. Stage signs
 
-One sign stands on a step. Another sign stands on the stage floor. The top of the sign on the step reaches higher. Can you tell which sign is taller? Show how you would find out.
+Two signs stand upright side by side on the same flat stage floor. The green sign’s top reaches higher than the red sign’s top. Can you tell which sign is taller? Show how you know.
 
 ## Measuring a path
 
@@ -28,13 +28,13 @@ Six craft sticks are the same length. A friend puts them along a ribbon and leav
 
 ### C. A path through a pretend garden
 
-Four paper cards are the same length. A friend measures a path with a space at one join and two cards partly on top of each other at the next join. The friend says the path is four cards long. Can you trust the count? Show how you would check it.
+Four paper cards are the same length. A friend lays them along a straight path, with their ends touching and no overlaps. The first card starts at one end of the path and the last card ends at the other end. The friend says the path is four cards long. Can you trust the count? Show how you know.
 
 ## Editing a claim
 
 ### A. A lunch line
 
-The lunch line took nine minutes before the cafeteria opened a second counter. It took five minutes on the first day with two counters. Fewer classes used the cafeteria on the second day. The school paper says the new counter cut the wait. What does the observation support? What would you check before printing that claim?
+On Monday the lunch line took nine minutes with one counter. On Tuesday it took five minutes with two counters. Fewer classes used the cafeteria on Tuesday. The school paper says the new counter cut the wait. What does the observation support? What would you check before printing that claim?
 
 ### B. A library sign
 
@@ -42,4 +42,4 @@ A school library puts up a new sign for a book club. Six pupils come one week an
 
 ### C. A water station
 
-A water station near a sports field gets an extra tap. The queue is shorter the first afternoon with two taps. The second afternoon also has fewer players. The school paper says the extra tap shortened the queue. What does the observation support? What would you check before printing that claim?
+At a school sports field, the paper records how long it takes groups of eight players to fill the same size bottles. The reporters make three paired trials, testing one tap and two taps in each trial. They swap which setup goes first. The two-tap setup finishes one minute sooner in every trial. Could the paper print “The groups finished sooner with two taps in our trials”? What would you check before saying every sports field should add a tap?

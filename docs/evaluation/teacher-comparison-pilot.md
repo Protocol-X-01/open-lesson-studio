@@ -1,8 +1,8 @@
 # Independent review of teacher comparisons
 
-This pack is ready for a private facilitator rehearsal. Use it with an independent educator or family only after the owner authorises the session and clears the build for that audience. No participants have been recruited. The reference classroom is `c3ac225`. Its [Android and archive evidence](android/teacher-voices-c3ac225.md) covers the software behaviour.
+This pack is ready for a private facilitator rehearsal. Use it with an independent educator or family only after the owner authorises the session and clears the build for that audience. No participants have been recruited. The reference classroom is `49ff628cc1ab8fec3d8cae260879974a690c8bcb`. Its offline ZIP SHA-256 is `dde9cda19560d88be1868aec79992fb7f44b2c103479c9aa1c978526265f8b32`. Extract the entire ZIP before opening `Open-Lesson-Studio.html`. [Package evidence](android/regional-49ff628.md)
 
-The question for reviewers is whether the learner can use the idea in a different situation and still explain it later. This small pilot can reveal answer leakage, inaccurate feedback, confusing controls and promising teaching prompts. It cannot establish a learning effect. The comparison offers a second prompt and a second speaker, so it cannot isolate which difference mattered.
+The question for reviewers is whether the learner can use the idea in a different situation and still explain it later. Watch whether they recognise when the evidence supports a conclusion. This small pilot can reveal answer leakage, inaccurate feedback, confusing controls and promising teaching prompts. It cannot establish a learning effect. The comparison offers a second prompt and a second speaker, so it cannot isolate which difference mattered.
 
 ## Set up the visit
 
@@ -18,6 +18,8 @@ The question for reviewers is whether the learner can use the idea in a differen
 | `editorial` | US · California → Grade 7 → English → Edit a student editorial → **Evaluate evidence** | Can I say the new crossing caused the shorter wait? |
 
 Within each route assign the next available slot in order. Reuse the sequence after slot six. Assign before the first card and keep the allocation if someone stops. This rotation spreads the three card versions across visits and conditions. It does not establish that the cards have equal difficulty or that the groups are comparable.
+
+Use the revised cards only with this pinned rehearsal. The earlier `c3ac225` rehearsal used different cards. Keep any records from it under their original build and protocol.
 
 | Slot | Classroom activity | First card | New situation | Later situation |
 | --- | --- | --- | --- | --- |
@@ -41,11 +43,14 @@ After the delayed card, an adult reviewer can try the same inquiry with their ow
 
 Score the claim and reasoning separately. A learner can show the method by moving objects, pointing to a sketch, speaking or writing.
 
-| Route | Correct claim | Justified method |
+| Card | Correct claim | Justified method |
 | --- | --- | --- |
-| `cups` | Knowing which top is higher while the bases are at different levels is insufficient to decide which object is taller. | Put the objects on the same level and compare tops, or measure both from their own bases using the same unit. Explain what the raised base changes. Merely saying “move them” is partial. |
-| `tiles` | A gap leaves distance uncovered. An overlap counts some covered distance twice. The uncorrected piece count cannot be trusted as the distance. | Align the start and lay equal lengths end to end without gaps or overlap. Check the far end. A clear sketch or demonstration counts. Fixing only one fault when both are present is partial. |
-| `editorial` | The observation supports a change in the measured outcome. A second difference could explain some or all of it, so the proposed cause is unproven. | Name a plausible alternative from the card and propose comparable observations that address it. For example, count similar group sizes, keep the same observation window and repeat across matched sessions. Merely saying “get more data” is partial. |
+| `cups` A and B | The higher top does not settle which object is taller when the bases are at different levels. | Explain what the raised base changes. Put the objects on the same level or measure each from its own base using the same unit. Merely saying “move them” is partial. |
+| `cups` C | The green sign is taller. | The bases are on the same level, so the higher top shows the taller sign. |
+| `tiles` A and B | The count alone does not establish the length. | Explain the fault shown on the card. Overlap counts some distance twice and a gap leaves some distance unmeasured. Show how to lay equal pieces end to end and check both ends. |
+| `tiles` C | The path is four cards long. | The four equal cards cover the path exactly once, from one end to the other, with no gaps or overlap. |
+| `editorial` A and B | The wait or attendance changed. The observation alone cannot establish the proposed cause. | Name the second change in the card and propose a comparison that addresses it. For example, compare counter setups with similar numbers of classes or use the same announcements when comparing signs. |
+| `editorial` C | The groups finished sooner with two taps in these trials. | Cite the repeated direction of the result. Name a relevant check before broadening the claim, such as testing different group sizes or fields with different water pressure. |
 
 Accept another sound method. Record a wrong claim as `incorrect`, a claim that cannot be determined as `unclear`, and reasoning as `justified`, `partial` or `absent`. A neutral re-read, pointing support or the one “How did you decide?” question still counts as `independent`. Conceptual hints make an answer `prompted`. Seeing a solution beforehand makes it `worked`. Use the strongest help received. If the teacher disclosed a worked solution during the lesson, also record that as lesson exposure separately from assistance on a card.
 
@@ -55,8 +60,10 @@ Copy the [blank CSV](teacher-comparison-observations.csv) to a private folder. E
 
 Set `answer_exposed` when the learner sees a worked answer during the lesson. In a private issue note, distinguish an answer the learner asked to see from one that appeared early. Set `false_correction` when feedback rejects a sound explanation or accepts an incorrect one. Set `access_barrier` when the learner cannot complete part of the classroom activity with the controls and access options they use.
 
-Run `python3 tools/summarize-teacher-comparison.py /private/path/observations.csv`. Report the number of assigned and completed tasks, independent justified answers, assisted answers and missing visits separately by route, condition and phase. Compare before and later answers within a learner only when both tasks were completed independently. Look at card versions, actual delays, lesson exposure and intervening practice alongside the counts. A row with no later visit is missing, even when the immediate task was successful. Do not report scores as learning gains or combine routes into one effect estimate.
+Run `python3 tools/summarize-teacher-comparison.py /private/path/observations.csv`. Report the number of assigned and completed tasks, independent justified answers, assisted answers and missing visits separately by route, condition and phase. The report gives the independently completed and justified counts for each form. Compare before and later answers within a learner only when both tasks were completed independently. Look at card versions, actual delays, lesson exposure and intervening practice within the delayed pairs alongside the counts. A row with no later visit is missing, even when the immediate task was successful. Do not report scores as learning gains or combine routes into one effect estimate.
 
 ## Rehearsal evidence
 
-All six route and condition combinations opened through the written selectors in the extracted `c3ac225` offline download. Each showed the assigned authored prompt or prompts, returned to the unfinished method question and kept the review snapshot unchanged. The browser made no web requests. A scoring rehearsal used 54 synthetic task rows across six groups to verify assisted answers, missed visits, delay counts, and error handling for malformed observations. No learner responses or participant outcomes were collected.
+All six route and condition combinations opened through the classroom selectors in the extracted `49ff628` offline download at 320 CSS pixels. The single-teacher condition played Maya’s authored prompt, and the comparison played Maya’s and Daniel’s prompts in order. Each returned to the same unfinished method question and choice order. The review snapshot stayed unchanged, the worked answer stayed closed and the browser made no web requests.
+
+Run `python3 tools/check-teacher-comparison-pilot.py /path/to/Open-Lesson-Studio.html` with Playwright and Chromium. Run `python3 tools/test-pilot-summary.py` to check the scoring reports with synthetic rows. The earlier `c3ac225` rehearsal covered the navigation and scoring with its original cards. No learner responses or participant outcomes were collected in either rehearsal.

@@ -180,13 +180,22 @@ class PilotSummaryTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'Include all three phases'):
             self.parse(session('T001','solution',1,'ABC')[:2])
 
-    def test_original_comparison_keeps_its_six_slot_rotation_and_reports(self):
+    def test_teacher_comparison_counts_each_form_and_keeps_practice_with_eligible_pairs(self):
         rows = session('T001','cups',6,'CAB')
-        reports = pilot.summarize(self.parse(rows,'teacher-comparison'))
-        self.assertEqual(reports[0]['activity'],'compare')
-        self.assertEqual(reports[0]['paired_with_before']['delayed'],
-                         {'transitions':{'met_to_met':1},'lesson_answer_exposure_in_pairs':{'no':1}})
-        self.assertNotIn('paired_with_immediate',reports[0])
+        rows[2]['intervening_practice'] = 'yes'
+        wrong = session('T002','cups',4,'BCA')
+        wrong[1]['claim'] = 'incorrect'
+        wrong[2]['support'] = 'prompted'
+        report, = pilot.summarize(self.parse(rows+wrong,'teacher-comparison'))
+        self.assertEqual(report['activity'],'compare')
+        self.assertEqual(report['phases']['immediate']['independent_by_card'],{'A':1,'C':1})
+        self.assertEqual(report['phases']['immediate']['independent_correct_and_justified_by_card'],{'A':1,'C':0})
+        self.assertEqual(report['paired_with_before']['delayed'],{
+            'transitions':{'met_to_met':1,'excluded':1},
+            'lesson_answer_exposure_in_pairs':{'no':1},
+            'intervening_practice_in_pairs':{'yes':1},
+        })
+        self.assertNotIn('paired_with_immediate',report)
 
 
 if __name__ == '__main__':

@@ -157,21 +157,25 @@ def summarize(sessions, protocol='teacher-comparison'):
                 'status': dict(Counter(row['status'] for row in rows)),
                 'support': dict(Counter(row['support'] for row in rows if row['status'] == 'done')),
                 'completed_by_card': dict(Counter(row['card'] for row in rows if row['status'] == 'done')),
+                'independent_by_card': dict(Counter(row['card'] for row in rows if independent(row))),
             }
             if physics:
                 summary['independent_all_four'] = sum(criterion(row,physics=True) == 'met' for row in rows)
-                summary['independent_by_card'] = dict(Counter(row['card'] for row in rows if independent(row)))
                 summary['independent_skills'] = {
                     key: dict(Counter(row[key] for row in rows if independent(row))) for key in PHYSICS_SKILLS
                 }
             else:
                 summary['claim'] = dict(Counter(row['claim'] for row in rows if row['status'] == 'done'))
                 summary['reason'] = dict(Counter(row['reason'] for row in rows if row['status'] == 'done'))
-                summary['independent_correct_and_justified'] = sum(criterion(row) == 'met' for row in rows)
+                correct = Counter(row['card'] for row in rows if criterion(row) == 'met')
+                summary['independent_correct_and_justified'] = correct.total()
+                summary['independent_correct_and_justified_by_card'] = {
+                    card: correct[card] for card in summary['independent_by_card']
+                }
             phases[phase] = summary
             if phase != 'before':
                 pairs[phase] = paired(group,'before',phase,
-                                      include_practice=protocol != 'teacher-comparison' and phase == 'delayed',
+                                      include_practice=phase == 'delayed',
                                       physics=physics)
 
         delays = Counter(int(session['delayed']['days']) for session in group
