@@ -146,10 +146,81 @@
   const equality = new RegExp('^(?:is )?'+amount+'(?: *= *| (?:equal to|equals|the same as|is) )'+amount+'$');
   const percentage = new RegExp('^('+number+') *(?:%|percent|per cent) of ('+number+')$');
   const correctCount = '(?:had|has|got) ([0-9]{1,9}) correct out of ([0-9]{1,9})';
+  const groupLink = '(?:[.!;,]|,? and)? group ';
   const groupPercentage = new RegExp(
     '^group ([a-z]) '+correctCount+'[,]? (?:and )?group ([a-z]) '+correctCount+
     '(?:[.!] |, )which group (?:had|has) (?:the )?(?:higher|greater) '+
     '(?:percent(?:age)?|proportion)(?: correct| of correct answers)(?:,? or are they equal)?$');
+  const pooledQuestion = '[.!;,] (?:what percent(?:age)? (?:were|are) correct (?:overall|across both groups)|'+
+    'what (?:was|is) the (?:overall|combined) percentage (?:correct|of correct answers))$';
+  const pooledCounts = new RegExp('^group ([a-z]) '+correctCount+groupLink+'([a-z]) '+correctCount+pooledQuestion);
+  const groupRate = '(?:had|has|got) ('+number+') *(?:%|percent|per cent) correct';
+  const groupRateWithSize = groupRate+' (?:out of|on) ([0-9]{1,9}) (?:answers|questions)';
+  const pooledSizes = new RegExp('^group ([a-z]) '+groupRateWithSize+groupLink+'([a-z]) '+groupRateWithSize+pooledQuestion);
+  const pooledRateOnly = new RegExp('^group ([a-z]) '+groupRate+groupLink+'([a-z]) '+groupRate+pooledQuestion);
+  function formatPercentage(correct,total) {
+    const exact = format(ratio(100n*correct,total));
+    return exact.includes('/') ? '('+exact+')%' : exact+'%';
+  }
+  function pooledPercentages(input) {
+    if (typeof input !== 'string' || input.length > 240) return;
+    return poolGroups(normalize(input));
+  }
+  function poolGroups(text) {
+    const counts = text.match(pooledCounts);
+    const sizes = counts ? null : text.match(pooledSizes);
+    const rates = counts || sizes ? null : text.match(pooledRateOnly);
+    const match = counts || sizes || rates;
+    if (!match) return;
+    const clarify = (sum,check,hint=check) => ({sum,check,hint,feedback:hint});
+    const [nameA,nameB] = rates ? [match[1],match[3]] : [match[1],match[4]];
+    if (nameA === nameB) {
+      return clarify('Both entries name the same group.','Are these two separate sets of answers? Give each group a different label.');
+    }
+    if (rates) {
+      const [a,b] = [match[2],match[4]].map(decimal);
+      if ([a,b].some(rate=>rate.n > 100n*rate.d)) {
+        return clarify('Check the percentages.','A percentage correct must be between 0% and 100%.');
+      }
+      if (a.n*b.d === b.n*a.d) {
+        return clarify('The overall percentage is '+format(a)+'% if both rates are exact.',
+          'Both groups contribute the same fraction of correct answers, even if their totals differ.',
+          'What happens to the overall share when each group contributes the same fraction?');
+      }
+      return clarify('Two different percentages are insufficient to find the overall percentage.',
+        'A simple average assumes the groups answered the same number of questions. How many answers came from each group?',
+        'How many answers came from each group? Look for the totals that the percentages were calculated from.');
+    }
+    const totalA = BigInt(match[3]), totalB = BigInt(match[6]);
+    const total = totalA+totalB;
+    const hint = 'Pool the correct counts and pool the totals separately. Which total belongs below the fraction bar?';
+    let a,b;
+    if (sizes) {
+      const asCount = (rate,size) => calculate(decimal(rate),'×',ratio(size,100n));
+      if ([decimal(match[2]),decimal(match[5])].some(rate=>rate.n > 100n*rate.d) || !totalA || !totalB) {
+        return clarify('Check the percentages and group sizes.',
+          'Each reported percentage needs a positive number of answers and a rate from 0% to 100%.');
+      }
+      const correctA = asCount(match[2],totalA), correctB = asCount(match[5],totalB);
+      if (correctA.d !== 1n || correctB.d !== 1n) {
+        return clarify('The stated percentages do not give whole correct-answer counts.',
+          'The percentages may have been rounded. Can you find the original correct counts in each group?');
+      }
+      [a,b] = [correctA.n,correctB.n];
+    } else {
+      [a,b] = [BigInt(match[2]),BigInt(match[5])];
+      if (a > totalA || b > totalB || !total) {
+        return clarify('Check the counts before combining the groups.',
+          'Each correct count must fit its group, and there must be at least one answer between the groups.');
+      }
+    }
+    const correct = a+b;
+    const groups = [[nameA.toUpperCase(),String(a),String(totalA)],[nameB.toUpperCase(),String(b),String(totalB)]];
+    return {sum:'The overall percentage correct is '+formatPercentage(correct,total)+'.',
+      check:'Combine '+a+' and '+b+' correct answers, giving '+correct+' correct out of '+total+
+        ' answers. Divide the combined correct count by the combined total and multiply by 100.',
+      hint:sizes ? 'Work out the correct-answer count in each group first. Which counts and totals will you combine?' : hint,groups};
+  }
   function groupPercentages(input) {
     return compareGroups(normalize(input));
   }
@@ -169,8 +240,7 @@
     const winner = difference > 0n ? groups[0][0] : groups[1][0];
     const sum = difference === 0n ? 'The percentages are equal.' : 'Group '+winner+' has the higher percentage correct.';
     const rates = groups.map(([name,correct,total]) => {
-      const exact = format(ratio(100n*BigInt(correct),BigInt(total)));
-      const percent = exact.includes('/') ? '('+exact+')%' : exact+'%';
+      const percent = formatPercentage(BigInt(correct),BigInt(total));
       return 'Group '+name+' has '+correct+' out of '+total+', which is '+percent+'.';
     });
     return {sum,check:rates.join(' '),hint,groups};
@@ -327,6 +397,8 @@
     if (reversed) return reversed;
     const compared = compareGroups(text);
     if (compared) return compared;
+    const pooled = poolGroups(text);
+    if (pooled) return pooled;
     const percent = text.match(percentage);
     if (percent) {
       const [,rate,total] = percent;
@@ -396,6 +468,6 @@
       if (prior) return mode === 'auto' && previous.answer === prior.sum+' · '+prior.check ? prior.check : prior.hint;
     }
   }
-  if (typeof module !== 'undefined') module.exports = {solve,reply,practice,assess,groupPercentages};
-  else window.studioQuantity = {solve,reply,practice,assess,groupPercentages};
+  if (typeof module !== 'undefined') module.exports = {solve,reply,practice,assess,groupPercentages,pooledPercentages};
+  else window.studioQuantity = {solve,reply,practice,assess,groupPercentages,pooledPercentages};
 })();

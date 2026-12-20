@@ -4,6 +4,30 @@ import reading from './reading-guide.js';
 
 const {respond} = reading;
 
+test('combined rate practice separates an average of rates from the rate of all answers', () => {
+  const first = respond('Group A got 8 correct out of 10. Group B got 18 correct out of 30. What percentage were correct overall?');
+  assert.match(first.text,/overall percentage correct is 65%/);
+  assert.deepEqual(first.figure.rows,[['A','8','10'],['B','18','30']]);
+  const teachers = ['Maya','Daniel','Anika','Robin','Samira','Rafael','Alex','Elena'];
+  assert.equal(new Set(teachers.map(teacher=>respond('Another way',first.text,teacher).text)).size,8);
+  const practice = respond('Try a new combined rate',first.text);
+  const wrong = respond('seventy percent',practice.text);
+  assert.equal(wrong.selected,'70%');
+  assert.notEqual(respond('ninety percent',practice.text).text,wrong.text);
+  assert.doesNotMatch(wrong.text,/80%|32|40/);
+  const pending = respond('Eighty percent?',wrong.text);
+  assert.equal(pending.text,wrong.text);
+  assert.equal(pending.selected,undefined);
+  const reason = respond('I choose eighty percent',pending.text);
+  const retry = respond('Give each group percentage equal weight',reason.text);
+  assert.doesNotMatch(retry.text,/80%|32 out of 40/);
+  assert.match(respond('Divide all correct answers by all answers',retry.text).text,/32.*40.*80%/);
+  assert.equal(respond('Try a new combined rate','An unrelated reply'),undefined);
+  const missing = respond('Group A got 30% correct and Group B got 40% correct. What percentage were correct overall?');
+  assert.match(missing.text,/How many answers came from each group/);
+  assert.equal(missing.figure,undefined);
+});
+
 test('group rate guide teaches denominator reasoning and keeps fresh answers off the clue', () => {
   const opening = respond('Group A had 4 correct out of 5, and Group B had 12 correct out of 20. Which group had the higher percentage correct?');
   assert.match(opening.text,/Group A has the higher.*80%.*60%/);

@@ -21,6 +21,28 @@ test('correct-answer rates compare exact fractions and give hints without the wi
   assert.equal(solve(original.replace('higher percentage correct','greater number of correct answers')),undefined);
 });
 
+test('overall rates pool individual answer counts and need the group sizes for unequal rates', () => {
+  const question = 'Group A got 8 correct out of 10. Group B got 18 correct out of 30. What percentage were correct overall?';
+  const weighted = 'Group A got 80% correct on 10 questions and Group B got 60% correct out of 30 answers. What was the combined percentage of correct answers?';
+  const rates = 'Group A got 60% correct and Group B got 20% correct. What percentage were correct overall?';
+  assert.match(reply(question,'auto'), /^The overall percentage correct is 65%\./);
+  assert.equal(reply(weighted,'auto'),reply(question,'auto'));
+  for (const mode of ['hint','check']) {
+    assert.match(reply(question,mode),/pool the totals separately/);
+    assert.match(reply(weighted,mode),/correct-answer count in each group/);
+    for (const prompt of [question,weighted,rates]) assert.doesNotMatch(reply(prompt,mode),/65%|26|40%/);
+  }
+  assert.match(reply(rates,'auto'), /insufficient.*How many answers came from each group/);
+  assert.match(reply(rates.replace('20%','60%'),'auto'), /overall percentage is 60% if both rates are exact/);
+  assert.match(reply(question.replace('8 correct out of 10','0 correct out of 0'),'auto'), /60%/);
+  assert.match(reply(question.replace('8 correct out of 10','11 correct out of 10'),'auto'), /correct count must fit/);
+  assert.match(reply(question.replace('Group B','Group A'),'auto'), /same group/);
+  assert.match(reply(weighted.replace('80%','85%'),'auto'), /do not give whole correct-answer counts/);
+  assert.match(reply(weighted.replace('80%','105%'),'auto'), /rate from 0% to 100%/);
+  assert.match(reply(question.replace('8 correct out of 10','1 correct out of 3').replace('18 correct out of 30','0 correct out of 0'),'auto'), /\(100\/3\)%/);
+  assert.equal(solve(question.replace('Group B got','Some of Group A also belonged to Group B, which got')),undefined);
+});
+
 test('short mean lists are calculated exactly and a proposed mean is checked without grading the prose', () => {
   assert.equal(solve('What is the mean of 3, 7 and 8?')?.expected,'6');
   assert.equal(solve('Find the arithmetic mean of -1, 0 and 2.5')?.expected,'0.5');

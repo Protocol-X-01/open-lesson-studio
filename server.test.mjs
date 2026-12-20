@@ -569,6 +569,26 @@ test('a verbose or truncated hint is replaced with a short written prompt', asyn
   }
 });
 
+test('the combined-rate question and its hint stay on written paths', async t => {
+  const {post,calls} = await setup(t);
+  const question = 'Group A got 80% correct on 10 questions and Group B got 60% correct on 30 questions. What was the combined percentage correct?';
+  for (const [mode,source,pattern] of [
+    ['auto','reading',/65%.*26 correct out of 40/],
+    ['hint','calculation',/correct-answer count in each group/],
+    ['check','calculation',/What did you try/],
+  ]) {
+    const response = await (await post({...input,subject:'Independent question',mode,question})).json();
+    assert.equal(response.source,source);
+    assert.match(response.answer,pattern);
+    if (mode !== 'auto') assert.doesNotMatch(response.answer,/65%|26 correct|40 answers/);
+  }
+  const missing = await (await post({...input,subject:'Independent question',
+    question:'Group A got 60% correct and Group B got 20% correct. What percentage were correct overall?'})).json();
+  assert.equal(missing.source,'reading');
+  assert.match(missing.answer,/How many answers came from each group/);
+  assert.equal(calls.length,0);
+});
+
 test('framed calculation and observation clues use the written tutor without sending a model request', async t => {
   const {post,calls} = await setup(t);
   const ask = async question => (await post({...input,subject:'Independent question',question})).json();

@@ -231,9 +231,9 @@
   const ratesReasonClue = 'Think about what would happen if a group answered twice as many questions and got twice as many correct.';
   const rateWorked = 'Group C got three quarters correct and Group D got one half correct. Converting both to the same scale lets you compare the percentage correct even when the totals differ.';
 
-  function unsureRateChoice(text,choices) {
+  function unsureRateChoice(text,choices,variants) {
     const option = text.replace(/^(?:maybe |not |is it )/,'').replace(/^(?:the )/,'').replace(/ one$/,'');
-    return choiceIndex('',option,choices)>=0;
+    return choiceIndex('',option,choices,variants)>=0;
   }
 
   function groupRates(input,text,last,teacher) {
@@ -265,6 +265,67 @@
         return {...guide(ratesReasonClue,['Give me a clue'],rateReasons,ratesFigure),selected:rateReasons[selected]};
       }
       if (unsureRateChoice(text,rateReasons)) return guide(last,['Give me a clue'],rateReasons,ratesFigure);
+    }
+  }
+
+  const pooledOpening = 'Combine the correct counts and the answer totals.';
+  const pooledActions = ['Another way','Try a new combined rate'];
+  const pooledApproaches = {
+    Maya:'Predict what happens to the overall rate if the group with more correct answers also has many more answers. What would you count to check?',
+    Daniel:'Tell someone what the numerator and denominator count once the two groups are put together.',
+    Anika:'Imagine one group answered twice as many questions as the other. Would giving the two percentages equal weight count every answer equally?',
+    Robin:'Add the correct answers. Pause. Add all the answers. Which total comes first in the fraction?',
+    Samira:'Picture the groups putting marked answer slips into the same box. Which slips count in the whole box, and which count in its correct part?',
+    Rafael:'Look at the two totals in the right-hand column. Does each group contribute the same number of answers?',
+    Alex:'Sketch two bars as wide as their total answer counts. What would the joined bar represent?',
+    Elena:'Underline “overall”. Does that word ask you to use one group at a time or to include answers from both?'
+  };
+  const pooledPractice = 'In a different quiz, Group C got 5 correct out of 10 and Group D got 27 correct out of 30. What percentage were correct overall?';
+  const pooledFigure = {...ratesFigure,caption:'Correct and total answers in a different quiz',
+    rows:[['C','5','10'],['D','27','30']]};
+  const pooledChoices = ['80%','70%','90%'];
+  const pooledChoiceWords = [['80 percent','80 per cent','eighty percent','eighty per cent','80 %'],
+    ['70 percent','70 per cent','seventy percent','seventy per cent','70 %'],
+    ['90 percent','90 per cent','ninety percent','ninety per cent','90 %']];
+  const pooledClues = [
+    'Look down each count column. Which counts should go together before you divide?',
+    'Do ten answers and thirty answers contribute the same share of the combined total?',
+    'Which answers come from the other group, and where should they appear in the fraction?'
+  ];
+  const pooledReason = 'Which calculation explains the combined rate?';
+  const pooledReasons = ['Divide all correct answers by all answers','Give each group percentage equal weight'];
+  const pooledReasonClue = 'If each answer has equal weight, should a group with thirty answers count the same as a group with ten?';
+  const pooledWorked = 'There are 5 plus 27 correct answers, or 32, out of 10 plus 30 answers, or 40. That is 80% correct. The unweighted mean of 50% and 90% is 70%, which would give the smaller group too much influence.';
+
+  function pooledRates(input,text,last,teacher) {
+    const result = quantity().pooledPercentages(input);
+    if (result) {
+      if (!result.groups) return guide(result.sum+' '+result.check);
+      return guide(pooledOpening+' '+result.sum+' '+result.check,pooledActions,undefined,{...ratesFigure,rows:result.groups});
+    }
+    const open = last?.startsWith(pooledOpening+' ') || Object.values(pooledApproaches).includes(last);
+    if (open && coachRequests.test(text)) {
+      return guide(Object.hasOwn(pooledApproaches,teacher) ? pooledApproaches[teacher] : pooledApproaches.Maya,pooledActions);
+    }
+    if ((open && text === 'try a new combined rate') || (last === pooledWorked && text === 'try the combined rate again')) {
+      return guide(pooledPractice,['Give me a clue'],pooledChoices,pooledFigure);
+    }
+    if (last === pooledPractice || pooledClues.includes(last)) {
+      const selected = choiceIndex(input,text,pooledChoices,pooledChoiceWords);
+      if (selected === 0) return {...guide(pooledReason,['Give me a clue'],pooledReasons,pooledFigure),selected:pooledChoices[0]};
+      if (selected > 0 || coachRequests.test(text)) {
+        return {...guide(pooledClues[Math.max(selected,0)],['Give me a clue'],pooledChoices,pooledFigure),selected:pooledChoices[selected]};
+      }
+      if (unsureRateChoice(text,pooledChoices,pooledChoiceWords))
+        return guide(last,['Give me a clue'],pooledChoices,pooledFigure);
+    }
+    if (last === pooledReason || last === pooledReasonClue) {
+      const selected = choiceIndex(input,text,pooledReasons);
+      if (selected === 0) return {...guide(pooledWorked,['Try the combined rate again'],undefined,pooledFigure),selected:pooledReasons[0]};
+      if (selected === 1 || coachRequests.test(text)) {
+        return {...guide(pooledReasonClue,['Give me a clue'],pooledReasons,pooledFigure),selected:pooledReasons[selected]};
+      }
+      if (unsureRateChoice(text,pooledReasons)) return guide(last,['Give me a clue'],pooledReasons,pooledFigure);
     }
   }
 
@@ -325,7 +386,7 @@
 
   function respond(input,last,teacher) {
     const text = normalize(input);
-    const rates = groupRates(input,text,last,teacher);
+    const rates = pooledRates(input,text,last,teacher) || groupRates(input,text,last,teacher);
     if (rates) return rates;
     const poll = survey(input,text,last,teacher);
     if (poll) return poll;

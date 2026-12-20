@@ -7044,9 +7044,9 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
   const ratesReasonClue = 'Think about what would happen if a group answered twice as many questions and got twice as many correct.';
   const rateWorked = 'Group C got three quarters correct and Group D got one half correct. Converting both to the same scale lets you compare the percentage correct even when the totals differ.';
 
-  function unsureRateChoice(text,choices) {
+  function unsureRateChoice(text,choices,variants) {
     const option = text.replace(/^(?:maybe |not |is it )/,'').replace(/^(?:the )/,'').replace(/ one$/,'');
-    return choiceIndex('',option,choices)>=0;
+    return choiceIndex('',option,choices,variants)>=0;
   }
 
   function groupRates(input,text,last,teacher) {
@@ -7078,6 +7078,67 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
         return {...guide(ratesReasonClue,['Give me a clue'],rateReasons,ratesFigure),selected:rateReasons[selected]};
       }
       if (unsureRateChoice(text,rateReasons)) return guide(last,['Give me a clue'],rateReasons,ratesFigure);
+    }
+  }
+
+  const pooledOpening = 'Combine the correct counts and the answer totals.';
+  const pooledActions = ['Another way','Try a new combined rate'];
+  const pooledApproaches = {
+    Maya:'Predict what happens to the overall rate if the group with more correct answers also has many more answers. What would you count to check?',
+    Daniel:'Tell someone what the numerator and denominator count once the two groups are put together.',
+    Anika:'Imagine one group answered twice as many questions as the other. Would giving the two percentages equal weight count every answer equally?',
+    Robin:'Add the correct answers. Pause. Add all the answers. Which total comes first in the fraction?',
+    Samira:'Picture the groups putting marked answer slips into the same box. Which slips count in the whole box, and which count in its correct part?',
+    Rafael:'Look at the two totals in the right-hand column. Does each group contribute the same number of answers?',
+    Alex:'Sketch two bars as wide as their total answer counts. What would the joined bar represent?',
+    Elena:'Underline “overall”. Does that word ask you to use one group at a time or to include answers from both?'
+  };
+  const pooledPractice = 'In a different quiz, Group C got 5 correct out of 10 and Group D got 27 correct out of 30. What percentage were correct overall?';
+  const pooledFigure = {...ratesFigure,caption:'Correct and total answers in a different quiz',
+    rows:[['C','5','10'],['D','27','30']]};
+  const pooledChoices = ['80%','70%','90%'];
+  const pooledChoiceWords = [['80 percent','80 per cent','eighty percent','eighty per cent','80 %'],
+    ['70 percent','70 per cent','seventy percent','seventy per cent','70 %'],
+    ['90 percent','90 per cent','ninety percent','ninety per cent','90 %']];
+  const pooledClues = [
+    'Look down each count column. Which counts should go together before you divide?',
+    'Do ten answers and thirty answers contribute the same share of the combined total?',
+    'Which answers come from the other group, and where should they appear in the fraction?'
+  ];
+  const pooledReason = 'Which calculation explains the combined rate?';
+  const pooledReasons = ['Divide all correct answers by all answers','Give each group percentage equal weight'];
+  const pooledReasonClue = 'If each answer has equal weight, should a group with thirty answers count the same as a group with ten?';
+  const pooledWorked = 'There are 5 plus 27 correct answers, or 32, out of 10 plus 30 answers, or 40. That is 80% correct. The unweighted mean of 50% and 90% is 70%, which would give the smaller group too much influence.';
+
+  function pooledRates(input,text,last,teacher) {
+    const result = quantity().pooledPercentages(input);
+    if (result) {
+      if (!result.groups) return guide(result.sum+' '+result.check);
+      return guide(pooledOpening+' '+result.sum+' '+result.check,pooledActions,undefined,{...ratesFigure,rows:result.groups});
+    }
+    const open = last?.startsWith(pooledOpening+' ') || Object.values(pooledApproaches).includes(last);
+    if (open && coachRequests.test(text)) {
+      return guide(Object.hasOwn(pooledApproaches,teacher) ? pooledApproaches[teacher] : pooledApproaches.Maya,pooledActions);
+    }
+    if ((open && text === 'try a new combined rate') || (last === pooledWorked && text === 'try the combined rate again')) {
+      return guide(pooledPractice,['Give me a clue'],pooledChoices,pooledFigure);
+    }
+    if (last === pooledPractice || pooledClues.includes(last)) {
+      const selected = choiceIndex(input,text,pooledChoices,pooledChoiceWords);
+      if (selected === 0) return {...guide(pooledReason,['Give me a clue'],pooledReasons,pooledFigure),selected:pooledChoices[0]};
+      if (selected > 0 || coachRequests.test(text)) {
+        return {...guide(pooledClues[Math.max(selected,0)],['Give me a clue'],pooledChoices,pooledFigure),selected:pooledChoices[selected]};
+      }
+      if (unsureRateChoice(text,pooledChoices,pooledChoiceWords))
+        return guide(last,['Give me a clue'],pooledChoices,pooledFigure);
+    }
+    if (last === pooledReason || last === pooledReasonClue) {
+      const selected = choiceIndex(input,text,pooledReasons);
+      if (selected === 0) return {...guide(pooledWorked,['Try the combined rate again'],undefined,pooledFigure),selected:pooledReasons[0]};
+      if (selected === 1 || coachRequests.test(text)) {
+        return {...guide(pooledReasonClue,['Give me a clue'],pooledReasons,pooledFigure),selected:pooledReasons[selected]};
+      }
+      if (unsureRateChoice(text,pooledReasons)) return guide(last,['Give me a clue'],pooledReasons,pooledFigure);
     }
   }
 
@@ -7138,7 +7199,7 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
 
   function respond(input,last,teacher) {
     const text = normalize(input);
-    const rates = groupRates(input,text,last,teacher);
+    const rates = pooledRates(input,text,last,teacher) || groupRates(input,text,last,teacher);
     if (rates) return rates;
     const poll = survey(input,text,last,teacher);
     if (poll) return poll;
@@ -9911,10 +9972,81 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
   const equality = new RegExp('^(?:is )?'+amount+'(?: *= *| (?:equal to|equals|the same as|is) )'+amount+'$');
   const percentage = new RegExp('^('+number+') *(?:%|percent|per cent) of ('+number+')$');
   const correctCount = '(?:had|has|got) ([0-9]{1,9}) correct out of ([0-9]{1,9})';
+  const groupLink = '(?:[.!;,]|,? and)? group ';
   const groupPercentage = new RegExp(
     '^group ([a-z]) '+correctCount+'[,]? (?:and )?group ([a-z]) '+correctCount+
     '(?:[.!] |, )which group (?:had|has) (?:the )?(?:higher|greater) '+
     '(?:percent(?:age)?|proportion)(?: correct| of correct answers)(?:,? or are they equal)?$');
+  const pooledQuestion = '[.!;,] (?:what percent(?:age)? (?:were|are) correct (?:overall|across both groups)|'+
+    'what (?:was|is) the (?:overall|combined) percentage (?:correct|of correct answers))$';
+  const pooledCounts = new RegExp('^group ([a-z]) '+correctCount+groupLink+'([a-z]) '+correctCount+pooledQuestion);
+  const groupRate = '(?:had|has|got) ('+number+') *(?:%|percent|per cent) correct';
+  const groupRateWithSize = groupRate+' (?:out of|on) ([0-9]{1,9}) (?:answers|questions)';
+  const pooledSizes = new RegExp('^group ([a-z]) '+groupRateWithSize+groupLink+'([a-z]) '+groupRateWithSize+pooledQuestion);
+  const pooledRateOnly = new RegExp('^group ([a-z]) '+groupRate+groupLink+'([a-z]) '+groupRate+pooledQuestion);
+  function formatPercentage(correct,total) {
+    const exact = format(ratio(100n*correct,total));
+    return exact.includes('/') ? '('+exact+')%' : exact+'%';
+  }
+  function pooledPercentages(input) {
+    if (typeof input !== 'string' || input.length > 240) return;
+    return poolGroups(normalize(input));
+  }
+  function poolGroups(text) {
+    const counts = text.match(pooledCounts);
+    const sizes = counts ? null : text.match(pooledSizes);
+    const rates = counts || sizes ? null : text.match(pooledRateOnly);
+    const match = counts || sizes || rates;
+    if (!match) return;
+    const clarify = (sum,check,hint=check) => ({sum,check,hint,feedback:hint});
+    const [nameA,nameB] = rates ? [match[1],match[3]] : [match[1],match[4]];
+    if (nameA === nameB) {
+      return clarify('Both entries name the same group.','Are these two separate sets of answers? Give each group a different label.');
+    }
+    if (rates) {
+      const [a,b] = [match[2],match[4]].map(decimal);
+      if ([a,b].some(rate=>rate.n > 100n*rate.d)) {
+        return clarify('Check the percentages.','A percentage correct must be between 0% and 100%.');
+      }
+      if (a.n*b.d === b.n*a.d) {
+        return clarify('The overall percentage is '+format(a)+'% if both rates are exact.',
+          'Both groups contribute the same fraction of correct answers, even if their totals differ.',
+          'What happens to the overall share when each group contributes the same fraction?');
+      }
+      return clarify('Two different percentages are insufficient to find the overall percentage.',
+        'A simple average assumes the groups answered the same number of questions. How many answers came from each group?',
+        'How many answers came from each group? Look for the totals that the percentages were calculated from.');
+    }
+    const totalA = BigInt(match[3]), totalB = BigInt(match[6]);
+    const total = totalA+totalB;
+    const hint = 'Pool the correct counts and pool the totals separately. Which total belongs below the fraction bar?';
+    let a,b;
+    if (sizes) {
+      const asCount = (rate,size) => calculate(decimal(rate),'×',ratio(size,100n));
+      if ([decimal(match[2]),decimal(match[5])].some(rate=>rate.n > 100n*rate.d) || !totalA || !totalB) {
+        return clarify('Check the percentages and group sizes.',
+          'Each reported percentage needs a positive number of answers and a rate from 0% to 100%.');
+      }
+      const correctA = asCount(match[2],totalA), correctB = asCount(match[5],totalB);
+      if (correctA.d !== 1n || correctB.d !== 1n) {
+        return clarify('The stated percentages do not give whole correct-answer counts.',
+          'The percentages may have been rounded. Can you find the original correct counts in each group?');
+      }
+      [a,b] = [correctA.n,correctB.n];
+    } else {
+      [a,b] = [BigInt(match[2]),BigInt(match[5])];
+      if (a > totalA || b > totalB || !total) {
+        return clarify('Check the counts before combining the groups.',
+          'Each correct count must fit its group, and there must be at least one answer between the groups.');
+      }
+    }
+    const correct = a+b;
+    const groups = [[nameA.toUpperCase(),String(a),String(totalA)],[nameB.toUpperCase(),String(b),String(totalB)]];
+    return {sum:'The overall percentage correct is '+formatPercentage(correct,total)+'.',
+      check:'Combine '+a+' and '+b+' correct answers, giving '+correct+' correct out of '+total+
+        ' answers. Divide the combined correct count by the combined total and multiply by 100.',
+      hint:sizes ? 'Work out the correct-answer count in each group first. Which counts and totals will you combine?' : hint,groups};
+  }
   function groupPercentages(input) {
     return compareGroups(normalize(input));
   }
@@ -9934,8 +10066,7 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
     const winner = difference > 0n ? groups[0][0] : groups[1][0];
     const sum = difference === 0n ? 'The percentages are equal.' : 'Group '+winner+' has the higher percentage correct.';
     const rates = groups.map(([name,correct,total]) => {
-      const exact = format(ratio(100n*BigInt(correct),BigInt(total)));
-      const percent = exact.includes('/') ? '('+exact+')%' : exact+'%';
+      const percent = formatPercentage(BigInt(correct),BigInt(total));
       return 'Group '+name+' has '+correct+' out of '+total+', which is '+percent+'.';
     });
     return {sum,check:rates.join(' '),hint,groups};
@@ -10092,6 +10223,8 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
     if (reversed) return reversed;
     const compared = compareGroups(text);
     if (compared) return compared;
+    const pooled = poolGroups(text);
+    if (pooled) return pooled;
     const percent = text.match(percentage);
     if (percent) {
       const [,rate,total] = percent;
@@ -10161,8 +10294,8 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
       if (prior) return mode === 'auto' && previous.answer === prior.sum+' · '+prior.check ? prior.check : prior.hint;
     }
   }
-  if (typeof module !== 'undefined') module.exports = {solve,reply,practice,assess,groupPercentages};
-  else window.studioQuantity = {solve,reply,practice,assess,groupPercentages};
+  if (typeof module !== 'undefined') module.exports = {solve,reply,practice,assess,groupPercentages,pooledPercentages};
+  else window.studioQuantity = {solve,reply,practice,assess,groupPercentages,pooledPercentages};
 })();
 
 ;
