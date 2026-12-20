@@ -1036,6 +1036,7 @@ dialog button { min-width:0; max-width:100%; overflow-wrap:anywhere }
 .lesson-figure svg{display:block;width:100%;max-width:32rem;margin:auto;fill:currentColor;font:13px sans-serif;text-anchor:middle}
 .lesson-figure table{width:100%;max-width:32rem;margin:1em auto;border-collapse:collapse;table-layout:fixed;overflow-wrap:anywhere}
 .lesson-figure caption{padding-bottom:.5em;font-weight:600}
+.lesson-figure .chart-bar{display:block;width:100%;height:.8rem}
 .lesson-figure :is(th,td){text-align:center;padding:.35em;border:1px solid currentColor}
 .figure-plot{margin-block:.75rem}
 .figure-plot-guide{stroke:currentColor;stroke-width:1.5;stroke-dasharray:4 3}

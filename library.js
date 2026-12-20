@@ -882,10 +882,22 @@
           header.scope = 'row';
           header.textContent = value;
           row.append(header);
-        } else row.insertCell().textContent = value;
+        } else {
+          const cell = row.insertCell();
+          cell.textContent = value;
+          if (figure.kind === 'bars' && index === figure.measureColumn) {
+            const bar = document.createElement('meter');
+            bar.className = 'chart-bar';
+            bar.min = 0;
+            bar.max = figure.maximum;
+            bar.value = Number.parseFloat(value);
+            bar.setAttribute('aria-hidden','true');
+            cell.append(bar);
+          }
+        }
       }
     }
-    if (figure.kind === 'timetable' || (figure.kind === 'table' && !figure.plot)) {
+    if (figure.kind === 'bars' || figure.kind === 'timetable' || (figure.kind === 'table' && !figure.plot)) {
       panel.append(table);
       return;
     }

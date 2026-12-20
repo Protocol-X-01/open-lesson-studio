@@ -82,3 +82,39 @@ test('poll wording accepts spoken counts while keeping unrelated or invalid prom
     'What exact short sentence could I put beneath that poll in the school newsletter?'
   ]) assert.equal(respond(input),undefined,input);
 });
+
+test('bar charts distinguish screen height, proportions of each group, and counts', () => {
+  const prompt = 'I saw two bars on a graph labelled A and B that were both 5 centimetres tall. Can I say both groups had the same number of people?';
+  const follow = 'The vertical axis says percent and group A has ten people while group B has forty. Does the same height still mean the same number of people?';
+  const start = respond(prompt);
+  assert.match(start.text,/shared count axis.*what 100% represents/);
+  assert.equal(respond(prompt.replace('5','five').replace('?','')).text,start.text);
+  assert.equal(respond(follow),undefined);
+  const explanation = respond(follow,start.text);
+  assert.match(explanation.text,/same exact positive percentage of unequal groups gives unequal counts/);
+  assert.match(explanation.text,/both counts are zero/);
+  assert.match(explanation.text,/one shared base.*equal counts/);
+  const teachers = ['Maya','Daniel','Anika','Robin','Samira','Rafael','Alex','Elena'];
+  assert.equal(new Set(teachers.map(teacher=>respond('Another way',start.text,teacher).text)).size,8);
+  const task = respond('Try a new chart',explanation.text);
+  assert.equal(task.figure.maximum,100);
+  assert.deepEqual(task.figure.rows,[['A','10','40%'],['B','40','40%']]);
+  const [correct,wrong] = task.choices;
+  const clue = respond(wrong,task.text);
+  assert.equal(clue.figure,task.figure);
+  assert.doesNotMatch(clue.text,/sixteen|\b16\b/i);
+  assert.equal(respond(correct+'?',clue.text),undefined);
+  const next = respond(correct,clue.text);
+  assert.deepEqual(next.figure.rows,[['A','20','6'],['B','40','6']]);
+  assert.equal(next.figure.maximum,10);
+  const retry = respond(next.choices[1],next.text);
+  assert.equal(retry.figure,next.figure);
+  const worked = respond(next.choices[0],retry.text);
+  assert.match(worked.text,/40 percent of 10 people is 4.*40 percent of 40 people is 16/);
+  assert.match(worked.text,/6 people joined from each group/);
+  for (const other of [
+    'Two histogram bars with different widths have the same height. Do they contain the same number of people?',
+    'Two bars on charts with different scales are the same height. Do they show equal counts?',
+    'What is the difference between a bar chart and a line graph?'
+  ]) assert.equal(respond(other),undefined,other);
+});

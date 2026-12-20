@@ -51,3 +51,16 @@ The extracted spoken server used the written route for the original example and 
 | --- | --- |
 | Open-Lesson-Studio-offline.zip | `26ae520f83b5bf3f900137165fb9345a2bbc01cf40e43b1c2b81a15b87946b44` |
 | Spoken-Classroom.zip | `2a27a6c8d2593f098141b089a3508cad2c144fd5d14661759ea4579304ea1afb` |
+
+## Compare heights, percentages and counts
+
+The earlier model replay treated equal bar heights as equal counts, then described bars of equal height on a percentage axis as showing different percentages. The written activity asks what the vertical axis measures and what 100 percent represents. Learners first compare 40 percent of ten people with 40 percent of forty. They then switch to a chart that counts people and test whether six from each of two differently sized groups gives equal counts.
+
+All eight teachers offered distinct prompts. Both extracted downloads passed keyboard navigation, wrong-choice clues, worked transfer and unchanged review state at 320 CSS pixels. The charts expose their labels and values as a table with row and column headers. AT-SPI exposed both tables and Orca requested the units and values together, including “Percent who joined column header 40%” and “Number who joined column header 6”. The isolated rehearsal moved focus to the table before using keyboard navigation.
+
+The extracted spoken server passed two initial phrasings, the follow-up about the denominator and both exercise stages under every teacher without reaching its configured model endpoint. All 224 Node tests, both archives and 1,380 recorded tracks passed. This rehearsal covers browser interaction, screen-reader speech requests and typed authored replies. Physical Android, natural speech recognition and learner outcomes remain open.
+
+| Download from this rehearsal | SHA-256 |
+| --- | --- |
+| Open-Lesson-Studio-offline.zip | `1720a3c85040a5dec0109604abc86a2d0320bc59ef818f32f8931b270057826e` |
+| Spoken-Classroom.zip | `8ad11909d37a4353051c54d537ebcd8ca77bcb121ad3043311671a411aee15c6` |

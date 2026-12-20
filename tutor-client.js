@@ -2316,6 +2316,7 @@
       answerReading(label,next,saved);
     }
     say(entry.text,'question','Written reading guide',options,Boolean(entry.choices));
+    if (entry.figure) window.studioLibrary.renderFigure(entry.figure,id('teacher-figure'));
     decisions.dataset.readingGuide = 'true';
     if (entry.choices) {
       decisions.dataset.evidence = 'true';
