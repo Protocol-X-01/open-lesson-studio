@@ -145,6 +145,43 @@
   const howMany = new RegExp('^how many '+label+' (?:are |is |are there )?in '+amount+'$');
   const equality = new RegExp('^(?:is )?'+amount+'(?: *= *| (?:equal to|equals|the same as|is) )'+amount+'$');
   const percentage = new RegExp('^('+number+') *(?:%|percent|per cent) of ('+number+')$');
+  const changeRequest = new RegExp('^(?:(?:find|give me a hint for|how do i find) )?(?:the )?(?:percent|percentage) (?:change|increase|decrease) from ('+number+') to ('+number+')$');
+  const seatCounts = new RegExp('^(?:there were|(?:a|the) room had) ('+number+') seats and now (?:there are|(?:it )?has) ('+number+')[.!](?: |$)');
+  const seatClaim = new RegExp('^(?:i (?:said|think)(?: that)? )?(?:the number|it) (increased|decreased) by ('+number+') *(?:%|percent|per cent)(?= because |[.!?]|$)');
+  function percentageChange(text) {
+    const seats = text.match(seatCounts);
+    const claim = seats && text.slice(seats[0].length).match(seatClaim);
+    const counts = text.match(changeRequest) ||
+      ((claim || /\bpercent(?:age)? (?:change|increase|decrease)\b/.test(text)) && seats);
+    if (!counts) return;
+    const original = decimal(counts[1]), final = decimal(counts[2]);
+    const difference = calculate(final,'-',original);
+    const hint = 'What original amount should you compare the change with?';
+    if (original.n === 0n) {
+      return {
+        comparison:true,
+        sum:'The percentage change is undefined because the original amount is zero.',
+        check:'A percentage change divides by the original amount. You can still report the change in the number.',
+        hint:'What happens if the original amount you need to divide by is zero?'
+      };
+    }
+    const change = ratio(abs(difference.n),difference.d);
+    const rate = calculate(calculate(change,'÷',original),'×',ratio(100n));
+    const direction = difference.n < 0n ? 'decrease' : 'increase';
+    const matches = claim && difference.n !== 0n && claim[1] === direction+'d' &&
+      format(decimal(claim[2])) === format(rate);
+    const feedback = matches ? 'That percentage and direction match the two counts. How did you use the original number of seats?' :
+      claim ? 'That percentage change does not match the two counts. Subtracting gives the change in seats. '+hint :
+      'What did you try? '+hint;
+    return {
+      comparison:true,
+      sum:difference.n === 0n ? 'The amount stayed the same, so the percentage change is 0%.' :
+        'From '+format(original)+' to '+format(final)+' is a '+format(rate)+'% '+direction+'.',
+      check:'The amount changed by '+format(change)+'. Divide that change by the original '+format(original)+', then multiply by 100.',
+      hint,feedback
+    };
+  }
+
   function comparison(correct,hint) {
     return {comparison:true,sum:correct ? 'Those quantities are equal.' : 'Those quantities are unequal.',check:hint,hint};
   }
@@ -202,6 +239,8 @@
     }
     const converted = conversion(text);
     if (converted) return converted;
+    const change = percentageChange(text);
+    if (change) return change;
     const percent = text.match(percentage);
     if (percent) {
       const [,rate,total] = percent;
@@ -262,6 +301,7 @@
     const result = solve(input);
     if (result) {
       if (mode === 'hint') return result.hint;
+      if (mode === 'check' && result.feedback) return result.feedback;
       if (mode === 'check' && !result.comparison) return 'What did you try? '+result.hint;
       return result.sum+' · '+result.check;
     }

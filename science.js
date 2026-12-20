@@ -432,6 +432,91 @@
       shorter:['The cooler cup is also in a breeze. Both changes matter.','Match both dishes and their starting temperatures. Change just the airflow.','A reading after one hour tells you about that hour.']
     },
     {
+      title:'A fair test of bouncing balls',
+      question:/^(?=.*\bballs?\b)(?=.*\bbounc\w*\b)(?=.*\b(?:lighter|heavier|weighs less|weighs more|weight|mass)\b)(?=.*\b(?:tile|tiles|hard floor)\b)(?=.*\b(?:carpet|rug)\b)(?=.*\b(?:because|tell|conclude|prove|due to)\b)(?!.*\b(?:same|identical|equal) (?:floor|surface|height)\b).+$/,
+      text:'The surface changed as well as the ball, so this comparison cannot show that mass caused the difference. The balls might also differ in material or how much they squash. To compare the surfaces, drop the same ball from the same height onto each one, without pushing. Measure the first bounce and repeat.',
+      simple:'You changed the ball and the floor. Try the same ball on each floor. Let go from the same height each time.',
+      starter:'List what changed between the two bounces. Which one of those changes do you want to test by itself?',
+      steps:[
+        ['What if I use the same ball?', /^(?=.*\b(?:same|one) ball\b)(?=.*\b(?:drop|release|let go)\b)(?=.*\b(?:same (?:mark|height)|equal height)\b)(?=.*\b(?:both surfaces|each surface|tile and carpet|carpet and tile|each floor|both floors)\b).+$|^what if (?:i|we|you) use the same ball$/,
+          'Drop the same ball from the same height on both surfaces. If it repeatedly bounces higher on tile, what does that comparison help you investigate?']
+      ],
+      check:{
+        choices:['How the floor affects this ball','How the mass of the ball affects its bounce'],
+        fits:['how the floor affects this ball','the floor','the surface'],
+        rethink:['how the mass of the ball affects its bounce','its mass','the mass'],
+        probe:'Did the ball or its mass change between drops? Which part of the setup did you swap?',
+        explain:'Using one ball keeps its mass and material fixed. Repeat the drops from the same height to compare how the two surfaces affect this ball.'
+      },
+      evidence:{
+        task:'You drop another ball from 30 centimetres onto a mat and from 60 centimetres onto a wooden floor. It bounces higher on wood. Which repeat would help test the effect of the surface?',
+        choices:['Drop that ball from 30 centimetres onto each surface','Drop that ball from 60 centimetres onto the wood again'],
+        answer:0,
+        hint:'Compare the starting height in both drops. What else would need to stay the same?',
+        why:'Drop the same ball from the same height onto each surface. Keep the release and measuring method the same. Repeat both drops and compare the first bounce heights.'
+      },
+      coaching:{
+        Maya:'Predict what might happen when you swap the surfaces but leave the release mark alone.',
+        Daniel:'Tell a partner what changes between the first drop and the next. List what stays the same.',
+        Anika:'Could the taller starting drop explain the higher bounce even if the surfaces behaved alike? How could you test that?',
+        Robin:'Same ball. Same mark. Let go. Watch the first bounce. Which part changes?',
+        Samira:'Picture a piece of tape beside the drop. Where would you hold the ball when you move to the other surface?',
+        Rafael:'Look at the base of the ball at release. Measure that height above each surface.',
+        Alex:'Draw two floors and a release mark the same distance above each. Label the distance you would measure after the bounce.',
+        Elena:'The question asks about “the effect of the surface”. Which other change would make those words harder to defend?'
+      },
+      reason:{
+        question:'Suppose your matched drops show a higher bounce on wood. Which claim is supported?',
+        choices:['This ball bounced higher on wood in these trials','Every ball will bounce higher on wood'],
+        answer:0,
+        hint:'Think about which ball you actually dropped, and the height you used.',
+        explain:'The comparison supports a claim about the ball, release height and surfaces you tested. Try other balls in matched trials before extending the claim.'
+      },
+      shorter:['One ball keeps its mass the same. The floor is what changes.','Use the same ball and release height on both floors. Check how high it bounces.','Say what happened with the ball you tested.']
+    },
+    {
+      title:'What interval averages tell us about speed',
+      question:/^(?=.*\b(?:bike|bicycle|cyclist|cycle|runner|toy car)\b)(?=.*\b(?:steady|constant|same) speed\b)(?=.*\b(?:show|prove|mean|tell)\b)(?=.*\b(?:throughout|all the time|the whole time)\b)(?=.*\b(?:covered|travelled|traveled|went|moved) ([1-9]\d*(?:\.\d+)?|0\.\d*[1-9]\d*) (?:metres|meters) in the first ([1-9]\d*(?:\.\d+)?|0\.\d*[1-9]\d*|one|two|three|four|five|six|seven|eight|nine|ten) seconds? and \1 (?:metres|meters) in the next \2(?: seconds?)?(?=[.!?]|$)).+$/,
+      text:'The two intervals have the same average speed because their distances and durations match. The measurements leave open what happened within either interval. Try recording times at more closely spaced marks to see whether the speed changed.',
+      simple:'Each part took the same time for the same distance. You could still go slowly for a bit and faster later.',
+      starter:'Imagine marking two equal distances and timing each part. What extra marks would help you see what happens inside each part?',
+      steps:[
+        ['Could it have stopped briefly?', /^(?:could|might) (?:it|the bike|the cyclist) have stopped (?:briefly|for a moment)(?: (?:during|in) (?:one of (?:those|the) intervals|the first interval|the second interval))?$/,
+          'One bike moves steadily. Another bike stops briefly and then speeds up. They reach the same mark at the same time. Does the finish time alone tell you which bike stopped?']
+      ],
+      check:{
+        choices:['No, both reached the mark at the same time','Yes, the stopped bike must finish later'],
+        fits:['no','both reached the mark at the same time','no both reached the mark at the same time'],
+        rethink:['yes','the stopped bike must finish later','yes the stopped bike must finish later'],
+        probe:'What could make up for the time spent stopped before reaching the mark?',
+        explain:'The bike could stop and make up the time by travelling faster later. The two finish times alone cannot tell you which bike did that.'
+      },
+      evidence:{
+        task:'Two toy cars travel 12 metres in 6 seconds. Car A reaches the 6-metre mark after 3 seconds. Car B reaches it after 4 seconds. Which car has different average speeds in its two halves?',
+        choices:['Car B','Car A'],answer:0,
+        hint:'For Car B, how much time was left after it crossed the halfway mark? Compare that with the time for its first half.',
+        why:'Car B covers 6 metres in 4 seconds, then 6 metres in the remaining 2 seconds. Its average speed is higher in the second half. Car A has equal averages for its halves.'
+      },
+      coaching:{
+        Maya:'Predict where the slower toy car is halfway through the time. Then compare the two cars at that moment.',
+        Daniel:'Read the clock aloud at the start, halfway mark and finish. Say how you find each elapsed time.',
+        Anika:'Try two trips that both last six seconds. Give one a pause. Can you choose different speeds and still reach the same mark?',
+        Robin:'Start. Middle. Finish. Pause to count the time between each pair of marks.',
+        Samira:'Imagine a timer and two strips of tape marking the same intervals on the tracks. What time would you note at each mark?',
+        Rafael:'Watch the time at the halfway mark. The finish time alone hides the difference.',
+        Alex:'Sketch a distance and time graph. Put both cars at the finish together and mark their different halfway times.',
+        Elena:'“Average” refers to a whole part of the journey. Which two parts are being compared here?'
+      },
+      reason:{
+        question:'Car A took three seconds for each half. What does that show?',
+        choices:['Its two average speeds match','Its speed must have been identical every moment'],
+        answer:0,
+        hint:'Do the three time readings show what happened between the marks?',
+        explain:'Car A has matching averages over the two halves. Measurements at more marks could still show changes inside either half.'
+      },
+      shorter:['The quicker part can make up for a pause.','Car B took four seconds for the first half and two for the next.','Matching averages can hide changes between marks.']
+    },
+    {
       title:'Which move takes a shadow off a wall?',
       question:/^(?=.*\bshadow\b)(?=.*\b(?:torch|flashlight|lamp|light source)\b)(?=.*\b(?:wall|screen)\b)(?=.*\b(?:disappear|vanish|go away|off (?:the )?(?:wall|screen))\b)(?=.*\b(?:move|moving|shift|shifting|step|stepping)\b)(?=.*\b(?:or|which|what direction|does it matter)\b)(?!.*\b(?:left|right|upwards|downwards|sideways|closer|farther|further|turn off|switch off|away from|out of)\b).+$/,
       text:'It depends on what moves and where it ends up. A shadow falls on a surface where a person or object blocks some of the light that would have reached it. Moving a little might shift the shadow. Where would the light, the blocker and the surface end up after the move?',

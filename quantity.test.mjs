@@ -31,6 +31,23 @@ test('exact decimal and fraction arithmetic respects grouping and left associati
   assert.equal(solve('nine times four').check,'36 ÷ 4 = 9');
 });
 
+test('percentage change uses the original count and its check keeps the result for the learner', () => {
+  const opening = 'There were 50 seats and now there are 60.';
+  const wrong = opening+' I said the number increased by 10 percent because 60 minus 50 is 10. Does that reasoning work?';
+  const correct = opening+' I think it increased by 20 percent.';
+  const check = reply(wrong,'check');
+  assert.match(check,/does not match.*change in seats.*original amount/);
+  assert.doesNotMatch(check,/20|50|60/);
+  assert.match(reply(correct,'check'),/^That percentage and direction match/);
+  assert.match(reply(wrong,'auto'),/20% increase/);
+  assert.match(reply('A room had 50 seats and now has 60. Give me a hint for the percentage increase.','hint'),/original amount/);
+  assert.match(reply('What is the percentage decrease from 60 to 45?','auto'),/25% decrease/);
+  assert.match(reply('Percentage change from 2.4 to 2.4','auto'),/0%/);
+  assert.match(reply('Percentage change from 0 to 5','auto'),/undefined/);
+  assert.equal(reply(opening+' I don’t think it increased by 20 percent.','check'),undefined);
+  assert.equal(solve('There were 50 seats and now there are 60. What color should they be?'),undefined);
+});
+
 test('dimension checks and conversions use the right power and compatible units', () => {
   for (const [question,answer] of [
     ['How many square centimetres are in 0.25 square metres?', '2500'],

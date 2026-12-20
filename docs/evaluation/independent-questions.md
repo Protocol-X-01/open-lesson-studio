@@ -21,3 +21,22 @@ The [melting and echoes evaluation](ice-and-echoes.md) followed up on the reflec
 The [figurative reading evaluation](figurative-reading.md) followed up on the unsupported interpretation of the story line.
 
 The [heat and averages follow-up](temperature-and-mean.md) replaced invented melting times, misleading explanations of temperature and a false mean check in a fresh local model sample.
+
+## Fair comparisons, interval speeds and percentage change
+
+A new 16-turn synthetic sample ran against the `e609715` classroom and a candidate with three new written routes. Qwen 2.5 1.5B Q4_K_M ran locally in Ollama 0.34.0 with cloud access disabled. The installed executable listed the model but could not start inference. An isolated llama.cpp b13304 CPU runner restored it in a temporary directory. Both samples used the same model digest and the same prompts. The generated turns were unseeded. [Ollama 0.34.0 release](https://github.com/ollama/ollama/releases/tag/v0.34.0) · [llama.cpp b13304 release](https://github.com/ggml-org/llama.cpp/releases/tag/b13304)
+
+| Probe | Baseline observation | Verified written route |
+| --- | --- | --- |
+| Ball weight and bounce height | The reply accepted weight as a plausible cause before the comparison could isolate it. The follow-up confused one-ball and two-ball comparisons. | Keep the ball and release height fixed to compare surfaces. Use another pair of drops and distinguish a result for one ball from a claim about every ball. |
+| Equal interval speeds | The reply called the motion steady. On follow-up it allowed a stop but suggested checking only the same overall duration. | Compare interval averages, consider a trip with a pause and use a halfway timing in a fresh toy-car problem. |
+| Percentage change | The check calculated that 10% of 50 is 5, then called the increase from 50 to 60 a 10% increase. The hint asked about the already known final count. | Check the claim against the original count. Give a clue without revealing 20% in hint or check mode. Provide the worked calculation when asked to explain. |
+
+The final extracted spoken server passed the six affected turns with the real model configured. They returned written lesson or calculation replies. Four new probes used different objects, timing, or counts and reached the same routes. In both final extracted downloads, Chromium at 320 CSS pixels verified keyboard navigation, typed follow-ups, wrong-to-correct transfer, reasoning and unchanged review state. All 221 Node tests, both archives and all 1,380 recorded lesson tracks passed.
+
+The other turns remain model-dependent. This sample still found unsupported claims about mixing water and graph scales. In the repeat the model invented a school enrolment and reported ten respondents as the whole class. The weighted-mean and rectangle checks also illustrate why generated reasoning needs separate review. The rehearsal covers selected typed turns and synthetic scenarios. Spoken use, physical Android and learning outcomes require separate validation.
+
+| Download from this rehearsal | SHA-256 |
+| --- | --- |
+| Open-Lesson-Studio-offline.zip | `d0a4bef32d94fee53edef26a014152b8f44caf75e329997c4447d2c2c6379654` |
+| Spoken-Classroom.zip | `4f5e44671d3f0e70cf8d0eb82c2d5d443abaa3c06012a5b5454e1686cdf6d4bc` |

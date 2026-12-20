@@ -64,6 +64,44 @@ test('underdetermined evaporation and shadow predictions lead to a testable comp
   ]) assert.equal(scienceReply.lookup(control),undefined,control);
 });
 
+test('motion observations prompt a control or a finer measurement without inferring a cause', () => {
+  const cases = [
+    [
+      'My lighter ball bounced higher on tile than my heavier ball did on carpet. Can I say that\'s because the lighter ball weighs less?',
+      'What if I drop the same ball from the same mark onto both surfaces? What can that tell me?',
+      /cannot show that mass caused/, /compare how the two surfaces affect this ball/,
+      'How the floor affects this ball','How the mass of the ball affects its bounce'
+    ],
+    [
+      'My bike covered 20 metres in the first four seconds and 20 metres in the next four. Does that show it moved at a steady speed throughout?',
+      'Could it have stopped for a moment during one of those intervals?',
+      /same average speed/, /could stop and make up the time/,
+      'No, both reached the mark at the same time','Yes, the stopped bike must finish later'
+    ]
+  ];
+  for (const [question,follow,opening,worked,right,wrong] of cases) {
+    const entry = scienceReply.lookup(question);
+    assert.match(entry.text,opening);
+    assert.equal(scienceReply.lookup(follow),undefined);
+    const task = scienceReply.lookup(follow,entry.text);
+    const retry = scienceReply.lookup(wrong,task.text);
+    assert.deepEqual(retry.choices,[right,wrong]);
+    assert.doesNotMatch(retry.text,worked);
+    assert.match(scienceReply.lookup(right,retry.text).text,worked);
+    const transfer = scienceReply.lookup('Test my idea',task.text);
+    assert.notEqual(transfer.text,task.text);
+    for (const teacher of ['Maya','Daniel','Anika','Robin','Samira','Rafael','Alex','Elena']) {
+      assert.ok(scienceReply.lookup('Another way',transfer.text,teacher)?.text,teacher);
+    }
+  }
+  for (const question of [
+    'A lighter ball bounced higher than a heavier ball on the same floor. Was that because of its mass?',
+    'A bike travelled 20 metres in the first 4 seconds and 24 metres in the next 4 seconds. Does that show steady speed throughout?',
+    'A bike travelled 0 metres in the first 4 seconds and 0 metres in the next 4 seconds. Does that show steady speed throughout?',
+    'A bike travelled 4 metres in the first 0.0 seconds and 4 metres in the next 0.0 seconds. Does that show steady speed throughout?'
+  ]) assert.equal(scienceReply.lookup(question),undefined,question);
+});
+
 test('review waits for a new calendar day and only advances once', () => {
   let day = today(new Date(2026, 11, 31, 23));
   const plan = schedule(['a'], null, () => day);
