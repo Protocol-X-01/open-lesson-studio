@@ -8,7 +8,7 @@
   const claimButton = id('open-claim-check'), claim = id('reply-claim');
   const local = location.protocol === 'http:' && ['localhost','127.0.0.1','[::1]'].includes(location.hostname);
   const name = () => id('teacher-name').textContent.trim();
-  let labTurn, pausedLab, independentReply;
+  let labTurn, pausedLab, independentReply, computingTalk;
   let methodRound, quantityTask, transferPrompt, topicChoices, confirmNumber;
   let originalHelp = false, transferHelp = false, claimHelp = false;
   let available = false, controller, previous, context, probe, pendingStatus, gameRound, transfer;
@@ -370,6 +370,7 @@
   function interrupt() {
     closeClaimCheck(true);
     lessonInquiryState = undefined;
+    computingTalk = undefined;
     pictureRound = checkpointTurn = undefined;
     id('binary-lab')?.remove();
     id('gate-lab')?.remove();
@@ -1377,6 +1378,11 @@
     if (window.studioWrittenReply.checkPanelWords(input)) return window.studioWrittenReply.panelRepair;
   };
   window.studioReplyDraft = input => {
+    if (computingTalk) {
+      const choice = computingChoice(input);
+      if (choice) return {choice:choice[0],request:''};
+      if (computingClue(input)) return {choice:'',request:'Give me a clue'};
+    }
     if (decisions.dataset.readingGuide) {
       const selected = window.studioReadingGuide.respond(input,answer.textContent,name())?.selected;
       const request = [...decisions.querySelectorAll('[data-spoken-action]')].find(button =>
@@ -2288,6 +2294,77 @@
     }
     if (!source || input) question.focus();
   }
+  const traceApproaches = {
+    Maya:'Predict what would change in the next line before you check.',
+    Daniel:'Tell a partner which value goes into the next step.',
+    Anika:'Look for one input change that could expose a wrong rule.',
+    Robin:'Read the current value. Pause. Then trace one step.',
+    Samira:'Imagine moving a marker from one line to the next. What would you carry across?',
+    Rafael:'Find the smallest detail in the result that could change your explanation.',
+    Alex:'Sketch the input and output in two boxes. What connects them?',
+    Elena:'Read the label beside the value. How would you explain its role to a friend?'
+  };
+  function computingChoice(input) {
+    if (tentativeReply(input)) return;
+    const words = input.trim().toLowerCase().replace(/[.!]+$/,'').replace(/^(?:i think |i choose |my answer is )/,'');
+    const order = /^(?:first|option (?:1|one))$/.test(words) ? 0 : /^(?:second|option (?:2|two))$/.test(words) ? 1 : -1;
+    return order >= 0 ? computingTalk.choices[order] : computingTalk.choices.find(([label])=>label.toLowerCase()===words);
+  }
+  function computingClue(input) {
+    return /^(?:(?:please |can you )?(?:give me a (?:hint|clue)|explain (?:this|that|my) (?:result|run))|help|hint|clue|why|why did (?:it|the cue|the total|the loop)\b[^?!]*|are you sure|i (?:do not|don['’]?t) know)[.?!]*$/i.test(input.trim());
+  }
+  function discussComputing(run) {
+    const back = ['Back to my run',() => id('stage-close').click()];
+    const approaches = traceApproaches[name()];
+    const cue = run.kind === 'cue';
+    const term = run.negated ? 'NOT Paused' : 'Paused';
+    const switching = run.negated ? 'Paused' : 'NOT Paused';
+    const setup = cue
+      ? 'Your selected case was '+run.flags+' for Rehearsal, Ready and Paused. The rule gave '+run.actual+
+        ' and the target was '+run.target+'. '+(run.mismatches === undefined ? '' :
+          run.mismatches+' of eight tested outputs disagreed with the target. ')
+      : 'Your trace visited '+run.visited+' of '+run.length+' slots. The total so far is '+run.total+'. '+
+        (run.visited ? 'The last visited slot added '+run.added+'. ' : '');
+    const first = cue
+      ? {prompt:'Which value did your rule combine with Rehearsal and Ready?',
+        correct:term,incorrect:switching,clue:'Read the expression you selected. Did it reverse the pause flag before applying AND?',
+        reason:'The selected rule used '+term+', which was '+run.third+' for this case. AND needs all three parts to be true. '}
+      : {prompt:'If a new slot contains zero bags, what happens to the running total when the loop visits it?',
+        correct:'It stays the same',incorrect:'It resets to zero',
+        clue:'The loop carries the previous total into the next slot. What does adding zero do to that number?',
+        reason:'Adding zero keeps the previous total. The loop still visits that slot. '};
+    const once = run.length === 0;
+    const fresh = cue
+      ? {prompt:'New case. Rehearsal and Ready are on and Paused is off. What does your selected rule do?',
+        correct:run.negated ? 'Lights the cue' : 'Keeps the cue dark',
+        incorrect:run.negated ? 'Keeps the cue dark' : 'Lights the cue',
+        clue:'Work out the third value when Paused is off. Both other values are already true.',
+        reason:run.negated ? 'NOT Paused is true, so all three parts are true and the cue lights.' :
+          'Paused is false, so the selected rule keeps the cue dark. This disagrees with the lighting policy.'}
+      : {prompt:once ? 'A new list contains a single zero count. How many slots does the loop visit?' :
+        'A new list is empty. How many slots does the loop visit?',
+        correct:once ? 'Once' : 'Zero times',incorrect:once ? 'Zero times' : 'Once',
+        clue:'Count the entries in the new list. Visits depend on the number of entries.',
+        reason:once ? 'The loop visits one slot and adds zero. It returns zero after one iteration.' :
+          'An empty list has no slots. The loop returns its starting total of zero after zero iterations.'};
+    function turn(task, lead, finish, reverse) {
+      const hint = () => show(task.clue+' ');
+      const choices = [[task.correct,finish],[task.incorrect,hint]];
+      if (reverse) choices.reverse();
+      function show(clue = '') {
+        say(lead+clue+task.prompt,clue ? 'hint' : 'question','Discuss this run',
+          [...choices,['Give me a clue',hint,true],back],true);
+        computingTalk = {choices,hint};
+        mode.hidden = true;
+        id('teacher-question-label').textContent = 'Choose a reply, type first or second, or ask for a clue';
+      }
+      show();
+    }
+    const begin = () => turn(first,setup+approaches+' ',() => turn(fresh,first.reason,() => {
+      say(fresh.reason,'correct','Explain the result',[['Review this run',begin],back]);
+    },true),false);
+    begin();
+  }
   function offline(input) {
     const lesson = material();
     const {hintQuestion,asksForHint,hintFallback} = window.studioWrittenReply;
@@ -2686,8 +2763,8 @@
     showTransfer();
   };
   id('puzzle-why').onclick = () => explainPuzzle();
-  id('teacher-clue').onclick = clue;
-  id('teacher-example').onclick = explain;
+  id('teacher-clue').onclick = () => computingTalk ? computingTalk.hint() : clue();
+  id('teacher-example').onclick = () => computingTalk ? computingTalk.hint() : explain();
   const checkStatus = () => { pendingStatus = refresh(); };
   id('retry-tutor').onclick = checkStatus;
   id('talk-teacher').onclick = () => open();
@@ -2704,6 +2781,11 @@
     stage.dataset.returnTo = 'picture-talk';
   };
   id('course-discuss').onclick = () => open({...window.studioLibrary.tutorContext(),title:id('course-lesson-title').textContent});
+  document.addEventListener('studio:computing-run',event => {
+    open({...window.studioLibrary.tutorContext(),title:id('course-lesson-title').textContent});
+    stage.dataset.returnTo = 'discuss-computing-run';
+    discussComputing(event.detail);
+  });
   id('study-to-tutor').onclick = () => {
     const source = id('study-query');
     if (!source.value.trim()) { source.reportValidity(); return; }
@@ -2729,6 +2811,11 @@
     event.preventDefault();
     const input = question.value.trim();
     if (!input || controller) return;
+    if (computingTalk) {
+      const choice = computingChoice(input);
+      const action = choice?.[1] || ((computingClue(input) || tentativeReply(input)) && computingTalk.hint);
+      if (action) { question.value = ''; action(); return; }
+    }
     if (!modelNote.hidden && /^check (?:a claim(?: in this reply)?|this (?:ai |a i )?reply)[.!?]*$/i.test(input)) {
       question.value = '';
       openClaimCheck();

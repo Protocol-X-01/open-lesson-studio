@@ -7278,7 +7278,7 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
     };
     update();
   }
-  function cueLogicExperiment(add,button,tell) {
+  function cueLogicExperiment(add,button,tell,discuss) {
     add('summary','Test your lighting rule');
     add('p','The cue should light only when Rehearsal and Ready are on and Paused is off. Choose how the rule uses Paused. Predict an output before running the case.');
     const inputs = add('select','',add('label','Rehearsal, Ready and Paused'));
@@ -7302,31 +7302,36 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
       // The policy permits only the On, On, Off row.
       const target = index === 6 ? 'Lights' : 'Dark';
       results.set(index,[target,actual]);
-      return {target,actual,third};
+      return {target,actual,third,flags:label(cases[index]),negated:pauseTerm.value === 'negated'};
     }
     button('Run this case',() => {
       const index = Number(inputs.value);
-      const {target,actual,third} = evaluateCase(index);
+      const observation = evaluateCase(index);
+      const {target,actual,third} = observation;
       showRows();
       tell('Inputs '+label(cases[index])+'. '+pauseTerm.selectedOptions[0].text+' is '+third+'. The cue '+(actual === 'Lights' ? 'lights' : 'stays dark')+
         '. '+(actual === target ? 'Matches the target.' : 'Target: '+target+'. This case exposes a fault.'));
+      discuss({kind:'cue',...observation});
     });
     button('Run all eight cases',() => {
-      const mismatches = cases.map((_,index)=>evaluateCase(index)).filter(result=>result.target!==result.actual).length;
+      const observations = cases.map((_,index)=>evaluateCase(index));
+      const mismatches = observations.filter(result=>result.target!==result.actual).length;
       showRows();
       tell(mismatches ? mismatches+' of eight outputs disagree with the target.' : 'All eight outputs match the target.');
+      discuss({kind:'cue',...observations[Number(inputs.value)],mismatches});
     });
-    inputs.onchange = () => tell('');
+    inputs.onchange = () => { tell(''); discuss(); };
     pauseTerm.onchange = () => {
       results.clear();
       showRows();
       tell('The rule changed. Rerun the cases to check its outputs.');
+      discuss();
     };
     const table = add('div','');
     showRows();
   }
 
-  function pickupTraceExperiment(add,button,tell) {
+  function pickupTraceExperiment(add,button,tell,discuss) {
     add('summary','Trace your pickup list');
     add('p','Enter up to eight counts from 0 to 99, separated by commas. Try a list containing zero, a longer list and an empty list. Predict the total before you trace it.');
     const field = add('input','',add('label','Pickup counts in order'));
@@ -7341,6 +7346,7 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
       field.removeAttribute('aria-invalid');
       showRows();
       tell(message);
+      discuss();
     }
     function showRows() {
       renderFigure({kind:'table',caption:'Pickup loop trace',rowHeaders:true,
@@ -7370,6 +7376,7 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
       if (!counts.length) tell('The list is empty. The loop ran zero times and returned 0.');
       else if (end === counts.length) tell('Processed '+end+' of '+counts.length+' slots. The loop returns '+total+'.');
       else tell('Slot '+end+' adds '+counts[end-1]+'. The running total is '+total+'.');
+      discuss({kind:'trace',length:counts.length,visited:end,total,added:counts[end-1]});
     }
     button('Trace one slot',() => trace(false));
     button('Run remaining slots',() => trace(true));
@@ -7513,10 +7520,21 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
     const output = document.createElement('p');
     output.setAttribute('role','status');
     const tell = text => { output.textContent = text; };
-    if (cueLogic) {
-      cueLogicExperiment(add,button,tell);
-    } else if (pickupTrace) {
-      pickupTraceExperiment(add,button,tell);
+    if (cueLogic || pickupTrace) {
+      const discussButton = document.createElement('button');
+      discussButton.id = 'discuss-computing-run';
+      discussButton.type = 'button';
+      discussButton.textContent = 'Discuss this run with my teacher';
+      const discuss = observation => {
+        discussButton.hidden = !observation;
+        discussButton.onclick = observation ? () => {
+          document.dispatchEvent(new CustomEvent('studio:computing-run',{detail:observation}));
+        } : null;
+      };
+      discuss();
+      (cueLogic ? cueLogicExperiment : pickupTraceExperiment)(add,button,tell,discuss);
+      panel.append(output,discussButton);
+      return;
     } else if (cueTest || priorityTest) {
       theatreExperiment(add,button,tell,priorityTest);
     } else if (capacityTest) {
@@ -12593,7 +12611,7 @@ const studioBoard = (() => {
   const claimButton = id('open-claim-check'), claim = id('reply-claim');
   const local = location.protocol === 'http:' && ['localhost','127.0.0.1','[::1]'].includes(location.hostname);
   const name = () => id('teacher-name').textContent.trim();
-  let labTurn, pausedLab, independentReply;
+  let labTurn, pausedLab, independentReply, computingTalk;
   let methodRound, quantityTask, transferPrompt, topicChoices, confirmNumber;
   let originalHelp = false, transferHelp = false, claimHelp = false;
   let available = false, controller, previous, context, probe, pendingStatus, gameRound, transfer;
@@ -12955,6 +12973,7 @@ const studioBoard = (() => {
   function interrupt() {
     closeClaimCheck(true);
     lessonInquiryState = undefined;
+    computingTalk = undefined;
     pictureRound = checkpointTurn = undefined;
     id('binary-lab')?.remove();
     id('gate-lab')?.remove();
@@ -13962,6 +13981,11 @@ const studioBoard = (() => {
     if (window.studioWrittenReply.checkPanelWords(input)) return window.studioWrittenReply.panelRepair;
   };
   window.studioReplyDraft = input => {
+    if (computingTalk) {
+      const choice = computingChoice(input);
+      if (choice) return {choice:choice[0],request:''};
+      if (computingClue(input)) return {choice:'',request:'Give me a clue'};
+    }
     if (decisions.dataset.readingGuide) {
       const selected = window.studioReadingGuide.respond(input,answer.textContent,name())?.selected;
       const request = [...decisions.querySelectorAll('[data-spoken-action]')].find(button =>
@@ -14873,6 +14897,77 @@ const studioBoard = (() => {
     }
     if (!source || input) question.focus();
   }
+  const traceApproaches = {
+    Maya:'Predict what would change in the next line before you check.',
+    Daniel:'Tell a partner which value goes into the next step.',
+    Anika:'Look for one input change that could expose a wrong rule.',
+    Robin:'Read the current value. Pause. Then trace one step.',
+    Samira:'Imagine moving a marker from one line to the next. What would you carry across?',
+    Rafael:'Find the smallest detail in the result that could change your explanation.',
+    Alex:'Sketch the input and output in two boxes. What connects them?',
+    Elena:'Read the label beside the value. How would you explain its role to a friend?'
+  };
+  function computingChoice(input) {
+    if (tentativeReply(input)) return;
+    const words = input.trim().toLowerCase().replace(/[.!]+$/,'').replace(/^(?:i think |i choose |my answer is )/,'');
+    const order = /^(?:first|option (?:1|one))$/.test(words) ? 0 : /^(?:second|option (?:2|two))$/.test(words) ? 1 : -1;
+    return order >= 0 ? computingTalk.choices[order] : computingTalk.choices.find(([label])=>label.toLowerCase()===words);
+  }
+  function computingClue(input) {
+    return /^(?:(?:please |can you )?(?:give me a (?:hint|clue)|explain (?:this|that|my) (?:result|run))|help|hint|clue|why|why did (?:it|the cue|the total|the loop)\b[^?!]*|are you sure|i (?:do not|don['’]?t) know)[.?!]*$/i.test(input.trim());
+  }
+  function discussComputing(run) {
+    const back = ['Back to my run',() => id('stage-close').click()];
+    const approaches = traceApproaches[name()];
+    const cue = run.kind === 'cue';
+    const term = run.negated ? 'NOT Paused' : 'Paused';
+    const switching = run.negated ? 'Paused' : 'NOT Paused';
+    const setup = cue
+      ? 'Your selected case was '+run.flags+' for Rehearsal, Ready and Paused. The rule gave '+run.actual+
+        ' and the target was '+run.target+'. '+(run.mismatches === undefined ? '' :
+          run.mismatches+' of eight tested outputs disagreed with the target. ')
+      : 'Your trace visited '+run.visited+' of '+run.length+' slots. The total so far is '+run.total+'. '+
+        (run.visited ? 'The last visited slot added '+run.added+'. ' : '');
+    const first = cue
+      ? {prompt:'Which value did your rule combine with Rehearsal and Ready?',
+        correct:term,incorrect:switching,clue:'Read the expression you selected. Did it reverse the pause flag before applying AND?',
+        reason:'The selected rule used '+term+', which was '+run.third+' for this case. AND needs all three parts to be true. '}
+      : {prompt:'If a new slot contains zero bags, what happens to the running total when the loop visits it?',
+        correct:'It stays the same',incorrect:'It resets to zero',
+        clue:'The loop carries the previous total into the next slot. What does adding zero do to that number?',
+        reason:'Adding zero keeps the previous total. The loop still visits that slot. '};
+    const once = run.length === 0;
+    const fresh = cue
+      ? {prompt:'New case. Rehearsal and Ready are on and Paused is off. What does your selected rule do?',
+        correct:run.negated ? 'Lights the cue' : 'Keeps the cue dark',
+        incorrect:run.negated ? 'Keeps the cue dark' : 'Lights the cue',
+        clue:'Work out the third value when Paused is off. Both other values are already true.',
+        reason:run.negated ? 'NOT Paused is true, so all three parts are true and the cue lights.' :
+          'Paused is false, so the selected rule keeps the cue dark. This disagrees with the lighting policy.'}
+      : {prompt:once ? 'A new list contains a single zero count. How many slots does the loop visit?' :
+        'A new list is empty. How many slots does the loop visit?',
+        correct:once ? 'Once' : 'Zero times',incorrect:once ? 'Zero times' : 'Once',
+        clue:'Count the entries in the new list. Visits depend on the number of entries.',
+        reason:once ? 'The loop visits one slot and adds zero. It returns zero after one iteration.' :
+          'An empty list has no slots. The loop returns its starting total of zero after zero iterations.'};
+    function turn(task, lead, finish, reverse) {
+      const hint = () => show(task.clue+' ');
+      const choices = [[task.correct,finish],[task.incorrect,hint]];
+      if (reverse) choices.reverse();
+      function show(clue = '') {
+        say(lead+clue+task.prompt,clue ? 'hint' : 'question','Discuss this run',
+          [...choices,['Give me a clue',hint,true],back],true);
+        computingTalk = {choices,hint};
+        mode.hidden = true;
+        id('teacher-question-label').textContent = 'Choose a reply, type first or second, or ask for a clue';
+      }
+      show();
+    }
+    const begin = () => turn(first,setup+approaches+' ',() => turn(fresh,first.reason,() => {
+      say(fresh.reason,'correct','Explain the result',[['Review this run',begin],back]);
+    },true),false);
+    begin();
+  }
   function offline(input) {
     const lesson = material();
     const {hintQuestion,asksForHint,hintFallback} = window.studioWrittenReply;
@@ -15271,8 +15366,8 @@ const studioBoard = (() => {
     showTransfer();
   };
   id('puzzle-why').onclick = () => explainPuzzle();
-  id('teacher-clue').onclick = clue;
-  id('teacher-example').onclick = explain;
+  id('teacher-clue').onclick = () => computingTalk ? computingTalk.hint() : clue();
+  id('teacher-example').onclick = () => computingTalk ? computingTalk.hint() : explain();
   const checkStatus = () => { pendingStatus = refresh(); };
   id('retry-tutor').onclick = checkStatus;
   id('talk-teacher').onclick = () => open();
@@ -15289,6 +15384,11 @@ const studioBoard = (() => {
     stage.dataset.returnTo = 'picture-talk';
   };
   id('course-discuss').onclick = () => open({...window.studioLibrary.tutorContext(),title:id('course-lesson-title').textContent});
+  document.addEventListener('studio:computing-run',event => {
+    open({...window.studioLibrary.tutorContext(),title:id('course-lesson-title').textContent});
+    stage.dataset.returnTo = 'discuss-computing-run';
+    discussComputing(event.detail);
+  });
   id('study-to-tutor').onclick = () => {
     const source = id('study-query');
     if (!source.value.trim()) { source.reportValidity(); return; }
@@ -15314,6 +15414,11 @@ const studioBoard = (() => {
     event.preventDefault();
     const input = question.value.trim();
     if (!input || controller) return;
+    if (computingTalk) {
+      const choice = computingChoice(input);
+      const action = choice?.[1] || ((computingClue(input) || tentativeReply(input)) && computingTalk.hint);
+      if (action) { question.value = ''; action(); return; }
+    }
     if (!modelNote.hidden && /^check (?:a claim(?: in this reply)?|this (?:ai |a i )?reply)[.!?]*$/i.test(input)) {
       question.value = '';
       openClaimCheck();

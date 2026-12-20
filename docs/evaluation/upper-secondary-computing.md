@@ -64,3 +64,16 @@ Chromium exercised all six labs in both extracted offline downloads at 320 CSS p
 | --- | --- |
 | Open-Lesson-Studio-offline.zip | `7d3edd97ae2e6ee7ca2b45b89a57b22f281d32dd6d228bbc2fd8201012d4fe0e` |
 | Spoken-Classroom.zip | `55cdef19455d044507f033dc4b1a17005ac76b99b7d3bd3a5384ef4dbd5415c3` |
+
+## Discuss the run with a teacher
+
+After a run, the theatre discussion describes the selected inputs, observed and target outputs, and the number of mismatches if the learner ran every case. The teacher asks which pause term the learner tested, then asks for the output of a fresh combination using that same rule.
+
+The pickup discussion uses the number of slots visited, the last count added and the running total from the learner’s trace. It responds to the idea that adding zero resets the total. The next question asks the learner to distinguish zero iterations from a single iteration over a zero entry.
+
+All eight teacher openings and both follow-up routes passed in both extracted offline downloads at 320 CSS pixels. Typed choices worked alongside the buttons. A tentative question kept the choices in place and received a clue. The transcript preview identified a direct choice without submitting it. Changing inputs hid the earlier discussion button until a new run. Returning kept the trace, notebook working and review schedule. The browser exposed the England and California voice locales. It made no network requests during these checks. All 227 Node tests, six lab regression checks in each download and both archive inventories passed. Microphone recognition, listening quality and learner outcomes remain open for these discussions. [Browser check](../../tools/check-computing-runs.py)
+
+| Download from this rehearsal | SHA-256 |
+| --- | --- |
+| Open-Lesson-Studio-offline.zip | `d632bd95234a1876e645efbed4b4153a3bb3c3a2a0c9b75b5eef8eccd1ea9e33` |
+| Spoken-Classroom.zip | `7cdf6b29f7a35afa7e7bce333ead46cbea5966e30a5da80a4123a54c9b14aac6` |

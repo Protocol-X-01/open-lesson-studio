@@ -352,7 +352,7 @@
     };
     update();
   }
-  function cueLogicExperiment(add,button,tell) {
+  function cueLogicExperiment(add,button,tell,discuss) {
     add('summary','Test your lighting rule');
     add('p','The cue should light only when Rehearsal and Ready are on and Paused is off. Choose how the rule uses Paused. Predict an output before running the case.');
     const inputs = add('select','',add('label','Rehearsal, Ready and Paused'));
@@ -376,31 +376,36 @@
       // The policy permits only the On, On, Off row.
       const target = index === 6 ? 'Lights' : 'Dark';
       results.set(index,[target,actual]);
-      return {target,actual,third};
+      return {target,actual,third,flags:label(cases[index]),negated:pauseTerm.value === 'negated'};
     }
     button('Run this case',() => {
       const index = Number(inputs.value);
-      const {target,actual,third} = evaluateCase(index);
+      const observation = evaluateCase(index);
+      const {target,actual,third} = observation;
       showRows();
       tell('Inputs '+label(cases[index])+'. '+pauseTerm.selectedOptions[0].text+' is '+third+'. The cue '+(actual === 'Lights' ? 'lights' : 'stays dark')+
         '. '+(actual === target ? 'Matches the target.' : 'Target: '+target+'. This case exposes a fault.'));
+      discuss({kind:'cue',...observation});
     });
     button('Run all eight cases',() => {
-      const mismatches = cases.map((_,index)=>evaluateCase(index)).filter(result=>result.target!==result.actual).length;
+      const observations = cases.map((_,index)=>evaluateCase(index));
+      const mismatches = observations.filter(result=>result.target!==result.actual).length;
       showRows();
       tell(mismatches ? mismatches+' of eight outputs disagree with the target.' : 'All eight outputs match the target.');
+      discuss({kind:'cue',...observations[Number(inputs.value)],mismatches});
     });
-    inputs.onchange = () => tell('');
+    inputs.onchange = () => { tell(''); discuss(); };
     pauseTerm.onchange = () => {
       results.clear();
       showRows();
       tell('The rule changed. Rerun the cases to check its outputs.');
+      discuss();
     };
     const table = add('div','');
     showRows();
   }
 
-  function pickupTraceExperiment(add,button,tell) {
+  function pickupTraceExperiment(add,button,tell,discuss) {
     add('summary','Trace your pickup list');
     add('p','Enter up to eight counts from 0 to 99, separated by commas. Try a list containing zero, a longer list and an empty list. Predict the total before you trace it.');
     const field = add('input','',add('label','Pickup counts in order'));
@@ -415,6 +420,7 @@
       field.removeAttribute('aria-invalid');
       showRows();
       tell(message);
+      discuss();
     }
     function showRows() {
       renderFigure({kind:'table',caption:'Pickup loop trace',rowHeaders:true,
@@ -444,6 +450,7 @@
       if (!counts.length) tell('The list is empty. The loop ran zero times and returned 0.');
       else if (end === counts.length) tell('Processed '+end+' of '+counts.length+' slots. The loop returns '+total+'.');
       else tell('Slot '+end+' adds '+counts[end-1]+'. The running total is '+total+'.');
+      discuss({kind:'trace',length:counts.length,visited:end,total,added:counts[end-1]});
     }
     button('Trace one slot',() => trace(false));
     button('Run remaining slots',() => trace(true));
@@ -587,10 +594,21 @@
     const output = document.createElement('p');
     output.setAttribute('role','status');
     const tell = text => { output.textContent = text; };
-    if (cueLogic) {
-      cueLogicExperiment(add,button,tell);
-    } else if (pickupTrace) {
-      pickupTraceExperiment(add,button,tell);
+    if (cueLogic || pickupTrace) {
+      const discussButton = document.createElement('button');
+      discussButton.id = 'discuss-computing-run';
+      discussButton.type = 'button';
+      discussButton.textContent = 'Discuss this run with my teacher';
+      const discuss = observation => {
+        discussButton.hidden = !observation;
+        discussButton.onclick = observation ? () => {
+          document.dispatchEvent(new CustomEvent('studio:computing-run',{detail:observation}));
+        } : null;
+      };
+      discuss();
+      (cueLogic ? cueLogicExperiment : pickupTraceExperiment)(add,button,tell,discuss);
+      panel.append(output,discussButton);
+      return;
     } else if (cueTest || priorityTest) {
       theatreExperiment(add,button,tell,priorityTest);
     } else if (capacityTest) {
