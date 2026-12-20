@@ -352,6 +352,108 @@
     };
     update();
   }
+  function theatreExperiment(add,button,tell,priority) {
+    add('summary',priority ? 'Repair the cue priority' : 'Run the cue tests');
+    add('p',priority ? 'The Paused flag should take priority. Start with Ready checked first. Run a case, change the branch order, then check the same inputs again.' :
+      'Predict both outputs before running a case. The intended rule uses OR. The faulty rule uses AND. Find every case that exposes the fault.');
+    const cases = [[false,false],[false,true],[true,false],[true,true]];
+    const results = new Map();
+    const state = on => on ? 'On' : 'Off';
+    const cue = on => on ? 'Run cue' : 'Keep cue off';
+    const select = add('select','',add('label','Test inputs'));
+    const flags = priority ? ['Paused','Ready'] : ['Advance button','Timer'];
+    for (const [index,[first,second]] of cases.entries()) {
+      select.add(new Option(flags[0]+' '+state(first)+', '+flags[1].toLowerCase()+' '+state(second),String(index)));
+    }
+
+    let order;
+    if (priority) {
+      order = add('select','',add('label','Branch order'));
+      order.add(new Option('Check Ready first','ready'));
+      order.add(new Option('Check Paused first','paused'));
+      order.onchange = () => {
+        results.clear();
+        drawCases();
+        tell('Branch order changed. Rerun the same inputs to check this version.');
+      };
+    }
+    function evaluateCase(index) {
+      const [first,second] = cases[index];
+      const intended = priority ? ['WAIT','READY','PAUSED','PAUSED'][index] : cue(first || second);
+      let actual = cue(first && second);
+      if (priority) {
+        const checks = order.value === 'paused' ? [[first,'PAUSED'],[second,'READY']] :
+          [[second,'READY'],[first,'PAUSED']];
+        actual = checks.find(([active])=>active)?.[1] || 'WAIT';
+      }
+      const matches = intended === actual;
+      results.set(index,[intended,actual,matches ? 'Agree' : 'Fault detected']);
+      return {intended,actual,matches};
+    }
+
+    const run = button('Run this case',() => {
+      const {intended,actual,matches} = evaluateCase(Number(select.value));
+      drawCases();
+      tell(select.selectedOptions[0].text+'. Intended result. '+intended+'. '+(priority ? 'Selected rule. ' : 'Faulty result. ')+actual+
+        '. '+(matches ? 'The outputs agree.' : 'This case exposes the fault.')+' Tested '+results.size+' of four cases.');
+    });
+    run.setAttribute('aria-controls','cue-test-results');
+    if (priority) button('Run all cases',() => {
+      const fails = cases.map((_,index)=>evaluateCase(index)).filter(result=>!result.matches).length;
+      drawCases();
+      tell('Tested all four cases. '+(fails ? fails+' case disagrees with the intended rule.' :
+        'Every displayed status matches the intended rule.'));
+    });
+    button('Clear test results',() => {
+      results.clear();
+      select.selectedIndex = 0;
+      drawCases();
+      tell('Test results cleared. Choose a case to run.');
+    });
+    const table = add('div','');
+    table.id = 'cue-test-results';
+    function drawCases() {
+      const outputs = priority ? ['Intended status','Selected rule'] : ['Intended OR','Faulty AND'];
+      renderFigure({
+        kind:'table',caption:priority ? 'Priority test record' : 'Cue test record',columns:[...flags,...outputs,'Result'],
+        rows:cases.map(([first,second],index) =>
+          [state(first),state(second),...(results.get(index) || ['—','—','Untested'])])
+      },table);
+    }
+    drawCases();
+  }
+
+  function capacityExperiment(add,button,tell) {
+    add('summary','Test the procedures separately and together');
+    add('p','Sum bags takes the pickup list. Check space takes a total and a capacity. Test each procedure on its own, then run them together.');
+    const lists = [[],[2,4],[2,0,4,1],[1,3,5]];
+    const list = add('select','',add('label','Pickup counts for Sum bags'));
+    for (const [index,counts] of lists.entries()) {
+      list.add(new Option(counts.length ? counts.join(', ') : 'No pickup slots',String(index)));
+    }
+    list.selectedIndex = 1;
+    function numbers(label,values,initial) {
+      const field = add('select','',add('label',label));
+      for (const value of values) field.add(new Option(String(value),String(value)));
+      field.value = String(initial);
+      return field;
+    }
+    const direct = numbers('Direct total for Check space',[0,4,6,7,9],7);
+    const capacity = numbers('Cart capacity',[0,3,6,7,9],6);
+    for (const control of [list,direct,capacity]) control.onchange = () => tell('');
+    const sumBags = counts => counts.reduce((total,count)=>total+count,0);
+    const checkSpace = (total,limit) => total<=limit ? 'Fits' : 'Extra cart';
+    const totalForList = () => sumBags(lists[Number(list.value)]);
+    const capacityResult = total => 'Check space receives '+total+' bags and a capacity of '+capacity.value+
+      '. It returns '+checkSpace(total,Number(capacity.value))+'.';
+    button('Run Sum bags',() => tell('Sum bags returns '+totalForList()+' bags.'));
+    button('Run Check space',() => tell(capacityResult(Number(direct.value))));
+    button('Run both procedures',() => {
+      const total = totalForList();
+      tell('Sum bags returns '+total+' bags. '+capacityResult(total));
+    });
+  }
+
   // Each experiment uses only example data. Replacing the controls clears
   // the exercise on retry, lesson change and notebook switch.
   function computingExperiment() {
@@ -361,8 +463,10 @@
     panel.open = false;
     const course = currentCourse();
     const cueTest = course.id === 'england-ks4-theatre-cues' && currentStep === 1;
+    const priorityTest = course.id === 'england-ks4-theatre-cues' && currentStep === 2;
+    const capacityTest = course.id === 'us-ks4-library-pickup' && currentStep === 1;
     const pickupTest = course.id === 'us-ks4-library-pickup' && currentStep === 2;
-    if (!cueTest && !pickupTest &&
+    if (!cueTest && !priorityTest && !capacityTest && !pickupTest &&
         !['england-ks2-computing','us-ks2-computing','england-ks3-computing','us-ks3-computing'].includes(course.id)) return;
     panel.hidden = false;
     function add(tag,text,parent = panel) {
@@ -380,44 +484,10 @@
     const output = document.createElement('p');
     output.setAttribute('role','status');
     const tell = text => { output.textContent = text; };
-    if (cueTest) {
-      add('summary','Run the cue tests');
-      add('p','Predict both outputs before running a case. The intended rule uses OR. The faulty rule uses AND. Find every case that exposes the fault.');
-      const cases = [[false,false],[false,true],[true,false],[true,true]];
-      const results = new Map();
-      const state = on => on ? 'On' : 'Off';
-      const cue = on => on ? 'Run cue' : 'Keep cue off';
-      const select = add('select','',add('label','Test inputs'));
-      for (const [index,[advance,timer]] of cases.entries()) {
-        select.add(new Option('Advance button '+state(advance)+', timer '+state(timer),String(index)));
-      }
-      const run = button('Run this case',() => {
-        const index = Number(select.value);
-        const [advance,timer] = cases[index];
-        const intended = advance || timer;
-        const faulty = advance && timer;
-        results.set(index,[cue(intended),cue(faulty),intended === faulty ? 'Agree' : 'Fault detected']);
-        drawCases();
-        tell(select.selectedOptions[0].text+'. Intended result. '+cue(intended)+'. Faulty result. '+cue(faulty)+
-          '. '+(intended === faulty ? 'The outputs agree.' : 'This case exposes the fault.')+' Tested '+results.size+' of four cases.');
-      });
-      run.setAttribute('aria-controls','cue-test-results');
-      button('Clear test results',() => {
-        results.clear();
-        select.selectedIndex = 0;
-        drawCases();
-        tell('Test results cleared. Choose a case to run.');
-      });
-      const table = add('div','');
-      table.id = 'cue-test-results';
-      function drawCases() {
-        renderFigure({
-          kind:'table',caption:'Cue test record',columns:['Advance button','Timer','Intended OR','Faulty AND','Result'],
-          rows:cases.map(([advance,timer],index) =>
-            [state(advance),state(timer),...(results.get(index) || ['—','—','Untested'])])
-        },table);
-      }
-      drawCases();
+    if (cueTest || priorityTest) {
+      theatreExperiment(add,button,tell,priorityTest);
+    } else if (capacityTest) {
+      capacityExperiment(add,button,tell);
     } else if (pickupTest) {
       add('summary','Test the pickup planner');
       add('p','The cart holds 7 bags. Change the pickup counts to test the validation. Leave a slot empty to represent a missing count.');

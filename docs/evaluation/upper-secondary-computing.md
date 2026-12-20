@@ -38,3 +38,16 @@ These activities run fixed implementations on example inputs. The coverage map l
 | --- | --- |
 | Open-Lesson-Studio-offline.zip | `da6252302c9ed7964cca566a8fe2078ec2667eec9dd19a5a1760cf1babb4dfb1` |
 | Spoken-Classroom.zip | `26271f44c1a685bf35d937df8385513d8c39fdcf6e975bad5a28664103a90284` |
+
+## Repair branch priority and compose two procedures
+
+In England’s **Repair a priority rule** lesson, learners run a case with both flags on, change which condition is checked first, and rerun all four cases. With Ready checked first, only the case with both flags on disagrees with the intended policy. Checking Paused first gives WAIT, READY, PAUSED and PAUSED for the four rows. Changing the order clears the old results and keeps the selected input available for a direct comparison.
+
+In California’s **Reuse the capacity check** lesson, learners run **Sum bags** on its own and **Check space** with an independently selected total. **Run both procedures** passes the returned sum to the same capacity check. A direct test of seven bags against a six-bag limit needs the extra cart, while a list that sums to six fits exactly. The sum was checked with empty, two-, three- and four-slot lists.
+
+All four upper-secondary computing labs passed keyboard checks in both extracted downloads at 320 CSS pixels and 200 percent text. Running tests preserved working notes and review state. Restarting the lesson activity cleared its test state. Orca requested the outcomes from both branch orders and from the separate and combined capacity calls. The 225 Node tests, catalogue, media inventory and both archive inventories passed. Physical Android and independent learner observations remain open for these labs.
+
+| Download from this rehearsal | SHA-256 |
+| --- | --- |
+| Open-Lesson-Studio-offline.zip | `ac4a7afc4a58e3788256158aad4dda2d7b6653c9c4d85a68ea0ea1220894ac0d` |
+| Spoken-Classroom.zip | `cf049a1c491f0b765a17c151e6e2598535748644c92f4e83ae180d3a3c8a13ec` |
