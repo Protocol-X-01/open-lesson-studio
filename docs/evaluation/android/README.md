@@ -1,5 +1,7 @@
 # Android rehearsals
 
+The `a2512a7` phone check covers Robin’s rhythm and early Physics narration in Chrome, as well as installed ARM64 test APK readback and native rhythm playback. [Physical handset check](physical-rhythm-a2512a7.md)
+
 The `2d19889` rehearsal reproduces the unsigned packages and checks Robin’s drawing, the association lesson and local backup exclusion on offline Android 16. [Rhythm, association and backup rehearsal](rhythm-association-2d19889.md)
 
 The `bb79ef9` rehearsal checks Robin’s earlier drawing playback and the school poll activity on offline Android 16. [Rhythm and poll rehearsal](rhythm-and-poll-bb79ef9.md)
