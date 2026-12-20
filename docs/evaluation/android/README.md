@@ -1,5 +1,7 @@
 # Android rehearsals
 
+The `0973919` rehearsal reproduces the unsigned packages and checks regional probability coaching and the California simulator on offline Android 16. [Regional probability on Android](probability-0973919.md)
+
 The `a2512a7` phone check covers Robin’s rhythm and early Physics narration in Chrome, as well as installed ARM64 test APK readback and native rhythm playback. [Physical handset check](physical-rhythm-a2512a7.md)
 
 The `a2512a7` unsigned rehearsal reproduces both Android packages and checks Robin’s dialogue and drawing on offline Android 16 with 16 KB pages. [Exact Android rehearsal](rhythm-a2512a7.md)
