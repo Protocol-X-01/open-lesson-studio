@@ -8483,6 +8483,3270 @@
       "source": "f34445bf9c54fc631df065ea9d04a13f614aa7ae0c0c91436500d48c2e938b0c",
       "locale": "en-US",
       "sha256": "e5d3f8079d3b19dbbb3cde2118c7181c3911b2f6967dc8f303a68420f1458c4c"
+    },
+    "story__tap-on-the-tin__title__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "4fd32092e8112c3fba6f7b6256bf1e0737d4316c47040b545b1e575b7349f860",
+      "locale": "en-GB",
+      "sha256": "ee1e5c9d5f33482a4ef4070fea5aef0d97c8d8cf1f0f31a9f7d3664703452080"
+    },
+    "story__tap-on-the-tin__title__maya__en-us": {
+      "teacher": "Maya",
+      "source": "4fd32092e8112c3fba6f7b6256bf1e0737d4316c47040b545b1e575b7349f860",
+      "locale": "en-US",
+      "sha256": "f03db13106fde52e04797bd0d1da8fde282c72b6e2b2d8469071f98b8057afc1"
+    },
+    "story__tap-on-the-tin__title__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "4fd32092e8112c3fba6f7b6256bf1e0737d4316c47040b545b1e575b7349f860",
+      "locale": "en-GB",
+      "sha256": "f69f3ff3146ef088476be14bdbf6fdcc85a66d0470095df41da79d7c5ac3129e"
+    },
+    "story__tap-on-the-tin__title__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "4fd32092e8112c3fba6f7b6256bf1e0737d4316c47040b545b1e575b7349f860",
+      "locale": "en-US",
+      "sha256": "13b79f57840c4143ab8d392aaabe4cb24feb1a6749a8cd5c39ad934be0f2ab8a"
+    },
+    "story__tap-on-the-tin__title__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "4fd32092e8112c3fba6f7b6256bf1e0737d4316c47040b545b1e575b7349f860",
+      "locale": "en-GB",
+      "sha256": "f407f6ea9e47276b830bbb6e0c5b633cd0cd6bf509a81b15c6547efcbeefbe38"
+    },
+    "story__tap-on-the-tin__title__anika__en-us": {
+      "teacher": "Anika",
+      "source": "4fd32092e8112c3fba6f7b6256bf1e0737d4316c47040b545b1e575b7349f860",
+      "locale": "en-US",
+      "sha256": "e9286fd1adc982f72d6e96006a8fb17afd28a76eaa010f4f19a8f5dc072212b1"
+    },
+    "story__tap-on-the-tin__title__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "4fd32092e8112c3fba6f7b6256bf1e0737d4316c47040b545b1e575b7349f860",
+      "locale": "en-GB",
+      "sha256": "e9c5c8890e1453b743ac67f5bc4cf3e674716964deb5546cb01104a431e8156d"
+    },
+    "story__tap-on-the-tin__title__robin__en-us": {
+      "teacher": "Robin",
+      "source": "4fd32092e8112c3fba6f7b6256bf1e0737d4316c47040b545b1e575b7349f860",
+      "locale": "en-US",
+      "sha256": "8d6f787760cb318214efec598bfb780ec7d86d155fc87b1c07e78d3d7d4126b6"
+    },
+    "story__tap-on-the-tin__title__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "4fd32092e8112c3fba6f7b6256bf1e0737d4316c47040b545b1e575b7349f860",
+      "locale": "en-GB",
+      "sha256": "5e07e1d5d68649ff8372eaabc68d1b789820447c0c252e2ef2dda9ec2722a31b"
+    },
+    "story__tap-on-the-tin__title__samira__en-us": {
+      "teacher": "Samira",
+      "source": "4fd32092e8112c3fba6f7b6256bf1e0737d4316c47040b545b1e575b7349f860",
+      "locale": "en-US",
+      "sha256": "cc3b3a029dc28bc6440d99a27296bcf55dcdcffec963edbdccc3f461fe1dc30e"
+    },
+    "story__tap-on-the-tin__title__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "4fd32092e8112c3fba6f7b6256bf1e0737d4316c47040b545b1e575b7349f860",
+      "locale": "en-GB",
+      "sha256": "3bfe2808ad625518bd873589058f9418b1e171b80fdf63e39abb960624c73aa2"
+    },
+    "story__tap-on-the-tin__title__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "4fd32092e8112c3fba6f7b6256bf1e0737d4316c47040b545b1e575b7349f860",
+      "locale": "en-US",
+      "sha256": "fe201b588218f4aef6c9c43532105a146b5794a99d59e88880099cfeb6221fa7"
+    },
+    "story__tap-on-the-tin__title__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "4fd32092e8112c3fba6f7b6256bf1e0737d4316c47040b545b1e575b7349f860",
+      "locale": "en-GB",
+      "sha256": "3f91dbb0a315b4677eedc05841fe9a95270121fa95a48278736c5d24b8be2e06"
+    },
+    "story__tap-on-the-tin__title__alex__en-us": {
+      "teacher": "Alex",
+      "source": "4fd32092e8112c3fba6f7b6256bf1e0737d4316c47040b545b1e575b7349f860",
+      "locale": "en-US",
+      "sha256": "0b39be2c2330881d0daf2517ab413befe9ddd7fd11f155bfe055a516eb992ef5"
+    },
+    "story__tap-on-the-tin__title__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "4fd32092e8112c3fba6f7b6256bf1e0737d4316c47040b545b1e575b7349f860",
+      "locale": "en-GB",
+      "sha256": "27e1c33c9ae61a7ee649924866da9dd5480104583dc912d257642d96dc1b3eef"
+    },
+    "story__tap-on-the-tin__title__elena__en-us": {
+      "teacher": "Elena",
+      "source": "4fd32092e8112c3fba6f7b6256bf1e0737d4316c47040b545b1e575b7349f860",
+      "locale": "en-US",
+      "sha256": "fd88ea23f6dabcb9e56f009d903c9a40f125f90b97399f6cf6f475148438adba"
+    },
+    "story__tap-on-the-tin__part-0__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "6142bc2d2ec309950d4c2576ec6037fbc435afa4b2912cfc7dd040529994418d",
+      "locale": "en-GB",
+      "sha256": "d0d7a3ed76f85aef124dd01187bdf49f3bf43a84d466449d43fd4d8b0f4aed6f"
+    },
+    "story__tap-on-the-tin__part-0__maya__en-us": {
+      "teacher": "Maya",
+      "source": "6142bc2d2ec309950d4c2576ec6037fbc435afa4b2912cfc7dd040529994418d",
+      "locale": "en-US",
+      "sha256": "8df87627e521a6c46eba35d44e84d32e553f3dbf94b323e31b6ff00006f57293"
+    },
+    "story__tap-on-the-tin__part-0__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "6142bc2d2ec309950d4c2576ec6037fbc435afa4b2912cfc7dd040529994418d",
+      "locale": "en-GB",
+      "sha256": "d9a9f91d0e4ef8718bc09cdc142415a47851f7f2b3027367841e14d751e92c91"
+    },
+    "story__tap-on-the-tin__part-0__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "6142bc2d2ec309950d4c2576ec6037fbc435afa4b2912cfc7dd040529994418d",
+      "locale": "en-US",
+      "sha256": "1b437a667ccf8a694d4161757e244c8b21e1478c87dd635957cceda39c4e6deb"
+    },
+    "story__tap-on-the-tin__part-0__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "6142bc2d2ec309950d4c2576ec6037fbc435afa4b2912cfc7dd040529994418d",
+      "locale": "en-GB",
+      "sha256": "16537185508a7fc4aa1b9a0d077a5dce2b4707cbca5561eb1166528da2c16efe"
+    },
+    "story__tap-on-the-tin__part-0__anika__en-us": {
+      "teacher": "Anika",
+      "source": "6142bc2d2ec309950d4c2576ec6037fbc435afa4b2912cfc7dd040529994418d",
+      "locale": "en-US",
+      "sha256": "98b1e9fc2f2e387f004e3e5b2e7b2270eb798dd514ca56b841d47149e257b27f"
+    },
+    "story__tap-on-the-tin__part-0__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "6142bc2d2ec309950d4c2576ec6037fbc435afa4b2912cfc7dd040529994418d",
+      "locale": "en-GB",
+      "sha256": "36748f7b05902f067502f9fbb06281042ed3e0d3f16455fbdff36b8664b0a428"
+    },
+    "story__tap-on-the-tin__part-0__robin__en-us": {
+      "teacher": "Robin",
+      "source": "6142bc2d2ec309950d4c2576ec6037fbc435afa4b2912cfc7dd040529994418d",
+      "locale": "en-US",
+      "sha256": "1482a39ee835a051b60de7923b4c0a7268fa1d16269e403e365042cfa8e27253"
+    },
+    "story__tap-on-the-tin__part-0__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "6142bc2d2ec309950d4c2576ec6037fbc435afa4b2912cfc7dd040529994418d",
+      "locale": "en-GB",
+      "sha256": "7a959f3c4206f967f4fef90ff1a17014c3becfdc9ca242c62518bd2dbb8fbdf3"
+    },
+    "story__tap-on-the-tin__part-0__samira__en-us": {
+      "teacher": "Samira",
+      "source": "6142bc2d2ec309950d4c2576ec6037fbc435afa4b2912cfc7dd040529994418d",
+      "locale": "en-US",
+      "sha256": "7a1cf8a7e9e4ef08532b45fa5ade4cfb50bf48ea0c9b707da1afcb2509efee80"
+    },
+    "story__tap-on-the-tin__part-0__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "6142bc2d2ec309950d4c2576ec6037fbc435afa4b2912cfc7dd040529994418d",
+      "locale": "en-GB",
+      "sha256": "5bd986ea7050d0728856fb351488d63c0fcfebe69c399dc5579a1b053b1a94eb"
+    },
+    "story__tap-on-the-tin__part-0__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "6142bc2d2ec309950d4c2576ec6037fbc435afa4b2912cfc7dd040529994418d",
+      "locale": "en-US",
+      "sha256": "8ed1720ee57c8ca0c4139fa76fa1e1df9d97376ed0c1f20263a37c86d3801e76"
+    },
+    "story__tap-on-the-tin__part-0__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "6142bc2d2ec309950d4c2576ec6037fbc435afa4b2912cfc7dd040529994418d",
+      "locale": "en-GB",
+      "sha256": "1fc1f5e6ce33822429b2a5b093b3030a728109827fdd1e5570ad440399b1bd97"
+    },
+    "story__tap-on-the-tin__part-0__alex__en-us": {
+      "teacher": "Alex",
+      "source": "6142bc2d2ec309950d4c2576ec6037fbc435afa4b2912cfc7dd040529994418d",
+      "locale": "en-US",
+      "sha256": "e9433e1f47eeb4bf1ce0fd8c2ccddcc8029c750bdabd03ac9f387a152aa4d94a"
+    },
+    "story__tap-on-the-tin__part-0__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "6142bc2d2ec309950d4c2576ec6037fbc435afa4b2912cfc7dd040529994418d",
+      "locale": "en-GB",
+      "sha256": "1a2c8315834cc19740e7cc84d145fb1e581db95548fad732ad604c7c663a51a2"
+    },
+    "story__tap-on-the-tin__part-0__elena__en-us": {
+      "teacher": "Elena",
+      "source": "6142bc2d2ec309950d4c2576ec6037fbc435afa4b2912cfc7dd040529994418d",
+      "locale": "en-US",
+      "sha256": "c1c048e9bfddeea4d48c1cfadac20e933c08c53b487caf122d874ff2fab22b32"
+    },
+    "story__tap-on-the-tin__part-1__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "76d1532652c0471abd979e5b298fc15d5f28d3174069fde88c4908deb8ba6926",
+      "locale": "en-GB",
+      "sha256": "f201f320358f3efc86f617a02dc2fa3ff2796f9b08e00df2ec781bc3b2e48afb"
+    },
+    "story__tap-on-the-tin__part-1__maya__en-us": {
+      "teacher": "Maya",
+      "source": "76d1532652c0471abd979e5b298fc15d5f28d3174069fde88c4908deb8ba6926",
+      "locale": "en-US",
+      "sha256": "80a331dbc225e35d39284eb7d1ddf9e1ccac8cddeed6037c49686a5b3fc795bc"
+    },
+    "story__tap-on-the-tin__part-1__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "76d1532652c0471abd979e5b298fc15d5f28d3174069fde88c4908deb8ba6926",
+      "locale": "en-GB",
+      "sha256": "61c3f97949c28b3017ea8183daf806db373c8982afa1754b5ec34cb14f23f516"
+    },
+    "story__tap-on-the-tin__part-1__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "76d1532652c0471abd979e5b298fc15d5f28d3174069fde88c4908deb8ba6926",
+      "locale": "en-US",
+      "sha256": "66036def12ffe17a38528ec2b5731189e6866a41101389f8f102e804a36f4ead"
+    },
+    "story__tap-on-the-tin__part-1__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "76d1532652c0471abd979e5b298fc15d5f28d3174069fde88c4908deb8ba6926",
+      "locale": "en-GB",
+      "sha256": "23415cd576480104526afaabd36d576413433405df92616e145bde472b01e091"
+    },
+    "story__tap-on-the-tin__part-1__anika__en-us": {
+      "teacher": "Anika",
+      "source": "76d1532652c0471abd979e5b298fc15d5f28d3174069fde88c4908deb8ba6926",
+      "locale": "en-US",
+      "sha256": "8bae786e1eee340276a25c2ccb9f037cc7eb8a1d0d4ade39e465b61ed56ed5b8"
+    },
+    "story__tap-on-the-tin__part-1__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "76d1532652c0471abd979e5b298fc15d5f28d3174069fde88c4908deb8ba6926",
+      "locale": "en-GB",
+      "sha256": "dd3c35cba13f447bbcd6d176a4925e879a1aa7075a50b15806457618e1987472"
+    },
+    "story__tap-on-the-tin__part-1__robin__en-us": {
+      "teacher": "Robin",
+      "source": "76d1532652c0471abd979e5b298fc15d5f28d3174069fde88c4908deb8ba6926",
+      "locale": "en-US",
+      "sha256": "04f15eb938019bd4252508db9bc59e12b41c80f5d4e663f8405e51e0173fb3d2"
+    },
+    "story__tap-on-the-tin__part-1__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "76d1532652c0471abd979e5b298fc15d5f28d3174069fde88c4908deb8ba6926",
+      "locale": "en-GB",
+      "sha256": "152ed67ad4b294562c15a1d1dbd0c54633523af1404863c989076e835d5efb8b"
+    },
+    "story__tap-on-the-tin__part-1__samira__en-us": {
+      "teacher": "Samira",
+      "source": "76d1532652c0471abd979e5b298fc15d5f28d3174069fde88c4908deb8ba6926",
+      "locale": "en-US",
+      "sha256": "0c776fe34316119e5e0d5f6059b21ebbb9c761e462b0318cfec2698737a2facd"
+    },
+    "story__tap-on-the-tin__part-1__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "76d1532652c0471abd979e5b298fc15d5f28d3174069fde88c4908deb8ba6926",
+      "locale": "en-GB",
+      "sha256": "5f5549078dd07bb347a87cb3a970ba0a58674576f89a93a8b7d01e27d92fb679"
+    },
+    "story__tap-on-the-tin__part-1__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "76d1532652c0471abd979e5b298fc15d5f28d3174069fde88c4908deb8ba6926",
+      "locale": "en-US",
+      "sha256": "eed0be09975d483dc918f590a181491c4900f3d95f8dfbe43198736c69093c23"
+    },
+    "story__tap-on-the-tin__part-1__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "76d1532652c0471abd979e5b298fc15d5f28d3174069fde88c4908deb8ba6926",
+      "locale": "en-GB",
+      "sha256": "b2c23931ecbd9cbc5aeb468b82c024eb1d8ff706d4724d5c12c8fdaadb242c40"
+    },
+    "story__tap-on-the-tin__part-1__alex__en-us": {
+      "teacher": "Alex",
+      "source": "76d1532652c0471abd979e5b298fc15d5f28d3174069fde88c4908deb8ba6926",
+      "locale": "en-US",
+      "sha256": "a82e770ea9ad5c533796eb018110d50ae8f34e29039ed739da4a29157daf5c1a"
+    },
+    "story__tap-on-the-tin__part-1__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "76d1532652c0471abd979e5b298fc15d5f28d3174069fde88c4908deb8ba6926",
+      "locale": "en-GB",
+      "sha256": "fe1ccddef89dee2b3f237308f5b84bd0f2473fb80e50ae62261aa7f33394dbb1"
+    },
+    "story__tap-on-the-tin__part-1__elena__en-us": {
+      "teacher": "Elena",
+      "source": "76d1532652c0471abd979e5b298fc15d5f28d3174069fde88c4908deb8ba6926",
+      "locale": "en-US",
+      "sha256": "90f197d6d58a55911c5f630f73650818bd5be828b7c81b8f0637e212de9f7842"
+    },
+    "story__tap-on-the-tin__part-2__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "f70495041e3e9a4dc7a9b6da4d4d2cd78a149a29f673b84819a09e11f9e7d55b",
+      "locale": "en-GB",
+      "sha256": "171bef73a753898aff504f24884eb44477db28dcb5415817e66c51efa681da4a"
+    },
+    "story__tap-on-the-tin__part-2__maya__en-us": {
+      "teacher": "Maya",
+      "source": "f70495041e3e9a4dc7a9b6da4d4d2cd78a149a29f673b84819a09e11f9e7d55b",
+      "locale": "en-US",
+      "sha256": "7de71ab02b1d029a90616bdbbc6c7120d739d63979944d08ec6c08cb65df4f46"
+    },
+    "story__tap-on-the-tin__part-2__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "f70495041e3e9a4dc7a9b6da4d4d2cd78a149a29f673b84819a09e11f9e7d55b",
+      "locale": "en-GB",
+      "sha256": "e94eb5c8052535f010f31fc619b44d536b7238f3e371ab1bd6f011493e6f356b"
+    },
+    "story__tap-on-the-tin__part-2__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "f70495041e3e9a4dc7a9b6da4d4d2cd78a149a29f673b84819a09e11f9e7d55b",
+      "locale": "en-US",
+      "sha256": "34f7e8334cd1112f2d581a67edd9719614191c7ca2a9ca536d4f36878af22c28"
+    },
+    "story__tap-on-the-tin__part-2__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "f70495041e3e9a4dc7a9b6da4d4d2cd78a149a29f673b84819a09e11f9e7d55b",
+      "locale": "en-GB",
+      "sha256": "b68b0f436b96cd3f6880721f5a050019bea4f98ba7e39d595409ede8614a093f"
+    },
+    "story__tap-on-the-tin__part-2__anika__en-us": {
+      "teacher": "Anika",
+      "source": "f70495041e3e9a4dc7a9b6da4d4d2cd78a149a29f673b84819a09e11f9e7d55b",
+      "locale": "en-US",
+      "sha256": "b5a05675404d6b36b13b69b19c66566bbd147a520ced95b46c8f147e7cc6207d"
+    },
+    "story__tap-on-the-tin__part-2__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "f70495041e3e9a4dc7a9b6da4d4d2cd78a149a29f673b84819a09e11f9e7d55b",
+      "locale": "en-GB",
+      "sha256": "1c00e05d497f94ed39c55f9ea0714f9daa561eebf28d759a9dd817933a8ff893"
+    },
+    "story__tap-on-the-tin__part-2__robin__en-us": {
+      "teacher": "Robin",
+      "source": "f70495041e3e9a4dc7a9b6da4d4d2cd78a149a29f673b84819a09e11f9e7d55b",
+      "locale": "en-US",
+      "sha256": "1fe4566628eace90f22c31552ac3bace759896a0949d6dc727ac8a1a19c5bf09"
+    },
+    "story__tap-on-the-tin__part-2__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "f70495041e3e9a4dc7a9b6da4d4d2cd78a149a29f673b84819a09e11f9e7d55b",
+      "locale": "en-GB",
+      "sha256": "9a25d154e198671fd98f000d53c05a00316f6ccd17474001b805bc26e1dbf2ad"
+    },
+    "story__tap-on-the-tin__part-2__samira__en-us": {
+      "teacher": "Samira",
+      "source": "f70495041e3e9a4dc7a9b6da4d4d2cd78a149a29f673b84819a09e11f9e7d55b",
+      "locale": "en-US",
+      "sha256": "a3949610d018cd647e07c9dfb9ffbc6367378f16685b9a957aaf427ea3f74e8c"
+    },
+    "story__tap-on-the-tin__part-2__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "f70495041e3e9a4dc7a9b6da4d4d2cd78a149a29f673b84819a09e11f9e7d55b",
+      "locale": "en-GB",
+      "sha256": "aa3d3f300c0d58e67f29dc2806a9d9293e3227a387284ad19192fbbdc4c094da"
+    },
+    "story__tap-on-the-tin__part-2__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "f70495041e3e9a4dc7a9b6da4d4d2cd78a149a29f673b84819a09e11f9e7d55b",
+      "locale": "en-US",
+      "sha256": "8cd9efa428a17f7e6e85a7ef0ab3ae160a0e7288e606698aaeb2b072df44124a"
+    },
+    "story__tap-on-the-tin__part-2__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "f70495041e3e9a4dc7a9b6da4d4d2cd78a149a29f673b84819a09e11f9e7d55b",
+      "locale": "en-GB",
+      "sha256": "d72488dc354d807bd0cde3e8446584cd5ef789682cd8ba73698a0faed2afbc9b"
+    },
+    "story__tap-on-the-tin__part-2__alex__en-us": {
+      "teacher": "Alex",
+      "source": "f70495041e3e9a4dc7a9b6da4d4d2cd78a149a29f673b84819a09e11f9e7d55b",
+      "locale": "en-US",
+      "sha256": "d159c55ff44fe56d01fee0b3e7d232f677259011b7fd9d2fbdc776dc1ff0fcd7"
+    },
+    "story__tap-on-the-tin__part-2__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "f70495041e3e9a4dc7a9b6da4d4d2cd78a149a29f673b84819a09e11f9e7d55b",
+      "locale": "en-GB",
+      "sha256": "3abfdf2eaa65880267274db6eca7ceb66146c5260406377f657fb76e9d11cd99"
+    },
+    "story__tap-on-the-tin__part-2__elena__en-us": {
+      "teacher": "Elena",
+      "source": "f70495041e3e9a4dc7a9b6da4d4d2cd78a149a29f673b84819a09e11f9e7d55b",
+      "locale": "en-US",
+      "sha256": "dfa6e6a52a64e67dbc67a1b15d9d547b91e92ad1e1ba092787c7b225a3269f15"
+    },
+    "story__tap-on-the-tin__part-3__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "9cd077fdf5ebd26938520da2a0bd9687bcd383b6ff5aa4cb95924dfae49e2e38",
+      "locale": "en-GB",
+      "sha256": "29c04d092ead4b68999ed7c503f584ddfbe34e1bc9d984bcef80442de0dea6c0"
+    },
+    "story__tap-on-the-tin__part-3__maya__en-us": {
+      "teacher": "Maya",
+      "source": "9cd077fdf5ebd26938520da2a0bd9687bcd383b6ff5aa4cb95924dfae49e2e38",
+      "locale": "en-US",
+      "sha256": "98882396b567126b2841074d16da74c23d53980a922497bc62c600ce70cddc50"
+    },
+    "story__tap-on-the-tin__part-3__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "9cd077fdf5ebd26938520da2a0bd9687bcd383b6ff5aa4cb95924dfae49e2e38",
+      "locale": "en-GB",
+      "sha256": "45080aacfe917d3b1ee1624dee7c0952c27f76661c2b133afb7c92e6fc6c4e67"
+    },
+    "story__tap-on-the-tin__part-3__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "9cd077fdf5ebd26938520da2a0bd9687bcd383b6ff5aa4cb95924dfae49e2e38",
+      "locale": "en-US",
+      "sha256": "1b7eefd7c61931faf2fa2016f0422db246513a0eb97bf0edfaf2c1aea6b66f03"
+    },
+    "story__tap-on-the-tin__part-3__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "9cd077fdf5ebd26938520da2a0bd9687bcd383b6ff5aa4cb95924dfae49e2e38",
+      "locale": "en-GB",
+      "sha256": "9266a380961b5cfe6c1b0e7152a896772611c67af4e1c0ad08fd683fe2b162c0"
+    },
+    "story__tap-on-the-tin__part-3__anika__en-us": {
+      "teacher": "Anika",
+      "source": "9cd077fdf5ebd26938520da2a0bd9687bcd383b6ff5aa4cb95924dfae49e2e38",
+      "locale": "en-US",
+      "sha256": "ebe5ba4ac2b0aab716b3afff5c0b3f09be658c1717a4d32ae2c0a58408a9fa19"
+    },
+    "story__tap-on-the-tin__part-3__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "9cd077fdf5ebd26938520da2a0bd9687bcd383b6ff5aa4cb95924dfae49e2e38",
+      "locale": "en-GB",
+      "sha256": "531fc293591c53fae0248aaaaa4fa5ccad2773e96e3d26cbfaabbb04891be592"
+    },
+    "story__tap-on-the-tin__part-3__robin__en-us": {
+      "teacher": "Robin",
+      "source": "9cd077fdf5ebd26938520da2a0bd9687bcd383b6ff5aa4cb95924dfae49e2e38",
+      "locale": "en-US",
+      "sha256": "11ad624d870ec0da7acdb969b82af15b99feace38fc49c1487485b3230d79226"
+    },
+    "story__tap-on-the-tin__part-3__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "9cd077fdf5ebd26938520da2a0bd9687bcd383b6ff5aa4cb95924dfae49e2e38",
+      "locale": "en-GB",
+      "sha256": "f6a42363ece313ef93f82490967d6dc18185ea7181cb50dc1b50dc6accb324c5"
+    },
+    "story__tap-on-the-tin__part-3__samira__en-us": {
+      "teacher": "Samira",
+      "source": "9cd077fdf5ebd26938520da2a0bd9687bcd383b6ff5aa4cb95924dfae49e2e38",
+      "locale": "en-US",
+      "sha256": "d84e08456cfa39e726f7dd6261154d59474e9adc204dc73fecf56a69530cae67"
+    },
+    "story__tap-on-the-tin__part-3__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "9cd077fdf5ebd26938520da2a0bd9687bcd383b6ff5aa4cb95924dfae49e2e38",
+      "locale": "en-GB",
+      "sha256": "4c98b39e2295bb618c57ebbfcf8d867cfc50ec08f351113cd62c3899501bb961"
+    },
+    "story__tap-on-the-tin__part-3__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "9cd077fdf5ebd26938520da2a0bd9687bcd383b6ff5aa4cb95924dfae49e2e38",
+      "locale": "en-US",
+      "sha256": "41dca5b9dd1d3eb48b5bd2c140aef3f8e0a523deb5eb26bb17870355865574ad"
+    },
+    "story__tap-on-the-tin__part-3__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "9cd077fdf5ebd26938520da2a0bd9687bcd383b6ff5aa4cb95924dfae49e2e38",
+      "locale": "en-GB",
+      "sha256": "25b02d0774040f77ad2c9c7f711a7daed15f1a1a06845c63bcae4beb5597263f"
+    },
+    "story__tap-on-the-tin__part-3__alex__en-us": {
+      "teacher": "Alex",
+      "source": "9cd077fdf5ebd26938520da2a0bd9687bcd383b6ff5aa4cb95924dfae49e2e38",
+      "locale": "en-US",
+      "sha256": "a831765dbaf975493fa5fab30c598788ca4f08d02bf762806923601cd7514424"
+    },
+    "story__tap-on-the-tin__part-3__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "9cd077fdf5ebd26938520da2a0bd9687bcd383b6ff5aa4cb95924dfae49e2e38",
+      "locale": "en-GB",
+      "sha256": "a4433efb17e4e2fe5bd673366d87a26ce0c193260b6bc67c76782fb4ad65c0aa"
+    },
+    "story__tap-on-the-tin__part-3__elena__en-us": {
+      "teacher": "Elena",
+      "source": "9cd077fdf5ebd26938520da2a0bd9687bcd383b6ff5aa4cb95924dfae49e2e38",
+      "locale": "en-US",
+      "sha256": "bd4ee1368f7259d1e5d690c4aa53880c99bcb65ba70dbfee753e126010f04b3f"
+    },
+    "story__tap-on-the-tin__question__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "2638a2fa5f80fdf24cf5c4c480e1c3fc83619b43ba0b0004b229d2b33bff45d1",
+      "locale": "en-GB",
+      "sha256": "20d2866e7991644c4628b63a83b2923c3a6c56ea6835a88efd428c4923eb60a5"
+    },
+    "story__tap-on-the-tin__question__maya__en-us": {
+      "teacher": "Maya",
+      "source": "2638a2fa5f80fdf24cf5c4c480e1c3fc83619b43ba0b0004b229d2b33bff45d1",
+      "locale": "en-US",
+      "sha256": "518830b21f9c3a823bc82f206d398bb3a06e98752f36e909937caa2f55b77368"
+    },
+    "story__tap-on-the-tin__question__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "2638a2fa5f80fdf24cf5c4c480e1c3fc83619b43ba0b0004b229d2b33bff45d1",
+      "locale": "en-GB",
+      "sha256": "becc1d10924b02ccd401dd262809b5dacc8983da66539033d241efee21a3083f"
+    },
+    "story__tap-on-the-tin__question__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "2638a2fa5f80fdf24cf5c4c480e1c3fc83619b43ba0b0004b229d2b33bff45d1",
+      "locale": "en-US",
+      "sha256": "2823fe04ce1c9e5e242c0ea6e3cbf8e09a9f9c5513cba6015ef786b488d32c74"
+    },
+    "story__tap-on-the-tin__question__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "2638a2fa5f80fdf24cf5c4c480e1c3fc83619b43ba0b0004b229d2b33bff45d1",
+      "locale": "en-GB",
+      "sha256": "78236af258d1266ed9acc34a00df0744de760af56979859cb8ade678279f4da7"
+    },
+    "story__tap-on-the-tin__question__anika__en-us": {
+      "teacher": "Anika",
+      "source": "2638a2fa5f80fdf24cf5c4c480e1c3fc83619b43ba0b0004b229d2b33bff45d1",
+      "locale": "en-US",
+      "sha256": "e9818d5aaa82fd0371ac1618a9a0d2580069edfd3272dabc22ce0670e5a43a47"
+    },
+    "story__tap-on-the-tin__question__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "2638a2fa5f80fdf24cf5c4c480e1c3fc83619b43ba0b0004b229d2b33bff45d1",
+      "locale": "en-GB",
+      "sha256": "7ccb627e1deb5a52c97a72de7318878371efca08b5f0cf91654e5cde40016cdd"
+    },
+    "story__tap-on-the-tin__question__robin__en-us": {
+      "teacher": "Robin",
+      "source": "2638a2fa5f80fdf24cf5c4c480e1c3fc83619b43ba0b0004b229d2b33bff45d1",
+      "locale": "en-US",
+      "sha256": "4138418737bcaca886ab8b187ae041ca1ddc860953a186d960421b5858a3976a"
+    },
+    "story__tap-on-the-tin__question__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "2638a2fa5f80fdf24cf5c4c480e1c3fc83619b43ba0b0004b229d2b33bff45d1",
+      "locale": "en-GB",
+      "sha256": "7532e67a2cf69f2ae969f33a4ea40ada05791597cef8d90bbaff25424e4cda2c"
+    },
+    "story__tap-on-the-tin__question__samira__en-us": {
+      "teacher": "Samira",
+      "source": "2638a2fa5f80fdf24cf5c4c480e1c3fc83619b43ba0b0004b229d2b33bff45d1",
+      "locale": "en-US",
+      "sha256": "b63bcd86d0634fb83b31a723ea5e6f0b68825f1f3d23edd3abad855997f24842"
+    },
+    "story__tap-on-the-tin__question__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "2638a2fa5f80fdf24cf5c4c480e1c3fc83619b43ba0b0004b229d2b33bff45d1",
+      "locale": "en-GB",
+      "sha256": "0b9f1f12cc02275032f0c27d1518f5d2cdf9ce44213e6f91c5da3ba7f32f8a03"
+    },
+    "story__tap-on-the-tin__question__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "2638a2fa5f80fdf24cf5c4c480e1c3fc83619b43ba0b0004b229d2b33bff45d1",
+      "locale": "en-US",
+      "sha256": "67ee3885466205a36de0d3739a8578f302834e2ed03ce0a501faa3bf005bdd36"
+    },
+    "story__tap-on-the-tin__question__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "2638a2fa5f80fdf24cf5c4c480e1c3fc83619b43ba0b0004b229d2b33bff45d1",
+      "locale": "en-GB",
+      "sha256": "bf0d6f63457b29bef83360e9b927e3f1903767b857bcd1e105cc85fe25a25460"
+    },
+    "story__tap-on-the-tin__question__alex__en-us": {
+      "teacher": "Alex",
+      "source": "2638a2fa5f80fdf24cf5c4c480e1c3fc83619b43ba0b0004b229d2b33bff45d1",
+      "locale": "en-US",
+      "sha256": "972aaade88e881ae70dbd77e9efebac41e3569aa25479febf0f74f695909d600"
+    },
+    "story__tap-on-the-tin__question__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "2638a2fa5f80fdf24cf5c4c480e1c3fc83619b43ba0b0004b229d2b33bff45d1",
+      "locale": "en-GB",
+      "sha256": "ed2688cd03a2862866e9f6b5882b96ff60519ccc602fd52ed7e4e28d99d7a97d"
+    },
+    "story__tap-on-the-tin__question__elena__en-us": {
+      "teacher": "Elena",
+      "source": "2638a2fa5f80fdf24cf5c4c480e1c3fc83619b43ba0b0004b229d2b33bff45d1",
+      "locale": "en-US",
+      "sha256": "a6317aa8d7bbbce8ff515143f920e0ccfecc5053865140a7be716c5e75555d47"
+    },
+    "story__pocket-for-a-pea__title__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "559cb6249ed2045e574e465c6b6e23d248fa5b594fa7571c8b5c200ff2aacf0f",
+      "locale": "en-GB",
+      "sha256": "cbf752e31cf43baf131fbb37e8e4f6840befa3fb843a1feec91013565213de8c"
+    },
+    "story__pocket-for-a-pea__title__maya__en-us": {
+      "teacher": "Maya",
+      "source": "559cb6249ed2045e574e465c6b6e23d248fa5b594fa7571c8b5c200ff2aacf0f",
+      "locale": "en-US",
+      "sha256": "b71b4293ae96175653102478af24e3366457528c6bd73b74d15fb59379ecacc3"
+    },
+    "story__pocket-for-a-pea__title__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "559cb6249ed2045e574e465c6b6e23d248fa5b594fa7571c8b5c200ff2aacf0f",
+      "locale": "en-GB",
+      "sha256": "434c19540b0ff62b90ccea7bf25af4a5b89fb1a1b45a1d6d9ab0e423ef7ddbd9"
+    },
+    "story__pocket-for-a-pea__title__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "559cb6249ed2045e574e465c6b6e23d248fa5b594fa7571c8b5c200ff2aacf0f",
+      "locale": "en-US",
+      "sha256": "6b58bdaf3d693ed095de57db2e66199b38dfd59332829666fd4b2d1c664c0a19"
+    },
+    "story__pocket-for-a-pea__title__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "559cb6249ed2045e574e465c6b6e23d248fa5b594fa7571c8b5c200ff2aacf0f",
+      "locale": "en-GB",
+      "sha256": "feebbc0e3b6898886db70dda428180b47eb8ee499e467cfa1840bdc15b41e208"
+    },
+    "story__pocket-for-a-pea__title__anika__en-us": {
+      "teacher": "Anika",
+      "source": "559cb6249ed2045e574e465c6b6e23d248fa5b594fa7571c8b5c200ff2aacf0f",
+      "locale": "en-US",
+      "sha256": "4d5b5f616520c09b0672072c8852614f7a92f9e2e35f7f10db29f23aa7b7d24e"
+    },
+    "story__pocket-for-a-pea__title__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "559cb6249ed2045e574e465c6b6e23d248fa5b594fa7571c8b5c200ff2aacf0f",
+      "locale": "en-GB",
+      "sha256": "38a3c589d74939e19fddb8573c8a9cbc50fe729ff5881c07d5c958225918e6c0"
+    },
+    "story__pocket-for-a-pea__title__robin__en-us": {
+      "teacher": "Robin",
+      "source": "559cb6249ed2045e574e465c6b6e23d248fa5b594fa7571c8b5c200ff2aacf0f",
+      "locale": "en-US",
+      "sha256": "36c1600c51f29c479478059be37e37b5c0bb88ebc606a2c216696c873181c5d8"
+    },
+    "story__pocket-for-a-pea__title__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "559cb6249ed2045e574e465c6b6e23d248fa5b594fa7571c8b5c200ff2aacf0f",
+      "locale": "en-GB",
+      "sha256": "72c96bf32ad2a92a2c38e0fcd80cb5baa3919ddcc170598aede1a99975ddda63"
+    },
+    "story__pocket-for-a-pea__title__samira__en-us": {
+      "teacher": "Samira",
+      "source": "559cb6249ed2045e574e465c6b6e23d248fa5b594fa7571c8b5c200ff2aacf0f",
+      "locale": "en-US",
+      "sha256": "6281f332b6b0bb63f8277c49eb39e042cae78db5bee436ce36076677ad41f086"
+    },
+    "story__pocket-for-a-pea__title__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "559cb6249ed2045e574e465c6b6e23d248fa5b594fa7571c8b5c200ff2aacf0f",
+      "locale": "en-GB",
+      "sha256": "63d35927dd0b225b26791adea681bee2e099d288173ee29c53770731c04700fe"
+    },
+    "story__pocket-for-a-pea__title__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "559cb6249ed2045e574e465c6b6e23d248fa5b594fa7571c8b5c200ff2aacf0f",
+      "locale": "en-US",
+      "sha256": "502f8344e3c76b4c414678166dfc4b1dd93cfb1b188eca7adaa545934d8a5ed2"
+    },
+    "story__pocket-for-a-pea__title__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "559cb6249ed2045e574e465c6b6e23d248fa5b594fa7571c8b5c200ff2aacf0f",
+      "locale": "en-GB",
+      "sha256": "77f48b33f7bc66660cf070e3c889ec966c60e13c66fd53cc8bf8e817df6241e8"
+    },
+    "story__pocket-for-a-pea__title__alex__en-us": {
+      "teacher": "Alex",
+      "source": "559cb6249ed2045e574e465c6b6e23d248fa5b594fa7571c8b5c200ff2aacf0f",
+      "locale": "en-US",
+      "sha256": "ab932d5268cdfd141c9671d6a611473225b7949d974d80b199d309f1e327449e"
+    },
+    "story__pocket-for-a-pea__title__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "559cb6249ed2045e574e465c6b6e23d248fa5b594fa7571c8b5c200ff2aacf0f",
+      "locale": "en-GB",
+      "sha256": "127123c85e2da05c9614b0367f62f4dfb7db024afd1f7d9d7242a70176b9a7ff"
+    },
+    "story__pocket-for-a-pea__title__elena__en-us": {
+      "teacher": "Elena",
+      "source": "559cb6249ed2045e574e465c6b6e23d248fa5b594fa7571c8b5c200ff2aacf0f",
+      "locale": "en-US",
+      "sha256": "40e4eed75e5ab70bce53bcb377a6d548093d65f909a2fd09d5858d3842eb3de8"
+    },
+    "story__pocket-for-a-pea__part-0__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "6c4ad3d6e27a3f802805e73e6a94be9706ec509000b54654d5f16d1296611f35",
+      "locale": "en-GB",
+      "sha256": "6bd8860d0e8545cbadf26408dd6eb542aa4d811093230aeb967413f5f8135e40"
+    },
+    "story__pocket-for-a-pea__part-0__maya__en-us": {
+      "teacher": "Maya",
+      "source": "6c4ad3d6e27a3f802805e73e6a94be9706ec509000b54654d5f16d1296611f35",
+      "locale": "en-US",
+      "sha256": "7b72aac81113f5cbfa38b02ee473a3758794cb04dd9f64babf8f72732aa62b2c"
+    },
+    "story__pocket-for-a-pea__part-0__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "6c4ad3d6e27a3f802805e73e6a94be9706ec509000b54654d5f16d1296611f35",
+      "locale": "en-GB",
+      "sha256": "6d853895d8161af33402d45376d636361564521f5726be82087f46948537ef86"
+    },
+    "story__pocket-for-a-pea__part-0__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "6c4ad3d6e27a3f802805e73e6a94be9706ec509000b54654d5f16d1296611f35",
+      "locale": "en-US",
+      "sha256": "eb2b864e7006c972798f3265f5f0d20539fe101622e68c5457f46ed81aa8ea9c"
+    },
+    "story__pocket-for-a-pea__part-0__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "6c4ad3d6e27a3f802805e73e6a94be9706ec509000b54654d5f16d1296611f35",
+      "locale": "en-GB",
+      "sha256": "8a771166d6b2ae0be61cb11a52e173f3326e28d33b2057bc2ddbfafc87271469"
+    },
+    "story__pocket-for-a-pea__part-0__anika__en-us": {
+      "teacher": "Anika",
+      "source": "6c4ad3d6e27a3f802805e73e6a94be9706ec509000b54654d5f16d1296611f35",
+      "locale": "en-US",
+      "sha256": "039d848359c1f21ae90dc788afa5ae6da1729cf92760227ff7b263179d4ebbee"
+    },
+    "story__pocket-for-a-pea__part-0__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "6c4ad3d6e27a3f802805e73e6a94be9706ec509000b54654d5f16d1296611f35",
+      "locale": "en-GB",
+      "sha256": "0974fd96d66c79c0eb25e6aae30624bc94b9247675ad85884247571b566a59fa"
+    },
+    "story__pocket-for-a-pea__part-0__robin__en-us": {
+      "teacher": "Robin",
+      "source": "6c4ad3d6e27a3f802805e73e6a94be9706ec509000b54654d5f16d1296611f35",
+      "locale": "en-US",
+      "sha256": "b539fdb73576801450f0dd708a5c8b87bef6fce3b1215044258b03a2a186bf00"
+    },
+    "story__pocket-for-a-pea__part-0__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "6c4ad3d6e27a3f802805e73e6a94be9706ec509000b54654d5f16d1296611f35",
+      "locale": "en-GB",
+      "sha256": "b872f3281b18d064ae869190806775c991aac5c571437b86c5269434e6df9873"
+    },
+    "story__pocket-for-a-pea__part-0__samira__en-us": {
+      "teacher": "Samira",
+      "source": "6c4ad3d6e27a3f802805e73e6a94be9706ec509000b54654d5f16d1296611f35",
+      "locale": "en-US",
+      "sha256": "71da8446311d3700d56321b15024f8c96a7f15301d985b9dc6eb0af15301ce48"
+    },
+    "story__pocket-for-a-pea__part-0__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "6c4ad3d6e27a3f802805e73e6a94be9706ec509000b54654d5f16d1296611f35",
+      "locale": "en-GB",
+      "sha256": "3b4258d998194e8c6e51dc3e322231bcf3a21de2eef48481f706739b7bf345f8"
+    },
+    "story__pocket-for-a-pea__part-0__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "6c4ad3d6e27a3f802805e73e6a94be9706ec509000b54654d5f16d1296611f35",
+      "locale": "en-US",
+      "sha256": "8d167b006632fcfb2fbd7232598b6d0c44cf41abe06f29aaed4b4ae5146d5e23"
+    },
+    "story__pocket-for-a-pea__part-0__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "6c4ad3d6e27a3f802805e73e6a94be9706ec509000b54654d5f16d1296611f35",
+      "locale": "en-GB",
+      "sha256": "f8331826b15ba8595f99e3e4f5befd19c95471a8ed0edbcc6ad3b04a707770cc"
+    },
+    "story__pocket-for-a-pea__part-0__alex__en-us": {
+      "teacher": "Alex",
+      "source": "6c4ad3d6e27a3f802805e73e6a94be9706ec509000b54654d5f16d1296611f35",
+      "locale": "en-US",
+      "sha256": "d9e6f2bedfe36cd2c15fd708b886df792bc6dab37700c8fea5f84e1f21f67467"
+    },
+    "story__pocket-for-a-pea__part-0__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "6c4ad3d6e27a3f802805e73e6a94be9706ec509000b54654d5f16d1296611f35",
+      "locale": "en-GB",
+      "sha256": "2dc4182c560cbcc5f35550e8271182dc780ce9cc675d7d4fa1ab7a6245c21673"
+    },
+    "story__pocket-for-a-pea__part-0__elena__en-us": {
+      "teacher": "Elena",
+      "source": "6c4ad3d6e27a3f802805e73e6a94be9706ec509000b54654d5f16d1296611f35",
+      "locale": "en-US",
+      "sha256": "3e6291ea9ffcff7efdc91b5eac9636b4559af368e119a7db6c36aa3fe3f56c65"
+    },
+    "story__pocket-for-a-pea__part-1__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "d695685179fe9e05e53143ec044bf35102438b9ed25405c63a5ff2bd1405e562",
+      "locale": "en-GB",
+      "sha256": "75cdaf8934f5515bc1dc263c5b256bb04a6b7b16ba11de010163c07a1fd277fb"
+    },
+    "story__pocket-for-a-pea__part-1__maya__en-us": {
+      "teacher": "Maya",
+      "source": "d695685179fe9e05e53143ec044bf35102438b9ed25405c63a5ff2bd1405e562",
+      "locale": "en-US",
+      "sha256": "a8641fa737908ca3a1491b377375908d1e8781b650fd31f7a7250d1b9a422fd7"
+    },
+    "story__pocket-for-a-pea__part-1__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "d695685179fe9e05e53143ec044bf35102438b9ed25405c63a5ff2bd1405e562",
+      "locale": "en-GB",
+      "sha256": "b34aeffbca7a8bf0f3a32fdf0750ca9613b98af3ff9dcc5d399ee048a2b1dab2"
+    },
+    "story__pocket-for-a-pea__part-1__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "d695685179fe9e05e53143ec044bf35102438b9ed25405c63a5ff2bd1405e562",
+      "locale": "en-US",
+      "sha256": "174518836d85500e595d56826f49df348dc2d8fd0e35e92994a645522764a7d7"
+    },
+    "story__pocket-for-a-pea__part-1__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "d695685179fe9e05e53143ec044bf35102438b9ed25405c63a5ff2bd1405e562",
+      "locale": "en-GB",
+      "sha256": "d8df23092515c1af32a865edd4119bbcd7ef472d4ada7cea26abb77c4385a362"
+    },
+    "story__pocket-for-a-pea__part-1__anika__en-us": {
+      "teacher": "Anika",
+      "source": "d695685179fe9e05e53143ec044bf35102438b9ed25405c63a5ff2bd1405e562",
+      "locale": "en-US",
+      "sha256": "18b3ad4c94468c81be8160e2531cb3aec7afd0b29c2c41b489c3bd114cfd84aa"
+    },
+    "story__pocket-for-a-pea__part-1__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "d695685179fe9e05e53143ec044bf35102438b9ed25405c63a5ff2bd1405e562",
+      "locale": "en-GB",
+      "sha256": "cc1072e37f67ec5bf764ab20566c0ae6a220e387ca382ece0bac410a72b2ca9c"
+    },
+    "story__pocket-for-a-pea__part-1__robin__en-us": {
+      "teacher": "Robin",
+      "source": "d695685179fe9e05e53143ec044bf35102438b9ed25405c63a5ff2bd1405e562",
+      "locale": "en-US",
+      "sha256": "7c4eb9c3bd1ad0964d76746190e682fa67e8b3fd8be08bc9560207ce8f273248"
+    },
+    "story__pocket-for-a-pea__part-1__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "d695685179fe9e05e53143ec044bf35102438b9ed25405c63a5ff2bd1405e562",
+      "locale": "en-GB",
+      "sha256": "f0a6796991ff030c3f5015628e301abb6b9d1b67f79bdd969498d357e7f62699"
+    },
+    "story__pocket-for-a-pea__part-1__samira__en-us": {
+      "teacher": "Samira",
+      "source": "d695685179fe9e05e53143ec044bf35102438b9ed25405c63a5ff2bd1405e562",
+      "locale": "en-US",
+      "sha256": "3a5776f8a466bffa707a2f28dbed8b4d4ca22d599845f4ff64396d77612d74cf"
+    },
+    "story__pocket-for-a-pea__part-1__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "d695685179fe9e05e53143ec044bf35102438b9ed25405c63a5ff2bd1405e562",
+      "locale": "en-GB",
+      "sha256": "0eb7710912b9ea3c03f7cef100c6724d81bec65f662556472a155a3351466a2d"
+    },
+    "story__pocket-for-a-pea__part-1__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "d695685179fe9e05e53143ec044bf35102438b9ed25405c63a5ff2bd1405e562",
+      "locale": "en-US",
+      "sha256": "a5c3ff91683f2fe0d3768367e716bdfb02f773ff5c25365e72ab1cb588ea3e5e"
+    },
+    "story__pocket-for-a-pea__part-1__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "d695685179fe9e05e53143ec044bf35102438b9ed25405c63a5ff2bd1405e562",
+      "locale": "en-GB",
+      "sha256": "d7187014ee95275ff7413d4a21a7fd3f2ab665f5ed7de448cbc4acb53ccf8efb"
+    },
+    "story__pocket-for-a-pea__part-1__alex__en-us": {
+      "teacher": "Alex",
+      "source": "d695685179fe9e05e53143ec044bf35102438b9ed25405c63a5ff2bd1405e562",
+      "locale": "en-US",
+      "sha256": "5bf0f925e7dc7b562a67d211133a6dff92a3d0ea616da1c8f46b6aa1016dce71"
+    },
+    "story__pocket-for-a-pea__part-1__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "d695685179fe9e05e53143ec044bf35102438b9ed25405c63a5ff2bd1405e562",
+      "locale": "en-GB",
+      "sha256": "cf6b740cc29b976eb016de9c8617c1319fb4b24c04bfdc667b4e8c6d528afc00"
+    },
+    "story__pocket-for-a-pea__part-1__elena__en-us": {
+      "teacher": "Elena",
+      "source": "d695685179fe9e05e53143ec044bf35102438b9ed25405c63a5ff2bd1405e562",
+      "locale": "en-US",
+      "sha256": "5fd0ca4361d963f6848ebc9ce5b439167d25510069ad33b8b6cf9fc6e5847004"
+    },
+    "story__pocket-for-a-pea__part-2__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "fbde8050d49c9d2609837d753c667ae72720ed68f03eab0436aabd49690145df",
+      "locale": "en-GB",
+      "sha256": "25a75c684a6641b3ba568657c90dc0fe4fa2165f07495f4cc3439f60eebefcae"
+    },
+    "story__pocket-for-a-pea__part-2__maya__en-us": {
+      "teacher": "Maya",
+      "source": "fbde8050d49c9d2609837d753c667ae72720ed68f03eab0436aabd49690145df",
+      "locale": "en-US",
+      "sha256": "8bc5c5ffc9cf3b5ffd6548baad4727abed0b45578a06b3f5d370b5ec4f7473d5"
+    },
+    "story__pocket-for-a-pea__part-2__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "fbde8050d49c9d2609837d753c667ae72720ed68f03eab0436aabd49690145df",
+      "locale": "en-GB",
+      "sha256": "18929bf42d354115171f6d7247ba088dea704f15ecb7e348bb7e345c258da7fc"
+    },
+    "story__pocket-for-a-pea__part-2__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "fbde8050d49c9d2609837d753c667ae72720ed68f03eab0436aabd49690145df",
+      "locale": "en-US",
+      "sha256": "d1be9f1faab8fe23bd5342e129fc1fcdd57d4e8f3c81134929002d7746e288e7"
+    },
+    "story__pocket-for-a-pea__part-2__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "fbde8050d49c9d2609837d753c667ae72720ed68f03eab0436aabd49690145df",
+      "locale": "en-GB",
+      "sha256": "4d29cb1c6c353fad0ed7b917d91061f942af1f436673242300e5f20f429b4f98"
+    },
+    "story__pocket-for-a-pea__part-2__anika__en-us": {
+      "teacher": "Anika",
+      "source": "fbde8050d49c9d2609837d753c667ae72720ed68f03eab0436aabd49690145df",
+      "locale": "en-US",
+      "sha256": "0c74675506f2bfbfe0742d8995303ef4e25e1feb493888cedba71350558593ce"
+    },
+    "story__pocket-for-a-pea__part-2__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "fbde8050d49c9d2609837d753c667ae72720ed68f03eab0436aabd49690145df",
+      "locale": "en-GB",
+      "sha256": "29c6e1c33f4e951768b88b92340cd4dc88b50013ff79d83007560dc28d2b14c3"
+    },
+    "story__pocket-for-a-pea__part-2__robin__en-us": {
+      "teacher": "Robin",
+      "source": "fbde8050d49c9d2609837d753c667ae72720ed68f03eab0436aabd49690145df",
+      "locale": "en-US",
+      "sha256": "e9bc0626bab75951691d534d8f59185427ffb7e2d16c3ca9466342e930ffeb75"
+    },
+    "story__pocket-for-a-pea__part-2__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "fbde8050d49c9d2609837d753c667ae72720ed68f03eab0436aabd49690145df",
+      "locale": "en-GB",
+      "sha256": "c93ca744dbdcc14c0c132d7594bfbd7f094a7aa58f612c2e215687e34eb6b18b"
+    },
+    "story__pocket-for-a-pea__part-2__samira__en-us": {
+      "teacher": "Samira",
+      "source": "fbde8050d49c9d2609837d753c667ae72720ed68f03eab0436aabd49690145df",
+      "locale": "en-US",
+      "sha256": "286bda12f784e0b41e39121616b3fa21c09e08aa98509cc317878508fbd8cc51"
+    },
+    "story__pocket-for-a-pea__part-2__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "fbde8050d49c9d2609837d753c667ae72720ed68f03eab0436aabd49690145df",
+      "locale": "en-GB",
+      "sha256": "ef526d3e3262d5989d88009db49e44856d2cab66d5c4e015b3c42f52cb93fe30"
+    },
+    "story__pocket-for-a-pea__part-2__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "fbde8050d49c9d2609837d753c667ae72720ed68f03eab0436aabd49690145df",
+      "locale": "en-US",
+      "sha256": "05288cc246264e85a1f5c99a834a591a22284bcc5febe9811c6e0ee622deb052"
+    },
+    "story__pocket-for-a-pea__part-2__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "fbde8050d49c9d2609837d753c667ae72720ed68f03eab0436aabd49690145df",
+      "locale": "en-GB",
+      "sha256": "385f4112c5420afcb55e6001bca7c319b1bbfd7cc59b1428d6720d230c9a19bc"
+    },
+    "story__pocket-for-a-pea__part-2__alex__en-us": {
+      "teacher": "Alex",
+      "source": "fbde8050d49c9d2609837d753c667ae72720ed68f03eab0436aabd49690145df",
+      "locale": "en-US",
+      "sha256": "6b48c4de31af4f8384d80e4beaa4f22d2484f3b2e09c19df00e007372fb21f0b"
+    },
+    "story__pocket-for-a-pea__part-2__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "fbde8050d49c9d2609837d753c667ae72720ed68f03eab0436aabd49690145df",
+      "locale": "en-GB",
+      "sha256": "1520c6e9156275807803e1cab9cb769b068395ab7c83806e20c388da29b90e96"
+    },
+    "story__pocket-for-a-pea__part-2__elena__en-us": {
+      "teacher": "Elena",
+      "source": "fbde8050d49c9d2609837d753c667ae72720ed68f03eab0436aabd49690145df",
+      "locale": "en-US",
+      "sha256": "7ef38108e963540394a3211623ce6d9ddd623999f96a3a6366b632858a5c6096"
+    },
+    "story__pocket-for-a-pea__part-3__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "7920f2230ff5173cdb95e4bc4c5cbf87ba69b23092b72f4909fed039e54d6237",
+      "locale": "en-GB",
+      "sha256": "f6312203d2bb7409e4b3772fcabc291071efaa9a742d04761167d90137404296"
+    },
+    "story__pocket-for-a-pea__part-3__maya__en-us": {
+      "teacher": "Maya",
+      "source": "7920f2230ff5173cdb95e4bc4c5cbf87ba69b23092b72f4909fed039e54d6237",
+      "locale": "en-US",
+      "sha256": "1d15d7a49da21207590db133ce35b6f38a124248e23fd37fd986b8ad8cd814d3"
+    },
+    "story__pocket-for-a-pea__part-3__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "7920f2230ff5173cdb95e4bc4c5cbf87ba69b23092b72f4909fed039e54d6237",
+      "locale": "en-GB",
+      "sha256": "c9b31a376f163ba919e4ce4ce57ef8006e9292163f72dc0f3ae790edeb31e265"
+    },
+    "story__pocket-for-a-pea__part-3__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "7920f2230ff5173cdb95e4bc4c5cbf87ba69b23092b72f4909fed039e54d6237",
+      "locale": "en-US",
+      "sha256": "2907e23b3b7bceb6c5b5c1efd31441c8fdcc4d2ffc7e32e003b7cef868b9dd92"
+    },
+    "story__pocket-for-a-pea__part-3__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "7920f2230ff5173cdb95e4bc4c5cbf87ba69b23092b72f4909fed039e54d6237",
+      "locale": "en-GB",
+      "sha256": "ca03de1cfba0b4a041935e1f074861e01d136c2b37daa31e3b77145d9dfe34dd"
+    },
+    "story__pocket-for-a-pea__part-3__anika__en-us": {
+      "teacher": "Anika",
+      "source": "7920f2230ff5173cdb95e4bc4c5cbf87ba69b23092b72f4909fed039e54d6237",
+      "locale": "en-US",
+      "sha256": "268b55adb2a3849c3948237168847cf0802d9fdc8995c6199907bf351d04e6f0"
+    },
+    "story__pocket-for-a-pea__part-3__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "7920f2230ff5173cdb95e4bc4c5cbf87ba69b23092b72f4909fed039e54d6237",
+      "locale": "en-GB",
+      "sha256": "abba05dd3cc6c55dcdaf1ad3242add3ae3d25dcad9a9c6b89bd13a6032aa69d6"
+    },
+    "story__pocket-for-a-pea__part-3__robin__en-us": {
+      "teacher": "Robin",
+      "source": "7920f2230ff5173cdb95e4bc4c5cbf87ba69b23092b72f4909fed039e54d6237",
+      "locale": "en-US",
+      "sha256": "98813287ef8ba6ba05f77f121ea458f98773f6c7b328453e7a45909f81d1f0f9"
+    },
+    "story__pocket-for-a-pea__part-3__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "7920f2230ff5173cdb95e4bc4c5cbf87ba69b23092b72f4909fed039e54d6237",
+      "locale": "en-GB",
+      "sha256": "68ea81ebc00af27178958cee11aeb8504279453991e325c1608d29d68401d489"
+    },
+    "story__pocket-for-a-pea__part-3__samira__en-us": {
+      "teacher": "Samira",
+      "source": "7920f2230ff5173cdb95e4bc4c5cbf87ba69b23092b72f4909fed039e54d6237",
+      "locale": "en-US",
+      "sha256": "0707cc3386a1a9431bd28a7aa0a6587717c1746520dab27877273143ea132566"
+    },
+    "story__pocket-for-a-pea__part-3__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "7920f2230ff5173cdb95e4bc4c5cbf87ba69b23092b72f4909fed039e54d6237",
+      "locale": "en-GB",
+      "sha256": "2842aec9da7ef2806e7e4febcd551d942b07f60001157fa1f4bd4093f190b102"
+    },
+    "story__pocket-for-a-pea__part-3__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "7920f2230ff5173cdb95e4bc4c5cbf87ba69b23092b72f4909fed039e54d6237",
+      "locale": "en-US",
+      "sha256": "7bc80c67d77914ec21a3bb3a58b3ee9b16dca7634cec0df7b051862ace5b5994"
+    },
+    "story__pocket-for-a-pea__part-3__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "7920f2230ff5173cdb95e4bc4c5cbf87ba69b23092b72f4909fed039e54d6237",
+      "locale": "en-GB",
+      "sha256": "9fb0d4edf5a8dcecff089a847eeee725960f616785f4147c331f20c620f26a2b"
+    },
+    "story__pocket-for-a-pea__part-3__alex__en-us": {
+      "teacher": "Alex",
+      "source": "7920f2230ff5173cdb95e4bc4c5cbf87ba69b23092b72f4909fed039e54d6237",
+      "locale": "en-US",
+      "sha256": "33e89e40e1a296af9e4a778ad261ef4ed3b7a49b44131a9e3ea8186dee9d5fc6"
+    },
+    "story__pocket-for-a-pea__part-3__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "7920f2230ff5173cdb95e4bc4c5cbf87ba69b23092b72f4909fed039e54d6237",
+      "locale": "en-GB",
+      "sha256": "506f23083d9d32ecf3e8215fb4fcc3d990ca7a9d89fb3dbafeaebba13004c374"
+    },
+    "story__pocket-for-a-pea__part-3__elena__en-us": {
+      "teacher": "Elena",
+      "source": "7920f2230ff5173cdb95e4bc4c5cbf87ba69b23092b72f4909fed039e54d6237",
+      "locale": "en-US",
+      "sha256": "2e4ada08ae456b41274d12d998420db8a1b470aabe4f52782248cbeba917ebfd"
+    },
+    "story__pocket-for-a-pea__question__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "d33bb9cc166ec3245880938a8691adc324a8f832a12d067512909bb623005b65",
+      "locale": "en-GB",
+      "sha256": "d6ba31ad0958844054c431b51af145fd9c73df16243c6842a540c8a7eba46669"
+    },
+    "story__pocket-for-a-pea__question__maya__en-us": {
+      "teacher": "Maya",
+      "source": "d33bb9cc166ec3245880938a8691adc324a8f832a12d067512909bb623005b65",
+      "locale": "en-US",
+      "sha256": "a7ce23d50d0bf760d37254fa04813a75b24a8503f7c9f9326d2a7166ac0b324e"
+    },
+    "story__pocket-for-a-pea__question__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "d33bb9cc166ec3245880938a8691adc324a8f832a12d067512909bb623005b65",
+      "locale": "en-GB",
+      "sha256": "58a541b43ea95e04419121aaf34d3fe674c2c5e8d705ee1b9aada1ccbf036146"
+    },
+    "story__pocket-for-a-pea__question__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "d33bb9cc166ec3245880938a8691adc324a8f832a12d067512909bb623005b65",
+      "locale": "en-US",
+      "sha256": "ecb72ae375ad8857306a97eefd28f0da4c81284dead7975496037b8287d20f9e"
+    },
+    "story__pocket-for-a-pea__question__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "d33bb9cc166ec3245880938a8691adc324a8f832a12d067512909bb623005b65",
+      "locale": "en-GB",
+      "sha256": "8c21244a3921edc599b9f997127052a5fe65cf1097f9043a3c19e60901dd588c"
+    },
+    "story__pocket-for-a-pea__question__anika__en-us": {
+      "teacher": "Anika",
+      "source": "d33bb9cc166ec3245880938a8691adc324a8f832a12d067512909bb623005b65",
+      "locale": "en-US",
+      "sha256": "5a7b431d42259886ed00eb5d1c5c863989d076cbb73e6270281ce4aabfeadbe7"
+    },
+    "story__pocket-for-a-pea__question__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "d33bb9cc166ec3245880938a8691adc324a8f832a12d067512909bb623005b65",
+      "locale": "en-GB",
+      "sha256": "cb8a02bf8ce33b02f94c6eb766ae00480ebe76849d68013ca9917990dc57c542"
+    },
+    "story__pocket-for-a-pea__question__robin__en-us": {
+      "teacher": "Robin",
+      "source": "d33bb9cc166ec3245880938a8691adc324a8f832a12d067512909bb623005b65",
+      "locale": "en-US",
+      "sha256": "11428d7a688c6d94e08a6c6ebeac8f8257c54ac2aa84cbfb2a775a21865ab025"
+    },
+    "story__pocket-for-a-pea__question__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "d33bb9cc166ec3245880938a8691adc324a8f832a12d067512909bb623005b65",
+      "locale": "en-GB",
+      "sha256": "d5ea8dc82c7271dfef7b633eabf8497d19db8bd7295a3f4b4c49cdf8b63e5beb"
+    },
+    "story__pocket-for-a-pea__question__samira__en-us": {
+      "teacher": "Samira",
+      "source": "d33bb9cc166ec3245880938a8691adc324a8f832a12d067512909bb623005b65",
+      "locale": "en-US",
+      "sha256": "d6d9dddd5828a7268c0b763bca79d6d848c07254ef4b78fcf61ecac1de8235f0"
+    },
+    "story__pocket-for-a-pea__question__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "d33bb9cc166ec3245880938a8691adc324a8f832a12d067512909bb623005b65",
+      "locale": "en-GB",
+      "sha256": "737f7679027ba0df4b5fdf41d50484dbb4c2b57b74bf8ed264e6458047bb780c"
+    },
+    "story__pocket-for-a-pea__question__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "d33bb9cc166ec3245880938a8691adc324a8f832a12d067512909bb623005b65",
+      "locale": "en-US",
+      "sha256": "45ba47025dc1271cdce988fd9a8ae4e427a5964e699d7cfbcb6ce15d3ed332a7"
+    },
+    "story__pocket-for-a-pea__question__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "d33bb9cc166ec3245880938a8691adc324a8f832a12d067512909bb623005b65",
+      "locale": "en-GB",
+      "sha256": "375d4724a0221691df28b33b0fbd8c6187fc066e3caa3a2111153d3c1eac9067"
+    },
+    "story__pocket-for-a-pea__question__alex__en-us": {
+      "teacher": "Alex",
+      "source": "d33bb9cc166ec3245880938a8691adc324a8f832a12d067512909bb623005b65",
+      "locale": "en-US",
+      "sha256": "b863a08ce263f9a44ca6eb4156e1635276517c4d7737a1bf4861ced0f3a43381"
+    },
+    "story__pocket-for-a-pea__question__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "d33bb9cc166ec3245880938a8691adc324a8f832a12d067512909bb623005b65",
+      "locale": "en-GB",
+      "sha256": "a91bd9d0d718a1ee3902a766b6b0f0ac3b039e2bb7e4e7201d110e247db497a9"
+    },
+    "story__pocket-for-a-pea__question__elena__en-us": {
+      "teacher": "Elena",
+      "source": "d33bb9cc166ec3245880938a8691adc324a8f832a12d067512909bb623005b65",
+      "locale": "en-US",
+      "sha256": "7724919fe2a3b814caf229a93347ca3f5b7bbb37bd112273926bbfd57989bc21"
+    },
+    "story__the-upside-down-choir__title__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "5a7326c051504215b47da6f830b1012eb414e53074b4b84c183b459ae56424ce",
+      "locale": "en-GB",
+      "sha256": "8dd26153c80d96f68c8061ffc8fa634838fc5ebdde5726aae71e62ad06b8e01e"
+    },
+    "story__the-upside-down-choir__title__maya__en-us": {
+      "teacher": "Maya",
+      "source": "5a7326c051504215b47da6f830b1012eb414e53074b4b84c183b459ae56424ce",
+      "locale": "en-US",
+      "sha256": "f21d61fa367a355e56437368bd4c4ee5a6eb0837fff38c97b7106216ff6e74ed"
+    },
+    "story__the-upside-down-choir__title__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "5a7326c051504215b47da6f830b1012eb414e53074b4b84c183b459ae56424ce",
+      "locale": "en-GB",
+      "sha256": "bbc4de6a86cf07f5607a80cc657d7bae087615e424386be59099971ec9ee952f"
+    },
+    "story__the-upside-down-choir__title__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "5a7326c051504215b47da6f830b1012eb414e53074b4b84c183b459ae56424ce",
+      "locale": "en-US",
+      "sha256": "4d13c72531c4db144e77f2f1dcfe486c440ca0647f1c3da8ca47e181d0eee8a1"
+    },
+    "story__the-upside-down-choir__title__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "5a7326c051504215b47da6f830b1012eb414e53074b4b84c183b459ae56424ce",
+      "locale": "en-GB",
+      "sha256": "a01f614e0b782c76c338bc721a9f37a8851573e21d1c305d7e5eb0d16df13888"
+    },
+    "story__the-upside-down-choir__title__anika__en-us": {
+      "teacher": "Anika",
+      "source": "5a7326c051504215b47da6f830b1012eb414e53074b4b84c183b459ae56424ce",
+      "locale": "en-US",
+      "sha256": "8fc9dac0bf9d325624b94bbf76d4e8510136ffd009e90a7cda8099eb65c07e5c"
+    },
+    "story__the-upside-down-choir__title__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "5a7326c051504215b47da6f830b1012eb414e53074b4b84c183b459ae56424ce",
+      "locale": "en-GB",
+      "sha256": "0605eff805969cec4bf355715856e3549df1a62d85da3ffd028bbafcea1ec576"
+    },
+    "story__the-upside-down-choir__title__robin__en-us": {
+      "teacher": "Robin",
+      "source": "5a7326c051504215b47da6f830b1012eb414e53074b4b84c183b459ae56424ce",
+      "locale": "en-US",
+      "sha256": "0d448a66f05384575b431355678e81659ca9e825b8f0ac005d2ffc6107d73a78"
+    },
+    "story__the-upside-down-choir__title__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "5a7326c051504215b47da6f830b1012eb414e53074b4b84c183b459ae56424ce",
+      "locale": "en-GB",
+      "sha256": "be0742d88ac5e2aa3d3b28a4f2d586bba700653a81a1e3f5e4d28c3cb6a0e767"
+    },
+    "story__the-upside-down-choir__title__samira__en-us": {
+      "teacher": "Samira",
+      "source": "5a7326c051504215b47da6f830b1012eb414e53074b4b84c183b459ae56424ce",
+      "locale": "en-US",
+      "sha256": "455946196995638b169b0c9b4b57fdc4fd410f98b1b0dad6e01492a6f4a18d3d"
+    },
+    "story__the-upside-down-choir__title__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "5a7326c051504215b47da6f830b1012eb414e53074b4b84c183b459ae56424ce",
+      "locale": "en-GB",
+      "sha256": "9f0338b4d25344aa8dec5ed3ba9a7cce0bdcc122d5af66adeb49879786ec6f8d"
+    },
+    "story__the-upside-down-choir__title__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "5a7326c051504215b47da6f830b1012eb414e53074b4b84c183b459ae56424ce",
+      "locale": "en-US",
+      "sha256": "89c9436dd9dcce8df3cc5a647a2612e4e4543d543ac5dbde9647552d2939d044"
+    },
+    "story__the-upside-down-choir__title__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "5a7326c051504215b47da6f830b1012eb414e53074b4b84c183b459ae56424ce",
+      "locale": "en-GB",
+      "sha256": "5213c449369ddc847bc9b409ef67225dde44a4cb12ac4a7d987dd51b383c027a"
+    },
+    "story__the-upside-down-choir__title__alex__en-us": {
+      "teacher": "Alex",
+      "source": "5a7326c051504215b47da6f830b1012eb414e53074b4b84c183b459ae56424ce",
+      "locale": "en-US",
+      "sha256": "1b9361449b56604872f6b65616c2bc7b85526c23b3b771df5f05a360acf84c56"
+    },
+    "story__the-upside-down-choir__title__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "5a7326c051504215b47da6f830b1012eb414e53074b4b84c183b459ae56424ce",
+      "locale": "en-GB",
+      "sha256": "364b9bc736b2c313fd4ddf3b7336dc4c9b794bc743ef91467e9abf2d350492d2"
+    },
+    "story__the-upside-down-choir__title__elena__en-us": {
+      "teacher": "Elena",
+      "source": "5a7326c051504215b47da6f830b1012eb414e53074b4b84c183b459ae56424ce",
+      "locale": "en-US",
+      "sha256": "5a96da2bf9434bebd2da9db4a1f626e63508f54e00deeb6d41bbb4f4704d4974"
+    },
+    "story__the-upside-down-choir__part-0__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "b33212a31f0ecfedb8010c72d1a9bc578c57388167be413f79d6d01873d79391",
+      "locale": "en-GB",
+      "sha256": "34d8d1bab7720a28d9bddc5173f6e5720da0209973d09f0fd52ebb41473ac1f6"
+    },
+    "story__the-upside-down-choir__part-0__maya__en-us": {
+      "teacher": "Maya",
+      "source": "b33212a31f0ecfedb8010c72d1a9bc578c57388167be413f79d6d01873d79391",
+      "locale": "en-US",
+      "sha256": "ebcbc55b44634a00ce36863a6fb1e1689c8027f1b4ff1b33986e20c9861c2bd2"
+    },
+    "story__the-upside-down-choir__part-0__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "b33212a31f0ecfedb8010c72d1a9bc578c57388167be413f79d6d01873d79391",
+      "locale": "en-GB",
+      "sha256": "633161015290795f68940a73749b1e6af2598545e1c7b13d2b1d30e9c8aeb7ed"
+    },
+    "story__the-upside-down-choir__part-0__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "b33212a31f0ecfedb8010c72d1a9bc578c57388167be413f79d6d01873d79391",
+      "locale": "en-US",
+      "sha256": "912b0634aeb379dc071f81ab391db2484bda70076c63a14b0d21725f9aba4fe4"
+    },
+    "story__the-upside-down-choir__part-0__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "b33212a31f0ecfedb8010c72d1a9bc578c57388167be413f79d6d01873d79391",
+      "locale": "en-GB",
+      "sha256": "7c7437cca79cd8e5fe6be081a7ccaf78993f16dcbe0ef3cc52bcc713af6bda05"
+    },
+    "story__the-upside-down-choir__part-0__anika__en-us": {
+      "teacher": "Anika",
+      "source": "b33212a31f0ecfedb8010c72d1a9bc578c57388167be413f79d6d01873d79391",
+      "locale": "en-US",
+      "sha256": "266c854a3b89aa03746f64f34ce10d7820493782b24c9cf0e39f43c2fcbc8ba8"
+    },
+    "story__the-upside-down-choir__part-0__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "b33212a31f0ecfedb8010c72d1a9bc578c57388167be413f79d6d01873d79391",
+      "locale": "en-GB",
+      "sha256": "bf736c638a5ce7be1d08a1d5f90ae29dfd7bd511839d60aaa04d0ff5e5a8602a"
+    },
+    "story__the-upside-down-choir__part-0__robin__en-us": {
+      "teacher": "Robin",
+      "source": "b33212a31f0ecfedb8010c72d1a9bc578c57388167be413f79d6d01873d79391",
+      "locale": "en-US",
+      "sha256": "b4b7711c0d809f8574fa2c0ed54c3b0db50bb8a7d4c26799ab2ac20fb504a3b2"
+    },
+    "story__the-upside-down-choir__part-0__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "b33212a31f0ecfedb8010c72d1a9bc578c57388167be413f79d6d01873d79391",
+      "locale": "en-GB",
+      "sha256": "f91e4cf031eaed391718dda2aec52d757fdb7911476579ceeea8cc326a02980f"
+    },
+    "story__the-upside-down-choir__part-0__samira__en-us": {
+      "teacher": "Samira",
+      "source": "b33212a31f0ecfedb8010c72d1a9bc578c57388167be413f79d6d01873d79391",
+      "locale": "en-US",
+      "sha256": "f6a2208c2e92a3cd0970e6fa1ad99e7974ee73561e77743df5df4a9751abf008"
+    },
+    "story__the-upside-down-choir__part-0__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "b33212a31f0ecfedb8010c72d1a9bc578c57388167be413f79d6d01873d79391",
+      "locale": "en-GB",
+      "sha256": "ec9d159157c1becf879b920f0713e950ea28d4ae046eff384ce965b2ccb2762f"
+    },
+    "story__the-upside-down-choir__part-0__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "b33212a31f0ecfedb8010c72d1a9bc578c57388167be413f79d6d01873d79391",
+      "locale": "en-US",
+      "sha256": "809c9d43c3efb61076a003363de0c9c5a609cb2d72036914ba8d95f211286fcb"
+    },
+    "story__the-upside-down-choir__part-0__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "b33212a31f0ecfedb8010c72d1a9bc578c57388167be413f79d6d01873d79391",
+      "locale": "en-GB",
+      "sha256": "6dd10a6797ea1e8cd5ddfb949ffa26fb509ccbde77363cb847ed1455e81f0eb9"
+    },
+    "story__the-upside-down-choir__part-0__alex__en-us": {
+      "teacher": "Alex",
+      "source": "b33212a31f0ecfedb8010c72d1a9bc578c57388167be413f79d6d01873d79391",
+      "locale": "en-US",
+      "sha256": "0186010c711c78c4823e41c0379a71908fb87ec67efaffb52cdea8c44ba3ed71"
+    },
+    "story__the-upside-down-choir__part-0__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "b33212a31f0ecfedb8010c72d1a9bc578c57388167be413f79d6d01873d79391",
+      "locale": "en-GB",
+      "sha256": "5eb07525524ee838af45c27186e6a6972e581ecabb571a40d645605bbf96eb15"
+    },
+    "story__the-upside-down-choir__part-0__elena__en-us": {
+      "teacher": "Elena",
+      "source": "b33212a31f0ecfedb8010c72d1a9bc578c57388167be413f79d6d01873d79391",
+      "locale": "en-US",
+      "sha256": "a1bd246241c4ab1c34139952f6e39470b062a9b8370d503f736c5d974ff23d3f"
+    },
+    "story__the-upside-down-choir__part-1__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "a4322a307bd974961710aca6fef103f821822be49247bde4c5f773ab493a5577",
+      "locale": "en-GB",
+      "sha256": "bddd31065d3519c0ccea6b1f3496205d77c35f48e4d545c0d2e9d7478634403a"
+    },
+    "story__the-upside-down-choir__part-1__maya__en-us": {
+      "teacher": "Maya",
+      "source": "a4322a307bd974961710aca6fef103f821822be49247bde4c5f773ab493a5577",
+      "locale": "en-US",
+      "sha256": "0f5b1a0da035938763a2862a4de5215a56436b8f6ddee98b735b16ca05fd3c48"
+    },
+    "story__the-upside-down-choir__part-1__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "a4322a307bd974961710aca6fef103f821822be49247bde4c5f773ab493a5577",
+      "locale": "en-GB",
+      "sha256": "cff3e31e24be1674fc6f7e7a2b0329419e1c2046175c64a6a9eb777c5d1e5d19"
+    },
+    "story__the-upside-down-choir__part-1__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "a4322a307bd974961710aca6fef103f821822be49247bde4c5f773ab493a5577",
+      "locale": "en-US",
+      "sha256": "5ec0febb92c75fa1e55e2867a739a17ca211b69876fece68a067d941064bb973"
+    },
+    "story__the-upside-down-choir__part-1__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "a4322a307bd974961710aca6fef103f821822be49247bde4c5f773ab493a5577",
+      "locale": "en-GB",
+      "sha256": "78bdf5b06580a2e78b9bad4c40ee457c34a990fdb625896ef5753966cc63d8b7"
+    },
+    "story__the-upside-down-choir__part-1__anika__en-us": {
+      "teacher": "Anika",
+      "source": "a4322a307bd974961710aca6fef103f821822be49247bde4c5f773ab493a5577",
+      "locale": "en-US",
+      "sha256": "3766af6490f3873f61e5940257594d2d63f2991b4070fdea3816a3634936ad5c"
+    },
+    "story__the-upside-down-choir__part-1__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "a4322a307bd974961710aca6fef103f821822be49247bde4c5f773ab493a5577",
+      "locale": "en-GB",
+      "sha256": "5b0518903dae2e9b5eb8c70e31620604c811ee3edd03e3f03e80c735ae92d800"
+    },
+    "story__the-upside-down-choir__part-1__robin__en-us": {
+      "teacher": "Robin",
+      "source": "a4322a307bd974961710aca6fef103f821822be49247bde4c5f773ab493a5577",
+      "locale": "en-US",
+      "sha256": "19b5e07fd1d0b0706e422734d728e3c14663f29a8562aef78126576facc27d38"
+    },
+    "story__the-upside-down-choir__part-1__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "a4322a307bd974961710aca6fef103f821822be49247bde4c5f773ab493a5577",
+      "locale": "en-GB",
+      "sha256": "40d2557c6f5940a6fab29fd52073f3d344a4b4990ad6926c76a75d7282a74850"
+    },
+    "story__the-upside-down-choir__part-1__samira__en-us": {
+      "teacher": "Samira",
+      "source": "a4322a307bd974961710aca6fef103f821822be49247bde4c5f773ab493a5577",
+      "locale": "en-US",
+      "sha256": "08625e4a24310730e3f1de6272d8345ef5d7aa03498e7c57b718c7a75e67f6f6"
+    },
+    "story__the-upside-down-choir__part-1__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "a4322a307bd974961710aca6fef103f821822be49247bde4c5f773ab493a5577",
+      "locale": "en-GB",
+      "sha256": "09dc031a0c075928c55485844b85bfad6b2848aed1681a8a1faab8226d007a84"
+    },
+    "story__the-upside-down-choir__part-1__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "a4322a307bd974961710aca6fef103f821822be49247bde4c5f773ab493a5577",
+      "locale": "en-US",
+      "sha256": "38e64082a5d763d1ce9d059047d14001af27983d681d806e633cca9127f62fd5"
+    },
+    "story__the-upside-down-choir__part-1__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "a4322a307bd974961710aca6fef103f821822be49247bde4c5f773ab493a5577",
+      "locale": "en-GB",
+      "sha256": "5a6c30995dc749de417f952be4d734ac4d8cd703a6f71e382a70842822b7173a"
+    },
+    "story__the-upside-down-choir__part-1__alex__en-us": {
+      "teacher": "Alex",
+      "source": "a4322a307bd974961710aca6fef103f821822be49247bde4c5f773ab493a5577",
+      "locale": "en-US",
+      "sha256": "bcea9efe8bde3554a4d6ecf1296b00bfa690d08902745d3e5823c998d3b53f8e"
+    },
+    "story__the-upside-down-choir__part-1__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "a4322a307bd974961710aca6fef103f821822be49247bde4c5f773ab493a5577",
+      "locale": "en-GB",
+      "sha256": "8cc29b30212b2cab6320627b4834d08e551aa3b0e9acfebda3b104d3a1a52f0f"
+    },
+    "story__the-upside-down-choir__part-1__elena__en-us": {
+      "teacher": "Elena",
+      "source": "a4322a307bd974961710aca6fef103f821822be49247bde4c5f773ab493a5577",
+      "locale": "en-US",
+      "sha256": "5c6f65204718eb3ca08a9f05c6b32574e371725243ee6ebdf2600599b5732ab9"
+    },
+    "story__the-upside-down-choir__part-2__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "527e68db9886e94ed9934e90c0c2ad840e921899ccee4417e2b042606150cb8e",
+      "locale": "en-GB",
+      "sha256": "e803f028d22b340a1e062ce7625917837c322ba2f8c6264b1d3042c1f131e500"
+    },
+    "story__the-upside-down-choir__part-2__maya__en-us": {
+      "teacher": "Maya",
+      "source": "527e68db9886e94ed9934e90c0c2ad840e921899ccee4417e2b042606150cb8e",
+      "locale": "en-US",
+      "sha256": "323a6328b7f1f201b03dc0b2930b4f0dd9701836b6f5b1b7ab823219e22eaeb0"
+    },
+    "story__the-upside-down-choir__part-2__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "527e68db9886e94ed9934e90c0c2ad840e921899ccee4417e2b042606150cb8e",
+      "locale": "en-GB",
+      "sha256": "34b6e10a3a5f64fcf94b698d24df14d4e70e03e2c77e68e51539caabe34d43d3"
+    },
+    "story__the-upside-down-choir__part-2__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "527e68db9886e94ed9934e90c0c2ad840e921899ccee4417e2b042606150cb8e",
+      "locale": "en-US",
+      "sha256": "11f50fa9c4e2f776128479942b15f64ff70ef613c5ff6765ffcaf41fa28732bd"
+    },
+    "story__the-upside-down-choir__part-2__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "527e68db9886e94ed9934e90c0c2ad840e921899ccee4417e2b042606150cb8e",
+      "locale": "en-GB",
+      "sha256": "6138ad1c628f9e1ec7615403f3b5cfdd03752e551db759868ec5b5ee953e7597"
+    },
+    "story__the-upside-down-choir__part-2__anika__en-us": {
+      "teacher": "Anika",
+      "source": "527e68db9886e94ed9934e90c0c2ad840e921899ccee4417e2b042606150cb8e",
+      "locale": "en-US",
+      "sha256": "473d6dd2ec4271d0c06221971b7320f5a1cc7e30f8c817bac54e5ebecd6becfc"
+    },
+    "story__the-upside-down-choir__part-2__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "527e68db9886e94ed9934e90c0c2ad840e921899ccee4417e2b042606150cb8e",
+      "locale": "en-GB",
+      "sha256": "1d9004c30eec39ffe416c025fdcd316e5ea4be92b9a4dd4c29b4d6999c913897"
+    },
+    "story__the-upside-down-choir__part-2__robin__en-us": {
+      "teacher": "Robin",
+      "source": "527e68db9886e94ed9934e90c0c2ad840e921899ccee4417e2b042606150cb8e",
+      "locale": "en-US",
+      "sha256": "542fa285a09fdaa8c7c63c9bb40ef0054f2dd1314c12c662cac5e3574f474622"
+    },
+    "story__the-upside-down-choir__part-2__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "527e68db9886e94ed9934e90c0c2ad840e921899ccee4417e2b042606150cb8e",
+      "locale": "en-GB",
+      "sha256": "d9484d05f37888e9a4bf8867191839046efd365b2afa0d0d3a21865bf5f09b40"
+    },
+    "story__the-upside-down-choir__part-2__samira__en-us": {
+      "teacher": "Samira",
+      "source": "527e68db9886e94ed9934e90c0c2ad840e921899ccee4417e2b042606150cb8e",
+      "locale": "en-US",
+      "sha256": "57a445fbe23b38c0181d5b39ac65aedd11df3a82f25cdff458c8991d5ac559f8"
+    },
+    "story__the-upside-down-choir__part-2__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "527e68db9886e94ed9934e90c0c2ad840e921899ccee4417e2b042606150cb8e",
+      "locale": "en-GB",
+      "sha256": "1cfc4a58bd0c564b8b71583c056466c0752391c16610c8bb08302060f6ea947a"
+    },
+    "story__the-upside-down-choir__part-2__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "527e68db9886e94ed9934e90c0c2ad840e921899ccee4417e2b042606150cb8e",
+      "locale": "en-US",
+      "sha256": "c32ae7a6163e969c181ebe0ae9370b15fd926840b89e779652e1053a4281e2e3"
+    },
+    "story__the-upside-down-choir__part-2__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "527e68db9886e94ed9934e90c0c2ad840e921899ccee4417e2b042606150cb8e",
+      "locale": "en-GB",
+      "sha256": "f1ec47bf1aefccd95ad9e9aaa54a72b20aabad424002a39701262ca534fac5e5"
+    },
+    "story__the-upside-down-choir__part-2__alex__en-us": {
+      "teacher": "Alex",
+      "source": "527e68db9886e94ed9934e90c0c2ad840e921899ccee4417e2b042606150cb8e",
+      "locale": "en-US",
+      "sha256": "0b4635a2bfc7be43292b67719e6bf6b430b6dcd369ed56699454b764856f9bc2"
+    },
+    "story__the-upside-down-choir__part-2__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "527e68db9886e94ed9934e90c0c2ad840e921899ccee4417e2b042606150cb8e",
+      "locale": "en-GB",
+      "sha256": "9d9fb42d0ea68229e7fb41f1a366d31d203b5c8587b5d23aef1673e392d9ba8e"
+    },
+    "story__the-upside-down-choir__part-2__elena__en-us": {
+      "teacher": "Elena",
+      "source": "527e68db9886e94ed9934e90c0c2ad840e921899ccee4417e2b042606150cb8e",
+      "locale": "en-US",
+      "sha256": "32f2cffb7f0506990780531a66a82d8a81a4c38c0f3110482063143375db8c6e"
+    },
+    "story__the-upside-down-choir__question__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "431fe796a23d2713c3ab29a0e0c7aa06514fb313b6303e3a346d296cf6032fe0",
+      "locale": "en-GB",
+      "sha256": "874b7316c137b09042dd5b4e9259a5bdcc9628d3258cba2d6b4de9c80e5b25ea"
+    },
+    "story__the-upside-down-choir__question__maya__en-us": {
+      "teacher": "Maya",
+      "source": "431fe796a23d2713c3ab29a0e0c7aa06514fb313b6303e3a346d296cf6032fe0",
+      "locale": "en-US",
+      "sha256": "b5348c4e2c2fe15c505ea64f144a94253994dfa18492e9ac8e8a55f8e7c9c22d"
+    },
+    "story__the-upside-down-choir__question__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "431fe796a23d2713c3ab29a0e0c7aa06514fb313b6303e3a346d296cf6032fe0",
+      "locale": "en-GB",
+      "sha256": "a2668dec0dea39e8ceffb2944cca48248ddfcec8fb97a96b04a60fc43b690c43"
+    },
+    "story__the-upside-down-choir__question__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "431fe796a23d2713c3ab29a0e0c7aa06514fb313b6303e3a346d296cf6032fe0",
+      "locale": "en-US",
+      "sha256": "b46e0d2b3a8feb08ae5d097fbfe38e29a664c25a3b74895908322e90e755c737"
+    },
+    "story__the-upside-down-choir__question__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "431fe796a23d2713c3ab29a0e0c7aa06514fb313b6303e3a346d296cf6032fe0",
+      "locale": "en-GB",
+      "sha256": "e286a17396ee55d8bb4506ced8c08a42f061431b7640fd337c0fcd24ae3d35bc"
+    },
+    "story__the-upside-down-choir__question__anika__en-us": {
+      "teacher": "Anika",
+      "source": "431fe796a23d2713c3ab29a0e0c7aa06514fb313b6303e3a346d296cf6032fe0",
+      "locale": "en-US",
+      "sha256": "ef81353329b19494f03ad1a5e04590a1b7f8914ba421cac5ce73eac57f9ff754"
+    },
+    "story__the-upside-down-choir__question__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "431fe796a23d2713c3ab29a0e0c7aa06514fb313b6303e3a346d296cf6032fe0",
+      "locale": "en-GB",
+      "sha256": "3aa4f207b90727b05ec3ed233f2a509e2b5b10c42c752c3d1289d02d2973aaa8"
+    },
+    "story__the-upside-down-choir__question__robin__en-us": {
+      "teacher": "Robin",
+      "source": "431fe796a23d2713c3ab29a0e0c7aa06514fb313b6303e3a346d296cf6032fe0",
+      "locale": "en-US",
+      "sha256": "e859599086695a177d7519a984d9056ec876b0c38eac06b6d2fc8bd2a7821f13"
+    },
+    "story__the-upside-down-choir__question__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "431fe796a23d2713c3ab29a0e0c7aa06514fb313b6303e3a346d296cf6032fe0",
+      "locale": "en-GB",
+      "sha256": "1d6b913c6fa3a52ea3e4eacefbfb3ad00e6a18eb8bdcddebdf870998e2b5ccc7"
+    },
+    "story__the-upside-down-choir__question__samira__en-us": {
+      "teacher": "Samira",
+      "source": "431fe796a23d2713c3ab29a0e0c7aa06514fb313b6303e3a346d296cf6032fe0",
+      "locale": "en-US",
+      "sha256": "2f47a550d6e68f48718e2811bce5298b8a68c17c10fd0870bd3711b3c668f68d"
+    },
+    "story__the-upside-down-choir__question__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "431fe796a23d2713c3ab29a0e0c7aa06514fb313b6303e3a346d296cf6032fe0",
+      "locale": "en-GB",
+      "sha256": "a9b15da8e0b7a555c3a46aa32962f6616e86c6280a9f03cec7afaccaf022fd80"
+    },
+    "story__the-upside-down-choir__question__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "431fe796a23d2713c3ab29a0e0c7aa06514fb313b6303e3a346d296cf6032fe0",
+      "locale": "en-US",
+      "sha256": "e0233196c621705730806116461dcf0b6ac505924161cc49ea98a47f4875acd6"
+    },
+    "story__the-upside-down-choir__question__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "431fe796a23d2713c3ab29a0e0c7aa06514fb313b6303e3a346d296cf6032fe0",
+      "locale": "en-GB",
+      "sha256": "2c11ed337d2d1ac05591e5a8f73580cc490a130099c96df7479e5f3ceadaf1db"
+    },
+    "story__the-upside-down-choir__question__alex__en-us": {
+      "teacher": "Alex",
+      "source": "431fe796a23d2713c3ab29a0e0c7aa06514fb313b6303e3a346d296cf6032fe0",
+      "locale": "en-US",
+      "sha256": "4c3015272bd3fa6c0680fb49e70bc283039544f10982d3c59eb755a6a8929911"
+    },
+    "story__the-upside-down-choir__question__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "431fe796a23d2713c3ab29a0e0c7aa06514fb313b6303e3a346d296cf6032fe0",
+      "locale": "en-GB",
+      "sha256": "ee6f859487e5343f04845f193a493aceea35eb043944401338cd143b1fcf7e4d"
+    },
+    "story__the-upside-down-choir__question__elena__en-us": {
+      "teacher": "Elena",
+      "source": "431fe796a23d2713c3ab29a0e0c7aa06514fb313b6303e3a346d296cf6032fe0",
+      "locale": "en-US",
+      "sha256": "8a5dad9958edf739e0a8c3f110bfa900e068d52f90df56c5291e00fe4e2fa432"
+    },
+    "story__a-map-without-north__title__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "cc4b214e24b116c0566e07148be6691ad9c2dc8e3acca91b86c735b58a0e677c",
+      "locale": "en-GB",
+      "sha256": "1e1ea7c3b6a3867414f65fb9e5b2b0b514a53cd7e0b4042fbbff8accdb8f1d2c"
+    },
+    "story__a-map-without-north__title__maya__en-us": {
+      "teacher": "Maya",
+      "source": "cc4b214e24b116c0566e07148be6691ad9c2dc8e3acca91b86c735b58a0e677c",
+      "locale": "en-US",
+      "sha256": "488da3f31070c284789ff4291139a32c067a18560eb03c933eb54cd49e69423a"
+    },
+    "story__a-map-without-north__title__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "cc4b214e24b116c0566e07148be6691ad9c2dc8e3acca91b86c735b58a0e677c",
+      "locale": "en-GB",
+      "sha256": "f0cf1cfb726cffc31873a1a49f8acbfd752324b4330553533a98e393475fe7ac"
+    },
+    "story__a-map-without-north__title__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "cc4b214e24b116c0566e07148be6691ad9c2dc8e3acca91b86c735b58a0e677c",
+      "locale": "en-US",
+      "sha256": "271d33ee0fc239a87eba476e26b7945252c63f0ce69c40e08b52b946efd956e7"
+    },
+    "story__a-map-without-north__title__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "cc4b214e24b116c0566e07148be6691ad9c2dc8e3acca91b86c735b58a0e677c",
+      "locale": "en-GB",
+      "sha256": "0c1213374d4b26906deeaf698f14fc9b1fb3a9a2704054bdc839d04989108287"
+    },
+    "story__a-map-without-north__title__anika__en-us": {
+      "teacher": "Anika",
+      "source": "cc4b214e24b116c0566e07148be6691ad9c2dc8e3acca91b86c735b58a0e677c",
+      "locale": "en-US",
+      "sha256": "dfa6267faef25ac063e96c34f2f91a41986fc4170828e6f091738f006c2e32c4"
+    },
+    "story__a-map-without-north__title__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "cc4b214e24b116c0566e07148be6691ad9c2dc8e3acca91b86c735b58a0e677c",
+      "locale": "en-GB",
+      "sha256": "ccc20e38006f1e04f7798fca5e76f80bc463e791b81a3c13aa40f4a453193e99"
+    },
+    "story__a-map-without-north__title__robin__en-us": {
+      "teacher": "Robin",
+      "source": "cc4b214e24b116c0566e07148be6691ad9c2dc8e3acca91b86c735b58a0e677c",
+      "locale": "en-US",
+      "sha256": "6ddef4392f11bfee8e1c6ae9b67da5534ed9e6dbeab25b685c92d275a7d6af9a"
+    },
+    "story__a-map-without-north__title__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "cc4b214e24b116c0566e07148be6691ad9c2dc8e3acca91b86c735b58a0e677c",
+      "locale": "en-GB",
+      "sha256": "86a8add6f94f9f8a423e13087d6b0ed43b0d2133938bc8c90d3c645e5b6ede88"
+    },
+    "story__a-map-without-north__title__samira__en-us": {
+      "teacher": "Samira",
+      "source": "cc4b214e24b116c0566e07148be6691ad9c2dc8e3acca91b86c735b58a0e677c",
+      "locale": "en-US",
+      "sha256": "26f21267b2c3c42d4b7eb9d473ed66ee1d4aa15039e106f0d29f705aeafa14d4"
+    },
+    "story__a-map-without-north__title__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "cc4b214e24b116c0566e07148be6691ad9c2dc8e3acca91b86c735b58a0e677c",
+      "locale": "en-GB",
+      "sha256": "73cbe6cb8fbb0822dd807a1b02085b320c0adcc1cf69f93fb906cacb4f5098a2"
+    },
+    "story__a-map-without-north__title__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "cc4b214e24b116c0566e07148be6691ad9c2dc8e3acca91b86c735b58a0e677c",
+      "locale": "en-US",
+      "sha256": "a033c9df083fc6ac80350931b75323516e6985bbf25e09e000f6d67f3c1b95c4"
+    },
+    "story__a-map-without-north__title__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "cc4b214e24b116c0566e07148be6691ad9c2dc8e3acca91b86c735b58a0e677c",
+      "locale": "en-GB",
+      "sha256": "cd5d18aedb855470a8e74e4d53a3a3a0e1652d31752c59f5d084d844687f9fb6"
+    },
+    "story__a-map-without-north__title__alex__en-us": {
+      "teacher": "Alex",
+      "source": "cc4b214e24b116c0566e07148be6691ad9c2dc8e3acca91b86c735b58a0e677c",
+      "locale": "en-US",
+      "sha256": "cd70fcd14d7954a3ae98e21f3c264f186c0667e74e77a84f0458a419c3557fea"
+    },
+    "story__a-map-without-north__title__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "cc4b214e24b116c0566e07148be6691ad9c2dc8e3acca91b86c735b58a0e677c",
+      "locale": "en-GB",
+      "sha256": "17b1ced57796e7497de0aa68502a76accd95b2532424bf1af14c611649cb3122"
+    },
+    "story__a-map-without-north__title__elena__en-us": {
+      "teacher": "Elena",
+      "source": "cc4b214e24b116c0566e07148be6691ad9c2dc8e3acca91b86c735b58a0e677c",
+      "locale": "en-US",
+      "sha256": "e017a2cae3486d70297f627a7dfe2d3582e8817c2f362801a16ed01c5d0b94c6"
+    },
+    "story__a-map-without-north__part-0__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "1009a0ffec1e47966258773cdad169eb98aa58e647be5d1ffacdd5a403e65683",
+      "locale": "en-GB",
+      "sha256": "5e465701d6c2bfd193abc1165905031ac058c4e6727c8051c632a0732c571c85"
+    },
+    "story__a-map-without-north__part-0__maya__en-us": {
+      "teacher": "Maya",
+      "source": "1009a0ffec1e47966258773cdad169eb98aa58e647be5d1ffacdd5a403e65683",
+      "locale": "en-US",
+      "sha256": "a5fadde52471eb1fd342dfbeb9f8ac6de72f0244c2aff6e168f8e22d43752c8c"
+    },
+    "story__a-map-without-north__part-0__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "1009a0ffec1e47966258773cdad169eb98aa58e647be5d1ffacdd5a403e65683",
+      "locale": "en-GB",
+      "sha256": "9b9df348c5fd80ac88387a14f268dadd57729cbe9841571fcb9786961bdcd8c4"
+    },
+    "story__a-map-without-north__part-0__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "1009a0ffec1e47966258773cdad169eb98aa58e647be5d1ffacdd5a403e65683",
+      "locale": "en-US",
+      "sha256": "fa31d324b9ddf6c5c6d3af802be3dcacbc6b70291e2943ea2661856df1d11628"
+    },
+    "story__a-map-without-north__part-0__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "1009a0ffec1e47966258773cdad169eb98aa58e647be5d1ffacdd5a403e65683",
+      "locale": "en-GB",
+      "sha256": "3801a39e7ce0de67a3e581b3440ab8077026ecded0005f4f6ca4bb7270f630db"
+    },
+    "story__a-map-without-north__part-0__anika__en-us": {
+      "teacher": "Anika",
+      "source": "1009a0ffec1e47966258773cdad169eb98aa58e647be5d1ffacdd5a403e65683",
+      "locale": "en-US",
+      "sha256": "6a7239eac351a3b952edc41d1330bdb985f7f0bbfd88195ac71348d6e28e7246"
+    },
+    "story__a-map-without-north__part-0__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "1009a0ffec1e47966258773cdad169eb98aa58e647be5d1ffacdd5a403e65683",
+      "locale": "en-GB",
+      "sha256": "84a9c6d15fedf00f548d2d9d89ec2f58fb0dff8d5a7000194c9acdee0123a034"
+    },
+    "story__a-map-without-north__part-0__robin__en-us": {
+      "teacher": "Robin",
+      "source": "1009a0ffec1e47966258773cdad169eb98aa58e647be5d1ffacdd5a403e65683",
+      "locale": "en-US",
+      "sha256": "e3e36008ab71cdb5d42d0195dadd9dccc64d7095590f3fc585bba54ff5103a74"
+    },
+    "story__a-map-without-north__part-0__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "1009a0ffec1e47966258773cdad169eb98aa58e647be5d1ffacdd5a403e65683",
+      "locale": "en-GB",
+      "sha256": "f3afe39d90b7501b48e37e53a40dc511be3eb48afd6319504be4eb185ba8574f"
+    },
+    "story__a-map-without-north__part-0__samira__en-us": {
+      "teacher": "Samira",
+      "source": "1009a0ffec1e47966258773cdad169eb98aa58e647be5d1ffacdd5a403e65683",
+      "locale": "en-US",
+      "sha256": "7e6729f19624d4d23aef10b81b3b4f3fec587eef02f85ffd12ea0b495b658408"
+    },
+    "story__a-map-without-north__part-0__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "1009a0ffec1e47966258773cdad169eb98aa58e647be5d1ffacdd5a403e65683",
+      "locale": "en-GB",
+      "sha256": "8d170e3dad585d311cbcd6d537a962401f0b8a2c3bb61c064586bab444161e2e"
+    },
+    "story__a-map-without-north__part-0__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "1009a0ffec1e47966258773cdad169eb98aa58e647be5d1ffacdd5a403e65683",
+      "locale": "en-US",
+      "sha256": "7104126e1fca6a39b4d8db8147d589a5de15a08720e8a1e67d1587a725147514"
+    },
+    "story__a-map-without-north__part-0__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "1009a0ffec1e47966258773cdad169eb98aa58e647be5d1ffacdd5a403e65683",
+      "locale": "en-GB",
+      "sha256": "3a8d1702cfb8e13986d3f5b863d6e2188d6c88cc42d594c82a878d9d308c846c"
+    },
+    "story__a-map-without-north__part-0__alex__en-us": {
+      "teacher": "Alex",
+      "source": "1009a0ffec1e47966258773cdad169eb98aa58e647be5d1ffacdd5a403e65683",
+      "locale": "en-US",
+      "sha256": "6e1880897566134675e4700eb2da302837e80f3d7061660322b315a3f321e900"
+    },
+    "story__a-map-without-north__part-0__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "1009a0ffec1e47966258773cdad169eb98aa58e647be5d1ffacdd5a403e65683",
+      "locale": "en-GB",
+      "sha256": "902a40ee05480963e06ab6ff083dc57bb65eda365719f2e707dd5e96a64b459d"
+    },
+    "story__a-map-without-north__part-0__elena__en-us": {
+      "teacher": "Elena",
+      "source": "1009a0ffec1e47966258773cdad169eb98aa58e647be5d1ffacdd5a403e65683",
+      "locale": "en-US",
+      "sha256": "4c5fd64663725eb64f55d543294b6bfdd2a7c7aab317ea47361e32ca5f4b1e83"
+    },
+    "story__a-map-without-north__part-1__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "3e1feca02bad44d34c5e11a73e3c7624986893e443d3f7def302327b092aee72",
+      "locale": "en-GB",
+      "sha256": "303f8576d7717f0c45cda15e38c8607a9af1fec7995b1cbff853b93ee7d878f9"
+    },
+    "story__a-map-without-north__part-1__maya__en-us": {
+      "teacher": "Maya",
+      "source": "3e1feca02bad44d34c5e11a73e3c7624986893e443d3f7def302327b092aee72",
+      "locale": "en-US",
+      "sha256": "4af8ee5116bafe98dcfe9751984c2d7dddefcb6305ee8283c1f4dc4bd6b54725"
+    },
+    "story__a-map-without-north__part-1__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "3e1feca02bad44d34c5e11a73e3c7624986893e443d3f7def302327b092aee72",
+      "locale": "en-GB",
+      "sha256": "bac35254aa5ae3ac8e0a2d80e12b5f9b86f8b3c1e7dcd0cc2b84b5b85b16c0fd"
+    },
+    "story__a-map-without-north__part-1__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "3e1feca02bad44d34c5e11a73e3c7624986893e443d3f7def302327b092aee72",
+      "locale": "en-US",
+      "sha256": "d270fec5c4abee62022eef1cfc3003e0c43d19a5f3bd2564cca92589e986635d"
+    },
+    "story__a-map-without-north__part-1__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "3e1feca02bad44d34c5e11a73e3c7624986893e443d3f7def302327b092aee72",
+      "locale": "en-GB",
+      "sha256": "e678514dff9e8f2fed56ee0997341f2cf039e24733a5aad3feac10016d000ca3"
+    },
+    "story__a-map-without-north__part-1__anika__en-us": {
+      "teacher": "Anika",
+      "source": "3e1feca02bad44d34c5e11a73e3c7624986893e443d3f7def302327b092aee72",
+      "locale": "en-US",
+      "sha256": "70c831bf89bd05571cc93938fa122c7d05b97b5f2d406eff5733ef48de2c19a7"
+    },
+    "story__a-map-without-north__part-1__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "3e1feca02bad44d34c5e11a73e3c7624986893e443d3f7def302327b092aee72",
+      "locale": "en-GB",
+      "sha256": "91ac7c0ce6e59c06ec2dd4e9ce2e6a291b013b502d79785fa5ef06b0db316174"
+    },
+    "story__a-map-without-north__part-1__robin__en-us": {
+      "teacher": "Robin",
+      "source": "3e1feca02bad44d34c5e11a73e3c7624986893e443d3f7def302327b092aee72",
+      "locale": "en-US",
+      "sha256": "9f66f891d0f5d2af90ed37bf1005e2848b672f070e1a8e642fb29a420c5cae12"
+    },
+    "story__a-map-without-north__part-1__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "3e1feca02bad44d34c5e11a73e3c7624986893e443d3f7def302327b092aee72",
+      "locale": "en-GB",
+      "sha256": "8f6866c4c53c47eb17619c9c202aed537e6ceeb25a315172e71c0455f44b97d3"
+    },
+    "story__a-map-without-north__part-1__samira__en-us": {
+      "teacher": "Samira",
+      "source": "3e1feca02bad44d34c5e11a73e3c7624986893e443d3f7def302327b092aee72",
+      "locale": "en-US",
+      "sha256": "26bb341f9cf083ff8fa3e497c80babf2b47bf9c038709fce4fa3f40fddc45cfd"
+    },
+    "story__a-map-without-north__part-1__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "3e1feca02bad44d34c5e11a73e3c7624986893e443d3f7def302327b092aee72",
+      "locale": "en-GB",
+      "sha256": "b30a4c8ff69008ad8421313a020466f6c417df36281980778af419a81de4066b"
+    },
+    "story__a-map-without-north__part-1__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "3e1feca02bad44d34c5e11a73e3c7624986893e443d3f7def302327b092aee72",
+      "locale": "en-US",
+      "sha256": "3fdb8917dc6809cbf2c375b6f65eac73bdd50c96ba97486c537e0ae4f0bdf232"
+    },
+    "story__a-map-without-north__part-1__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "3e1feca02bad44d34c5e11a73e3c7624986893e443d3f7def302327b092aee72",
+      "locale": "en-GB",
+      "sha256": "fbeb02a0ad50d04ce371cf42449b41082e43e4c9af867d390b45b5b48d01a0eb"
+    },
+    "story__a-map-without-north__part-1__alex__en-us": {
+      "teacher": "Alex",
+      "source": "3e1feca02bad44d34c5e11a73e3c7624986893e443d3f7def302327b092aee72",
+      "locale": "en-US",
+      "sha256": "ae8422efcac1c6839a1743c5027443aa9f9837e6d312e8ceebc6dc696ba0297e"
+    },
+    "story__a-map-without-north__part-1__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "3e1feca02bad44d34c5e11a73e3c7624986893e443d3f7def302327b092aee72",
+      "locale": "en-GB",
+      "sha256": "324cbcf0c38a35f13febeb6743fd6ec88beffeca89f72bbab5c816cf544861f7"
+    },
+    "story__a-map-without-north__part-1__elena__en-us": {
+      "teacher": "Elena",
+      "source": "3e1feca02bad44d34c5e11a73e3c7624986893e443d3f7def302327b092aee72",
+      "locale": "en-US",
+      "sha256": "18f3ad6cffb9d9f304a1595b06ee9fe4567b1627fcc98d0d5d9879614d4f4787"
+    },
+    "story__a-map-without-north__part-2__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "472615663af0af747c5cd05b1304bbfe0522c8d0c296db143c22971b10fc2480",
+      "locale": "en-GB",
+      "sha256": "ed77be701a9962426c1139894448e3fa0c0b32e8ffbfff166cff9f5ae64af864"
+    },
+    "story__a-map-without-north__part-2__maya__en-us": {
+      "teacher": "Maya",
+      "source": "472615663af0af747c5cd05b1304bbfe0522c8d0c296db143c22971b10fc2480",
+      "locale": "en-US",
+      "sha256": "005b4c7a7fb1c81d2897d7d34f4b88f3663ea44e8279ccad4d8591e5c409f4f4"
+    },
+    "story__a-map-without-north__part-2__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "472615663af0af747c5cd05b1304bbfe0522c8d0c296db143c22971b10fc2480",
+      "locale": "en-GB",
+      "sha256": "259ecf50ced44ed375ab78ea8bf900a6e0019f1874711ad5071ad69946f05b0b"
+    },
+    "story__a-map-without-north__part-2__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "472615663af0af747c5cd05b1304bbfe0522c8d0c296db143c22971b10fc2480",
+      "locale": "en-US",
+      "sha256": "7744a3bd72acb71edb0659d73ada61cc864599fb4004f61f27e8226cf6cffa07"
+    },
+    "story__a-map-without-north__part-2__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "472615663af0af747c5cd05b1304bbfe0522c8d0c296db143c22971b10fc2480",
+      "locale": "en-GB",
+      "sha256": "74be1dab598ec36f394759b7e7f72ef45d8e114dd96b9a2b846b6fe171249da3"
+    },
+    "story__a-map-without-north__part-2__anika__en-us": {
+      "teacher": "Anika",
+      "source": "472615663af0af747c5cd05b1304bbfe0522c8d0c296db143c22971b10fc2480",
+      "locale": "en-US",
+      "sha256": "67711e0a784c1d6fcf352f39a12cff432f721b63873e65b5357f4fde0843feb5"
+    },
+    "story__a-map-without-north__part-2__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "472615663af0af747c5cd05b1304bbfe0522c8d0c296db143c22971b10fc2480",
+      "locale": "en-GB",
+      "sha256": "2e7a16934b87b4872c27412e9353c49e4cb6b2635a65d1d20313af4691287fc1"
+    },
+    "story__a-map-without-north__part-2__robin__en-us": {
+      "teacher": "Robin",
+      "source": "472615663af0af747c5cd05b1304bbfe0522c8d0c296db143c22971b10fc2480",
+      "locale": "en-US",
+      "sha256": "39f073cbd87ef7acf8820d9278d2bee54db6a2d925fb2bf768d1acf6b7501a54"
+    },
+    "story__a-map-without-north__part-2__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "472615663af0af747c5cd05b1304bbfe0522c8d0c296db143c22971b10fc2480",
+      "locale": "en-GB",
+      "sha256": "3f65db6549828834913869effe8d7b10fa8eb5135f2182f7bcc37dc2d4cdb4ca"
+    },
+    "story__a-map-without-north__part-2__samira__en-us": {
+      "teacher": "Samira",
+      "source": "472615663af0af747c5cd05b1304bbfe0522c8d0c296db143c22971b10fc2480",
+      "locale": "en-US",
+      "sha256": "ba2711d430a241656b0073beecb33c74baaabd477194959ad99c602b6ecab938"
+    },
+    "story__a-map-without-north__part-2__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "472615663af0af747c5cd05b1304bbfe0522c8d0c296db143c22971b10fc2480",
+      "locale": "en-GB",
+      "sha256": "ac0902f383d85c112f4393503c3b00b03a06540c6477d8275e4261c816370f01"
+    },
+    "story__a-map-without-north__part-2__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "472615663af0af747c5cd05b1304bbfe0522c8d0c296db143c22971b10fc2480",
+      "locale": "en-US",
+      "sha256": "192a46b1ac63dbc9b76ada824133d48cdee7ddbc03b68b4669d95b579c62f64f"
+    },
+    "story__a-map-without-north__part-2__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "472615663af0af747c5cd05b1304bbfe0522c8d0c296db143c22971b10fc2480",
+      "locale": "en-GB",
+      "sha256": "97273a388d47bc36dc82353e15813ad04fbf1d62cc69c6e775f8fd17df5deb65"
+    },
+    "story__a-map-without-north__part-2__alex__en-us": {
+      "teacher": "Alex",
+      "source": "472615663af0af747c5cd05b1304bbfe0522c8d0c296db143c22971b10fc2480",
+      "locale": "en-US",
+      "sha256": "6327ce25b7381f3e9aeb81ab13d6e54862972c452cd3405f64f2138608ec60c9"
+    },
+    "story__a-map-without-north__part-2__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "472615663af0af747c5cd05b1304bbfe0522c8d0c296db143c22971b10fc2480",
+      "locale": "en-GB",
+      "sha256": "9605324f84988be0431a30feb2e41dabbfbdedd641115745cbdece4984e977ad"
+    },
+    "story__a-map-without-north__part-2__elena__en-us": {
+      "teacher": "Elena",
+      "source": "472615663af0af747c5cd05b1304bbfe0522c8d0c296db143c22971b10fc2480",
+      "locale": "en-US",
+      "sha256": "fe1727f79cd12611d5982bd3e3b546e07f7454d1c013423d4f2709f5ae990049"
+    },
+    "story__a-map-without-north__part-3__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "aaf6ab0ad69dc3aac78043e5813eeb64b72a58dc82e5f24462633690a1849887",
+      "locale": "en-GB",
+      "sha256": "f038f1c821b2a61567efcaff8b7ee7d8b17f9174be3f2a8115bb821ffa040bd5"
+    },
+    "story__a-map-without-north__part-3__maya__en-us": {
+      "teacher": "Maya",
+      "source": "aaf6ab0ad69dc3aac78043e5813eeb64b72a58dc82e5f24462633690a1849887",
+      "locale": "en-US",
+      "sha256": "4691e90906b4edd25f630b4ffadaf40cf1fab6289caba5b7685469dce0256bdc"
+    },
+    "story__a-map-without-north__part-3__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "aaf6ab0ad69dc3aac78043e5813eeb64b72a58dc82e5f24462633690a1849887",
+      "locale": "en-GB",
+      "sha256": "ba2db4217149c266812a29e4cfbef10fd1d4dd5c8dbaca4482ca1ba83519dd1d"
+    },
+    "story__a-map-without-north__part-3__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "aaf6ab0ad69dc3aac78043e5813eeb64b72a58dc82e5f24462633690a1849887",
+      "locale": "en-US",
+      "sha256": "dd014d8a44163cf6448051b47edae4856702969d8c11989bbdcf73fc6e7db432"
+    },
+    "story__a-map-without-north__part-3__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "aaf6ab0ad69dc3aac78043e5813eeb64b72a58dc82e5f24462633690a1849887",
+      "locale": "en-GB",
+      "sha256": "a04c6e89d58815896ed55feffa99ecb1aa16177e6f8d4caaf71b28ce7c514b9f"
+    },
+    "story__a-map-without-north__part-3__anika__en-us": {
+      "teacher": "Anika",
+      "source": "aaf6ab0ad69dc3aac78043e5813eeb64b72a58dc82e5f24462633690a1849887",
+      "locale": "en-US",
+      "sha256": "3eb11a7196fde807149f48c193a071fd9aef23339759f42ab0544b5b29b04c4a"
+    },
+    "story__a-map-without-north__part-3__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "aaf6ab0ad69dc3aac78043e5813eeb64b72a58dc82e5f24462633690a1849887",
+      "locale": "en-GB",
+      "sha256": "2c6003251a46e6db20f6f061242a65c2ea70ea623287cba59ac9fb4fc631eff2"
+    },
+    "story__a-map-without-north__part-3__robin__en-us": {
+      "teacher": "Robin",
+      "source": "aaf6ab0ad69dc3aac78043e5813eeb64b72a58dc82e5f24462633690a1849887",
+      "locale": "en-US",
+      "sha256": "4b89381244f90ca2d6b5b831ad180cf6096edb3f88702002e40d9ffe19b94414"
+    },
+    "story__a-map-without-north__part-3__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "aaf6ab0ad69dc3aac78043e5813eeb64b72a58dc82e5f24462633690a1849887",
+      "locale": "en-GB",
+      "sha256": "6bdc0e30a08724e024ff34c977a332ee5788f577041b3c4a405fd8e9915669d8"
+    },
+    "story__a-map-without-north__part-3__samira__en-us": {
+      "teacher": "Samira",
+      "source": "aaf6ab0ad69dc3aac78043e5813eeb64b72a58dc82e5f24462633690a1849887",
+      "locale": "en-US",
+      "sha256": "1c3712ea47d40db534083168fd16537d6e893da6f2ce5152aecf8f7e157a4061"
+    },
+    "story__a-map-without-north__part-3__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "aaf6ab0ad69dc3aac78043e5813eeb64b72a58dc82e5f24462633690a1849887",
+      "locale": "en-GB",
+      "sha256": "21bf3f6bc5fc766d9994cb1268de267b06fc943f5298eb6ba12a735455273611"
+    },
+    "story__a-map-without-north__part-3__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "aaf6ab0ad69dc3aac78043e5813eeb64b72a58dc82e5f24462633690a1849887",
+      "locale": "en-US",
+      "sha256": "612c9b7c58199cf5c7a01b1efcbf15f2f6fb651fb3f13612ce62d96ff851fdbd"
+    },
+    "story__a-map-without-north__part-3__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "aaf6ab0ad69dc3aac78043e5813eeb64b72a58dc82e5f24462633690a1849887",
+      "locale": "en-GB",
+      "sha256": "db450268d56cb7bd3cf6c054757cced7b6f5cd8599ee5a844644606b7b5fe01a"
+    },
+    "story__a-map-without-north__part-3__alex__en-us": {
+      "teacher": "Alex",
+      "source": "aaf6ab0ad69dc3aac78043e5813eeb64b72a58dc82e5f24462633690a1849887",
+      "locale": "en-US",
+      "sha256": "dda1c2e97db327ea3a301d191a9c07d012ec9da5d1d9d21800e8775c19f16c05"
+    },
+    "story__a-map-without-north__part-3__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "aaf6ab0ad69dc3aac78043e5813eeb64b72a58dc82e5f24462633690a1849887",
+      "locale": "en-GB",
+      "sha256": "5797176e9eeacbb0ad8c93a2c7b77aac1e4c82769cb4649dba18c9f447f35b05"
+    },
+    "story__a-map-without-north__part-3__elena__en-us": {
+      "teacher": "Elena",
+      "source": "aaf6ab0ad69dc3aac78043e5813eeb64b72a58dc82e5f24462633690a1849887",
+      "locale": "en-US",
+      "sha256": "f8eecdb5667710ea5c34125eb46b859bbb1cdf376072da0131842957c552134b"
+    },
+    "story__a-map-without-north__question__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "62b2dfc489138b26f7b8e17c23be35b5595f376ba6783d438e8dfc0e3bf82ce2",
+      "locale": "en-GB",
+      "sha256": "a74e07934718aec19ba1d33414ae549b0a9245b9cdf88f9d3872a3fed94da2f9"
+    },
+    "story__a-map-without-north__question__maya__en-us": {
+      "teacher": "Maya",
+      "source": "62b2dfc489138b26f7b8e17c23be35b5595f376ba6783d438e8dfc0e3bf82ce2",
+      "locale": "en-US",
+      "sha256": "ab35e71d9782d924ff0011104063b1adc6861161d507ac8cd2392bce626bc911"
+    },
+    "story__a-map-without-north__question__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "62b2dfc489138b26f7b8e17c23be35b5595f376ba6783d438e8dfc0e3bf82ce2",
+      "locale": "en-GB",
+      "sha256": "d3806e798ff9b9dcb1433d07c3cd0161c68455083cad3322d678c1e6cc36ffff"
+    },
+    "story__a-map-without-north__question__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "62b2dfc489138b26f7b8e17c23be35b5595f376ba6783d438e8dfc0e3bf82ce2",
+      "locale": "en-US",
+      "sha256": "7143acf27c06d824e0e1b6ed2dfd8f39b64635a4054792333b2fd9e4a3d4f20f"
+    },
+    "story__a-map-without-north__question__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "62b2dfc489138b26f7b8e17c23be35b5595f376ba6783d438e8dfc0e3bf82ce2",
+      "locale": "en-GB",
+      "sha256": "da18f55b16c0b011b1537bf0a3d2b8058049193d04aa5dee88b628c0ea7e4227"
+    },
+    "story__a-map-without-north__question__anika__en-us": {
+      "teacher": "Anika",
+      "source": "62b2dfc489138b26f7b8e17c23be35b5595f376ba6783d438e8dfc0e3bf82ce2",
+      "locale": "en-US",
+      "sha256": "90d421b48f8935215d589992111fd8eb3bda9488e5df7dd1e1d63d1cca46deb3"
+    },
+    "story__a-map-without-north__question__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "62b2dfc489138b26f7b8e17c23be35b5595f376ba6783d438e8dfc0e3bf82ce2",
+      "locale": "en-GB",
+      "sha256": "64d7c0431415a37a9537f005931f5ac7119897a6fc4a4df461848acd31d0f2ed"
+    },
+    "story__a-map-without-north__question__robin__en-us": {
+      "teacher": "Robin",
+      "source": "62b2dfc489138b26f7b8e17c23be35b5595f376ba6783d438e8dfc0e3bf82ce2",
+      "locale": "en-US",
+      "sha256": "eade395405eff861b5936ba9a9647ab3a9d32281ca47775ba13da6d89e3b1138"
+    },
+    "story__a-map-without-north__question__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "62b2dfc489138b26f7b8e17c23be35b5595f376ba6783d438e8dfc0e3bf82ce2",
+      "locale": "en-GB",
+      "sha256": "f18074eb9e785bee9fa79ee0516a4e08574a449beaa0a8a22078426ea2ab6631"
+    },
+    "story__a-map-without-north__question__samira__en-us": {
+      "teacher": "Samira",
+      "source": "62b2dfc489138b26f7b8e17c23be35b5595f376ba6783d438e8dfc0e3bf82ce2",
+      "locale": "en-US",
+      "sha256": "e7389b4926b46afcf2debde251b3dec9823b21aa6f73411238930f1a488151de"
+    },
+    "story__a-map-without-north__question__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "62b2dfc489138b26f7b8e17c23be35b5595f376ba6783d438e8dfc0e3bf82ce2",
+      "locale": "en-GB",
+      "sha256": "752981cf525ba1bdf82ca3c99bbcdeb7f57567cbd9a3ee314e822ec64d99d45d"
+    },
+    "story__a-map-without-north__question__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "62b2dfc489138b26f7b8e17c23be35b5595f376ba6783d438e8dfc0e3bf82ce2",
+      "locale": "en-US",
+      "sha256": "fcaad3c1eeda3892324859b77981c4d88e2ccc0fc11c752697c45640311741a3"
+    },
+    "story__a-map-without-north__question__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "62b2dfc489138b26f7b8e17c23be35b5595f376ba6783d438e8dfc0e3bf82ce2",
+      "locale": "en-GB",
+      "sha256": "a4f2c116d6e6f1441cf52aaf2e1ed4c272935321a7158deaa96b4a2e92fb14f3"
+    },
+    "story__a-map-without-north__question__alex__en-us": {
+      "teacher": "Alex",
+      "source": "62b2dfc489138b26f7b8e17c23be35b5595f376ba6783d438e8dfc0e3bf82ce2",
+      "locale": "en-US",
+      "sha256": "524092f2c5d12a29ab1b28b7aee135160301bb91f78809de71ff7996afddb394"
+    },
+    "story__a-map-without-north__question__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "62b2dfc489138b26f7b8e17c23be35b5595f376ba6783d438e8dfc0e3bf82ce2",
+      "locale": "en-GB",
+      "sha256": "11031947c419bb814b594929f6032a85dbd871bb584ed8a91997596f0601fb83"
+    },
+    "story__a-map-without-north__question__elena__en-us": {
+      "teacher": "Elena",
+      "source": "62b2dfc489138b26f7b8e17c23be35b5595f376ba6783d438e8dfc0e3bf82ce2",
+      "locale": "en-US",
+      "sha256": "33c03d918ca471cafdbfa81b8bd38a06ed4459cf255ba3f9ac9d2cf61d235002"
+    },
+    "story__the-missing-name__title__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "765895b2ef9a1091d562ebfcba492d7d1041a6e46b9307666c98d0523aeb7cfd",
+      "locale": "en-GB",
+      "sha256": "dbe7acb9297db5ad3274667c5a3bbad4b61d5b56e2e98eeaa60444dc49cea9c4"
+    },
+    "story__the-missing-name__title__maya__en-us": {
+      "teacher": "Maya",
+      "source": "765895b2ef9a1091d562ebfcba492d7d1041a6e46b9307666c98d0523aeb7cfd",
+      "locale": "en-US",
+      "sha256": "d51c5ba331df420cc0a9c2d8f1b5544a5506b533d24068fd6b477ce4dd2be87c"
+    },
+    "story__the-missing-name__title__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "765895b2ef9a1091d562ebfcba492d7d1041a6e46b9307666c98d0523aeb7cfd",
+      "locale": "en-GB",
+      "sha256": "a851397d7ea56106a558209f25cdc6ccf78ee6264a8ca464b0cb29e23a11cd8f"
+    },
+    "story__the-missing-name__title__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "765895b2ef9a1091d562ebfcba492d7d1041a6e46b9307666c98d0523aeb7cfd",
+      "locale": "en-US",
+      "sha256": "e9172b5819ff30d32e11ae1367105fb59ca2238fe17919a8b83d921568d00401"
+    },
+    "story__the-missing-name__title__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "765895b2ef9a1091d562ebfcba492d7d1041a6e46b9307666c98d0523aeb7cfd",
+      "locale": "en-GB",
+      "sha256": "be54694ad30870ecc6137c80d38f6b35968f6e254856fdb994ed803bee23d59f"
+    },
+    "story__the-missing-name__title__anika__en-us": {
+      "teacher": "Anika",
+      "source": "765895b2ef9a1091d562ebfcba492d7d1041a6e46b9307666c98d0523aeb7cfd",
+      "locale": "en-US",
+      "sha256": "5d760b2b6f2c543b1ef0deeafd0a508f8e00af3349f5f4cc1cc14c8282533bb2"
+    },
+    "story__the-missing-name__title__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "765895b2ef9a1091d562ebfcba492d7d1041a6e46b9307666c98d0523aeb7cfd",
+      "locale": "en-GB",
+      "sha256": "f6be122f0720f5e2df9ad1ef68448552d97de5cc4369fdd5c015aedd01d60724"
+    },
+    "story__the-missing-name__title__robin__en-us": {
+      "teacher": "Robin",
+      "source": "765895b2ef9a1091d562ebfcba492d7d1041a6e46b9307666c98d0523aeb7cfd",
+      "locale": "en-US",
+      "sha256": "5217eb740e92f8876626b92d7f3f4903b809b6b77d1c52190a8b237bafd9c816"
+    },
+    "story__the-missing-name__title__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "765895b2ef9a1091d562ebfcba492d7d1041a6e46b9307666c98d0523aeb7cfd",
+      "locale": "en-GB",
+      "sha256": "c2d542a7485a1ad1db951460ac15ca7822f3a90fe6e416365c39eecfafcbca5f"
+    },
+    "story__the-missing-name__title__samira__en-us": {
+      "teacher": "Samira",
+      "source": "765895b2ef9a1091d562ebfcba492d7d1041a6e46b9307666c98d0523aeb7cfd",
+      "locale": "en-US",
+      "sha256": "bf5271d5cb65c0e794cb9b3011b121f9366d4aaff91c9383470986bb513f3831"
+    },
+    "story__the-missing-name__title__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "765895b2ef9a1091d562ebfcba492d7d1041a6e46b9307666c98d0523aeb7cfd",
+      "locale": "en-GB",
+      "sha256": "4ad12d137da67415f6ac9526cb7e28563070c8dfde4e05e05c5e8a645e058e1f"
+    },
+    "story__the-missing-name__title__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "765895b2ef9a1091d562ebfcba492d7d1041a6e46b9307666c98d0523aeb7cfd",
+      "locale": "en-US",
+      "sha256": "09b91e0a2ce2267b76bc4ad5935d70686e109c7771f32c2746ccbee46976dc9a"
+    },
+    "story__the-missing-name__title__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "765895b2ef9a1091d562ebfcba492d7d1041a6e46b9307666c98d0523aeb7cfd",
+      "locale": "en-GB",
+      "sha256": "e9a8738c4e9af7154cb249e29a6fdf792a76ca249b9974f01e2bcb8a62de5b62"
+    },
+    "story__the-missing-name__title__alex__en-us": {
+      "teacher": "Alex",
+      "source": "765895b2ef9a1091d562ebfcba492d7d1041a6e46b9307666c98d0523aeb7cfd",
+      "locale": "en-US",
+      "sha256": "a9b772ec32768adf4ad464c44dfaa1fd662dc0a7a9c174ad2f8ac9bcecd4f320"
+    },
+    "story__the-missing-name__title__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "765895b2ef9a1091d562ebfcba492d7d1041a6e46b9307666c98d0523aeb7cfd",
+      "locale": "en-GB",
+      "sha256": "b7276fcd1a2c2274ec1783e377306239e88760e5c3833279097a0617f8b1e519"
+    },
+    "story__the-missing-name__title__elena__en-us": {
+      "teacher": "Elena",
+      "source": "765895b2ef9a1091d562ebfcba492d7d1041a6e46b9307666c98d0523aeb7cfd",
+      "locale": "en-US",
+      "sha256": "8ee0b74db49fe95d6a5e65d1fe1cadcdf0da2d6c3dc0c112ce597c0df1e75a57"
+    },
+    "story__the-missing-name__part-0__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "0a0879b8ba0c9c03c77e5c77ea5d5fa6d6c483be360ed352ea410362a9dbef5a",
+      "locale": "en-GB",
+      "sha256": "bfa71ec14d3da4e1bfe16fb658b45ee0d09000b72042b5a97ad6a22de0198140"
+    },
+    "story__the-missing-name__part-0__maya__en-us": {
+      "teacher": "Maya",
+      "source": "0a0879b8ba0c9c03c77e5c77ea5d5fa6d6c483be360ed352ea410362a9dbef5a",
+      "locale": "en-US",
+      "sha256": "238dd22a945809dd6b3967a54dc13a6f94c21c911f9d4e71c8cf6101373c750f"
+    },
+    "story__the-missing-name__part-0__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "0a0879b8ba0c9c03c77e5c77ea5d5fa6d6c483be360ed352ea410362a9dbef5a",
+      "locale": "en-GB",
+      "sha256": "e3c35b9db33a3cb554c8ca0099b901e767eb4695b65859798e7f285ec6e6b0ea"
+    },
+    "story__the-missing-name__part-0__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "0a0879b8ba0c9c03c77e5c77ea5d5fa6d6c483be360ed352ea410362a9dbef5a",
+      "locale": "en-US",
+      "sha256": "7dfb392b9fae3e51bcb2f639438f4c7c0a76320c9f0fe3b475479ebeae5762e9"
+    },
+    "story__the-missing-name__part-0__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "0a0879b8ba0c9c03c77e5c77ea5d5fa6d6c483be360ed352ea410362a9dbef5a",
+      "locale": "en-GB",
+      "sha256": "7579ea4d94dff98284e45fac77f7e5fcae64b44238125f69d7cb1726c13c1496"
+    },
+    "story__the-missing-name__part-0__anika__en-us": {
+      "teacher": "Anika",
+      "source": "0a0879b8ba0c9c03c77e5c77ea5d5fa6d6c483be360ed352ea410362a9dbef5a",
+      "locale": "en-US",
+      "sha256": "db3021bad7a51f9aa3b1c8b7df4c4cc105178ca2fd0721ac26bbf2cfa8942840"
+    },
+    "story__the-missing-name__part-0__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "0a0879b8ba0c9c03c77e5c77ea5d5fa6d6c483be360ed352ea410362a9dbef5a",
+      "locale": "en-GB",
+      "sha256": "c0b30a24a6bbdb63a2a2169900ccb35fdebb65c5cc7814655e0c89e6e2f03cbe"
+    },
+    "story__the-missing-name__part-0__robin__en-us": {
+      "teacher": "Robin",
+      "source": "0a0879b8ba0c9c03c77e5c77ea5d5fa6d6c483be360ed352ea410362a9dbef5a",
+      "locale": "en-US",
+      "sha256": "57680558a5c5461ff264577101dc8a2cc00f5469ec94ce2794f82d7058fac6c6"
+    },
+    "story__the-missing-name__part-0__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "0a0879b8ba0c9c03c77e5c77ea5d5fa6d6c483be360ed352ea410362a9dbef5a",
+      "locale": "en-GB",
+      "sha256": "8fa00205e3c8d9fed761a19a92a4d65ebf25c0d83a80980b08a6a5ed9c7e30b4"
+    },
+    "story__the-missing-name__part-0__samira__en-us": {
+      "teacher": "Samira",
+      "source": "0a0879b8ba0c9c03c77e5c77ea5d5fa6d6c483be360ed352ea410362a9dbef5a",
+      "locale": "en-US",
+      "sha256": "94a4d558df36fe26b9c530bdbb8be09ad07fdd69b1ed702a6e84214ad43736bf"
+    },
+    "story__the-missing-name__part-0__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "0a0879b8ba0c9c03c77e5c77ea5d5fa6d6c483be360ed352ea410362a9dbef5a",
+      "locale": "en-GB",
+      "sha256": "8faa6372c5ef033c552a6dcf6c78261431891cf7b8926635887964a34446f781"
+    },
+    "story__the-missing-name__part-0__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "0a0879b8ba0c9c03c77e5c77ea5d5fa6d6c483be360ed352ea410362a9dbef5a",
+      "locale": "en-US",
+      "sha256": "681c2d6972c8427864b782dd99a0322237949feb70fc024d35b9917a0ceee4f0"
+    },
+    "story__the-missing-name__part-0__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "0a0879b8ba0c9c03c77e5c77ea5d5fa6d6c483be360ed352ea410362a9dbef5a",
+      "locale": "en-GB",
+      "sha256": "b7a9779cba5c3200674b08ab219174ccd52a42607c724f501e065eed8d6f58f3"
+    },
+    "story__the-missing-name__part-0__alex__en-us": {
+      "teacher": "Alex",
+      "source": "0a0879b8ba0c9c03c77e5c77ea5d5fa6d6c483be360ed352ea410362a9dbef5a",
+      "locale": "en-US",
+      "sha256": "10541d1bc1665e36deb6797db47671213a37edfd4baa9be4367a9af05c556410"
+    },
+    "story__the-missing-name__part-0__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "0a0879b8ba0c9c03c77e5c77ea5d5fa6d6c483be360ed352ea410362a9dbef5a",
+      "locale": "en-GB",
+      "sha256": "33c4f2853ed19dff962f84daba24bae1f271183e722d93ce08780e3cb2231773"
+    },
+    "story__the-missing-name__part-0__elena__en-us": {
+      "teacher": "Elena",
+      "source": "0a0879b8ba0c9c03c77e5c77ea5d5fa6d6c483be360ed352ea410362a9dbef5a",
+      "locale": "en-US",
+      "sha256": "3622703e6d38a5310be9a29b94d2b26685e7675f0e5b812180c45daf3d7ec7f2"
+    },
+    "story__the-missing-name__part-1__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "8ff137757653db9f2569e018c0b902eb8a11296b26479be896d0aef591883bc7",
+      "locale": "en-GB",
+      "sha256": "6cb3ebdbc6e2ebc7c10be4bcee85a7fcdf13f95162b88d15c8264fbdbbd22e55"
+    },
+    "story__the-missing-name__part-1__maya__en-us": {
+      "teacher": "Maya",
+      "source": "8ff137757653db9f2569e018c0b902eb8a11296b26479be896d0aef591883bc7",
+      "locale": "en-US",
+      "sha256": "ca778d9e2b7f6e231b28cdf5e87608bf38645d9b2ee6d600d2324b759dc580d1"
+    },
+    "story__the-missing-name__part-1__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "8ff137757653db9f2569e018c0b902eb8a11296b26479be896d0aef591883bc7",
+      "locale": "en-GB",
+      "sha256": "48cf31d92c74249bff75022d717e0aa921c4cace1d07ece2ceec573148b73741"
+    },
+    "story__the-missing-name__part-1__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "8ff137757653db9f2569e018c0b902eb8a11296b26479be896d0aef591883bc7",
+      "locale": "en-US",
+      "sha256": "c45105419f2ac445295c1b5ded5b26749fd6fcb42f81a1c344314a88a2c4fa27"
+    },
+    "story__the-missing-name__part-1__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "8ff137757653db9f2569e018c0b902eb8a11296b26479be896d0aef591883bc7",
+      "locale": "en-GB",
+      "sha256": "6cc8cf6246a97c5a4c1b6000c692601642612370b3e4c91ef61e2e65b101028d"
+    },
+    "story__the-missing-name__part-1__anika__en-us": {
+      "teacher": "Anika",
+      "source": "8ff137757653db9f2569e018c0b902eb8a11296b26479be896d0aef591883bc7",
+      "locale": "en-US",
+      "sha256": "393607603824553c51169ea93a6a667e04f75f43e4dbe2dac73254a97c8c20b7"
+    },
+    "story__the-missing-name__part-1__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "8ff137757653db9f2569e018c0b902eb8a11296b26479be896d0aef591883bc7",
+      "locale": "en-GB",
+      "sha256": "f7107b5808b6d703aba43d51cfda484665361b8abad62b99060cb1d4f1791ca8"
+    },
+    "story__the-missing-name__part-1__robin__en-us": {
+      "teacher": "Robin",
+      "source": "8ff137757653db9f2569e018c0b902eb8a11296b26479be896d0aef591883bc7",
+      "locale": "en-US",
+      "sha256": "19c5d956a9b33b07bc9e4bb00ef502334f79e0f66fdf34e960acf913dc0e33f5"
+    },
+    "story__the-missing-name__part-1__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "8ff137757653db9f2569e018c0b902eb8a11296b26479be896d0aef591883bc7",
+      "locale": "en-GB",
+      "sha256": "d2fa932271467c0fa11c8889bbde1c21a67078fb021054978c7a9fa2d8ec8379"
+    },
+    "story__the-missing-name__part-1__samira__en-us": {
+      "teacher": "Samira",
+      "source": "8ff137757653db9f2569e018c0b902eb8a11296b26479be896d0aef591883bc7",
+      "locale": "en-US",
+      "sha256": "9276225f839435060caaa5f9db826ad66418dc8fec98b7c09c54ecab2b659bf8"
+    },
+    "story__the-missing-name__part-1__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "8ff137757653db9f2569e018c0b902eb8a11296b26479be896d0aef591883bc7",
+      "locale": "en-GB",
+      "sha256": "5cff9666e4da6af64c07dd9af57b73a02335446f6beadbfbe40d17ffa5c66657"
+    },
+    "story__the-missing-name__part-1__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "8ff137757653db9f2569e018c0b902eb8a11296b26479be896d0aef591883bc7",
+      "locale": "en-US",
+      "sha256": "65b9eb7ff8fc68d9ed53d80785d1f88999e2608eccbaf7f7a853e74bf322bec7"
+    },
+    "story__the-missing-name__part-1__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "8ff137757653db9f2569e018c0b902eb8a11296b26479be896d0aef591883bc7",
+      "locale": "en-GB",
+      "sha256": "254ad0ea95d299e509f095c0add33e2d7b905ef07d7e1a685123e534396fbd57"
+    },
+    "story__the-missing-name__part-1__alex__en-us": {
+      "teacher": "Alex",
+      "source": "8ff137757653db9f2569e018c0b902eb8a11296b26479be896d0aef591883bc7",
+      "locale": "en-US",
+      "sha256": "c4ef6f5d3aeff6237c395ec66a98f6226aad0fe40d206a65bd819939e74d2613"
+    },
+    "story__the-missing-name__part-1__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "8ff137757653db9f2569e018c0b902eb8a11296b26479be896d0aef591883bc7",
+      "locale": "en-GB",
+      "sha256": "12f9a5e1403607fa5ca6f9031435f6bfe885395637acf29f981e831b6a332abe"
+    },
+    "story__the-missing-name__part-1__elena__en-us": {
+      "teacher": "Elena",
+      "source": "8ff137757653db9f2569e018c0b902eb8a11296b26479be896d0aef591883bc7",
+      "locale": "en-US",
+      "sha256": "b89243e939028f803638c16725d8973e57a0a9d59c6da5a661a4ab356c37f497"
+    },
+    "story__the-missing-name__part-2__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "e5bee08d2541fae7818dd4d203053114db248d3915533d1f083f8d22e4d0a5aa",
+      "locale": "en-GB",
+      "sha256": "16f3dda07d1adb3d447436493432eb4af5d567cade15c6dd59fe3220a730859f"
+    },
+    "story__the-missing-name__part-2__maya__en-us": {
+      "teacher": "Maya",
+      "source": "e5bee08d2541fae7818dd4d203053114db248d3915533d1f083f8d22e4d0a5aa",
+      "locale": "en-US",
+      "sha256": "db0704a488165c4c6948a27ef7521d949e57f76e9e30f69fd49f0e0adbf5c721"
+    },
+    "story__the-missing-name__part-2__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "e5bee08d2541fae7818dd4d203053114db248d3915533d1f083f8d22e4d0a5aa",
+      "locale": "en-GB",
+      "sha256": "3de48254389700f752e25df7e3da708dbd7683bddb2d749193708befc02ae601"
+    },
+    "story__the-missing-name__part-2__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "e5bee08d2541fae7818dd4d203053114db248d3915533d1f083f8d22e4d0a5aa",
+      "locale": "en-US",
+      "sha256": "b1738a245f0113c8dd2e03b21cf9d1e90adee6974e6509dcee2f571c5740f30c"
+    },
+    "story__the-missing-name__part-2__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "e5bee08d2541fae7818dd4d203053114db248d3915533d1f083f8d22e4d0a5aa",
+      "locale": "en-GB",
+      "sha256": "689753c5294a611e6e65d08470308717dbd06f6dedf2fb9f125b6e13b7c74a79"
+    },
+    "story__the-missing-name__part-2__anika__en-us": {
+      "teacher": "Anika",
+      "source": "e5bee08d2541fae7818dd4d203053114db248d3915533d1f083f8d22e4d0a5aa",
+      "locale": "en-US",
+      "sha256": "719f485b2dda47b54b1999de5f38fadd7194608a0ed2e0b34539291168fd318f"
+    },
+    "story__the-missing-name__part-2__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "e5bee08d2541fae7818dd4d203053114db248d3915533d1f083f8d22e4d0a5aa",
+      "locale": "en-GB",
+      "sha256": "9ccff260ec0379fcec584dc5594099425b91d8bb55994b8cf39712f88797a5a0"
+    },
+    "story__the-missing-name__part-2__robin__en-us": {
+      "teacher": "Robin",
+      "source": "e5bee08d2541fae7818dd4d203053114db248d3915533d1f083f8d22e4d0a5aa",
+      "locale": "en-US",
+      "sha256": "7077a68fe4c1fb8bbfd21f02e2f4b93c95c1caa8b050a7918ce51cd47ebc6914"
+    },
+    "story__the-missing-name__part-2__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "e5bee08d2541fae7818dd4d203053114db248d3915533d1f083f8d22e4d0a5aa",
+      "locale": "en-GB",
+      "sha256": "01bbc2fe723411471f966d5493e7a9dd088b9bec6ca9052d5f45b5f2bfccde97"
+    },
+    "story__the-missing-name__part-2__samira__en-us": {
+      "teacher": "Samira",
+      "source": "e5bee08d2541fae7818dd4d203053114db248d3915533d1f083f8d22e4d0a5aa",
+      "locale": "en-US",
+      "sha256": "69d951eefcc8b7d59b2eab59fb202102610481677e18c63dfdebbfa0757cca27"
+    },
+    "story__the-missing-name__part-2__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "e5bee08d2541fae7818dd4d203053114db248d3915533d1f083f8d22e4d0a5aa",
+      "locale": "en-GB",
+      "sha256": "05216d001077c17c0e329d108fe0184a0ed0696a45268227b8ab008b2a3c68f4"
+    },
+    "story__the-missing-name__part-2__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "e5bee08d2541fae7818dd4d203053114db248d3915533d1f083f8d22e4d0a5aa",
+      "locale": "en-US",
+      "sha256": "0992dedfef2473b196c6d03f6651271c612c7d43415815e132d2fd78fc95008a"
+    },
+    "story__the-missing-name__part-2__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "e5bee08d2541fae7818dd4d203053114db248d3915533d1f083f8d22e4d0a5aa",
+      "locale": "en-GB",
+      "sha256": "44c88f7a33aea3c3e552dc58a66ed9d69485c9d98ef03cb138c65834faab0783"
+    },
+    "story__the-missing-name__part-2__alex__en-us": {
+      "teacher": "Alex",
+      "source": "e5bee08d2541fae7818dd4d203053114db248d3915533d1f083f8d22e4d0a5aa",
+      "locale": "en-US",
+      "sha256": "f5afe8f7ed1415e8338bee28e2993c65a5e1cb65a795a62b40203d7865182264"
+    },
+    "story__the-missing-name__part-2__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "e5bee08d2541fae7818dd4d203053114db248d3915533d1f083f8d22e4d0a5aa",
+      "locale": "en-GB",
+      "sha256": "866a98626ccd36ac839ef16c0d44759130fbca9ef624604879a6c83e994635aa"
+    },
+    "story__the-missing-name__part-2__elena__en-us": {
+      "teacher": "Elena",
+      "source": "e5bee08d2541fae7818dd4d203053114db248d3915533d1f083f8d22e4d0a5aa",
+      "locale": "en-US",
+      "sha256": "3cbf41346289578dcb08a3ccd7a175f1287d0bae4e87b671ce1e719a51950d2f"
+    },
+    "story__the-missing-name__part-3__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "cd950bd4a82910e7932f0351f219b2187bc0e3b3491dbc4f9d21e963ba61b1e8",
+      "locale": "en-GB",
+      "sha256": "44a69051b8d65d978770a83116da0a298d005357d843857b9cf481be1fc4824c"
+    },
+    "story__the-missing-name__part-3__maya__en-us": {
+      "teacher": "Maya",
+      "source": "cd950bd4a82910e7932f0351f219b2187bc0e3b3491dbc4f9d21e963ba61b1e8",
+      "locale": "en-US",
+      "sha256": "7236ff73dc7c7f0bbb381a222ed3cbb9ae1020a5c53fb08946006fdab2a40df9"
+    },
+    "story__the-missing-name__part-3__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "cd950bd4a82910e7932f0351f219b2187bc0e3b3491dbc4f9d21e963ba61b1e8",
+      "locale": "en-GB",
+      "sha256": "a5dd13e88da075ebe3e685045a80a2ab474f77bfedd7c34b5c1f444523a2af26"
+    },
+    "story__the-missing-name__part-3__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "cd950bd4a82910e7932f0351f219b2187bc0e3b3491dbc4f9d21e963ba61b1e8",
+      "locale": "en-US",
+      "sha256": "2150c3fe1579f9e924c388fe330f6feb112f2e89a3f9a3e8bef3ceb262d169aa"
+    },
+    "story__the-missing-name__part-3__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "cd950bd4a82910e7932f0351f219b2187bc0e3b3491dbc4f9d21e963ba61b1e8",
+      "locale": "en-GB",
+      "sha256": "63a0003defd9736121e906e7240c52f08be825caada8304e15bc570b23b57e65"
+    },
+    "story__the-missing-name__part-3__anika__en-us": {
+      "teacher": "Anika",
+      "source": "cd950bd4a82910e7932f0351f219b2187bc0e3b3491dbc4f9d21e963ba61b1e8",
+      "locale": "en-US",
+      "sha256": "5c270ed435dc56ead2f218fa9cdb4822009124e711db3e8920d39e607b26d7be"
+    },
+    "story__the-missing-name__part-3__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "cd950bd4a82910e7932f0351f219b2187bc0e3b3491dbc4f9d21e963ba61b1e8",
+      "locale": "en-GB",
+      "sha256": "b94af18bfbbbc58beeb57454073264ccf0154f9beddc0da85c774f49dbbd06a7"
+    },
+    "story__the-missing-name__part-3__robin__en-us": {
+      "teacher": "Robin",
+      "source": "cd950bd4a82910e7932f0351f219b2187bc0e3b3491dbc4f9d21e963ba61b1e8",
+      "locale": "en-US",
+      "sha256": "6aa940d2a45129c16a4dc73c8125cd7019de7492c1cd3252f5af7fbf08e0af38"
+    },
+    "story__the-missing-name__part-3__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "cd950bd4a82910e7932f0351f219b2187bc0e3b3491dbc4f9d21e963ba61b1e8",
+      "locale": "en-GB",
+      "sha256": "570a29f0c2077e873012a4b617d00d6f2f7400456aadd6eae83b15a43bef20b9"
+    },
+    "story__the-missing-name__part-3__samira__en-us": {
+      "teacher": "Samira",
+      "source": "cd950bd4a82910e7932f0351f219b2187bc0e3b3491dbc4f9d21e963ba61b1e8",
+      "locale": "en-US",
+      "sha256": "27dec92bceb4c0d79f9e740129680a3f837b3604770759bdb1daeeefdc61ce91"
+    },
+    "story__the-missing-name__part-3__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "cd950bd4a82910e7932f0351f219b2187bc0e3b3491dbc4f9d21e963ba61b1e8",
+      "locale": "en-GB",
+      "sha256": "2a56e09c7fe674b156578700a5d815e28585216ba28aa2daca637f6519451978"
+    },
+    "story__the-missing-name__part-3__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "cd950bd4a82910e7932f0351f219b2187bc0e3b3491dbc4f9d21e963ba61b1e8",
+      "locale": "en-US",
+      "sha256": "72740ff517ef8b4b27e64454eff601b1c4fcd915b03ecdfa00a03fa78de9d480"
+    },
+    "story__the-missing-name__part-3__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "cd950bd4a82910e7932f0351f219b2187bc0e3b3491dbc4f9d21e963ba61b1e8",
+      "locale": "en-GB",
+      "sha256": "c37a83a9cc6acd7bf7728d7e9b70302f58dae7e8ffa442cb2a8564d24bc9d766"
+    },
+    "story__the-missing-name__part-3__alex__en-us": {
+      "teacher": "Alex",
+      "source": "cd950bd4a82910e7932f0351f219b2187bc0e3b3491dbc4f9d21e963ba61b1e8",
+      "locale": "en-US",
+      "sha256": "963c3c74f0ac12bac1b4443d6a8bc6a15fe8f7db6ce375a752a3b09ed2b46e10"
+    },
+    "story__the-missing-name__part-3__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "cd950bd4a82910e7932f0351f219b2187bc0e3b3491dbc4f9d21e963ba61b1e8",
+      "locale": "en-GB",
+      "sha256": "10e9c6c801111dc080fe91155834935010fc7830c4570c829f7331a1e5c4af2f"
+    },
+    "story__the-missing-name__part-3__elena__en-us": {
+      "teacher": "Elena",
+      "source": "cd950bd4a82910e7932f0351f219b2187bc0e3b3491dbc4f9d21e963ba61b1e8",
+      "locale": "en-US",
+      "sha256": "c69ee03bae7005bc4fe7814c13493a8155acd27cbdd79e1395fd9acd0aaa0725"
+    },
+    "story__the-missing-name__question__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "8dda325c551bf47a3e3112841943a66dea3f8a0ad829387118462f695d6e622b",
+      "locale": "en-GB",
+      "sha256": "8b66d4cd3f5384b7671456756d9fcf4040a5b64b2ca1b45bbd1838bb0c2fbdd9"
+    },
+    "story__the-missing-name__question__maya__en-us": {
+      "teacher": "Maya",
+      "source": "8dda325c551bf47a3e3112841943a66dea3f8a0ad829387118462f695d6e622b",
+      "locale": "en-US",
+      "sha256": "039cd53361e539533128226f7522934e08582ad9aa660d016c96cf327380f0ff"
+    },
+    "story__the-missing-name__question__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "8dda325c551bf47a3e3112841943a66dea3f8a0ad829387118462f695d6e622b",
+      "locale": "en-GB",
+      "sha256": "9d8f9daf1c9b1e21284aac988fa7b3fc2ced0bedfc32d33b0db8b243b8e99b31"
+    },
+    "story__the-missing-name__question__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "8dda325c551bf47a3e3112841943a66dea3f8a0ad829387118462f695d6e622b",
+      "locale": "en-US",
+      "sha256": "31574e9b930dbfd049928d95a192c207130748bc115fbaef227321fbd3512ed2"
+    },
+    "story__the-missing-name__question__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "8dda325c551bf47a3e3112841943a66dea3f8a0ad829387118462f695d6e622b",
+      "locale": "en-GB",
+      "sha256": "e6db0e6d4d74ae798f3e59f4c81cf3f9534306713db4532517cf4046d77571e6"
+    },
+    "story__the-missing-name__question__anika__en-us": {
+      "teacher": "Anika",
+      "source": "8dda325c551bf47a3e3112841943a66dea3f8a0ad829387118462f695d6e622b",
+      "locale": "en-US",
+      "sha256": "7084628a08ca6cb22806764c04e11b71dda674b47c575299eec7909b785a30fc"
+    },
+    "story__the-missing-name__question__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "8dda325c551bf47a3e3112841943a66dea3f8a0ad829387118462f695d6e622b",
+      "locale": "en-GB",
+      "sha256": "b40c76f408840d0365f94350f88dae1139550bcffe244a0ef17a999756c33794"
+    },
+    "story__the-missing-name__question__robin__en-us": {
+      "teacher": "Robin",
+      "source": "8dda325c551bf47a3e3112841943a66dea3f8a0ad829387118462f695d6e622b",
+      "locale": "en-US",
+      "sha256": "7749a7fcd41cf4c57804ebb58dd3ac1283f7d74b725250061c3a594c9d818c5d"
+    },
+    "story__the-missing-name__question__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "8dda325c551bf47a3e3112841943a66dea3f8a0ad829387118462f695d6e622b",
+      "locale": "en-GB",
+      "sha256": "5ed647ba6858baa16d8ada177ffad7dd9f66072f23904ccc29623947888e2922"
+    },
+    "story__the-missing-name__question__samira__en-us": {
+      "teacher": "Samira",
+      "source": "8dda325c551bf47a3e3112841943a66dea3f8a0ad829387118462f695d6e622b",
+      "locale": "en-US",
+      "sha256": "29eacd7025e4b76db989fdd9f3b38ec5e07acb59e21a15434440caf3428b8b3b"
+    },
+    "story__the-missing-name__question__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "8dda325c551bf47a3e3112841943a66dea3f8a0ad829387118462f695d6e622b",
+      "locale": "en-GB",
+      "sha256": "6368416d232af9cc2dbbe052d822affd841dd51a175b081405ce1420b28a7a4b"
+    },
+    "story__the-missing-name__question__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "8dda325c551bf47a3e3112841943a66dea3f8a0ad829387118462f695d6e622b",
+      "locale": "en-US",
+      "sha256": "b2bf7137e67121866e09586c8cc22e23702c7df69549eb525e5731f40bd00d8a"
+    },
+    "story__the-missing-name__question__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "8dda325c551bf47a3e3112841943a66dea3f8a0ad829387118462f695d6e622b",
+      "locale": "en-GB",
+      "sha256": "ecd6999841926c2756c7161fd22f4a625cd3b4e2706b59d363b088b68dcb4f85"
+    },
+    "story__the-missing-name__question__alex__en-us": {
+      "teacher": "Alex",
+      "source": "8dda325c551bf47a3e3112841943a66dea3f8a0ad829387118462f695d6e622b",
+      "locale": "en-US",
+      "sha256": "f910311e6e75d4e48402bdb45e2a708843e7f98d1dcf7ca901abe5a4e8c4bb2b"
+    },
+    "story__the-missing-name__question__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "8dda325c551bf47a3e3112841943a66dea3f8a0ad829387118462f695d6e622b",
+      "locale": "en-GB",
+      "sha256": "9922d2acf5ee859f662cc4dd0d26a08d177a93fd915f13a4df997bd0403af967"
+    },
+    "story__the-missing-name__question__elena__en-us": {
+      "teacher": "Elena",
+      "source": "8dda325c551bf47a3e3112841943a66dea3f8a0ad829387118462f695d6e622b",
+      "locale": "en-US",
+      "sha256": "7ad71d1958902b7c6399ee688f9741c8a2da35a0eb64ed3ac49a71b32427f688"
+    },
+    "story__room-for-an-answer__title__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "1169a39c337ed605ad907c72614b36140c9cfb9238ea3e66c7f22795dd2f8f08",
+      "locale": "en-GB",
+      "sha256": "573d4e1229db8350a3607c62722251b3ae253103a597cf15d287a520e9bb59dd"
+    },
+    "story__room-for-an-answer__title__maya__en-us": {
+      "teacher": "Maya",
+      "source": "1169a39c337ed605ad907c72614b36140c9cfb9238ea3e66c7f22795dd2f8f08",
+      "locale": "en-US",
+      "sha256": "626f81dfa91c397986bf1ba4f5db2abaa7a1a69204d9607a6c832e9ae4fbe0f0"
+    },
+    "story__room-for-an-answer__title__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "1169a39c337ed605ad907c72614b36140c9cfb9238ea3e66c7f22795dd2f8f08",
+      "locale": "en-GB",
+      "sha256": "e8679b7e715f557c5475d6d5ff4c389937019d07ffc85eb1227ae3e94748613a"
+    },
+    "story__room-for-an-answer__title__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "1169a39c337ed605ad907c72614b36140c9cfb9238ea3e66c7f22795dd2f8f08",
+      "locale": "en-US",
+      "sha256": "db15a732809f1c5d6f2f5519da40f1f3ea8c6d7fbdec0dd5afe6b5542dad4b77"
+    },
+    "story__room-for-an-answer__title__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "1169a39c337ed605ad907c72614b36140c9cfb9238ea3e66c7f22795dd2f8f08",
+      "locale": "en-GB",
+      "sha256": "e5b512d52cfe212bcec87a8c0716dccacefe0ac464cbe530f95847f4848c43ea"
+    },
+    "story__room-for-an-answer__title__anika__en-us": {
+      "teacher": "Anika",
+      "source": "1169a39c337ed605ad907c72614b36140c9cfb9238ea3e66c7f22795dd2f8f08",
+      "locale": "en-US",
+      "sha256": "3fca716e50d8beafa33b098f07a76c36fa8744c2d684e3b5d374e02f5a71d161"
+    },
+    "story__room-for-an-answer__title__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "1169a39c337ed605ad907c72614b36140c9cfb9238ea3e66c7f22795dd2f8f08",
+      "locale": "en-GB",
+      "sha256": "0f3929d0db14e6113adb4f3634abf98845d0d9c0167e874aa5caa9b135e9fed2"
+    },
+    "story__room-for-an-answer__title__robin__en-us": {
+      "teacher": "Robin",
+      "source": "1169a39c337ed605ad907c72614b36140c9cfb9238ea3e66c7f22795dd2f8f08",
+      "locale": "en-US",
+      "sha256": "a8f74882f55cb569f27a1dfdd92d2a2a1b1685d6b544c02e2ac2935a04150fdb"
+    },
+    "story__room-for-an-answer__title__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "1169a39c337ed605ad907c72614b36140c9cfb9238ea3e66c7f22795dd2f8f08",
+      "locale": "en-GB",
+      "sha256": "0bfd0f683d4c6c1bd06cc0bd05a378d38eb009df9fdf048425f79969aff6ea88"
+    },
+    "story__room-for-an-answer__title__samira__en-us": {
+      "teacher": "Samira",
+      "source": "1169a39c337ed605ad907c72614b36140c9cfb9238ea3e66c7f22795dd2f8f08",
+      "locale": "en-US",
+      "sha256": "252c110dc6a4aec600dd7e91946e5d447d898dc57ee13949a4d8b8f9ceeefdae"
+    },
+    "story__room-for-an-answer__title__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "1169a39c337ed605ad907c72614b36140c9cfb9238ea3e66c7f22795dd2f8f08",
+      "locale": "en-GB",
+      "sha256": "0ee5e46be28bead515daac1b5a93bcc32f68b6827c923cd581e7760174c17426"
+    },
+    "story__room-for-an-answer__title__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "1169a39c337ed605ad907c72614b36140c9cfb9238ea3e66c7f22795dd2f8f08",
+      "locale": "en-US",
+      "sha256": "2a92d73f2f2b1aa51d1fadb3d1e68228b82329d74c5aebb5991dea7e763bd115"
+    },
+    "story__room-for-an-answer__title__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "1169a39c337ed605ad907c72614b36140c9cfb9238ea3e66c7f22795dd2f8f08",
+      "locale": "en-GB",
+      "sha256": "0a0660af9fe13ca4a21d8bc1fba557df831e4e509366fd08e37f139d07e66562"
+    },
+    "story__room-for-an-answer__title__alex__en-us": {
+      "teacher": "Alex",
+      "source": "1169a39c337ed605ad907c72614b36140c9cfb9238ea3e66c7f22795dd2f8f08",
+      "locale": "en-US",
+      "sha256": "b198978dd72231a6730dd2e1d184e79b31e7bf459acb45e222bf534d5ee0b17f"
+    },
+    "story__room-for-an-answer__title__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "1169a39c337ed605ad907c72614b36140c9cfb9238ea3e66c7f22795dd2f8f08",
+      "locale": "en-GB",
+      "sha256": "40734b6d06d34fe263333fbce2f1232ea95032ac856122d1dc2e517e1f7eb547"
+    },
+    "story__room-for-an-answer__title__elena__en-us": {
+      "teacher": "Elena",
+      "source": "1169a39c337ed605ad907c72614b36140c9cfb9238ea3e66c7f22795dd2f8f08",
+      "locale": "en-US",
+      "sha256": "7cf710888b22664c79d162f31397f6d92a7018b2119150d94c7cadbb9e6c272d"
+    },
+    "story__room-for-an-answer__part-0__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "c01077134278572f9b418a783f0dbccd0fa7d31b2bf1c72bd7cb7def62040344",
+      "locale": "en-GB",
+      "sha256": "65a3b2d401eff8df1982fc6203608fd7790ba8bd552dc206dd387c5f32601259"
+    },
+    "story__room-for-an-answer__part-0__maya__en-us": {
+      "teacher": "Maya",
+      "source": "c01077134278572f9b418a783f0dbccd0fa7d31b2bf1c72bd7cb7def62040344",
+      "locale": "en-US",
+      "sha256": "d788945baabbe50d82304ee8fa764033412e2cb1fc58fc6fbfb4c27e8af4488a"
+    },
+    "story__room-for-an-answer__part-0__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "c01077134278572f9b418a783f0dbccd0fa7d31b2bf1c72bd7cb7def62040344",
+      "locale": "en-GB",
+      "sha256": "29b6cef056f6c29964c5cd1d01f14b98251345d47cfed3fedd7efef98bd92722"
+    },
+    "story__room-for-an-answer__part-0__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "c01077134278572f9b418a783f0dbccd0fa7d31b2bf1c72bd7cb7def62040344",
+      "locale": "en-US",
+      "sha256": "dcb37a01ea9352c58f6e67b60ef4e00c3bdf1e865ea14037e48d281aee2ef718"
+    },
+    "story__room-for-an-answer__part-0__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "c01077134278572f9b418a783f0dbccd0fa7d31b2bf1c72bd7cb7def62040344",
+      "locale": "en-GB",
+      "sha256": "82c6f719b8628e065c0f657eb74878c0f2b94fea6672f6aca3dafe18ab498264"
+    },
+    "story__room-for-an-answer__part-0__anika__en-us": {
+      "teacher": "Anika",
+      "source": "c01077134278572f9b418a783f0dbccd0fa7d31b2bf1c72bd7cb7def62040344",
+      "locale": "en-US",
+      "sha256": "5b9c5a184adf7cc2cd0887899afbf7d4ab9253b350e5801edd45e48bfe40ec30"
+    },
+    "story__room-for-an-answer__part-0__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "c01077134278572f9b418a783f0dbccd0fa7d31b2bf1c72bd7cb7def62040344",
+      "locale": "en-GB",
+      "sha256": "25f0332e650a59f7dfbe1d4317d8cf1c1a83e1df29af547ee677dff3bb471064"
+    },
+    "story__room-for-an-answer__part-0__robin__en-us": {
+      "teacher": "Robin",
+      "source": "c01077134278572f9b418a783f0dbccd0fa7d31b2bf1c72bd7cb7def62040344",
+      "locale": "en-US",
+      "sha256": "7d83132a7facd8b7924dc84260ddfdbdea5cf6cdbd328a95dba148458f8cea4e"
+    },
+    "story__room-for-an-answer__part-0__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "c01077134278572f9b418a783f0dbccd0fa7d31b2bf1c72bd7cb7def62040344",
+      "locale": "en-GB",
+      "sha256": "b25034cc490d563ec47781cac4759b8f2c51152773482fb88fd3f5129204f90d"
+    },
+    "story__room-for-an-answer__part-0__samira__en-us": {
+      "teacher": "Samira",
+      "source": "c01077134278572f9b418a783f0dbccd0fa7d31b2bf1c72bd7cb7def62040344",
+      "locale": "en-US",
+      "sha256": "9b4e283b207cc79e243670da2c3ef9039a3d93760d259dbade27dcb7d0d295ec"
+    },
+    "story__room-for-an-answer__part-0__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "c01077134278572f9b418a783f0dbccd0fa7d31b2bf1c72bd7cb7def62040344",
+      "locale": "en-GB",
+      "sha256": "1bf69ffe606db0c32e2b2b4d04adf20a7021b684643ece3db5e9d323b5b12dba"
+    },
+    "story__room-for-an-answer__part-0__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "c01077134278572f9b418a783f0dbccd0fa7d31b2bf1c72bd7cb7def62040344",
+      "locale": "en-US",
+      "sha256": "d06425eef4362648f6fb74e4058d84f4044409527a5cbcb32630fa49c5473375"
+    },
+    "story__room-for-an-answer__part-0__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "c01077134278572f9b418a783f0dbccd0fa7d31b2bf1c72bd7cb7def62040344",
+      "locale": "en-GB",
+      "sha256": "8844ff1c238d129ff403d8d91dfe6c446dc039640cfeda0acef2124af9751519"
+    },
+    "story__room-for-an-answer__part-0__alex__en-us": {
+      "teacher": "Alex",
+      "source": "c01077134278572f9b418a783f0dbccd0fa7d31b2bf1c72bd7cb7def62040344",
+      "locale": "en-US",
+      "sha256": "1a7c7d311941ad34ad6217ef3bdb843dc0f0d0a778bf3112f38c6bd9c0a84275"
+    },
+    "story__room-for-an-answer__part-0__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "c01077134278572f9b418a783f0dbccd0fa7d31b2bf1c72bd7cb7def62040344",
+      "locale": "en-GB",
+      "sha256": "66cc58dc8e3d41b2d90522114fb36d5521f30a745b0b0c25beaf1d8ea9b29c9d"
+    },
+    "story__room-for-an-answer__part-0__elena__en-us": {
+      "teacher": "Elena",
+      "source": "c01077134278572f9b418a783f0dbccd0fa7d31b2bf1c72bd7cb7def62040344",
+      "locale": "en-US",
+      "sha256": "82c00c8c7f69920ea2bfd60b061084430b1fbcf6c727abc137d8abff3b517aec"
+    },
+    "story__room-for-an-answer__part-1__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "0f2455ed0cefd7bcbf1bbb46f28d9ed986034ebfe5a8d6ecf48964672c67ea26",
+      "locale": "en-GB",
+      "sha256": "eb764c5475c732a83183648bf616f79e9edc341bff55ae02fa3a72348dc9f93f"
+    },
+    "story__room-for-an-answer__part-1__maya__en-us": {
+      "teacher": "Maya",
+      "source": "0f2455ed0cefd7bcbf1bbb46f28d9ed986034ebfe5a8d6ecf48964672c67ea26",
+      "locale": "en-US",
+      "sha256": "65dd15ab96c5d07c074093f087606b3bb97d9db25613ecb348331f68d10dfa63"
+    },
+    "story__room-for-an-answer__part-1__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "0f2455ed0cefd7bcbf1bbb46f28d9ed986034ebfe5a8d6ecf48964672c67ea26",
+      "locale": "en-GB",
+      "sha256": "e13c3228b39c20b695a6f72603b170678d7e207c222d298dc74a47e5694d9878"
+    },
+    "story__room-for-an-answer__part-1__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "0f2455ed0cefd7bcbf1bbb46f28d9ed986034ebfe5a8d6ecf48964672c67ea26",
+      "locale": "en-US",
+      "sha256": "fce2bd413d9f53de2a0ed24c4b4f456c394e9ad6d0ced8c255b64bd7ef20ab90"
+    },
+    "story__room-for-an-answer__part-1__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "0f2455ed0cefd7bcbf1bbb46f28d9ed986034ebfe5a8d6ecf48964672c67ea26",
+      "locale": "en-GB",
+      "sha256": "bbcb59fe40a28b85a4cd64e7a8ac2293ab7bd4cdb3e8d7485e59c0624898c432"
+    },
+    "story__room-for-an-answer__part-1__anika__en-us": {
+      "teacher": "Anika",
+      "source": "0f2455ed0cefd7bcbf1bbb46f28d9ed986034ebfe5a8d6ecf48964672c67ea26",
+      "locale": "en-US",
+      "sha256": "a264875fb426ac43ec5ca6aff2d12b293676964f385a6d8199b70e6e397ea5f1"
+    },
+    "story__room-for-an-answer__part-1__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "0f2455ed0cefd7bcbf1bbb46f28d9ed986034ebfe5a8d6ecf48964672c67ea26",
+      "locale": "en-GB",
+      "sha256": "f84e6f67fa12d307f17040697ef4d2a9312301889f80f23f040dec56155ddad2"
+    },
+    "story__room-for-an-answer__part-1__robin__en-us": {
+      "teacher": "Robin",
+      "source": "0f2455ed0cefd7bcbf1bbb46f28d9ed986034ebfe5a8d6ecf48964672c67ea26",
+      "locale": "en-US",
+      "sha256": "af117588d303af83788dfebd4d8d1bbbc4f3dbb85e86bb1b3debbc68639ec37c"
+    },
+    "story__room-for-an-answer__part-1__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "0f2455ed0cefd7bcbf1bbb46f28d9ed986034ebfe5a8d6ecf48964672c67ea26",
+      "locale": "en-GB",
+      "sha256": "e36abebfba8c03f4fb280c25811ef8f871380f7f03cd9cdbc1ae086efcbd8c09"
+    },
+    "story__room-for-an-answer__part-1__samira__en-us": {
+      "teacher": "Samira",
+      "source": "0f2455ed0cefd7bcbf1bbb46f28d9ed986034ebfe5a8d6ecf48964672c67ea26",
+      "locale": "en-US",
+      "sha256": "fcb4536db93369b3a33759f25e767ae0d9793f8d046da2891db378b536a890f8"
+    },
+    "story__room-for-an-answer__part-1__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "0f2455ed0cefd7bcbf1bbb46f28d9ed986034ebfe5a8d6ecf48964672c67ea26",
+      "locale": "en-GB",
+      "sha256": "66ca8d07c952323d12da63d5946f21ed6fa7e35e7dbd02fe314f8b7baf1a2616"
+    },
+    "story__room-for-an-answer__part-1__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "0f2455ed0cefd7bcbf1bbb46f28d9ed986034ebfe5a8d6ecf48964672c67ea26",
+      "locale": "en-US",
+      "sha256": "8e2c0716d96105efe4274f5fa3adb32d9b732d8f5b0cfbd0b62fca658a519183"
+    },
+    "story__room-for-an-answer__part-1__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "0f2455ed0cefd7bcbf1bbb46f28d9ed986034ebfe5a8d6ecf48964672c67ea26",
+      "locale": "en-GB",
+      "sha256": "0db68a5d2cabd9d018765064a9a76e7108e020369a4202431c2b7c9d3e0be4a8"
+    },
+    "story__room-for-an-answer__part-1__alex__en-us": {
+      "teacher": "Alex",
+      "source": "0f2455ed0cefd7bcbf1bbb46f28d9ed986034ebfe5a8d6ecf48964672c67ea26",
+      "locale": "en-US",
+      "sha256": "dab085cee325f7d6012fc4b9412eb100e08d76eed04f80cc2a0c61d6269bf865"
+    },
+    "story__room-for-an-answer__part-1__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "0f2455ed0cefd7bcbf1bbb46f28d9ed986034ebfe5a8d6ecf48964672c67ea26",
+      "locale": "en-GB",
+      "sha256": "6e8e4052e5335b3a21c435db22347d7a75e8e1e9827112581a58fac60202401c"
+    },
+    "story__room-for-an-answer__part-1__elena__en-us": {
+      "teacher": "Elena",
+      "source": "0f2455ed0cefd7bcbf1bbb46f28d9ed986034ebfe5a8d6ecf48964672c67ea26",
+      "locale": "en-US",
+      "sha256": "b34fdd5249f8dd3271d4ecc498697c14444f3ba5871b87320622c6dc76a7f3dc"
+    },
+    "story__room-for-an-answer__part-2__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "8072f7c92626375805ec2dda2124912a35b835ee943502cec8ccf53b2e458445",
+      "locale": "en-GB",
+      "sha256": "2e92122e88a241996652ad625ad453ae6a97d3763a32b44c9bd6d80559959464"
+    },
+    "story__room-for-an-answer__part-2__maya__en-us": {
+      "teacher": "Maya",
+      "source": "8072f7c92626375805ec2dda2124912a35b835ee943502cec8ccf53b2e458445",
+      "locale": "en-US",
+      "sha256": "21d613e3bceda2bc4c7585ab1ea69a5002cfad955f8f13306b47b865ff788e2a"
+    },
+    "story__room-for-an-answer__part-2__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "8072f7c92626375805ec2dda2124912a35b835ee943502cec8ccf53b2e458445",
+      "locale": "en-GB",
+      "sha256": "63e542cb90f46a9366cbb2680652ad2b83bc2bbea9bcb73da9cd914305a93426"
+    },
+    "story__room-for-an-answer__part-2__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "8072f7c92626375805ec2dda2124912a35b835ee943502cec8ccf53b2e458445",
+      "locale": "en-US",
+      "sha256": "6eea4cde3210029875680accb079680ade3fc2cd0dfb5525f83fae6817fd95d8"
+    },
+    "story__room-for-an-answer__part-2__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "8072f7c92626375805ec2dda2124912a35b835ee943502cec8ccf53b2e458445",
+      "locale": "en-GB",
+      "sha256": "d32af22a33b9beb7e2759daef10981e2dd28ecdc73e2c0ced4a3445b5dc889fb"
+    },
+    "story__room-for-an-answer__part-2__anika__en-us": {
+      "teacher": "Anika",
+      "source": "8072f7c92626375805ec2dda2124912a35b835ee943502cec8ccf53b2e458445",
+      "locale": "en-US",
+      "sha256": "9095c0f1ddc8917c92d4cfcfb4e602c5bf88077c81c10da09f5deff3a4a46568"
+    },
+    "story__room-for-an-answer__part-2__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "8072f7c92626375805ec2dda2124912a35b835ee943502cec8ccf53b2e458445",
+      "locale": "en-GB",
+      "sha256": "9884afea8c89a6f72d19d45a1f1f972d5883c6ffaa8e64364fee57e8c0c65f84"
+    },
+    "story__room-for-an-answer__part-2__robin__en-us": {
+      "teacher": "Robin",
+      "source": "8072f7c92626375805ec2dda2124912a35b835ee943502cec8ccf53b2e458445",
+      "locale": "en-US",
+      "sha256": "71e597ed3adb745ee93fd607d924a448cab206f2859dbba1d4cc783dad612ca6"
+    },
+    "story__room-for-an-answer__part-2__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "8072f7c92626375805ec2dda2124912a35b835ee943502cec8ccf53b2e458445",
+      "locale": "en-GB",
+      "sha256": "563817bfb46029f02b0a6574b22c14d90c73ba9c224ca4d4c4f38d97a995508d"
+    },
+    "story__room-for-an-answer__part-2__samira__en-us": {
+      "teacher": "Samira",
+      "source": "8072f7c92626375805ec2dda2124912a35b835ee943502cec8ccf53b2e458445",
+      "locale": "en-US",
+      "sha256": "260af84f5db2b5538e591228618c47e9aa893525c30dc1e997061ab78a12b688"
+    },
+    "story__room-for-an-answer__part-2__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "8072f7c92626375805ec2dda2124912a35b835ee943502cec8ccf53b2e458445",
+      "locale": "en-GB",
+      "sha256": "1ac9934283e4e2ca5a15e66006e7fe67db9f796607c891da198e29e42d90c7f1"
+    },
+    "story__room-for-an-answer__part-2__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "8072f7c92626375805ec2dda2124912a35b835ee943502cec8ccf53b2e458445",
+      "locale": "en-US",
+      "sha256": "b27e5c8b1722390b8ec9b86ad0ca38c9f33e15828684c03085d0477d1aff8b3e"
+    },
+    "story__room-for-an-answer__part-2__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "8072f7c92626375805ec2dda2124912a35b835ee943502cec8ccf53b2e458445",
+      "locale": "en-GB",
+      "sha256": "c1024efd0fb9aaf8eae33eca92439ff2d0651b75b7b0826eba6ac96fe8c3e857"
+    },
+    "story__room-for-an-answer__part-2__alex__en-us": {
+      "teacher": "Alex",
+      "source": "8072f7c92626375805ec2dda2124912a35b835ee943502cec8ccf53b2e458445",
+      "locale": "en-US",
+      "sha256": "86bb73fe73ad12c8fd8619893e729a6814d27ac710c350485548d63b85b38ec9"
+    },
+    "story__room-for-an-answer__part-2__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "8072f7c92626375805ec2dda2124912a35b835ee943502cec8ccf53b2e458445",
+      "locale": "en-GB",
+      "sha256": "d896aeb00ffdb30d4bbea59f2b1e77ce0d6084da42cccf6d92e033224ff0db3f"
+    },
+    "story__room-for-an-answer__part-2__elena__en-us": {
+      "teacher": "Elena",
+      "source": "8072f7c92626375805ec2dda2124912a35b835ee943502cec8ccf53b2e458445",
+      "locale": "en-US",
+      "sha256": "8f96d4a562fab08f455fd3911f8aade38bceb18b544f8cee0e204e25003c6440"
+    },
+    "story__room-for-an-answer__question__maya__en-gb": {
+      "teacher": "Maya",
+      "source": "f6a84de1444968865e7661c9b4caa1564e39e241922d2328d36d0b0a074e7859",
+      "locale": "en-GB",
+      "sha256": "3893e5bfcf87617720aef9d0cd2e306fa1da90946a5005985852e0386e47329d"
+    },
+    "story__room-for-an-answer__question__maya__en-us": {
+      "teacher": "Maya",
+      "source": "f6a84de1444968865e7661c9b4caa1564e39e241922d2328d36d0b0a074e7859",
+      "locale": "en-US",
+      "sha256": "0c20c5a1410431c4651bb236934e2b612a96fe7da4b2fde8a6878b08d693fba4"
+    },
+    "story__room-for-an-answer__question__daniel__en-gb": {
+      "teacher": "Daniel",
+      "source": "f6a84de1444968865e7661c9b4caa1564e39e241922d2328d36d0b0a074e7859",
+      "locale": "en-GB",
+      "sha256": "b9905a41f4fece29a45544c9120c189188a68ef9f1b787ac16c41baa7e183589"
+    },
+    "story__room-for-an-answer__question__daniel__en-us": {
+      "teacher": "Daniel",
+      "source": "f6a84de1444968865e7661c9b4caa1564e39e241922d2328d36d0b0a074e7859",
+      "locale": "en-US",
+      "sha256": "7bbdbadb9bbd6d8301683e410120d5963b4e4b3ac302227986a80d54622849f2"
+    },
+    "story__room-for-an-answer__question__anika__en-gb": {
+      "teacher": "Anika",
+      "source": "f6a84de1444968865e7661c9b4caa1564e39e241922d2328d36d0b0a074e7859",
+      "locale": "en-GB",
+      "sha256": "aa05181abde687d40a7a76a98db0c020a2575c6227ea81c86d3976f4a937a6c6"
+    },
+    "story__room-for-an-answer__question__anika__en-us": {
+      "teacher": "Anika",
+      "source": "f6a84de1444968865e7661c9b4caa1564e39e241922d2328d36d0b0a074e7859",
+      "locale": "en-US",
+      "sha256": "6588bc0341bc1296da22dcba38ce9c4b19b868df9380ed0d0a05d27437b66dba"
+    },
+    "story__room-for-an-answer__question__robin__en-gb": {
+      "teacher": "Robin",
+      "source": "f6a84de1444968865e7661c9b4caa1564e39e241922d2328d36d0b0a074e7859",
+      "locale": "en-GB",
+      "sha256": "e96913b155c65df736ca077949e372de0e83991eab0ee32ef3dd0b990c282489"
+    },
+    "story__room-for-an-answer__question__robin__en-us": {
+      "teacher": "Robin",
+      "source": "f6a84de1444968865e7661c9b4caa1564e39e241922d2328d36d0b0a074e7859",
+      "locale": "en-US",
+      "sha256": "dba267016b0554bb94e1718957d6303156153b4e94c8b70ff33262f8a5dbaff4"
+    },
+    "story__room-for-an-answer__question__samira__en-gb": {
+      "teacher": "Samira",
+      "source": "f6a84de1444968865e7661c9b4caa1564e39e241922d2328d36d0b0a074e7859",
+      "locale": "en-GB",
+      "sha256": "dbf60f6275ba183bc0a6bdc2096d2c811bfeaa39012aa234c3414da8c21c4586"
+    },
+    "story__room-for-an-answer__question__samira__en-us": {
+      "teacher": "Samira",
+      "source": "f6a84de1444968865e7661c9b4caa1564e39e241922d2328d36d0b0a074e7859",
+      "locale": "en-US",
+      "sha256": "b9c72c29c2a68189adfcb79812825f882b0df2a3d76ebb1323ea8e9a9f4bb41a"
+    },
+    "story__room-for-an-answer__question__rafael__en-gb": {
+      "teacher": "Rafael",
+      "source": "f6a84de1444968865e7661c9b4caa1564e39e241922d2328d36d0b0a074e7859",
+      "locale": "en-GB",
+      "sha256": "181b2eb59099a407d65214502220258574a5d59bf2a0ab9d66d41169954954d4"
+    },
+    "story__room-for-an-answer__question__rafael__en-us": {
+      "teacher": "Rafael",
+      "source": "f6a84de1444968865e7661c9b4caa1564e39e241922d2328d36d0b0a074e7859",
+      "locale": "en-US",
+      "sha256": "c9699e725d52fbe2898f529ead5d63db577e3e1e1b69590c0238b34779839648"
+    },
+    "story__room-for-an-answer__question__alex__en-gb": {
+      "teacher": "Alex",
+      "source": "f6a84de1444968865e7661c9b4caa1564e39e241922d2328d36d0b0a074e7859",
+      "locale": "en-GB",
+      "sha256": "bc28121c98a6dde37c1a1e3feeb58b0ba248c458497a42cf40dc80d0a931df97"
+    },
+    "story__room-for-an-answer__question__alex__en-us": {
+      "teacher": "Alex",
+      "source": "f6a84de1444968865e7661c9b4caa1564e39e241922d2328d36d0b0a074e7859",
+      "locale": "en-US",
+      "sha256": "999e655ad2a5ae7967e4f85d70121deffa339d327fd2d8a7671b16c1835a40a1"
+    },
+    "story__room-for-an-answer__question__elena__en-gb": {
+      "teacher": "Elena",
+      "source": "f6a84de1444968865e7661c9b4caa1564e39e241922d2328d36d0b0a074e7859",
+      "locale": "en-GB",
+      "sha256": "4a16bb8a4524786935cda5c619fec21f9d4ffd96d83086c73e1ae7cd1949954e"
+    },
+    "story__room-for-an-answer__question__elena__en-us": {
+      "teacher": "Elena",
+      "source": "f6a84de1444968865e7661c9b4caa1564e39e241922d2328d36d0b0a074e7859",
+      "locale": "en-US",
+      "sha256": "39b9a475194ce0ec1e568cef700daddd9aba730733ee9722757d5faa60783cb3"
     }
   },
   "embedded": {

@@ -1,0 +1,157 @@
+"""Check real media playback at iPhone, iPad and Android tablet viewports."""
+
+import argparse
+import os
+import shutil
+from pathlib import Path
+
+from playwright.sync_api import TimeoutError, expect, sync_playwright
+
+
+def audio_probe():
+    return """
+      window.mediaStarts = [];
+      const play = HTMLMediaElement.prototype.play;
+      HTMLMediaElement.prototype.play = function (...args) {
+        return play.apply(this, args).then(() => {
+          mediaStarts.push(this.currentSrc || this.src);
+          window.lastMedia = this;
+        });
+      };
+    """
+
+
+def open_section(page, section):
+    details = page.locator('#'+section)
+    if details.get_attribute('open') is None:
+        details.locator('summary').first.tap()
+    expect(details).to_have_attribute('open','')
+
+
+def set_region(page, region):
+    open_section(page,'school-courses')
+    page.locator('#course-path').select_option(region)
+
+
+def check_cards(page, locale):
+    open_section(page,'first-cards')
+    for stage,word in (('baby','bell'),('toddler','cat'),('reader','sun')):
+        page.locator('#first-card-stage').select_option(stage)
+        hear = page.locator('#first-card-speak')
+        expect(hear).to_be_enabled()
+        assert hear.bounding_box()['height'] >= 44
+        assert page.locator('#first-card-next').bounding_box()['height'] >= 44
+        if stage == 'reader':
+            expect(page.locator('#first-card-word')).to_be_empty()
+            page.locator('#first-card-reveal').tap()
+        expect(page.locator('#first-card-word')).to_have_text(word)
+        offset = page.evaluate('mediaStarts.length')
+        hear.tap()
+        page.wait_for_function("""({locale,word,offset}) =>
+            mediaStarts.slice(offset).includes('data:audio/mpeg;base64,'+studioFirstCardAudio[locale][word])
+        """,arg=dict(locale=locale,word=word,offset=offset))
+    page.locator('#first-card-stage').select_option('baby')
+    page.locator('#first-card-sound').tap()
+    expect(page.locator('#first-card-audio-status')).to_have_text('Playing a sound pattern.')
+    page.locator('#first-card-stop').tap()
+    expect(page.locator('#first-card-stop')).to_be_hidden()
+
+
+def advance_recording(page, offset, suffix):
+    try:
+        page.wait_for_function("""({offset, suffix}) =>
+            mediaStarts.slice(offset).some(src => src.endsWith(suffix))
+        """,arg=dict(offset=offset,suffix=suffix))
+    except TimeoutError as error:
+        started = page.evaluate('offset => mediaStarts.slice(offset)',offset)
+        status = page.locator('#story-speech-status').text_content()
+        raise AssertionError(f'Expected {suffix}; started {started}; status {status}') from error
+    page.evaluate('lastMedia.playbackRate = 4')
+
+
+def check_stories(page, locale):
+    open_section(page,'reading-shelf')
+    family = page.locator('#family-mode')
+    family.uncheck()
+    page.locator('#story-select').select_option('pocket-for-a-pea')
+    page.locator('#story-language').select_option('en')
+    read = page.locator('[data-read-lesson=story]')
+    assert read.bounding_box()['height'] >= 44
+    toward = 'robin__'+locale
+    parts = page.locator('#story-body p').count()
+    offset = page.evaluate('mediaStarts.length')
+    read.tap()
+    for track in ('title', *(f'part-{i}' for i in range(parts)), 'question'):
+        key = 'story__pocket-for-a-pea__'+track
+        advance_recording(page,offset,key+'__'+toward+'.mp3')
+        expect(page.locator(f'[data-story-recording="{key}"]')).to_have_attribute('data-speaking','')
+    expect(page.locator('#story-speech-status')).to_have_text('Finished reading.')
+    expect(page.locator('#story-reader [data-speaking]')).to_have_count(0)
+    read.tap()
+    expect(read).to_have_attribute('aria-pressed','true')
+    read.tap()
+    expect(read).to_have_attribute('aria-pressed','false')
+    family.check()
+    expect(page.locator('#story-body p')).to_have_count(1)
+    expect(read).to_contain_text('Read this part aloud')
+    page.locator('#story-pass').tap()
+    offset = page.evaluate('mediaStarts.length')
+    read.tap()
+    advance_recording(page,offset,'story__pocket-for-a-pea__part-1__'+toward+'.mp3')
+    expect(read).to_have_attribute('aria-pressed','false')
+    assert len(page.evaluate('({offset})=>mediaStarts.slice(offset)',{'offset':offset})) == 1
+    page.locator('#story-language').select_option('es')
+    expect(read).to_be_hidden()
+    expect(page.locator('#story-reader [data-speaking]')).to_have_count(0)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('page',help='An extracted classroom HTML file or an HTTP preview URL')
+    parser.add_argument('--stories',action='store_true',help='Also check the recorded English stories')
+    args = parser.parse_args()
+    offline = not args.page.startswith(('http://','https://'))
+    url = Path(args.page).resolve().as_uri() if offline else args.page
+    with sync_playwright() as pw:
+        webkit = pw.webkit.launch(env={**os.environ,'GST_AUDIO_SINK':'fakesink'})
+        chromium = pw.chromium.launch(executable_path=shutil.which('chromium'),args=['--mute-audio'])
+        profiles = [(webkit,'iPhone 15',pw.devices['iPhone 15']),
+                    (webkit,'iPhone 15 landscape',pw.devices['iPhone 15 landscape']),
+                    (webkit,'iPad Mini',pw.devices['iPad Mini']),
+                    (webkit,'iPad Pro 11 landscape',pw.devices['iPad Pro 11 landscape']),
+                    (chromium,'Android tablet',dict(viewport={'width':800,'height':1280},
+                                                  is_mobile=True,has_touch=True))]
+        for browser,name,device in profiles:
+            context = browser.new_context(**device,offline=offline)
+            page = context.new_page()
+            width = device['viewport']['width']
+            page.set_default_timeout(15000)
+            page.add_init_script(audio_probe())
+            errors,requests = [],[]
+            page.on('pageerror',lambda error:errors.append(str(error)))
+            page.on('request',lambda request:requests.append(request.url))
+            page.goto(url)
+            page.locator('#welcome-skip').tap()
+            if args.stories:
+                page.locator('#choose-teacher').tap()
+                page.locator('#teachers [data-teacher=Robin]').tap()
+            set_region(page,'england')
+            check_cards(page,'en')
+            if args.stories:
+                check_stories(page,'en-gb')
+            assert page.evaluate('document.documentElement.scrollWidth') <= width, name
+            set_region(page,'us')
+            check_cards(page,'en-US')
+            if args.stories:
+                check_stories(page,'en-us')
+            assert page.evaluate('document.documentElement.scrollWidth') <= width, name
+            assert not errors,errors
+            if offline:
+                assert not [request for request in requests if request.startswith(('http:','https:'))],requests
+            features = 'flashcards and story' if args.stories else 'flashcards'
+            print(browser.browser_type.name, name, features, 'passed both accents and touch audio',flush=True)
+            context.close()
+
+
+if __name__ == '__main__':
+    main()

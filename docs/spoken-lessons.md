@@ -24,6 +24,8 @@ The picture discussion uses written responses for supported questions and choice
 
 ## Listen without a voice pack
 
+In **Stories & reading**, choose an English title and press **Read this story aloud**. Your chosen teacher reads the title, each paragraph and the closing question. Follow the highlighted text as you listen. England uses the teacher’s British voice, California uses their American voice, and the full library uses their usual accent. Turn on **Learn together** to read or listen one part at a time. The other language editions remain available to read on screen.
+
 Bundled recordings play without an installed device voice. For other English text such as puzzle clues and review choices, the standalone classroom looks for a voice that the browser marks as local. It looks for a local voice that matches the curriculum accent. In the full library it prefers your default local English voice. A device voice can sound different from the teacher. The local server can also use this fallback if the voice pack is unavailable before playback starts. Microphone transcript replay stays with the classroom server.
 
 The Android app can read other English text through an installed offline Android voice. If a matching offline voice is missing, you can read along or install a voice for that accent in your device’s text-to-speech settings. In a browser, you can also try again after its voice list loads. Only voices marked as local are used. A device voice service has its own settings and privacy policy.

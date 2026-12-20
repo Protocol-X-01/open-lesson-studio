@@ -13,6 +13,20 @@ const hash = value => createHash('sha256').update(value).digest('hex');
 const read = path => readFile(new URL(path,root));
 const slug = key => key.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
 
+export function* storyTracks(library) {
+  for (const book of library.books) {
+    const {title,body,question} = book.editions.en;
+    const sections = [['title',title],...body.split(/\n\s*\n/).map((text,index)=>[`part-${index}`,text]),
+      ['question',question]];
+    for (const [part,text] of sections) for (const teacher of Object.keys(library.teachers)) {
+      for (const locale of ['en-GB','en-US']) {
+        const key = ['story',book.id,part,teacher.toLowerCase(),locale.toLowerCase()].join('__');
+        yield {key,teacher,locale,title,part,text,book:book.id};
+      }
+    }
+  }
+}
+
 export function expectedTracks(library,curriculum, onTrack) {
   const tracks = {};
   function add(key,source,teacher,locale,context) {
@@ -57,6 +71,10 @@ export function expectedTracks(library,curriculum, onTrack) {
       add(track,text,teacher,locale,{course:'Primary science questions',courseId:'science/questions',
         title,region,kind:'Teacher approach',text});
     }
+  }
+  for (const {key,teacher,locale,title,part,text,book} of storyTracks(library)) {
+    add(key,text,teacher,locale,{course:'Stories & reading',courseId:'story/'+book,title,
+      region:locale === 'en-GB' ? 'england' : 'us',kind:part,text});
   }
   return tracks;
 }

@@ -52,7 +52,7 @@ def build_browser_downloads(revision, folder):
                 (folder/name).write_bytes(archived(revision,'examples/'+name))
         else:
             subprocess.run([sys.executable,recipe,'--both','--output',
-                            folder/'Spoken-Classroom.zip'],check=True)
+                            folder/'Spoken-Classroom.zip'],check=True,stdout=sys.stderr)
 
 
 def check_browser_downloads(revision, folder):

@@ -17,7 +17,28 @@ const paceInstructions = {
   practice: 'Give a concise answer to the learner’s question. Set one new challenge to apply the idea, then wait for the learner to try it.',
 };
 const indexFile = new URL('index.html', import.meta.url);
-const lessonAudio = /^\/assets\/lesson-voices\/(?:u__[a-z0-9-]+__[0-5](?:__en-gb)?|c__[a-z0-9-]+__[0-2](?:__measure_[01]|__approach_\d+_[a-z]+)?)\.mp3$/;
+const lessonAudio = /^\/assets\/lesson-voices\/(?:u__[a-z0-9-]+__[0-5](?:__en-gb)?|c__[a-z0-9-]+__\d+(?:__measure_\d+|__approach_\d+_[a-z]+)?|science__[a-z0-9-]+__[a-z]+__en-(?:gb|us)|story__[a-z0-9-]+__(?:title|part-\d+|question)__[a-z]+__en-(?:gb|us))\.mp3$/;
+
+function sendLessonAudio(req, res, clip) {
+  const headers = {'Content-Type':'audio/mpeg', 'Accept-Ranges':'bytes'};
+  const range = /^bytes=(\d*)-(\d*)$/.exec(req.headers.range || '');
+  if (range && (range[1] || range[2])) {
+    const length = clip.length;
+    const start = range[1] ? Number(range[1]) : Math.max(0,length - Number(range[2]));
+    const end = range[1] && range[2] ? Math.min(length - 1,Number(range[2])) : length - 1;
+    if (start > end) {
+      res.writeHead(416,{...headers,'Content-Range':`bytes */${length}`});
+      res.end();
+      return;
+    }
+    const part = clip.subarray(start,end + 1);
+    res.writeHead(206,{...headers,'Content-Range':`bytes ${start}-${end}/${length}`,'Content-Length':part.length});
+    res.end(req.method === 'HEAD' ? undefined : part);
+    return;
+  }
+  res.writeHead(200,{...headers,'Content-Length':clip.length});
+  res.end(req.method === 'HEAD' ? undefined : clip);
+}
 async function classroomPage() {
   try {
     return await readFile(indexFile);
@@ -393,13 +414,12 @@ export async function startTutorServer({
         res.end(html);
         return;
       }
-      if (req.method === 'GET' && lessonAudio.test(req.url)) {
+      if (['GET','HEAD'].includes(req.method) && lessonAudio.test(req.url)) {
         const clip = await readFile(new URL('.' + req.url, import.meta.url)).catch(error => {
           if (error.code === 'ENOENT') throw failure(404, 'Lesson audio not found.');
           throw error;
         });
-        res.writeHead(200, { 'Content-Type': 'audio/mpeg' });
-        res.end(clip);
+        sendLessonAudio(req,res,clip);
         return;
       }
       if (req.url?.startsWith('/api/speech/')) {

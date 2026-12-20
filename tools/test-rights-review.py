@@ -5,6 +5,7 @@ import json
 import csv
 from pathlib import Path
 import subprocess
+import re
 from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import Mock, patch
@@ -42,8 +43,18 @@ class Review(unittest.TestCase):
         science_tracks = {f'assets/lesson-voices/{key}__{locale}.mp3'
                           for key in science for locale in ('en-gb','en-us')}
         self.assertEqual({name for name in tracks if '/science__' in name},science_tracks)
+        books = json.loads((review.ROOT/'books.json').read_bytes())
+        teachers = json.loads((review.ROOT/'teacher-introductions.json').read_bytes())
+        story_tracks = {
+            f'assets/lesson-voices/story__{book["id"]}__{section}__{teacher.lower()}__{locale}.mp3'
+            for book in books
+            for section in ['title','question',*(f'part-{i}' for i,_ in
+                enumerate(re.split(r'\n\s*\n',book['editions']['en']['body'])))]
+            for teacher in teachers
+            for locale in ('en-gb','en-us')}
+        self.assertEqual({name for name in tracks if '/story__' in name},story_tracks)
         self.assertEqual(counts['tracks'],counts['course']+len(guided_tracks)+len(measurement_tracks)+
-                         len(approach_tracks)+len(science_tracks))
+                         len(approach_tracks)+len(science_tracks)+len(story_tracks))
         self.assertEqual(counts['reading'],54)
         self.assertEqual(counts['teacher introduction'],8)
         sources = {name for group,name,_,_ in items if group=='classroom source'}

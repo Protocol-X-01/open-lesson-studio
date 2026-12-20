@@ -2,6 +2,7 @@
   'use strict';
   const id = name => document.getElementById(name);
   const words = name => id(name).textContent.trim();
+  const storyParts = () => [...id('story-reader').querySelectorAll('[data-story-recording]:not([hidden])')];
   const dialog = id('spoken-answer-dialog');
   const draft = id('spoken-draft');
   const status = id('spoken-status');
@@ -198,7 +199,7 @@
         ...Array.from(id('teacher-decisions').querySelectorAll('[data-spoken-action]'),
           button => 'You can also say, “' + button.textContent + '”.')];
       case 'course-check': return [words('course-answer')];
-      case 'story': return [words('story-heading'), ...Array.from(id('story-body').children, p => p.textContent), id('story-prompt').hidden ? '' : words('story-prompt')];
+      case 'story': return storyParts().map(part=>part.textContent);
       default: return [];
     }
   }
@@ -234,7 +235,7 @@
     }
     session.speaking?.removeAttribute('data-speaking');
     if (session.button) {
-      session.button.lastElementChild.textContent = labels.get(session.button);
+      session.button.lastElementChild.textContent = session.button.dataset.readLabel || labels.get(session.button);
       session.button.setAttribute('aria-pressed', 'false');
     }
     session.output.textContent = '';
@@ -280,9 +281,9 @@
       source.start();
     });
   }
-  // Chromium blocks fetch() of sibling files in an extracted classroom.
-  // A media element can read the packaged recording directly from disk.
-  function playRelativeRecording(session, url, started) {
+  // The same media element keeps its play gesture through a sequence of tracks.
+  // It can also read recordings directly from an extracted classroom on disk.
+  function playMediaRecording(session, url, started) {
     return new Promise((resolve,reject) => {
       // Continue on the element that received the listener's play gesture.
       const media = session.media || new Audio(url);
@@ -451,12 +452,13 @@
     }
     const relative = location.protocol === 'file:' && recordings.length &&
       recordings.every(recording => recording.url.startsWith('assets/lesson-voices/'));
-    if (!relative && !AudioPlayer) { output.textContent = 'This browser cannot play classroom audio.'; return; }
+    const useMedia = relative || (scope === 'story' && recordings.length && !packaged);
+    if (!useMedia && !AudioPlayer) { output.textContent = 'This browser cannot play classroom audio.'; return; }
     ownAudio();
     const session = {scope, button, output, voiceLocale, abort:new AbortController(), context:null, source:null};
     playing = session;
     try {
-      if (!relative) {
+      if (!useMedia) {
         session.context = new AudioPlayer();
         await session.context.resume();
       }
@@ -473,10 +475,10 @@
         const announce = () => {
           session.speaking = node;
           node?.setAttribute('data-speaking','');
-          output.textContent = status;
+          if (output.textContent !== status) output.textContent = status;
         };
-        if (relative) {
-          await playRelativeRecording(session,url,announce);
+        if (useMedia) {
+          await playMediaRecording(session,url,announce);
           if (playing !== session) return;
           continue;
         }
@@ -524,19 +526,23 @@
     const path = pictureClip || kind === 'course' || kind === 'course-measurement'
       ? window.studioLibrary.tutorContext().subject.slice('course/'.length) +
         (pictureClip ? '/' + button.dataset.part : '') : '';
-    const approaches = kind === 'tutor' ? [...id('tutor-answer').querySelectorAll('[data-approach-speaker]')].map(node => ({
-      node, teacher:node.dataset.approachSpeaker, url:studioLessonVoiceFiles[node.dataset.recording]
-    })) : [];
     const early = studioEarlyLessonAudio[path];
     const teacher = words('teacher-name');
     const region = window.studioLocale.englishVoice();
-    const earlyVoice = region && region !== studioTeacherIntroductions[teacher]?.speech.default ? region+'/'+teacher : teacher;
+    const defaultLocale = studioTeacherIntroductions[teacher]?.speech.default;
+    const earlyVoice = region && region !== defaultLocale ? region+'/'+teacher : teacher;
     const script = scriptFor(kind);
+    const passages = kind === 'story' && (region || defaultLocale) ? storyParts().map(node => ({
+      node, teacher, url:studioLessonVoiceFiles[node.dataset.storyRecording+'__'+teacher.toLowerCase()+'__'+
+        (region || defaultLocale).toLowerCase()]
+    })) : kind === 'tutor' ? [...id('tutor-answer').querySelectorAll('[data-approach-speaker]')].map(node => ({
+      node, teacher:node.dataset.approachSpeaker, url:studioLessonVoiceFiles[node.dataset.recording]
+    })) : [];
     const scienceKey = kind === 'tutor' && window.scienceReply.approachRecording(teacher,script);
     const scienceLocale = scienceKey && (window.studioLocale.englishVoice(id('tutor-answer').dataset.course) ||
-      studioTeacherIntroductions[teacher]?.speech.default);
+      defaultLocale);
     const scienceClip = scienceLocale && studioLessonVoiceFiles[scienceKey+'__'+scienceLocale.toLowerCase()];
-    const clip = approaches.length && approaches.every(passage => passage.url) ? approaches :
+    const clip = passages.length && passages.every(passage => passage.url) ? passages :
       (scienceClip || (early ? early[earlyVoice] : bundledClip(kind, path)));
     if (scope === 'guided') readFeedback = local && playing?.button !== button;
     read(scope, button, script, clip);

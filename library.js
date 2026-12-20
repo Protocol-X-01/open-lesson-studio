@@ -1480,21 +1480,31 @@
   }
   function renderBook() {
     document.dispatchEvent(new Event('studio:story-change'));
-    document.querySelector('[data-read-lesson="story"]').hidden = edition.value !== 'en';
+    id('story-speech-status').textContent = '';
+    const readStory = document.querySelector('[data-read-lesson="story"]');
+    readStory.hidden = edition.value !== 'en';
+    readStory.dataset.readLabel = family.checked ? 'Read this part aloud' : 'Read this story aloud';
+    readStory.lastElementChild.textContent = readStory.dataset.readLabel;
     const book = currentBook(), text = book.editions[edition.value];
     const loc = edition.value === 'en' ? localize : words => words;
     const parts = text.body.split(/\n\s*\n/);
     paragraph = Math.min(paragraph, parts.length - 1);
     id('story-heading').textContent = loc(text.title);
+    if (family.checked && paragraph > 0) delete id('story-heading').dataset.storyRecording;
+    else id('story-heading').dataset.storyRecording = 'story__'+book.id+'__title';
     id('story-credit').textContent = 'Open Lesson Studio original · ' + book.kind + ' · ' + stageNames[book.stage];
     id('story-reader').lang = edition.value;
     id('story-reader').dir = edition.value === 'ar' ? 'rtl' : 'ltr';
     const content = family.checked ? [parts[paragraph]] : parts;
-    id('story-body').replaceChildren(...content.map(words => {
-      const p = document.createElement('p'); p.textContent = loc(words); return p;
+    id('story-body').replaceChildren(...content.map((words,index) => {
+      const p = document.createElement('p');
+      p.textContent = loc(words);
+      p.dataset.storyRecording = 'story__'+book.id+'__part-'+(family.checked ? paragraph : index);
+      return p;
     }));
     const finished = paragraph === parts.length - 1;
     id('story-prompt').textContent = loc(text.question);
+    id('story-prompt').dataset.storyRecording = 'story__'+book.id+'__question';
     id('story-prompt').hidden = family.checked && !finished;
     id('story-turn').textContent = finished ? 'Last part. Talk about the question together.' :
       'Part ' + (paragraph + 1) + ' of ' + parts.length + '. Read aloud, then invite someone to guess what comes next.';

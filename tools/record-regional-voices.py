@@ -62,6 +62,16 @@ def science_approaches():
             yield entry["key"] + "__" + locale.lower(), entry["teacher"], locale, entry["text"]
 
 
+def stories():
+    tracks = json.loads(subprocess.check_output([
+        "node", "--input-type=module", "-e",
+        "import {readLibrary} from './library-data.mjs'; import {storyTracks} from './tools/media-index.mjs';"
+        "console.log(JSON.stringify([...storyTracks(await readLibrary())]));",
+    ], cwd=ROOT))
+    for entry in tracks:
+        yield entry["key"], entry["teacher"], entry["locale"], entry["text"]
+
+
 def open_voice(output):
     global engine, directory
     engine = Speech(threads=1)
@@ -93,12 +103,16 @@ def main():
                         help="Render the alternate accent of each early science and physics recording")
     voices.add_argument("--science-approaches", action="store_true",
                         help="Render the primary science teacher approaches in both accents")
+    voices.add_argument("--stories", action="store_true",
+                        help="Render all English story editions by section in the eight teachers' two accents")
     args = parser.parse_args()
     if not 1 <= args.workers <= 8:
         parser.error("Use one to eight workers.")
     args.output.mkdir(parents=True)
     if args.science_approaches:
         tasks = list(science_approaches())
+    elif args.stories:
+        tasks = list(stories())
     else:
         sources = json.loads(subprocess.check_output([
             "node", "--input-type=module", "-e",

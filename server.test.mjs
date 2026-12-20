@@ -757,6 +757,7 @@ test('classroom serves only the intended local voice assets', async t => {
   const {origin} = await setup(t);
   const url = origin + '/assets/lesson-voices/';
   for (const name of ['u__science__1.mp3','u__science__1__en-gb.mp3',
+    'science__seedling-height__robin__en-gb.mp3','story__pocket-for-a-pea__part-0__robin__en-us.mp3',
     'c__england-year5-mixtures__0__approach_0_alex.mp3','c__us-grade5-matter__0__approach_0_rafael.mp3']) {
     const clip = await fetch(url + name);
     assert.equal(clip.status,200,name);
@@ -776,6 +777,27 @@ test('classroom serves only the intended local voice assets', async t => {
   assert.equal((await fetch(url + 'u__missing__1.mp3')).status, 404);
   assert.equal((await fetch(url + 'u__science__1__en-us.mp3')).status, 404);
   assert.equal((await fetch(url + 'u__science__1.mp3', {headers: {Origin:'https://example.org'}})).status, 403);
+});
+
+test('story recordings support media range requests', async t => {
+  const {origin} = await setup(t);
+  const path = 'assets/lesson-voices/story__pocket-for-a-pea__title__robin__en-us.mp3';
+  const url = origin + '/' + path;
+  const audio = await readFile(new URL(path,import.meta.url));
+  const head = await fetch(url,{method:'HEAD'});
+  assert.equal(head.status,200);
+  assert.equal(head.headers.get('content-length'),String(audio.length));
+  assert.equal(head.headers.get('accept-ranges'),'bytes');
+  const probe = await fetch(url,{headers:{Range:'bytes=0-1'}});
+  assert.equal(probe.status,206);
+  assert.equal(probe.headers.get('content-range'),`bytes 0-1/${audio.length}`);
+  assert.deepEqual(Buffer.from(await probe.arrayBuffer()),audio.subarray(0,2));
+  const end = await fetch(url,{headers:{Range:'bytes=-16'}});
+  assert.equal(end.status,206);
+  assert.deepEqual(Buffer.from(await end.arrayBuffer()),audio.subarray(-16));
+  const unsatisfiable = await fetch(url,{headers:{Range:`bytes=${audio.length}-`}});
+  assert.equal(unsatisfiable.status,416);
+  assert.equal(unsatisfiable.headers.get('content-range'),`bytes */${audio.length}`);
 });
 
 test('regional tutoring follows the actual course and selected teacher, keeping solutions private', async t => {
