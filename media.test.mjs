@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readLibrary} from './library-data.mjs';
 import {readCurriculum} from './build.mjs';
-import {compareIndex,expectedTracks,verifyMedia} from './tools/media-index.mjs';
+import {compareIndex,expectedEmbedded,expectedTracks,verifyMedia} from './tools/media-index.mjs';
 
 test('All lesson recordings match the media inventory, including all 27 large-number scripts', async () => {
   const library = await readLibrary();
@@ -31,6 +31,26 @@ test('All lesson recordings match the media inventory, including all 27 large-nu
       assert.ok(keys.includes('c__'+id+'__'+i));
     });
   }
+});
+
+test('Embedded teacher clips retain the correct wording and page recording keys', async () => {
+  const library = await readLibrary();
+  const scripts = new Map();
+  const expected = expectedEmbedded(library,(path,context)=>scripts.set(path,context));
+  assert.equal(scripts.size,304);
+  assert.ok([...scripts.values()].every(({text})=>text.trim()));
+  const robin = library.teachers.Robin;
+  const british = scripts.get('voices/robin.mp3');
+  assert.equal(expected['voices/robin.mp3'].locale,'en-GB');
+  assert.equal(british.text,robin.hello);
+  assert.equal(british.block,'Robin');
+  const american = scripts.get('voices/robin-en-us.mp3');
+  assert.equal(american.block,'en-US/Robin');
+  assert.equal(american.text,british.text);
+  const physics = library.courses.find(course=>course.stage==='early' && course.subject==='Physics');
+  const question = scripts.get('early-lesson-voices/physics-2-ask-robin.mp3');
+  assert.equal(question.block,'early/Physics/1/ask');
+  assert.equal(question.text,physics.lessons[1].picture.ask);
 });
 
 test('A changed script, replaced audio, missing track or ambiguous key requires review', () => {

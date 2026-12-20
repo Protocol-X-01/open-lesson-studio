@@ -20,7 +20,16 @@ node tools/prepare-listening-review.mjs "$NEW_PRIVATE_DIRECTORY"
 
 Open `review.html` to play recordings while reading the current lesson wording. The page runs offline and groups England, California or US-English guided recordings, and the full-library courses. The listening worksheet identifies the course key and lesson, expected teacher and accent, audio fingerprint and source fingerprint. Record listener, date and observations in its blank columns. Treat an unspecified accent as an evidence gap. For older recordings, current lesson wording provides the comparison passage. The historical rendering script may have differed.
 
-The packet for `b29d8df` contains all 1,380 downloadable lesson tracks, including 702 without an explicit locale in the media inventory. Every packet MP3 matched both classroom downloads byte for byte. Chromium played one verified example per group offline and opened the course groups by keyboard. The packet excludes inline greetings, early picture clips and flashcard words, which require their own listening checks. It records listening observations separately from the permissions and attribution decisions in the rights inventory.
+The lesson packet for `b29d8df` contains all 1,380 downloadable tracks, including 702 without an explicit locale in the media inventory. Every packet MP3 matched both classroom downloads byte for byte. Chromium played one verified example per group offline and opened the course groups by keyboard. The worksheet records listening observations separately from the permissions and attribution decisions in the rights inventory.
+
+For a companion packet covering the embedded classroom audio, use a second private directory.
+
+```sh
+node tools/prepare-listening-review.mjs "$NEW_INLINE_DIRECTORY" --inline
+python3 tools/check-inline-recordings.py --page "$EXTRACTED_CLASSROOM_HTML" --packet "$NEW_INLINE_DIRECTORY"
+```
+
+The inline packet for `ea68c31` contains 16 regional greeting recordings, 288 early science and physics clips, and 703 flashcard recordings across eight language settings. The 288 early clips have teacher labels and lesson scripts but no explicit accent in the media inventory. Flashcard language labels come from the named word packs. Chromium decoded all 1,007 recordings from each extracted download and matched every file against the inline packet. Keyboard playback checks sampled a greeting, a picture description and a Hindi flashcard. Accent, pronunciation and distribution decisions require review.
 
 The `1424bb7` private rehearsal binds the circuits and momentum APK, AAB and both browser downloads to one inventory. All 3,507 rows await decisions, including the 13 additions for this classroom. All 221 previously collected native dependency source texts matched. [Native rehearsal and rights inventory](evaluation/android/physics-1424bb7.md#release-review)
 

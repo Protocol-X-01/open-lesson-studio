@@ -6,10 +6,12 @@ import {basename, dirname, isAbsolute, join, relative, resolve, sep} from 'node:
 import {fileURLToPath} from 'node:url';
 import {buildPage, readCurriculum} from '../build.mjs';
 import {readLibrary} from '../library-data.mjs';
-import {expectedTracks} from './media-index.mjs';
+import {expectedEmbedded, expectedTracks} from './media-index.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const downloads = ['Open-Lesson-Studio-offline.zip', 'Spoken-Classroom.zip'];
+const lessonGroups = [['england','England'],['us','California and US-English guided lessons'],['library','Full library']];
+const inlineGroups = [['greetings','Teacher greetings'],['early-lessons','Early science and physics'],['flashcards','Flashcard words']];
 const mediaPath = 'docs/evaluation/media-index.json';
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 const read = path => readFile(join(root,path));
@@ -28,24 +30,71 @@ async function listeningRows() {
   // buildPage has already verified this index and the packaged MP3 fingerprints.
   const rows = [];
   expectedTracks(library,curriculum,(key,context) => {
-    rows.push({key,...context,...saved.tracks[key]});
+    rows.push({key,file:key+'.mp3',...context,...saved.tracks[key]});
   });
   if (!rows.length || rows.length !== Object.keys(saved.tracks).length) throw Error('Incomplete listening index');
   return rows;
 }
 
-function reviewPage(rows,revision) {
-  const nav = [['england','England'],['us','California and US-English guided lessons'],['library','Full library']];
+async function inlineRows(page) {
+  const [library,savedBytes] = await Promise.all([readLibrary(),read(mediaPath)]);
+  const saved = JSON.parse(savedBytes);
+  // Read the actual emitted JSON blocks without executing the classroom page.
+  const blocks = new Map([...page.matchAll(/<script type="application\/json" id="(recording-\d+)">([^\n]*)<\/script>/g)]
+    .map(([,id,value]) => [id,value]));
+  function recordings(name) {
+    const index = page.match(new RegExp('^const '+name+' = studioRecordings\\(([^\\n]+)\\);$','m'));
+    if (!index) throw Error('Missing classroom audio index '+name);
+    return Object.fromEntries(JSON.parse(index[1]).map(([key,id]) => {
+      if (!blocks.has(id)) throw Error('Missing classroom audio block '+id);
+      return [key,JSON.parse(blocks.get(id))];
+    }));
+  }
+  const greetings = recordings('studioTeacherVoices');
+  const early = recordings('studioEarlyLessonAudio');
+  const cards = recordings('studioFirstCardAudio');
+  const rows = [];
+  expectedEmbedded(library,(path,context) => {
+    const {block,...words} = context;
+    const data = words.region === 'greetings' ? greetings[block] : early[block]?.[words.teacher];
+    const row = saved.embedded[path];
+    if (!row || !data?.startsWith('data:audio/mpeg;base64,')) throw Error('Missing teacher clip '+path);
+    rows.push({key:'assets/'+path,file:path.replace('/','-'),...words,...row,
+      bytes:Buffer.from(data.slice('data:audio/mpeg;base64,'.length),'base64')});
+  });
+  if (rows.length !== Object.keys(saved.embedded).length ||
+      rows.length !== Object.keys(greetings).length+Object.values(early).reduce((n,group)=>n+Object.keys(group).length,0)) {
+    throw Error('Different embedded teacher inventory');
+  }
+  const displayLanguage = new Intl.DisplayNames(['en'],{type:'language'});
+  if (Object.keys(cards).length !== Object.keys(saved.flashcards).length) throw Error('Different flashcard languages');
+  for (const [locale,words] of Object.entries(cards)) {
+    const check = saved.flashcards[locale];
+    if (check?.sha256 !== hash(JSON.stringify(words)) || check.words !== Object.keys(words).length) {
+      throw Error('Different flashcard audio for '+locale);
+    }
+    for (const [word,data] of Object.entries(words)) {
+      const source = hash(JSON.stringify([locale,word]));
+      const bytes = Buffer.from(data,'base64');
+      rows.push({key:'first-card-audio.js#'+locale+'/'+word,file:'card-'+source+'.mp3',
+        course:displayLanguage.of(locale),title:word,text:word,kind:'Flashcard word',region:'flashcards',
+        locale,source,bytes,sha256:hash(bytes)});
+    }
+  }
+  return rows;
+}
+
+function reviewPage(rows,revision,nav) {
   const groups = nav.map(([region,label]) => {
     const list = rows.filter(item=>item.region === region);
     const byCourse = Map.groupBy(list,item=>item.course);
     const contents = [...byCourse].sort(([a],[b])=>a.localeCompare(b,'en')).map(([course,items]) =>
       '<details><summary>'+html(course)+' · '+items.length+' recordings</summary>'+
-      items.map(item => '<article><h3>'+html(item.title)+' · '+html(item.kind)+'</h3>'+
-        '<p>'+html(item.teacher)+' · '+html(item.locale || 'accent unspecified in the inventory')+'</p>'+
-        '<audio controls preload="none" aria-label="'+html(item.title+' · '+item.kind+' · '+item.teacher)+
-        '" src="audio/'+html(encodeURIComponent(item.key))+'.mp3"></audio>'+
-        '<p class="words">'+html(item.text)+'</p><p><code>'+html(item.key)+'</code></p></article>').join('')+'</details>').join('');
+      items.map(item => '<article><h3><span lang="'+html(item.locale || 'en')+'">'+html(item.title)+'</span> · '+html(item.kind)+'</h3>'+
+        '<p>'+html(item.teacher || 'Flashcard synthesis')+' · '+html(item.locale || 'accent unspecified in the inventory')+'</p>'+
+        '<audio controls preload="none" aria-label="'+html(item.title+' · '+item.kind+' · '+(item.teacher || item.locale))+
+        '" src="audio/'+html(encodeURIComponent(item.file))+'"></audio>'+
+        '<p class="words" lang="'+html(item.locale || 'en')+'">'+html(item.text)+'</p><p><code>'+html(item.key)+'</code></p></article>').join('')+'</details>').join('');
     return {region,label,contents,count:list.length};
   });
   if (groups.reduce((sum,group)=>sum+group.count,0) !== rows.length) throw Error('Unknown listening region');
@@ -66,7 +115,7 @@ ${groups.map(group=>'<section id="'+group.region+'"><h2>'+group.label+'</h2>'+gr
 </main></body></html>\n`;
 }
 
-async function prepare(destination) {
+async function prepare(destination,inline) {
   const parent = await realpath(dirname(resolve(destination)));
   const output = join(parent,basename(resolve(destination)));
   const fromRoot = relative(root,output);
@@ -86,27 +135,30 @@ async function prepare(destination) {
   // The package tool checks every entry in both downloads against current files.
   git('diff','--quiet','HEAD','--','index.html',mediaPath,...downloads.map(name=>'examples/'+name));
   const revision = git('rev-parse','--verify','HEAD');
-  if (await buildPage() !== (await read('index.html')).toString()) throw Error('Rebuild the classroom before making a review packet');
+  const page = (await read('index.html')).toString();
+  if (await buildPage() !== page) throw Error('Rebuild the classroom before making a review packet');
   execFileSync('python3',['tools/spoken_package.py','--both','--check'],{cwd:root,stdio:'inherit'});
-  const rows = await listeningRows();
+  const rows = inline ? await inlineRows(page) : await listeningRows();
   const archives = Object.fromEntries(await Promise.all(downloads.map(async name=>[name,hash(await read('examples/'+name))])));
   const staging = await mkdtemp(join(parent,'.ols-listening-'));
   try {
     await mkdir(join(staging,'audio'),{mode:0o700});
-    for (const {key,sha256} of rows) {
-      const bytes = await read('assets/lesson-voices/'+key+'.mp3');
-      if (hash(bytes) !== sha256) throw Error('Recording changed during preparation: '+key);
-      await writeFile(join(staging,'audio',key+'.mp3'),bytes);
+    for (const row of rows) {
+      const bytes = row.bytes ?? await read('assets/lesson-voices/'+row.file);
+      if (hash(bytes) !== row.sha256) throw Error('Recording changed during preparation: '+row.key);
+      await writeFile(join(staging,'audio',row.file),bytes,{flag:'wx'});
     }
-    const headers = ['Track','Course','Course key','Lesson number','Lesson','Kind','Expected teacher','Expected locale','Audio SHA-256',
+    const headers = ['Track','Audio file','Course','Course key','Lesson number','Lesson','Kind','Expected teacher','Expected locale','Audio SHA-256',
       'Source SHA-256','Current lesson wording','Listener','Date','Observations'];
     const lines = rows.map(row => [
-      row.key,row.course,row.courseId,row.lesson,row.title,row.kind,row.teacher,row.locale,row.sha256,row.source,row.text,'','',''
+      row.key,row.file,row.course,row.courseId,row.lesson,row.title,row.kind,row.teacher,row.locale,row.sha256,row.source,row.text,'','',''
     ].map(csv).join(','));
     const summary = {
-      revision,archives,recordings:rows.length,unspecifiedLocale:rows.filter(row=>!row.locale).length
+      revision,archives,scope:inline ? 'Embedded classroom audio' : 'Downloadable lesson recordings',recordings:rows.length,
+      groups:Object.fromEntries([...Map.groupBy(rows,row=>row.region)].map(([key,entries])=>[key,entries.length])),
+      unspecifiedLocale:rows.filter(row=>!row.locale).length
     };
-    await writeFile(join(staging,'review.html'),reviewPage(rows,revision));
+    await writeFile(join(staging,'review.html'),reviewPage(rows,revision,inline ? inlineGroups : lessonGroups));
     await writeFile(join(staging,'listening.csv'),[headers.map(csv).join(','),...lines].join('\r\n')+'\r\n');
     await writeFile(join(staging,'summary.json'),JSON.stringify(summary,null,2)+'\n');
     await absent();
@@ -118,9 +170,12 @@ async function prepare(destination) {
 }
 
 try {
-  if (process.argv.length !== 3) throw Error('Usage: node tools/prepare-listening-review.mjs NEW_PRIVATE_DIRECTORY');
+  const [, , destination, scope, unexpected] = process.argv;
+  if (!destination || (scope && scope !== '--inline') || unexpected) {
+    throw Error('Usage: node tools/prepare-listening-review.mjs NEW_PRIVATE_DIRECTORY [--inline]');
+  }
   process.umask(0o077);
-  await prepare(process.argv[2]);
+  await prepare(destination,scope === '--inline');
 } catch (error) {
   console.error(error.message);
   process.exitCode = 1;

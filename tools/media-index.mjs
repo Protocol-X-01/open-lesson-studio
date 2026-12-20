@@ -69,29 +69,45 @@ export function compareIndex(saved,current) {
   sameKeys(new Set(Object.keys(saved)),new Set(Object.keys(current)),'media section');
 }
 
-export async function mediaIndex(library,curriculum) {
-  const tracks = expectedTracks(library,curriculum);
-  const manifest = JSON.parse(await read('assets/lesson-voices/manifest.json'));
-  sameKeys(new Set(Object.keys(manifest)),new Set(Object.keys(tracks)),'manifest track');
+export function expectedEmbedded(library,onClip) {
   const embedded = {};
+  function add(path,metadata,context) {
+    embedded[path] = metadata;
+    onClip?.(path,context);
+  }
   for (const [teacher,intro] of Object.entries(library.teachers)) {
     const greeting = 'voices/'+teacher.toLowerCase();
     const other = intro.speech.default === 'en-GB' ? 'en-US' : 'en-GB';
-    embedded[greeting+'.mp3'] = {teacher,source:hash(intro.hello),locale:intro.speech.default};
-    embedded[greeting+'-'+other.toLowerCase()+'.mp3'] = {teacher,source:hash(intro.hello),locale:other};
+    const hello = {course:teacher,title:teacher+' says hello',kind:'Greeting',region:'greetings',text:intro.hello};
+    add(greeting+'.mp3',{teacher,source:hash(intro.hello),locale:intro.speech.default},{...hello,block:teacher});
+    add(greeting+'-'+other.toLowerCase()+'.mp3',{teacher,source:hash(intro.hello),locale:other},
+      {...hello,block:other+'/'+teacher});
     for (const course of library.courses.filter(c => c.stage === 'early' && ['Physics','Science'].includes(c.subject))) {
       course.lessons.forEach((lesson,i) => {
         const file = 'early-lesson-voices/'+course.subject.toLowerCase()+'-'+(i+1)+'-'+teacher.toLowerCase()+'.mp3';
-        embedded[file] = {teacher,source:hash(JSON.stringify([lesson.title,lesson.spoken]))};
+        const block = 'early/'+course.subject+'/'+i;
+        const context = {course:course.subject,title:lesson.title,lesson:i+1,region:'early-lessons',teacher};
+        add(file,{teacher,source:hash(JSON.stringify([lesson.title,lesson.spoken]))},
+          {...context,kind:'Lesson',text:lesson.spoken,block});
+        const labels = {ask:'Question',hint:'Clue',explain:'Explanation',first:'First scene',second:'Second scene'};
         for (const part of ['ask','hint','explain','first','second']) {
           const line = lesson.picture[part];
           if (!line?.trim()) throw Error('Missing picture script for '+file);
           const path = file.replace('-'+teacher.toLowerCase()+'.mp3','-'+part+'-'+teacher.toLowerCase()+'.mp3');
-          embedded[path] = {teacher,source:hash(JSON.stringify([lesson.title,part,line]))};
+          add(path,{teacher,source:hash(JSON.stringify([lesson.title,part,line]))},
+            {...context,kind:labels[part],text:line,block:block+'/'+part});
         }
       });
     }
   }
+  return embedded;
+}
+
+export async function mediaIndex(library,curriculum) {
+  const tracks = expectedTracks(library,curriculum);
+  const manifest = JSON.parse(await read('assets/lesson-voices/manifest.json'));
+  sameKeys(new Set(Object.keys(manifest)),new Set(Object.keys(tracks)),'manifest track');
+  const embedded = expectedEmbedded(library);
   const files = {...embedded};
   for (const [key,track] of Object.entries(tracks)) files['lesson-voices/'+key+'.mp3'] = track;
   for (const folder of ['lesson-voices','voices','early-lesson-voices']) {
