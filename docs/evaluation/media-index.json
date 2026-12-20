@@ -4011,6 +4011,168 @@
       "locale": "en-US",
       "sha256": "b605375a9e9f79ab9eb120b88cd0a2b9cc3ea606a8dd235eec9175168abf8526"
     },
+    "c__england-ks3-percentage-change__0": {
+      "teacher": "Alex",
+      "source": "22a8e56b2e81cc943686105d3d580c9ad2c850a203cbdca17007137228009cf9",
+      "locale": "en-GB",
+      "sha256": "2b0bc4145d896cdfa5423787e88eca98a0863cdf5ece3e8cdd6fea1cf9d0b241"
+    },
+    "c__england-ks3-percentage-change__0__approach_0_maya": {
+      "teacher": "Maya",
+      "source": "e0771068583c82fd73d28b877be5d8ca608ae84650a5e3039a1480978bcb4690",
+      "locale": "en-GB",
+      "sha256": "53db108ddb095167ace8a94f14539c85095ffd89e21f80ba97fa82f0ba9cc415"
+    },
+    "c__england-ks3-percentage-change__0__approach_0_daniel": {
+      "teacher": "Daniel",
+      "source": "60f169fe991d3ec994c6ed866fb1360279016a2c9ef64b4350c4ac580494ddbf",
+      "locale": "en-GB",
+      "sha256": "8e0c7e29b3322f0790b870633ca70b12b19481f5e174c72f9b31bef3a152416c"
+    },
+    "c__england-ks3-percentage-change__0__approach_0_anika": {
+      "teacher": "Anika",
+      "source": "8524fd329e21820bad17c0dcf0c4acf92cf041d4a6fb272112487acc78b7aa87",
+      "locale": "en-GB",
+      "sha256": "4d2efaebce9b94227d6bb3bfbd09dc213c5dce6946dda859c94cc58a3ccdbf61"
+    },
+    "c__england-ks3-percentage-change__0__approach_0_robin": {
+      "teacher": "Robin",
+      "source": "6b87fe5394da9536182ba440a411b5541a30cbe1a850b96e086189a3e0ff1b78",
+      "locale": "en-GB",
+      "sha256": "f711e5288929d0beb948ed6ca89f0e687b7616d6738f83ba349f41cde4270993"
+    },
+    "c__england-ks3-percentage-change__0__approach_0_samira": {
+      "teacher": "Samira",
+      "source": "a7ae03db383b85201ceb9fda2aed8391844a4311699961cd4c65d014f5fadad9",
+      "locale": "en-GB",
+      "sha256": "2c5bf6ab2f92fa9c154317f88429301161fd957484122f918693ac4b061c6b1e"
+    },
+    "c__england-ks3-percentage-change__0__approach_0_rafael": {
+      "teacher": "Rafael",
+      "source": "0883326d969396b29a34951a2f3c9cf2d675c2f21e8c1d21f42c09a9b58ac0b7",
+      "locale": "en-GB",
+      "sha256": "4f36a8cf04f1953f0a082527e7fc89e442b74c78963b4abce39eb785a669cebe"
+    },
+    "c__england-ks3-percentage-change__0__approach_0_alex": {
+      "teacher": "Alex",
+      "source": "b6b4c8079ed6178d5b1cb129fbdd3d797b36dfece1e97c18c983e236347742ba",
+      "locale": "en-GB",
+      "sha256": "4d5eb9c5fc80033a151990f915285821d2615791fa9c0e126e77ce682e5a262f"
+    },
+    "c__england-ks3-percentage-change__0__approach_0_elena": {
+      "teacher": "Elena",
+      "source": "3fa6fb17916f583e9276823008f9a953ea96c29aeeffb79b75fe1cc44cd988be",
+      "locale": "en-GB",
+      "sha256": "f4e9be4b7ce693f1c3c00cf0a0d48e950bacb8430efa90ad9620207c568661b0"
+    },
+    "c__england-ks3-percentage-change__1": {
+      "teacher": "Alex",
+      "source": "4c356f85cf5effb8fd0a8d161a574c28c0e3fbae69e2307cd3f413d654cc9aa2",
+      "locale": "en-GB",
+      "sha256": "125be60e3e6d825ce330f76f1df3ebd0364668875eef2ed08bb8498cbece0d48"
+    },
+    "c__england-ks3-percentage-change__1__approach_0_maya": {
+      "teacher": "Maya",
+      "source": "5a75bb2a549ba2f8129f78d8ff219c8fb16d700997f4036491c1d17ad0776da0",
+      "locale": "en-GB",
+      "sha256": "dbd0845fceac50aa3993769d073ddb87d45324db4485ee356ebf6dcf7003bcca"
+    },
+    "c__england-ks3-percentage-change__1__approach_0_daniel": {
+      "teacher": "Daniel",
+      "source": "36bf6e6341394b2a044531eb12166877d2f2f0b259cbfdb2d5108981a914007f",
+      "locale": "en-GB",
+      "sha256": "66b45e8bf039e5de6da19e03210d18817695a78b1473fa97fbe88b4b9a86f773"
+    },
+    "c__england-ks3-percentage-change__1__approach_0_anika": {
+      "teacher": "Anika",
+      "source": "15c14dbf48eb29749eec26ec97c9ecc54489bfd6809a5402fee9774d045d9799",
+      "locale": "en-GB",
+      "sha256": "86297ca2703f5b4548a742a6b2e016d320c9253332651d7b1f761fdf0a5c6732"
+    },
+    "c__england-ks3-percentage-change__1__approach_0_robin": {
+      "teacher": "Robin",
+      "source": "03213868944998ce57ad83a4fb65f0df1e71e88cd82c6371705c591ed6f34591",
+      "locale": "en-GB",
+      "sha256": "515c7dcdc2850ea6e04c6b98ca4776a7225caa9caeaeb4bd90b925931025b50e"
+    },
+    "c__england-ks3-percentage-change__1__approach_0_samira": {
+      "teacher": "Samira",
+      "source": "16cb34277d9bdd2841a84293d0bc2d0b09eb6e37fb26ca47c69a38c3e20ddc65",
+      "locale": "en-GB",
+      "sha256": "2453a97440cf93ac6df4350b6c54c627d45f26af0556986ac1b704e41dd14407"
+    },
+    "c__england-ks3-percentage-change__1__approach_0_rafael": {
+      "teacher": "Rafael",
+      "source": "d5806153d578cdf59ee58548841c57ec3e14a426e6114d23e05cc16caa17cf04",
+      "locale": "en-GB",
+      "sha256": "7e5c2ca9c79be723657ad2b4a43decee47f8613a787b3a5ee5b7d32c18da6991"
+    },
+    "c__england-ks3-percentage-change__1__approach_0_alex": {
+      "teacher": "Alex",
+      "source": "f07e217c17c47a3a6d33abd74a2486c74112832bb71627dc796dfc366d893c8d",
+      "locale": "en-GB",
+      "sha256": "4d6d700b69c4da7a6add0cbfdc28c24e12e9a0aa4be399e3721df6f024faf893"
+    },
+    "c__england-ks3-percentage-change__1__approach_0_elena": {
+      "teacher": "Elena",
+      "source": "6920fda7af9993823b0acfc5af9bfdabd42e81699a9e111c63cfac058e288f0c",
+      "locale": "en-GB",
+      "sha256": "1ca1559feeb26b043d6376cf2daa6632a00ef00f4f8e6cc49783467ab71bf61c"
+    },
+    "c__england-ks3-percentage-change__2": {
+      "teacher": "Alex",
+      "source": "57efe36ea4ee0e08afd1e80cf22aa828cd4bf7e5f664d6c257681a10475c9b14",
+      "locale": "en-GB",
+      "sha256": "755c8a0a6f62143aa75489cc12c3f6f0c3c407152b787d00282af4ac824a3dc1"
+    },
+    "c__england-ks3-percentage-change__2__approach_0_maya": {
+      "teacher": "Maya",
+      "source": "d24cdccbb1fc881e471a02dddb89b8b8746266d24d65686a6c5a2403d2b767c8",
+      "locale": "en-GB",
+      "sha256": "e62364a9226465641803e01298aee9da00ec3bda920a678a430137a27d074e83"
+    },
+    "c__england-ks3-percentage-change__2__approach_0_daniel": {
+      "teacher": "Daniel",
+      "source": "7fc3dcbeeafdfa3abd3b1e3fd09b141920bf59d0cdc65e41248b71ee20ed1076",
+      "locale": "en-GB",
+      "sha256": "4b612d3d1aaab17c273466600cd88011ea79454fbeb855afb3c3cd823d744ff8"
+    },
+    "c__england-ks3-percentage-change__2__approach_0_anika": {
+      "teacher": "Anika",
+      "source": "d16cd2d3a30d9791613eb3b91f95a5b5232b83c84b3e651e715b7a6a4e012e97",
+      "locale": "en-GB",
+      "sha256": "5934809168d39adadabdbfd055ef7941c5cd3d725abfaa6d44c08675556a7511"
+    },
+    "c__england-ks3-percentage-change__2__approach_0_robin": {
+      "teacher": "Robin",
+      "source": "9c83c0b2600d975a3aa749d3f7568084dd9a8e0fe56c5e90e0028c6a911b2e29",
+      "locale": "en-GB",
+      "sha256": "0eda7d727811a49323a3bcf9f7f249d9f0d971b2a9ab795039492bc1bf5b92c9"
+    },
+    "c__england-ks3-percentage-change__2__approach_0_samira": {
+      "teacher": "Samira",
+      "source": "f9c76af15c2e6be1b934e0e60ab0a932817a1dee464d118b80063d2b93fc796f",
+      "locale": "en-GB",
+      "sha256": "78d8dc5d05ec274e5bcf3e4513d7fa148e944cc2711cf4cffa8f86b50e0a9e4c"
+    },
+    "c__england-ks3-percentage-change__2__approach_0_rafael": {
+      "teacher": "Rafael",
+      "source": "4ea5a08bee833e13b39464c11f195702d1e41870caa673f955464945f402934d",
+      "locale": "en-GB",
+      "sha256": "bd01ba6b424c4a1897218ac29485fe7fc1e361eb101897b62e781966c54c189e"
+    },
+    "c__england-ks3-percentage-change__2__approach_0_alex": {
+      "teacher": "Alex",
+      "source": "0491fb771b309dab503aeed69e577788528f1cf0f93f310f2d8905a0564b716f",
+      "locale": "en-GB",
+      "sha256": "7761712e03d1d5909220c2a7823d5626c56f2a3b2be1df4912f53aedb94c4698"
+    },
+    "c__england-ks3-percentage-change__2__approach_0_elena": {
+      "teacher": "Elena",
+      "source": "fddd3f0cda2e3842106942ff4740241501fda1b6e4131f25546857761b2c36d3",
+      "locale": "en-GB",
+      "sha256": "481c25ed2523c25e52cffc992b542ab23158171e6ee594a7770fe09e2a8ca30f"
+    },
     "c__phys-ks3-separate__0": {
       "teacher": "Maya",
       "source": "ab55ef489497de50387a7b009b5a70e3adf15cb1c4f1d6c0e04d2dc395bd9313",

@@ -30,9 +30,9 @@ test('Play draft counts match the classroom catalogue', () => {
   const full = description('Full', 4000);
   const total = courses.reduce((n,c) => n+c.lessons.length, 0);
   assert.ok(full.includes(courses.length+' short courses with '+total+' lessons'));
-  for (const path of ['england','us']) {
+  for (const [path,label] of [['england','England'],['us','California']]) {
     const units = courses.filter(c => c.path === path);
-    assert.ok(full.includes('each have '+units.length+' courses'));
+    assert.ok(full.includes(units.length+' '+label+' courses'));
     assert.deepEqual([...new Set(units.map(c => c.subject))].sort(),['Computing','English','Mathematics','Science']);
   }
   assert.equal(Object.keys(teachers).length,8);

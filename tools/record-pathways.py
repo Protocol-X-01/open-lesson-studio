@@ -27,6 +27,7 @@ source = {
     '--primary-physical':'primary-physical.json',
     '--primary-foundations':'primary-foundations.json',
     '--regional-probability':'regional-probability.json',
+    '--percentage-change':'percentage-change.json',
 }.get(options[0] if options else '')
 if source:
     options = options[1:]

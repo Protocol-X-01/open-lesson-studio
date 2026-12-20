@@ -1,0 +1,707 @@
+[
+  {
+    "id": "england-ks3-percentage-change",
+    "path": "england",
+    "year": "Key Stage 3",
+    "subject": "Mathematics",
+    "stage": "ks3",
+    "title": "Recover a community hall budget",
+    "reference": "Key Stage 3 mathematics · percentage changes, multipliers and original values",
+    "lessons": [
+      {
+        "title": "Recover a budget after a cut",
+        "teach": "The committee for a community hall cuts a budget by 20%. The new budget is 80% of the old one. Think of five equal shares: one is cut and four remain. If the four shares total £64, each share is £16 and all five total £80. You can also divide £64 by 0.8. Check by multiplying the recovered total by 0.8.",
+        "try": "A £72 lighting budget is the amount left after a 20% cut. What was the lighting budget before the cut?",
+        "check": "£90. The £72 represents four fifths of the original. Divide by four to get £18 per fifth, then multiply by five. Four fifths of £90 is £72.",
+        "coach": {
+          "answer": "£90",
+          "reason": "The £72 represents four fifths of the original. Divide by four to get £18 per fifth, then multiply by five. Four fifths of £90 is £72.",
+          "retry": {
+            "£86.40": "Which amount was the cut calculated from?",
+            "£57.60": "Would the budget before a cut be smaller than the amount left?"
+          },
+          "rethink": {
+            "£86.40": "Draw equal shares for the budget before the cut. Mark the shares that remain.",
+            "£57.60": "Label the £72 as the amount after the cut and draw an arrow pointing back."
+          },
+          "extend": "If a different budget had kept three quarters of its value, how would you recover the whole from the part?",
+          "hint": "Mark £72 against the remaining shares. Find the size of one share before filling the gap.",
+          "selfCheck": "Apply the original cut to your recovered amount and look for the stated lighting budget.",
+          "concept": {
+            "terms": [
+              "original amount",
+              "multiplier"
+            ],
+            "meaning": "The original amount is the whole before any change. A multiplier tells how much of that whole remains."
+          },
+          "method": {
+            "prompt": "How much of the original lighting budget does £72 describe?",
+            "answer": "Four of five equal shares",
+            "alternative": "All five equal shares",
+            "clue": "Which share has already been removed?",
+            "reason": "A fifth was removed, so the new budget covers just the other four shares.",
+            "countercheck": "If half were cut, would the remaining figure then describe the whole?",
+            "practice": {
+              "prompt": "A diagram shows three of four equal shares remaining. Do the three stand for part of the old budget or the whole old budget?",
+              "answer": "Part of the old budget",
+              "alternative": "The whole old budget",
+              "clue": "Point to the blank share.",
+              "reason": "The blank share still belongs to the original total.",
+              "rethink": "Sketch a box for every share before crossing any out.",
+              "aliases": {
+                "answer": [
+                  "Part of the old budget"
+                ],
+                "alternative": [
+                  "The whole old budget"
+                ]
+              }
+            }
+          },
+          "transfer": "A hall membership now costs £84 after a 30% reduction. What did it cost before?",
+          "transferHint": "Start by deciding what percentage the current price represents. Recover the whole from that part.",
+          "transferAnswers": [
+            "£120",
+            "120",
+            "120 pounds",
+            "one hundred and twenty pounds"
+          ],
+          "transferRetry": [
+            {
+              "values": [
+                "£109.20",
+                "109.20",
+                "109.2",
+                "109.20 pounds"
+              ],
+              "feedback": "Which price was the 30% taken from?",
+              "rethink": "Mark the sale price beside the part that remains, then leave the original price blank."
+            },
+            {
+              "values": [
+                "£58.80",
+                "58.80",
+                "58.8",
+                "58.80 pounds"
+              ],
+              "feedback": "Are you applying the cut a second time?",
+              "rethink": "Check the direction of the arrow between original price and sale price."
+            }
+          ],
+          "reasoningStep": {
+            "prompt": "Why should the recovered hall membership price exceed £84?",
+            "answer": "The reduction left only part of the original",
+            "alternative": "The original means the smallest recorded amount",
+            "clue": "Think about what the committee removed.",
+            "reason": "A cut leaves a smaller amount than the amount it acts on.",
+            "countercheck": "If no money were removed, what would you expect about the two prices?"
+          },
+          "transferMethod": {
+            "prompt": "In the membership problem, which operation recovers the earlier price?",
+            "answer": "Divide by the fraction kept",
+            "alternative": "Add the fraction cut of the sale price",
+            "clue": "Try asking which operation undoes multiplication.",
+            "reason": "The new price is the earlier price times the fraction kept, so division undoes that multiplication.",
+            "countercheck": "Which quantity is your starting whole when checking the calculation forwards?"
+          },
+          "worked": "The sale price is 70% of the original. Divide £84 by 0.7 to get £120. Check that taking £36 away from £120 gives £84."
+        },
+        "review": {
+          "prompt": "A rehearsal room costs £45 after a 25% discount. What was its original price?",
+          "answer": "£60",
+          "alternatives": [
+            "£56.25",
+            "£33.75"
+          ],
+          "hint": "Is the quarter taken from the sale price or an earlier price?",
+          "choiceHints": {
+            "£56.25": "Is the quarter taken from the sale price or an earlier price?",
+            "£33.75": "Should moving back before a discount shrink the amount again?"
+          },
+          "explanation": "The three remaining quarters cost £45. One quarter costs £15 and four cost £60.",
+          "reasoning": {
+            "prompt": "What fraction does the rehearsal room sale price cover?",
+            "answer": "The three quarters kept",
+            "alternative": "The one quarter removed",
+            "probe": "Which part would appear on the bill after the offer?",
+            "wording": {
+              "answer": [
+                "The three quarters kept"
+              ],
+              "alternative": [
+                "The one quarter removed"
+              ]
+            }
+          },
+          "example": {
+            "prompt": "A cloth has four equal panels. One is removed. Did the remaining cloth lose more or less than half its area?",
+            "answer": "Less than half",
+            "alternative": "More than half",
+            "confirm": "Count the panel that was removed.",
+            "retry": "Compare one panel with two panels.",
+            "explain": "A single panel is less than two of the equal panels."
+          },
+          "alternate": {
+            "prompt": "The £48 noticeboard fund is what remains after a 40% cut. What was the fund before?",
+            "answer": "£80",
+            "alternatives": [
+              "£67.20",
+              "£28.80"
+            ],
+            "hint": "Was the cut calculated using the remainder?",
+            "choiceHints": {
+              "£67.20": "Was the cut calculated using the remainder?",
+              "£28.80": "Are you finding a fund before or after one more cut?"
+            },
+            "explanation": "The £48 represents 60% of the previous fund. Divide by 0.6 to recover £80.",
+            "reasoning": {
+              "prompt": "Which value describes the fund before the cut in your equation?",
+              "answer": "The unknown whole",
+              "alternative": "The known remainder",
+              "probe": "Which amount was available to the committee first?",
+              "wording": {
+                "answer": [
+                  "The unknown whole"
+                ],
+                "alternative": [
+                  "The known remainder"
+                ]
+              }
+            },
+            "example": {
+              "prompt": "A class keeps two of five equal bags of tokens. Which number tells you how many bags were there before any were removed?",
+              "answer": "Five bags",
+              "alternative": "Two bags",
+              "confirm": "The earlier group includes the removed bags.",
+              "retry": "Imagine putting all the bags back on the table.",
+              "explain": "The larger count includes both retained and removed bags."
+            }
+          },
+          "extension": {
+            "prompt": "A hall spends 35% of its decoration budget and has £52 left. What was its decoration budget?",
+            "answer": "£80",
+            "alternatives": [
+              "£70.20",
+              "£33.80"
+            ],
+            "hint": "Was the spending based on what was left or what was available at first?",
+            "choiceHints": {
+              "£70.20": "Was the spending based on what was left or what was available at first?",
+              "£33.80": "Would the budget fall further if you moved back to before any spending?"
+            },
+            "explanation": "The £52 is 65% of the budget, so £52 divided by 0.65 is £80. Spending £28 would leave £52.",
+            "reasoning": {
+              "prompt": "What is the purpose of calculating the spend from your recovered budget?",
+              "answer": "To check the original change forwards",
+              "alternative": "To apply a new cut to the remainder",
+              "probe": "What should your result after the check agree with in the question?",
+              "wording": {
+                "answer": [
+                  "To check the original change forwards"
+                ],
+                "alternative": [
+                  "To apply a new cut to the remainder"
+                ]
+              }
+            },
+            "example": {
+              "prompt": "A box had eighty cards before some were lent. Would a calculation that predicts more cards afterwards fit the story?",
+              "answer": "No, the count should fall",
+              "alternative": "Yes, the count should rise",
+              "confirm": "Consider the movement of cards.",
+              "retry": "Imagine the loan leaving the box.",
+              "explain": "Lending cards removes them from the box."
+            }
+          }
+        },
+        "alignment": {
+          "standard": "KS3 ratio and proportion · original values after percentage decreases",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "evidence": "Identify the earlier whole, recover it from the retained fraction and check the cut forwards.",
+          "gap": "Try an irregular price that gives a non-terminating exact decimal and state when rounding is appropriate."
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Why can I not add the discount back?"
+            ],
+            "first": "A discount is sized from the earlier bill. Think about the bill on which you would be calculating your addition. Which bill supplied the original whole?",
+            "again": "Try a price that was halved. Would adding half of the smaller bill replace the whole amount removed?",
+            "approaches": {
+              "Maya": "Predict what adding a fifth of a smaller bill would do. Would it fill the missing share?",
+              "Daniel": "Explain to a committee member why the bill on the receipt is the wrong whole. What could they point to on a sketch?",
+              "Anika": "Compare the share that was cut with a fifth of what remains. Can the two be the same size here?",
+              "Robin": "Hold up five fingers and fold one. Which fingers does the receipt describe?",
+              "Samira": "Imagine two signs, one before the sale and one during it. Which sign fixes the size of the cut?",
+              "Rafael": "Which operation can undo being multiplied by a fraction smaller than one?",
+              "Alex": "Draw five equal boxes with four labelled by their combined value. How could you fill the missing box?",
+              "Elena": "Read the words “after a cut”. Which number in the story is already reduced?"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Undo a rise in a hire charge",
+        "teach": "A revised hire charge contains the old fee plus a percentage of that old fee. A 25% rise means the new fee is 125% of the old one, or five equal quarters. If the new fee is £75, five quarters cost £75 and one costs £15. Four quarters cost £60. Equivalently, divide £75 by 1.25.",
+        "try": "A weekend hall booking fee rose by 15% and is now £138. What was the old fee?",
+        "check": "£120. The new fee is 115% of the old fee. Divide £138 by 1.15 to get £120. Fifteen per cent of £120 is £18.",
+        "coach": {
+          "answer": "£120",
+          "reason": "The new fee is 115% of the old fee. Divide £138 by 1.15 to get £120. Fifteen per cent of £120 is £18.",
+          "retry": {
+            "£117.30": "Which fee is the base of the 15% rise?",
+            "£158.70": "If the hire charge rose, should its earlier value exceed the new charge?"
+          },
+          "rethink": {
+            "£117.30": "Separate the known bill from the old amount you are trying to recover.",
+            "£158.70": "Draw a forward arrow labelled rise and mark the new fee at its end."
+          },
+          "extend": "Draw a single bar for an old fee and add a short bar for a 10% rise. Which bar defines ten per cent?",
+          "hint": "Imagine the whole old fee as one bar, then attach the extra percentage. Compare the length of both bars with the old bar.",
+          "selfCheck": "Multiply your old fee by 1.15 to see whether you get the advertised new charge.",
+          "concept": {
+            "terms": [
+              "rise",
+              "factor"
+            ],
+            "meaning": "A percentage rise adds part of the old amount. Its forward factor is greater than one."
+          },
+          "method": {
+            "prompt": "Where does the extra 15% sit in a diagram of the new fee?",
+            "answer": "Beside the whole old fee",
+            "alternative": "Inside the bar for the old fee",
+            "clue": "Imagine taping a short strip onto the end of a long strip.",
+            "reason": "The complete old fee is still included, with a separate addition.",
+            "countercheck": "If the extra strip were taken away, what amount would be left?",
+            "practice": {
+              "prompt": "A cycle rack charge rises by a quarter. Does its price now cover five quarters or four quarters of the earlier charge?",
+              "answer": "Five quarters",
+              "alternative": "Four quarters",
+              "clue": "Count the old quarters and then the addition.",
+              "reason": "The four old quarters remain and one quarter joins them.",
+              "rethink": "Lay out four squares, then place another square at their end.",
+              "aliases": {
+                "answer": [
+                  "Five quarters"
+                ],
+                "alternative": [
+                  "Four quarters"
+                ]
+              }
+            }
+          },
+          "transfer": "An equipment hire fee is £196 after a rise of 40%. What was the fee before the rise?",
+          "transferHint": "Write the total fraction represented by the new charge, counting the old fee as one whole.",
+          "transferAnswers": [
+            "£140",
+            "140",
+            "140 pounds",
+            "one hundred and forty pounds"
+          ],
+          "transferRetry": [
+            {
+              "values": [
+                "£117.60",
+                "117.60",
+                "117.6",
+                "117.60 pounds"
+              ],
+              "feedback": "Does the notice describe a cut from the current fee?",
+              "rethink": "Write the multiplication that creates a higher fee from a lower one."
+            },
+            {
+              "values": [
+                "£274.40",
+                "274.40",
+                "274.4",
+                "274.40 pounds"
+              ],
+              "feedback": "Which way are you going along the price change?",
+              "rethink": "Use an arrow labelled rise to locate the starting amount and the new amount."
+            }
+          ],
+          "reasoningStep": {
+            "prompt": "What is the base of the equipment fee rise?",
+            "answer": "The earlier hire fee",
+            "alternative": "The advertised fee after the rise",
+            "clue": "Imagine a letter announcing the change before the new price is set.",
+            "reason": "The percentage is calculated before the rise is added.",
+            "countercheck": "Which fee would the organiser need in order to calculate the rise?"
+          },
+          "transferMethod": {
+            "prompt": "What makes dividing by the forward factor suitable here?",
+            "answer": "It removes the exact multiplicative change",
+            "alternative": "It lowers every hire fee by a fixed cash amount",
+            "clue": "Compare a larger booking and a smaller booking. Would each rise by the same number of pounds?",
+            "reason": "Multiplying and dividing by the same non-zero factor undo one another, even when the increase in pounds varies.",
+            "countercheck": "What would a division by one do if the charge had stayed constant?"
+          },
+          "worked": "The new fee is 140% of the earlier fee. Divide £196 by 1.4 to recover £140. Forty per cent of £140 is £56 and £140 plus £56 is £196."
+        },
+        "review": {
+          "prompt": "A sports court costs £70 after a rise of 25%. What did it cost before?",
+          "answer": "£56",
+          "alternatives": [
+            "£52.50",
+            "£87.50"
+          ],
+          "hint": "Would taking a quarter of the new bill undo a quarter of the old bill?",
+          "choiceHints": {
+            "£52.50": "Would taking a quarter of the new bill undo a quarter of the old bill?",
+            "£87.50": "Should going backwards before a rise give a bigger fee?"
+          },
+          "explanation": "The new cost is five quarters of the old cost. One quarter is £14 and four quarters are £56.",
+          "reasoning": {
+            "prompt": "How does a rise change the multiplier?",
+            "answer": "It takes the factor above one",
+            "alternative": "It takes the factor below one",
+            "probe": "Does a rise keep the whole earlier amount as part of the new amount?",
+            "wording": {
+              "answer": [
+                "It takes the factor above one"
+              ],
+              "alternative": [
+                "It takes the factor below one"
+              ]
+            }
+          },
+          "example": {
+            "prompt": "A projector fee has a small rise. Would an old price equal to the new one fit the notice?",
+            "answer": "A rise means the amounts differ",
+            "alternative": "The amounts must be equal",
+            "confirm": "Think about the amount added.",
+            "retry": "Point to the extra part of the bill.",
+            "explain": "Adding any positive amount makes the fee larger."
+          },
+          "alternate": {
+            "prompt": "A stall licence is now £176 after a 10% rise. What was the earlier charge?",
+            "answer": "£160",
+            "alternatives": [
+              "£158.40",
+              "£193.60"
+            ],
+            "hint": "Which total does the tenth belong to?",
+            "choiceHints": {
+              "£158.40": "Which total does the tenth belong to?",
+              "£193.60": "Which side of the change has the advertised price?"
+            },
+            "explanation": "The advertised fee represents 110% of the earlier fee. £176 divided by 1.1 gives £160.",
+            "reasoning": {
+              "prompt": "Which forward calculation would test an earlier licence charge?",
+              "answer": "Apply the rise using that charge as the base",
+              "alternative": "Reduce the advertised total using itself as the base",
+              "probe": "What result should a forward check reach?",
+              "wording": {
+                "answer": [
+                  "Apply the rise using that charge as the base"
+                ],
+                "alternative": [
+                  "Reduce the advertised total using itself as the base"
+                ]
+              }
+            },
+            "example": {
+              "prompt": "Two bookings have different fees. If both fees rise by the same percentage, do they necessarily rise by the same amount in pounds?",
+              "answer": "No, their bases differ",
+              "alternative": "Yes, the amounts added must match",
+              "confirm": "Compare equal fractions of unequal bars.",
+              "retry": "Try an increase from a small starting cost and from a much larger one.",
+              "explain": "The same fraction of two unequal bases gives unequal additions."
+            }
+          },
+          "extension": {
+            "prompt": "A hall piano tuning costs £92 after a 15% rise. What did it cost before?",
+            "answer": "£80",
+            "alternatives": [
+              "£78.20",
+              "£105.80"
+            ],
+            "hint": "Would both fees give the same value for fifteen per cent?",
+            "choiceHints": {
+              "£78.20": "Would both fees give the same value for fifteen per cent?",
+              "£105.80": "Are you repeating the rise or undoing it?"
+            },
+            "explanation": "Divide the new cost by 1.15 to get £80. Adding fifteen per cent of £80, which is £12, takes it back to £92.",
+            "reasoning": {
+              "prompt": "Which term in the multiplication represents the entire old fee?",
+              "answer": "The whole before adding the rise",
+              "alternative": "The extra amount charged",
+              "probe": "How would you show the fee on a bar before drawing an addition?",
+              "wording": {
+                "answer": [
+                  "The whole before adding the rise"
+                ],
+                "alternative": [
+                  "The extra amount charged"
+                ]
+              }
+            },
+            "example": {
+              "prompt": "A club fee is one hundred per cent of itself. What does a rise put beside that amount in a bar model?",
+              "answer": "An additional part",
+              "alternative": "A missing part",
+              "confirm": "Keep the whole and look for the change.",
+              "retry": "Draw the new bar next to the old one.",
+              "explain": "The whole remains and a strip extends the bar."
+            }
+          }
+        },
+        "alignment": {
+          "standard": "KS3 ratio and proportion · original values after percentage increases",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "evidence": "Recover an earlier community booking charge from an increase and check the increase on the earlier charge.",
+          "gap": "Compare percentage increases with fixed booking charges and with layered fees."
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Why do I divide after a price rise?"
+            ],
+            "first": "The forward change multiplies the old fee by a factor bigger than one. What operation would take a product back to one of its factors?",
+            "again": "Imagine the fee doubled. What would you do to the doubled fee to find what it used to be?",
+            "approaches": {
+              "Maya": "Predict the earlier fee if the new fee is twice as big. Which operation reverses doubling?",
+              "Daniel": "Tell a hall volunteer which amount counts as one whole. How would that help them read the new booking notice?",
+              "Anika": "Can you invent an old fee and multiply it by a factor bigger than one? What reverses that trial?",
+              "Robin": "Point to the blocks for the old fee and the block for the rise. Which are included in the new total?",
+              "Samira": "Read the bill as a whole plus something extra. Which whole describes the old amount?",
+              "Rafael": "Think of the factor as a forward button. Which inverse button would take you back?",
+              "Alex": "Sketch a long bar with a smaller strip at its end. Where does the published price fit?",
+              "Elena": "Look for “now” and “old”. Which is the starting amount of the reported rise?"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Work back through two budget changes",
+        "teach": "A hall budget was reduced by 20%, and then the new budget was raised by 25%. The forward factors are 0.8 and 1.25. They multiply to one, so this pair happens to restore the starting total. To find a missing earlier amount, undo the last change first. Then undo the first change. Keep track of which amount is the base at each arrow.",
+        "try": "A hall equipment budget fell by 20%, then rose by 10% of the reduced amount. The final budget is £132. What was the starting budget?",
+        "check": "£150. Divide £132 by 1.1 to get £120. Then divide £120 by 0.8 to get £150. Forwards, £150 becomes £120 and then £132.",
+        "coach": {
+          "answer": "£150",
+          "reason": "Divide £132 by 1.1 to get £120. Then divide £120 by 0.8 to get £150. Forwards, £150 becomes £120 and then £132.",
+          "retry": {
+            "£120": "Is that amount before both changes or between the two?",
+            "£146.67": "Are both rates applied to the same budget?"
+          },
+          "rethink": {
+            "£120": "Draw three stages and give the value you found its own place.",
+            "£146.67": "Draw one arrow from the original and a different arrow from the reduced total."
+          },
+          "extend": "Can you invent a pair of different changes that exactly restore the starting budget? Check them on a small example.",
+          "hint": "Name the base of the last rise. Start at the known end of the chain and take one arrow backwards at a time.",
+          "selfCheck": "Use the original rates in the stated order to test your starting amount.",
+          "concept": {
+            "terms": [
+              "successive changes",
+              "base"
+            ],
+            "meaning": "Successive changes happen one after the other. The second uses its stated base, which can be the result of the first."
+          },
+          "method": {
+            "prompt": "Which calculation first recovers an actual earlier stage of the hall budget?",
+            "answer": "Divide the final budget by the rise factor",
+            "alternative": "Divide the final budget by the first cut factor",
+            "clue": "Which arrow arrived at the amount you know?",
+            "reason": "The last rise starts at the middle budget and ends at the known total.",
+            "countercheck": "What amount would you need before you could directly undo the first cut?",
+            "practice": {
+              "prompt": "A machine doubles a number and then divides it by three. To recover the middle number from the end, do you multiply by three or divide by two?",
+              "answer": "Multiply by three",
+              "alternative": "Divide by two",
+              "clue": "Trace the last arrow backwards.",
+              "reason": "The middle number is what went into the division.",
+              "rethink": "Mark the final value at the end of the divide arrow.",
+              "aliases": {
+                "answer": [
+                  "Multiply by three"
+                ],
+                "alternative": [
+                  "Divide by two"
+                ]
+              }
+            }
+          },
+          "transfer": "A maintenance fund rose by 50%, then the new fund was reduced by 20%. The final amount is £144. What was the fund before both changes?",
+          "transferHint": "Draw three positions. Recover the balance just before the cut, then decide how to undo the rise.",
+          "transferAnswers": [
+            "£120",
+            "120",
+            "120 pounds",
+            "one hundred and twenty pounds"
+          ],
+          "transferRetry": [
+            {
+              "values": [
+                "£180",
+                "180",
+                "180 pounds"
+              ],
+              "feedback": "Have you reached the original amount or the amount before the cut?",
+              "rethink": "Label your number on the middle position before following the remaining arrow."
+            },
+            {
+              "values": [
+                "£110.77",
+                "110.77",
+                "110.77 pounds"
+              ],
+              "feedback": "Does subtracting the rates describe the same base used twice?",
+              "rethink": "Name the amount that was multiplied by each factor."
+            }
+          ],
+          "reasoningStep": {
+            "prompt": "Why should the cut be undone before the rise in the maintenance fund?",
+            "answer": "The cut is what leads into the final amount",
+            "alternative": "The larger percentage always goes first",
+            "clue": "Look for the order in which the fund changed.",
+            "reason": "The last arrow joins the middle budget to the known budget.",
+            "countercheck": "If the final change were the rise instead, which arrow would touch the known amount?"
+          },
+          "transferMethod": {
+            "prompt": "What makes a single combined backward calculation valid as a check?",
+            "answer": "Use the product of the forward factors",
+            "alternative": "Subtract the smaller percentage from the larger one",
+            "clue": "Write a multiplication chain from an unknown starting amount.",
+            "reason": "Two multiplications compose by multiplying their factors, so the combined forward factor can also be divided out.",
+            "countercheck": "Would that shortcut tell you the middle balance without using the order of the changes?"
+          },
+          "worked": "Divide £144 by 0.8 to get £180, then divide £180 by 1.5 to get £120. To check, a rise of £60 followed by a cut of £36 gives £144."
+        },
+        "review": {
+          "prompt": "A lighting fund falls by 10%, then the reduced amount rises by 20%. It finishes at £108. What was the starting amount?",
+          "answer": "£100",
+          "alternatives": [
+            "£90",
+            "£98.18"
+          ],
+          "hint": "Has the earlier cut been undone as well as the rise?",
+          "choiceHints": {
+            "£90": "Has the earlier cut been undone as well as the rise?",
+            "£98.18": "Which amount was used as the base of the rise?"
+          },
+          "explanation": "Undo the rise by dividing £108 by 1.2 to get £90. Divide £90 by 0.9 to get £100.",
+          "reasoning": {
+            "prompt": "What does the middle amount represent in this order?",
+            "answer": "After the cut and before the rise",
+            "alternative": "Before either of the changes",
+            "probe": "Which position follows precisely one of the change arrows?",
+            "wording": {
+              "answer": [
+                "After the cut and before the rise"
+              ],
+              "alternative": [
+                "Before either of the changes"
+              ]
+            }
+          },
+          "example": {
+            "prompt": "A value gains one half, then loses one third of the new value. Are the two changes measured against identical amounts?",
+            "answer": "They use different amounts",
+            "alternative": "They use identical amounts",
+            "confirm": "Mark the starting and middle positions.",
+            "retry": "What happened before the second fraction was applied?",
+            "explain": "The middle value is higher than the starting value and becomes the second base."
+          },
+          "alternate": {
+            "prompt": "A hall’s reserve rises by 25%, then falls by 20% of the new reserve. The final reserve is £160. What was the starting reserve?",
+            "answer": "£160",
+            "alternatives": [
+              "£200",
+              "£152.38"
+            ],
+            "hint": "Does undoing the cut alone identify the start or a middle step?",
+            "choiceHints": {
+              "£200": "Does undoing the cut alone identify the start or a middle step?",
+              "£152.38": "Have you combined the factors or only the percentage labels?"
+            },
+            "explanation": "Before the cut there was £200. Divide that by 1.25 to get £160. The two factors multiply to one.",
+            "reasoning": {
+              "prompt": "How can the same value occur before and after both changes?",
+              "answer": "The two factors multiply to one",
+              "alternative": "The same number of percentage points cancels every price change",
+              "probe": "Try a small forward example and examine the two multiplications. What happens to the whole?",
+              "wording": {
+                "answer": [
+                  "The two factors multiply to one"
+                ],
+                "alternative": [
+                  "The same number of percentage points cancels every price change"
+                ]
+              }
+            },
+            "example": {
+              "prompt": "A length is doubled then halved. Does it finish longer than it started?",
+              "answer": "It returns to its starting length",
+              "alternative": "It finishes longer",
+              "confirm": "Try the two arrows on a short drawn strip.",
+              "retry": "Apply the halving to the doubled length.",
+              "explain": "Halving the doubled result returns to the length before doubling."
+            }
+          },
+          "extension": {
+            "prompt": "A kitchen fund falls by 25%, then falls by another 10% of the smaller fund. The final amount is £81. What was the initial fund?",
+            "answer": "£120",
+            "alternatives": [
+              "£90",
+              "£124.62"
+            ],
+            "hint": "Are you looking at the middle balance or the initial one?",
+            "choiceHints": {
+              "£90": "Are you looking at the middle balance or the initial one?",
+              "£124.62": "Which balance was used to calculate the second reduction?"
+            },
+            "explanation": "Divide £81 by 0.9 to recover the middle fund of £90. Then divide £90 by 0.75 to recover £120.",
+            "reasoning": {
+              "prompt": "When you check forwards, where does the second cut apply?",
+              "answer": "To the balance after the first cut",
+              "alternative": "To the initial balance before any cut",
+              "probe": "Which fund does the second notice actually refer to?",
+              "wording": {
+                "answer": [
+                  "To the balance after the first cut"
+                ],
+                "alternative": [
+                  "To the initial balance before any cut"
+                ]
+              }
+            },
+            "example": {
+              "prompt": "A stage prop is scaled twice. Is the final size enough to recover each intermediate size without knowing either scale factor?",
+              "answer": "No, the factors are needed",
+              "alternative": "Yes, the final size is enough",
+              "confirm": "Consider two different starting lengths and ways to reach one length.",
+              "retry": "What links each adjacent pair of sizes?",
+              "explain": "Without the factors, several different chains can end at the same size."
+            }
+          }
+        },
+        "alignment": {
+          "standard": "KS3 ratio and proportion · multi-step percentage change and original values",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "evidence": "Trace the three stages, undo them backwards and justify why the second percentage uses the middle balance.",
+          "gap": "Explore repeated annual growth, rounding after each transaction and changes explicitly based on an unchanged original total."
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Why do equal percentage gains and losses not always cancel?"
+            ],
+            "first": "The two percentages may act on different balances. Name the balance used for each change. Which one follows the first arrow?",
+            "again": "Try adding half to ten and then removing half of the new amount. What changes about the size of a half?",
+            "approaches": {
+              "Maya": "Predict the effect of a rise followed by the same percentage cut. Which base is bigger?",
+              "Daniel": "Explain each arrow to a hall volunteer. Why does the second arrow start from a different amount?",
+              "Anika": "Try making a change and swapping the sign of the percentage. Does the second step use the same whole?",
+              "Robin": "Pause at the middle amount. Which change reaches it and which change leaves it?",
+              "Samira": "Imagine two separate notices with a day between them. Which running balance is printed after the first notice?",
+              "Rafael": "List the two forward factors. What condition must their product meet to return to the starting value?",
+              "Alex": "Draw three boxes and label both arrows. Which arrow would you follow back first?",
+              "Elena": "Underline the phrase that tells you the base of the second change. Where does that amount sit in the chain?"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

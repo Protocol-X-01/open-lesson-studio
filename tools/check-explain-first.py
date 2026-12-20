@@ -217,7 +217,7 @@ with sync_playwright() as pw:
       return {cards,paths,examples,choiceExamples};
     }""")
     print(counts)
-    assert counts==dict(cards=540,paths=7020,examples=1350,choiceExamples=540) and not errors,(counts,errors)
+    assert counts==dict(cards=549,paths=7137,examples=1395,choiceExamples=558) and not errors,(counts,errors)
     page.evaluate("studioReview.restore({version:1,records:{'england-ks2-mathematics/0':{due:1,gap:3}}})")
     page.click('#review-list summary')
     page.click('#review-start')

@@ -24,6 +24,7 @@
 - [US · California · Grade 7 · Investigate a school fundraiser](#course-ks3-grade-7-investigate-a-school-fundraiser)
 - [England · Balance the theatre workshop](#course-ks3-balance-the-theatre-workshop)
 - [US · California · Read the park and aquarium logs](#course-ks3-read-the-park-and-aquarium-logs)
+- [England · Recover a community hall budget](#course-ks3-recover-a-community-hall-budget)
 - [England · Test a school-fair spinner](#course-ks3-test-a-school-fair-spinner)
 - [US · California · Model a chance experiment](#course-ks3-model-a-chance-experiment)
 - [GCSE / Key Stage 4 · Standard form in calculations](#course-ks4)
@@ -4681,6 +4682,248 @@ Do those readings tell you what changed per minute?
 Compare gains over equal time intervals
 
 The first reading depends on when it was taken, the initial volume and any water added. Rate is the increase in the same time interval.
+
+</details>
+
+<a name="course-ks3-recover-a-community-hall-budget"></a>
+## England · Recover a community hall budget
+
+Key Stage 3 mathematics · percentage changes, multipliers and original values
+
+<a name="course-ks3-recover-a-community-hall-budget-lesson-1"></a>
+### 1. Recover a budget after a cut
+
+The committee for a community hall cuts a budget by 20%. The new budget is 80% of the old one. Think of five equal shares: one is cut and four remain. If the four shares total £64, each share is £16 and all five total £80. You can also divide £64 by 0.8. Check by multiplying the recovered total by 0.8.
+
+**Try it**
+
+A £72 lighting budget is the amount left after a 20% cut. What was the lighting budget before the cut?
+
+- £57.60
+- £86.40
+- £90
+
+<details>
+<summary>Give me a hint</summary>
+
+Mark £72 against the remaining shares. Find the size of one share before filling the gap.
+
+</details>
+
+<details>
+<summary>Why can I not add the discount back?</summary>
+
+A discount is sized from the earlier bill. Think about the bill on which you would be calculating your addition. Which bill supplied the original whole?
+
+Try a price that was halved. Would adding half of the smaller bill replace the whole amount removed?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+£90. The £72 represents four fifths of the original. Divide by four to get £18 per fifth, then multiply by five. Four fifths of £90 is £72.
+
+</details>
+
+**Explain your thinking**
+
+If a different budget had kept three quarters of its value, how would you recover the whole from the part?
+
+**Try it in a new situation**
+
+A hall membership now costs £84 after a 30% reduction. What did it cost before?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The sale price is 70% of the original. Divide £84 by 0.7 to get £120. Check that taking £36 away from £120 gives £84.
+
+</details>
+
+Why should the recovered hall membership price exceed £84?
+
+- The original means the smallest recorded amount
+- The reduction left only part of the original
+
+<details>
+<summary>Check this step</summary>
+
+The reduction left only part of the original
+
+A cut leaves a smaller amount than the amount it acts on.
+
+</details>
+
+In the membership problem, which operation recovers the earlier price?
+
+- Add the fraction cut of the sale price
+- Divide by the fraction kept
+
+<details>
+<summary>Check this step</summary>
+
+Divide by the fraction kept
+
+The new price is the earlier price times the fraction kept, so division undoes that multiplication.
+
+</details>
+
+<a name="course-ks3-recover-a-community-hall-budget-lesson-2"></a>
+### 2. Undo a rise in a hire charge
+
+A revised hire charge contains the old fee plus a percentage of that old fee. A 25% rise means the new fee is 125% of the old one, or five equal quarters. If the new fee is £75, five quarters cost £75 and one costs £15. Four quarters cost £60. Equivalently, divide £75 by 1.25.
+
+**Try it**
+
+A weekend hall booking fee rose by 15% and is now £138. What was the old fee?
+
+- £117.30
+- £120
+- £158.70
+
+<details>
+<summary>Give me a hint</summary>
+
+Imagine the whole old fee as one bar, then attach the extra percentage. Compare the length of both bars with the old bar.
+
+</details>
+
+<details>
+<summary>Why do I divide after a price rise?</summary>
+
+The forward change multiplies the old fee by a factor bigger than one. What operation would take a product back to one of its factors?
+
+Imagine the fee doubled. What would you do to the doubled fee to find what it used to be?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+£120. The new fee is 115% of the old fee. Divide £138 by 1.15 to get £120. Fifteen per cent of £120 is £18.
+
+</details>
+
+**Explain your thinking**
+
+Draw a single bar for an old fee and add a short bar for a 10% rise. Which bar defines ten per cent?
+
+**Try it in a new situation**
+
+An equipment hire fee is £196 after a rise of 40%. What was the fee before the rise?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The new fee is 140% of the earlier fee. Divide £196 by 1.4 to recover £140. Forty per cent of £140 is £56 and £140 plus £56 is £196.
+
+</details>
+
+What is the base of the equipment fee rise?
+
+- The advertised fee after the rise
+- The earlier hire fee
+
+<details>
+<summary>Check this step</summary>
+
+The earlier hire fee
+
+The percentage is calculated before the rise is added.
+
+</details>
+
+What makes dividing by the forward factor suitable here?
+
+- It lowers every hire fee by a fixed cash amount
+- It removes the exact multiplicative change
+
+<details>
+<summary>Check this step</summary>
+
+It removes the exact multiplicative change
+
+Multiplying and dividing by the same non-zero factor undo one another, even when the increase in pounds varies.
+
+</details>
+
+<a name="course-ks3-recover-a-community-hall-budget-lesson-3"></a>
+### 3. Work back through two budget changes
+
+A hall budget was reduced by 20%, and then the new budget was raised by 25%. The forward factors are 0.8 and 1.25. They multiply to one, so this pair happens to restore the starting total. To find a missing earlier amount, undo the last change first. Then undo the first change. Keep track of which amount is the base at each arrow.
+
+**Try it**
+
+A hall equipment budget fell by 20%, then rose by 10% of the reduced amount. The final budget is £132. What was the starting budget?
+
+- £120
+- £146.67
+- £150
+
+<details>
+<summary>Give me a hint</summary>
+
+Name the base of the last rise. Start at the known end of the chain and take one arrow backwards at a time.
+
+</details>
+
+<details>
+<summary>Why do equal percentage gains and losses not always cancel?</summary>
+
+The two percentages may act on different balances. Name the balance used for each change. Which one follows the first arrow?
+
+Try adding half to ten and then removing half of the new amount. What changes about the size of a half?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+£150. Divide £132 by 1.1 to get £120. Then divide £120 by 0.8 to get £150. Forwards, £150 becomes £120 and then £132.
+
+</details>
+
+**Explain your thinking**
+
+Can you invent a pair of different changes that exactly restore the starting budget? Check them on a small example.
+
+**Try it in a new situation**
+
+A maintenance fund rose by 50%, then the new fund was reduced by 20%. The final amount is £144. What was the fund before both changes?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Divide £144 by 0.8 to get £180, then divide £180 by 1.5 to get £120. To check, a rise of £60 followed by a cut of £36 gives £144.
+
+</details>
+
+Why should the cut be undone before the rise in the maintenance fund?
+
+- The cut is what leads into the final amount
+- The larger percentage always goes first
+
+<details>
+<summary>Check this step</summary>
+
+The cut is what leads into the final amount
+
+The last arrow joins the middle budget to the known budget.
+
+</details>
+
+What makes a single combined backward calculation valid as a check?
+
+- Subtract the smaller percentage from the larger one
+- Use the product of the forward factors
+
+<details>
+<summary>Check this step</summary>
+
+Use the product of the forward factors
+
+Two multiplications compose by multiplying their factors, so the combined forward factor can also be divided out.
 
 </details>
 

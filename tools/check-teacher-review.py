@@ -11,7 +11,7 @@ parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--page', type=Path, default=root/'index.html')
 args = parser.parse_args()
 courses = [course for name in ('pathways.json','energy.json','primary-physical.json','primary-foundations.json',
-                               'regional-probability.json')
+                               'regional-probability.json','percentage-change.json')
            for course in json.loads((root/'courses'/name).read_text())]
 today = datetime(2026,12,15,12,tzinfo=timezone.utc)
 day = int(today.timestamp()//86400)
@@ -202,7 +202,7 @@ with sync_playwright() as pw:
       }
       return {methods,transfers};
     }""",dict(courses=courses,day=day))
-    assert result == dict(methods=132,transfers=27),result
+    assert result == dict(methods=135,transfers=30),result
     print(result)
     # Exercise the visible flow in a clean browser, including opt-in, a pending
     # oral correction, saving, notebook switching and erasure across reloads.

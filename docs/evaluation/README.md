@@ -1,5 +1,7 @@
 # Teaching quality review · 15 December 2026
 
+The England community-hall course has [independent learner cards and a separate observer protocol](percentage-change-pilot.md) for original values after cuts, rises and successive changes.
+
 The GCSE quadratic graphs and California Algebra I growth courses have a separate browser, local speech and delayed-review rehearsal, with fresh cards for an independent educator and family pilot. [Upper-secondary maths rehearsal](upper-secondary-maths.md)
 
 The circuits and momentum courses have [rotating learner cards and an observer protocol](upper-secondary-physics-pilot.md) for evaluating calculation, reasoning from evidence, uncertainty and experimental design.

@@ -17,13 +17,13 @@ These counts cover the full school and further study course library. A transfer 
 | Early years | 30 | 0 | 0 | 0 | 0 | 6 | 24 |
 | Key Stage 1 | 75 | 24 | 27 | 27 | 18 | 0 | 48 |
 | Key Stage 2 | 111 | 48 | 63 | 63 | 30 | 0 | 48 |
-| Key Stage 3 | 105 | 36 | 39 | 39 | 24 | 0 | 66 |
+| Key Stage 3 | 108 | 39 | 42 | 42 | 27 | 0 | 66 |
 | GCSE / Key Stage 4 | 186 | 36 | 42 | 42 | 18 | 0 | 144 |
 | Post-16 | 69 | 0 | 9 | 9 | 0 | 0 | 60 |
 | Adult & community | 108 | 0 | 0 | 0 | 0 | 0 | 108 |
 | Undergraduate | 81 | 0 | 0 | 0 | 0 | 0 | 81 |
 | Master’s | 81 | 0 | 0 | 0 | 0 | 0 | 81 |
-| Total | 846 | 144 | 180 | 180 | 90 | 6 | 660 |
+| Total | 849 | 147 | 183 | 183 | 93 | 6 | 660 |
 
 For shared practice, try [Count to a thousand](subjects/mathematics.md#course-ks2), [Millions, read and compared](subjects/mathematics.md#course-ks2-millions-read-and-compared), [How big is a million?](subjects/mathematics.md#course-ks2-how-big-is-a-million), [Billions, trillions and beyond](subjects/mathematics.md#course-ks3), [Standard form in calculations](subjects/mathematics.md#course-ks4), [Orders of magnitude and estimates](subjects/mathematics.md#course-ks4-orders-of-magnitude-and-estimates), [Astronomical and atomic numbers](subjects/science.md#course-post16), [Bytes to petabytes](subjects/computing.md#course-post16), [Named giants and combinatorial explosion](subjects/mathematics.md#course-post16), [Make ten and use it](subjects/mathematics.md#course-ks1), [Share one whole](subjects/mathematics.md#course-ks2-share-one-whole), [Follow water as it changes](subjects/science.md#course-ks2). These activities carry no regional standards claim.
 
@@ -354,6 +354,14 @@ Choose **Check an AI claim** in **Check whether a rectangular display will fit**
 | [Explain a forecast and its limits](subjects/mathematics.md#course-ks4-forecast-demand-for-a-community-library-lesson-3) | [F-LE.5 · interpret the parameters of a linear function in context](https://www2.cde.ca.gov/cacs/id/web/595) | Interpret the starting count, factor and difference in context, then qualify a forecast at capacity. | Compare the models with new data, including after capacity changes, and explain what each model estimates. |
 
 Choose **Check an AI claim** in **Recover a missing weekly multiplier** to make a fresh prediction and test it against evidence. The teacher offers a smaller example after repeated difficulty. Bring a new data set or model to check how the learner applies the idea independently.
+
+## England · Mathematics · Recover a community hall budget
+
+| Lesson | Standard or topic | What to look for | Further practice |
+| --- | --- | --- | --- |
+| [Recover a budget after a cut](subjects/mathematics.md#course-ks3-recover-a-community-hall-budget-lesson-1) | [KS3 ratio and proportion · original values after percentage decreases](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study) | Identify the earlier whole, recover it from the retained fraction and check the cut forwards. | Try an irregular price that gives a non-terminating exact decimal and state when rounding is appropriate. |
+| [Undo a rise in a hire charge](subjects/mathematics.md#course-ks3-recover-a-community-hall-budget-lesson-2) | [KS3 ratio and proportion · original values after percentage increases](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study) | Recover an earlier community booking charge from an increase and check the increase on the earlier charge. | Compare percentage increases with fixed booking charges and with layered fees. |
+| [Work back through two budget changes](subjects/mathematics.md#course-ks3-recover-a-community-hall-budget-lesson-3) | [KS3 ratio and proportion · multi-step percentage change and original values](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study) | Trace the three stages, undo them backwards and justify why the second percentage uses the middle balance. | Explore repeated annual growth, rounding after each transaction and changes explicitly based on an unchanged original total. |
 
 ## England · Science · Be a plant detective
 
