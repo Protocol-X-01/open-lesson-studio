@@ -1,5 +1,7 @@
 # Android rehearsals
 
+The `99d7c7a` build checks bundled playback, Android’s offline device voice and the replacement for the dead spoken classroom link. [Android audio change](audio-99d7c7a.md)
+
 The `4fd935f` rehearsal covers reproducible unsigned packages and both regional uncertainty calculations on an offline 16 KB Android emulator. [Uncertainty calculations rehearsal](uncertainty-4fd935f.md)
 
 The `1424bb7` rehearsal covers reproducible unsigned packages, offline circuits and momentum lessons, and both regional physics workbooks. [Upper-secondary physics rehearsal](physics-1424bb7.md)
