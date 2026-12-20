@@ -12,3 +12,9 @@ A loopback model fixture received all four calculation probes from the preceding
 | --- | --- |
 | Open-Lesson-Studio-offline.zip | `c8553bf113a1ca3c2833d4c81fab5aa35c52fb4934a10c39b5646213da75ddce` |
 | Spoken-Classroom.zip | `c80acf22ef92ac06c76d43a4e292ab985eb313e9d16ffe07d84decc04b7fd30b` |
+
+## Shortened wording and the review card
+
+The teacher now accepts a repeated change written as “then by 20% on the new price” or “then by another 20% of the new price.” The first verb supplies the direction when the second clause omits it. The second clause still has to identify the changed price as its base. The California review card’s complete before-tax question now works as an independent question too.
+
+The previous spoken download sent both the helmet question and a question about two successive increases to a loopback model fixture. The rebuilt download used the written calculator for both with zero model calls. It recovered $150 and £100, respectively, and gave a hint and a check prompt without revealing the worked result. In offline Chromium, all eight teachers passed both questions in each rebuilt download at 320 CSS pixels and 200% text. The existing California delayed-review walkthrough still passed its misconception, revision and rescheduling steps. All 235 Node tests passed. This run exercised typed inputs and an isolated model fixture.

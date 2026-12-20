@@ -212,12 +212,13 @@
     };
   }
 
-  const priceChange = '(increased|raised|reduced|decreased) by ('+number+') *(?:%|percent|per cent)';
+  const priceDirection = '(increased|raised|reduced|decreased)';
+  const priceRate = '('+number+') *(?:%|percent|per cent)';
   const priceAmount = '(?:([$£]) ?('+number+')|('+number+') (pounds?|dollars?))';
   const originalPrice = new RegExp(
-    '^(?:a|the) price was '+priceChange+
-    '(?:,? then '+priceChange+' on the (?:new|resulting) price)?'+
-    '[.!;,] (?:the final price is|it now costs) '+priceAmount+'[.!;,] '+
+    '^(?:a|the) (?:[a-z]+[’\x27]s )?price was '+priceDirection+' by '+priceRate+
+    '(?:,? then (?:'+priceDirection+' )?by (?:another )?'+priceRate+' (?:on|of) the (?:new|resulting) price)?'+
+    '[.!;,] (?:the final price(?: before tax)? (?:is|was)|it now costs) '+priceAmount+'[.!;,] '+
     '(?:what (?:was|is) the original price|find the original price)$');
 
   function reversePrice(text) {
@@ -227,12 +228,12 @@
     const currency = symbol || (currencyWord.startsWith('pound') ? '£' : '$');
     const hundred = ratio(100n), one = ratio(1n);
     const changes = [[first,firstRate]];
-    if (second) changes.push([second,secondRate]);
+    if (secondRate !== undefined) changes.push([second || first,secondRate]);
     const multipliers = changes.map(([direction,value])=>{
       const rate = calculate(decimal(value),'÷',hundred);
       return calculate(one, /^(?:increased|raised)$/.test(direction) ? '+' : '-', rate);
     });
-    const hint = second ?
+    const hint = changes.length === 2 ?
       'Start with the final price. What fraction of the earlier price does the final price represent? Divide by that fraction before undoing the first change.' :
       'What fraction of the original price does the final price represent? Divide the final price by that fraction to recover the whole.';
     const final = decimal(labelled || spoken);

@@ -594,6 +594,14 @@ test('framed calculation and observation clues use the written tutor without sen
   const confirmed = await ask('The price was reduced by 20%, it now costs 84 pounds, find the original price.');
   assert.equal(confirmed.source,'calculation');
   assert.match(confirmed.answer,/original price is £105\b/);
+  const helmet = 'A helmet’s price was reduced by 10%, then by another 20% of the new price. The final price before tax was $108. What was the original price?';
+  const helmetHint = await ask('Give me a hint: '+helmet);
+  assert.equal(helmetHint.source,'calculation');
+  assert.match(helmetHint.answer,/before undoing the first change/);
+  assert.doesNotMatch(helmetHint.answer,/\$135|\$150/);
+  const helmetWorked = await ask(helmet);
+  assert.equal(helmetWorked.source,'calculation');
+  assert.match(helmetWorked.answer,/original price is \$150\b.*Divide \$108 by 0\.8 to get \$135/);
   assert.equal(calls.length,0);
 });
 

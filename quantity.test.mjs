@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
 import quantity from './quantity.js';
 
 const {solve,reply,practice,assess} = quantity;
@@ -92,6 +93,27 @@ test('complete reverse-price questions accept spoken clause separators and expli
   for (const incomplete of ['80', '£80 dollars', '84 pounds or 80 pounds', 'approximately 80 pounds']) {
     assert.equal(solve(heard.replace('£80',incomplete)),undefined);
   }
+});
+
+test('successive price changes accept an implied repeated action and the California review wording', () => {
+  const cut = 'A price was reduced by 10%, then by 20% on the new price. It now costs 108 dollars. What was the original price?';
+  const rise = 'A price was raised by 20%, then by 10% on the resulting price. It now costs 132 pounds. Find the original price.';
+  const full = cut.replace('then by', 'then reduced by');
+  const courses = JSON.parse(readFileSync(new URL('./courses/pathways.json',import.meta.url)));
+  const fundraiser = courses.find(course => course.id === 'us-ks3-mathematics');
+  const review = fundraiser.lessons.find(lesson => lesson.title === 'Estimate a tip').review.extension;
+  assert.match(reply(rise,'auto'), /^The original price is £100\b.*Divide £132 by 1\.1 to get £120/);
+  for (const question of [cut, review.prompt, review.prompt.replace("helmet's", 'helmet’s')]) {
+    assert.equal(reply(question,'auto'),reply(full,'auto'));
+    for (const mode of ['hint','check']) {
+      assert.match(reply(question,mode),/before undoing the first change/);
+      assert.doesNotMatch(reply(question,mode),/\$135|\$150|0\.8|0\.9/);
+    }
+  }
+  assert.equal(solve(cut.replace('new price','original price')),undefined);
+  assert.equal(solve(cut.replace(' on the new price','')),undefined);
+  assert.equal(solve(cut.replace('reduced by','changed by')),undefined);
+  assert.equal(solve(review.prompt.replace('before tax','after tax')),undefined);
 });
 
 test('dimension checks and conversions use the right power and compatible units', () => {
