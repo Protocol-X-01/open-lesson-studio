@@ -34,6 +34,9 @@
   const small = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty'.split(' ');
   const number = '(?:\\d{1,12}(?:\\.\\d{1,9})?|\\.\\d{1,9})';
   const literal = new RegExp('^'+number+'$');
+  const meanQuestion = new RegExp('^(?:(?:i (?:worked out|think) that|find|is) )?(?:the )?(?:arithmetic )?mean of '+
+    '(-?'+number+'(?:(?: *, *(?:and )?| and )-?'+number+'){1,11})'+
+    '(?: (?:is|equals|equal to) (-?'+number+')(?:\\. is my reasoning (?:right|correct)(?: because [^?!.]+)?)?)?$');
   function normalize(input) {
     return input.trim().toLowerCase().replace(/\s+/g,' ').replace(/[?!.]$/,'').trim()
       .replace(/^(?:please )?(?:what is|what’s|what's|calculate|solve|how much is) /,'')
@@ -182,6 +185,21 @@
   function solve(input) {
     if (typeof input !== 'string' || input.length > 240) return;
     const text = normalize(input);
+    const mean = text.match(meanQuestion);
+    if (mean) {
+      const [, list, claim] = mean;
+      const values = list.split(/ *, *(?:and )?| and /);
+      const total = values.map(decimal).reduce((sum,value)=>calculate(sum,'+',value));
+      const expected = format(calculate(total,'÷',ratio(BigInt(values.length))));
+      const hint = 'Add every value in the list. How many values will you share that total between?';
+      if (claim !== undefined) {
+        const sum = format(decimal(claim)) === expected ? 'That value matches the mean of this list.' :
+          'That value does not match the mean of this list.';
+        return {comparison:true,sum,check:hint,hint};
+      }
+      return {expected,sum:'The mean is '+expected+'.',
+        check:'The values add to '+format(total)+'. Divide that total by '+values.length+'.',hint};
+    }
     const converted = conversion(text);
     if (converted) return converted;
     const percent = text.match(percentage);

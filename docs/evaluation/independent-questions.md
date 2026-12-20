@@ -19,3 +19,5 @@ The [next clarification sample](clarifying-questions.md) followed up on referenc
 The [melting and echoes evaluation](ice-and-echoes.md) followed up on the reflection error and measured comparisons.
 
 The [figurative reading evaluation](figurative-reading.md) followed up on the unsupported interpretation of the story line.
+
+The [heat and averages follow-up](temperature-and-mean.md) replaced invented melting times, misleading explanations of temperature and a false mean check in a fresh local model sample.

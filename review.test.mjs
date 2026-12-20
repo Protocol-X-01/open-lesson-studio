@@ -2,6 +2,32 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { createRequire } from 'node:module';
 import scienceReply from './science.js';
+
+test('warming and phase-change prompts use authored investigation and transfer feedback', () => {
+  const cases = [
+    ['At 0 degrees Celsius, can water and ice be present together? Would adding more heat mean the mixture must start getting warmer straight away?',
+      'What changes while ice melts', 'What if some ice is left?', /added energy melts more ice/, /amount of ice|thermometer/],
+    ['The spoon and a wooden stick started in the same room. Why can the spoon feel colder to my hand even if my thermometer reads the same temperature for both?',
+      'Why metal can feel colder than wood', 'What if both thermometers agree?', /energy from your warmer hand/, /measure before touching/],
+  ];
+  for (const [question, title, next, opening, clue] of cases) {
+    const entry = scienceReply.lookup(question);
+    assert.equal(entry?.title,title);
+    assert.match(entry.text,opening);
+    assert.match(scienceReply.starter(question,true).text,clue);
+    const task = scienceReply.lookup(next,entry.text);
+    assert.equal(task?.title,title);
+    const transfer = scienceReply.lookup('Test my idea',task.text);
+    assert.equal(transfer?.kind,'question');
+    for (const teacher of ['Maya','Daniel','Anika','Robin','Samira','Rafael','Alex','Elena']) {
+      assert.ok(scienceReply.lookup('Another way',transfer.text,teacher)?.text,teacher);
+    }
+  }
+  const wrap = 'An equal-sized ice cube is wrapped in a dry towel and another is left bare in the same warm room. Can I say exactly how many minutes longer the wrapped one will last?';
+  assert.match(scienceReply(wrap),/depends on the cloth.*Time two matching cubes/);
+  assert.equal(scienceReply('Does salt change melting in a mixture of ice and water at 0 degrees Celsius?'),undefined);
+  assert.equal(scienceReply('A wooden spoon is at room temperature. Why does it feel colder than my hand?'),undefined);
+});
 const { schedule, today } = createRequire(import.meta.url)('./review.js');
 const writtenReviews = lessons => lessons.flatMap(l => [l.review,l.coach?.reading?.review]).filter(Boolean);
 

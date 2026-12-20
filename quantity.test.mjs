@@ -4,6 +4,20 @@ import quantity from './quantity.js';
 
 const {solve,reply,practice,assess} = quantity;
 
+test('short mean lists are calculated exactly and a proposed mean is checked without grading the prose', () => {
+  assert.equal(solve('What is the mean of 3, 7 and 8?')?.expected,'6');
+  assert.equal(solve('Find the arithmetic mean of -1, 0 and 2.5')?.expected,'0.5');
+  const wrong = 'I worked out that the mean of 3, 7 and 8 is 9. Is my reasoning right because 9 is the largest number?';
+  const check = reply(wrong,'check');
+  assert.match(check,/does not match.*Add every value.*How many values/);
+  assert.doesNotMatch(check,/mean is|equals|\b6\b/);
+  assert.match(reply('The mean of 3, 7 and 8 is 6','check'), /^That value matches/);
+  assert.match(reply('Is the arithmetic mean of -12, 3 and 6 equal to -2?','check'), /^That value does not match/);
+  assert.match(reply(wrong,'hint'), /^Add every value/);
+  assert.equal(solve('What do you mean by 3, 7 and 8?'),undefined);
+  assert.equal(solve('The mean of 3, 7 and our next measurement'),undefined);
+});
+
 test('exact decimal and fraction arithmetic respects grouping and left associativity', () => {
   for (const [question,answer] of [
     ['What is 0.7 minus 0.55?', '0.15'], ['.1 + .2','0.3'],['5 + 3 × 4','17'],

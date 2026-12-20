@@ -262,6 +262,9 @@
     {
       title:'How a wrap affects melting',
       question:/^(?:how much longer (?:will|would|does) (?:an? |the |my )?(?:ice[ -]?cube|piece of ice) (?:last|take to melt) (?:if|when) (?:i|we|you) wrap it in (?:a |some )?(?:dry )?(?:cloth|towel|fabric)|(?:will|would|does) wrapping (?:an? |the |my )?(?:ice[ -]?cube|piece of ice) in (?:a |some )?(?:dry )?(?:cloth|towel|fabric) (?:slow (?:down )?(?:the )?melting|make it melt more slowly|make it last longer)|(?:why|how) (?:does|can) (?:a |some )?(?:dry )?(?:cloth|towel|fabric) (?:slow (?:down )?(?:the )?melting of|help keep) (?:an? |the )?ice[ -]?cube(?: from melting)?)$/,
+      paraphrase:text => /\bice[ -]?cubes?\b/.test(text) && /\bdry (?:towel|cloth|fabric)\b/.test(text) &&
+        /\bwrap(?:ped|ping)?\b/.test(text) && /\b(?:bare|unwrapped)\b/.test(text) && !/\d/.test(text) &&
+        /\b(?:how (?:much|many minutes) longer|(?:which|what) (?:cube )?(?:lasts longer|melts first))\b/.test(text),
       text:'A dry cloth can slow energy transfer from warm surroundings to the ice. The difference in melting time depends on the cloth, the ice and the conditions. Time two matching cubes side by side, one wrapped and one bare. In each case, stop the timer when the last solid ice disappears.',
       simple:'A dry wrap can slow warming. Time two matching cubes together, with a wrap on just one, to find out how much longer it lasts.',
       starter:'Pick two cubes from the same tray. Choose the one thing you want to change and decide what you will count as fully melted.',
@@ -304,6 +307,86 @@
         'From eighteen to thirty is twelve more minutes in this trial.',
         'Keep the cubes and their surroundings the same. Change just the wrap.'
       ]
+    },
+    {
+      title:'What changes while ice melts',
+      question:/^(?=.*\bice\b)(?=.*\bwater\b)(?=.*\b(?:melting|0\s*°\s*c|(?:0|zero) degrees? (?:celsius|centigrade))\b)(?=.*\b(?:temperature|heat|warm(?:er|s|ing)?|together|melt(?:s|ing)?)\b)(?!.*\b(?:salt|brine|pressure cooker|antifreeze)\b).+$/,
+      text:'At ordinary air pressure, pure ice and liquid water can be together at about 0 °C. If you stir the mixture gently and warm it slowly, added energy melts more ice while the temperature stays near 0 °C. Once the last ice has melted, more energy can warm the liquid water.',
+      simple:'While pure ice melts in cold water, the amount of ice can shrink even when the thermometer stays close to zero.',
+      starter:'Imagine adding a little energy to a stirred mix of pure ice and water at its melting point. Watch the amount of ice and the thermometer. Do both measurements tell you the same thing?',
+      steps:[
+        ['What if some ice is left?', /^(?:what if|suppose) (?:some ice is left|there is still ice left|some ice remains)$/,
+          'A thermometer in a stirred cup of pure ice and water stays at about 0 °C as energy enters. The ice cubes shrink. Does the steady reading show that no energy entered?']
+      ],
+      check:{
+        choices:['No, more ice has melted','Yes, no energy entered'],fits:['no','more ice has melted','no more ice has melted'],
+        rethink:['yes','no energy entered','yes no energy entered'],
+        probe:'Which changed even while the thermometer held steady, the amount of solid ice or the temperature reading?',
+        explain:'Energy can change solid ice into liquid water while the thermometer stays near the melting point.'
+      },
+      evidence:{
+        task:'You keep adding energy slowly to a gently stirred cup of pure ice and water at 0 °C. The last piece of ice just melted. What can the thermometer show next?',
+        choices:['The liquid water can get warmer','The water must stay at 0 °C'],answer:0,
+        hint:'At first the added energy was changing ice into water. Is there any ice left to melt now?',
+        why:'Once the ice is gone, further energy can raise the temperature of the liquid water.'
+      },
+      coaching:{
+        Maya:'Predict which you will notice first, less solid ice or a much higher thermometer reading.',
+        Daniel:'Explain separately what the thermometer measures and what you can see happening to the ice.',
+        Anika:'Test the idea that a steady reading means nothing changed. Look for an observation it cannot explain.',
+        Robin:'Read the thermometer. Check the ice. Compare the two changes.',
+        Samira:'Picture two cups at zero. One has a large piece of ice left and one has a tiny piece. What could happen next in each cup?',
+        Rafael:'Watch the last small piece of ice. Is it still there when the temperature starts to climb?',
+        Alex:'Sketch the thermometer reading and draw a second line for how much solid ice remains.',
+        Elena:'Which phrase limits the claim, “while ice remains” or “after the ice melts”?'
+      },
+      reason:{
+        question:'Which observations distinguish melting from warming?',
+        choices:['Check how much solid ice remains and measure the temperature','Record only whether the cup looks wet'],answer:0,
+        hint:'Which two observations let you tell a change of state from a change in temperature?',
+        explain:'Record both the amount of ice and the temperature. One can change while the other stays steady.'
+      },
+      shorter:['The ice can shrink while the thermometer stays near zero.', 'More energy can warm the water after the last ice melts.', 'Watch the ice and read the thermometer.']
+    },
+    {
+      title:'Why metal can feel colder than wood',
+      question:/^(?=.*\b(?:metal|steel|aluminium|aluminum|(?<!wooden )spoon)\b)(?=.*\bwood(?:en)?\b)(?=.*\b(?:feel|feels|felt)\b)(?=.*\bcold(?:er)?\b)(?=.*\b(?:same (?:temperature|room)|room temperature|(?:same|equal) (?:thermometer )?readings?)\b)(?!.*\b(?:fire|boiling|oven|stove)\b).+$/,
+      text:'A metal spoon and a wooden stick can be at the same room temperature. Both take energy from your warmer hand, but metal usually transfers it away faster at the point of contact. Your skin cools faster against the metal, so it can feel colder.',
+      simple:'Metal can cool your skin faster than wood even when both started at the same temperature.',
+      starter:'Let metal and wood sit together in the room. What could you measure before touching them, and what would feeling them tell you separately?',
+      steps:[
+        ['What if both thermometers agree?', /^(?:what if|suppose) (?:both thermometers agree|the readings are the same)$/,
+          'Both objects have been in the same room for a long time and their thermometer readings agree. The metal feels colder. Does that prove the metal started colder?']
+      ],
+      check:{
+        choices:['No, the readings matched','Yes, it felt colder'],fits:['no','the readings matched','no the readings matched'],
+        rethink:['yes','it felt colder','yes it felt colder'],
+        probe:'Which thing compared the starting temperatures directly, the thermometer or your feeling after touching the surfaces?',
+        explain:'Equal readings can coexist with different sensations. Metal can transfer energy from your skin more quickly than wood.'
+      },
+      evidence:{
+        task:'A metal plate and a wooden board start at the same cool room temperature. Your hand is warmer than both. On which surface would your skin usually lose energy faster just after contact?',
+        choices:['The metal plate','The wooden board'],answer:0,
+        hint:'Which material more readily carries energy away from the small area your hand touches?',
+        why:'Metal conducts energy away from the contact area faster, so the skin cools more quickly there.'
+      },
+      coaching:{
+        Maya:'Predict what two thermometers would show before you touch the surfaces.',
+        Daniel:'Describe the direction energy travels when warmer skin first touches either object.',
+        Anika:'What observation could rule out the idea that the metal started colder?',
+        Robin:'Same starting temperature. Touch each. Compare the rate of cooling.',
+        Samira:'Picture walking from a rug to a tile floor in the same room. What would you measure before stepping?',
+        Rafael:'Look at the small patch where your hand meets the material.',
+        Alex:'Sketch an arrow from each hand into its surface. Which arrow should represent a faster transfer?',
+        Elena:'“Colder” can describe a reading or a feeling. Which does your thermometer tell you?'
+      },
+      reason:{
+        question:'Which test separates the material from its starting temperature?',
+        choices:['Measure both surfaces in the same room before you touch them','Put one surface in a fridge and then feel both'],answer:0,
+        hint:'What needs to be the same before you compare how the two materials feel?',
+        explain:'Starting both in the same room and checking their temperatures separates the material from a difference in starting temperature.'
+      },
+      shorter:['Both readings can match even if the objects feel different.', 'Metal can move energy away from your skin faster.', 'Measure the starting temperatures before you touch the objects.']
     },
     {
       title:'Mirror images and echoes',
@@ -1162,8 +1245,12 @@
   }
   function starter(question,explicit=false) {
     const text = normal(question);
-    const entry = everyday.find(item => item.observation?.test(text) || (explicit && item.question.test(text)));
+    const entry = everyday.find(item => item.observation?.test(text) || (explicit && matchesTopic(item,text)));
     if (entry) return result(entry,undefined,entry.starter,'hint');
+  }
+
+  function matchesTopic(entry, text) {
+    return entry.question.test(text) || entry.paraphrase?.(text);
   }
 
   function lookup(question,last,teacher) {
@@ -1174,7 +1261,7 @@
     const text = normal(question);
     const topic = text.replace(/[?.!] (?:please )?(?:use|answer in) one sentence$/, '');
     for (const entry of topics) {
-      if (entry.question.test(topic)) return result(entry,undefined,entry.text);
+      if (matchesTopic(entry,topic)) return result(entry,undefined,entry.text);
       if (versions.get(last)?.entry!==entry && turns.get(last)?.entry!==entry &&
           (!entry.starter || last!==entry.starter) && !entry.steps.some(step=>step[2]===last)) continue;
       const step = entry.steps.find(([label,pattern])=>normal(label)===text || pattern.test(text));

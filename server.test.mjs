@@ -810,7 +810,9 @@ test('exact calculations, conversions and checks run without model requests',asy
     ['Convert 5 square metres to cm²', 'auto', /50000 cm²/],
     ['Convert 5 square metres to cm²', 'hint', /both edges/],
     ['Convert 5 square metres to cm²', 'challenge', /7 square metres/],
-    ['Is 7 + 3 × 2 equal to 20?', 'check', /unequal/]
+    ['Is 7 + 3 × 2 equal to 20?', 'check', /unequal/],
+    ['I worked out that the mean of 3, 7 and 8 is 9. Is my reasoning right because 9 is the largest number?',
+      'check', /^That value does not match the mean.*Add every value/]
   ]) {
     const result = await (await post({...input,question,mode})).json();
     assert.equal(result.source,'calculation',question);
