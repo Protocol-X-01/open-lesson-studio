@@ -48,6 +48,9 @@ with tempfile.TemporaryDirectory() as directory, sync_playwright() as pw:
         const resume = AudioContext.prototype.resume;
         AudioContext.prototype.resume = function () {
           if (window.blockRhythmAudio) return new Promise(() => {});
+          if (window.delayRhythmAudio) {
+            return resume.call(this).then(() => new Promise(resolve => setTimeout(resolve, 450)));
+          }
           return resume.call(this);
         };
         const createOscillator = AudioContext.prototype.createOscillator;
@@ -126,7 +129,7 @@ with tempfile.TemporaryDirectory() as directory, sync_playwright() as pw:
                   });
                 }""")
                 board_play = page.locator('#puzzle-play-rhythm')
-                page.evaluate('rhythmStarts.length = 0')
+                page.evaluate('window.delayRhythmAudio = true; rhythmStarts.length = 0')
                 board_play.click()
                 assert page.inner_text('#play-rhythm') == board_play.inner_text() == 'Stop rhythm'
                 page.wait_for_function('rhythmStarts.length === 3')
@@ -136,10 +139,14 @@ with tempfile.TemporaryDirectory() as directory, sync_playwright() as pw:
                 assert page.evaluate('beatsSeen') == [
                     '1 Tap', '2 Rest', '3 Tap', '4 Rest', '5 Rest', '6 Tap']
                 assert page.evaluate('sketchBeats') == [1,2,3,4,5,6]
+                assert not page.inner_text('#puzzle-rhythm-status')
                 assert not page.locator('#beat-pattern [aria-current]').count()
                 assert initial == observation.inner_text()
                 assert before == page.inner_html('#puzzle-sketch')
                 assert page.get_by_role('group', name=spoken, exact=True).count() == 1
+                page.locator('#play-rhythm').press('Enter')
+                page.locator('#play-rhythm').press('Enter')
+                page.evaluate('window.delayRhythmAudio = false; rhythmStarts.length = 0')
                 page.locator('#play-rhythm').press('Enter')
                 page.wait_for_selector('#beat-pattern [aria-current]')
                 page.locator('#play-rhythm').press('Enter')
@@ -163,6 +170,8 @@ with tempfile.TemporaryDirectory() as directory, sync_playwright() as pw:
                 page.wait_for_function("document.querySelector('#puzzle-play-rhythm').textContent === 'Play rhythm'")
                 assert page.evaluate('rhythmStarts') == []
                 assert page.evaluate('sketchBeats') == [1,2,3,4,5,6]
+                fallback = 'Sound is unavailable. Follow the highlighted taps and rests.'
+                assert page.inner_text('#puzzle-rhythm-status') == page.inner_text('#rhythm-status') == fallback
                 assert page.inner_html('#puzzle-sketch') == manual_drawing
                 assert observation.inner_text() == manual_observation
                 page.evaluate('window.blockRhythmAudio = false')

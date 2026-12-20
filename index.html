@@ -2010,6 +2010,7 @@ dialog button { min-width:0; max-width:100%; overflow-wrap:anywhere }
               <div id="teacher-rhythm" hidden>
                 <button type="button" id="play-rhythm">Play rhythm</button>
                 <div id="beat-pattern" role="group" aria-label="Beats in order"></div>
+                <span id="rhythm-status" role="status"></span>
               </div>
               <div id="teacher-decisions" role="group" aria-label="Choose your reply"></div>
               <button type="button" id="open-claim-check" aria-controls="reply-claim-check" aria-expanded="false" hidden>Check a claim in this reply</button>
@@ -2043,6 +2044,7 @@ dialog button { min-width:0; max-width:100%; overflow-wrap:anywhere }
                     <button type="button" id="puzzle-a"></button>
                     <button type="button" id="puzzle-b"></button>
                     <button type="button" id="puzzle-play-rhythm" hidden>Play rhythm</button>
+                    <span id="puzzle-rhythm-status" role="status"></span>
                   </div>
                   <div class="teacher-toolbar">
                     <button type="button" id="puzzle-reset">Reset drawing</button>
@@ -12602,8 +12604,10 @@ const studioBoard = (() => {
   }
   let rhythmAudio;
   let rhythmFrame;
+  let rhythmTimeout;
   let playingPattern = false;
   const rhythmButtons = [id('play-rhythm'), id('puzzle-play-rhythm')];
+  const rhythmStatuses = [id('rhythm-status'), id('puzzle-rhythm-status')];
   const beatPattern = id('beat-pattern');
   const RhythmContext = window.AudioContext || window.webkitAudioContext;
   const beatLength = .48;
@@ -12611,9 +12615,16 @@ const studioBoard = (() => {
   function labelRhythm(label) {
     for (const button of rhythmButtons) button.textContent = label;
   }
-  function silenceRhythm() {
+  function closeRhythmAudio() {
     rhythmAudio?.close().catch(() => {});
     rhythmAudio = undefined;
+  }
+  function rhythmStatus(message) {
+    for (const status of rhythmStatuses) status.textContent = message;
+  }
+  function silenceRhythm() {
+    closeRhythmAudio();
+    clearTimeout(rhythmTimeout);
     cancelAnimationFrame(rhythmFrame);
     beatPattern.querySelector('[aria-current]')?.removeAttribute('aria-current');
     if (playingPattern) studioBoard.previewBeat();
@@ -12640,12 +12651,19 @@ const studioBoard = (() => {
   }
   async function playRhythm(beats, wholePattern) {
     silenceRhythm();
-    const startAt = clock() + .25;
+    function useVisualRhythm() {
+      clearTimeout(rhythmTimeout);
+      closeRhythmAudio();
+      rhythmStatus('Sound is unavailable. Follow the highlighted taps and rests.');
+      followRhythm(clock() + .08);
+    }
     if (wholePattern) {
       playingPattern = true;
       labelRhythm('Stop rhythm');
+      rhythmStatus('');
       studioBoard.previewBeat(0);
-      followRhythm(startAt);
+      if (!RhythmContext) return useVisualRhythm();
+      rhythmTimeout = setTimeout(useVisualRhythm, 1000);
     }
     if (!RhythmContext) return;
     send('audio-start','rhythm');
@@ -12654,13 +12672,8 @@ const studioBoard = (() => {
       audio = rhythmAudio = new RhythmContext();
       await audio.resume();
       if (audio !== rhythmAudio) return;
-      const delay = wholePattern ? startAt - clock() : .01;
-      if (delay <= 0) {
-        // Keep the visual beat steady if the engine became ready too late.
-        rhythmAudio = undefined;
-        audio.close().catch(() => {});
-        return;
-      }
+      const delay = wholePattern ? .08 : .01;
+      const startAt = clock() + delay;
       const start = audio.currentTime + delay;
       [...beats].forEach((beat, index) => {
         if (beat === '0') return;
@@ -12678,12 +12691,14 @@ const studioBoard = (() => {
           if (audio === rhythmAudio) silenceRhythm();
         };
       });
+      if (wholePattern) {
+        clearTimeout(rhythmTimeout);
+        followRhythm(startAt);
+      }
     } catch {
       if (audio !== rhythmAudio) return;
-      if (wholePattern) {
-        audio?.close().catch(() => {});
-        rhythmAudio = undefined;
-      } else silenceRhythm();
+      if (wholePattern) useVisualRhythm();
+      else silenceRhythm();
     }
   }
   labelRhythm(RhythmContext ? 'Play rhythm' : 'Follow the rhythm');
@@ -12693,7 +12708,10 @@ const studioBoard = (() => {
       else playRhythm(pattern(gameRound,puzzleStep?.step === 'idea'),true);
     };
   }
-  document.addEventListener('studio:drawing-change',silenceRhythm);
+  document.addEventListener('studio:drawing-change',() => {
+    silenceRhythm();
+    rhythmStatus('');
+  });
   document.addEventListener('studio:drawing-tap',() => playRhythm('1',false));
   document.addEventListener('studio:audio-start',event => {
     if (event.detail !== 'rhythm') silenceRhythm();
