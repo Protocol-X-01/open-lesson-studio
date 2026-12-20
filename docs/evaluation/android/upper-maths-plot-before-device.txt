@@ -1,0 +1,28 @@
+Selected welcome-skip
+Selected school-courses
+Selected course-path
+Selected England · National Curriculum
+Selected course-stage
+Selected Key Stage 4
+Selected course-subject
+Selected Mathematics
+Selected course-picker
+Selected Design a model arch
+Selected 1. Find where a model arch meets the floor
+Selected course-discuss
+Selected Read the table
+Selected Plot the readings
+Selected Trace (8, 0). Read across to 8 (Distance in centimetres), then up to 0 (Height in centimetres).
+Selected Show me another way
+Selected Compare with Daniel
+Maya then Daniel completed at 12.86s.
+Selected Back to my question
+Traceback (most recent call last):
+  File "/home/protocol-x/open-lesson-studio/tools/check-emulator.py", line 1415, in <module>
+    secondary_classroom()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "/home/protocol-x/open-lesson-studio/tools/check-emulator.py", line 603, in secondary_classroom
+    nodes = reveal(nodes,reading,up=True)
+  File "/home/protocol-x/open-lesson-studio/tools/check-emulator.py", line 372, in reveal
+    raise RuntimeError('Could not bring into view: ' + target)
+RuntimeError: Could not bring into view: Read across to 8 (Distance in centimetres), then up to 0 (Height in centimetres).

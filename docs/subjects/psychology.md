@@ -6,8 +6,8 @@
 
 - [GCSE / Key Stage 4 · Plan an investigation of recall](#course-ks4)
 - [Post-16 · Stress and recovery](#course-post16)
-- [undefined · Memory that works](#course-adult)
-- [undefined · Habits and change](#course-adult-habits-and-change)
+- [Adult &amp; community · Memory that works](#course-adult)
+- [Adult &amp; community · Habits and change](#course-adult-habits-and-change)
 
 ![Psychology classroom activity: GCSE / Key Stage 4 · Reduce an order effect](../images/subjects/psychology.webp)
 
@@ -118,7 +118,7 @@ Three routes are real and reachable with contacts, the threshold sentence is spe
 </details>
 
 <a name="course-adult"></a>
-## undefined · Memory that works
+## Adult & community · Memory that works
 
 <a name="course-adult-lesson-1"></a>
 ### 1. Retrieval beats rereading
@@ -169,7 +169,7 @@ The plan protects sleep duration, practice matches test conditions, and the elab
 </details>
 
 <a name="course-adult-habits-and-change"></a>
-## undefined · Habits and change
+## Adult & community · Habits and change
 
 <a name="course-adult-habits-and-change-lesson-1"></a>
 ### 1. Cue, routine, reward

@@ -6,16 +6,32 @@
 
 - [Early years · Set a picnic for toys](#course-early)
 - [Key Stage 1 · Make ten and use it](#course-ks1)
+- [England · Year 2 · Run a market stall](#course-ks1-year-2-run-a-market-stall)
+- [US · California · Grade 2 · Map a school garden](#course-ks1-grade-2-map-a-school-garden)
+- [England · Measure at the play café](#course-ks1-measure-at-the-play-cafe)
+- [US · California · Build a trail for toy animals](#course-ks1-build-a-trail-for-toy-animals)
 - [Key Stage 2 · Count to a thousand](#course-ks2)
 - [Key Stage 2 · Millions, read and compared](#course-ks2-millions-read-and-compared)
 - [Key Stage 2 · How big is a million?](#course-ks2-how-big-is-a-million)
 - [Key Stage 2 · Share one whole](#course-ks2-share-one-whole)
+- [England · Year 5 · Design a railway timetable](#course-ks2-year-5-design-a-railway-timetable)
+- [US · California · Grade 5 · Pack a community food pantry](#course-ks2-grade-5-pack-a-community-food-pantry)
+- [England · Plan a paper gallery](#course-ks2-plan-a-paper-gallery)
+- [US · California · Tile a community art room](#course-ks2-tile-a-community-art-room)
 - [Key Stage 3 · Billions, trillions and beyond](#course-ks3)
 - [Key Stage 3 · From a pattern to a rule](#course-ks3-from-a-pattern-to-a-rule)
+- [England · Key Stage 3 · Plan a scale map](#course-ks3-key-stage-3-plan-a-scale-map)
+- [US · California · Grade 7 · Investigate a school fundraiser](#course-ks3-grade-7-investigate-a-school-fundraiser)
+- [England · Balance the theatre workshop](#course-ks3-balance-the-theatre-workshop)
+- [US · California · Read the park and aquarium logs](#course-ks3-read-the-park-and-aquarium-logs)
 - [GCSE / Key Stage 4 · Standard form in calculations](#course-ks4)
 - [GCSE / Key Stage 4 · Orders of magnitude and estimates](#course-ks4-orders-of-magnitude-and-estimates)
 - [GCSE / Key Stage 4 · Compare two linear prices](#course-ks4-compare-two-linear-prices)
 - [GCSE / Key Stage 4 · Tackle higher-tier exam questions](#course-ks4-tackle-higher-tier-exam-questions)
+- [England · Key Stage 4 · Audit a sports club survey](#course-ks4-key-stage-4-audit-a-sports-club-survey)
+- [US · California · High school · Build a bike rental model](#course-ks4-high-school-build-a-bike-rental-model)
+- [England · Design a model arch](#course-ks4-design-a-model-arch)
+- [US · California · Forecast demand for a community library](#course-ks4-forecast-demand-for-a-community-library)
 - [Post-16 · Named giants and combinatorial explosion](#course-post16)
 - [Post-16 · Model change with a derivative](#course-post16-model-change-with-a-derivative)
 - [Post-16 · Accumulate change with an integral](#course-post16-accumulate-change-with-an-integral)
@@ -106,6 +122,65 @@ Draw two rows of five spaces. If six spaces are filled, four spaces are empty. S
 Draw a ten frame and fill seven spaces. How many more would fill it?
 
 <details>
+<summary>Give me a hint</summary>
+
+Which spaces still need a counter?
+
+Cover the full row. Point to each gap in the other row.
+
+</details>
+
+**Check your method**
+
+A box holds ten eggs. Six are inside. How many more fit?
+
+- 4
+- 6
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Did you count the eggs or their empty places?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+4
+
+Six eggs and four gaps fill the ten places.
+
+</details>
+
+**Try a new example**
+
+Eight children sit on ten chairs. How many chairs are free?
+
+- 2
+- 8
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Could someone sit on a chair you counted?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+2
+
+Eight seats are taken. Nine and ten are the two free seats.
+
+</details>
+
+<details>
 <summary>Check your thinking</summary>
 
 Three spaces are empty. Seven and three make ten.
@@ -120,6 +195,65 @@ To add 8 + 5, split the five into two and three. Eight plus two fills the frame,
 **Try it**
 
 Use the same idea for 9 + 4. How do you split the four?
+
+<details>
+<summary>Give me a hint</summary>
+
+What would fill the top two rows?
+
+Keep four fingers up. Fold one for each new counter. What is left when you reach ten?
+
+</details>
+
+**Check your method**
+
+Start at eight and add six. How many of the six go in the frame to reach ten?
+
+- 2
+- 6
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Would all six fit in the gaps?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+2
+
+Nine and ten use two counters. Four of the six are left.
+
+</details>
+
+**Try a new example**
+
+Seven birds sit on a rail with ten places. Seven more arrive. How many of the new birds need a second rail?
+
+- 4
+- 3
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Is that the group that fits or the group still waiting?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+4
+
+Three fill the first rail. Seven split into three and four, so four need the next rail.
+
+</details>
 
 <details>
 <summary>Check your thinking</summary>
@@ -138,9 +272,1063 @@ If there are twelve buttons and nine are red, count up from nine to twelve. One 
 Fifteen counters are in a bag. Eight are blue. How many are another colour? Show the jump through ten.
 
 <details>
+<summary>Give me a hint</summary>
+
+What do the blue counters stand for?
+
+Count each new square once. Pause when the frame fills, then keep going to fifteen.
+
+</details>
+
+**Check your method**
+
+There are fourteen pens. Nine are green. How many are not green?
+
+- 5
+- 4
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Did you count the jump from nine to ten too?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+5
+
+One step to ten and four more to fourteen make five steps.
+
+</details>
+
+**Try a new example**
+
+A tower needs sixteen blocks. Seven are in place. How many must you add?
+
+- 9
+- 10
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Was the seventh block already there?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+9
+
+Three reach ten and six more reach sixteen. Three plus six is nine.
+
+</details>
+
+<details>
 <summary>Check your thinking</summary>
 
 Eight to ten takes two. Ten to fifteen takes five. Two and five make seven, so seven counters are another colour.
+
+</details>
+
+<a name="course-ks1-year-2-run-a-market-stall"></a>
+## England · Year 2 · Run a market stall
+
+Measurement · money
+
+<a name="course-ks1-year-2-run-a-market-stall-lesson-1"></a>
+### 1. Coin twins
+
+A stall takes coins. Two 5p coins buy the same as one 10p coin. Draw circles and write the value inside each.
+
+**Try it**
+
+Which pair pays exactly 30p?
+
+- 10p and 10p
+- 20p and 10p
+- 20p and 5p
+
+<details>
+<summary>Give me a hint</summary>
+
+If you start with the larger coin, how much more do you need to reach thirty pence?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+20p and 10p. Count on ten from twenty to reach thirty.
+
+</details>
+
+**Explain your thinking**
+
+Find a way to pay with three coins.
+
+**Try it in a new situation**
+
+Pay 45p with exactly three UK coins. Which ones could you use?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Two 20p coins make 40p. Add a 5p coin for 45p.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — A toy costs 35p. Two 10p coins and three 5p coins pay exactly 35p using only four coins.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- The price is right but there are five coins
+- The price is right so the count must be right
+
+<details>
+<summary>Give me a clue</summary>
+
+Draw a circle for every coin, even when two coins have the same value.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+The price is right but there are five coins
+
+The tens make 20p and the fives make 15p. Counting the coins separately gives two plus three, which is five.
+
+</details>
+
+<a name="course-ks1-year-2-run-a-market-stall-lesson-2"></a>
+### 2. Change from a pound
+
+A pound is 100 pence. To find change for a 70p apple, count up from 70 to 100 in tens. Three jumps give 30p.
+
+**Try it**
+
+You pay £1 for an 85p pear. What comes back?
+
+- 15p
+- 25p
+- 5p
+
+<details>
+<summary>Give me a hint</summary>
+
+How many pennies take you from 85 to the next ten, and how far is it from there to a pound?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+15p. Five gets you to ninety, then ten gets you to one hundred.
+
+</details>
+
+**Explain your thinking**
+
+Show the change using exactly three coins.
+
+**Try it in a new situation**
+
+Pay £1 for a 67p notebook. How much change should you get?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Three pence reaches 70p, then 30p reaches £1. The change is 33p.
+
+</details>
+
+Which calculation finds what the shop owes you for the notebook?
+
+- Add 67p to 100p
+- Take 67p away from 100p
+
+<details>
+<summary>Check this step</summary>
+
+Take 67p away from 100p
+
+The 100p splits into the cost and the change. Removing the cost leaves the change.
+
+</details>
+
+How could you check the change without counting up again?
+
+- Add the change to a pound
+- Add the change to the price
+
+<details>
+<summary>Check this step</summary>
+
+Add the change to the price
+
+The shop keeps the price and hands back the rest. Together those parts make the pound you started with.
+
+</details>
+
+<a name="course-ks1-year-2-run-a-market-stall-lesson-3"></a>
+### 3. Can we afford it?
+
+A 40p roll and a 20p drink cost 60p together. Compare the total with what you have before paying.
+
+**Try it**
+
+You have 50p. A plum costs 18p and a bun costs 35p. What happens?
+
+- 15p left
+- 3p left
+- 3p short
+
+<details>
+<summary>Give me a hint</summary>
+
+What do the two items cost together, and how does that compare with the coins in your hand?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+3p short. The pair costs 53p. Fifty is three below that.
+
+</details>
+
+**Explain your thinking**
+
+What price would make the plum fit your budget exactly?
+
+**Try it in a new situation**
+
+You have 80p. Can you buy a 46p pencil and a 29p rubber? How much is left or missing?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+46p plus 29p is 75p. You can buy both and keep 5p.
+
+</details>
+
+How should both purchases enter the calculation?
+
+- Subtract both prices from 80p
+- Subtract the first price and add the second
+
+<details>
+<summary>Check this step</summary>
+
+Subtract both prices from 80p
+
+Each payment reduces what you have. You can subtract the two prices in turn or subtract their total.
+
+</details>
+
+If the pencil cost a penny more, what would happen to your change?
+
+- I would keep a penny less
+- I would keep a penny more
+
+<details>
+<summary>Check this step</summary>
+
+I would keep a penny less
+
+Each extra penny spent moves from your pocket to the shop.
+
+</details>
+
+<a name="course-ks1-grade-2-map-a-school-garden"></a>
+## US · California · Grade 2 · Map a school garden
+
+California 2.MD.1, 2.MD.2, 2.MD.4
+
+<a name="course-ks1-grade-2-map-a-school-garden-lesson-1"></a>
+### 1. Choose a tool
+
+A ruler fits beside a seedling. A long measuring tape can stretch along a garden bed in one go. Start measuring at zero.
+
+**Try it**
+
+Which tool can measure a 6-foot bed in one placement?
+
+- 10-foot tape
+- 12-inch ruler
+- 6-inch ruler
+
+<details>
+<summary>Give me a hint</summary>
+
+How many inches must a tool cover to reach from one end to the other without moving it?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+10-foot tape. The tape reaches past both ends when zero sits at the start.
+
+</details>
+
+**Explain your thinking**
+
+Describe a fair way to use the short ruler anyway.
+
+**Try it in a new situation**
+
+A shelf is 30 inches long. Could a yardstick measure it in one placement? Explain.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+One yard is three feet, or 36 inches. The yardstick reaches six inches beyond the shelf.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — A 12-inch ruler can measure a 10-inch card in one placement.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- No, the ruler must end exactly at the edge
+- Yes, two inches of ruler will be unused
+
+<details>
+<summary>Give me a clue</summary>
+
+Line up zero with the left edge. Where would the right edge be?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Yes, two inches of ruler will be unused
+
+The card ends at the ten-inch mark. A longer tool works because you can read the mark before its end.
+
+</details>
+
+<a name="course-ks1-grade-2-map-a-school-garden-lesson-2"></a>
+### 2. Same path, different numbers
+
+Lay equal units end to end without gaps. A yard is three feet. Two yards cover the same length as six feet.
+
+**Try it**
+
+Measure the same path in yards and feet. Which count is greater?
+
+- Feet
+- They are equal
+- Yards
+
+<details>
+<summary>Give me a hint</summary>
+
+When you use a shorter measuring unit, how does the number of units needed change?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Feet. The shorter unit fits more times along the same path.
+
+</details>
+
+**Explain your thinking**
+
+Draw four yards and mark every foot.
+
+**Try it in a new situation**
+
+A ribbon is 2 feet long. Will its length in inches be a larger or smaller number? Find it.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Twelve inches fit in each foot. Two groups of twelve give 24 inches, a larger count of smaller units.
+
+</details>
+
+How can you use the twelve inches in one foot to measure two feet?
+
+- Add two inches to twelve inches
+- Count two groups of twelve
+
+<details>
+<summary>Check this step</summary>
+
+Count two groups of twelve
+
+Each foot spans twelve inches, so the second foot supplies another full group.
+
+</details>
+
+Why does the count increase when you measure in inches?
+
+- Each unit is shorter
+- The ribbon stretches
+
+<details>
+<summary>Check this step</summary>
+
+Each unit is shorter
+
+A shorter unit fits more times along a fixed length. The ribbon stays the same.
+
+</details>
+
+<a name="course-ks1-grade-2-map-a-school-garden-lesson-3"></a>
+### 3. Compare two shoots
+
+Line up the bases. A shoot 9 inches tall reaches 4 inches above one 5 inches tall. The gap measures the difference.
+
+**Try it**
+
+One shoot is 14 inches tall and one is 8 inches tall. How much taller is the first?
+
+- 22 inches
+- 6 inches
+- 8 inches
+
+<details>
+<summary>Give me a hint</summary>
+
+If you mark the shorter shoot on a measuring strip, how far must you count to reach the taller one?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+6 inches. Counting from eight to fourteen takes six steps.
+
+</details>
+
+**Explain your thinking**
+
+If both grow two inches, predict the new gap.
+
+**Try it in a new situation**
+
+A 19-inch seedling and an 11-inch seedling each grow 3 inches. What is the new height difference?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+They reach 22 and 14 inches. The 8-inch gap stays the same because both gained equally.
+
+</details>
+
+Which two heights should you compare after the growth?
+
+- 22 inches and 11 inches
+- 22 inches and 14 inches
+
+<details>
+<summary>Check this step</summary>
+
+22 inches and 14 inches
+
+Both heights gain three inches. Subtract the new shorter height from the new taller height.
+
+</details>
+
+What if both plants grew another inch?
+
+- The gap would grow by two inches
+- The gap would stay the same
+
+<details>
+<summary>Check this step</summary>
+
+The gap would stay the same
+
+Moving both endpoints equally moves the gap without stretching it.
+
+</details>
+
+<a name="course-ks1-measure-at-the-play-cafe"></a>
+## England · Measure at the play café
+
+Measurement · height, mass and capacity
+
+<a name="course-ks1-measure-at-the-play-cafe-lesson-1"></a>
+### 1. Stand the cups side by side
+
+Put two cups upright on the same flat table. One top reaches higher than the other. That cup is taller. If one cup stands on a book, move it down before you compare the cups.
+
+**Try it**
+
+One cup looks taller while it stands on a book. What should you do first to compare the cups?
+
+- Leave one cup on the book
+- Look for the wider cup
+- Put both cups on the table
+
+<details>
+<summary>Give me a hint</summary>
+
+What is lifting the base of one cup?
+
+</details>
+
+<details>
+<summary>Why must the cups start together?</summary>
+
+Look down at what each cup stands on. Could one rim be higher because its base was lifted?
+
+Try putting the same cup on and off a book. Does its height change, or only where the cup is?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Put both cups on the table. The cups need to start at the same level. Then you can see which top stands higher.
+
+</details>
+
+**Explain your thinking**
+
+Could the cup on the book be shorter even though its top is higher?
+
+**Try it in a new situation**
+
+A tall plant sits on the floor. A short plant sits on a high shelf. Show how you could compare their heights.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Put both pots on the floor. To compare the plants alone, start where each stem comes out of the soil. Compare the distance from that point to the top of each plant. If the soil is at different levels, mark each distance on a strip and line up the marks.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says the cup with the higher rim must always be taller. What would you check?
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Check whether both bases stand at the same level
+- Check which cup is brighter
+
+<details>
+<summary>Give me a clue</summary>
+
+Find what is under each cup.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Check whether both bases stand at the same level
+
+A higher rim can come from a raised base. Compare from a shared surface.
+
+</details>
+
+<a name="course-ks1-measure-at-the-play-cafe-lesson-2"></a>
+### 2. Read the café balance
+
+Put a pretend orange in one pan of an even balance and a roll in the other. The orange pan drops. The lower pan holds the heavier object. If the pans stay level, the objects balance.
+
+**Try it**
+
+A balance starts level. The apple pan drops and the empty cup pan rises. Which object is heavier?
+
+- Both are equally heavy
+- The apple
+- The empty cup
+
+<details>
+<summary>Give me a hint</summary>
+
+Which pan went down when you put the objects in?
+
+</details>
+
+<details>
+<summary>Can a tiny thing be heavier?</summary>
+
+Think about a small pebble and a large empty paper bag. How could you compare what they weigh?
+
+Put one object in each pan of a balance. Watch what happens before guessing from their size.
+
+</details>
+
+<details>
+<summary>Does the tilt tell me how much heavier it is?</summary>
+
+An even balance shows which side is heavier. To find how much heavier, add known weights to the lighter side until the pans are level.
+
+Suppose one matching block makes the pans level. Ask a partner what that block tells you about the difference.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+The apple. On this balance the lower pan holds the heavier object.
+
+</details>
+
+**Explain your thinking**
+
+What would you see if both objects had the same mass?
+
+**Try it in a new situation**
+
+Two café parcels look the same size. Show a partner how to find whether one is heavier.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Check the balance is level while empty. Place one parcel in each pan. The lower pan holds the heavier parcel. Level pans show a balance.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says the bigger napkin must weigh more than a metal spoon. What evidence would you want?
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- A balanced start and the two pan positions
+- The length of the napkin
+
+<details>
+<summary>Give me a clue</summary>
+
+What tool would respond to weight?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+A balanced start and the two pan positions
+
+The balance can show which object is heavier even when one looks bigger.
+
+</details>
+
+<a name="course-ks1-measure-at-the-play-cafe-lesson-3"></a>
+### 3. Find what the jug can hold
+
+Capacity means how much a container can hold when full. One café jug holds three full scoops. Another holds five. We filled both from empty with the same scoop. The jug that took more scoops holds more.
+
+**Try it**
+
+Two empty jugs take three and five scoops to fill. You use the same scoop each time. Which jug holds more?
+
+- Both jugs hold the same
+- The jug that takes five scoops
+- The jug that takes three scoops
+
+<details>
+<summary>Give me a hint</summary>
+
+Which jug needed more pours of the same size?
+
+</details>
+
+<details>
+<summary>Does taller mean it holds more?</summary>
+
+Think of a short, wide bowl and a tall, narrow bottle. What would filling both with one scoop tell you?
+
+Start each container empty. Try only full scoops, and point out any part of a scoop left over at the top.
+
+</details>
+
+<details>
+<summary>Can we use different cups to fill the containers?</summary>
+
+A big scoop and a little scoop can hold different amounts. Try one scoop for both containers and see what that makes each count mean.
+
+Use two toy cups. Imagine counting one big scoop as one and one small scoop as one. What would tell your partner that the two pours are different?
+
+</details>
+
+**Compare two containers**
+
+Try at a sink with water, or use dry paper counters to record pretend scoops.
+
+**What you need**
+
+- Two clean plastic containers
+- One small scoop
+- Paper and pencil
+
+**Plan and measure**
+
+1. Start with both containers empty.
+2. Fill one container with equal scoopfuls. Record each pour.
+3. Measure the second container with the same scoop. Record any part-scoop separately.
+4. Switch roles and compare the two records.
+
+Scoop record
+
+| Container | Full scoops | Part of another scoop |
+| --- | --- | --- |
+| First |  |  |
+| Second |  |  |
+
+**Explain your evidence**
+
+1. Which container took more?
+2. What did you do if a full scoop would overflow?
+3. Why did you use one scoop?
+
+<details>
+<summary>Check your thinking</summary>
+
+The jug that takes five scoops. It takes more of the same scoop to fill that jug.
+
+</details>
+
+**Explain your thinking**
+
+Could a short, wide jug hold more than a tall, narrow one?
+
+**Try it in a new situation**
+
+A cereal tub looks wider than a jar. Neither is filled. Tell a partner how to find which holds more.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Fill each container using full scoops of the same size and count them. If a full scoop would overflow, mark the leftover fraction rather than counting it as full. Compare the measured amounts.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says a tall jar always holds more than a low bowl. How could you check?
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Fill both from empty with one scoop size
+- Take a picture from above
+
+<details>
+<summary>Give me a clue</summary>
+
+What test lets you count the actual amount each holds?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Fill both from empty with one scoop size
+
+A tall jar can be narrow. Counting the same amount each time tests capacity.
+
+</details>
+
+<a name="course-ks1-build-a-trail-for-toy-animals"></a>
+## US · California · Build a trail for toy animals
+
+1.MD.1–2 · compare and measure length
+
+<a name="course-ks1-build-a-trail-for-toy-animals-lesson-1"></a>
+### 1. Order three trail strips
+
+Set three straight paper trails side by side. Put their starting ends on the same line. One trail stops first. One reaches farthest. The remaining trail ends between them. Now you can put them in order from shortest to longest.
+
+**Try it**
+
+The duck trail ends first, the bear trail ends farthest, and the rabbit trail ends in between. Which order goes from shortest to longest?
+
+- Bear, rabbit, duck
+- Duck, bear, rabbit
+- Duck, rabbit, bear
+
+<details>
+<summary>Give me a hint</summary>
+
+Which order begins with the trail that ends nearest the start?
+
+</details>
+
+<details>
+<summary>Does the path that ends last always win?</summary>
+
+Find the starts of the trails. Would an early start help one trail look longer?
+
+Slide the strips so they begin at the same line. Then check whether the order agrees with your first guess.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Duck, rabbit, bear. The duck trail reaches the least distance. The rabbit trail is in the middle. The bear trail reaches the farthest.
+
+</details>
+
+**Explain your thinking**
+
+Could you give your partner the order from longest to shortest?
+
+**Try it in a new situation**
+
+You find three straight paper paths. A partner says the blue path ends farthest, but its start is already ahead of the others. Show how to check its place in the order.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Line up the starts, then trace outward. The earliest end marks the shortest strip. The latest end marks the longest strip. Name the strips in order.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI put three paths in order by where they ended on a desk. They started on different lines. What should you do?
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Keep the order and change their colors
+- Line up their starting ends and compare again
+
+<details>
+<summary>Give me a clue</summary>
+
+Where did each path start?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Line up their starting ends and compare again
+
+Compare distances from the same starting line.
+
+</details>
+
+<a name="course-ks1-build-a-trail-for-toy-animals-lesson-2"></a>
+### 2. Carry a length across the room
+
+Two model bridges are on different tables. You can compare with a strip of paper. Mark the first bridge’s two ends on the strip. Carry the strip without changing the marks. Set its first mark at one end of the second bridge and see where the other mark lands.
+
+**Try it**
+
+The first bridge just fits between two marks on a strip. The second bridge reaches past the last mark when the starts line up. Which bridge is longer?
+
+- The bridges match
+- The first bridge
+- The second bridge
+
+<details>
+<summary>Give me a hint</summary>
+
+Which bridge goes beyond the marked end?
+
+</details>
+
+<details>
+<summary>Why can I carry just the strip?</summary>
+
+What does the distance between the marks remember for you?
+
+Imagine putting a copy of the first bridge beside the second. Which parts of that copy do the marks stand for?
+
+</details>
+
+<details>
+<summary>What if the paper strip gets stretched?</summary>
+
+The marks carry a distance only while they stay the same distance apart. Lay the strip flat beside the first object and check the marks again.
+
+Mark the ends of a book on a paper strip. Fold the strip, then flatten it. Ask a partner which version still shows the book’s length.
+
+</details>
+
+**Carry a paper measure**
+
+Compare two objects that stay in different places.
+
+**What you need**
+
+- A long strip of paper
+- Pencil
+- Two straight edges
+
+**Plan and measure**
+
+1. Choose where each edge starts and ends.
+2. Mark the starting and ending points of the first edge on your strip.
+3. Carry the strip to the other edge. Align the starting mark.
+4. Mark the second edge with a different symbol and compare the marks.
+
+Paper measure record
+
+| Edge | My mark or sketch | What I found |
+| --- | --- | --- |
+| First edge |  |  |
+| Second edge |  |  |
+
+**Explain your evidence**
+
+1. Which edge was longer?
+2. How did you keep the first length?
+3. What would you check if two people got different results?
+
+<details>
+<summary>Check your thinking</summary>
+
+The second bridge. It reaches farther than the marked distance from the first bridge.
+
+</details>
+
+**Explain your thinking**
+
+Where would the last mark land if the bridges were the same length?
+
+**Try it in a new situation**
+
+Two table edges are in different rooms. Explain how to show which is longer with a strip of paper.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Keep the marks fixed when you carry the strip to the other table. Line up the starting mark and see if the other table stops before, at or after the end mark.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI guesses that the farther table is longer because it looks bigger in a drawing. What should you do?
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Carry a strip with a length marked on it
+- Use the darker table in the drawing
+
+<details>
+<summary>Give me a clue</summary>
+
+Think of what can keep the distance from one end to another.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Carry a strip with a length marked on it
+
+A marked strip carries a real comparison across the room. A drawing can change the apparent size.
+
+</details>
+
+<a name="course-ks1-build-a-trail-for-toy-animals-lesson-3"></a>
+### 3. Measure a path in equal tiles
+
+Lay copies of one tile along a straight path. Start at the first edge. The next tile touches the last one without going on top of it. When five tiles reach the other edge exactly, the path is five tiles long.
+
+**Try it**
+
+A path has four equal tiles. There is an empty space between two tiles. What should you fix before you use the count?
+
+- Close the gap between the tiles
+- Count the empty space as another tile
+- Put one tile on top of the next
+
+<details>
+<summary>Give me a hint</summary>
+
+Is the empty space exactly the size of a tile?
+
+</details>
+
+<details>
+<summary>Can the tiles touch?</summary>
+
+Trace along the path with a finger. Would a gap leave part of the path uncovered?
+
+Put the ends together. Now the trail under your finger is counted by the tiles once, without a missing part.
+
+</details>
+
+<details>
+<summary>What if the tiles overlap?</summary>
+
+Slide your finger along the path once. Where two tiles are on top of each other, you can touch two pieces without moving any farther.
+
+Put two paper strips end to end, then slide one partly over the other. Ask a partner what happens to the distance between the outside ends.
+
+</details>
+
+<details>
+<summary>Can I measure with two sizes of tile?</summary>
+
+Pick one tile to be your unit. Every tile you count needs to cover the same distance. Try building two paths from copies of that tile.
+
+Count five little pieces and four big pieces. Before saying which line is longer, lay the two lines beside each other and see where they end.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Close the gap between the tiles. The tiles should cover every part of the path from start to end.
+
+</details>
+
+**Explain your thinking**
+
+What should you check after you close the gap? See where the last tile lands.
+
+**Try it in a new situation**
+
+Make a straight path that is exactly four tiles long. Show a partner how four tiles can measure it.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Set the first tile at the start, touch each new tile to the last one and end the path at the last tile. Ask your partner to point at each tile once while counting.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says four tiles always cover the same length even if some overlap. How could you test it?
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Compare four touching tiles with four overlapping tiles
+- Measure only the color of the first tile
+
+<details>
+<summary>Give me a clue</summary>
+
+Watch where the last tile ends in each setup.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Compare four touching tiles with four overlapping tiles
+
+Overlap is counted twice but covers the trail once. The same four tiles then reach a shorter distance.
 
 </details>
 
@@ -150,48 +1338,225 @@ Eight to ten takes two. Ten to fifteen takes five. Two and five make seven, so s
 <a name="course-ks2-lesson-1"></a>
 ### 1. Ten hundreds make a thousand
 
-Counting grows by bundles: ten ones make a ten, ten tens make a hundred, and ten hundreds make a thousand. A thousand is not just a big word; it is ten hundred-stacks, or a hundred ten-stacks. Base-ten blocks make it visible: ten flat hundred squares line up into a thousand cube. Every new place to the left is ten of the place before it, which is the whole engine of our number system.
+Stack ten flat squares of a hundred little cubes each. The stack makes one large cube of a thousand. Each place to the left in a whole number is worth ten times as much as the place beside it.
 
 **Try it**
 
 Build or draw a thousand from hundred squares, ten rods and ones. Then count aloud from 900 in tens to 1000, and from 990 in ones, saying each bundle change as it happens.
 
 <details>
+<summary>Give me a hint</summary>
+
+Draw a box for each place. Which box fills first as you count in ones?
+
+Start at 998. Swap each full group of ten for one in the next box. Can one more cube cause several swaps?
+
+</details>
+
+**Check your method**
+
+How many tens can you trade for one hundred?
+
+- One hundred
+- Ten
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Draw rods of ten. How many rows make a ten by ten square?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Ten
+
+A hundred tens would make a thousand. Count ten rods of ten.
+
+</details>
+
+**Try a new example**
+
+At 399, which places change when you add one?
+
+- Only the ones
+- All three
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Start with the ones. When a column fills, which column receives the new bundle?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+All three
+
+Ten ones carry into the tens. Ten tens carry into the hundreds.
+
+</details>
+
+<details>
 <summary>Check your thinking</summary>
 
-Ten hundreds equal 1000, and counting 990, 991 ... 999, 1000 shows nine ones making the next ten and ten tens making the next hundred. The thousand cube holds exactly ten hundred flats.
+Ten hundreds make 1000. At 999, adding one completes ten ones. Exchange them for a ten, exchange ten tens for a hundred, then exchange ten hundreds for a thousand.
 
 </details>
 
 <a name="course-ks2-lesson-2"></a>
 ### 2. Read and write four-digit numbers
 
-A four-digit number names thousands, hundreds, tens and ones: 3 472 is three thousand, four hundred and seventy-two. The space or comma after the thousands is a reading aid, not a digit. Zero holds an empty place: 3 072 has no hundreds, and dropping the zero would change the number to 372. Writing the places in a grid keeps every digit honest.
+The digits in 3 472 stand for three thousands, four hundreds, seven tens and two ones. Read it as three thousand, four hundred and seventy-two. In 3 072 the zero holds the hundreds place. Remove it and 372 is a different number.
 
 **Try it**
 
-Write 2 058, 4 600 and 1 999 in a thousands-hundreds-tens-ones grid, then say each aloud. Roll or pick four digits and make the largest and smallest number you can, including a zero in the middle.
+Write 2 058, 4 600 and 1 999 in a place-value grid and read them aloud. Then use 0, 2, 5 and 8 exactly once each to make the largest and smallest four-digit numbers.
+
+<details>
+<summary>Give me a hint</summary>
+
+Pick the thousands digit first. What happens if it is zero?
+
+Try swapping two neighbours. Which place decides whether the number grows?
+
+</details>
+
+**Check your method**
+
+Can 0631 be a four-digit whole number in ordinary notation?
+
+- No
+- Yes
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Cover the first zero. Has the value changed?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+No
+
+A leading zero adds no thousands. The value is 631.
+
+</details>
+
+**Try a new example**
+
+Which is smaller using the same digits?
+
+- 1306
+- 1036
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Both begin with one thousand. Which column differs first?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+1036
+
+Both have one thousand. Compare the hundreds before the tens.
+
+</details>
 
 <details>
 <summary>Check your thinking</summary>
 
-2 058 reads two thousand and fifty-eight with zero hundreds; 4 600 reads four thousand six hundred with zero tens and ones. Largest and smallest arrangements place the biggest digit leftmost and smallest leftmost respectively.
+2 058 is two thousand and fifty-eight. 4 600 is four thousand six hundred. 1 999 is one thousand nine hundred and ninety-nine. The largest arrangement is 8 520. Start the smallest with 2, the smallest non-zero digit. Put 0 next, then 5 and 8, to make 2 058.
 
 </details>
 
 <a name="course-ks2-lesson-3"></a>
 ### 3. A thousand in real life
 
-A thousand is big enough to feel: a thousand steps is roughly seven hundred metres, a thousand paperclips fills a small jar, and a thousand days is nearly three years. Estimating with thousands means choosing a sensible bundle: count a hundred seeds, then imagine ten of those piles. Bundles turn an impossible count into a multiplication.
+Imagine a sheet of stickers with ten rows of ten. Counting one sheet and then counting sheets is quicker than counting every sticker. This works when each sheet holds the same number.
 
 **Try it**
 
-Estimate a thousand of something safe at home: count 100 grains of rice or 100 beads, then picture ten equal piles. Compare your pile's size with a jar or cup and check by filling it ten times.
+Draw a sheet of 100 stickers and sketch enough matching sheets to reach a thousand. What if each sheet held only 50 stickers?
+
+<details>
+<summary>Give me a hint</summary>
+
+Sketch one full sheet. How many half sheets cover it?
+
+Keep the sticker total fixed. Pair the smaller sheets and count the pairs.
+
+</details>
+
+**Check your method**
+
+If you halve the stickers per page, what happens to the page count for the same total, using full pages?
+
+- It halves
+- It doubles
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Imagine cutting each old page down the middle. Do you have more pieces or fewer?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+It doubles
+
+Each old page now needs two pages to hold its stickers.
+
+</details>
+
+**Try a new example**
+
+How many full pages hold 240 stickers at 40 per page?
+
+- Twelve
+- Six
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Try counting up in groups of forty until you reach the target.
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Six
+
+Six groups of forty make 240. Twelve would hold twice as many.
+
+</details>
 
 <details>
 <summary>Check your thinking</summary>
 
-Ten counted hundreds fill the container, confirming the estimate method; the answer names the bundle (100) and the multiplier (10), not a guessed total.
+One sheet has 10 × 10 = 100 stickers. Ten sheets hold 1000. Halving the number per sheet doubles the number of sheets needed, so you need 20 sheets of 50.
 
 </details>
 
@@ -208,6 +1573,65 @@ Places continue in threes: ones, tens, hundreds; then thousands, ten thousands, 
 Write 7 006 040 and 123 456 789 in grouped form and say them aloud. Then write 'nine million, eighty thousand and six' as digits, keeping every empty place as a zero.
 
 <details>
+<summary>Give me a hint</summary>
+
+Draw three boxes labelled millions, thousands and units.
+
+Put three spaces in each box after the first. Which spaces are silent when you read the number?
+
+</details>
+
+**Check your method**
+
+How should five thousand appear in the thousands group after millions?
+
+- 005
+- 500
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Write hundreds, tens and ones above the three slots. Which slot holds a single five?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+005
+
+The last slot in that group counts single thousands. The first counts hundreds of thousands.
+
+</details>
+
+**Try a new example**
+
+Which number has two millions, nine thousands and four ones?
+
+- 2 009 004
+- 2 090 004
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Read the middle group on its own. Which group says nine?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+2 009 004
+
+090 stands for ninety groups of a thousand. Nine groups need 009.
+
+</details>
+
+<details>
 <summary>Check your thinking</summary>
 
 7 006 040 reads seven million, six thousand and forty; 123 456 789 reads one hundred twenty-three million, four hundred fifty-six thousand, seven hundred eighty-nine. The written form is 9 080 006 with zeros holding the missing places.
@@ -217,16 +1641,75 @@ Write 7 006 040 and 123 456 789 in grouped form and say them aloud. Then write '
 <a name="course-ks2-millions-read-and-compared-lesson-2"></a>
 ### 2. Compare and order large numbers
 
-Compare by places, not by how long a number looks: more digits means larger, and with equal digits compare left to right until they differ. So 999 999 is smaller than 1 000 000 even though it is all nines, and 2 010 000 beats 2 009 999 at the ten-thousands place. Ordering a set means repeating that leftmost-difference test, not guessing from the leading digit alone.
+Compare whole numbers written without leading zeros. More digits means a larger number. When both have the same number of digits, move from left to right until you find the first difference. For example, 2 010 000 beats 2 009 999 at the ten-thousands place.
 
 **Try it**
 
-Order 999 999, 1 000 001, 1 000 010, 9 999 999 and 10 000 000 from smallest to largest. Then make two different numbers with the same digits 1, 1, 0, 0, 0, 0, 0 whose difference is as small as possible.
+Order 999 999, 1 000 001, 1 000 010, 9 999 999 and 10 000 000 from smallest to largest. Then make two different seven-digit numbers with the same digits 1, 1, 0, 0, 0, 0, 0 whose difference is as small as possible.
+
+<details>
+<summary>Give me a hint</summary>
+
+Line up the units. Compare from the highest place where the digits differ.
+
+Fix the leading digit. List the values the other non-zero digit can contribute. Compare neighbouring gaps.
+
+</details>
+
+**Check your method**
+
+Which is greater?
+
+- 80 999
+- 81 002
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Cover the final three digits of both numbers. Is there already a difference?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+81 002
+
+The thousands place decides before the three nines matter.
+
+</details>
+
+**Try a new example**
+
+Move a single 1 from ones to tens. How much does the number grow?
+
+- Ten
+- Nine
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Imagine swapping a single coin worth one for a coin worth ten. What did you give up?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Nine
+
+You gain ten but lose the original one.
+
+</details>
 
 <details>
 <summary>Check your thinking</summary>
 
-Order: 999 999 &lt; 1 000 001 &lt; 1 000 010 &lt; 9 999 999 &lt; 10 000 000. With digits 1, 1, 0, 0, 0, 0, 0 the closest distinct pair is 1 000 001 and 1 000 010, differing by 9. State your pair and difference explicitly.
+999 999 &lt; 1 000 001 &lt; 1 000 010 &lt; 9 999 999 &lt; 10 000 000. Each seven-digit arrangement starts with a 1. The other 1 can contribute 1, 10, 100 or a higher power of ten. The closest two contributions are 1 and 10, so 1 000 001 and 1 000 010 differ by 9.
 
 </details>
 
@@ -240,6 +1723,65 @@ Rounding chooses the nearest bundle: to the nearest million, look at the hundred
 Round 3 450 000, 3 500 000 and 3 449 999 to the nearest million and to the nearest hundred thousand. Write one headline sentence for each using 'about', naming the bundle.
 
 <details>
+<summary>Give me a hint</summary>
+
+Mark neighbouring multiples of the rounding unit on a line.
+
+Mark the midpoint. For these positive numbers, choose the higher multiple at a tie. Round from the original each time.
+
+</details>
+
+**Check your method**
+
+Which digit decides rounding to the nearest thousand?
+
+- Tens
+- Hundreds
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+What place holds the midpoint between two neighbouring thousands?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Hundreds
+
+Half a thousand is five hundreds. Look immediately right of the thousands.
+
+</details>
+
+**Try a new example**
+
+Round 6 499 directly to the nearest thousand.
+
+- 7 000
+- 6 000
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Put a mark halfway between six and seven thousand. Which side contains 6 499?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+6 000
+
+6 499 is below 6 500. Rounding to hundreds first would create a false tie.
+
+</details>
+
+<details>
 <summary>Check your thinking</summary>
 
 To nearest million: 3 million, 4 million, 3 million. To nearest hundred thousand: 3 500 000, 3 500 000, 3 400 000. Each headline names its bundle, and the half-way case 3 500 000 rounds up by convention.
@@ -250,45 +1792,222 @@ To nearest million: 3 million, 4 million, 3 million. To nearest hundred thousand
 ## Key Stage 2 · How big is a million?
 
 <a name="course-ks2-how-big-is-a-million-lesson-1"></a>
-### 1. A million seconds is eleven days
+### 1. How long is a million seconds?
 
-Large numbers become real when converted into time. A million seconds is about 11.6 days; a billion seconds is about 31.7 years; a trillion seconds is about 31 700 years, longer than recorded history. The same three words that sound like neighbours on a page are separated by human lifetimes in seconds. Converting units is how you feel the gap between the bundles.
+A day lasts 24 hours. Each hour holds 60 minutes of 60 seconds each. To compare a million seconds with a billion seconds, first express both durations in days. Use 365.25 days per year for an estimate.
 
 **Try it**
 
-Compute seconds in a day (86 400), then divide 1 000 000 by it to check the 11.6 days. Do the same for a billion using days per year (365.25) and state both answers with units.
+Find the number of seconds in a day. Estimate a million seconds in days and a billion seconds in years. How many times longer is the second duration?
+
+<details>
+<summary>Give me a hint</summary>
+
+Build a chain from seconds to minutes to hours to days.
+
+Write both durations in the same unit before taking their ratio.
+
+</details>
+
+**Check your method**
+
+To turn seconds into hours, what do you do with 3 600?
+
+- Multiply by it
+- Divide by it
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Do you expect more hours or fewer hours than seconds?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Divide by it
+
+Count how many groups of 3 600 seconds fit.
+
+</details>
+
+**Try a new example**
+
+How many hours are in 18 000 seconds?
+
+- Five
+- Fifty
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+How many seconds are in ten hours? Is the target above or below that?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Five
+
+Five groups of 3 600 give 18 000. Fifty would add an extra zero.
+
+</details>
 
 <details>
 <summary>Check your thinking</summary>
 
-1 000 000 / 86 400 = 11.57 days; 1 000 000 000 / 86 400 / 365.25 = 31.69 years. Both answers carry units, and the billion is a thousand times the million, not 'a bit bigger'.
+24 × 60 × 60 = 86 400 seconds per day. A million seconds is about 11.57 days. A billion seconds is about 11 574 days, or 31.69 years. Comparing seconds with seconds gives 1 000 000 000 ÷ 1 000 000 = 1000.
 
 </details>
 
 <a name="course-ks2-how-big-is-a-million-lesson-2"></a>
 ### 2. A million things in front of you
 
-A million grains of rice fills roughly a large bucket; a million pencil dots at one per second takes eleven and a half days of non-stop drawing; a stadium of 100 000 people needs ten full stadiums to reach a million. Choosing a familiar container and counting a small sample turns 'a million' from a word into a picture you can argue with.
+Suppose one hundred dots fit inside a square measuring one centimetre on each side. To estimate the space for a million dots, repeat that square without gaps. This assumes all the dots have the same spacing.
 
 **Try it**
 
-Count 100 grains of rice or 100 dots and measure their volume or area. Scale to a million by multiplying by 10 000, then name a container or space that size and check your scaling arithmetic.
+How many squares would you need for a million dots? Arrange those squares into one larger square. How long would each side be?
+
+<details>
+<summary>Give me a hint</summary>
+
+Count tiles first. Which number counts dots inside one tile?
+
+For a square, the number of rows equals the number of columns. Which number multiplied by itself gives the tile count?
+
+</details>
+
+**Check your method**
+
+Which tells you the side of a square made of unit tiles?
+
+- Square root of tile count
+- Half the tile count
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Try a smaller square of nine tiles. Does halving nine give a whole side?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Square root of tile count
+
+Rows times columns gives the area. Both counts must be equal.
+
+</details>
+
+**Try a new example**
+
+A square uses 64 tiles each 2 cm wide. How wide is it?
+
+- 16 cm
+- 8 cm
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+First count tiles along one side. Is each tile one centimetre wide?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+16 cm
+
+Eight tiles fit across. Each contributes two centimetres.
+
+</details>
 
 <details>
 <summary>Check your thinking</summary>
 
-Sample times 10 000 equals the million-scale measure, and the named container is plausible for that measure; the work shows the sample count, the multiplier and the unit conversion.
+1 000 000 ÷ 100 = 10 000 squares. Arrange them in 100 rows of 100 squares. Each side measures 100 cm, or 1 m. The area is one square metre. Wider spacing would need more space.
 
 </details>
 
 <a name="course-ks2-how-big-is-a-million-lesson-3"></a>
-### 3. Million, billion: not neighbours
+### 3. From millions to trillions
 
-Each step on the short-scale ladder multiplies by a thousand, so a billion is a thousand millions and a trillion is a thousand billions. People hear 'million, billion, trillion' as a gentle sequence; the reality is three jumps of a thousand each. Drawing the ladder as repeated thousand-fold jumps, or as powers of ten with exponents 6, 9, 12, keeps the true distance visible.
+In the short scale, a billion is a thousand millions. A trillion is a thousand billions. There are two jumps from a million to a trillion and three from a thousand to a trillion. Each jump multiplies the number by a thousand.
 
 **Try it**
 
 Draw the ladder from thousand to trillion with each arrow labelled 'times 1000', and write the power of ten under each name. Then answer: how many millions fit in a trillion, and show the multiplication.
+
+<details>
+<summary>Give me a hint</summary>
+
+Label each jump with its multiplier. Count jumps between the two names.
+
+Start at the smaller name. Multiply once per arrow, then check by dividing the larger value by the smaller.
+
+</details>
+
+**Check your method**
+
+What does one thousandfold jump do to a power of ten?
+
+- Multiplies its exponent by three
+- Adds three to its exponent
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Try starting at ten to the power zero. Would multiplying the exponent change anything?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Adds three to its exponent
+
+A thousand is ten cubed. Multiplying powers of ten adds exponents.
+
+</details>
+
+**Try a new example**
+
+Start at ten squared and take two thousandfold jumps. What is the exponent?
+
+- Twelve
+- Eight
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Write a 1 and two zeros, then add a group of three zeros twice.
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Eight
+
+Start with two and add three twice.
+
+</details>
 
 <details>
 <summary>Check your thinking</summary>
@@ -310,6 +2029,83 @@ A fraction counts equal parts of one whole. Fold a paper strip into four equal p
 Draw a strip divided into eight equal parts and shade half. Write the fraction you shaded in eighths.
 
 <details>
+<summary>Can I cut a ribbon into any two pieces and call them halves?</summary>
+
+Put the two ribbon pieces side by side with their ends lined up. They are halves only if they finish together. What would a longer piece tell you?
+
+Fold a strip so its ends meet exactly. Open it and mark the fold. How could you check the pieces have the same length?
+
+</details>
+
+<details>
+<summary>Why does a quarter not always mean four pieces?</summary>
+
+One quarter is one of four equal shares. The whole could be a group of objects. If you share twelve buttons equally among four people, how many does one person get?
+
+Imagine one box for each person. Deal buttons round the boxes one at a time until all twelve are gone. Count the buttons in just one box.
+
+</details>
+
+<details>
+<summary>Give me a hint</summary>
+
+Mark the halfway point before counting any pieces.
+
+Compare the two sides of your mark. Each side should have the same number of spaces.
+
+</details>
+
+**Check your method**
+
+A ribbon is split into six equal lengths. How many of these lengths make half a ribbon?
+
+- 3
+- 2
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Could you fold one group over the other without anything sticking out?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+3
+
+Three of the six lengths make one half. The other three cover the same length.
+
+</details>
+
+**Try a new example**
+
+Twenty equal spaces fill a tray. How many spaces make up one quarter of the tray?
+
+- 5
+- 4
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Draw groups for all four quarters, then check their sizes.
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+5
+
+Share twenty spaces into four equal groups. Each group contains five spaces.
+
+</details>
+
+<details>
 <summary>Check your thinking</summary>
 
 Shade four parts. Four eighths cover exactly half of the same whole strip.
@@ -324,6 +2120,83 @@ Use equal-length strips to compare shares. One quarter is two eighths. Three eig
 **Try it**
 
 Compare three quarters with five eighths of the same whole. Which is larger and by how much?
+
+<details>
+<summary>Why can’t I compare fractions by looking only at the bottom numbers?</summary>
+
+The bottom number tells you the size of a piece when the whole is fixed. The top number tells you how many pieces you have. Take one piece from each of two equal strips, one cut into thirds and one into sixths. Which strip gives the larger piece?
+
+Fold each third in half to make sixths. What happens to the number of pieces and to the size of each piece?
+
+</details>
+
+<details>
+<summary>Can I compare shares if the two strips are different lengths?</summary>
+
+You can compare the fractions as numbers. To compare the actual lengths, you also need the length of each whole strip. Sketch a short ribbon and one four times as long. Compare half the short one with a quarter of the long one.
+
+Try a strip two centimetres long and one eight centimetres long. Find the actual shaded lengths before deciding which is longer.
+
+</details>
+
+<details>
+<summary>Give me a hint</summary>
+
+Draw both strips the same length.
+
+Mark eighths on both strips so you can compare the shaded lengths.
+
+</details>
+
+**Check your method**
+
+A quarter and an eighth refer to the same whole. How many eighths are in one quarter?
+
+- 2
+- 4
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Split only one quarter down the middle and compare those pieces with the eighths.
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+2
+
+Four quarters cover the same whole as eight eighths. Each quarter covers two eighths.
+
+</details>
+
+**Try a new example**
+
+Sam reads seven tenths of a book. Lee reads one half of the same book. How many more tenths does Sam read?
+
+- 2
+- 6
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Describe the half in tenths before finding the gap.
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+2
+
+Half the book is five tenths. Seven tenths exceeds five tenths by two tenths.
+
+</details>
 
 <details>
 <summary>Check your thinking</summary>
@@ -342,9 +2215,1066 @@ A jug needs three quarters of a litre of water. For two jugs, add three quarters
 One batch needs three eighths of a litre. How much is needed for four batches? Give the total in litres.
 
 <details>
+<summary>Why does the bottom number stay the same when I make more batches?</summary>
+
+The bottom number tells you the size of each measure. Adding another batch repeats that measure. Imagine filling the same quarter-litre cup again. Which changes, the size of the cup or the number of cups you pour?
+
+Make one mark for every quarter-litre you pour. Count marks for the first batch, then add another group of marks. The amount represented by each mark stays the same.
+
+</details>
+
+<details>
+<summary>How do I tell when I have more than one litre?</summary>
+
+Count how many equal measures fill one litre, then compare that count with what you need. With a quarter-litre cup, four full cups make one litre. What happens if you need six cups?
+
+Circle a group of four cup marks and label it one litre. How many cup marks are outside your circle?
+
+</details>
+
+<details>
+<summary>Give me a hint</summary>
+
+Keep each eighth of a litre the same size for each batch.
+
+Count all the eighths and circle a group that makes a whole litre.
+
+</details>
+
+**Check your method**
+
+One paint mix needs five eighths of a litre. How many eighths of a litre do two mixes need?
+
+- 10
+- 5
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Draw a tick for every eighth needed by each mix.
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+10
+
+Five eighths plus five eighths is ten eighths. The pieces are still eighths of a litre.
+
+</details>
+
+**Try a new example**
+
+A drink uses three quarters of a litre per jug. How many quarters of a litre do five jugs use?
+
+- 15
+- 8
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Keep the measure the same as you draw a group for each jug.
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+15
+
+Five groups of three quarters contain fifteen quarter-litres.
+
+</details>
+
+<details>
 <summary>Check your thinking</summary>
 
 Four lots of three eighths is twelve eighths. Eight eighths fill a litre, leaving four eighths. The total is one and a half litres.
+
+</details>
+
+<a name="course-ks2-year-5-design-a-railway-timetable"></a>
+## England · Year 5 · Design a railway timetable
+
+Measurement · time and timetables
+
+<a name="course-ks2-year-5-design-a-railway-timetable-lesson-1"></a>
+### 1. Read the board
+
+The 24-hour clock keeps counting after noon. For 3 pm, add three hours to 12 to get 15:00. Midnight starts a new day at 00:00.
+
+**Try it**
+
+A train leaves at 16:25. Which ticket matches?
+
+- 4:25 am
+- 4:25 pm
+- 6:25 pm
+
+<details>
+<summary>Give me a hint</summary>
+
+How many hours past midday does the clock show?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+4:25 pm. Sixteen hours is four hours past noon.
+
+</details>
+
+**Explain your thinking**
+
+Write the time of a train leaving twelve hours earlier.
+
+**Try it in a new situation**
+
+A film begins at 7:40 pm. How would a 24-hour clock show that time?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Add seven hours to noon and keep the minutes. The clock shows 19:40.
+
+</details>
+
+What does the seven in 7:40 pm count from?
+
+- Seven hours after midnight
+- Seven hours after noon
+
+<details>
+<summary>Check this step</summary>
+
+Seven hours after noon
+
+Noon is 12:00. Seven hours on from noon gets you to the hour containing the evening film.
+
+</details>
+
+Why keep the minutes when changing the clock format?
+
+- The film starts forty minutes later
+- The hour has the same starting instant
+
+<details>
+<summary>Check this step</summary>
+
+The hour has the same starting instant
+
+Only the hour label changes. The same number of minutes has passed since the hour began.
+
+</details>
+
+<a name="course-ks2-year-5-design-a-railway-timetable-lesson-2"></a>
+### 2. Cross the hour
+
+A trip from 09:50 to 10:15 takes ten minutes to the hour and fifteen more. Build the journey from short jumps.
+
+**Try it**
+
+The train departs at 13:48 and arrives at 14:17. How long is the journey?
+
+- 29 minutes
+- 31 minutes
+- 69 minutes
+
+<details>
+<summary>Give me a hint</summary>
+
+How many minutes are there on each side of 14:00 during this journey?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+29 minutes. Twelve minutes reach 14:00. Seventeen more make twenty-nine.
+
+</details>
+
+**Explain your thinking**
+
+What arrival time would make the trip exactly half an hour?
+
+**Try it in a new situation**
+
+A match starts at 18:37 and ends at 19:26. How long does it last?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+It takes 23 minutes to reach 19:00 and another 26 to finish. That makes 49 minutes.
+
+</details>
+
+How do you find the minutes from 18:37 to 19:00?
+
+- Subtract 37 from 100
+- Subtract 37 from 60
+
+<details>
+<summary>Check this step</summary>
+
+Subtract 37 from 60
+
+An hour contains sixty minutes. The first thirty-seven have already passed.
+
+</details>
+
+Why add the two intervals on either side of seven?
+
+- Both intervals started at the same time
+- They meet with no gap or overlap
+
+<details>
+<summary>Check this step</summary>
+
+They meet with no gap or overlap
+
+One part ends exactly where the next begins. Adding counts every minute once.
+
+</details>
+
+<a name="course-ks2-year-5-design-a-railway-timetable-lesson-3"></a>
+### 3. Make a connection
+
+Allow walking time before choosing a train. Arriving at 10:07 with a five-minute walk means you can board from 10:12 onwards.
+
+Trains from Hall Station to the park (fictional timetable)
+
+| Leave Hall | Arrive at Park |
+| --- | --- |
+| 16:00 | 16:19 |
+| 16:05 | 16:24 |
+| 16:15 | 16:34 |
+
+**Try it**
+
+You arrive at 15:56. The walk takes eight minutes. Which is the earliest train you can catch?
+
+- 16:00
+- 16:05
+- 16:15
+
+<details>
+<summary>Give me a hint</summary>
+
+What time will you reach the platform after the walk, and which departure comes first after that?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+16:05. You reach the platform at 16:04, one minute before departure.
+
+</details>
+
+**Explain your thinking**
+
+How long could the walk take before your choice changes?
+
+**Try it in a new situation**
+
+A bus arrives at 08:52. Allow 11 minutes to walk. Can you catch the 09:02 train or must you wait for 09:12?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Eight minutes reaches 09:00 and three more reaches 09:03. You miss 09:02 and wait nine minutes for 09:12.
+
+</details>
+
+What should you compare with the train departure times?
+
+- 08:52 minus the walking time
+- 08:52 plus the walking time
+
+<details>
+<summary>Check this step</summary>
+
+08:52 plus the walking time
+
+The platform comes after the bus stop. Add the walk to the time you step off the bus.
+
+</details>
+
+If the walk took two minutes less, which train could you catch first?
+
+- The 09:02 train
+- The 09:12 train
+
+<details>
+<summary>Check this step</summary>
+
+The 09:02 train
+
+A nine-minute walk puts you there at 09:01, one minute before the earlier train.
+
+</details>
+
+<a name="course-ks2-grade-5-pack-a-community-food-pantry"></a>
+## US · California · Grade 5 · Pack a community food pantry
+
+California 5.MD.3–5 · volume
+
+<a name="course-ks2-grade-5-pack-a-community-food-pantry-lesson-1"></a>
+### 1. Count one layer
+
+A cubic unit is a little cube with sides one unit long. A layer three cubes across and two deep holds two rows of three.
+
+**Try it**
+
+A carton fits four cubes across and three deep. How many cubes fill one layer?
+
+- 12 cubes
+- 14 cubes
+- 7 cubes
+
+<details>
+<summary>Give me a hint</summary>
+
+How many rows can you draw, and how many cubes belong in each row?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+12 cubes. Three rows of four fill the base without gaps.
+
+</details>
+
+**Explain your thinking**
+
+Draw a different rectangle for the same number of cubes.
+
+**Try it in a new situation**
+
+A tray holds five rows of six cubes. Remove one full row. How many cubes remain?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Four rows remain. Four groups of six make 24 cubes.
+
+</details>
+
+What does removing a full row take away?
+
+- Five cubes
+- Six cubes
+
+<details>
+<summary>Check this step</summary>
+
+Six cubes
+
+There are five rows with six cubes in each. Removing one row takes away one group of six.
+
+</details>
+
+If you put the row back, what changes?
+
+- The number of cubes in each row
+- The number of rows
+
+<details>
+<summary>Check this step</summary>
+
+The number of rows
+
+Adding a complete row leaves the length of every other row unchanged.
+
+</details>
+
+<a name="course-ks2-grade-5-pack-a-community-food-pantry-lesson-2"></a>
+### 2. Stack the layers
+
+A box with five cubes in each layer and three identical layers holds fifteen cubes. Its volume is fifteen cubic units.
+
+**Try it**
+
+A shipping box has a base of 12 square inches and is 4 inches tall. What is its volume?
+
+- 12 cubic inches
+- 16 cubic inches
+- 48 cubic inches
+
+<details>
+<summary>Give me a hint</summary>
+
+How many one-inch layers fit in the height, and what does the base tell you about each layer?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+48 cubic inches. Four layers of twelve inch cubes fill the box.
+
+</details>
+
+**Explain your thinking**
+
+Keep the volume and change the height. What base area works?
+
+**Try it in a new situation**
+
+An aquarium has a base area of 15 square inches. It holds 90 cubic inches of water. How deep is the water?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Each inch of depth holds 15 cubic inches. Six such layers give 90 cubic inches, so the depth is 6 inches.
+
+</details>
+
+Each inch of depth holds 15 cubic inches. How can you find the number of layers?
+
+- Divide 90 by 15
+- Multiply 90 by 15
+
+<details>
+<summary>Check this step</summary>
+
+Divide 90 by 15
+
+The total volume already includes all the layers. Dividing by the volume per layer counts them.
+
+</details>
+
+Keep the same water but double the base area. What happens to the depth?
+
+- It doubles
+- It halves
+
+<details>
+<summary>Check this step</summary>
+
+It halves
+
+Each inch now holds twice as much water. The same volume fills half as many layers.
+
+</details>
+
+<a name="course-ks2-grade-5-pack-a-community-food-pantry-lesson-3"></a>
+### 3. Join two cartons
+
+For a stepped display, split the shape into boxes that do not overlap. Two adjoining boxes of 8 and 6 cubic feet occupy 14 cubic feet.
+
+**Try it**
+
+A display has a 3 by 2 by 2 foot box next to a 2 by 2 by 1 foot box. Find the total volume.
+
+- 12 cubic feet
+- 16 cubic feet
+- 20 cubic feet
+
+<details>
+<summary>Give me a hint</summary>
+
+Where could you split the display into boxes without leaving a gap or counting any space twice?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+16 cubic feet. The two boxes hold twelve and four cubic feet. They share no space.
+
+</details>
+
+**Explain your thinking**
+
+Explain when adding two volumes would count some space twice.
+
+**Try it in a new situation**
+
+A 4 by 2 by 2 foot box sits beside a 1 by 2 by 3 foot box. What is their combined volume?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The boxes occupy 16 and 6 cubic feet. Since they do not overlap, the total is 22 cubic feet.
+
+</details>
+
+How do you find the volume of the first carton before combining the two?
+
+- Add four, two and two
+- Multiply four by two by two
+
+<details>
+<summary>Check this step</summary>
+
+Multiply four by two by two
+
+Length times width counts the cubes on the bottom. Multiplying by the height counts all the layers.
+
+</details>
+
+Why can we add these two volumes?
+
+- Both boxes have to be the same shape
+- The spaces do not overlap
+
+<details>
+<summary>Check this step</summary>
+
+The spaces do not overlap
+
+No cube occupies both boxes. Different shapes can still have their volumes added.
+
+</details>
+
+<a name="course-ks2-plan-a-paper-gallery"></a>
+## England · Plan a paper gallery
+
+Year 3 · fractions
+
+<a name="course-ks2-plan-a-paper-gallery-lesson-1"></a>
+### 1. Compare one piece
+
+Cut two equal strips into thirds and sixths. Each strip begins as the same whole. Line the pieces up at one end. One third reaches as far as two sixths. More equal pieces in the same whole make each piece smaller.
+
+**Try it**
+
+Two equal paper ribbons are cut into four equal pieces and eight equal pieces. Which is longer, one quarter or one eighth?
+
+- One eighth
+- One quarter
+- They are the same length
+
+<details>
+<summary>Give me a hint</summary>
+
+Does cutting more pieces stretch the paper?
+
+</details>
+
+<details>
+<summary>Why is one eighth smaller than one quarter?</summary>
+
+Fold equal strips into four and eight parts. Before you unfold, think about which strip needed the extra fold.
+
+With the same whole, eight equal pieces have less length each than four equal pieces. Two eighths fit on a quarter.
+
+</details>
+
+**Compare paper strips from a shared start**
+
+Fold or mark two equal strips. Before measuring, predict which first division will be farther from the shared start.
+
+**What you need**
+
+- Two paper strips of equal length
+- Pencil or coloured counters
+
+**Plan and measure**
+
+1. Line up the whole strips to check that their lengths match.
+2. Mark one strip into four equal parts and the other into eight. Keep the first ends lined up.
+3. Point to the first division on each strip. Draw the two distances in the record.
+4. Repeat with thirds and sixths on a fresh pair or on a squared-paper sketch.
+
+Record each paper-strip test
+
+| Test | Prediction | What you saw |
+| --- | --- | --- |
+| Four and eight equal parts |  |  |
+| Three and six equal parts |  |  |
+
+**Explain your evidence**
+
+1. Why did we start with equal strips?
+2. How would you tell whether a different mark represents an equal length?
+
+<details>
+<summary>Check your thinking</summary>
+
+One quarter. A quarter takes up two eighths of the same ribbon.
+
+</details>
+
+**Explain your thinking**
+
+Show how you would explain the result to a partner.
+
+**Try it in a new situation**
+
+Two equal trails are split into three and nine equal parts. Which takes you farther from the start, a third of the first trail or a ninth of the second?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+A third takes you farther. Three ninths fit within one third of the same length.
+
+</details>
+
+Which drawing compares the trail fractions fairly?
+
+- A shorter line for the ninths
+- Equal lines with different numbers of divisions
+
+<details>
+<summary>Check this step</summary>
+
+Equal lines with different numbers of divisions
+
+The parts can be compared when the entire trails are drawn at the same scale.
+
+</details>
+
+How could a partner check where the first two markers land?
+
+- Align both trails at the same starting point
+- Align the first division marks as if they were the start
+
+<details>
+<summary>Check this step</summary>
+
+Align both trails at the same starting point
+
+Matching the start makes the positions of the divisions comparable.
+
+</details>
+
+<a name="course-ks2-plan-a-paper-gallery-lesson-2"></a>
+### 2. Share a collection
+
+We can find two thirds of twelve badges by making three equal groups. Each group contains four badges. Two groups contain eight badges. The whole is the collection of twelve, even though each badge stays in one piece.
+
+**Try it**
+
+A box holds 20 buttons. Sort them into five equal groups and set aside three groups. How many buttons are three fifths of the box?
+
+- 12 buttons
+- 15 buttons
+- 4 buttons
+
+<details>
+<summary>Give me a hint</summary>
+
+How many groups were set aside?
+
+</details>
+
+<details>
+<summary>Do I cut every object to find a fraction of a set?</summary>
+
+Try sharing whole counters between equal spaces. What is the whole in this question?
+
+The whole is the collection. Keep the objects intact and put equal numbers of them in each group.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+12 buttons. There are four buttons in each group and three groups make twelve.
+
+</details>
+
+**Explain your thinking**
+
+Show how you would explain the result to a partner.
+
+**Try it in a new situation**
+
+A bag holds 15 wooden tokens. Set aside two thirds for a game. How many tokens should you set aside?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Share the 15 tokens into three groups of five. Set aside two groups. Two groups of five give 10 tokens.
+
+</details>
+
+How can you find one third of the tokens before finding two thirds?
+
+- Share all the tokens into three equal groups
+- Start with three tokens and stop
+
+<details>
+<summary>Check this step</summary>
+
+Share all the tokens into three equal groups
+
+A third is one of the three equal groups of the complete set.
+
+</details>
+
+How do you check that the game gets two thirds?
+
+- Check two groups are used and one equal group remains
+- Check two loose tokens remain
+
+<details>
+<summary>Check this step</summary>
+
+Check two groups are used and one equal group remains
+
+The two selected groups and the remaining group have the same size and together make the whole.
+
+</details>
+
+<a name="course-ks2-plan-a-paper-gallery-lesson-3"></a>
+### 3. Keep the tenths the same size
+
+A story board is divided into ten equal spaces. Shade two spaces, then shade three more that were empty. Five spaces are now shaded. The size of a space has not changed, so the amount shaded is five tenths.
+
+**Try it**
+
+A strip already has three tenths shaded. Shade two more tenths that were empty. How much is shaded now?
+
+- Five tenths
+- Five twentieths
+- One tenth
+
+<details>
+<summary>Give me a hint</summary>
+
+Did shading more spaces change the cuts in the original strip?
+
+</details>
+
+<details>
+<summary>Why do the bottom numbers stay the same?</summary>
+
+Look at the outline of the strip before and after you change the shading. Which lines did you move?
+
+The bottom number describes the equal parts in the original whole. Adding marks changes how many are marked.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Five tenths. You shaded five of the same ten equal spaces altogether.
+
+</details>
+
+**Explain your thinking**
+
+Show how you would explain the result to a partner.
+
+**Try it in a new situation**
+
+A trail board is divided into ten equal squares. Four tenths have stars. Add three more tenths of stars to empty squares. What fraction of the board has stars now?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Four starred squares and three more make seven starred squares. There are still ten equal squares, so seven tenths have stars.
+
+</details>
+
+Why can you combine the two sets of stars directly?
+
+- Each star marks one of the same sized tenths
+- The whole board is twice its old size
+
+<details>
+<summary>Check this step</summary>
+
+Each star marks one of the same sized tenths
+
+The original and new stars both mark units of the same size on the same whole.
+
+</details>
+
+How would you check that all seven stars were counted once?
+
+- Count every grid square as starred
+- Point to each starred square on the original grid
+
+<details>
+<summary>Check this step</summary>
+
+Point to each starred square on the original grid
+
+Counting only cells with stars once gives the selected part of the whole grid.
+
+</details>
+
+<a name="course-ks2-tile-a-community-art-room"></a>
+## US · California · Tile a community art room
+
+3.MD.6–7 · area
+
+<a name="course-ks2-tile-a-community-art-room-lesson-1"></a>
+### 1. Cover a panel with unit squares
+
+At the community mural, a template has three rows of four square spaces. Each space fits one square paper tile. Cover the template without gaps or overlaps. Twelve one-unit squares fit, so the area is twelve square units.
+
+**Try it**
+
+A seating mat has two rows of five unit squares with no gaps or overlaps. How much space does it cover?
+
+- 10 square units
+- 5 square units
+- 7 square units
+
+<details>
+<summary>Give me a hint</summary>
+
+Does adding two side lengths count any complete rows?
+
+</details>
+
+<details>
+<summary>Why can’t I count just the outside squares?</summary>
+
+Point to a covered square in the middle of a large panel. Does it take up space?
+
+The middle squares cover part of the panel too. A count of outside squares can miss some of the area.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+10 square units. Five squares in each of two rows cover ten square units.
+
+</details>
+
+**Explain your thinking**
+
+Show how you would explain the result to a partner.
+
+**Try it in a new situation**
+
+A paper fish is drawn on a unit grid. Its two adjacent rows each cover exactly four squares. It covers no other squares. What is its area?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+There are four unit squares in one row and four in the next. Eight unit squares are covered.
+
+</details>
+
+What do the squares stand for in the fish drawing?
+
+- Equal pieces of surface inside its outline
+- Steps around the outside of the fish
+
+<details>
+<summary>Check this step</summary>
+
+Equal pieces of surface inside its outline
+
+Each included grid cell supplies one equal unit of area.
+
+</details>
+
+How can a partner verify which squares were counted?
+
+- Count the grid cells beyond the outline too
+- Mark each covered cell once
+
+<details>
+<summary>Check this step</summary>
+
+Mark each covered cell once
+
+A mark in each covered cell shows that it appeared exactly once.
+
+</details>
+
+<a name="course-ks2-tile-a-community-art-room-lesson-2"></a>
+### 2. Tile the room in rows
+
+The community room uses square floor tiles. Four rows of five tiles cover a rectangle with side lengths four and five units. You can count by fives four times or multiply four by five. Both count twenty unit squares.
+
+**Try it**
+
+A reading rug is three units long and six units wide. How many unit squares cover it?
+
+- 18 square units
+- 6 square units
+- 9 square units
+
+<details>
+<summary>Give me a hint</summary>
+
+Does a sum of two sides count complete rows?
+
+</details>
+
+<details>
+<summary>Why do I multiply instead of adding the side lengths?</summary>
+
+Use the two sides to plan the rows. Can you find a square that neither of those two edges touches?
+
+Adding two side lengths counts lengths. Multiplying the row count by the columns counts all unit squares in the rectangle.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+18 square units. Three rows of six square tiles cover all eighteen square units.
+
+</details>
+
+**Explain your thinking**
+
+Show how you would explain the result to a partner.
+
+**Try it in a new situation**
+
+A rectangular table is five units long and six units wide. What area should a paper cover have?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Five rows of six squares, or six rows of five, cover 30 square units. A walk around the edge measures length, not covered area.
+
+</details>
+
+Which calculation represents a full set of equal rows?
+
+- Add the side lengths once
+- Multiply the number of rows by the number in each row
+
+<details>
+<summary>Check this step</summary>
+
+Multiply the number of rows by the number in each row
+
+Multiplying counts the squares across all equal rows.
+
+</details>
+
+How could a partner verify the result without counting every tile separately?
+
+- Count the same-sized rows and check the length of one row
+- Measure one edge and repeat that one length aloud
+
+<details>
+<summary>Check this step</summary>
+
+Count the same-sized rows and check the length of one row
+
+The number of rows and the size of each row give a second way to check the total.
+
+</details>
+
+<a name="course-ks2-tile-a-community-art-room-lesson-3"></a>
+### 3. Split an L-shaped floor
+
+An L-shaped art corner can be split into two rectangles that share an edge. One part is two units by four units, which is eight square units. The other part is two units by three units, which is six. Together they cover fourteen square units. The shared edge takes no extra area.
+
+**Try it**
+
+An L-shaped worktop is split into rectangles of 3 by 4 and 2 by 3 units. The parts share an edge without overlapping. What is the total area?
+
+- 12 square units
+- 18 square units
+- 24 square units
+
+<details>
+<summary>Give me a hint</summary>
+
+Where is the smaller part in your count?
+
+</details>
+
+<details>
+<summary>Can I count the corner twice?</summary>
+
+Colour each part a different way. Is there a square that would get both markings?
+
+If the same corner square is in both parts, adding their counts uses it twice. Draw the split along edges so each square is in just one part.
+
+</details>
+
+**Split the same floor two ways**
+
+Draw an L on grid paper. Plan two different partitions and check whether they describe the same area.
+
+**What you need**
+
+- Grid paper
+- Two pencils or colors
+- Optional paper unit squares
+
+**Plan and measure**
+
+1. Draw a footprint that covers four squares in the first row, four directly below, and two under the left end.
+2. Draw a horizontal boundary to separate the bottom two squares.
+3. Copy the footprint. On the copy, draw a vertical boundary to separate the right-hand two columns.
+4. Count the two pieces in each drawing. Compare with a tally of all covered grid cells.
+
+Compare two partitions
+
+| Division | First part | Second part | Total |
+| --- | --- | --- | --- |
+| Across the rows |  |  |  |
+| Down the columns |  |  |  |
+| Cell-by-cell check |  |  |  |
+
+**Explain your evidence**
+
+1. What would a shaded square appearing in both parts do to the recorded area?
+2. Why can the part sizes change between the drawings while the total stays the same?
+
+<details>
+<summary>Check your thinking</summary>
+
+18 square units. Twelve square units and six square units cover the worktop exactly once.
+
+</details>
+
+**Explain your thinking**
+
+Show how you would explain the result to a partner.
+
+**Try it in a new situation**
+
+Two regions cover a booth floor without overlap. One is 4 by 3 units. The other is 2 by 2 units. What is the area of the whole booth?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The first region covers 12 square units and the second covers 4. Because the regions do not overlap, their total is 16 square units.
+
+</details>
+
+What makes the two rectangle counts safe to combine?
+
+- Both regions contain the same cells at the join
+- Each cell belongs to only one region
+
+<details>
+<summary>Check this step</summary>
+
+Each cell belongs to only one region
+
+Adding the two counts covers the booth once only if no square is counted in both.
+
+</details>
+
+How could a partner check a different cut of the booth plan?
+
+- Add the two new areas and check every cell is included once
+- Count only the rectangle that is larger
+
+<details>
+<summary>Check this step</summary>
+
+Add the two new areas and check every cell is included once
+
+A different valid cut partitions the same surface and preserves the total.
 
 </details>
 
@@ -354,16 +3284,75 @@ Four lots of three eighths is twelve eighths. Eight eighths fill a litre, leavin
 <a name="course-ks3-lesson-1"></a>
 ### 1. The short-scale naming ladder
 
-On the short scale used in modern English, each new name is a thousand times the last: million 10^6, billion 10^9, trillion 10^12, quadrillion 10^15, quintillion 10^18, sextillion 10^21, septillion 10^24, octillion 10^27, nonillion 10^30, decillion 10^33. The prefixes count thousands beyond the first: bi- means two thousand-groups, tri- three, and so on. Knowing the rule lets you name any power of ten that is a multiple of three without memorising a list.
+On the short scale, count groups of three zeros after the 1. A thousand has one group and a million has two. Each step adds one group. The sequence continues with billion, trillion, quadrillion, quintillion, sextillion, septillion, octillion, nonillion and decillion. For example, trillion has four groups because tri- counts three steps after thousand.
 
 **Try it**
 
-Write 10^15, 10^21 and 10^33 in words and in digits with grouped threes. Then invent the name for 10^36 using the prefix rule and check it against the standard list (undecillion).
+Write 10^15, 10^21 and 10^33 in words and in digits with grouped threes. Then use the prefix undec- for eleven to predict the name for 10^36.
+
+<details>
+<summary>Give me a hint</summary>
+
+Group the zeros in threes. Start your name list at million.
+
+Write the group count underneath each name. For the next name after decillion use the prefix undec- for eleven.
+
+</details>
+
+**Check your method**
+
+Which group count goes with a million?
+
+- One group of zeros
+- Two groups of zeros
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Write a thousand twice on paper and multiply the two numbers. Count the zeros.
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Two groups of zeros
+
+One group of three makes a thousand. Two groups make a million.
+
+</details>
+
+**Try a new example**
+
+On the short scale, how many groups of three zeros follow the 1 in a trillion?
+
+- Four
+- Three
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Write thousand under the first group. What name goes under the next group?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Four
+
+Count thousand, million, billion, trillion. The prefix counts steps after thousand.
+
+</details>
 
 <details>
 <summary>Check your thinking</summary>
 
-10^15 quadrillion, 10^21 sextillion, 10^33 decillion; 10^36 is undecillion because the prefix counts eleven thousand-groups beyond million. Digits show 15, 21 and 33 zeros grouped correctly.
+Count groups by dividing each exponent by three. Five groups give a quadrillion (1 000 000 000 000 000), seven a sextillion (1 000 000 000 000 000 000 000), and eleven a decillion (1 000 000 000 000 000 000 000 000 000 000 000). Twelve groups put us eleven steps beyond thousand, giving undecillion.
 
 </details>
 
@@ -377,9 +3366,68 @@ Historically Britain used the long scale, where a billion meant a million millio
 Take a sentence using 'billion' from an imagined 1900 British report and from a modern US report. Write both values in powers of ten, then state the factor between them and which convention each uses.
 
 <details>
+<summary>Give me a hint</summary>
+
+Underline the date and place. Which naming convention does each example assume?
+
+Replace each name with a power of ten before comparing the two values.
+
+</details>
+
+**Check your method**
+
+Can the same number word have different values in two reports?
+
+- No
+- Yes
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Imagine the writers used different naming scales. Would the spelling reveal that?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Yes
+
+Different naming scales can assign different powers of ten to the same word.
+
+</details>
+
+**Try a new example**
+
+Which would settle the meaning most directly?
+
+- The author’s surname
+- A table giving the digits
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Which clue tells you the actual value the writer used?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+A table giving the digits
+
+Digits in the same units let you check the convention directly.
+
+</details>
+
+<details>
 <summary>Check your thinking</summary>
 
-1900 British billion = 10^12 (long scale), modern US billion = 10^9 (short scale); factor 1000. The answer names both conventions and the switch date 1974 for the UK.
+Assume the older British report uses the long scale and the US report uses the short scale. A billion then means 10^12 and 10^9 respectively. Dividing gives 10^3, a factor of 1000. Look for digits or a definition in a real report before assuming its scale.
 
 </details>
 
@@ -391,6 +3439,65 @@ At any scale the same three skills apply: group digits in threes, name each grou
 **Try it**
 
 Convert 'three quadrillion', 2.5 x 10^15 and 999 999 999 999 999 to powers of ten, order them, and state the difference between the largest and smallest in standard form.
+
+<details>
+<summary>Give me a hint</summary>
+
+Put the numbers over a common power of ten before subtracting.
+
+Keep all the nines until the end. Can you rewrite that number as a round power of ten minus one?
+
+</details>
+
+**Check your method**
+
+Which comparison keeps the place values aligned?
+
+- Compare only the leading digits
+- Use the same power of ten
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Try comparing nine tens with two hundreds. Does the nine always win?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Use the same power of ten
+
+Nine hundreds can be less than two thousands. The unit matters.
+
+</details>
+
+**Try a new example**
+
+Which is greater?
+
+- Nine hundred thousand
+- Two million
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Write both numbers in thousands. Which has more thousands?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Two million
+
+Two million is twenty hundred thousands.
+
+</details>
 
 <details>
 <summary>Check your thinking</summary>
@@ -450,17 +3557,1201 @@ Subtracting two from 44 leaves 42. Dividing by four gives 10.5, which is not a w
 
 </details>
 
+<a name="course-ks3-key-stage-3-plan-a-scale-map"></a>
+## England · Key Stage 3 · Plan a scale map
+
+Ratio, proportion and rates of change · scale diagrams
+
+<a name="course-ks3-key-stage-3-plan-a-scale-map-lesson-1"></a>
+### 1. Choose a scale
+
+On a map at 1 to 500, one centimetre represents 500 centimetres. Divide by 100 to express that distance in metres.
+
+**Try it**
+
+At 1 to 500, how far does 3 cm represent?
+
+- 15 m
+- 1500 m
+- 5 m
+
+<details>
+<summary>Give me a hint</summary>
+
+How many real centimetres does one map centimetre represent, and what unit should your final answer use?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+15 m. Three lots of five metres give fifteen metres.
+
+</details>
+
+**Explain your thinking**
+
+Explain how to spot a hundredfold error.
+
+**Try it in a new situation**
+
+At a scale of 1 to 400, what real distance does 6 cm represent in metres?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Six groups of 400 cm give 2400 cm. Divide by 100 to obtain 24 metres.
+
+</details>
+
+<details>
+<summary>Why do I need the same units?</summary>
+
+Imagine measuring a table in metres and then in centimetres. The table stays put, but its number changes. What might that do to a comparison?
+
+Lay a metre stick beside a tape marked in centimetres. The ends line up. How many little marks make one big step?
+
+</details>
+
+**Change one number**
+
+A route measures 8 cm on a map at 1 to 700. How far is it on the ground?
+
+Make a prediction. What stays the same when you change the number?
+
+<details>
+<summary>Give me a clue</summary>
+
+The scale gives a length in centimetres first. What must change before you call it metres?
+
+</details>
+
+<details>
+<summary>Check the calculation</summary>
+
+8 lots of 700 cm make 5600 cm. Divide by 100 to get 56 metres.
+
+</details>
+
+**Try another**
+
+What if the route is 9 cm?
+
+After multiplying six by four hundred, which unit do you have?
+
+- Centimetres
+- Metres
+
+<details>
+<summary>Check this step</summary>
+
+Centimetres
+
+Scaling up changes the length while keeping the unit. Convert centimetres to metres separately.
+
+</details>
+
+At the same scale, what would doubling the drawn length do?
+
+- Double the real length
+- Quadruple the real length
+
+<details>
+<summary>Check this step</summary>
+
+Double the real length
+
+Each copy represents the same distance. Joining two copies doubles a length.
+
+</details>
+
+<a name="course-ks3-key-stage-3-plan-a-scale-map-lesson-2"></a>
+### 2. Work backwards
+
+At 1 to 200, each centimetre covers two metres. A six-metre wall therefore needs three centimetres on paper.
+
+**Try it**
+
+How long should a 14 m wall be on this drawing?
+
+- 0.07 cm
+- 28 cm
+- 7 cm
+
+<details>
+<summary>Give me a hint</summary>
+
+If one centimetre on paper stands for two real metres, how many such lengths fit along the wall?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+7 cm. Fourteen metres divided into two-metre lengths gives seven lengths.
+
+</details>
+
+**Explain your thinking**
+
+Draw a second wall at half the real length.
+
+**Try it in a new situation**
+
+A 30 m fence must fit on a drawing at 1 to 500. How long should the line be?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Each centimetre represents 500 cm or 5 m. Six such lengths cover 30 m, giving a 6 cm line.
+
+</details>
+
+<details>
+<summary>Why do I divide by the scale factor?</summary>
+
+Think of packing pencils into full boxes. You know the total and the number that fit in each box. How would you find the number of boxes?
+
+Imagine walking a real path with a stamp for each whole stretch of ground. How many stamps would you need to show that path on paper?
+
+</details>
+
+**Change one number**
+
+A wall is 10 metres long. Draw it at 1 to 500. How long is the line?
+
+Make a prediction. What stays the same when you change the number?
+
+<details>
+<summary>Give me a clue</summary>
+
+One centimetre stands for five metres. How many groups of five metres fit, including parts of a group?
+
+</details>
+
+<details>
+<summary>Check the calculation</summary>
+
+Change 10 metres into 1000 cm. Divide by 500 to get 2 cm on paper.
+
+</details>
+
+**Try another**
+
+What if the wall is 11 metres?
+
+Which lengths use matching units before you apply the scale?
+
+- 3,000 cm of fence and 500 cm per drawing centimetre
+- 30 m of fence and 500 cm per drawing centimetre
+
+<details>
+<summary>Check this step</summary>
+
+3,000 cm of fence and 500 cm per drawing centimetre
+
+Thirty metres is three thousand centimetres. You can now count groups of five hundred centimetres.
+
+</details>
+
+Why divide the real length by the scale factor after matching units?
+
+- We are enlarging the drawing into a real fence
+- We need the smaller drawing
+
+<details>
+<summary>Check this step</summary>
+
+We need the smaller drawing
+
+Every 500 equal units in the real fence shrink to one of those units on paper.
+
+</details>
+
+<a name="course-ks3-key-stage-3-plan-a-scale-map-lesson-3"></a>
+### 3. Compare areas
+
+If every side of a square doubles, two copies fit across and two down. That makes four copies in all.
+
+**Try it**
+
+A square garden is 2 cm wide on paper. Each centimetre represents 3 m. Find its real area.
+
+- 12 square metres
+- 36 square metres
+- 6 square metres
+
+<details>
+<summary>Give me a hint</summary>
+
+What are the real lengths of both sides before you work out the area?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+36 square metres. The real side is six metres. Six rows of six square metres fill it.
+
+</details>
+
+**Explain your thinking**
+
+How would the area change if the scale factor doubled?
+
+**Try it in a new situation**
+
+A rectangle on a plan measures 3 cm by 5 cm. Each centimetre represents 2 m. What real area is enclosed?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The sides represent 6 m and 10 m. Their product is 60 square metres.
+
+</details>
+
+<details>
+<summary>Why do we square the scale factor?</summary>
+
+Try stretching a tiled picture sideways while keeping the tiles the same size. Now stretch it upwards as well. What changes on the second stretch?
+
+Draw one little square. Make a larger copy with sides twice as long. Can you cover the copy with a single row of the little squares?
+
+</details>
+
+**Change one number**
+
+A yard is 7 cm wide and 3 cm long on a plan. Each centimetre stands for 2 metres. What is the real area?
+
+Make a prediction. What stays the same when you change the number?
+
+<details>
+<summary>Give me a clue</summary>
+
+Trace a single square on the plan. How many metres does each edge represent?
+
+</details>
+
+<details>
+<summary>Check the calculation</summary>
+
+The real sides are 14 metres and 6 metres. Their product is 84 square metres.
+
+</details>
+
+**Try another**
+
+What if the yard is 8 cm wide?
+
+Which dimensions belong to the real rectangle?
+
+- Six metres by five metres
+- Six metres by ten metres
+
+<details>
+<summary>Check this step</summary>
+
+Six metres by ten metres
+
+The scale applies to both lengths. Multiply the two real lengths to find the real area.
+
+</details>
+
+Why does doubling both sides multiply area by four?
+
+- Only one side changes
+- Two rows of two copies fit
+
+<details>
+<summary>Check this step</summary>
+
+Two rows of two copies fit
+
+You can fit two copies across and two down. That makes four copies of the original area.
+
+</details>
+
+<a name="course-ks3-grade-7-investigate-a-school-fundraiser"></a>
+## US · California · Grade 7 · Investigate a school fundraiser
+
+California 7.RP.1–3 · proportional relationships
+
+<a name="course-ks3-grade-7-investigate-a-school-fundraiser-lesson-1"></a>
+### 1. Find a unit rate
+
+Eight posters in two hours is four posters per hour. Dividing by the time tells us the output for one hour.
+
+**Try it**
+
+A team folds 18 programs in half an hour. At this rate how many does it fold per hour?
+
+- 18
+- 36
+- 9
+
+<details>
+<summary>Give me a hint</summary>
+
+How many half-hour sessions fit into one hour if the team keeps the same pace?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+36. Two half-hour sessions make an hour. Each produces eighteen.
+
+</details>
+
+**Explain your thinking**
+
+Explain how dividing by one half doubles the number.
+
+**Try it in a new situation**
+
+A pump moves 15 gallons in a quarter hour. What is the rate in gallons per hour?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Four quarter hours fit in an hour. Four groups of 15 give 60 gallons per hour.
+
+</details>
+
+<details>
+<summary>Why do we need a unit rate?</summary>
+
+A count per hour lets us compare teams that worked for different lengths of time. If a team slows down after a break, could its first count still predict the whole hour?
+
+Imagine two teams with the same count at the break. One team stops and the other keeps working. Would their final counts match?
+
+</details>
+
+**Change one number**
+
+We fold 14 programs in 20 minutes. At this pace, how many can we fold in one hour?
+
+Make a prediction. What stays the same when you change the number?
+
+<details>
+<summary>Give me a clue</summary>
+
+Mark the end of each 20-minute stretch on a clock. When have you covered a full hour?
+
+</details>
+
+<details>
+<summary>Check the calculation</summary>
+
+An hour has three 20-minute stretches. Three groups of 14 give 42 programs.
+
+</details>
+
+**Try another**
+
+What if we fold 15 programs?
+
+How many quarter-hour intervals make one hour?
+
+- Fifteen intervals
+- Four intervals
+
+<details>
+<summary>Check this step</summary>
+
+Four intervals
+
+Fifteen is the minutes per interval. Four such intervals fill the hour.
+
+</details>
+
+What assumption lets us repeat the first quarter hour?
+
+- The pump keeps the same rate
+- The pump stops after each gallon for an unknown time
+
+<details>
+<summary>Check this step</summary>
+
+The pump keeps the same rate
+
+A constant rate gives equal volumes in equal times. Without that assumption one interval cannot predict the rest.
+
+</details>
+
+<a name="course-ks3-grade-7-investigate-a-school-fundraiser-lesson-2"></a>
+### 2. Test a donation rule
+
+A proportional rule has a constant amount per item and gives zero at zero items. A fixed starting donation changes that relationship.
+
+**Try it**
+
+Which sponsor offers a proportional donation for any number of laps?
+
+- Five dollars plus a dollar per lap
+- Ten dollars for any lap count
+- Two dollars per lap
+
+<details>
+<summary>Give me a hint</summary>
+
+What happens at zero laps, and does the amount per lap stay the same as the lap count changes?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Two dollars per lap. Every lap contributes the same amount and no laps earn zero.
+
+</details>
+
+**Explain your thinking**
+
+Make a table for zero, one and four laps for each rule.
+
+**Try it in a new situation**
+
+A club charges $8 to join and $2 per visit. Is total cost proportional to visits?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Zero visits still costs eight dollars. The starting fee means total cost is not proportional to visits.
+
+</details>
+
+<details>
+<summary>Why does the starting donation matter?</summary>
+
+Picture a jar with some money already inside. Add a coin each lap. When you double the laps, what happens to the money that was there before you started?
+
+Draw a row of boxes for the laps. Put the starting donation beside the row. If you copy only the row, which part of the donation gets copied?
+
+</details>
+
+**Change one number**
+
+A sponsor starts with $5 and adds $3 per lap. What is the total after four laps?
+
+Make a prediction. What stays the same when you change the number?
+
+<details>
+<summary>Give me a clue</summary>
+
+Compare two laps with four. Which money depends on the lap count?
+
+</details>
+
+<details>
+<summary>Check the calculation</summary>
+
+Four laps add $12 to the starting $5, giving $17. Doubling the two-lap total would count the starting money twice.
+
+</details>
+
+**Try another**
+
+What if the starting donation is $0?
+
+**Check an AI claim**
+
+Fictional AI claim — A bike costs $5 to unlock and $3 per mile. The bill is proportional to miles because every mile adds $3.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- No, doubling one mile to two changes $8 to $11
+- Yes, equal increases are enough
+
+<details>
+<summary>Give me a clue</summary>
+
+Try doubling the distance. What would have to happen to the entire bill?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+No, doubling one mile to two changes $8 to $11
+
+A proportional bill would also double. The unlock charge is paid only once, so the bill goes from $8 to $11 instead of $16.
+
+</details>
+
+<a name="course-ks3-grade-7-investigate-a-school-fundraiser-lesson-3"></a>
+### 3. Estimate a tip
+
+Ten percent is one tenth. Five percent is half of that. Combine them to estimate fifteen percent of a bill.
+
+**Try it**
+
+A team meal costs $40 before tip. How much is a 15% tip?
+
+- $4
+- $46
+- $6
+
+<details>
+<summary>Give me a hint</summary>
+
+What would ten percent cost, and how could you use that to find another five percent?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+$6. Four dollars plus two dollars gives six dollars.
+
+</details>
+
+**Explain your thinking**
+
+Check the result using a decimal multiplier.
+
+**Try it in a new situation**
+
+A $60 backpack is discounted by 15%. What is the new price?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Ten percent is $6 and five percent is $3. Subtract the $9 discount to get $51.
+
+</details>
+
+<details>
+<summary>Why split the percentage?</summary>
+
+Splitting a percentage lets you use easy pieces, like a tenth of the bill. If the bill changes, will a tenth still be worth the same number of dollars?
+
+Draw a bar for the whole bill and mark ten equal parts. One part is ten percent of the bill. Where would you mark five percent on that bar?
+
+</details>
+
+**Change one number**
+
+A group shares a $200 meal. The tip is 18% of the meal price. How much is just the tip?
+
+Make a prediction. What stays the same when you change the number?
+
+<details>
+<summary>Give me a clue</summary>
+
+Find one percent of the meal price first. Does one percent always mean one dollar?
+
+</details>
+
+<details>
+<summary>Check the calculation</summary>
+
+One percent of $200 is $2. Multiply $2 by 18 to get a tip of $36.
+
+</details>
+
+**Try another**
+
+What if the tip is 19%?
+
+What does fifteen percent of the original backpack price represent?
+
+- The amount taken off
+- The price you pay
+
+<details>
+<summary>Check this step</summary>
+
+The amount taken off
+
+The discount tells you the saving. Subtract the saving from the original price to find the sale price.
+
+</details>
+
+What fraction of the original price do you still pay?
+
+- 15 percent
+- 85 percent
+
+<details>
+<summary>Check this step</summary>
+
+85 percent
+
+The 15 percent comes off the whole. The remaining 85 percent is the part you pay.
+
+</details>
+
+<a name="course-ks3-balance-the-theatre-workshop"></a>
+## England · Balance the theatre workshop
+
+Key Stage 3 · Linear equations and algebraic equivalence
+
+<a name="course-ks3-balance-the-theatre-workshop-lesson-1"></a>
+### 1. Keep the equation balanced
+
+A theatre workshop puts three identical packets of clips and five loose clips on one tray. Another tray has twenty clips. The trays hold equal numbers. Write three x plus five equals twenty, where x is the number in one packet. Subtract five from both sides, then divide both sides by three. Each packet holds five clips.
+
+**Try it**
+
+For four x plus seven equals twenty-seven, which step isolates the four equal groups?
+
+- Divide the right by four
+- Subtract seven from both sides
+- Subtract seven from the left only
+
+<details>
+<summary>Give me a hint</summary>
+
+What operation would undo adding the loose seven?
+
+</details>
+
+<details>
+<summary>Why do I have to subtract from both sides?</summary>
+
+Picture the equal trays. If you remove clips from only one, which tray now contains more?
+
+Equal totals stay equal when both lose the same amount. After that, split the matching total into equal groups to find one packet.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Subtract seven from both sides. Subtracting seven from each side leaves four x equals twenty. Dividing both sides by four gives x equals five.
+
+</details>
+
+**Explain your thinking**
+
+Explain to a partner how you would check the result.
+
+**Try it in a new situation**
+
+A prop store has six identical boxes and four loose batteries on one tray. Twenty-eight batteries are on another tray. How many belong in each box if the numbers match? Check your answer with the original inventory.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Take four from both totals. Six boxes now match twenty-four, so each contains four. Six times four plus four is twenty-eight.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI cancels the loose clips on the left and leaves the right side alone.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Assume the loose clips never counted
+- Test whether both totals still match
+
+<details>
+<summary>Give me a clue</summary>
+
+What did each side lose?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Test whether both totals still match
+
+Removing a non-zero amount from just one side changes the difference between the totals.
+
+</details>
+
+<a name="course-ks3-balance-the-theatre-workshop-lesson-2"></a>
+### 2. Expand a whole bracket
+
+Three stage kits each contain one strip of unknown length and an extra two centimetres. If x is the unknown length, the total is three times the bracket x plus two. Opening the three kits gives three x plus six. You can also divide a known total by three before finding x.
+
+**Try it**
+
+Which expanded expression matches four times the bracket x plus three?
+
+- Four x plus seven
+- Four x plus three
+- Four x plus twelve
+
+<details>
+<summary>Give me a hint</summary>
+
+How many kits contain the extra three?
+
+</details>
+
+<details>
+<summary>Why does the number outside brackets multiply both terms?</summary>
+
+Picture two copies of one kit. If each contains three extra pieces, how many extra pieces do the two copies contain together?
+
+The factor repeats the whole bracket. Every term belongs to each copy, even if one term is a subtraction.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Four x plus twelve. Four kits contain four copies of x and four copies of three. The second group contributes twelve.
+
+</details>
+
+**Explain your thinking**
+
+Explain to a partner how you would check the result.
+
+**Try it in a new situation**
+
+A ribbon plan says three times the bracket x minus two gives twenty-one centimetres. Find x by dividing first. Then check by expanding instead.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Dividing gives x minus two equals seven, so x equals nine. Expanding gives three x minus six equals twenty-one. Adding six gives three x equals twenty-seven and division also gives nine.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI writes that two times the bracket x minus four equals two x minus four for all x.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Assume the minus sign protects the four
+- Try substituting a value into both expressions
+
+<details>
+<summary>Give me a clue</summary>
+
+What happens to the removed length in each copy?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Try substituting a value into both expressions
+
+The bracket subtracts four in each group, giving two x minus eight. Substituting zero already shows the expressions differ.
+
+</details>
+
+<a name="course-ks3-balance-the-theatre-workshop-lesson-3"></a>
+### 3. Find an unknown on both sides
+
+Two matching display plans use equal lengths. One has five identical strips and a fixed twelve centimetres. The other has three of the same strips and a fixed twenty-six centimetres. Write five x plus twelve equals three x plus twenty-six. Taking three x away on both sides leaves two x plus twelve equals twenty-six. The strips are seven centimetres each.
+
+**Try it**
+
+For six x plus four equals two x plus twenty, which first step removes the unknown from the right?
+
+- Subtract two from both sides
+- Subtract two x from both sides
+- Subtract two x from the right only
+
+<details>
+<summary>Give me a hint</summary>
+
+Which same strip groups could you remove on both sides?
+
+</details>
+
+<details>
+<summary>Why subtract the same x term from both sides?</summary>
+
+If one strip were three centimetres long, how much length would two whole strips take away?
+
+Subtracting two x removes two copies of the same unknown length. Subtract that same amount on both sides so their difference stays fixed.
+
+</details>
+
+<details>
+<summary>What if the x terms cancel on both sides?</summary>
+
+Compare two theatre workshop plans. Plan A matches if 3x + 6 = 3x + 2. Plan B matches if 4(x + 2) = 4x + 8. Cancel the matching x terms in each equation. How many values of x work for A, then for B? Answer no values, one value or every value for each.
+
+Expand Plan B before removing the matching terms. Once the unknown disappears, only a comparison of fixed lengths remains. Can a different strip length change that comparison? Answer for A, then for B.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Subtract two x from both sides. Both sides lose two x, so the remaining equation is four x plus four equals twenty. Subtract four and divide by four to find x equals four.
+
+</details>
+
+**Explain your thinking**
+
+Explain to a partner how you would check the result.
+
+**Try it in a new situation**
+
+Two stage plans match lengths. The first uses nine identical pieces and a fixed extra two centimetres. The second uses six pieces and a fixed extra twenty centimetres. Find the length of one piece and show a check of both plans.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Remove six pieces from each plan. Three copies plus two equal twenty, so each is six centimetres. The totals are nine times six plus two and six times six plus twenty. Both equal fifty-six.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says subtracting two always cancels the term two x.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Cross off two wherever it occurs
+- Separate two units from two groups of x
+
+<details>
+<summary>Give me a clue</summary>
+
+If x is three, how much is two x?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Separate two units from two groups of x
+
+Two x is a whole product. Subtracting two units does not generally remove it.
+
+</details>
+
+<a name="course-ks3-read-the-park-and-aquarium-logs"></a>
+## US · California · Read the park and aquarium logs
+
+Grade 8 · Define, model and compare functions
+
+<a name="course-ks3-read-the-park-and-aquarium-logs-lesson-1"></a>
+### 1. Check each input in a trail log
+
+A park computer tries to use just a trail’s code as its input and one distance as its output. In a test, Cedar returns two miles and Pine also returns two miles. Repeating an output for different inputs is allowed. If Cedar returns both two and three miles with no other input, the rule fails the one-output test.
+
+Distances returned by the model park computer
+
+| Trail code | Distance in miles |
+| --- | --- |
+| Cedar | 2 |
+| Pine | 2 |
+
+**Try it**
+
+A new log gives Owl and Willow each a distance of one mile. Which additional entry would make the rule fail the one-output test?
+
+- Owl repeats the same distance
+- Owl returns four miles too
+- Willow also returns one mile
+
+<details>
+<summary>Give me a hint</summary>
+
+Compare the distances attached to a single trail code.
+
+</details>
+
+<details>
+<summary>Can two inputs share an output in a function?</summary>
+
+Start at one trail code. How many different distances can you reach from that code alone?
+
+Different codes may lead to the same distance. The rule fails only if one of the inputs has conflicting outputs or no assigned output.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Owl returns four miles too. Owl was already assigned one mile. Giving the same input a second, different distance breaks the rule.
+
+</details>
+
+**Explain your thinking**
+
+Explain to a partner how you would check the result.
+
+**Try it in a new situation**
+
+A maker pairs each drawer number with its handle color. Drawer seven is listed twice, as blue and green. Draw a rule diagram and explain whether adding shelf number as an input could make the records consistent.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+With drawer number alone, two arrows from seven lead to different colors. If two different shelves each have a drawer seven, use shelf and drawer together as the input. Check that each combined input has exactly one color.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says that two trail codes cannot have the same distance in a function.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Check whether any one code has different outputs
+- Reject all repeated distances
+
+<details>
+<summary>Give me a clue</summary>
+
+Do we start with a code or a distance?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Check whether any one code has different outputs
+
+Repeated distances do not break this rule if each trail code has only one distance.
+
+</details>
+
+<a name="course-ks3-read-the-park-and-aquarium-logs-lesson-2"></a>
+### 2. Recover the start of a sensor log
+
+In a sample tank log, volume rises at a constant rate. After two minutes the tank holds eleven gallons. After five minutes it holds twenty gallons. Nine gallons were added in three minutes, or three gallons per minute. Work two minutes backward from the first reading to find five gallons at minute zero.
+
+Steady filling in the sample tank
+
+| Time in minutes | Volume in gallons |
+| --- | --- |
+| 2 | 11 |
+| 5 | 20 |
+
+In the classroom, choose **Plot the readings** and trace a point. On paper, put the first column on the horizontal axis and the second column on the vertical axis. Plot one point per row.
+
+**Try it**
+
+A different tank fills steadily. It holds fourteen gallons at minute two and thirty gallons at minute six. Which number is the starting volume?
+
+- Four gallons
+- Fourteen gallons
+- Six gallons
+
+<details>
+<summary>Give me a hint</summary>
+
+How much water entered before the first reading?
+
+</details>
+
+<details>
+<summary>Is the first reading always the initial value?</summary>
+
+Look at the time beside the first reading. How long had the tank already been filling?
+
+The initial value is the reading at minute zero. For a constant filling rate, work back one equal step per elapsed minute from the first reading.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Six gallons. The gain is sixteen gallons over four minutes. Two minutes of filling add eight gallons. Subtract eight from fourteen to find six gallons at time zero.
+
+</details>
+
+**Explain your thinking**
+
+Explain to a partner how you would check the result.
+
+**Try it in a new situation**
+
+A different tank holds twenty-one gallons at minute two and thirty-three at minute six. If it fills steadily, write a rule using t for minutes. Explain how you would check both readings with your rule.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The tank added twelve gallons in four minutes, or three per minute. At minute zero it held fifteen gallons. The volume rule is fifteen plus three times t. It gives twenty-one at two and thirty-three at six.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says the first sensor reading must be the starting volume even though the clock reads two minutes.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Check what the rule predicts at minute zero
+- Treat the first row as minute zero
+
+<details>
+<summary>Give me a clue</summary>
+
+Did the log begin when filling began?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Check what the rule predicts at minute zero
+
+The first measured output includes the water added during the first two minutes. The initial value is the output when the input is zero.
+
+</details>
+
+<a name="course-ks3-read-the-park-and-aquarium-logs-lesson-3"></a>
+### 3. Compare two sensors fairly
+
+For two model aquariums, sensor A reports ten gallons at minute one and sixteen gallons at minute four. Sensor B follows the rule eight plus three times the minutes. A gains six in three minutes, or two per minute. B gains three per minute. Comparing first readings is different from comparing the rate.
+
+Readings from sensor A
+
+| Time in minutes | Volume in gallons |
+| --- | --- |
+| 1 | 10 |
+| 4 | 16 |
+
+In the classroom, choose **Plot the readings** and trace a point. On paper, put the first column on the horizontal axis and the second column on the vertical axis. Plot one point per row.
+
+**Try it**
+
+In a new comparison, sensor A reads twenty-one gallons at minute two and twenty-seven at minute five. Sensor B uses five plus four times the minutes. Which sensor describes a faster increase?
+
+- Both sensors show the same rate
+- Sensor A
+- Sensor B
+
+<details>
+<summary>Give me a hint</summary>
+
+Read the coefficient of time for B and divide the change in A by the time gap.
+
+</details>
+
+<details>
+<summary>Does a higher first reading mean a faster rate?</summary>
+
+Imagine a nearly full tank gaining slowly and an empty tank gaining quickly. Which reading would show how fast each one fills?
+
+The starting amount can be higher even if the rate is lower. Compare changes per minute to compare speeds.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Sensor B. Sensor A gains two gallons per minute. Sensor B gains four gallons per minute.
+
+</details>
+
+**Explain your thinking**
+
+Explain to a partner how you would check the result.
+
+**Try it in a new situation**
+
+One tank starts with fifteen gallons and gains two per minute. Another has eleven gallons at minute one and twenty gallons at minute four, increasing steadily. Compare their starting volumes and how fast they fill.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The second tank gains nine gallons in three minutes, or three per minute. It began with eight gallons. The first tank began with more water, and the second fills faster.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says the tank with the highest first reading must fill faster.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Compare gains over equal time intervals
+- Compare only first readings
+
+<details>
+<summary>Give me a clue</summary>
+
+Do those readings tell you what changed per minute?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Compare gains over equal time intervals
+
+The first reading depends on when it was taken, the initial volume and any water added. Rate is the increase in the same time interval.
+
+</details>
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Standard form in calculations
 
 <a name="course-ks4-lesson-1"></a>
 ### 1. Why standard form exists
 
-Standard form writes a number as a x 10^n with 1 &lt;= a &lt; 10, so size lives in the exponent and precision lives in the mantissa. It exists because zeros hide meaning: 0.0000000045 and 4500000000 are both unreadable at a glance, but 4.5 x 10^-9 and 4.5 x 10^9 are instantly comparable. Calculators show it as 4.5E9; the E is not a variable, it means 'times ten to the'.
+For a positive number in standard form, write a coefficient from 1 up to but excluding 10, multiplied by a power of ten. For example, 0.00072 is 7.2 × 10^-4 and 72 000 is 7.2 × 10^4. Move the point back four places in each case to check the direction. A calculator may display the second number as 7.2E4.
 
 **Try it**
 
 Convert 0.0000000045, 4 500 000 000, 602 200 000 000 000 000 000 000 and 0.000 000 000 000 000 000 000 001 to standard form, then read each exponent aloud as an order of magnitude.
+
+<details>
+<summary>Give me a hint</summary>
+
+Move the point until just one non-zero digit is to its left. Count the moves.
+
+Reverse your moves to rebuild the original. Should a number between zero and one have a positive or negative exponent?
+
+</details>
+
+**Check your method**
+
+Which coefficient fits positive standard form?
+
+- 62
+- 6.2
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Imagine placing a decimal point just after the first digit. Which number is already in that range?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+6.2
+
+The coefficient must be at least one and less than ten.
+
+</details>
+
+**Try a new example**
+
+Write 0.062 as 6.2 times a power of ten. Which exponent fits?
+
+- Positive two
+- Negative two
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Should the power of ten shrink the coefficient or enlarge it?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Negative two
+
+Dividing 6.2 by a hundred moves its point two places left.
+
+</details>
 
 <details>
 <summary>Check your thinking</summary>
@@ -479,6 +4770,65 @@ Multiplying adds exponents and multiplies mantissas: (3 x 10^4)(2 x 10^5) = 6 x 
 Compute (4 x 10^7)(5 x 10^-3), (8 x 10^6)/(2 x 10^-2), and 7 x 10^5 + 6 x 10^4, renormalising each. Then explain in one sentence why adding exponents during addition would be wrong.
 
 <details>
+<summary>Give me a hint</summary>
+
+Circle the operation sign in each expression before touching the exponents.
+
+For a sum, rename both quantities in the same units. For division, check the sign when subtracting a negative exponent.
+
+</details>
+
+**Check your method**
+
+To add two numbers in standard form, what needs to match first?
+
+- Powers of ten
+- Leading digits
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Imagine adding counts of metres and centimetres. What must you convert?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Powers of ten
+
+You can add counts of thousands once both amounts are in thousands.
+
+</details>
+
+**Try a new example**
+
+What is three thousands plus two hundreds in thousands?
+
+- 5 thousand
+- 3.2 thousand
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+How many hundreds would make another whole thousand?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+3.2 thousand
+
+Two hundreds are two tenths of a thousand.
+
+</details>
+
+<details>
 <summary>Check your thinking</summary>
 
 2 x 10^5, 4 x 10^8, 7.6 x 10^5. Adding exponents would multiply the numbers instead of summing them; addition needs a common power of ten, exactly like common denominators for fractions.
@@ -488,16 +4838,75 @@ Compute (4 x 10^7)(5 x 10^-3), (8 x 10^6)/(2 x 10^-2), and 7 x 10^5 + 6 x 10^4, 
 <a name="course-ks4-lesson-3"></a>
 ### 3. Standard form with units and sanity checks
 
-Real quantities carry units, and standard form keeps them honest: a light-year is 9.46 x 10^15 m, a red blood cell is about 7 x 10^-6 m across. Before trusting a calculator answer, estimate the exponent by rounding mantissas to one digit; if the estimate and the display disagree by more than one power of ten, a key was mispressed. The exponent estimate is your safety net, not an optional extra.
+Put units beside every factor. To estimate the width of ten cells, each about 7 × 10^-6 m across, multiply their width by ten. The result should be near 10^-4 m. A big discrepancy is a reason to check units, assumptions and calculator input. A similar exponent alone cannot prove the answer.
 
 **Try it**
 
 Estimate then compute the number of seconds in 80 years (use 3.156 x 10^7 s per year) and the number of 7 x 10^-6 m cells laid end to end across 1 m. Compare estimate and computed exponent each time.
 
 <details>
+<summary>Give me a hint</summary>
+
+Write each conversion as a fraction so the unwanted units cancel.
+
+Check whether the result counts seconds or cells. Put the full cell width in brackets when dividing.
+
+</details>
+
+**Check your method**
+
+To find how many tiles fit along a line, which ratio works?
+
+- Tile width over line length
+- Line length over tile width
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Imagine laying a very narrow tile along a long line. Should the count be below one?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Line length over tile width
+
+A tile narrower than the line should fit more than once.
+
+</details>
+
+**Try a new example**
+
+How many widths of 0.002 m fit in 1 m?
+
+- 500
+- 50
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Convert both lengths to millimetres before dividing.
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+500
+
+Two millimetres fit into a thousand millimetres five hundred times.
+
+</details>
+
+<details>
 <summary>Check your thinking</summary>
 
-Seconds: about 2.5 x 10^9 (80 x 3.156 x 10^7 = 2.5248 x 10^9). Cells: about 1.4 x 10^5 (1 / 7 x 10^-6 = 1.42857 x 10^5). Estimates match computed exponents, confirming no miskeyed power.
+Time is 80 × 3.156 × 10^7 s = 2.5248 × 10^9 s, close to 80 × 3 × 10^7 s. Cell count is 1 m ÷ (7 × 10^-6 m) ≈ 1.43 × 10^5, close to 1 m ÷ (10^-5 m). Only whole cells fit, so this model gives 142 857 complete cells.
 
 </details>
 
@@ -514,25 +4923,143 @@ Two quantities differ by one order of magnitude when one is about ten times the 
 Estimate the number of heartbeats in a human lifetime: state beats per minute, minutes per year and years, round each to one significant figure, and give the answer as a power of ten with your assumptions listed.
 
 <details>
+<summary>Give me a hint</summary>
+
+Start with an assumed rate and a lifespan. What connects minutes and years?
+
+Cancel minutes and years in your product. Try changing just the rate and see how the estimate moves.
+
+</details>
+
+**Check your method**
+
+Which cancels minutes in beats per minute to give beats per year?
+
+- Years per minute
+- Minutes per year
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Write beats over minutes. Where must minutes appear in the next fraction?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Minutes per year
+
+Minutes must appear on top to cancel the minutes underneath.
+
+</details>
+
+**Try a new example**
+
+At a fixed rate, how does doubling the time change the total?
+
+- It doubles
+- It quadruples
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Which changes here, the rate, the duration or both?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+It doubles
+
+Only one factor changed. The rate stayed fixed.
+
+</details>
+
+<details>
 <summary>Check your thinking</summary>
 
-About 70/min x 5 x 10^5 min/yr x 80 yr = 2.8 x 10^9, so a few billion, order 10^9. Assumptions are listed and each rounded value is within a factor of two of reality.
+For an illustrative average of 70 beats per minute over 80 years, use about 5 × 10^5 minutes per year. Multiplying gives 2.8 × 10^9 beats, a few billion. Real rates and lifespans vary. How sensitive is your result to each assumption?
 
 </details>
 
 <a name="course-ks4-orders-of-magnitude-and-estimates-lesson-2"></a>
 ### 2. Sanity-check headlines and claims
 
-Large-number claims fail sanity checks constantly: 'a million pounds per second' is 3.15 x 10^13 per year, more than most national budgets; 'a billion grains of sand on one beach' is plausible, 'a billion beaches' grain-count on one beach' is not. Convert the claim into a familiar bundle, compare with a known quantity, and name the assumption that would have to be true for the claim to hold.
+A rate only makes sense with a time interval. At £2 each minute for an hour, the total is £120. A comparison also needs matching units. A shop with 20 copies each of five different titles holds 100 books, even though its catalogue lists just five titles.
 
 **Try it**
 
 Sanity-check two claims: a person spending £1 000 every second for a year, and a library holding 10^12 books. Compute the yearly spend and compare the book count with world publishing output (about 10^6 new titles per year, order of magnitude).
 
 <details>
+<summary>Give me a hint</summary>
+
+Turn the spending rate into a yearly total. For books, separate titles from copies.
+
+Ask what you would need to know about duplicate copies before drawing a conclusion from a count of titles.
+
+</details>
+
+**Check your method**
+
+Does counting new titles tell you how many physical copies were printed?
+
+- No
+- Yes
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Imagine two shops selling the same title. Could they each have a copy?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+No
+
+One title might be printed many times.
+
+</details>
+
+**Try a new example**
+
+A publisher prints 300 copies of each of 20 titles. How many books is that?
+
+- 6 000
+- 320
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Draw one box for each title. Does every box hold a full set of copies?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+6 000
+
+Each title contributes a whole group of 300 copies.
+
+</details>
+
+<details>
 <summary>Check your thinking</summary>
 
-Spend: 1000 x 3.156 x 10^7 = 3.156 x 10^10 pounds per year, tens of billions, implausible for a person. Books: 10^12 is a million years of world publishing at 10^6/yr, implausible for one library; both verdicts name the comparison quantity.
+At £1000 per second for about 3.156 × 10^7 seconds, one year costs about £3.156 × 10^10. Compare that with the person’s available funds. If every book were a different title, 10^12 titles at 10^6 new titles per year would take a million years at that rate. Multiple copies per title change the comparison. Ask for the catalogue and shelf capacity.
 
 </details>
 
@@ -546,9 +5073,68 @@ Most Fermi problems reduce to area times density, volume times packing, or rate 
 Estimate the number of people in a 100 m x 50 m field at 2 people per square metre, and the time to download 5 x 10^10 bytes at 2 x 10^7 bytes per second. Give both as orders of magnitude with the decomposition named.
 
 <details>
+<summary>Give me a hint</summary>
+
+Label the area and the download size with their units.
+
+Try multiplying or dividing by each rate. Which operation leaves people in one calculation and seconds in the other?
+
+</details>
+
+**Check your method**
+
+To get seconds from bytes, what do you do with bytes per second?
+
+- Multiply by the rate
+- Divide by the rate
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Which operation leaves seconds after the two byte units cancel?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Divide by the rate
+
+Dividing cancels bytes and brings seconds to the top.
+
+</details>
+
+**Try a new example**
+
+At the same file size, how does twice the speed change the time?
+
+- It halves
+- It doubles
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Picture two identical files arriving together in the time one used to take.
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+It halves
+
+Twice as many bytes arrive each second, so fewer seconds are needed.
+
+</details>
+
+<details>
 <summary>Check your thinking</summary>
 
-Crowd: 5 x 10^3 m^2 x 2 = 1 x 10^4 people, order 10^4. Download: 5 x 10^10 / 2 x 10^7 = 2.5 x 10^3 s, about 42 minutes, order 10^3 seconds. Decompositions are area-times-density and size-divided-by-rate.
+Crowd: 5 x 10^3 m^2 x 2 = 1 x 10^4 people, order 10^4. Download: (5 x 10^10) / (2 x 10^7) = 2.5 x 10^3 s, about 42 minutes, order 10^3 seconds. Decompositions are area-times-density and size-divided-by-rate.
 
 </details>
 
@@ -654,6 +5240,1362 @@ P(two green) = 4/10 × 3/9 = 12/90 = 2/15. P(one of each) = P(GY) + P(YG) = 4/10
 
 </details>
 
+<a name="course-ks4-key-stage-4-audit-a-sports-club-survey"></a>
+## England · Key Stage 4 · Audit a sports club survey
+
+Statistics · sampling, averages and scatter graphs
+
+<a name="course-ks4-key-stage-4-audit-a-sports-club-survey-lesson-1"></a>
+### 1. Who gets a voice?
+
+A survey at the swimming pool is likely to reach swimmers. A random sample from a complete membership list gives every member a chance of selection.
+
+**Try it**
+
+Which approach best estimates the favourite sport of all club members?
+
+- Ask only the captains
+- Ask the first hundred footballers
+- Randomly select from the full register
+
+<details>
+<summary>Give me a hint</summary>
+
+Which selection method gives a chance to members who rarely visit the club?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Randomly select from the full register. Members who rarely attend still have a chance to respond.
+
+</details>
+
+**Explain your thinking**
+
+Name a source of bias that remains if many selected members decline.
+
+**Try it in a new situation**
+
+A school wants lunch feedback from all pupils. Why might a queue survey miss important views? Suggest an improvement.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Pupils bringing lunch may never join the queue. Sample across the school register and invite those pupils too.
+
+</details>
+
+<details>
+<summary>Why does the survey location matter?</summary>
+
+Think about a member who plays only badminton. How often might a person standing beside the pool meet them?
+
+Picture two doors into the club. Interview everyone at just one door. Would interviewing for longer help you meet people who always use the other entrance?
+
+</details>
+
+**Change one number**
+
+A club has 25 members. We ask 11 different members at the pool. All choose swimming. What percentage of all members have told us they prefer swimming?
+
+Make a prediction. What stays the same when you change the number?
+
+<details>
+<summary>Give me a clue</summary>
+
+Which group is the denominator, the respondents or the whole club?
+
+</details>
+
+<details>
+<summary>Check the calculation</summary>
+
+Each member represents 4% of the club. We know the views of 11 members, or 44%. The other 14 views are unknown.
+
+</details>
+
+**Which conclusion can you defend?**
+
+Two fictional AI replies use the same information. Choose one, then test it before deciding whether to keep your choice.
+
+- Swimming already has a majority because the replies were unanimous.
+- We cannot yet tell whether a majority prefers swimming.
+
+Which check would help you decide?
+
+- Check the count if every missing member disagrees
+- Use only the percentage among respondents
+
+<details>
+<summary>Give me a clue</summary>
+
+Who was never asked?
+
+</details>
+
+<details>
+<summary>Compare your conclusion</summary>
+
+Check the count if every missing member disagrees.
+
+A majority needs at least 13 of the 25 votes. The unknown votes could put swimming either side of that threshold.
+
+We cannot yet tell whether a majority prefers swimming.
+
+</details>
+
+**Try another**
+
+What if we ask 12 members?
+
+**Check an AI claim**
+
+Fictional AI claim — Asking every member of the orchestra will tell us what the whole school thinks about music lessons.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Everyone in the chosen group was asked, so it is fair
+- Some pupils have no chance to answer
+
+<details>
+<summary>Give me a clue</summary>
+
+Imagine a pupil who wanted to join but could not attend rehearsals.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Some pupils have no chance to answer
+
+A complete count of orchestra members still leaves out other pupils. Sample across the school and include people who do not play.
+
+</details>
+
+<a name="course-ks4-key-stage-4-audit-a-sports-club-survey-lesson-2"></a>
+### 2. A typical session
+
+The mean uses every value. The median is the middle of the ordered list. A single very long session can shift one much more than the other.
+
+**Try it**
+
+Four sessions lasted 20, 22, 24 and 90 minutes. Find the median.
+
+- 22 minutes
+- 23 minutes
+- 39 minutes
+
+<details>
+<summary>Give me a hint</summary>
+
+Which two times are in the centre of the ordered list, and what value is halfway between them?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+23 minutes. Average the two central times, twenty-two and twenty-four.
+
+</details>
+
+**Explain your thinking**
+
+Replace ninety with fifty. Which average stays fixed?
+
+**Try it in a new situation**
+
+Five waiting times are 9, 2, 12, 5 and 6 minutes. Find the median, then replace 12 with 60. Does it change?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+In order they are 2, 5, 6, 9 and 12. Six stays in the middle when the largest time increases.
+
+</details>
+
+<details>
+<summary>Why put the times in order?</summary>
+
+Imagine a line of people arranged by height. Swapping the shortest and tallest people for others even further from the centre would change the total height. Would it change who stands in the centre?
+
+Write a time on each of four cards. Sort them, then slide the outer cards away together. Where is the halfway point between the cards left behind?
+
+</details>
+
+**Change one number**
+
+Four sessions lasted 4, 8, 12 and 7 minutes in that order. What is the median?
+
+Make a prediction. What stays the same when you change the number?
+
+<details>
+<summary>Give me a clue</summary>
+
+Sort the times first. Remove one from each end. Where is the centre of what remains?
+
+</details>
+
+<details>
+<summary>Check the calculation</summary>
+
+In order the times are 4, 7, 8, 12. Halfway between 7 and 8 is 7.5 minutes.
+
+</details>
+
+**Which conclusion can you defend?**
+
+Two fictional AI replies use the same information. Choose one, then test it before deciding whether to keep your choice.
+
+- Replacing one longest session with 30 minutes increases the median.
+- Replacing one longest session with 30 minutes leaves the median unchanged.
+
+Which check would help you decide?
+
+- Compare the central positions after sorting again
+- Compare the sums of all four times
+
+<details>
+<summary>Give me a clue</summary>
+
+Which position in the ordered list would change?
+
+</details>
+
+<details>
+<summary>Compare your conclusion</summary>
+
+Compare the central positions after sorting again.
+
+Only the final entry changes. The central pair stays at 7 and 8. The mean increases because the sum increases.
+
+Replacing one longest session with 30 minutes leaves the median unchanged.
+
+</details>
+
+**Try another**
+
+What if the last session lasts 8 minutes?
+
+**Check an AI claim**
+
+Fictional AI claim — Changing 8 to 80 in the list 1, 3, 4, 8, 9 leaves the median unchanged.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- No, the biggest number raises the median
+- Yes, the third value is still 4 after sorting
+
+<details>
+<summary>Give me a clue</summary>
+
+Put the new values in order before picking the middle one.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Yes, the third value is still 4 after sorting
+
+The new order is 1, 3, 4, 9, 80. Changing a value above the middle has left the middle position unchanged here.
+
+</details>
+
+<a name="course-ks4-key-stage-4-audit-a-sports-club-survey-lesson-3"></a>
+### 3. Read a relationship
+
+A scatter graph places two measurements for each person at one point. A rising pattern shows positive association. Other factors may affect both measurements.
+
+Eight runners on a training day (fictional data)
+
+| Training time (minutes) | Distance run (km) |
+| --- | --- |
+| 10 | 1 |
+| 15 | 2 |
+| 20 | 3 |
+| 25 | 3 |
+| 30 | 4 |
+| 35 | 5 |
+| 40 | 2 |
+| 40 | 6 |
+
+**Try it**
+
+Each point represents one runner. Which conclusion does this graph support?
+
+- Distance determines training time
+- Longer sessions tend to go with greater distances
+- More training guarantees success
+
+<details>
+<summary>Give me a hint</summary>
+
+What pattern can you describe without assuming one variable causes the other?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Longer sessions tend to go with greater distances. The pattern describes this group without claiming a cause.
+
+</details>
+
+**Explain your thinking**
+
+Describe one unusual point and a sensible question to ask about it.
+
+**Try it in a new situation**
+
+Ice cream sales and beach visits rise together. Give one reason why sales might not cause beach visits.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Hot weather could increase both. The association alone cannot establish which factor causes another.
+
+</details>
+
+<details>
+<summary>Does a pattern prove a cause?</summary>
+
+Two measurements can move together. Think about sales of umbrellas and wet shoes. Would selling more umbrellas make shoes wet?
+
+Imagine comparing people who chose different training schedules. Did they start with the same experience and the same time to practise?
+
+</details>
+
+**Change one number**
+
+Three runners trained for 2, 4 and 6 hours. Their scores were 5, 9 and 8 points respectively. Does the score rise at both steps?
+
+Make a prediction. What stays the same when you change the number?
+
+<details>
+<summary>Give me a clue</summary>
+
+Compare the first pair of scores, then the second pair. A tie is not a rise.
+
+</details>
+
+<details>
+<summary>Check the calculation</summary>
+
+The score rises from 5 to 9. From 9 to 8 it falls.
+
+</details>
+
+**Which conclusion can you defend?**
+
+Two fictional AI replies use the same information. Choose one, then test it before deciding whether to keep your choice.
+
+- The first two scores prove two more hours of training will add four points for any runner.
+- These scores alone cannot tell us the effect of extra training on one runner.
+
+Which check would help you decide?
+
+- Check whose scores were compared and what else differed
+- Use the first two points to predict a gain for everyone
+
+<details>
+<summary>Give me a clue</summary>
+
+Did anyone measure the same runner both before and after extra training?
+
+</details>
+
+<details>
+<summary>Compare your conclusion</summary>
+
+Check whose scores were compared and what else differed.
+
+Each point describes a different person. Experience or coaching could also affect the scores. This comparison cannot isolate a cause.
+
+These scores alone cannot tell us the effect of extra training on one runner.
+
+</details>
+
+**Try another**
+
+What if the last score is 9 points?
+
+**Check an AI claim**
+
+Fictional AI claim — On rainy days umbrella sales and bus journeys both rise. Buying umbrellas must cause people to ride buses.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Rain could influence both choices
+- Two rising totals prove one caused the other
+
+<details>
+<summary>Give me a clue</summary>
+
+Think of a commuter who already owns an umbrella. Why might they still take the bus?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Rain could influence both choices
+
+Rain can make people buy umbrellas and also discourage walking. The two totals alone cannot separate those explanations.
+
+</details>
+
+<a name="course-ks4-high-school-build-a-bike-rental-model"></a>
+## US · California · High school · Build a bike rental model
+
+California F-LE.2, F-IF.6 and A-REI.6 · linear models
+
+<a name="course-ks4-high-school-build-a-bike-rental-model-lesson-1"></a>
+### 1. Write the rule
+
+A rental starts with an unlock fee. A fixed charge is added for each whole hour. On a graph the starting fee is the height at zero hours.
+
+**Try it**
+
+The unlock fee is $3 and the hourly charge is $5. Which rule gives the cost for h hours?
+
+- 3 + 5h
+- 5 + 3h
+- 8h
+
+<details>
+<summary>Give me a hint</summary>
+
+Which part of the bill is due at zero hours, and which part repeats every hour?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+3 + 5h. The constant three is charged once. Five repeats for every hour.
+
+</details>
+
+**Explain your thinking**
+
+Sketch the points for zero, one and two hours.
+
+**Try it in a new situation**
+
+A kayak costs $7 to launch and $4 per hour. Write a cost rule and check it at three hours.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The cost is 7 + 4h dollars. At three hours the fee plus twelve dollars gives $19.
+
+</details>
+
+<details>
+<summary>Why isn’t the fee multiplied?</summary>
+
+Imagine the bike is unlocked but the clock has yet to tick. Which part of your bill is already there?
+
+Sketch a receipt with a line for opening the lock and a line for each hour. When another hour passes, what would you add to the receipt?
+
+</details>
+
+**Change one number**
+
+A bike costs $7 to unlock plus $4 per whole hour. What does a three-hour ride cost?
+
+Make a prediction. What stays the same when you change the number?
+
+<details>
+<summary>Give me a clue</summary>
+
+Count the unlocks and the hours separately.
+
+</details>
+
+<details>
+<summary>Check the calculation</summary>
+
+The three hours cost $12. Add the $7 fee once for a total of $19.
+
+</details>
+
+**Which conclusion can you defend?**
+
+Two fictional AI replies use the same information. Choose one, then test it before deciding whether to keep your choice.
+
+- Adding one more hour to the same ride adds $11.
+- Adding one more hour to the same ride adds $4.
+
+Which check would help you decide?
+
+- Compare the bills at three and four hours
+- Treat the extra hour as a new ride
+
+<details>
+<summary>Give me a clue</summary>
+
+Would the rider need to unlock the same bike again?
+
+</details>
+
+<details>
+<summary>Compare your conclusion</summary>
+
+Compare the bills at three and four hours.
+
+The total changes from $19 to $23. Both bills include one unlock, so the difference is $4.
+
+Adding one more hour to the same ride adds $4.
+
+</details>
+
+**Try another**
+
+What if the unlock fee is $8?
+
+**Check an AI claim**
+
+Fictional AI claim — A studio charges $6 per visit plus $2 per hour. For one visit of h hours the cost is 6 + 2h dollars.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- No, multiply the entire $8 by the hours
+- Yes, one visit adds the fixed $6 once
+
+<details>
+<summary>Give me a clue</summary>
+
+Compare a one-hour visit with a two-hour visit. Which charge repeats?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Yes, one visit adds the fixed $6 once
+
+The bills are $8 and $10. Only the hourly part repeats. Multiplying $8 by two would also charge for a second visit.
+
+</details>
+
+<a name="course-ks4-high-school-build-a-bike-rental-model-lesson-2"></a>
+### 2. Recover a rate
+
+A linear rate is change in cost divided by change in hours. Between one and four hours there are three hour-long intervals.
+
+**Try it**
+
+Another rental costs $9 for two hours and $21 for five hours. What is its hourly rate?
+
+- $12 per hour
+- $4 per hour
+- $4.50 per hour
+
+<details>
+<summary>Give me a hint</summary>
+
+How much did the bill change between the two readings, and how many hours passed?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+$4 per hour. Twelve dollars of change over three hours gives four per hour.
+
+</details>
+
+**Explain your thinking**
+
+Find the starting fee and check both prices.
+
+**Try it in a new situation**
+
+A garage charges $11 for two hours and $23 for six. Assuming a linear rule, find the hourly rate and starting fee.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The cost increases by $12 over four hours, or $3 per hour. Two hours cost $6 in time charges, leaving a $5 starting fee.
+
+</details>
+
+<details>
+<summary>Why use the change in cost?</summary>
+
+Put the shorter receipt over the longer one. Cover the charges they have in common. How much extra time does the uncovered part pay for?
+
+Draw a clock mark at every whole hour. Compare a rental ending at noon with one ending at two. How many gaps lie between those marks?
+
+</details>
+
+**Change one number**
+
+The same linear rental plan costs $20 for two hours and $32 for four hours. What is the hourly rate?
+
+Make a prediction. What stays the same when you change the number?
+
+<details>
+<summary>Give me a clue</summary>
+
+How many extra hours does the difference between the bills cover?
+
+</details>
+
+<details>
+<summary>Check the calculation</summary>
+
+The bill rises by $12 over two hours. Divide by two to get $6 per hour.
+
+</details>
+
+**Which conclusion can you defend?**
+
+Two fictional AI replies use the same information. Choose one, then test it before deciding whether to keep your choice.
+
+- At six hours the plan costs $44.
+- At six hours the plan costs $56.
+
+Which check would help you decide?
+
+- Add another two-hour increase to the four-hour bill
+- Add the whole increase for each extra hour
+
+<details>
+<summary>Give me a clue</summary>
+
+How long did it take for the bill to rise by that much?
+
+</details>
+
+<details>
+<summary>Compare your conclusion</summary>
+
+Add another two-hour increase to the four-hour bill.
+
+Two to four and four to six are equal intervals. Each adds $12, so six hours cost $44.
+
+At six hours the plan costs $44.
+
+</details>
+
+**Try another**
+
+What if the bill rises by $13?
+
+**Check an AI claim**
+
+Fictional AI claim — A linear printing bill is $9 for 20 pages and $13 for 40 pages. Each extra page costs 20 cents.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- No, divide $9 by 20 for the extra page cost
+- Yes, $4 more buys 20 extra pages
+
+<details>
+<summary>Give me a clue</summary>
+
+Which two changes isolate the cost of extra pages?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Yes, $4 more buys 20 extra pages
+
+Subtracting the bills removes any fixed charge. Four dollars divided by twenty pages gives twenty cents per extra page.
+
+</details>
+
+<a name="course-ks4-high-school-build-a-bike-rental-model-lesson-3"></a>
+### 3. Choose a plan
+
+Two straight lines intersect where both plans cost the same. After that point the plan with the smaller hourly rate grows more slowly.
+
+**Try it**
+
+Plan A costs 3 + 5h dollars. Plan B costs 9 + 3h dollars. When are they equal?
+
+- 2 hours
+- 3 hours
+- 6 hours
+
+<details>
+<summary>Give me a hint</summary>
+
+What is the initial gap between the plans, and by how much does it shrink each hour?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+3 hours. At three hours each costs eighteen dollars.
+
+</details>
+
+**Explain your thinking**
+
+Which plan would you choose for four hours and why?
+
+**Try it in a new situation**
+
+Plan C costs 2 + 6h dollars. Plan D costs 14 + 3h dollars. When do they cost the same, and which is cheaper after that?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The initial $12 gap closes by $3 each hour. After four hours both cost $26. Plan D then grows more slowly.
+
+</details>
+
+<details>
+<summary>Can the cheaper plan change?</summary>
+
+A small starting charge gives one plan a head start. A slower increase can let the other catch up. What would you compare at the end of a ride?
+
+Picture two stacks of coins. One starts taller, but you add more coins to the shorter stack each hour. When could the lead change?
+
+</details>
+
+**Change one number**
+
+Plan A starts at $6 and adds $4 per hour. Plan B starts at $18 and adds $2 per hour. Compare the totals at 5 hours.
+
+Make a prediction. What stays the same when you change the number?
+
+<details>
+<summary>Give me a clue</summary>
+
+Calculate each total for the same ride length. Include each starting charge once.
+
+</details>
+
+<details>
+<summary>Check the calculation</summary>
+
+At 5 hours Plan A costs $26 and Plan B costs $28.
+
+</details>
+
+**Which conclusion can you defend?**
+
+Two fictional AI replies use the same information. Choose one, then test it before deciding whether to keep your choice.
+
+- After the plans meet at six hours, Plan A becomes cheaper.
+- For every whole hour beyond six hours, Plan B costs less.
+
+Which check would help you decide?
+
+- Choose the smaller starting charge after the tie
+- Compare the extra charge for each hour after the tie
+
+<details>
+<summary>Give me a clue</summary>
+
+Start at the point where the totals match. Which total grows faster?
+
+</details>
+
+<details>
+<summary>Compare your conclusion</summary>
+
+Compare the extra charge for each hour after the tie.
+
+At six hours both cost $30. Each extra hour adds $4 to A and $2 to B, so B stays cheaper.
+
+For every whole hour beyond six hours, Plan B costs less.
+
+</details>
+
+**Try another**
+
+What if we ride for 6 hours?
+
+**Check an AI claim**
+
+Fictional AI claim — A costs 3 + 5h dollars and B costs 9 + 2h dollars. They tie at two hours, so they stay tied after that.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- A rises by more each extra hour
+- An equal bill means equal hourly charges
+
+<details>
+<summary>Give me a clue</summary>
+
+Try just one more hour for each plan.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+A rises by more each extra hour
+
+Both cost $13 at two hours. At three hours A costs $18 and B costs $15. Equal totals at one moment can have different rates.
+
+</details>
+
+<a name="course-ks4-design-a-model-arch"></a>
+## England · Design a model arch
+
+GCSE / Key Stage 4 · Interpret quadratic graphs
+
+<a name="course-ks4-design-a-model-arch-lesson-1"></a>
+### 1. Find where a model arch meets the floor
+
+For a model arch, x is the distance in centimetres from the left foot and h is the height above the floor. For x from 0 to 8, the rule is h = x(8 − x)/2. The table gives sampled points. Plot them with distance across and height up. The graph bends. Its roots are the horizontal coordinates where the height is zero. If a curve also crosses the vertical axis, that point gives the height at x = 0.
+
+Sampled positions on the model arch
+
+| Distance in centimetres | Height in centimetres |
+| --- | --- |
+| 0 | 0 |
+| 2 | 6 |
+| 4 | 8 |
+| 6 | 6 |
+| 8 | 0 |
+
+In the classroom, choose **Plot the readings** and trace a point. On paper, put the first column on the horizontal axis and the second column on the vertical axis. Plot one point per row.
+
+**Try it**
+
+Use the table or your sketch. At what distance from the left foot does the arch meet the floor again?
+
+- Eight centimetres
+- Four centimetres
+- Six centimetres
+
+<details>
+<summary>Give me a hint</summary>
+
+Which column would tell you the arch touches the floor?
+
+</details>
+
+<details>
+<summary>Why is the top of the arch not a root?</summary>
+
+At the top and at a foot, which quantity changes between the two coordinates?
+
+A root is where the output is zero. The top is where the height stops increasing and begins decreasing in this model.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Eight centimetres. At x = 8 the height is zero. The first meeting is at x = 0.
+
+</details>
+
+**Explain your thinking**
+
+Explain what both axes measure before reading an intercept.
+
+**Try it in a new situation**
+
+A different arch has a height of (s − 1)(7 − s) centimetres between s = 1 and s = 7. Where are its feet? Explain how the rule and the graph tell you the same thing.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The first factor is zero at s = 1 and the second at s = 7. These are the horizontal positions of the two feet. On the graph both points have height zero.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says that the maximum height is a root because the graph stops rising there.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Find the largest height in the table
+- Find where height equals zero
+
+<details>
+<summary>Give me a clue</summary>
+
+Can a high point be on the floor line?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Find where height equals zero
+
+A turning point describes a change of direction. A root describes zero height.
+
+</details>
+
+<a name="course-ks4-design-a-model-arch-lesson-2"></a>
+### 2. Locate the crown and read a clearance line
+
+A second model arch is described by h = 16 − (x − 5)², between x = 1 and x = 9, in centimetres. The squared distance from x = 5 is smallest at zero. The crown is at (5, 16). Matching heights on either side have equal horizontal distances from the crown. A horizontal line at a target height shows the two positions that bound the opening at that height.
+
+**Try it**
+
+Sketch the curve and mark a horizontal line at height 12 centimetres. How wide is the opening at that height?
+
+- Four centimetres
+- Twelve centimetres
+- Two centimetres
+
+<details>
+<summary>Give me a hint</summary>
+
+At height 12, are you measuring one side of the opening or the separation between both edges?
+
+</details>
+
+<details>
+<summary>Why are there two positions at the same height?</summary>
+
+Try moving the same distance left and right of the crown. What happens when you square those offsets?
+
+Offsets of opposite sign give the same square. A horizontal line below the crown and above the floor crosses the two sides at matching offsets.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Four centimetres. The height is 12 at x = 3 and x = 7. Their horizontal separation is 4 centimetres.
+
+</details>
+
+**Explain your thinking**
+
+Explain how the position of the crown helps you locate the second edge.
+
+**Try it in a new situation**
+
+A new doorway follows h = 25 − (t − 6)². At height 16 centimetres, find the two edge positions and the width between them.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The square must equal 9, so the offsets from 6 are −3 and +3. The positions are 3 and 9, giving a width of 6 centimetres.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI reports the offset from the middle to one edge as the full width.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Measure between both edges
+- Use a single offset as the full width
+
+<details>
+<summary>Give me a clue</summary>
+
+How many edges bound the clearance line?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Measure between both edges
+
+A single offset is only half the width for this symmetric arch.
+
+</details>
+
+<a name="course-ks4-design-a-model-arch-lesson-3"></a>
+### 3. Check whether a rectangular display will fit
+
+A rectangular display must fit beneath the entire portion of an arch above its horizontal span. In the model h = 16 − (x − 4)², the interval that lies above the floor is 0 ≤ x ≤ 8. From x = 1 to x = 5, the arch is lower at x = 1 than at x = 5. Because the curve increases to its crown and then decreases, the lowest height on that span is at an edge. A physical installation would also need space for tolerances.
+
+**Try it**
+
+A 13-centimetre-high display would occupy x = 2 to x = 6 beneath this arch. Does it fit everywhere in the model?
+
+- The crown guarantees enough room
+- The display is too tall near the edges
+- The feet determine all clearance
+
+<details>
+<summary>Give me a hint</summary>
+
+What heights does the arch offer where the display starts and ends?
+
+</details>
+
+<details>
+<summary>Why is checking the middle not enough?</summary>
+
+Imagine the rectangle has a level top. On a curved arch, will each part of that top have the same space above it?
+
+Check the lower of the two edge heights for this downward arch. Its height cannot be smaller in between those two edges.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+The display is too tall near the edges. The heights at x = 2 and x = 6 are both 12 centimetres. The display needs 13 centimetres at every position.
+
+</details>
+
+**Explain your thinking**
+
+Draw a rectangle that just fits over the same span in the model.
+
+**Try it in a new situation**
+
+Another downward arch follows h = 25 − (x − 5)². A display 17 centimetres high would span x = 4 to x = 8. Identify where the clearance is tightest and decide whether it fits.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The heights are 24 at x = 4 and 16 at x = 8. The right edge is lower and leaves only 16 centimetres, so the 17-centimetre display will not fit.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI approves a display because its height is below the crown.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Approve using the crown alone
+- Test the whole span at the limiting edge
+
+<details>
+<summary>Give me a clue</summary>
+
+Can the height change along the span?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Test the whole span at the limiting edge
+
+The crown is the maximum height. The arch can be lower elsewhere across the display.
+
+</details>
+
+**Make a prediction**
+
+An arch follows h = 30 − (x − 6)². A display 24 centimetres high could span x = 4 to x = 8 or move right to span x = 5 to x = 9. Where will it fit?
+
+- Both positions fit
+- Only the first position fits
+
+<details>
+<summary>Give me a clue</summary>
+
+Compare the heights at the two ends of each span.
+
+</details>
+
+Which comparison would justify your decision for both positions?
+
+- Compare the least clearance in each span with the display height
+- Use the crown height for both positions
+
+<details>
+<summary>Check your prediction</summary>
+
+Only the first position fits
+
+Compare the least clearance in each span with the display height
+
+For this downward arch, the height anywhere between the ends is at least the lower of the two end heights. That lower height is the limiting clearance.
+
+In the first position both ends have height 26 centimetres. After the move, the right end at x = 9 has height 21 centimetres, below the 24 centimetres the display needs.
+
+</details>
+
+<a name="course-ks4-forecast-demand-for-a-community-library"></a>
+## US · California · Forecast demand for a community library
+
+California Algebra I · Compare linear and exponential models
+
+<a name="course-ks4-forecast-demand-for-a-community-library-lesson-1"></a>
+### 1. Distinguish adding from multiplying
+
+A community newsletter tracks two practice lists weekly. One starts with 40 subscribers and gains 10 each week. Its first counts are 40, 50, and 60. The other starts at 40 and grows by a factor of 1.5 each week. Its first counts are 40, 60, and 90. Over equal time intervals, a linear model keeps an absolute change fixed, while an exponential model keeps a multiplicative factor fixed.
+
+Weekly subscriber readings
+
+| Week | Subscribers |
+| --- | --- |
+| 0 | 64 |
+| 1 | 80 |
+| 2 | 100 |
+| 3 | 125 |
+
+In the classroom, choose **Plot the readings** and trace a point. On paper, put the first column on the horizontal axis and the second column on the vertical axis. Plot one point per row.
+
+**Try it**
+
+A third list has 64, 80, 100, and 125 subscribers in consecutive weeks. Does it fit a constant increase in people, a constant percent increase, or neither?
+
+- A constant increase in people
+- A constant percent increase
+- Neither pattern is possible
+
+<details>
+<summary>Give me a hint</summary>
+
+Does the absolute increase from the first to the second count match the next increase?
+
+</details>
+
+<details>
+<summary>Why does a constant percent not add the same amount?</summary>
+
+Take the same fraction of a small count and of a bigger count. Would those two gains match?
+
+The percent is applied to the current count. The base for the same fraction grows, so the number added grows with it.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+A constant percent increase. Each new count is 1.25 times the previous count, while the increases in people are 16, 20, and 25.
+
+</details>
+
+**Explain your thinking**
+
+Explain to a partner why an upward trend is insufficient to select a model.
+
+**Try it in a new situation**
+
+An exhibit records 125, 100, and 80 visits in consecutive weeks. Identify a model supported by those readings, state its weekly factor, and explain whether you can guarantee the next week follows it.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Both ratios are 0.8, giving a model with a 20 percent decrease per week. The differences are −25 and −20. The data support the model over the measured interval. A future count needs testing.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says that any increasing list must follow a linear model.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Choose linear because the numbers rise
+- Compare both differences and ratios
+
+<details>
+<summary>Give me a clue</summary>
+
+Can two rising lists have different patterns?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Compare both differences and ratios
+
+Rising describes a direction. Differences or ratios describe the rate pattern.
+
+</details>
+
+<a name="course-ks4-forecast-demand-for-a-community-library-lesson-2"></a>
+### 2. Recover a missing weekly multiplier
+
+An archive imports images according to a fixed weekly multiplier in a test. It has 9 images at week zero and 36 at week two. The factor of four covers two weeks. A positive fixed weekly multiplier times itself must equal four, so the weekly multiplier is two. At week t the model is N(t) = 9 × 2^t. For t = 2 it gives 9 times 2 squared, or 36.
+
+**Try it**
+
+In another test there are 6 images at week zero and 54 at week two. Find the positive weekly multiplier, write a rule for week t and predict the week-three count.
+
+- Add 24 each week to predict 78
+- Multiply by nine each week to predict 486
+- Multiply by three each week to predict 162
+
+<details>
+<summary>Give me a hint</summary>
+
+How many times does the weekly multiplier act between the two observed weeks?
+
+</details>
+
+<details>
+<summary>Why do I take a square root to find the weekly factor?</summary>
+
+If the unknown weekly factor is m, what expression represents applying it in week one and then again in week two?
+
+Two multiplications by the same positive factor give m squared. Recover m by taking the positive square root of the overall factor.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Multiply by three each week to predict 162. The two-week factor is 54 divided by 6, or 9. The positive square root is 3. The rule is N(t) = 6 × 3^t, so the week-three prediction is 162.
+
+</details>
+
+**Explain your thinking**
+
+Write the rule in words and check your prediction against both known points.
+
+**Try it in a new situation**
+
+A private test index has 160 entries at hour zero and 40 at hour two. If a fixed positive factor models the change, find that hourly factor and predict the count at hour three.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The two-hour factor is 40/160 = 1/4. The hourly factor is 1/2. The third-hour prediction is 20 entries.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says a factor of nine across two weeks means the weekly factor equals nine divided by two.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Split the overall factor into two equal sums
+- Test a factor by multiplying it twice
+
+<details>
+<summary>Give me a clue</summary>
+
+Are weekly factors added or multiplied?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Test a factor by multiplying it twice
+
+Multiplying a proposed factor twice must reproduce the overall ratio.
+
+</details>
+
+**Make a prediction**
+
+A community workshop has 90 sign-ups at week 2 and 720 at week 5. A model uses the same positive factor each week. What does it predict for week 4?
+
+- 360 sign-ups
+- 510 sign-ups
+
+<details>
+<summary>Give me a clue</summary>
+
+Start with the ratio of the two readings. How many equal factors produced it?
+
+</details>
+
+Suppose the recorded count at week 4 was 260. What should you do with the model?
+
+- Keep the rule because it fits the two endpoints
+- Revisit the fixed-factor rule
+
+<details>
+<summary>Check your prediction</summary>
+
+360 sign-ups
+
+Revisit the fixed-factor rule
+
+The middle observation does not match the fixed-factor prediction. Check the readings first. If they are reliable, one exact weekly factor does not fit all three counts.
+
+The ratio is eight across three weekly changes, so the weekly factor is two. Week 4 is two changes after week 2. The model gives 90, then 180, then 360.
+
+</details>
+
+<a name="course-ks4-forecast-demand-for-a-community-library-lesson-3"></a>
+### 3. Explain a forecast and its limits
+
+A library compares two models of weekly reservation requests. In L(t) = 20 + 20t, the first 20 is the predicted count in week zero and the coefficient of t is the twenty requests added at each step. A second model starts at the same count and doubles each week. The library can serve at most 150 reservations in a week. Distinguish a prediction of requests from the number the library can actually serve.
+
+**Try it**
+
+The doubling model predicts 160 requests in week three. What does that result allow the library to conclude when only 150 reservations can be served?
+
+- Demand could exceed capacity in that model
+- Demand must stop at 150
+- The library will serve 160
+
+<details>
+<summary>Give me a hint</summary>
+
+Which number describes the model and which describes a limit on service?
+
+</details>
+
+<details>
+<summary>Why can the forecast exceed capacity?</summary>
+
+If all slots fill, what happens to someone who still wants a reservation? Which quantity would miss that person?
+
+Capacity caps how many can be served. A demand forecast refers to requests or potential requests, which may exceed that limit.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Demand could exceed capacity in that model. A prediction of 160 exceeds the capacity of 150. It does not establish the actual demand or how many the library will serve.
+
+</details>
+
+**Explain your thinking**
+
+Describe a measurement that could tell the library whether the demand forecast fits.
+
+**Try it in a new situation**
+
+A seed swap predicts that storage demand doubles monthly from 12 crates. Its current rack can hold 40. When does the model first predict more than the rack’s capacity, and what evidence would help check that forecast?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The sequence is 12 at month zero, 24 at month one, and 48 at month two. The first predicted shortage is at month two. Record actual crate requests, including any left waiting for space, to test the forecast.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says the number of completed reservations will keep doubling even if the library never adds more spaces.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Accept the model beyond capacity without checking
+- Check whether the assumed rule remains plausible at capacity
+
+<details>
+<summary>Give me a clue</summary>
+
+What physical constraint would a doubling of completed reservations violate?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Check whether the assumed rule remains plausible at capacity
+
+With finite capacity, the historical pattern of completions cannot keep increasing without bound.
+
+</details>
+
 <a name="course-post16"></a>
 ## Post-16 · Named giants and combinatorial explosion
 
@@ -667,6 +6609,65 @@ Shuffling a 52-card deck has 52! outcomes, about 8.07 x 10^67; 100! is about 9.3
 Compute 10!, 20! and the ratio 20!/10! as powers of ten (use a calculator or Stirling's approximation). Then state how many times more work 21 items cost than 20, and 52 items than 51.
 
 <details>
+<summary>Give me a hint</summary>
+
+Expand a factorial into factors. Which factors cancel in a ratio?
+
+Write the larger factorial as the smaller one times the leftover factors. What survives for consecutive inputs?
+
+</details>
+
+**Check your method**
+
+What changes from five factorial to six factorial?
+
+- Multiply by six
+- Add six
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Write both products out. What does the extra factor do to the old product?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Multiply by six
+
+Every earlier factor stays in the product and one new factor joins it.
+
+</details>
+
+**Try a new example**
+
+What is nine factorial divided by seven factorial?
+
+- Seventy-two
+- Two
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Strike out the common factors from one through seven. What remains?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Seventy-two
+
+After cancellation the factors eight and nine remain.
+
+</details>
+
+<details>
 <summary>Check your thinking</summary>
 
 10! = 3.63 x 10^6, 20! = 2.43 x 10^18, ratio about 6.7 x 10^11. One more item costs a factor of 21 at 20 items and 52 at 51 items; the multiplier grows with the problem, which is the explosion.
@@ -676,32 +6677,150 @@ Compute 10!, 20! and the ratio 20!/10! as powers of ten (use a calculator or Sti
 <a name="course-post16-lesson-2"></a>
 ### 2. Googol, googolplex and honest limits
 
-A googol is 10^100, already more than the estimated 10^80 atoms in the observable universe. A googolplex is 10^googol, a 1 followed by a googol zeros: writing its digits would need more space than the universe contains particles. Graham's number, from a Ramsey-theory proof, is so far beyond a googolplex that even the number of digits in it is unknowably large. Named giants are useful as boundaries: they mark where physical representation ends and pure notation begins.
+A googol is 10^100. A googolplex is ten raised to a googol. Compact notation lets us specify a number even when listing every digit would be impractical. Graham’s number is another example of a finite integer described using a short recursive rule.
 
 **Try it**
 
-Compare a googol with the atom estimate 10^80 as a ratio, and explain why a googolplex cannot be written out in full in this universe. Then state what kind of mathematical object Graham's number is (an upper bound in a proof), not a measured quantity.
+Compare a googol with an estimate of 10^80 atoms in the observable universe. Suppose writing each digit requires one atom. Could you write out a googolplex? Explain what it means for Graham’s number to be an upper bound in a proof.
+
+<details>
+<summary>Give me a hint</summary>
+
+Compare the powers by division. Separate the number of digits from the value they represent.
+
+Suppose each zero needs one atom. Compare the available atoms with the required digit positions.
+
+</details>
+
+**Check your method**
+
+Is writing a power in compact notation the same as listing its digits?
+
+- Yes
+- No
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Compare writing ten squared with listing its decimal digits. Are they the same symbols?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+No
+
+The exponent describes a pattern without printing every zero.
+
+</details>
+
+**Try a new example**
+
+How many digits does ten to the power of twelve have?
+
+- Twelve
+- Thirteen
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Try ten squared first. Does the exponent count the leading one?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Thirteen
+
+Count the initial one as well as the twelve zeros.
+
+</details>
 
 <details>
 <summary>Check your thinking</summary>
 
-Googol / 10^80 = 10^20, a hundred billion billion times the atoms. A googolplex needs 10^100 digit positions, vastly more than 10^80 particles to store them. Graham's number is a proof upper bound, defined by recursive notation, not by counting anything physical.
+Dividing 10^100 by 10^80 gives 10^20. A googolplex needs a 1 followed by 10^100 zeros. Even the zeros exceed the assumed atom budget. This conclusion depends on the storage model. Graham’s number gives a ceiling for a quantity in a proof. The actual value can be smaller.
 
 </details>
 
 <a name="course-post16-lesson-3"></a>
 ### 3. Large numbers as proof tools
 
-Mathematicians meet giants as bounds, not measurements: the Shannon number 10^120 estimates chess game-tree complexity; Skewes' number and TREE(3) arise where a theorem guarantees a threshold exists but cannot locate it small. Working with such numbers means manipulating their notation — towers, arrows, recursion — and comparing growth rates, because decimal expansion is meaningless at that scale. The skill is ordering functions by growth, not counting zeros.
+Compare how expressions change when n increases. A huge constant stays put. An exponential with base two doubles at every step. A factorial multiplies by the next integer. In a proof, a bound gives a guarantee. An estimate based on plausible assumptions can help us judge size without giving that guarantee.
 
 **Try it**
 
 Order these by growth as n increases: 2^n, n!, n^n, and a tower of ten 2s (fixed). Then explain why 10^120 (Shannon) is a complexity estimate rather than a count of played games, and what 'upper bound' guarantees in a proof.
 
 <details>
+<summary>Give me a hint</summary>
+
+Which expression stays fixed when you increase n? Compare the others one factor at a time.
+
+Compare n copies of n with the factors from one to n. Then compare the later factorial factors with two.
+
+</details>
+
+**Check your method**
+
+Does a fixed tower get taller when n grows?
+
+- No
+- Yes
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Point to the part of the tower that depends on n. Can you find one?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+No
+
+A fixed height includes no variable n.
+
+</details>
+
+**Try a new example**
+
+If an upper bound is 80, must the quantity equal 80?
+
+- No
+- Yes
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+If the value were 79, would it break the stated limit?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+No
+
+The bound rules out larger values but leaves smaller ones possible.
+
+</details>
+
+<details>
 <summary>Check your thinking</summary>
 
-For growing n: 2^n &lt; n! &lt; n^n; the fixed tower is a constant and eventually smallest. Shannon's 10^120 bounds possible game trees, not actual games; an upper bound guarantees the true value is at most that, which is enough for existence proofs even when far from tight.
+Eventually the fixed tower is smallest, then 2^n, then n!, then n^n. At n = 4, 24 already exceeds 16, and subsequent factorial factors exceed two. For n greater than one, replacing all the smaller factorial factors by n increases the product. Shannon’s estimate uses assumptions about choices and game length. It counts no played games and gives no proven ceiling. An upper bound guarantees that the value cannot exceed it.
 
 </details>
 

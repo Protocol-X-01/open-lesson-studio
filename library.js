@@ -7,35 +7,55 @@
   const key = item => item.id || (item.stage + '/' + item.subject);
   const stage = id('course-stage'), subject = id('course-subject');
   const coursePicker = id('course-picker'), coursePickerWrap = id('course-picker-wrap');
-  const coursesFor = (stageCode, subjectName) => courses.filter(item => item.stage === stageCode && item.subject === subjectName);
+  const path = id('course-path');
+  const inPath = item => !path.value || item.path === path.value;
+  // A stage can contain several years. Keep the underlying stage key for
+  // notebooks, translations and links, and use the year only in this picker.
+  const stageCode = () => stage.value.split(':')[0];
+  const matchesStage = item => inPath(item) && item.stage === stageCode() &&
+    (!path.value || item.year === stage.selectedOptions[0]?.text);
+  const coursesFor = subjectName => courses.filter(item => matchesStage(item) && item.subject === subjectName).sort((a,b) => Number(!!a.path) - Number(!!b.path));
   const shelf = id('story-select'), edition = id('story-language');
   const family = id('family-mode'), target = id('study-language');
   const usToggle = id('us-locale');
   const localize = window.studioLocale.localize;
-  const stageLabel = code => window.studioLocale.us ? (window.studioLocale.stageUS[code] || stageNames[code]) : stageNames[code];
+  const stageLabel = code => ({ks1:'Key Stage 1 / US elementary',ks2:'Key Stage 2 / US elementary',ks3:'Key Stage 3 / US middle school',ks4:'Key Stage 4 / US high school'})[code] || stageNames[code];
   let steps, notes, done, currentStep, paragraph, swapped, guideIndex;
   let activeRequest;
   const dirty = () => window.studioNotebooks.markDirty();
   function buildStageOptions() {
+    id('path-description').textContent = path.value
+      ? 'Selected maths, English, science and computing units. Choose a year or grade to start. Switch to Full library for other subjects.'
+      : 'Choose England or US for distinct courses with teacher feedback. The full library includes all stages and subjects.';
     const wanted = stage.value;
     stage.replaceChildren();
     for (const code of Object.keys(stageNames)) {
-      if (courses.some(item => item.stage === code)) stage.add(new Option(stageLabel(code),code));
+      const group = courses.filter(item => inPath(item) && item.stage === code);
+      if (!group.length) continue;
+      if (!path.value) {
+        stage.add(new Option(stageLabel(code),code));
+        continue;
+      }
+      const years = [...new Set(group.map(item => item.year))];
+      const initial = years[0];
+      for (const year of years.sort((a,b) => a.localeCompare(b,'en',{numeric:true}))) {
+        stage.add(new Option(year, year === initial ? code : code + ':' + year));
+      }
     }
     if (Array.from(stage.options).some(option => option.value === wanted)) stage.value = wanted;
   }
   buildStageOptions();
   for (const book of books) shelf.add(new Option(book.editions.en.title,book.id));
-  function currentCourse() { const list = coursesFor(stage.value, subject.value); return list.find(item => key(item) === coursePicker.value) || list[0]; }
+  function currentCourse() { const list = coursesFor(subject.value); return list.find(item => key(item) === coursePicker.value) || list[0]; }
   function currentBook() { return books.find(item => item.id === shelf.value); }
   function populateCourses(wanted) {
-    const list = coursesFor(stage.value, subject.value);
+    const list = coursesFor(subject.value);
     coursePickerWrap.hidden = list.length <= 1;
     coursePicker.replaceChildren(...list.map(item => new Option(item.title, key(item))));
     coursePicker.value = list.some(item => key(item) === wanted) ? wanted : (list[0] ? key(list[0]) : '');
   }
   function populateSubjects(wanted, wantedCourse) {
-    const available = courses.filter(item => item.stage === stage.value).sort((a,b) => a.subject.localeCompare(b.subject,'en'));
+    const available = courses.filter(matchesStage).sort((a,b) => a.subject.localeCompare(b.subject,'en'));
     const names = [...new Set(available.map(item => item.subject))];
     subject.replaceChildren(...names.map(name => new Option(name,name)));
     subject.value = names.includes(wanted) ? wanted : (names.includes('Mathematics') ? 'Mathematics' : names[0]);
@@ -66,6 +86,949 @@
     const cardsTogether = document.querySelector('#first-cards .cards-together');
     if (cardsTogether) cardsTogether.open = family.checked;
   }
+  const invitations = {
+    Maya: 'Make a prediction first. How could you test it?',
+    Daniel: 'Talk me through what you noticed. Where would you start?',
+    Anika: 'Try testing one idea. What evidence supports it?',
+    Robin: 'Read the task in short phrases. Pause after each clue.',
+    Samira: 'Imagine the scene. What would you expect to see?',
+    Rafael: 'Look closely at one small detail. Does it change your thinking?',
+    Alex: 'Try a quick sketch or a few key words before you begin.',
+    Elena: 'Which words in the question helped you decide?',
+  };
+  const coachLine = id('coach-line'), again = id('coach-again'), next = id('coach-next');
+  const choices = id('coach-choices');
+  let coach, attempts, supported, choosingReason;
+  function identifyTeacher() {
+    const name = id('teacher-name').textContent.trim();
+    id('picture-teacher').textContent = name;
+    id('picture-face').style.cssText = id('teacher-avatar').style.cssText;
+    id('coach-title').textContent = 'Think with ' + name;
+    id('coach-face').style.cssText = id('teacher-avatar').style.cssText;
+    if (coach && !attempts) coachLine.textContent = invitations[name] || 'Choose an answer and tell me why.';
+  }
+  document.addEventListener('studio:teacher', identifyTeacher);
+  // Keep the model and its controls local to this attempt.
+  function scienceExperiment(panel = id('science-lab'), course = currentCourse(), step = currentStep) {
+    panel.replaceChildren();
+    panel.hidden = true;
+    panel.open = false;
+    if (!course?.lessons[step]?.coach?.investigation) return;
+    panel.hidden = false;
+    const add = (tag,text = '',parent = panel) => {
+      const element = document.createElement(tag);
+      element.textContent = text;
+      parent.append(element);
+      return element;
+    };
+    const setup = (title,task) => {
+      add('summary',title);
+      add('p',task);
+    };
+    const plot = document.createElement('div');
+    const report = document.createElement('p');
+    report.id = panel.id === 'science-lab' ? 'science-observation' : 'teacher-science-observation';
+    report.setAttribute('role','status');
+    report.setAttribute('aria-atomic','true');
+    // The status paragraph repeats the quantities and intervals as text.
+    plot.setAttribute('aria-hidden','true');
+    const bar = (label,from,to,limit) => {
+      add('span',label,plot);
+      const track = add('div','',plot);
+      track.style.setProperty('--division',100/limit+'%');
+      const fill = add('div','',track);
+      fill.style.marginLeft = 100*from/limit+'%';
+      fill.style.width = 100*(to-from)/limit+'%';
+    };
+    const fields = [];
+    const select = (label,choices) => {
+      const field = add('select','',add('label',label));
+      for (const [text,value] of choices) field.add(new Option(text,value));
+      fields.push(field);
+      return field;
+    };
+    let draw;
+    if (course.id === 'england-year4-sound' && step === 0) {
+      setup('Trace the sound path',
+        'The same tap starts each model over the same distance. Each marker stands for a small part of the material. Compare the snapshots to see what moves and what stays near its starting place. The snapshots do not measure speed or loudness.');
+      const material = select('Material along the path',[
+        ['Air','air'],['Connected wood','wood'],['Empty space','empty']
+      ]);
+      const snapshot = select('Model snapshot',[
+        ['Before the tap',0],['Near the source',1],['In the middle',2],['At the listening end',3]
+      ]);
+      plot.classList.add('sound-path');
+      draw = () => {
+        const moment = Number(snapshot.value);
+        if (material.value === 'empty') {
+          add('strong','Empty space',plot);
+          report.textContent = moment ?
+            'The tap has started a vibration at the source. Empty space gives it no material to pass through. Nothing vibrates at the listening end.' :
+            'Before the tap. There is no material along the path.';
+          return;
+        }
+        const positions = ['Near','Middle','Far'];
+        for (const [index,position] of positions.entries()) {
+          const marker = add('span',position,plot);
+          const moving = moment === index+1;
+          const state = index < moment-1 ? 'Back at start' : moving ? 'Moving' : 'At start';
+          add('strong',state,marker).classList.toggle('moving',moving);
+        }
+        const medium = material.selectedOptions[0].text;
+        report.textContent = moment ?
+          medium+'. The '+positions[moment-1].toLowerCase()+' marker moves. '+
+          ['The middle and far markers are still at their starting positions.',
+            'The near marker is back at its start. The far marker has not moved yet.',
+            'The near and middle markers are back at their starts. The disturbance has reached the listening end.'][moment-1] :
+          medium+'. Before the tap, all three markers are at their starts.';
+      };
+    } else if (course.id === 'us-grade4-energy' && step === 0) {
+      setup('Compare repeated cart runs',
+        'These are invented readings. The same cart hits the same block at three arrival speeds. Only the surface under the block can change. The bars show the first distance or the shortest-to-longest span of three runs.');
+      const surface = select('Surface under the block',[
+        ['Smooth throughout','smooth'],['Rough throughout','rough'],['Switch after slow runs','mixed']
+      ]);
+      const runs = select('Runs at each speed',[['First run only',1],['All three runs',3]]);
+      const speeds = ['Slow','Medium','Fast'];
+      const distances = {
+        smooth:[[4,6,5],[8,6,7],[10,9,11]],
+        rough:[[1,2,1],[3,2,3],[4,3,4]]
+      };
+      draw = () => {
+        const readings = speeds.map((speed,index) => {
+          const track = surface.value === 'mixed' ? (index === 0 ? 'smooth' : 'rough') : surface.value;
+          const values = distances[track][index].slice(0,Number(runs.value));
+          const shortest = Math.min(...values), longest = Math.max(...values);
+          const span = values.length === 1 ? longest : shortest+' to '+longest;
+          bar(speed+' · '+span+' in',values.length === 1 ? 0 : shortest,longest,12);
+          return speed+' on '+track+', '+values.join(', ')+(longest === 1 ? ' inch.' : ' inches.');
+        });
+        report.textContent = readings.join(' ');
+      };
+    } else if (course.id === 'england-ks2-science' && step === 0) {
+      setup('Open the stage shutters','A pretend lamp sends five straight beams through five shutters. A closed shutter blocks its own beam. Count the lit spots on the screen.');
+      const left = select('Left pair',[['Closed',0],['Open',2]]);
+      const centre = select('Middle shutter',[['Open',1],['Closed',0]]);
+      const right = select('Right pair',[['Closed',0],['Open',2]]);
+      draw = () => {
+        const spots = [+left.value,+centre.value,+right.value];
+        const total = spots.reduce((a,b)=>a+b);
+        bar('Lit spots out of five',0,total,5);
+        report.textContent = 'Lit spots from left to right. Left pair, '+spots[0]+'. Middle, '+spots[1]+
+          '. Right pair, '+spots[2]+'. Total, '+total+' out of 5.';
+      };
+    } else if (course.id === 'england-ks2-science') {
+      const compare = step === 2;
+      setup(compare?'Test one change':'Move the dancer',
+        'In this model a tiny lamp is 60 cm from a screen. The flat card faces the screen. Compare with a 4 cm card halfway along. Each strip can show up to 24 cm.');
+      const gap = select('Distance from lamp',[['30 cm',30],['20 cm',20],['15 cm',15]]);
+      const height = compare && select('Card height',[['4 cm',4],['6 cm',6]]);
+      draw = () => {
+        const size = compare ? +height.value : 4;
+        const shadow = size * 60 / Number(gap.value);
+        bar('First shadow · 8 cm',0,8,24);
+        bar('Your shadow · '+shadow+' cm',0,shadow,24);
+        report.textContent = 'First shadow, 8 cm. A '+size+' cm card at '+gap.value+' cm from the lamp casts a '+
+          shadow+' cm shadow.'+(compare ? ' Which settings changed from the first test?' : '');
+      };
+    } else if (course.id === 'us-ks2-science' && step === 0) {
+      setup('Try the sled','These are invented trials with one steel sled and one magnet. Hold the magnet still for two seconds. Each strip shows how far the sled moved in inches. Real results depend on your materials.');
+      const gap = select('Starting gap',[['2 inches',2],['3 inches',3],['1 inch',1]]);
+      const surface = select('Track',[['Smooth','smooth'],['Rough','rough']]);
+      draw = () => {
+        const distance = ({smooth:[1,1,0],rough:[1,0,0]})[surface.value][Number(gap.value)-1];
+        bar('Distance moved',0,distance,1);
+        report.textContent = 'On the '+surface.value+' track, starting '+gap.selectedOptions[0].text+
+          ' away, the sled '+(distance?'moved 1 inch toward the magnet.':'stayed still. Could there still be a pull?');
+      };
+    } else if (course.id === 'us-ks2-science' && step === 1) {
+      setup('Turn the cart magnets','Two model carts roll freely. Each carries a bar magnet that stays fixed when the cart rolls. Change the ends facing the gap. Predict the first move.');
+      const left = select('Left cart faces',[['North','north'],['South','south']]);
+      const right = select('Right cart faces',[['North','north'],['South','south']]);
+      draw = () => {
+        const repel = left.value===right.value;
+        add('strong',repel?'←   '+left.value+'  |  '+right.value+'   →':'→   '+left.value+'  |  '+right.value+'   ←',plot);
+        report.textContent = 'Left end facing the gap, '+left.value+'. Right end, '+right.value+
+          '. The carts start moving '+(repel?'apart.':'together.');
+      };
+    } else if (course.id === 'us-ks2-science') {
+      setup('Judge the rescue','In this model a magnet has towed a boat along a ruler. The dock runs from mark 4 to mark 8. Choose a rule for earning a point, then check the same finish under both rules. Edges count as inside.');
+      const finish = select('Boat position',[['Marks 1 to 3',1],['Marks 3 to 5',3],['Marks 5 to 7',5],['Marks 7 to 9',7]]);
+      const rule = select('Point rule',[['Whole boat inside','whole'],['Any part inside','part']]);
+      draw = () => {
+        const start = Number(finish.value), end = start+2;
+        const inside = rule.value==='whole' ? start>=4 && end<=8 : end>=4 && start<=8;
+        bar('Dock · 4 to 8',4,8,10);
+        bar('Boat · '+start+' to '+end,start,end,10);
+        report.textContent = 'Dock from 4 to 8. Boat from '+start+' to '+end+'. '+rule.selectedOptions[0].text+
+          ' rule. '+(inside?'One point.':'No point.');
+      };
+    } else if (course.path === 'england' && step === 0) {
+      setup('Move the ends of a day','Predict which change gives an extra hour of daylight. Each strip runs from midnight to midnight.');
+      const rise = select('Sunrise', [['07:00',7],['06:00',6],['08:00',8]]);
+      const set = select('Sunset', [['18:00',18],['17:00',17],['19:00',19]]);
+      draw = () => {
+        const a = Number(rise.value), b = Number(set.value);
+        bar('First day · 07:00 to 18:00',7,18,24);
+        bar('Your day · 0'+a+':00 to '+b+':00',a,b,24);
+        const change = b-a-11;
+        report.textContent = 'First day, 11 hours. Sunrise at '+a+' and sunset at '+b+' on the 24-hour clock give '+
+          (b-a)+' hours. '+(change ? Math.abs(change)+(Math.abs(change)===1?' hour ':' hours ')+(change>0?'longer.':'shorter.') : 'The intervals are equal.');
+      };
+    } else if (course.path === 'england') {
+      const pair = step === 2;
+      setup(pair?'Compare two observatories':'Change the tilt',
+        'Predict the daylight before changing one setting. The strips show the lit part of a 24-hour turn. This ideal globe ignores twilight, terrain and bending of sunlight.');
+      const angle = select('Orbital position',[['June solstice',1],['Equinox',0],['December solstice',-1]]);
+      const setting = pair ? select('Latitude on either side of the equator',[['50 degrees',50],['25 degrees',25],['Equator',0]]) :
+        select('Axis tilt · observer at 50 degrees north',[['23.4 degrees',23.4],['10 degrees',10],['0 degrees',0]]);
+      draw = () => {
+        const latitude = pair ? Number(setting.value) : 50;
+        const declination = Number(angle.value)*(pair ? 23.4 : Number(setting.value));
+        // Sunrise hour angle at a level horizon, for non-polar latitudes.
+        const tan = degrees => Math.tan(degrees*Math.PI/180);
+        const north = 24*Math.acos(-tan(latitude)*tan(declination))/Math.PI;
+        const south = 24-north;
+        const label = angle.selectedOptions[0].text;
+        if (pair) {
+          bar('Northern site',0,north,24);
+          bar('Southern site',0,south,24);
+          report.textContent = label+', '+latitude+' degrees from the equator. North site, '+north.toFixed(1)+' hours of light. South site, '+south.toFixed(1)+' hours of light.';
+        } else {
+          bar('Time in sunlight',0,north,24);
+          bar('Time in darkness',0,south,24);
+          report.textContent = label+', tilt '+setting.value+' degrees. '+north.toFixed(1)+' hours in light and '+south.toFixed(1)+' in darkness.';
+        }
+      };
+    } else if (step === 0) {
+      setup('Compare the survey markers','A fixed post stands inland. Predict how a higher water level could change the distance to water without eroding the bank. Each strip spans ten meters from the post.');
+      const event = select('Second survey',[['No change',0],['High water',1],['Erosion',2]]);
+      draw = () => {
+        const edge = event.value==='2'?4:6;
+        const water = event.value==='0'?8:6;
+        bar('First bank edge · 6 m',0,6,10);
+        bar('First water line · 8 m',0,8,10);
+        bar('New bank edge · '+edge+' m',0,edge,10);
+        bar('New water line · '+water+' m',0,water,10);
+        report.textContent = ['Initial conditions. ','Higher water only. ','Erosion at normal water level. '][Number(event.value)]+
+          'Bank edge from 6 to '+edge+' meters. Water line from 8 to '+water+
+          ' meters. '+(edge===6?'The surveyed edge stayed put.':'The edge retreated two meters toward the post.');
+      };
+    } else if (step === 1) {
+      setup('Recover a missing frame','A camera shows an intact ledge at noon and fallen rock at six in the evening. Predict which times remain possible after each new photo. Each strip spans six hours.');
+      const frame = select('Recovered evidence',[['None',0],['2 pm intact',1],['3 pm fallen',2]]);
+      draw = () => {
+        const from = frame.value==='0'?0:2;
+        const to = frame.value==='2'?3:6;
+        bar('Original window · noon to 6 pm',0,6,6);
+        bar('Remaining window',from,to,6);
+        report.textContent = 'The change happened after '+(from?'2 pm':'noon')+' and by '+to+' pm. The observations leave '+
+          (to-from)+(to-from===1?' hour':' hours')+' for the change. Its exact duration is unknown.';
+      };
+    } else {
+      setup('Reveal the missing surveys','Two model deltas start at the same mark and finish eight meters farther out after four years. Predict a path for each. The strips measure position from the starting mark on a ten-meter scale.');
+      const survey = select('Show surveys',[['Endpoints',0],['Add year two',1],['All years',2]]);
+      draw = () => {
+        const years = [[4],[2,4],[1,2,3,4]][Number(survey.value)];
+        const history = [0,6,5,9,8];
+        const readings = [];
+        for (const year of years) {
+          bar('Year '+year+' · A',0,2*year,10);
+          bar('Year '+year+' · B',0,history[year],10);
+          readings.push('Year '+year+', A at '+2*year+' meters, B at '+history[year]+' meters.');
+        }
+        report.textContent = readings.join(' ')+' Both average two meters per year. '+
+          ['Could one have retreated?','Which already differs from steady growth?','Where did B lose ground?'][Number(survey.value)];
+      };
+    }
+    const update = () => { plot.replaceChildren(); draw(); };
+    for (const field of fields) field.addEventListener('change',update);
+    panel.append(plot,report);
+    const reset = add('button','Reset experiment');
+    reset.type = 'button';
+    reset.onclick = () => {
+      for (const field of fields) field.selectedIndex = 0;
+      update();
+    };
+    update();
+  }
+  // Each experiment uses only example data. Replacing the controls clears
+  // the exercise on retry, lesson change and notebook switch.
+  function computingExperiment() {
+    const panel = id('computing-lab');
+    panel.replaceChildren();
+    panel.hidden = true;
+    panel.open = false;
+    const course = currentCourse();
+    if (!['england-ks2-computing','us-ks2-computing','england-ks3-computing','us-ks3-computing'].includes(course.id)) return;
+    panel.hidden = false;
+    function add(tag,text) {
+      const node = document.createElement(tag);
+      node.textContent = text;
+      panel.append(node);
+      return node;
+    }
+    function button(label,act) {
+      const b = add('button',label);
+      b.type = 'button';
+      b.onclick = act;
+      return b;
+    }
+    const output = document.createElement('p');
+    output.setAttribute('role','status');
+    const tell = text => { output.textContent = text; };
+    if (course.id === 'england-ks3-computing' && currentStep < 2) {
+      const tickets = currentStep === 1;
+      add('summary', tickets ? 'Extend the ticket printer' : 'Switch and swap the lamps');
+      add('p', tickets ? 'Try to reach sixteen. Turn on each weight, then add another position if you need it.' :
+        'Select a weight to light it. Predict the value before swapping the outer lamps.');
+      let value = tickets ? 0 : 6;
+      let width = 4;
+      const lamps = [16,8,4,2,1].map(weight => {
+        const lamp = button('Weight ' + weight, () => {
+          value ^= weight;
+          display();
+        });
+        return {weight,lamp};
+      });
+      function display(note = '') {
+        for (const {weight,lamp} of lamps) {
+          lamp.hidden = weight === 16 && width === 4;
+          lamp.setAttribute('aria-pressed',String(Boolean(value & weight)));
+        }
+        const code = value.toString(2).padStart(width,'0');
+        const sum = lamps.filter(({weight}) => value & weight).map(({weight}) => weight).join(' + ');
+        tell(note + 'Bits ' + [...code].join(' ') + '. ' + (sum || 'All off') + ' = ' + value +
+          (tickets ? '. Available codes from 0 to ' + (2 ** width - 1) : '') + '.');
+      }
+      if (tickets) {
+        const extra = button('Add a fifth position', () => {
+          width = 5;
+          extra.setAttribute('aria-pressed','true');
+          display('The new lamp starts off. ');
+        });
+        extra.setAttribute('aria-pressed','false');
+        button('Reset printer',() => {
+          width = 4;
+          value = 0;
+          extra.setAttribute('aria-pressed','false');
+          display();
+        });
+      } else {
+        button('Swap ends',() => {
+          const before = value;
+          if ((value & 1) !== (value >> 3)) value ^= 9;
+          display(before === value ? 'Same value. ' : 'Changed from ' + before + '. ');
+        });
+      }
+      display();
+    } else if (course.id === 'england-ks3-computing') {
+      add('summary','Follow each carry');
+      add('p','Add 1110 and 0011. Start on the right. Predict the digit and carry before revealing each column.');
+      let place, carry, result;
+      function reset() {
+        place = carry = 0;
+        result = '';
+        tell('Ready for the ones column.');
+      }
+      button('Next column', () => {
+        if (place === 4) return tell('All four columns are complete. Reset to try again.');
+        const a = (14 >> place) & 1, b = (3 >> place) & 1;
+        const total = a + b + carry;
+        const line = 'Weight ' + 2 ** place + '. ' + a + ' + ' + b + ' + carry ' + carry;
+        result = (total % 2) + result;
+        carry = Math.floor(total / 2);
+        place++;
+        tell(line + ' gives digit ' + result[0] + ', carry ' + carry + '. ' +
+          (place === 4 ? 'Full sum ' + carry + result + '. Display ' + result + '.' :
+            'Digits so far ' + result + '.'));
+      });
+      button('Reset addition', reset);
+      reset();
+    } else if (course.id === 'us-ks3-computing' && currentStep === 0) {
+      add('summary','Collect a gate log');
+      add('p','Four bikes pass the gate. Tap each time to record it once. Move the start and compare the same log under both rules.');
+      const log = new Set();
+      let start = 10;
+      function count() {
+        const entries = [...log].sort((a,b) => a-b);
+        const included = entries.filter(t => t >= start && t < 20);
+        const time = t => '8:' + String(t).padStart(2,'0');
+        tell('Recorded ' + log.size + ' of 4. From ' + time(start) + ' until before 8:20, count ' +
+          included.length + '. Included times ' + (included.map(time).join(', ') || 'none') + '.');
+      }
+      for (const t of [9,10,12,20]) {
+        const event = button('8:' + String(t).padStart(2,'0'), () => {
+          if (log.has(t)) log.delete(t);
+          else log.add(t);
+          event.setAttribute('aria-pressed',String(log.has(t)));
+          count();
+        });
+        event.setAttribute('aria-pressed','false');
+      }
+      button('Start at 8:09', () => { start = 9; count(); });
+      button('Start at 8:10', () => { start = 10; count(); });
+      count();
+    } else if (course.id === 'us-ks3-computing') {
+      // Keep the original observations visible when changing representation.
+      const scans = currentStep === 1;
+      add('summary',scans ? 'Group the scanner log' : 'Change the chart key');
+      const rows = scans ? [['D','8:01'],['E','8:01'],['E','8:01'],['F','8:04']] :
+        [['Wednesday',8],['Thursday',12]];
+      const table = add('table','');
+      table.createCaption().textContent = scans ? 'Original rows' : 'Arrival counts';
+      const header = table.createTHead().insertRow();
+      for (const name of scans ? ['Code','Time'] : ['Day','Bikes']) {
+        const th = document.createElement('th');
+        th.scope = 'col';
+        th.textContent = name;
+        header.append(th);
+      }
+      const body = table.createTBody();
+      for (const row of rows) {
+        const tr = body.insertRow();
+        for (const item of row) tr.insertCell().textContent = item;
+      }
+      if (scans) {
+        function group(index) {
+          const keys = [...new Set(rows.map(row => row[index]))];
+          tell(keys.length + (index ? ' minutes' : ' event codes') + ' — ' + keys.join(', ') + '.');
+        }
+        button('Group by minute', () => group(1));
+        button('Group by event code', () => group(0));
+        tell('Choose a column to group by. Which grouping keeps both bikes at 8:01?');
+      } else {
+        const chart = add('div','');
+        chart.setAttribute('aria-hidden','true');
+        function plot(scale) {
+          chart.replaceChildren();
+          const descriptions = rows.map(([day,count]) => {
+            const label = document.createElement('p');
+            label.textContent = day;
+            const bar = document.createElement('div');
+            bar.className = 'arrival-bar';
+            for (let i=0; i<count/scale; i++) bar.append(document.createElement('span'));
+            chart.append(label, bar);
+            return day + ' ' + count/scale + ' blocks';
+          });
+          tell('Each block represents ' + scale + (scale === 1 ? ' bike. ' : ' bikes. ') + descriptions.join('. ') + '.');
+        }
+        button('One bike per block', () => plot(1));
+        button('Two bikes per block', () => plot(2));
+        plot(1);
+      }
+    } else if (course.path === 'england' && currentStep === 0) {
+      add('summary','Try the title search');
+      add('p','Select words to filter three titles. Predict which title will disappear before adding a word.');
+      const titles = ['Bat wing shapes','Cricket bat sizes','Bird wing shapes'];
+      const selected = new Set();
+      function filter() {
+        const hits = titles.filter(title => [...selected].every(word => title.toLowerCase().split(' ').includes(word)));
+        tell(hits.length ? hits.length + ' found. ' + hits.join(' · ') : 'No titles contain every selected word. Try removing one.');
+      }
+      for (const word of ['bat','wing','cricket','shapes','bird','sizes']) {
+        const toggle = button(word,() => {
+          if (selected.has(word)) selected.delete(word);
+          else selected.add(word);
+          toggle.setAttribute('aria-pressed',String(selected.has(word)));
+          filter();
+        });
+        toggle.setAttribute('aria-pressed','false');
+      }
+      filter();
+    } else if (course.path === 'england' && currentStep === 1) {
+      add('summary','Change the ranking rule');
+      add('p','Predict the top page, sort, then switch the rule. Which facts on the pages actually changed?');
+      const pages = [{name:'Film',visits:80,month:3},{name:'Museum',visits:30,month:4}];
+      function rank(key) {
+        const rows = [...pages].sort((a,b) => b[key]-a[key]);
+        tell(rows.map((p,i) => (i+1)+'. '+p.name+' · '+p.visits+' visits · '+(p.month === 3 ? 'March' : 'April')).join('\n'));
+      }
+      button('Most visits',() => rank('visits'));
+      button('Newest update',() => rank('month'));
+    } else if (course.path === 'england') {
+      add('summary','Edit the AI invitation');
+      add('p','Choose a sentence to replace the claim about books. Check each line against the club note.');
+      for (const [label,feedback] of [
+        ['Free books for everyone.','Where does the note promise free books?'],
+        ['Bring a book.','This matches the instruction in the note.'],
+        ['Bring two books.','Does the note ask for two?']
+      ]) button(label,() => tell('Meet in the hall at three. '+label+'\n'+feedback));
+    } else if (currentStep === 0) {
+      add('summary','Play the silent bird game');
+      add('p','Try a visual clue without sound. Give a partner a turn and ask which part of the clue helped.');
+      let target = 2, taps = 0;
+      const cue = add('p','');
+      function reset() {
+        taps = 0;
+        cue.textContent = target === 2 ? '● ●   Tap twice' : '● ● ●   Tap three times';
+        tell('Ready for a new attempt.');
+      }
+      button('Tap',() => {
+        taps++;
+        tell(taps === target ? 'You matched the clue. Try a different one.' :
+          taps < target ? taps+' so far. Look at the clue again.' : 'More taps than dots. Reset to try again.');
+      });
+      button('Reset',reset);
+      button('Change clue',() => { target = target === 2 ? 3 : 2; reset(); });
+      reset();
+    } else if (currentStep === 1) {
+      add('summary','Try sorting without dragging');
+      add('p','Put the maple leaf in the Maple basket. Choose with arrow keys or touch, then confirm. Check which basket is active before you commit.');
+      const label = add('label','Active basket');
+      const select = add('select','');
+      select.id = label.htmlFor = 'leaf-basket';
+      for (const name of ['Oak','Maple']) select.add(new Option(name,name));
+      select.onchange = () => tell('Selected '+select.value+'. Confirm when ready.');
+      button('Confirm basket',() => tell(select.value === 'Maple' ? 'The maple leaf is in the Maple basket. What told you it was selected?' : 'The maple leaf went into Oak. Try changing the basket before you confirm.'));
+    } else {
+      add('summary','Test the museum controls');
+      add('p','Let a partner move to the second clue, see it again and go back. Which control would they rename?');
+      const clues = ['Look for a long tail.','Count the toes in a footprint.','Sketch the shape of a tooth.'];
+      let step = 0;
+      function show(prefix) { tell(prefix+'Clue '+(step+1)+' of '+clues.length+'. '+clues[step]); }
+      button('Back',() => { if (step) step--; show(''); });
+      button('Replay',() => show('Again. '));
+      button('Next',() => { if (step < clues.length-1) step++; show(''); });
+      show('');
+    }
+    panel.append(output);
+  }
+  // A first choice can be a guess. Ask for the method before revealing
+  // the explanation or assigning a longer interval in the optional plan.
+  function askReason() {
+    choosingReason = true;
+    const m = coach.method;
+    choices.replaceChildren();
+    choices.setAttribute('aria-labelledby','coach-line');
+    coachLine.tabIndex = -1;
+    coachLine.textContent = localize('That choice fits. ' + m.prompt);
+    const options = [m.answer, m.alternative];
+    if (Math.random() < .5) options.reverse();
+    for (const option of options) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = localize(option);
+      button.onclick = () => {
+        document.dispatchEvent(new Event('studio:coach-change'));
+        const correct = option === m.answer;
+        button.dataset.result = correct ? 'correct' : 'retry';
+        button.disabled = true;
+        if (!correct) {
+          supported = true;
+          window.studioReview.practise(currentCourse(), currentStep, true);
+          coachLine.textContent = localize(m.clue + ' ' + m.prompt);
+          coachLine.focus();
+          return;
+        }
+        choosingReason = false;
+        window.studioReview.practise(currentCourse(), currentStep, attempts > 1 || supported || id('course-check').open);
+        for (const other of choices.children) other.disabled = true;
+        coachLine.textContent = localize(m.reason + ' ' + coach.reason + ' ' + coach.extend);
+        id('coach-hint').hidden = true;
+        id('transfer-task').textContent = localize(coach.transfer);
+        id('transfer-worked').textContent = localize(coach.worked);
+        computingExperiment();
+        scienceExperiment();
+        id('transfer').hidden = again.hidden = false;
+        next.hidden = currentStep === 2;
+        coachLine.focus();
+      };
+      choices.append(button);
+    }
+    coachLine.focus();
+  }
+  function startCoach(lesson) {
+    id('science-lab').replaceChildren();
+    id('science-lab').hidden = true;
+    id('science-lab').open = false;
+    id('computing-lab').replaceChildren();
+    id('computing-lab').hidden = true;
+    const why = id('coach-why');
+    why.hidden = true;
+    why.onclick = null;
+    coach = lesson.coach;
+    attempts = 0;
+    choosingReason = false;
+    choices.setAttribute('aria-labelledby','course-task');
+    supported = false;
+    id('coach').hidden = !coach;
+    choices.replaceChildren();
+    coachLine.textContent = '';
+    again.hidden = next.hidden = id('transfer').hidden = true;
+    id('transfer-check').open = false;
+    id('transfer-task').textContent = id('transfer-worked').textContent = '';
+    id('coach-hint').hidden = false;
+    if (!coach) return;
+    identifyTeacher();
+    const options = [...Object.keys(coach.retry), coach.answer];
+    for (let i = options.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [options[i],options[j]] = [options[j],options[i]];
+    }
+    for (const option of options) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = localize(option);
+      button.addEventListener('click', () => {
+        document.dispatchEvent(new Event('studio:coach-change'));
+        attempts++;
+        const correct = option === coach.answer;
+        if (!correct) window.studioReview.practise(currentCourse(), currentStep, true);
+        button.dataset.result = correct ? 'correct' : 'retry';
+        button.disabled = true;
+        why.hidden = correct;
+        if (correct) {
+          return askReason();
+        } else {
+          why.onclick = () => {
+            document.dispatchEvent(new Event('studio:coach-change'));
+            coachLine.textContent = localize(coach.rethink[option]);
+            choices.querySelector('button:enabled')?.focus();
+            coachLine.scrollIntoView({block:'nearest'});
+          };
+          coachLine.textContent = localize(coach.retry[option] + ' ' + (attempts === 1
+            ? 'Try another choice.' : 'Explain the remaining choice before you select it.'));
+        }
+        choices.querySelector('button:enabled').focus();
+      });
+      choices.append(button);
+    }
+  }
+  document.addEventListener('studio:method-help', () => { supported = true; });
+  id('course-check').addEventListener('toggle', () => {
+    if (id('course-check').open) supported = true;
+  });
+  id('coach-hint').addEventListener('click', () => {
+    supported = true;
+    document.dispatchEvent(new Event('studio:coach-change'));
+    coachLine.textContent = localize(choosingReason ? coach.method.clue + ' ' + coach.method.prompt : coach.hint);
+  });
+  again.addEventListener('click', () => {
+    document.dispatchEvent(new Event('studio:coach-change'));
+    startCoach(currentCourse().lessons[currentStep]);
+    choices.firstElementChild.focus();
+  });
+  next.addEventListener('click', () => {
+    id('course-steps').children[currentStep + 1].click();
+  });
+  function renderFrame(frame) {
+    const cells = id('frame-cells');
+    const count = id('frame-count');
+    const add = id('frame-add');
+    const remove = id('frame-remove');
+    id('ten-frame').hidden = !frame;
+    cells.replaceChildren();
+    count.textContent = '';
+    id('frame-prompt').textContent = '';
+    if (!frame) return;
+
+    const {start,target,prompt} = frame;
+    let total = start;
+    id('frame-prompt').textContent = localize(prompt);
+    for (let i = 0; i < 15; i++) cells.append(document.createElement('span'));
+    function draw(check = false) {
+      document.dispatchEvent(new Event('studio:frame-change'));
+      const added = total - start;
+      const inside = Math.min(total,10) - start;
+      const outside = added - inside;
+      Array.from(cells.children).forEach((cell,i) => {
+        cell.className = i < start ? 'circle' : i < total ? 'square' : '';
+      });
+      add.setAttribute('aria-disabled',String(total === 15));
+      remove.setAttribute('aria-disabled',String(!added));
+      let line = start + ' circles. ' + added + ' added. ' + total + ' in all.';
+      if (total >= 10) line += ' Frame full. ' + inside + (inside === 1 ? ' new square' : ' new squares') + ' inside and ' + outside + ' below.';
+      if (check) {
+        if (total < target) line += total < 10 ? ' Look at the gaps. Can you add another?' : ' The frame is full. Have you finished adding yet?';
+        else if (total > target) line += ' Too many. Take a square back and check again.';
+        else if (!outside) line += ' Exactly ten! Which two numbers make the pair?';
+        else line += ' You did it! ' + inside + ' plus ' + outside + ' makes ' + added + '. Can you show those two jumps on paper?';
+      }
+      count.textContent = line;
+    }
+    add.onclick = () => { if (total < 15) { total++; draw(); } };
+    remove.onclick = () => { if (total > start) { total--; draw(); } };
+    id('frame-reset').onclick = () => { total = start; draw(); };
+    id('frame-check').onclick = () => draw(true);
+    draw();
+  }
+
+  function renderMeasurements(kind) {
+    const parent = id('practical-measurements');
+    parent.replaceChildren();
+    if (!kind) return;
+    const fields = window.scienceReply.measurementFields[kind];
+    if (!fields) return;
+
+    function element(container,tag,text) {
+      const node = document.createElement(tag);
+      if (text !== undefined) node.textContent = localize(text);
+      container.append(node);
+      return node;
+    }
+    const form = element(parent,'form');
+    form.autocomplete = 'off';
+    form.className = 'measurement-form';
+    element(form,'h4','Compare your readings');
+    element(form,'p',kind==='cups' ?
+      'Enter room temperature and the start and end readings for two trials of equal duration. Use degrees Celsius.' :
+      'Enter the amounts and temperatures for two mixes. Repeat the first mix with the same amounts, then use the optional third mix for a different ratio. Use grams and degrees Celsius.');
+    element(form,'p','Readings are temporary. Copy them into your notes if you want to keep them.');
+    function field(container,caption,key) {
+      const wrapper = element(container,'label',caption);
+      const input = element(wrapper,'input');
+      input.type = 'text';
+      input.inputMode = 'decimal';
+      input.name = key;
+      input.maxLength = 8;
+      input.autocomplete = 'off';
+      return input;
+    }
+    const resolution = field(form,'Smallest thermometer step in degrees','resolution');
+    const inputs = [];
+    const labels = kind==='cups' ? ['Trial 1','Trial 2'] : ['Mix 1','Mix 2','Mix 3 (optional)'];
+    for (const [index,label] of labels.entries()) {
+      const group = element(form,'fieldset');
+      element(group,'legend',label);
+      const fieldsByKey = fields.map(([key,caption])=>[key,field(group,caption,key+index)]);
+      inputs.push(fieldsByKey);
+    }
+    const submit = element(form,'button','Compare readings');
+    submit.type = 'submit';
+    const clear = element(form,'button','Clear readings');
+    clear.type = 'reset';
+    const result = element(form,'div');
+    result.className = 'measurement-result';
+    result.setAttribute('role','status');
+    result.setAttribute('aria-atomic','true');
+    form.addEventListener('input',()=>result.replaceChildren());
+    form.addEventListener('reset',()=>result.replaceChildren());
+    form.addEventListener('submit',event=>{
+      event.preventDefault();
+      const entries = inputs.map(group=>Object.fromEntries(group.map(([key,node])=>[key,node.value])));
+      if (entries.length===3 && Object.values(entries[2]).every(value=>!value.trim())) entries.pop();
+      const comparison = window.scienceReply.thermalMeasurements(kind,resolution.value,entries);
+      result.replaceChildren();
+      if (!comparison) return;
+      if (comparison.error) {
+        element(result,'p',comparison.error);
+        return;
+      }
+      const rows = element(result,'ul');
+      for (const row of comparison.rows) element(rows,'li',row);
+      element(result,'p',comparison.note);
+    });
+  }
+
+  function renderPractical(practical, parent, {printable = false} = {}) {
+    parent.replaceChildren();
+    if (!practical) return;
+    function add(container,tag,text) {
+      const item = document.createElement(tag);
+      item.textContent = localize(text);
+      container.append(item);
+      return item;
+    }
+    add(parent,'h4',practical.title);
+    add(parent,'p',practical.intro);
+    for (const [label,values,tag] of [
+      ['What you need',practical.materials,'ul'],['Plan and measure',practical.steps,'ol']
+    ]) {
+      add(parent,'h5',label);
+      const list = add(parent,tag,'');
+      for (const value of values) add(list,'li',value);
+    }
+    const figure = add(parent,'div','');
+    figure.className = 'lesson-figure practical-table';
+    renderFigure({...practical.table,kind:'table',rowHeaders:true},figure);
+    const evidence = add(parent,'h5','Explain your evidence');
+    const questions = add(parent,'ol','');
+    if (printable) {
+      evidence.className = 'practical-evidence-heading';
+      questions.className = 'practical-evidence-questions';
+    }
+    for (const question of practical.questions) {
+      const item = add(questions,'li',question);
+      if (printable) {
+        const space = add(item,'div','');
+        space.className = 'writing-space';
+        space.setAttribute('aria-hidden','true');
+      }
+    }
+  }
+
+  const figurePlots = new WeakMap();
+
+  function renderFigure(figure, panel = id('course-figure'), {interactive = true} = {}) {
+    panel.replaceChildren();
+    if (figurePlots.get(panel)?.figure !== figure) figurePlots.delete(panel);
+    if (!figure) return;
+    const table = document.createElement('table');
+    table.createCaption().textContent = figure.caption;
+    const header = table.createTHead().insertRow();
+    for (const label of figure.columns) {
+      const cell = document.createElement('th');
+      cell.scope = 'col';
+      cell.textContent = label;
+      header.append(cell);
+    }
+    const body = table.createTBody();
+    for (const values of figure.rows) {
+      const row = body.insertRow();
+      for (const [index,value] of values.entries()) {
+        if (figure.rowHeaders && index===0) {
+          const header = document.createElement('th');
+          header.scope = 'row';
+          header.textContent = value;
+          row.append(header);
+        } else row.insertCell().textContent = value;
+      }
+    }
+    if (figure.kind === 'timetable' || (figure.kind === 'table' && !figure.plot)) {
+      panel.append(table);
+      return;
+    }
+    const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
+    svg.setAttribute('viewBox','0 0 320 224');
+    svg.setAttribute('role','img');
+    svg.setAttribute('aria-label',figure.caption + (figure.plot ? '. Coordinate plot of the readings. Values in the table.' :
+      '. Scatter graph. Values in the following table.'));
+    function draw(tag, attrs, label) {
+      const el = document.createElementNS(svg.namespaceURI,tag);
+      for (const [key,value] of Object.entries(attrs)) el.setAttribute(key,value);
+      if (label !== undefined) el.textContent = label;
+      svg.append(el);
+      return el;
+    }
+    const max = figure.columns.map((_,i) => {
+      const observed = Math.max(...figure.rows.map(row => row[i]));
+      return figure.plot ? Math.ceil(observed/4)*4 : observed;
+    });
+    const x = value => 48 + 252 * value / max[0];
+    const y = value => 176 - 156 * value / max[1];
+    for (let tick = 0; tick <= 4; tick++) {
+      const a = tick * max[0] / 4, b = tick * max[1] / 4;
+      draw('path',{d:'M'+x(a)+' 20 V176 M48 '+y(b)+' H300',stroke:'currentColor',opacity:tick ? .25 : 1});
+      draw('text',{x:x(a),y:194},a);
+      draw('text',{x:30,y:y(b)+4},b);
+    }
+    draw('text',{x:174,y:216},figure.columns[0]);
+    draw('text',{transform:'translate(12 98) rotate(-90)'},figure.columns[1]);
+    const guide = figure.plot && interactive && draw('path',{class:'figure-plot-guide',fill:'none'});
+    const dots = figure.rows.map(([a,b]) => draw('circle',{cx:x(a),cy:y(b),r:5}));
+    if (figure.plot && !interactive) {
+      panel.append(svg,table);
+      return;
+    }
+    if (figure.plot) {
+      const state = figurePlots.get(panel) || {figure,open:false,selected:-1};
+      figurePlots.set(panel,state);
+      const toggle = document.createElement('button');
+      toggle.type = 'button';
+      const plot = document.createElement('div');
+      plot.className = 'figure-plot';
+      plot.id = panel.id+'-plot';
+      toggle.setAttribute('aria-controls',plot.id);
+      const controls = document.createElement('div');
+      controls.className = 'figure-plot-controls';
+      controls.setAttribute('role','group');
+      controls.setAttribute('aria-label','Trace a reading');
+      const reading = document.createElement('p');
+      reading.className = 'figure-reading';
+      const readPoint = ([a,b]) => `Read across to ${a} (${figure.columns[0]}), then up to ${b} (${figure.columns[1]}).`;
+      const buttons = figure.rows.map(([a,b],index) => {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.textContent = `Trace (${a}, ${b})`;
+        button.setAttribute('aria-label',`${button.textContent}. ${readPoint([a,b])}`);
+        button.addEventListener('click',()=> {
+          state.selected = index;
+          trace();
+        });
+        controls.append(button);
+        return button;
+      });
+      function trace() {
+        const point = figure.rows[state.selected];
+        buttons.forEach((button,index) => {
+          const selected = index === state.selected;
+          button.setAttribute('aria-pressed',String(selected));
+          dots[index].setAttribute('r',selected ? 7 : 5);
+        });
+        if (!point) return;
+        const [a,b] = point;
+        guide.setAttribute('d',`M${x(a)} 176 V${y(b)} H48`);
+        reading.textContent = readPoint(point);
+      }
+      function view() {
+        plot.hidden = !state.open;
+        toggle.textContent = state.open ? 'Hide plotted readings' : 'Plot the readings';
+        toggle.setAttribute('aria-expanded',String(state.open));
+      }
+      toggle.addEventListener('click',()=> {
+        state.open = !state.open;
+        view();
+      });
+      trace();
+      view();
+      plot.append(svg,controls,reading);
+      panel.append(table,toggle,plot);
+      return;
+    }
+    const values = document.createElement('details');
+    const summary = document.createElement('summary');
+    summary.textContent = 'Read the plotted values';
+    values.append(summary,table);
+    panel.append(svg,values);
+  }
+  function renderMeasurement(model) {
+    const panel = id('measurement-model');
+    const diagram = id('measurement-diagram');
+    const move = id('measurement-move');
+    panel.hidden = !model;
+    diagram.replaceChildren();
+    id('measurement-title').textContent = model ? localize(model.title) : '';
+    id('measurement-observation').textContent = '';
+    delete panel.dataset.state;
+    delete panel.dataset.kind;
+    move.onclick = null;
+    if (!model) return;
+    function piece(parent, className, text) {
+      const item = document.createElement('span');
+      item.className = className;
+      if (text) item.textContent = localize(text);
+      parent.append(item);
+      return item;
+    }
+    if (model.kind === 'cups') {
+      for (const label of ['Cup A','Cup B']) {
+        const position = piece(diagram,'measurement-position');
+        piece(position,'measurement-cup',label);
+        if (label === 'Cup A') piece(position,'measurement-book','Book');
+      }
+    } else {
+      const path = piece(diagram,'measurement-path');
+      for (let i = 1; i <= 4; i++) piece(path,'measurement-tile',String(i));
+      const ends = piece(diagram,'measurement-ends');
+      piece(ends,'','Start');
+      piece(ends,'','Far end');
+    }
+    panel.dataset.kind = model.kind;
+    let adjusted = false;
+    function update() {
+      const state = adjusted ? 1 : 0;
+      panel.dataset.state = String(state);
+      move.textContent = localize(model.actions[state]);
+      id('measurement-observation').textContent = localize(model.observations[state]);
+    }
+    move.onclick = () => {
+      document.dispatchEvent(new Event('studio:measurement-change'));
+      adjusted = !adjusted;
+      update();
+    };
+    update();
+  }
   function renderCourse() {
     document.dispatchEvent(new Event('studio:course-change'));
     contextChanged();
@@ -76,6 +1039,8 @@
     id('course-title').textContent = localize(course.title);
     id('course-position').textContent = 'Lesson ' + (currentStep + 1) + ' of ' + course.lessons.length;
     id('course-lesson-title').textContent = localize(lesson.title);
+    if (lesson.picture) identifyTeacher();
+    window.studioPictures(lesson.picture, tutorContext(course,currentStep).subject);
     const shadowModel = id('shadow-model');
     shadowModel.hidden = lesson.model !== 'shadow';
     if (!shadowModel.hidden) showShadow(false);
@@ -85,19 +1050,42 @@
     spoken.hidden = !lesson.spoken;
     spoken.open = false;
     spoken.querySelector('p').textContent = lesson.spoken || '';
+    id('course-claim').hidden = !lesson.coach?.discussion?.test;
+    const practical = id('course-practical');
+    practical.hidden = !lesson.practical;
+    practical.open = false;
+    renderPractical(lesson.practical,id('course-practical-body'));
+    renderMeasurements(lesson.practical?.analysis);
+    renderFrame(lesson.frame);
+    renderFigure(lesson.figure);
+    renderMeasurement(lesson.measurementModel);
     id('course-task').textContent = localize(lesson.try);
     id('course-answer').textContent = localize(lesson.check);
     id('course-check').open = false;
     id('course-response').value = notes[courseKey + '/' + currentStep] || '';
+    startCoach(lesson);
     const metadata = id('course-overview');
     metadata.replaceChildren();
-    for (const [field,label] of [['prerequisites','Before you start'],['outcomes','What you’ll learn'],['capstone','Final project']]) {
+    for (const [field,label] of [['reference',course.path === 'us' ? 'US · California' : 'England'],['prerequisites','Before you start'],['outcomes','What you’ll learn'],['capstone','Final project']]) {
       if (!course[field]) continue;
       const heading = document.createElement('strong');
       heading.textContent = label;
       const line = document.createElement('p');
       line.append(heading,document.createTextNode(' · ' + localize(course[field])));
       metadata.append(line);
+    }
+    if (lesson.alignment) {
+      const coverage = document.createElement('details');
+      coverage.id = 'course-coverage';
+      const summary = document.createElement('summary');
+      summary.textContent = 'What this lesson covers';
+      coverage.append(summary);
+      for (const [field,label] of [['standard','Partial practice'],['evidence','What to look for'],['gap','Further practice']]) {
+        const line = document.createElement('p');
+        line.textContent = label + ' · ' + localize(lesson.alignment[field]);
+        coverage.append(line);
+      }
+      metadata.append(coverage);
     }
     const mask = done[courseKey] || 0;
     id('course-steps').replaceChildren(...course.lessons.map((part,i) => {
@@ -106,8 +1094,13 @@
       const completed = Boolean(mask & (1 << i));
       button.textContent = (completed ? '✓ ' : '') + (i + 1) + '. ' + localize(part.title);
       if (i === currentStep) button.setAttribute('aria-current','step');
-      if (completed) button.setAttribute('aria-label', 'Completed: ' + part.title);
-      button.addEventListener('click', () => { steps[courseKey] = i; dirty(); renderCourse(); });
+      if (completed) button.setAttribute('aria-label', button.textContent + ', completed');
+      button.addEventListener('click', () => {
+        steps[courseKey] = i;
+        dirty();
+        renderCourse();
+        id('course-lesson-title').focus();
+      });
       return button;
     }));
     id('course-complete').textContent = (mask & (1 << currentStep)) ? 'Mark for another try' : 'Mark this lesson complete';
@@ -115,7 +1108,16 @@
     renderFamily();
   }
   function setStage(code, wanted, wantedCourse) {
+    if (path.value && !courses.some(c => inPath(c) && c.stage === code && (!wanted || c.subject === wanted))) {
+      path.value = '';
+      buildStageOptions();
+    }
     stage.value = Array.from(stage.options).some(option => option.value === code) ? code : 'ks2';
+    if (path.value) {
+      const group = courses.filter(c => inPath(c) && c.stage === code);
+      const target = group.find(c => key(c) === wantedCourse) || group.find(c => c.subject === wanted);
+      if (target) stage.value = Array.from(stage.options).find(o => o.text === target.year && o.value.split(':')[0] === code).value;
+    }
     populateSubjects(wanted, wantedCourse);
     renderCourse();
   }
@@ -139,7 +1141,7 @@
     const parts = text.body.split(/\n\s*\n/);
     paragraph = Math.min(paragraph, parts.length - 1);
     id('story-heading').textContent = loc(text.title);
-    id('story-credit').textContent = 'Open Lesson Studio original · ' + book.kind + ' · ' + stageLabel(book.stage);
+    id('story-credit').textContent = 'Open Lesson Studio original · ' + book.kind + ' · ' + stageNames[book.stage];
     id('story-reader').lang = edition.value;
     id('story-reader').dir = edition.value === 'ar' ? 'rtl' : 'ltr';
     const content = family.checked ? [parts[paragraph]] : parts;
@@ -154,25 +1156,29 @@
     id('story-back').disabled = paragraph === 0;
     id('story-pass').disabled = finished;
   }
-  function tutorContext() {
-    const selected = currentCourse();
-    const levels = {early:'Primary',ks1:'Primary',ks2:'Primary',ks3:'Key Stage 3',ks4:'GCSE',post16:'Sixth form',undergrad:'Undergraduate',masters:'Master’s'};
-    return {subject: 'course/' + key(selected) + '/' + currentStep, level: levels[stage.value]};
+  function tutorContext(selected = currentCourse(), step = currentStep) {
+    const levels = {early:'Primary',ks1:'Primary',ks2:'Primary',ks3:'Key Stage 3',ks4:'GCSE',post16:'Sixth form',adult:'Adult & community',undergrad:'Undergraduate',masters:'Master’s'};
+    return {subject: 'course/' + key(selected) + '/' + step, level: levels[selected.stage]};
   }
   function snapshot() {
-    return {stage:stage.value, subject:subject.value, course:coursePicker.value, steps, notes, done, book:shelf.value,
+    return {reviews:window.studioReview.snapshot(), path:path.value, stage:stageCode(), subject:subject.value, course:coursePicker.value, steps, notes, done, book:shelf.value,
       edition:edition.value, paragraph, family:family.checked, language:target.value.trim(), us:window.studioLocale.us};
   }
   function restore(saved, fallback) {
     const data = saved && typeof saved === 'object' ? saved : {};
+    window.studioReview.restore(data.reviews);
     steps = Object.create(null); done = Object.create(null); notes = Object.create(null);
+    // Older notebooks stored this course under its former stage.
+    const oldId = 'maths-ks1-thousand', newId = 'maths-ks2-thousand';
     for (const course of courses) {
       const k = key(course);
-      const step = data.steps?.[k], mask = data.done?.[k];
+      const legacy = k === newId ? oldId : k;
+      const step = data.steps?.[k] ?? data.steps?.[legacy];
+      const mask = data.done?.[k] ?? data.done?.[legacy];
       if (Number.isInteger(step) && step >= 0 && step < 3) steps[k] = step;
       if (Number.isInteger(mask) && mask >= 0 && mask <= 7) done[k] = mask;
       course.lessons.forEach((_,i) => {
-        const address = k + '/' + i, response = data.notes?.[address];
+        const address = k + '/' + i, response = data.notes?.[address] ?? data.notes?.[legacy + '/' + i];
         if (typeof response === 'string' && response.length <= 8000) notes[address] = response;
       });
     }
@@ -181,8 +1187,11 @@
     usToggle.checked = data.us === true;
     window.studioLocale.setUS(data.us === true, true);
     target.value = typeof data.language === 'string' && data.language.length <= 64 ? data.language : '';
-    setStage(data.stage || fallback, data.subject, data.course);
-    shelf.value = books.some(book => book.id === data.book) ? data.book : (books.find(book => book.stage === stage.value) || books[0]).id;
+    path.value = ['england','us'].includes(data.path) ? data.path : '';
+    buildStageOptions();
+    if (data.course === oldId) setStage('ks2', 'Mathematics', newId);
+    else setStage(data.stage || fallback, data.subject, data.course);
+    shelf.value = books.some(book => book.id === data.book) ? data.book : (books.find(book => book.stage === stageCode()) || books[0]).id;
     populateEditions(data.edition);
     paragraph = Number.isInteger(data.paragraph) && data.paragraph >= 0 ? data.paragraph : 0;
     renderBook();
@@ -206,7 +1215,15 @@
     panel.querySelector('summary').focus({preventScroll:true});
     panel.scrollIntoView({block:'start'});
   }));
-  stage.addEventListener('change', () => { dirty(); setStage(stage.value,subject.value); });
+  path.addEventListener('change', () => {
+    const prior = stageCode();
+    buildStageOptions();
+    const code = Array.from(stage.options).some(o => o.value === prior) ? prior : 'ks2';
+    const wanted = courses.some(c => inPath(c) && c.stage === code && c.subject === subject.value) ? subject.value : undefined;
+    setStage(code, wanted);
+    dirty();
+  });
+  stage.addEventListener('change', () => { dirty(); populateSubjects(subject.value); renderCourse(); });
   subject.addEventListener('change', () => { dirty(); populateCourses(); renderCourse(); });
   coursePicker.addEventListener('change', () => { dirty(); renderCourse(); });
   id('course-complete').addEventListener('click', () => {
@@ -215,12 +1232,22 @@
     dirty(); renderCourse();
   });
   id('course-response').addEventListener('input', event => {
+    guideIndex = 0;
     notes[key(currentCourse()) + '/' + currentStep] = event.target.value;
     dirty();
   });
   id('course-guide').addEventListener('click', () => {
     const unit = currentCourse().lessons[currentStep];
-    const cues = [unit.teach, unit.try, 'Work at your own pace. Open “Check your thinking” when you want to compare your reasoning.'];
+    if (unit.coach) {
+      id('coach').scrollIntoView({block:'center'});
+      id('coach').querySelector('button:not(:disabled)').focus({preventScroll:true});
+      return;
+    }
+    const working = id('course-response').value.trim();
+    const invitation = invitations[id('teacher-name').textContent.trim()] || 'What do you notice first?';
+    const cues = working
+      ? ['Read your last line aloud. Which detail in the lesson supports it?', 'What would you change if someone questioned your first step?', 'Compare with “Check your thinking”. Add one sentence about what you would keep or revise.']
+      : [invitation, 'Find one detail in the lesson that could help. Put it in your own words.', 'Try the first step in the notes box. It is fine to write what is still unclear.'];
     const text = cues[guideIndex % cues.length];
     id('solo-cue').textContent = id('teacher-name').textContent + ' · ' + text;
     document.dispatchEvent(new CustomEvent('studio:gesture',{detail:{kind:guideIndex % 3 === 0 ? 'example' : 'question',cue:text}}));
@@ -254,7 +1281,7 @@
     activeRequest = request;
     const timeout = setTimeout(() => request.abort(), 120000);
     const payload = kind === 'story' ? {kind,language,book:shelf.value}
-      : {kind,language,stage:stage.value,subject:subject.value,course:key(currentCourse()),step:currentStep,includeAnswer:id('course-check').open};
+      : {kind,language,stage:stageCode(),subject:subject.value,course:key(currentCourse()),step:currentStep,includeAnswer:id('course-check').open};
     output.textContent = 'Translating on this computer…';
     try {
       const response = await fetch('/api/translation',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),signal:request.signal});
@@ -276,5 +1303,14 @@
     if (panel) panel.open = true;
     if (link.dataset.stage) { setStage(link.dataset.stage); dirty(); }
   }));
-  window.studioLibrary = {snapshot,restore,setStage,alignReader,currentCourse,tutorContext};
+  function openCourse(course, step) {
+    path.value = course.path || '';
+    buildStageOptions();
+    steps[key(course)] = step;
+    setStage(course.stage, course.subject, key(course));
+    dirty();
+  }
+  window.addEventListener('pagehide', () => id('practical-measurements').querySelector('form')?.reset());
+  window.studioLibrary = {scienceExperiment,renderFigure,renderPractical,openCourse,snapshot,restore,setStage,alignReader,currentCourse,tutorContext,
+    usedHelp:() => supported || id('course-check').open};
 })();

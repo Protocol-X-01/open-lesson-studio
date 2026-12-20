@@ -1,0 +1,18 @@
+Selected 3. Check whether a rectangular display will fit
+Selected course-discuss
+A review of this skill is planned for 21 Dec 2026. Choose Save my place to keep the plan.
+Selected Check my method
+Selected Show me another way
+Selected Show me another way
+Selected Try it with numbers
+Selected Back to my question
+Revised the numerical misconception and restored the original method and choices.
+Selected stage-close
+Day 1 A downward arch has heights of 19 and 13 at the edges of a display. Its crown is between them. What is the greatest height that fits in the model?
+Next review on 24 Dec 2026.
+Day 4 A model h = 16 − (x − 4)² encloses a sign from x = 3 to x = 7. Which side gives the tighter clearance?
+Next review on 31 Dec 2026.
+Day 11: The lowest clearance in a card model was recorded as 27 centimetres to the nearest centimetre. The display must leave at least 1.5 centimetres free. What is the greatest height you can allow for the display?
+Day 11 revised reasoning: Maya · You revised your answer. You revised your reasoning. Why do you start from the lower end before subtracting the allowance? Rounding may have made the recorded clearance too high. The actual clearance could be 26.5 centimetres. Leaving 1.5 centimetres free gives a maximum display height of 25 centimetres. Try again tomorrow.
+Next review on 1 Jan 2027.
+Day 12 reopened the next variant without the earlier draft.

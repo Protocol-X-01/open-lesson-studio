@@ -1,0 +1,203 @@
+{
+  "Coin twins": ["Two 20p coins", "Then a 5p coin"],
+  "Choose a tool": ["The stick measures thirty-six inches.", "The shelf is only 30 inches."],
+  "Test a donation rule": ["There is a joining fee.", "I would check at zero visits."],
+  "Who gets a voice?": ["Children with packed lunches", "Pick names from the register."],
+  "A typical session": ["Six is in the middle.", "The longest wait gets bigger."],
+  "Read a relationship": ["It might just be hot.", "That could explain both."],
+  "Write the rule": ["I would use 4h.", "Plus the launch fee."],
+  "Recover a rate": ["I calculated three dollars per hour.", "There is a starting fee too."],
+  "Choose a plan": ["The lines cross at four hours.", "Then plan D costs less."],
+  "Find a telling detail": ["Maybe she wants privacy.", "Or she could be packing up."],
+  "Listen to the setting": ["The kettle sounds impatient.", "It shouted."],
+  "Predict with care": ["The sky is clear.", "He picks up his hat."],
+  "Quote a precise detail": ["Elm Park", "At noon."],
+  "Connect ideas": ["You can borrow a bike.", "They can teach you repairs and give you maps."],
+  "Compare perspectives": ["The team can use the field more.", "The lights could disturb people."],
+  "Hear the subtext": ["The speaker is anxious.", "Maybe a friend needs to be somewhere."],
+  "Change the pace": ["I would leave a pause.", "It sounds more urgent."],
+  "Justify a staging choice": ["Bring the chair back.", "Shine a light on it."],
+  "Identify a claim": ["They want to move.", "The hall was over capacity."],
+  "Evaluate evidence": ["The counts cover several days.", "A complaint tells you what happened to one person."],
+  "Answer an objection": ["Run a trial for a week.", "Compare the sound before and after."],
+  "The missing dragon": ["The window is dark.", "There is a hole in the card."],
+  "A giant on cue": ["Move it nearer the lamp.", "Slide it back."],
+  "Trust the stage notes": ["They moved both.", "Keep the screen still."],
+  "Rescue across a gap": ["Change the height.", "Measure distance travelled."],
+  "The runaway tug": ["Both are north.", "They attract."],
+  "Write the game challenge": ["Use a magnet.", "Stop at the finish line."],
+  "A better search": ["I would start with bat", "Then I would use wing"],
+  "Who comes first?": ["The film has more visits", "The museum is newer"],
+  "Check the AI bulletin": ["The time matches", "I doubt the free books"],
+  "The silent trail": ["Show the words on the screen", "Ask a partner to play on mute"],
+  "A moving target": ["Use arrow keys and Enter", "Use a thick outline"],
+  "Test the guide together": ["Add Replay and Next", "Watch a partner try the guide"],
+  "An impatient harbour": ["She might vanish.", "She sounds like a guest."],
+  "The missing name": ["The repetition builds a pattern.", "The spark surprises me."],
+  "Two accounts of one crossing": ["The report values speed.", "The seat suggests waiting."],
+  "Who answered the poll?": ["The buyers want more fruit.", "I would sample the roster."],
+  "A jump in attendance": ["The longer hours could matter.", "Compare two libraries."],
+  "Check the source trail": ["There is one video.", "I would visit on another day."],
+  "Read a light panel": ["Both ends are zero", "I would swap different digits"],
+  "Build a ticket code": ["Find the maximum", "An extra lamp might help"],
+  "Carry to the next light": ["What fits on the display", "We lost a carry"],
+  "Count a busy bike rack": ["Move the start", "Exclude the last arrival"],
+  "Repair a double scan": ["Two bikes arrived together", "The repeat is a retry"],
+  "Publish the rack report": ["The bars get shorter", "Compare the counts"],
+  "The late light club": ["The sunrise is later", "The evening ends earlier"],
+  "A tilted globe": ["I think half is lit", "It stays constant all year"],
+  "Two stations in June": ["X has longer days", "The north leans towards the Sun"],
+  "The missing bank": ["The bank moved back", "The gravel settles"],
+  "A hillside in two frames": ["Mud came from the hillside", "It happened after eight"],
+  "Build a delta story": ["Seven meters in a month", "Twelve meters over six years"],
+  "A sail in the wind": ["Mo opened the umbrella", "The rain stopped"],
+  "A beat on the pier": ["Drip drop", "On my hat"],
+  "The last lantern": ["Pip stood on tiptoe", "Sal slid a step over"],
+  "Before the cart rolls": ["I write my name", "The strip goes in the pot"],
+  "A label for the wheel": ["A bendy band", "It holds books together"],
+  "A note for new readers": ["Keep a clear path", "Hang up bags"],
+  "Predict the meter reading": ["The lamps draw different watts.", "The first runs for fewer hours."],
+  "Compare two cooling trials": ["I would match the wind.", "Change the insulation between boxes."],
+  "Trace a lamp’s energy": ["The electrical input is smaller.", "The useful light is equal."],
+  "Predict a shared temperature": ["The warmer pouch cools.", "The cool pouch warms up."],
+  "Change how much water there is": ["The warm side now has more mass.", "I would keep the start fixed."],
+  "Find the missing transfer": ["Draw a boundary around the box.", "I would check the sensor."],
+  "Find what is vibrating": ["I think the metal was moving", "The sound travelled through air"],
+  "Change the pitch": ["I changed the free length", "I compared the rate of vibration"],
+  "Make a fair loudness comparison": ["Check the distance first", "Keep the setting equal"],
+  "Compare two runs of the same cart": ["I looked at the speed", "Both used the same surface"],
+  "Ask a question about a collision": ["Did it arrive faster", "I marked the distance"],
+  "Find evidence across an air gap": ["Look at the lamp", "I covered the cell"],
+  "Follow a plant from root to tip": ["The soil hides part of my sketch.", "I will show where the leaf joins the stalk."],
+  "Compare two flower heads": ["The centre has a yellow patch.", "I drew the leaf edge."],
+  "Watch leaves across the year": ["I kept the winter drawing.", "I stood in the same spot."],
+  "Make a cover like a shell": ["I would put stiff paper around it.", "I will look for marks."],
+  "Make a paddle like a duck’s foot": ["Mine has a wide blade.", "Give them the same push."],
+  "Steady a sign like roots steady a plant": ["The tabs sit against the desk.", "Both get a light push."],
+  "Stand the cups side by side": ["They need a shared table I can see", "I would check the height mark"],
+  "Read the café balance": ["I would look at the empty pans", "I would check the lower pan"],
+  "Find what the jug can hold": ["It should be empty to start", "I would keep the scoop size"],
+  "Order three trail strips": ["Make the starts together", "I should compare the middle length"],
+  "Carry a length across the room": ["Keep the same marks", "Line up the first end"],
+  "Measure a path in equal tiles": ["Make equal pieces", "Check for an open gap"],
+  "Separate the count from the judgement": [
+    "I would find the departure log for that morning.",
+    "Friendliness means different things to different travellers."
+  ],
+  "Ask who the tally represents": [
+    "The bench is where the reporter heard the three walkers.",
+    "I could go to the other end to ask more people."
+  ],
+  "Rewrite a made-up promise": [
+    "Thursday goes on the calendar for now.",
+    "The note says it may repeat if enough people want to come."
+  ],
+  "Find the writer’s vantage point": [
+    "Anika felt the water land on her arm.",
+    "Pat used what Anika wrote in her email."
+  ],
+  "Notice what each account makes important": [
+    "The drummer describes the bench moving.",
+    "The ticket sales paid for music stands."
+  ],
+  "Match each account to a question": [
+    "Niko could say where the bag tore.",
+    "The tally sheets cover people working at both ends."
+  ],
+  "Choose a sieve or a filter": [
+    "Some of the mud got through.",
+    "Paper might have smaller holes."
+  ],
+  "Recover a dissolved solid": [
+    "There are marks on the tray.",
+    "A plain water tray would help."
+  ],
+  "Plan a separation in steps": [
+    "I would catch the beads in a sieve.",
+    "The filter could catch the silt."
+  ],
+  "Weigh a mixture before and after stirring": [
+    "I would weigh the spoon.",
+    "The scale should read the same."
+  ],
+  "Compare readings as water freezes": [
+    "There are droplets on the outside.",
+    "I would repeat the trial."
+  ],
+  "Trace what left the scale": [
+    "The clay stays on the plate.",
+    "The water from the sponge goes into the air."
+  ],
+  "Keep the equation balanced": [
+    "We have to separate the equal groups in the boxes.",
+    "I would check the original inventory."
+  ],
+  "Expand a whole bracket": [
+    "The minus sign is inside the bracket.",
+    "I can divide by the number of equal groups."
+  ],
+  "Find an unknown on both sides": [
+    "There are several copies on each side.",
+    "I will check both totals."
+  ],
+  "Check each input in a trail log": [
+    "The shelf distinguishes the repeated number.",
+    "The color is the output."
+  ],
+  "Recover the start of a sensor log": [
+    "Look at the interval between readings.",
+    "Work back to time zero."
+  ],
+  "Compare two sensors fairly": [
+    "The starting reading is different.",
+    "The second tank increases faster."
+  ],
+  "Find where a model arch meets the floor": [
+    "The curve meets the floor at its feet.",
+    "The axes give each pair a meaning."
+  ],
+  "Locate the crown and read a clearance line": [
+    "The crown is on the middle line.",
+    "I found the separation across the opening."
+  ],
+  "Check whether a rectangular display will fit": [
+    "One corner could touch the arch.",
+    "I need a tolerance for the cut."
+  ],
+  "Distinguish adding from multiplying": [
+    "I can subtract neighboring readings.",
+    "The percent change compares with the earlier count."
+  ],
+  "Recover a missing weekly multiplier": [
+    "I need to count each interval.",
+    "The ratio spans two changes."
+  ],
+  "Explain a forecast and its limits": [
+    "I can read the starting count.",
+    "The waitlist records unserved requests."
+  ],
+  "Predict current in one loop": [
+    "The two parts carry the same current.",
+    "I can check the voltage across the second component."
+  ],
+  "Follow current through a junction": [
+    "Both branches are connected at the same terminals.",
+    "The total current comes from the two readings."
+  ],
+  "Use readings to question a fixed-resistance model": [
+    "I would double the voltage as a test.",
+    "We need some repeated measurements to judge the uncertainty."
+  ],
+  "Keep direction in the momentum sum": [
+    "I chose right as the positive direction.",
+    "Equal and opposite momenta can cancel."
+  ],
+  "Predict the speed after carts stick": [
+    "Both travel at the common velocity.",
+    "I would compare momentum before the collision."
+  ],
+  "Decide whether the track affects the result": [
+    "The brake can provide an outside force.",
+    "I would repeat the run and check the rounding."
+  ]
+}

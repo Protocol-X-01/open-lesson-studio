@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { createServer, request } from 'node:http';
+import { readFile } from 'node:fs/promises';
 import { test } from 'node:test';
 import { ollamaAddress, startTutorServer } from './serve.mjs';
 import { readLibrary, courseKey } from './library-data.mjs';
@@ -26,7 +27,7 @@ test('speech routes accept same-origin, bounded teacher text and PCM audio witho
     async run(job) {
       calls.push(job);
       if (job.op === 'status') return { tts: true, stt: true };
-      if (job.op === 'transcribe') return { text: 'The light!' };
+      if (job.op === 'transcribe') return { text: 'The light!', alternative: 'The right!' };
       return { audio: sampleWave(24000).toString('base64') };
     },
     close() {},
@@ -54,6 +55,20 @@ test('speech routes accept same-origin, bounded teacher text and PCM audio witho
   assert.equal((await post('transcribe', sampleWave(24000), 'audio/wav')).status, 400);
   assert.equal((await post('transcribe', sampleWave(16000, 45 * 16000 + 1), 'audio/wav')).status, 413);
   assert.equal(calls.length, 3);
+  const choice = await fetch(base + '/api/speech/transcribe', {method:'POST',body:sampleWave(16000),
+    headers:{Origin:base, 'Content-Type':'audio/wav','Content-Language':'en'}});
+  assert.equal(choice.status,200);
+  assert.equal(calls.at(-1).language,'en');
+  assert.equal(calls.at(-1).digit,undefined);
+  for (const [language,kind] of [['en','digit'],['en','unknown'],['es','digit'],
+    ['en','maths-step'],['es','maths-step'],['en','bike-counter'],['es','bike-counter'],['en','The answer is P']]) {
+    const response = await fetch(base + '/api/speech/transcribe', {method:'POST',body:sampleWave(16000),
+      headers:{Origin:base,'Content-Type':'audio/wav','Content-Language':language,'X-Classroom-Speech':kind}});
+    const compare = language==='en' && ['maths-step','bike-counter'].includes(kind);
+    assert.equal(calls.at(-1).digit,language==='en' && kind==='digit' ? true : undefined);
+    assert.equal(calls.at(-1).topic,compare ? kind : undefined);
+    assert.deepEqual(await response.json(),compare ? {text:'The light!',alternative:'The right!'} : {text:'The light!'});
+  }
 });
 
 test('a missing voice installation leaves the normal classroom available', async t => {
@@ -106,6 +121,50 @@ test('speech worker reuses its process and recovers from cancellation, invalid r
   await assert.rejects(run('malformed'), { httpStatus: 502 });
   await assert.rejects(run('wait'), { httpStatus: 504 });
   assert.equal(typeof (await run('status')).pid, 'number');
+});
+
+test('closing a microphone request retires the worker and releases the voice service', {timeout:5000}, async t => {
+  const responder = `require('node:readline').createInterface({input:process.stdin}).on('line', line => {
+    const {id,audio} = JSON.parse(line);
+    if (Buffer.from(audio,'base64').length === 44+2*16) return;
+    console.log(JSON.stringify({id,ok:true,text:String(process.pid)}));
+  })`;
+  const worker = createSpeechWorker({command:process.execPath,args:['-e',responder]});
+  const started = Promise.withResolvers();
+  const stopped = Promise.withResolvers();
+  const speech = {
+    async run(job,signal) {
+      if (Buffer.from(job.audio,'base64').length !== 44+2*16) return worker.run(job,signal);
+      started.resolve();
+      try {
+        return await worker.run(job,signal);
+      } catch (error) {
+        stopped.resolve(error.httpStatus);
+        throw error;
+      }
+    },
+    close:worker.close
+  };
+  const server = await startTutorServer({port:0,speech});
+  t.after(() => close(server));
+  const origin = 'http://127.0.0.1:'+server.address().port;
+  const send = (samples,signal) => fetch(origin+'/api/speech/transcribe',{
+    method:'POST',headers:{Origin:origin,'Content-Type':'audio/wav'},body:sampleWave(16000,samples),signal
+  });
+  const prior = await (await send(8)).json();
+  assert.match(prior.text,/^\d+$/);
+  const controller = new AbortController();
+  const interrupted = assert.rejects(send(16,controller.signal),{name:'AbortError'});
+  await started.promise;
+  assert.equal((await send(8)).status,429);
+  controller.abort();
+  await interrupted;
+  assert.equal(await stopped.promise,499);
+  const response = await send(8);
+  assert.equal(response.status,200);
+  const next = await response.json();
+  assert.match(next.text,/^\d+$/);
+  assert.notEqual(next.text,prior.text);
 });
 
 async function close(server) {
@@ -179,6 +238,89 @@ test('serves the page and delegates cross-subject questions only to the selected
   assert.equal(userMessage.question, input.question);
   assert.equal(Object.hasOwn(userMessage, 'lesson'), false);
   assert.equal(Object.hasOwn(chat, 'tools'), false);
+});
+
+test('independent references get a clarification without sending a model request', async t => {
+  const {post,calls} = await setup(t);
+  const subject = 'Independent question';
+  const probes = [
+    ['Please, why did it stop moving when I did that?',/What was moving/],
+    ['Could it still work if I only moved one of them?',/What are you trying to do/],
+    ['Which one is better?',/What are you comparing/],
+    ['What do you mean by that?',/What event, idea or words/],
+    ['Why did that happen?',/What event, idea or words/],
+  ];
+  for (const [question,prompt] of probes) {
+    const response = await post({...input,subject,question});
+    assert.equal(response.status,200);
+    assert.equal(response.headers.get('cache-control'),'no-store');
+    const result = await response.json();
+    assert.equal(result.source,'clarification');
+    assert.match(result.answer,prompt);
+  }
+  assert.equal(calls.length,0);
+  const question = 'Which one is better for a rainy walk, a paper hat or a waterproof hat?';
+  assert.equal((await post({...input,subject,question})).status,200);
+  assert.equal(JSON.parse(calls.at(-1).body.messages[1].content).question,question);
+  for (const context of [{subject:'evidence'},{language:'Español'},{mode:'challenge'},
+    {previous:{question:'What is a balanced meal?',answer:'A meal can include a variety of foods.'}}]) {
+    assert.equal((await post({...input,subject,question:'Could you explain that?',...context})).status,200);
+    assert.equal(calls.at(-1).path,'/api/chat');
+  }
+});
+
+test('independent figurative reading stays on written guidance and leaves creative prompts available', async t => {
+  const {post,calls} = await setup(t);
+  const subject = 'Independent question';
+  const question = 'What does the room swallowed the sound mean in my story?';
+  const reply = await post({...input,subject,question});
+  assert.equal(reply.status,200);
+  assert.equal(reply.headers.get('cache-control'),'no-store');
+  const first = await reply.json();
+  assert.equal(first.source,'reading');
+  const task = await (await post({...input,subject,question:'Try a new line',
+    previous:{question,answer:first.answer}})).json();
+  assert.equal(task.source,'reading');
+  assert.match(task.answer,/Eli could barely hear/);
+  assert.ok(!/pictures the sound/.test(task.answer));
+  const generic = await (await post({...input,subject,question:'What does the metaphor the evening folded its wings mean?'})).json();
+  assert.equal(generic.source,'reading');
+  assert.ok(!/sun has set|butterfly/.test(generic.answer));
+  assert.equal(calls.length,0);
+  for (const [text,options] of [['Invent a title for a story about the room swallowed the sound.',{}],
+    [question,{language:'Spanish'}],[question,{subject:'english'}]]) {
+    const response = await post({...input,subject,question:text,...options});
+    assert.equal(response.status,200);
+    assert.equal(calls.at(-1).path,'/api/chat');
+  }
+});
+
+test('independent tutoring forwards only explicitly supplied context', async t => {
+  const { post, calls } = await setup(t);
+  const question = 'Would moving just one of them be enough?';
+  const previous = {question:'How should I compare these plants?',answer:'Start their pots at the same height.'};
+  const request = { ...input, subject:'Independent question', question };
+  for (const context of [undefined,previous]) {
+    const response = await post({...request,previous:context});
+    assert.equal(response.status,200);
+    assert.equal(response.headers.get('cache-control'),'no-store');
+    const [instructions, message] = calls.at(-1).body.messages;
+    assert.match(instructions.content,/Label assumptions and uncertainty/);
+    const payload = JSON.parse(message.content);
+    assert.equal(payload.question, question);
+    assert.deepEqual(payload.previous,context);
+    assert.equal(Object.hasOwn(payload,'lesson'),false);
+  }
+});
+
+test('an incomplete independent reply becomes a study prompt instead of a partial answer', async t => {
+  const {post} = await setup(t,{chatReply:{message:{content:'A half-finished thought'},done_reason:'length'}});
+  const response = await post({...input,subject:'Independent question'});
+  assert.equal(response.status,200);
+  const result = await response.json();
+  assert.equal(result.fallback,true);
+  assert.match(result.answer,/one part of your question/);
+  assert.doesNotMatch(result.answer,/half-finished/);
 });
 
 test('a Primary evidence follow-up includes Mia’s authored example in the mock model request', async t => {
@@ -378,7 +520,7 @@ test('tutor and translation resolve an additional course by its unique id', asyn
   const { courses } = await readLibrary();
   const extra = courses.find(c => c.id === 'ks4/Mathematics/tackle-higher-tier-exam-questions');
   assert.ok(extra, 'the additional ks4 Mathematics course exists');
-  const query = { ...input, subject: 'course/' + extra.id + '/0', level: 'GCSE', question: 'How do I start?' };
+  const query = { ...input, subject: 'course/' + extra.id + '/0', level: 'GCSE', question: 'Why are these two equations useful together?' };
   assert.equal((await post(query)).status, 200);
   const actual = JSON.parse(calls.at(-1).body.messages[1].content);
   assert.equal(actual.lesson.course, extra.title);
@@ -387,4 +529,571 @@ test('tutor and translation resolve an additional course by its unique id', asyn
   assert.equal(res.status, 200);
   const sent = JSON.parse(calls.at(-1).body.messages[1].content);
   assert.ok(sent.source.includes(extra.lessons[0].teach), 'translation uses the additional course passage');
+});
+
+test('teaching modes override the default pace without exposing a course answer', async t => {
+  const {post, calls} = await setup(t);
+  const course = (await readLibrary()).courses.find(c => c.stage === 'adult');
+  const subject = 'course/' + courseKey(course) + '/0';
+  for (const [mode, instruction] of [['hint', /one small hint/], ['check', /first gap/], ['challenge', /one new practice question/]]) {
+    assert.equal((await post({...input, subject, level: 'Adult & community', mode})).status, 200);
+    const [system, user] = calls.at(-1).body.messages;
+    assert.match(system.content, instruction);
+    assert.doesNotMatch(system.content, /Answer the learner’s question directly/);
+    const {lesson} = JSON.parse(user.content);
+    assert.equal(lesson.title, course.lessons[0].title);
+    assert.equal(Object.hasOwn(lesson, 'check'), false);
+  }
+  for (const mode of [null, ['hint'], 'constructor', 'unknown']) {
+    assert.equal((await post({...input, mode})).status, 400);
+  }
+});
+
+test('a verbose or truncated hint is replaced with a short written prompt', async t => {
+  for (const chatReply of [{message: {content: 'x'.repeat(241)}}, {done_reason: 'length', message: {content: 'unfinished'}}]) {
+    const {post} = await setup(t, {chatReply});
+    const result = await (await post({...input, mode: 'hint'})).json();
+    assert.equal(result.fallback, true);
+    assert.match(result.answer, /What do you already know/);
+  }
+});
+
+test('framed calculation and observation clues use the written tutor without sending a model request', async t => {
+  const {post,calls} = await setup(t);
+  const ask = async question => (await post({...input,subject:'Independent question',question})).json();
+  const addition = await ask('Give me a hint: what is 12 + 3?');
+  assert.equal(addition.source,'calculation');
+  assert.match(addition.answer,/matching place values/);
+  assert.doesNotMatch(addition.answer,/15/);
+  const division = await ask('Could you give me a little clue for what is 72 divided by 8?');
+  assert.equal(division.source,'calculation');
+  assert.match(division.answer,/times the divisor/);
+  assert.doesNotMatch(division.answer,/\b9\b/);
+  const science = await ask('Without telling me the answer, why does a pinwheel turn in a breeze?');
+  assert.equal(science.source,'lesson');
+  assert.doesNotMatch(science.answer,/slanted blade/);
+  assert.equal(calls.length,0);
+});
+
+test('generated lesson hints omit worked material and reject proposed answers phrased as questions', async t => {
+  const subject = 'course/england-ks3-equations/0';
+  const previous = {question:'Show the worked solution',answer:'The solution is x = 5.'};
+  const question = 'Without telling me the answer, what should I change in an equation like this?';
+  for (const [content, fallback] of [
+    ['Could x = 5 be the answer?',true],
+    ['Could x equal five for this problem?',true],
+    ['Would the answer be five?',true],
+    ['Is 5 correct?',true],
+    ['What operation could you try on both sides?',false],
+  ]) {
+    const {post,calls} = await setup(t,{chatReply:{message:{content}}});
+    const result = await (await post({...input,subject,question,previous})).json();
+    assert.equal(Boolean(result.fallback),fallback,content);
+    if (fallback) assert.doesNotMatch(result.answer,/\b5\b|\bfive\b/);
+    else assert.equal(result.answer,content);
+    const sent = JSON.parse(calls.at(-1).body.messages[1].content);
+    assert.equal(sent.previous,undefined);
+    assert.deepEqual(sent.lesson,{title:'Keep the equation balanced',course:'Balance the theatre workshop'});
+  }
+});
+
+test('generated practice ends at a single question or offers a study prompt', async t => {
+  const accepted = 'A path uses four equal blocks. Another path uses six blocks of that same size. Which path is longer?';
+  for (const [content, allowed, done_reason] of [
+    [accepted, true],
+    ['How long is the path? It is six blocks.', false],
+    ['The answer is six blocks. How did you check?', false],
+    ['Which is longer? How could you check?', false],
+    [accepted, false, 'length'],
+  ]) {
+    const {post} = await setup(t,{chatReply:{message:{content},done_reason}});
+    const result = await (await post({...input,mode:'challenge'})).json();
+    if (allowed) {
+      assert.equal(result.answer,accepted);
+      assert.equal(result.fallback,undefined);
+    } else {
+      assert.equal(result.fallback,true);
+      assert.match(result.answer,/ask a partner/);
+      assert.ok(!result.answer.includes('six blocks'));
+    }
+  }
+});
+
+test('independent length comparisons get an actionable hint and two unanswered problems', async t => {
+  const {post,calls} = await setup(t);
+  const subject = 'Independent question';
+  const ask = async (mode,question,previous) =>
+    (await post({...input,subject,mode,question,previous})).json();
+  const hint = await ask('hint','Which ribbon is longer if I measured them with different sizes of blocks?');
+  assert.equal(hint.source,'lesson');
+  assert.match(hint.answer,/same size piece/);
+  const question = 'Give me a problem comparing lengths in craft stick units.';
+  const first = await ask('challenge',question);
+  const next = await ask('challenge',question,{question,answer:first.answer});
+  assert.equal(first.source,'lesson');
+  assert.equal(next.source,'lesson');
+  assert.match(first.answer,/\?$/);
+  assert.match(next.answer,/\?$/);
+  assert.notEqual(next.answer,first.answer);
+  assert.equal(calls.length,0);
+  await ask('challenge','Give me a problem comparing the weights of two boxes.');
+  assert.equal(calls.filter(call=>call.path==='/api/chat').length,1);
+});
+
+test('requests to keep the answer open on the new maths tasks get two scoped written clues', async t => {
+  const {post,calls} = await setup(t);
+  const {courses} = await readLibrary();
+  const sample = (await readFile(new URL('./docs/evaluation/unfinished-maths-before.jsonl',import.meta.url),'utf8'))
+    .trim().split('\n').map(JSON.parse).filter(row => row.i === 'unfinished');
+  assert.equal(sample.length,6);
+  for (const {subject,teacher,level,question} of sample) {
+    const [,course,index] = subject.split('/');
+    const {coach} = courses.find(c => c.id === course).lessons[index];
+    const send = async (ask,previous,mode='auto') =>
+      (await post({subject,teacher,level,mode,question:ask,previous})).json();
+    const first = await send(question);
+    assert.deepEqual(first,{source:'lesson',answer:coach.practiceHelp.first},subject);
+    assert.deepEqual(await send('Can I have another clue?',{question,answer:first.answer}),
+      {source:'lesson',answer:coach.practiceHelp.next},subject);
+    assert.deepEqual(await send(question,undefined,'hint'),first);
+    assert.deepEqual(await send('How do I start this problem?'),first);
+    assert.deepEqual(await send(question,{question:'New problem',answer:coach.transfer}),
+      {source:'lesson',answer:coach.transferHint},subject);
+  }
+  assert.equal(calls.length,0);
+});
+
+test('an unscoped request for a clue can reach the model without producing a marked answer', async t => {
+  for (const [answer,fallback] of [
+    ['What would you keep the same when you launch each paper aeroplane?',false],
+    ['The answer is the longer wings. What would happen with shorter wings?',true],
+  ]) {
+    const {post,calls} = await setup(t,{chatReply:{message:{content:answer}}});
+    const question = 'Without telling me the answer, how could I find out which paper aeroplane stays in the air longest?';
+    const response = await (await post({...input,mode:'auto',subject:'course/england-year3-fractions/0',question})).json();
+    assert.equal(Boolean(response.fallback),fallback);
+    assert.equal(response.source,undefined);
+    if (!fallback) assert.equal(response.answer,answer);
+    const {messages,options} = calls.at(-1).body;
+    assert.match(messages[0].content,/one small hint/);
+    assert.equal(options.num_predict,100);
+    assert.equal(JSON.parse(messages[1].content).lesson,undefined);
+  }
+});
+
+test('each virtual teacher follows the same inquiry with their own written question', async t => {
+  const {post,calls} = await setup(t);
+  const {courses,teachers} = await readLibrary();
+  const course = courses.find(c => c.id === 'us-grade1-length');
+  const topic = course.lessons[2].inquiries[1];
+  const subject = 'course/'+course.id+'/2';
+  for (const teacher of Object.keys(teachers)) {
+    const context = {...input,subject,teacher};
+    const question = 'How can I measure if the tiles are on top of each other?';
+    const first = await (await post({...context,question})).json();
+    assert.deepEqual(first,{answer:topic.first,source:'lesson'});
+    const more = await (await post({...context,question:'Show me another way',previous:{question,answer:first.answer}})).json();
+    assert.deepEqual(more,{answer:topic.approaches[teacher],source:'lesson'});
+  }
+  assert.equal(calls.length,0);
+});
+
+test('classroom serves only the intended local voice assets', async t => {
+  const {origin} = await setup(t);
+  const url = origin + '/assets/lesson-voices/';
+  const clip = await fetch(url + 'u__science__1.mp3');
+  assert.equal(clip.status, 200);
+  assert.equal(clip.headers.get('content-type'), 'audio/mpeg');
+  assert.ok((await clip.arrayBuffer()).byteLength > 100);
+  for (const track of ['c__england-year1-measure__0','c__us-grade1-length__2']) {
+    for (const state of [0,1]) {
+      const response = await fetch(url + track + '__measure_' + state + '.mp3');
+      assert.equal(response.status,200);
+      assert.equal(response.headers.get('content-type'),'audio/mpeg');
+      assert.ok((await response.arrayBuffer()).byteLength > 100);
+    }
+  }
+  assert.equal((await fetch(url + 'manifest.json')).status, 404);
+  assert.equal((await fetch(url + 'u__missing__1.mp3')).status, 404);
+  assert.equal((await fetch(url + 'u__science__1.mp3', {headers: {Origin:'https://example.org'}})).status, 403);
+});
+
+test('regional tutoring follows the actual course and selected teacher, keeping solutions private', async t => {
+  const {post, calls} = await setup(t);
+  const {courses} = await readLibrary();
+  for (const course of courses.filter(c => c.path)) {
+    const subject = 'course/' + courseKey(course) + '/0';
+    assert.equal((await post({...input, subject, teacher: 'Alex'})).status, 200);
+    const [system, user] = calls.at(-1).body.messages;
+    assert.ok(system.content.includes(course.year));
+    assert.ok(system.content.includes(course.path === 'us' ? 'California, US' : 'England'));
+    assert.match(system.content, /simple sketch/);
+    const {lesson} = JSON.parse(user.content);
+    assert.deepEqual(lesson.practicePrompts, [course.lessons[0].try]);
+    assert.ok(!('coach' in lesson || 'check' in lesson));
+  }
+});
+
+test('all pathway hints, answers and transfer tasks use written feedback without invoking a model', async t => {
+  const {post, calls} = await setup(t, {model:''});
+  const {courses} = await readLibrary();
+  for (const course of courses.filter(c => c.path)) {
+    for (const [step, lesson] of course.lessons.entries()) {
+      const {coach} = lesson;
+      const ask = async (mode, question) => {
+        const result = await post({...input, subject:'course/' + course.id + '/' + step, mode, question});
+        assert.equal(result.status, 200, question);
+        const payload = await result.json();
+        assert.equal(payload.source,'lesson',question);
+        return payload.answer;
+      };
+      assert.equal(await ask('hint',lesson.try), coach.hint);
+      assert.equal(await ask('challenge',lesson.try), coach.transfer);
+      assert.equal(await ask('check',coach.answer), 'That choice fits. ' + coach.method.prompt);
+      for (const [choice, hint] of Object.entries(coach.retry)) {
+        assert.equal(await ask('check','I got ' + choice + '. Is that right?'), 'Try again. ' + hint);
+        assert.equal(await ask('hint',choice),coach.hint);
+      }
+    }
+  }
+  assert.equal(calls.length,0);
+});
+
+test('a different problem, language or transfer context cannot be graded as the original task', async t => {
+  const {post,calls} = await setup(t);
+  const course = (await readLibrary()).courses.find(c => c.id === 'us-ks2-mathematics');
+  const {coach} = course.lessons[1];
+  const fields = {...input,subject:'course/' + course.id + '/1',mode:'check',question:'16 cubic inches'};
+  const dissent = await (await post({...fields,question:'I disagree with 16 cubic inches.'})).json();
+  assert.equal(dissent.answer,coach.selfCheck);
+  const transfer = await (await post({...fields,previous:{question:'Give me a challenge',answer:coach.transfer}})).json();
+  assert.equal(transfer.answer,coach.transferHint);
+  const translated = await post({...fields,language:'Spanish'});
+  assert.equal(translated.status,200);
+  assert.equal((await translated.json()).source,undefined);
+  assert.equal(calls.filter(c => c.path === '/api/chat').length,1);
+});
+
+test('short model answers cannot pass as guiding questions just because they are brief', async t => {
+  for (const content of ['It is 15p.', 'First? Second?', 'word '.repeat(31) + '?']) {
+    const {post} = await setup(t,{chatReply:{message:{content}}});
+    assert.equal((await (await post({...input,mode:'hint'})).json()).fallback,true);
+  }
+});
+
+test('spoken volume requests in the box lesson get a specific layer hint', async t => {
+  const {post} = await setup(t,{model:''});
+  for (const question of ['Can you explain how to measure volume?', 'How do I find the volume of this box?']) {
+    const result = await post({...input, subject:'course/us-ks2-mathematics/1',mode:'hint',question});
+    const reply = await result.json();
+    assert.equal(reply.source,'lesson');
+    assert.match(reply.answer,/one-inch layers/);
+    assert.doesNotMatch(reply.answer,/48/);
+  }
+});
+
+test('exact calculations, conversions and checks run without model requests',async t => {
+  const {post,calls} = await setup(t);
+  for (const [question,mode,pattern] of [
+    ['What is 0.7 minus 0.55?', 'auto', /0\.15/],
+    ['Convert 5 square metres to cm²', 'auto', /50000 cm²/],
+    ['Convert 5 square metres to cm²', 'hint', /both edges/],
+    ['Convert 5 square metres to cm²', 'challenge', /7 square metres/],
+    ['Is 7 + 3 × 2 equal to 20?', 'check', /unequal/]
+  ]) {
+    const result = await (await post({...input,question,mode})).json();
+    assert.equal(result.source,'calculation',question);
+    assert.match(result.answer,pattern);
+    if (mode === 'hint' || mode === 'challenge') assert.doesNotMatch(result.answer,/50000|70000/);
+  }
+  assert.equal(calls.length,0);
+});
+
+test('all teachers can discuss a second reading without grading the learner or calling a model', async t => {
+  const {post, calls} = await setup(t);
+  const library = await readLibrary();
+  const course = library.courses.find(c => c.lessons[0].title === 'Find a telling detail');
+  const {coach} = course.lessons[0];
+  for (const teacher of Object.keys(library.teachers)) {
+    const fields = {...input, teacher, mode:'check', subject:'course/'+course.id+'/0'};
+    const ask = async (question,previous) => {
+      const result = await post({...fields,question,previous});
+      assert.equal(result.status,200);
+      const data = await result.json();
+      assert.equal(data.source,'lesson');
+      return {question,answer:data.answer};
+    };
+    const first = await ask('She might be shy.', {question:'New problem',answer:coach.transfer});
+    assert.equal(first.answer,coach.discussion.ideas[0].ask);
+    const second = await ask('She could be finished.', first);
+    assert.equal(second.answer,coach.discussion.connect);
+    const restarted = await ask('She could be finished.', {question:'New problem',answer:coach.transfer});
+    assert.equal(restarted.answer,coach.discussion.ideas[1].ask);
+  }
+  assert.equal(calls.length,0);
+});
+
+test('local model sees figure rows without the answer, worked example or grading notes', async t => {
+  const {post,calls} = await setup(t);
+  const {courses} = await readLibrary();
+  for (const course of courses.filter(c => c.lessons[2].figure)) {
+    const subject = 'course/'+course.id+'/2';
+    const lesson = course.lessons[2];
+    const result = await post({...input,subject,question:'How might I draw this information differently?'});
+    assert.equal(result.status,200);
+    const payload = JSON.parse(calls.at(-1).body.messages[1].content);
+    assert.deepEqual(payload.lesson,{title:lesson.title,course:course.title,practicePrompts:[lesson.try],figure:lesson.figure});
+  }
+});
+
+test('independent questions omit the exercise and scoped science replies stay local', async t => {
+  const {post,calls} = await setup(t);
+  const subject = 'Independent question';
+  const question = 'How do clouds form over mountains?';
+  const first = await (await post({...input,subject,question})).json();
+  assert.equal(first.source,'lesson');
+  const previous = {question,answer:first.answer};
+  const next = await (await post({...input,subject,previous,question:'Does air condense?'})).json();
+  assert.match(next.answer,/other gases.*stay gases/);
+  assert.ok(!calls.some(c=>c.body?.messages));
+  await post({...input,subject,question:'Can you invent a rhyme about an umbrella?'});
+  const payload = JSON.parse(calls.at(-1).body.messages[1].content);
+  assert.equal(payload.subject,subject);
+  assert.equal(payload.lesson,undefined);
+  assert.equal(payload.previous,undefined);
+});
+
+test('everyday explanations and observation clues work without calling a model', async t => {
+  const {post,calls} = await setup(t,{model:''});
+  const probes = [
+    ['How does opening the bottom of a paper bag help it stand upright?',/flat base/],
+    ['What makes a tall tower with a narrow base more likely to fall over?',/centre of mass/],
+    ['Why does a pinwheel turn in a breeze?',/slanted blade/],
+    ['What happens to the shadow when I move the flashlight closer to the toy?',/shadow on the wall larger/],
+    ['Why can a metal boat float?',/water pushed aside weighs as much/],
+  ];
+  probes.push(['Can a longer rectangle have less area than a shorter rectangle?', /multiply length by width/]);
+  for (const [question,meaning] of probes) {
+    const result = await (await post({...input,subject:'Independent question',question})).json();
+    assert.equal(result.source,'lesson');
+    assert.match(result.answer,meaning);
+  }
+  for (const [mode,subject,question] of [
+    ['hint','Independent question',probes[2][0]],
+    ['hint','course/england-year3-fractions/0',probes[2][0]],
+    ['auto','Independent question','What can I observe to see why a pinwheel turns in the breeze?'],
+  ]) {
+    const result = await (await post({...input,subject,mode,question})).json();
+    assert.equal(result.source,'lesson');
+    assert.match(result.answer,/change about its slant/);
+    assert.doesNotMatch(result.answer,/sideways/);
+  }
+  assert.equal(calls.length,0);
+});
+
+test('each course activity and its first request for help stay with the written guide', async t => {
+  const {post,calls} = await setup(t);
+  const {courses} = await readLibrary();
+  for (const course of courses) for (const [index,lesson] of course.lessons.entries()) {
+    const subject = 'course/'+courseKey(course)+'/'+index;
+    const question = lesson.try;
+    const first = await (await post({...input,subject,question})).json();
+    assert.equal(first.source,'lesson',lesson.title);
+    assert.ok(first.answer && !first.answer.includes(lesson.check),lesson.title);
+    const previous = {question,answer:first.answer};
+    const second = await (await post({...input,subject,question:'Why?',previous})).json();
+    assert.equal(second.source,'lesson',lesson.title);
+    assert.ok(second.answer && !second.answer.includes(lesson.check),lesson.title);
+    assert.notEqual(first.answer,second.answer);
+    if (lesson.coach) {
+      assert.equal(first.answer,lesson.coach.hint);
+      assert.equal(second.answer,lesson.coach.method.prompt);
+    }
+  }
+  assert.equal(calls.length,0);
+});
+
+test('reading focus accepts only a short reason and checks both topic orders before suggesting a prompt', async t => {
+  const {origin,calls} = await setup(t,{chatReply:{message:{content:'{"focus":"A"}'}}});
+  const send = value => fetch(origin+'/api/reading-focus',{
+    method:'POST', headers:{Origin:origin,'Content-Type':'application/json'},body:JSON.stringify(value),
+  });
+  const input = {subject:'course/england-ks1-english/0',reason:'The beach stays dark.'};
+  for (const invalid of [{...input,subject:'course/england-ks1-mathematics/0'},
+      {...input,reason:' '},{...input,reason:'a'.repeat(361)},{...input,previous:'private'}]) {
+    assert.equal((await send(invalid)).status,400);
+  }
+  assert.equal(calls.length,0);
+  assert.deepEqual(await (await send(input)).json(),{focus:'X'});
+  const requests = calls.filter(call => call.path==='/api/chat').map(call=>call.body);
+  assert.equal(requests.length,2);
+  const [first,second] = requests.map(req=>JSON.parse(req.messages.at(-1).content));
+  assert.deepEqual(second,{A:first.B,B:first.A,sentence:input.reason});
+  assert.deepEqual(requests[0].format.properties.focus.enum,['A','B','X']);
+});
+
+test('reading focus never forwards model prose alongside a topic', async t => {
+  const {origin,calls} = await setup(t,{chatReply:{message:{content:'{"focus":"A","answer":"Give away the answer"}'}}});
+  const res = await fetch(origin+'/api/reading-focus',{
+    method:'POST', headers:{Origin:origin,'Content-Type':'application/json'},
+    body:JSON.stringify({subject:'course/us-ks1-english/1',reason:'It says where to leave it.'}),
+  });
+  assert.deepEqual(await res.json(),{focus:'X'});
+  assert.equal(calls.filter(call=>call.path==='/api/chat').length,1);
+});
+
+test('review topic requests send only fixed topic descriptions and a short draft in both orders', async t => {
+  const {origin,calls} = await setup(t,{chatReply:{message:{content:'{"focus":"A"}'}}});
+  const send = input => fetch(origin+'/api/review-focus',{
+    method:'POST',headers:{Origin:origin,'Content-Type':'application/json'},body:JSON.stringify(input)
+  });
+  const input = {subject:'course/england-ks2-mathematics/0',reason:'The small ones stay put'};
+  for (const invalid of [{...input,subject:'course/england-ks1-english/0'},
+      {...input,reason:' '},{...input,reason:'a'.repeat(361)},{...input,notebook:'private'}]) {
+    assert.equal((await send(invalid)).status,400);
+  }
+  assert.equal(calls.length,0);
+  assert.deepEqual(await (await send(input)).json(),{focus:'X'});
+  const messages = calls.filter(c=>c.path==='/api/chat').map(c=>c.body.messages);
+  assert.equal(messages.length,2);
+  const [first,second] = messages.map(lines=>JSON.parse(lines.at(-1).content));
+  assert.deepEqual(second,{A:first.B,B:first.A,sentence:input.reason});
+  assert.match(first.A,/Minutes on a digital clock/);
+  assert.match(first.B,/Hours on a digital clock/);
+  assert.doesNotMatch(JSON.stringify(messages),/9:08|minutes past the hour|number showing the hour|notebook/i);
+});
+
+test('science topic lookup binds the visible review variant and withholds all keys',async t=>{
+  const {origin,calls} = await setup(t,{chatReply:{message:{content:'{"focus":"A"}'}}});
+  const requestTopic = body => fetch(origin+'/api/review-focus',{
+    method:'POST',headers:{Origin:origin,'Content-Type':'application/json'},body:JSON.stringify(body)
+  });
+  const input = {subject:'course/us-ks3-science/0',reason:'I was wondering about the mud.'};
+  for (const variant of [0,-1,3,1.5,'1',true,null]) {
+    assert.equal((await requestTopic({...input,variant})).status,400);
+  }
+  assert.equal((await requestTopic({...input,variant:1,answer:'private'})).status,400);
+  assert.equal((await requestTopic({...input,subject:'course/england-ks1-mathematics/0',variant:1})).status,400);
+  assert.equal(calls.length,0);
+  const {courses} = await readLibrary();
+  const r = courses.find(c=>c.id==='us-ks3-science').lessons[0].review;
+  for (const [variant,card] of [r,r.alternate,r.extension].entries()) {
+    const result = await requestTopic(variant ? {...input,variant} : input);
+    assert.equal(result.status,200);
+    assert.deepEqual(await result.json(),{focus:'X'});
+    const messages = calls.filter(c=>c.path==='/api/chat').slice(-2).map(c=>c.body.messages);
+    const [a,b] = card.clarify.map(t=>t.topic);
+    assert.deepEqual(messages.map(m=>JSON.parse(m.at(-1).content)),[
+      {A:a,B:b,sentence:input.reason},{A:b,B:a,sentence:input.reason}
+    ]);
+    for (const review of [r,r.alternate,r.extension]) {
+      for (const key of [review.prompt,review.answer,review.reasoning.answer,review.explanation,review.example.answer]) {
+        assert.ok(!JSON.stringify(messages).includes(key),key);
+      }
+    }
+  }
+});
+
+test('secondary maths suggestions use the selected review variant without worked answers', async t => {
+  const {origin,calls} = await setup(t,{chatReply:{message:{content:'{"focus":"X"}'}}});
+  const {courses} = await readLibrary();
+  let count=0;
+  for (const course of courses.filter(c=>/^(england|us)-ks[34]-mathematics$/.test(c.id))) {
+    for (const [i,lesson] of course.lessons.entries()) {
+      const r=lesson.review;
+      for (const [variant,card] of [r,r.alternate,r.extension].entries()) {
+        const reason='I drew a picture to help me think.';
+        const res=await fetch(origin+'/api/review-focus',{method:'POST',
+          headers:{Origin:origin,'Content-Type':'application/json'},
+          body:JSON.stringify({subject:'course/'+course.id+'/'+i,reason,...(variant?{variant}:{})})});
+        assert.equal(res.status,200);
+        assert.deepEqual(await res.json(),{focus:'X'});
+        const messages=calls.filter(c=>c.path==='/api/chat').at(-1).body.messages;
+        const [A,B]=card.clarify.map(t=>t.topic);
+        assert.deepEqual(JSON.parse(messages.at(-1).content),{A,B,sentence:reason});
+        for (const other of [r,r.alternate,r.extension]) {
+          for (const key of [other.prompt,other.answer,other.reasoning.answer,other.explanation,other.example.explain]) {
+            assert.ok(!JSON.stringify(messages).includes(key),key);
+          }
+        }
+        count++;
+      }
+    }
+  }
+  assert.equal(count,36);
+});
+
+test('secondary computing questions and contextual follow-ups stay in the lesson without a model', async t => {
+  const {post,calls} = await setup(t);
+  const {courses} = await readLibrary();
+  let questions = 0;
+  for (const course of courses.filter(c=>c.id?.endsWith('ks3-computing'))) {
+    for (const [index,{coach}] of course.lessons.entries()) {
+      const subject = 'course/'+courseKey(course)+'/'+index;
+      const {first,again,questions:forms} = coach.concept.inquiry;
+      for (const question of forms) {
+        const request = {subject,teacher:'Maya',level:'Key Stage 3',question};
+        const initial = await (await post(request)).json();
+        assert.deepEqual(initial,{source:'lesson',answer:first+' '+coach.method.prompt});
+        const follow = await post({...request,question:'What do you mean?',previous:{question,answer:initial.answer}});
+        assert.deepEqual(await follow.json(),{source:'lesson',answer:again+' '+coach.method.prompt});
+        questions++;
+      }
+    }
+  }
+  assert.equal(questions,30);
+  assert.deepEqual(calls,[]);
+});
+
+test('a model listed but unable to generate is not described as a timeout', async t => {
+  const {post} = await setup(t,{chatReply:{error:'private runner detail'}});
+  const response = await post(input);
+  assert.equal(response.status,502);
+  const text = await response.text();
+  assert.match(text,/can run locally/);
+  assert.doesNotMatch(text,/in time|private runner/);
+});
+
+test('the local tutor can change a solved chart key twice using only the last exchange', async t => {
+  const {post,calls} = await setup(t);
+  let previous;
+  async function ask(question) {
+    const response = await post({subject:'course/us-ks3-computing/2',teacher:'Maya',level:'Key Stage 3',question,previous});
+    assert.equal(response.status,200);
+    const {source,answer} = await response.json();
+    assert.equal(source,'lesson');
+    previous = {question,answer};
+    return answer;
+  }
+  assert.match(await ask('How many blocks for seven bikes at two bikes per block?'),/whole blocks/);
+  assert.match(await ask('7/2 blocks'),/Draw 3.5 blocks/);
+  assert.match(await ask('What about four bikes per block?'),/7 bikes.*2 bikes per block to 4 bikes per block/);
+  const clue = await ask('3½ blocks');
+  assert.match(clue,/fits the first key/);
+  assert.doesNotMatch(clue,/1\.75|1¾/);
+  assert.match(await ask('1¾ blocks'),/new key gives 1\.75 blocks/);
+  assert.match(await ask('How about one bike per block?'),/7 bikes.*4 bikes per block to 1 bike per block/);
+  assert.match(await ask('7 blocks'),/new key gives 7 blocks/);
+  assert.deepEqual(calls,[]);
+});
+
+test('a correct chart length with a multiplication error gets a local method check', async t => {
+  const {post,calls} = await setup(t);
+  let previous;
+  for (const [question,expected] of [
+    ['How many blocks for seven bikes at two bikes per block?',/whole blocks/],
+    ['3.5 blocks because I multiplied by two',/multiplication would count/],
+    ['Multiply',/^Try again/],
+    ['I would divide',/Divide the bike count/],
+    ['Seven over two blocks',/Your prediction fits.*Draw 3\.5 blocks/]
+  ]) {
+    const response = await post({subject:'course/us-ks3-computing/2',teacher:'Maya',level:'Key Stage 3',question,previous});
+    assert.equal(response.status,200);
+    const {source,answer} = await response.json();
+    assert.equal(source,'lesson');
+    assert.match(answer,expected);
+    if (!question.startsWith('Seven')) assert.doesNotMatch(answer,/3\.5|3½|prediction fits/);
+    previous = {question,answer};
+  }
+  assert.deepEqual(calls,[]);
 });

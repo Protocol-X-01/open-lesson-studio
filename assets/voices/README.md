@@ -26,3 +26,5 @@ python tools/generate-teacher-voices.py /path/to/model-directory
 The generator records mono MP3s at 24 kHz with a common dialogue loudness target. The scripts and voice assignments can be edited independently.
 
 Use the same command with `--early-lessons` to record the six child-facing early science and physics scripts in each teacher’s voice. The 48 MP3s are stored in `assets/early-lesson-voices/`. [Spoken lesson setup](../../docs/spoken-lessons.md)
+
+Use `--pictures` to generate the additional 144 question, hint and explanation clips for Point and play. The two scenes in each lesson share the same three lines per teacher. Use `--describe first` and `--describe second` to record the two starting scenes separately (96 clips in all). Check the recordings before refreshing the media inventory.

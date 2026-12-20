@@ -1,0 +1,16 @@
+Named notebook saved, resumed and absent on two cold starts after interrupted deletion
+Day 1 You have two 10p coins and a 5p coin. Which single coin makes your total 45p?
+Next review on 19 Dec 2026.
+Day 4 A badge costs 35p. You put down one 20p coin. Which two coins finish the payment?
+Next review on 20 Dec 2026.
+Day 5 You need 60p for a paintbrush. Which purse holds exactly 60p in three coins?
+Next review on 23 Dec 2026.
+Day 8 You have two 10p coins and a 5p coin. Which single coin makes your total 45p?
+Offline lesson and Android audio playback passed
+Drawing showed the first two taps and a rest
+Drawing preserved on retry
+Accessible puzzle text, retry, correction and follow-up passed
+Typed reason, pause experiment, retry, return and worked explanation passed
+Android conversion passed
+Android unit check passed
+Android revised result passed

@@ -1,0 +1,18 @@
+Open-Lesson-Studio.html
+Both regional selectors and six keyboard journeys used recorded lessons, different teacher approaches and unseen transfer tasks.
+No axe-core A or AA violations in the checked lesson states.
+Day 1 verified 6 questions and a gap of 3
+Day 4 verified 6 questions and a gap of 7
+Day 11 verified 6 questions and a gap of 14
+
+index.html
+Both regional selectors and six keyboard journeys used recorded lessons, different teacher approaches and unseen transfer tasks.
+No axe-core A or AA violations in the checked lesson states.
+Day 1 verified 6 questions and a gap of 3
+Day 4 verified 6 questions and a gap of 7
+Day 11 verified 6 questions and a gap of 14
+All six unfinished maths prompts received two clues and restored the original method.
+7 lesson inquiries, 360 teacher approaches, 2520 comparisons and independent practice passed offline.
+
+Primary matter regression after the transcript suggestion change
+Both regional selectors and six keyboard journeys used recorded lessons, different teacher approaches and unseen transfer tasks.

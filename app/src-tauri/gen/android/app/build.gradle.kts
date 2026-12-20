@@ -1,3 +1,4 @@
+import java.util.zip.ZipFile
 import java.util.Properties
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
@@ -26,6 +27,8 @@ val keystoreProps = Properties().apply {
 }
 
 android {
+    // Keep machine-specific resource source IDs out of the shipped bundle.
+    androidResources { additionalParameters.add("--exclude-sources") }
     compileSdk = 37
     namespace = "org.openlessonstudio.classroom"
     defaultConfig {
@@ -105,3 +108,48 @@ dependencies {
 }
 
 apply(from = file("tauri.build.gradle.kts"))
+
+// Keep each dependency's original credits separate, including files omitted
+// by the Android Java resource transform. Never combine unrelated notices.
+abstract class CollectCredits : DefaultTask() {
+    @get:InputFiles
+    @get:PathSensitive(PathSensitivity.NAME_ONLY)
+    abstract val archives: ConfigurableFileCollection
+
+    @get:OutputDirectory
+    abstract val output: DirectoryProperty
+
+    @TaskAction
+    fun collect() {
+        val root = output.get().asFile
+        check(root.deleteRecursively() && root.mkdirs())
+        val credit = Regex("""(?:^|[-_/.])(?:licen[sc]es?|notices?|copying|copyright|authors)(?:[-_/.]|$)""",
+            RegexOption.IGNORE_CASE)
+        for (source in archives.files.filter { it.extension in setOf("jar", "aar") }) {
+            ZipFile(source).use { archive ->
+                for (entry in archive.entries()) {
+                    if (entry.isDirectory || !credit.containsMatchIn(entry.name)) continue
+                    val folder = root.resolve("credits/" + source.name)
+                    val dest = folder.resolve(entry.name)
+                    check(dest.canonicalFile.toPath().startsWith(folder.canonicalFile.toPath()) && !dest.exists())
+                    dest.parentFile.mkdirs()
+                    archive.getInputStream(entry).use { input ->
+                        dest.outputStream().use { input.copyTo(it) }
+                    }
+                }
+            }
+        }
+    }
+}
+
+androidComponents {
+    onVariants { variant ->
+        val dependencies = variant.runtimeConfiguration.incoming.artifactView {
+            componentFilter { it is org.gradle.api.artifacts.component.ModuleComponentIdentifier }
+        }.files
+        val collect = tasks.register<CollectCredits>("collect${variant.name.replaceFirstChar { it.uppercase() }}Credits") {
+            archives.from(dependencies)
+        }
+        variant.sources.assets!!.addGeneratedSourceDirectory(collect, CollectCredits::output)
+    }
+}

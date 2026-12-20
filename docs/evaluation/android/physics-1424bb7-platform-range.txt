@@ -1,0 +1,31 @@
+
+Source bundle minSdk: 24
+Universal APK: minSdkVersion:'24'
+
+Synthetic API 24, armeabi-v7a
+splits/base-armeabi_v7a.apk
+splits/base-en.apk
+splits/base-master.apk
+splits/base-xxhdpi.apk
+WARNING: APK Signature Scheme v2 signer #1: APK Signature Scheme v2 signer: 0 references unknown APK signature scheme ID: 3
+minSdkVersion:'24'
+WARNING: APK Signature Scheme v2 signer #1: APK Signature Scheme v2 signer: 0 references unknown APK signature scheme ID: 3
+lib/armeabi-v7a/libopen_lesson_studio_lib.so
+
+Synthetic API 24, arm64-v8a
+splits/base-arm64_v8a.apk
+splits/base-en.apk
+splits/base-master.apk
+splits/base-xxhdpi.apk
+WARNING: APK Signature Scheme v2 signer #1: APK Signature Scheme v2 signer: 0 references unknown APK signature scheme ID: 3
+minSdkVersion:'24'
+WARNING: APK Signature Scheme v2 signer #1: APK Signature Scheme v2 signer: 0 references unknown APK signature scheme ID: 3
+lib/arm64-v8a/libopen_lesson_studio_lib.so
+
+Synthetic API 36, arm64-v8a
+splits/base-arm64_v8a.apk
+splits/base-en.apk
+splits/base-master.apk
+splits/base-xxhdpi.apk
+minSdkVersion:'32'
+lib/arm64-v8a/libopen_lesson_studio_lib.so

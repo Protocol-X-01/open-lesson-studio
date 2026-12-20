@@ -1,0 +1,1983 @@
+[
+  {
+    "id": "england-year4-sound",
+    "path": "england",
+    "year": "Year 4",
+    "subject": "Science",
+    "stage": "ks2",
+    "title": "Test the sounds you hear",
+    "reference": "Sound · vibration, pitch and volume",
+    "lessons": [
+      {
+        "title": "Find what is vibrating",
+        "teach": "A vibration is a quick back-and-forth movement. A ruler’s vibrating tip makes nearby air vibrate as the sound travels to your ear.",
+        "check": "The ruler tip moves back and forth. The free end alternates between rising and falling and sets the nearby air vibrating.",
+        "coach": {
+          "answer": "The ruler tip moves back and forth",
+          "reason": "The free end alternates between rising and falling and sets the nearby air vibrating.",
+          "hint": "What can you see moving right after the flick?",
+          "extend": "Which observation would make you change your mind?",
+          "selfCheck": "Explain which detail in your test matters most.",
+          "retry": {
+            "The table decides the note": "What can you see moving right after the flick?",
+            "The ruler stays still": "What would you see from the side of the table?"
+          },
+          "rethink": {
+            "The table decides the note": "Watch which part keeps moving after the finger leaves.",
+            "The ruler stays still": "Compare a ruler at rest with the moments just after a gentle flick."
+          },
+          "method": {
+            "prompt": "Which observation links the ruler’s sound to movement?",
+            "answer": "Compare the moving and resting tip",
+            "alternative": "Compare the colours of two rulers",
+            "clue": "What changes in the same ruler just after the flick?",
+            "reason": "Watching how movement and sound start and stop together gives evidence for the link.",
+            "countercheck": "Would two colours tell you when the sound began?",
+            "practice": {
+              "prompt": "Which shows a vibration, a flag flapping repeatedly or a sheet resting on a desk?",
+              "answer": "The flapping flag",
+              "alternative": "The resting sheet",
+              "clue": "Look for repeated movement.",
+              "rethink": "Think about what the edge does after moving once.",
+              "reason": "The flag edge changes direction repeatedly.",
+              "aliases": {
+                "answer": [
+                  "the flapping flag"
+                ],
+                "alternative": [
+                  "the resting sheet"
+                ]
+              }
+            }
+          },
+          "transfer": "A handbell rings. A pupil gently stops the bell’s metal body with their hand. Predict what happens to the ringing and explain.",
+          "transferHint": "Consider what the hand changes about the motion of the metal.",
+          "worked": "The ringing fades quickly because holding the metal damps its vibration. A nearby listener hears less sound once the bell moves less.",
+          "concept": {
+            "terms": [
+              "metal",
+              "air"
+            ],
+            "meaning": "A vibration is a quick back-and-forth movement. A ruler’s vibrating tip makes nearby air vibrate as the sound travels to your ear."
+          },
+          "discussion": {
+            "ideas": [
+              {
+                "label": "Source",
+                "terms": [
+                  "metal"
+                ],
+                "ask": "Which part of the bell was free to vibrate before the hand touched it?"
+              },
+              {
+                "label": "Sound path",
+                "terms": [
+                  "air"
+                ],
+                "ask": "How can a listener hear the bell without touching it?"
+              }
+            ],
+            "connect": "Connect the movement of the bell to a change the listener can notice.",
+            "test": {
+              "claim": "An AI says a drum can keep sounding normally while its drum skin is held firmly still.",
+              "answer": "Compare free and held drum skin",
+              "alternative": "Read the colour label",
+              "clue": "What part can be allowed to move in just one trial?",
+              "reason": "Holding the skin damps the movement that produces the sound.",
+              "countercheck": "Would the sound change if the hand merely hovered above the skin?"
+            },
+            "prediction": {
+              "prompt": "Tap a baking tray gently. It rings. Repeat the tap and then rest a hand on the tray. What do you predict?",
+              "answer": "The ring fades sooner",
+              "alternative": "The ring lasts longer",
+              "aliases": {
+                "answer": [
+                  "it fades sooner",
+                  "it stops sooner"
+                ],
+                "alternative": [
+                  "it lasts longer",
+                  "it rings for longer"
+                ]
+              },
+              "clue": "What changes while the tray is ringing when the hand is in contact?",
+              "reason": "The hand damps the vibrations, so the ringing fades sooner.",
+              "countercheck": "Would holding a hand just above the tray change it in the same way?",
+              "cues": {
+                "Maya": "Make a prediction before you try either tap.",
+                "Daniel": "Tell a partner which part of the setup changes.",
+                "Anika": "Test your idea with the same tray both times.",
+                "Robin": "Tap. Listen. Now imagine a gentle touch.",
+                "Samira": "Imagine trying the two taps on the kitchen table.",
+                "Rafael": "Notice the moment the hand touches the tray.",
+                "Alex": "Draw one tray free and one with a hand on it.",
+                "Elena": "Which words tell you when the hand arrives?"
+              },
+              "probe": {
+                "terms": [
+                  "blocks the air",
+                  "covers the sound"
+                ],
+                "question": "What could you check about the tray itself, even if its edges were still open to the air?"
+              },
+              "evidence": {
+                "prompt": "Which observation most directly checks how the hand affected the tray?",
+                "answer": "The shaking died down",
+                "alternative": "The tray changed colour",
+                "aliases": {
+                  "answer": [
+                    "the movement died down",
+                    "it stopped shaking sooner"
+                  ],
+                  "alternative": [
+                    "the colour changed",
+                    "the color changed"
+                  ]
+                },
+                "clue": "Look at the same edge just before and after the hand touches.",
+                "reason": "Less movement at the same edge is evidence that the vibration was damped.",
+                "rephrase": "Which change at the edge of the tray could you see or feel?",
+                "countercheck": "What could a slow-motion recording show about the edge?"
+              },
+              "practice": {
+                "prompt": "A tapped mug rings. Which action changes the mug’s movement directly?",
+                "answer": "Touch the mug",
+                "alternative": "Move your chair",
+                "aliases": {
+                  "answer": [
+                    "touching the mug",
+                    "hold the mug gently"
+                  ],
+                  "alternative": [
+                    "moving the chair",
+                    "move farther away"
+                  ]
+                },
+                "clue": "Which action makes contact with the source?",
+                "reason": "Touching the mug can damp its vibrations. Moving a chair changes where you listen.",
+                "rethink": "Imagine a finger against the mug and a finger pointing at it from a distance. Which makes contact?"
+              }
+            }
+          },
+          "investigation": {
+            "cues": [
+              ["air marker", "wood marker", "sound path", "empty space", "vacuum", "connected wood"],
+              ["trace", "model", "compare", "test", "moves"]
+            ],
+            "probe": "Can the effect of a tap reach a listener while the material near the source stays near its starting place? Predict what the air markers will show.",
+            "experiment": "Trace the air markers from the source to the listening end. When the far marker moves, where is the near marker?",
+            "answer": "Back near its starting place",
+            "alternative": "It has travelled beside the far marker",
+            "observations": ["the near marker is back at its start", "near its starting place"],
+            "misconceptions": ["the same air reached the listener", "the near marker travelled to the listener"],
+            "retry": "Follow just the marker labelled Near. Where is that marker in the last snapshot?",
+            "reason": "The near marker moves and returns. The far marker moves later. The disturbance passes through the air while the air itself moves back and forth near its starting position.",
+            "extend": "Now compare connected wood with empty space. What changes if there is no material along the path?",
+            "follow": "what should i try",
+            "setups": [
+              {
+                "values": ["air", "3"],
+                "prompt": "Compare the near and far markers in the last snapshot. Which marker is still near the source?"
+              }
+            ],
+            "evidence": {
+              "terms": [
+                ["sound path", "air marker", "near marker", "air", "disturbance", "sound", "vibration", "tap", "vacuum", "listener"],
+                ["same air", "empty space", "listener", "far marker", "through wood", "material", "back at its start"]
+              ],
+              "risk": ["same air reaches the listener", "air travels all the way", "sound crosses empty space", "vibration crosses a vacuum"],
+              "challenge": "At the listening end, can you still find the near marker in its own place?",
+              "experiment": "Select Empty space and look at the final snapshot. The same tap starts a vibration at the source. Can sound reach the listening end through that space?",
+              "answer": "No sound reaches the listening end",
+              "alternative": "The tap still reaches the listening end as sound",
+              "retry": "The source can still move. What material is there to pass its vibration along?",
+              "reason": "There is no material in the gap to carry the disturbance. The source vibrates, but sound does not reach the listening end along that path.",
+              "setups": [
+                {
+                  "values": ["empty", "3"],
+                  "prompt": "Look between the source and the listening end. What has been removed while the tap stayed the same?"
+                }
+              ],
+              "reasoning": {
+                "topics": ["sound path", "air marker", "near marker", "disturbance", "vibration", "vacuum", "empty space"],
+                "risk": ["same air reaches the listener", "air travels all the way", "sound crosses empty space", "vibration crosses a vacuum"],
+                "probe": "Compare the final snapshots for air and empty space. What is available to carry the vibration in one path?",
+                "review": "Trace from the moving source to the listening end. Name the material along that path before you decide."
+              }
+            }
+          }
+        },
+        "review": {
+          "prompt": "A plucked guitar string moves rapidly from side to side. What is that repeated movement?",
+          "answer": "Vibration",
+          "alternatives": [
+            "Reflection",
+            "Melting"
+          ],
+          "hint": "Focus on the movement of the string.",
+          "explanation": "Repeated movement back and forth is vibration.",
+          "reasoning": {
+            "prompt": "Which detail tells you that?",
+            "answer": "The string reverses its direction repeatedly",
+            "alternative": "The string has the same colour",
+            "probe": "Does the string travel one way and stay there?",
+            "wording": {
+              "answer": [
+                "My explanation is the string reverses its direction repeatedly"
+              ],
+              "alternative": [
+                "My explanation is the string has the same colour"
+              ]
+            }
+          },
+          "choiceHints": {
+            "Reflection": "Where do you see light bouncing?",
+            "Melting": "Did the solid string turn into a liquid?"
+          },
+          "alternate": {
+            "prompt": "A small gong is ringing. A player touches the edge gently. What will you hear compared with leaving it untouched?",
+            "answer": "The ringing fades faster",
+            "alternatives": [
+              "The ringing gets louder",
+              "The sound continues for longer"
+            ],
+            "hint": "Think about how freely the metal can move after the hand touches it.",
+            "explanation": "The touch reduces the metal's vibration. The ringing dies away sooner than when the gong is left untouched.",
+            "reasoning": {
+              "prompt": "How can you check that explanation?",
+              "answer": "Strike the gong the same way in both runs",
+              "alternative": "Strike it harder in the second run",
+              "probe": "What else would change if you used a stronger strike?",
+              "wording": {
+                "answer": [
+                  "My explanation is strike the gong the same way in both runs"
+                ],
+                "alternative": [
+                  "My explanation is strike it harder in the second run"
+                ]
+              }
+            },
+            "choiceHints": {
+              "The ringing gets louder": "Does a hand give the gong repeated pushes?",
+              "The sound continues for longer": "Would touching the edge help the metal keep moving freely?"
+            },
+            "example": {
+              "prompt": "A triangle is still ringing. Which action would test whether stopping its movement changes the sound?",
+              "answer": "Gently grip the ringing metal",
+              "alternative": "Move the beater away",
+              "confirm": "Gripping the metal changes how freely it can move.",
+              "retry": "The beater has already struck, so moving it leaves the ringing metal free.",
+              "explain": "Compare how long it rings when gripped with how long it rings untouched after a similar strike."
+            }
+          },
+          "extension": {
+            "prompt": "A tuning fork is ringing across the room. What carries its sound straight across the gap to you?",
+            "answer": "Air",
+            "alternatives": [
+              "A beam of light",
+              "The listener’s shoe"
+            ],
+            "hint": "Name what fills the gap.",
+            "explanation": "The fork makes nearby air move back and forth. The disturbance passes through the air to you.",
+            "reasoning": {
+              "prompt": "How does the air carry the sound?",
+              "answer": "The air moves back and forth locally",
+              "alternative": "A pocket of air travels all the way from the fork to the listener",
+              "probe": "Could a small bit of air nudge its neighbours without crossing the room?",
+              "wording": {
+                "answer": [
+                  "My explanation is the air moves back and forth locally"
+                ],
+                "alternative": [
+                  "My explanation is a pocket of air travels all the way from the fork to the listener"
+                ]
+              }
+            },
+            "choiceHints": {
+              "A beam of light": "Would the sound vanish when you shut your eyes?",
+              "The listener’s shoe": "Is the shoe between the fork and your ear?"
+            },
+            "example": {
+              "prompt": "Two cups are connected by a tight string. What carries the shaking from one cup to the other most directly?",
+              "answer": "The taut string",
+              "alternative": "A painted mark on a cup",
+              "confirm": "The tight connection can pass movement between the cups.",
+              "retry": "The mark cannot pass movement from cup to cup.",
+              "explain": "The first cup shakes the string, which makes the second cup shake."
+            }
+          },
+          "example": {
+            "prompt": "A metal ruler over a desk edge hums after a flick. Which observation would connect the hum to the ruler’s movement?",
+            "answer": "The tip keeps moving up and down",
+            "alternative": "The tip bends once and stays there",
+            "confirm": "The repeated movement is the clue.",
+            "retry": "A single bend gives no evidence of continuing movement.",
+            "explain": "Watch the tip just after the flick. It moves repeatedly while you hear the hum."
+          }
+        },
+        "alignment": {
+          "standard": "Year 4 · sound sources and media",
+          "evidence": "Trace a vibration through air or connected wood and explain the effect of removing the material along the model path.",
+          "gap": "Collect listening observations and investigate how changing a real connecting material affects what is heard.",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study"
+        },
+        "try": "Press one end of a ruler against a table edge. Flick the free end gently. What starts the sound?",
+        "practical": {
+          "title": "Compare two paths for a tap",
+          "intro": "Use a cup phone to compare how a gentle tap sounds when the string is free and when its movement is damped.",
+          "materials": [
+            "Two paper cups already joined by a short string through their bases",
+            "A partner to help listen or hold the middle of the string",
+            "A pencil for recording your observations"
+          ],
+          "steps": [
+            "Move the cups apart until the string is taut and clear of other objects. Mark where each person stands. Tap one cup gently near its base and ask a partner to listen near the other cup.",
+            "Keep the same positions and tap a second time while someone gently pinches the middle of the string. If needed, ask a third person to pinch the string. Try again with the string free.",
+            "Repeat both conditions with the same cups, string and positions. Ask the listener to describe what they heard without telling them which result you expect."
+          ],
+          "table": {
+            "caption": "Write what you heard, or write unclear if you could not tell. Air around the cups can also carry sound.",
+            "columns": ["String condition", "First run", "Second run"],
+            "rows": [
+              ["Free to vibrate", "", ""],
+              ["Gently pinched", "", ""]
+            ]
+          },
+          "questions": [
+            "What changed when the middle of the string was pinched? What did you try to keep the same?",
+            "If you could still hear a tap, what other route might the sound have taken?",
+            "If you wanted to compare cotton and nylon lines, what else should stay the same?"
+          ]
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Does the air from the ruler travel all the way into my ear?",
+              "Does the same air move from the ruler to my ear?",
+              "How do the vibrations reach my ear?"
+            ],
+            "first": "The ruler pushes and pulls on nearby air. Each bit of air moves back and forth around its usual place and passes the disturbance along. The sound reaches your ear across the gap.",
+            "again": "Imagine a row of people passing along a clap. The pattern reaches the far end while each person stays near their own spot. What is travelling along the row?"
+          },
+          {
+            "questions": [
+              "Can sound travel through the table?",
+              "Can vibrations travel through a solid?",
+              "How can I hear a tap through a desk?"
+            ],
+            "first": "A tap can make the solid desk vibrate. The moving desk can pass vibrations to air near your ear. What two materials carry the vibration in that example?",
+            "again": "Imagine tapping one end of a wooden bench. Someone touching the other end can feel a small vibration. Which part of that path is solid?"
+          }
+        ]
+      },
+      {
+        "title": "Change the pitch",
+        "teach": "Pitch tells you whether a note sounds high or low. Faster vibrations give a higher pitch. With the same ruler and grip, a shorter free end usually vibrates faster.",
+        "check": "The 4 centimetre overhang. With this ruler, the shorter free length vibrates faster.",
+        "coach": {
+          "answer": "The 4 centimetre overhang",
+          "reason": "With this ruler, the shorter free length vibrates faster.",
+          "hint": "Which length takes less time to bend and return?",
+          "extend": "Which observation would make you change your mind?",
+          "selfCheck": "Explain which detail in your test matters most.",
+          "retry": {
+            "The 10 centimetre overhang": "Which length takes less time to bend and return?",
+            "They always sound equally high": "Does leaving more ruler free change what can move?"
+          },
+          "rethink": {
+            "The 10 centimetre overhang": "Change just the length and listen for the note rather than the loudness.",
+            "They always sound equally high": "Check the pattern using three lengths on the same ruler."
+          },
+          "method": {
+            "prompt": "Which comparison will help you explain a difference in pitch?",
+            "answer": "Compare the speed of vibration",
+            "alternative": "Compare the size of the first bend",
+            "clue": "Think about the number of back-and-forth movements in one second.",
+            "reason": "Pitch follows the rate of vibration. The size of the motion is a different measurement.",
+            "countercheck": "Could a quiet note still be high?",
+            "practice": {
+              "prompt": "Tape A repeats a movement three times in one second. Tape B repeats it six times. Which movement is faster?",
+              "answer": "Tape B",
+              "alternative": "Tape A",
+              "clue": "Both counts cover the same time.",
+              "rethink": "Count which tape has fewer pauses between moves.",
+              "reason": "Six repetitions in one second is a faster vibration than three.",
+              "aliases": {
+                "answer": [
+                  "tape b"
+                ],
+                "alternative": [
+                  "tape a"
+                ]
+              }
+            }
+          },
+          "transfer": "Two guitar strings are identical and pulled equally tight. A player presses one against the fingerboard so less of it is free to vibrate. Which one is likely to have a higher note?",
+          "transferHint": "Keep the string and its tension the same in your comparison.",
+          "worked": "The string with the shortened vibrating section should have a higher pitch because it vibrates faster.",
+          "concept": {
+            "terms": [
+              "length",
+              "rate"
+            ],
+            "meaning": "Pitch tells you whether a note sounds high or low. Faster vibrations give a higher pitch. With the same ruler and grip, a shorter free end usually vibrates faster."
+          },
+          "discussion": {
+            "ideas": [
+              {
+                "label": "Free section",
+                "terms": [
+                  "length"
+                ],
+                "ask": "Which part of the string can move freely between its supports?"
+              },
+              {
+                "label": "Faster movement",
+                "terms": [
+                  "rate"
+                ],
+                "ask": "What would a slow-motion recording need to show about the higher note?"
+              }
+            ],
+            "connect": "Describe a comparison that changes the free section and keeps the other conditions fixed.",
+            "test": {
+              "claim": "An AI says a higher pitch always means a louder sound.",
+              "answer": "Compare two notes at a similar loudness",
+              "alternative": "Ask only which is louder",
+              "clue": "Can you describe a quiet, high note?",
+              "reason": "Pitch and loudness describe different things. A note can be high and quiet.",
+              "countercheck": "Could a softly played flute note be higher than a loudly played bass note?"
+            },
+            "prediction": {
+              "prompt": "In a slow-motion clip, two strips complete three and five vibrations in the same time. Which strip gives the higher note?",
+              "answer": "The five-vibration strip",
+              "alternative": "The three-vibration strip",
+              "aliases": {
+                "answer": [
+                  "the one with five vibrations",
+                  "five vibrations"
+                ],
+                "alternative": [
+                  "the one with three vibrations",
+                  "three vibrations"
+                ]
+              },
+              "clue": "Compare how many back-and-forth movements fit in the same time.",
+              "reason": "The strip with five vibrations repeats its motion faster, so its pitch is higher.",
+              "countercheck": "What would you need to compare if the clips lasted different amounts of time?",
+              "cues": {
+                "Maya": "Predict the higher note from the clip.",
+                "Daniel": "Explain what you would count to a friend.",
+                "Anika": "Test your idea using the same length of recording.",
+                "Robin": "Count the turns for each strip. Pause between them.",
+                "Samira": "Imagine replaying both strips side by side.",
+                "Rafael": "Watch the detail about how long the clips last.",
+                "Alex": "Draw a mark for each complete movement.",
+                "Elena": "Which phrase makes the two counts comparable?"
+              },
+              "probe": {
+                "terms": [
+                  "moves farther",
+                  "moves the furthest",
+                  "louder"
+                ],
+                "question": "How would you count the repetitions if both strips moved the same distance on each swing?"
+              },
+              "evidence": {
+                "prompt": "Which comparison supports your pitch prediction?",
+                "answer": "Cycles in equal time",
+                "alternative": "How wide each swing looks",
+                "aliases": {
+                  "answer": [
+                    "count cycles in the same time",
+                    "compare the number of cycles in the same time"
+                  ],
+                  "alternative": [
+                    "compare the width of the swings",
+                    "the width of each swing"
+                  ]
+                },
+                "clue": "Would a larger swing tell you how many times it repeated?",
+                "reason": "The count of cycles in equal time compares the vibration rates.",
+                "rephrase": "What would you count in the two clips?",
+                "countercheck": "If a strip swings a long way but takes longer, has it necessarily vibrated faster?"
+              },
+              "practice": {
+                "prompt": "One strip completes six swings in two seconds. The other completes two in two seconds. Which repeats faster?",
+                "answer": "The strip with six swings",
+                "alternative": "The strip with two swings",
+                "aliases": {
+                  "answer": [
+                    "six swings",
+                    "the one with six"
+                  ],
+                  "alternative": [
+                    "two swings",
+                    "the one with two"
+                  ]
+                },
+                "clue": "Do the clips cover equal spans of time?",
+                "reason": "Both clips last two seconds, so the larger count means more swings each second.",
+                "rethink": "Imagine putting each set of marks on a two-second line. Which line has more marks in the same space?"
+              }
+            }
+          }
+        },
+        "review": {
+          "prompt": "A music-box tooth makes small movements that repeat quickly. A plucked string makes wider movements that repeat slowly. Which makes the higher note?",
+          "answer": "The note from the music box",
+          "alternatives": [
+            "The note from the plucked string",
+            "The notes have the same pitch"
+          ],
+          "hint": "Which tells you about pitch, how wide a movement is or how often it repeats?",
+          "explanation": "The music-box tooth vibrates more times in the same time. That faster rate gives it a higher pitch even though its movements are smaller.",
+          "reasoning": {
+            "prompt": "What should you compare in a slow-motion recording?",
+            "answer": "Complete movements in equal time",
+            "alternative": "How far each part moves on its first bend",
+            "probe": "Which quantity tells you how fast it repeats?",
+            "wording": {
+              "answer": [
+                "My explanation is complete movements in equal time"
+              ],
+              "alternative": [
+                "My explanation is how far each part moves on its first bend"
+              ]
+            }
+          },
+          "choiceHints": {
+            "The note from the plucked string": "Does a wider movement mean more repeats in the same time?",
+            "The notes have the same pitch": "Did both vibrations repeat equally often?"
+          },
+          "alternate": {
+            "prompt": "Alma shortens the vibrating section of a string. What should she compare to check her pitch prediction?",
+            "answer": "Which note is higher",
+            "alternatives": [
+              "Which sound lasts longer",
+              "Which finger presses harder"
+            ],
+            "hint": "Name the feature of sound her prediction concerns.",
+            "explanation": "Compare the pitches before and after shortening the string. If the tension stays the same, a shorter vibrating section gives a higher note.",
+            "reasoning": {
+              "prompt": "Which variable should she try to keep steady?",
+              "answer": "The tension of the string",
+              "alternative": "The length she is deliberately changing",
+              "probe": "Which condition could cause a pitch shift even with the same length?",
+              "wording": {
+                "answer": [
+                  "My explanation is the tension of the string"
+                ],
+                "alternative": [
+                  "My explanation is the length she is deliberately changing"
+                ]
+              }
+            },
+            "choiceHints": {
+              "Which sound lasts longer": "Can a long-lasting note be either high or low?",
+              "Which finger presses harder": "Does her finger pressure directly describe the note?"
+            },
+            "example": {
+              "prompt": "Jo shortens a ruler’s overhang from the edge of a desk. Which pair of recordings can she use to compare the pitch?",
+              "answer": "The same ruler before and after shortening the overhang",
+              "alternative": "Two rulers made from different materials",
+              "confirm": "The pair lets you hear what happened after one change.",
+              "retry": "Changing rulers gives you another possible cause for the difference.",
+              "explain": "Use the same ruler and a similar flick for each recording so the length overhanging the desk is the change being tested."
+            }
+          },
+          "extension": {
+            "prompt": "A quiet whistle sounds higher than a loud drum. Can these observations both be true?",
+            "answer": "Yes, they describe different features",
+            "alternatives": [
+              "No, a louder sound must be higher",
+              "No, a quiet sound has no pitch"
+            ],
+            "hint": "Say what high and quiet describe.",
+            "explanation": "High refers to pitch. Quiet refers to loudness.",
+            "reasoning": {
+              "prompt": "How could you make the whistle quieter without changing the tune?",
+              "answer": "Play the same note less loudly",
+              "alternative": "Change the tune to a lower note",
+              "probe": "Which feature must stay the same in the comparison?",
+              "wording": {
+                "answer": [
+                  "My explanation is play the same note less loudly"
+                ],
+                "alternative": [
+                  "My explanation is change the tune to a lower note"
+                ]
+              }
+            },
+            "choiceHints": {
+              "No, a louder sound must be higher": "Could a bass instrument play a loud low note?",
+              "No, a quiet sound has no pitch": "Can you still tell which note a quiet whistle plays?"
+            },
+            "example": {
+              "prompt": "A flute makes a soft high note. What would you change to make that same note easier to hear?",
+              "answer": "Increase its loudness",
+              "alternative": "Make the note higher",
+              "confirm": "A louder sound could be easier to hear with the pitch held steady.",
+              "retry": "A higher note changes pitch, which is a different property from loudness.",
+              "explain": "Compare two recordings of the same note played at different loudnesses. The note can stay the same even when its loudness changes."
+            }
+          },
+          "example": {
+            "prompt": "Two vibrating reeds were filmed at the same speed, but one clip is longer. How can you compare how quickly the reeds repeat their movements?",
+            "answer": "Count repeats in matching stretches of the clips",
+            "alternative": "Count all repeats in each clip as it is",
+            "confirm": "A matching stretch gives each reed the same time to move.",
+            "retry": "A longer clip can capture extra repeats even when the reed moves more slowly.",
+            "explain": "Pick a one-second stretch from each clip and count how many times each reed goes back and forth. The reed with more repeats in that second vibrates more quickly."
+          }
+        },
+        "alignment": {
+          "standard": "Year 4 · pitch",
+          "evidence": "Predict the effect of changing the free length and explain using vibration rate.",
+          "gap": "Investigate strings of different thickness and tension while controlling length.",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study"
+        },
+        "try": "A ruler hangs 4 centimetres over a desk in one trial and 10 centimetres in another. Which free length will usually give the higher note?",
+        "practical": {
+          "title": "Test two free lengths of a ruler",
+          "intro": "Predict which overhang will make a higher note. Try the two lengths on the same ruler.",
+          "materials": [
+            "One flexible plastic ruler",
+            "A firm table and a pencil for your notes"
+          ],
+          "steps": [
+            "Hold the ruler firmly against a table with 10 centimetres free over the edge. Flick it gently and listen from one position.",
+            "Keep the same ruler, desk and listening position. Move the ruler to leave 4 centimetres over the edge, then flick it gently again.",
+            "Compare the pitch. Record higher, lower, similar or unclear. Repeat with the 4 centimetre length first. Ask a partner to compare if you prefer, or use the written string example in the lesson."
+          ],
+          "table": {
+            "caption": "Use one column for each order. Note what you heard or what your partner described.",
+            "columns": [
+              "Free length",
+              "Long first",
+              "Short first"
+            ],
+            "rows": [
+              [
+                "10 cm",
+                "",
+                ""
+              ],
+              [
+                "4 cm",
+                "",
+                ""
+              ]
+            ]
+          },
+          "questions": [
+            "Was the relative pitch similar when you reversed the order?",
+            "Why did you keep the ruler the same?",
+            "If the comparison is unclear, what further evidence would you look for?"
+          ]
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Will plucking harder make the note higher?",
+              "What if I pluck it harder?",
+              "Does a stronger pluck change the pitch?"
+            ],
+            "first": "With the same string and a gentle pluck, a bigger movement mostly makes the note louder. Pitch follows how fast the string repeats its movement. Which feature would you listen for to compare pitch?",
+            "again": "Imagine playing the same guitar note softly and then a little louder. You can still hum the same note. What changed between the two sounds?"
+          },
+          {
+            "questions": [
+              "Why does shortening a string change the note?",
+              "Why does a shorter string usually give a higher note?",
+              "What if less of the string can vibrate?"
+            ],
+            "first": "For identical strings at the same tension, a shorter free section repeats its motion more quickly. A quicker vibration gives a higher pitch. Which part of the string is free to vibrate?",
+            "again": "Imagine watching two videos for the same length of time. One string completes more back-and-forth movements. Which sound should be higher, and what have you kept fixed?"
+          }
+        ]
+      },
+      {
+        "title": "Make a fair loudness comparison",
+        "teach": "A bigger vibration of the same source tends to make a louder sound at the same listening position. The same sound often seems quieter farther away.",
+        "check": "At the same place for both taps. Keeping the distance fixed helps isolate how the strength of the tap affects loudness.",
+        "coach": {
+          "answer": "At the same place for both taps",
+          "reason": "Keeping the distance fixed helps isolate how the strength of the tap affects loudness.",
+          "hint": "If the sounds seem equal, which change caused that?",
+          "extend": "Which observation would make you change your mind?",
+          "selfCheck": "Explain which detail in your test matters most.",
+          "retry": {
+            "Move farther away for the harder tap": "If the sounds seem equal, which change caused that?",
+            "Swap to a larger drum midway": "What else might affect the sound of a different drum?"
+          },
+          "rethink": {
+            "Move farther away for the harder tap": "Mark where the listener sits before the first tap.",
+            "Swap to a larger drum midway": "Keep the instrument fixed while you change how it is tapped."
+          },
+          "method": {
+            "prompt": "What should stay fixed if you are testing how the tap changes loudness?",
+            "answer": "The listener’s distance",
+            "alternative": "How firmly you tap",
+            "clue": "Which condition are you deliberately changing?",
+            "reason": "Keeping the listening position fixed means it cannot explain a change between these taps.",
+            "countercheck": "Could a softer tap sound louder if the listener moved much closer?",
+            "practice": {
+              "prompt": "To compare quiet and louder claps, which person makes the fairer comparison?",
+              "answer": "The person sitting still",
+              "alternative": "The person walking away",
+              "clue": "Think about what changes besides the clap.",
+              "rethink": "Mark a spot on the floor for both claps.",
+              "reason": "Staying in one place keeps distance the same.",
+              "aliases": {
+                "answer": [
+                  "the person sitting still"
+                ],
+                "alternative": [
+                  "the person walking away"
+                ]
+              }
+            }
+          },
+          "transfer": "A classroom timer stands at one end of a quiet room. You want to check if it sounds fainter at the far door. What should you do?",
+          "transferHint": "Change the distance while keeping the timer’s setting fixed.",
+          "worked": "Compare the same timer at two measured distances, with the same listener and setting. Repeat and compare the pattern. Room echoes and background noise can affect what you hear.",
+          "concept": {
+            "terms": [
+              "distance",
+              "setting"
+            ],
+            "meaning": "A bigger vibration of the same source tends to make a louder sound at the same listening position. The same sound often seems quieter farther away."
+          },
+          "discussion": {
+            "ideas": [
+              {
+                "label": "Listener",
+                "terms": [
+                  "distance"
+                ],
+                "ask": "Where will you stand for each trial?"
+              },
+              {
+                "label": "Source",
+                "terms": [
+                  "setting"
+                ],
+                "ask": "Which control on the timer should stay unchanged?"
+              }
+            ],
+            "connect": "Explain how your two trials could separate a change at the source from a change in where you listen.",
+            "test": {
+              "claim": "An AI says the quieter sound must have come from a gentler tap, even if the listener moved.",
+              "answer": "Repeat from one listening position",
+              "alternative": "Choose a bigger drum",
+              "clue": "Which condition changed besides the tap?",
+              "reason": "A change in distance could also affect loudness, so repeat with distance fixed.",
+              "countercheck": "Could two equal taps seem different if one is heard from the other side of the room?"
+            },
+            "prediction": {
+              "prompt": "A recording makes the second clap sound louder. The recorder was twice as close for the second clap. Can you tell which clap was stronger at its source?",
+              "answer": "I cannot tell yet",
+              "alternative": "The second clap was stronger",
+              "aliases": {
+                "answer": [
+                  "cannot tell",
+                  "there is not enough information"
+                ],
+                "alternative": [
+                  "the second was stronger",
+                  "the second clap"
+                ]
+              },
+              "clue": "Which part of the setup changed when the recorder moved?",
+              "reason": "A closer recorder can pick up a louder sound from the same source. This comparison alone leaves the clap strength uncertain.",
+              "countercheck": "How could two equal claps give different recordings?",
+              "cues": {
+                "Maya": "Predict what you can tell before you decide which clap was stronger.",
+                "Daniel": "Explain why a recorder and the person clapping are separate parts of the setup.",
+                "Anika": "Try a counterexample using two claps of equal strength.",
+                "Robin": "Say where the clap happened. Now say where the recorder was.",
+                "Samira": "Imagine holding the recorder by two different chairs.",
+                "Rafael": "Pick out the detail about the recorder position.",
+                "Alex": "Sketch both setups with a dot for the clap and one for the recorder.",
+                "Elena": "What does “at its source” ask you to compare?"
+              },
+              "probe": {
+                "terms": [
+                  "louder recording",
+                  "louder at the microphone",
+                  "bigger clap"
+                ],
+                "question": "What would a recording of the same clap from two different seats let you check?"
+              },
+              "evidence": {
+                "prompt": "Which replay would isolate the strength of the claps better?",
+                "answer": "Record from the same spot",
+                "alternative": "Move the recorder again",
+                "aliases": {
+                  "answer": [
+                    "keep the microphone in the same place",
+                    "use the same distance"
+                  ],
+                  "alternative": [
+                    "change the distance again",
+                    "move the microphone again"
+                  ]
+                },
+                "clue": "What distance can you mark on the floor so it stays put?",
+                "reason": "A fixed distance leaves fewer possible explanations for a difference in the recording.",
+                "rephrase": "What should remain fixed between the clap and the recorder?",
+                "countercheck": "If only the position of the recorder changes, what could a difference in the clip tell you?"
+              },
+              "practice": {
+                "prompt": "Two clips use the same speaker setting. Which recording position is farther from the speaker, one metre or three metres?",
+                "answer": "Three metres",
+                "alternative": "One metre",
+                "aliases": {
+                  "answer": [
+                    "the three metre mark",
+                    "three"
+                  ],
+                  "alternative": [
+                    "the one metre mark",
+                    "one"
+                  ]
+                },
+                "clue": "Compare both distances from the same speaker.",
+                "reason": "Three metres puts the recorder farther from the same source.",
+                "rethink": "Mark one and three on a tape measure starting at the speaker. Which mark is farther along?"
+              }
+            }
+          }
+        },
+        "review": {
+          "prompt": "Same speaker, same volume setting. Which listener is likely to hear it more faintly in a quiet open space?",
+          "answer": "The listener farther away",
+          "alternatives": [
+            "The listener closer",
+            "Both must hear it equally"
+          ],
+          "hint": "What is different between the listening positions?",
+          "explanation": "A sound spreading out is usually fainter at a greater distance.",
+          "reasoning": {
+            "prompt": "Which measurement describes the difference?",
+            "answer": "The distance from the speaker",
+            "alternative": "The colour of the speaker",
+            "probe": "Could both listeners be standing the same number of steps away?",
+            "wording": {
+              "answer": [
+                "My explanation is the distance from the speaker"
+              ],
+              "alternative": [
+                "My explanation is the colour of the speaker"
+              ]
+            }
+          },
+          "choiceHints": {
+            "The listener closer": "Where would the sound have farther to travel?",
+            "Both must hear it equally": "What has changed even though the speaker stayed the same?"
+          },
+          "alternate": {
+            "prompt": "A pupil wants to find out how louder taps change a drum skin’s movement. What should stay the same?",
+            "answer": "The drum",
+            "alternatives": [
+              "The force of the tap",
+              "Both the movement and tap"
+            ],
+            "hint": "What equipment can be used in both trials?",
+            "explanation": "Using the same drum makes the change in tap strength easier to investigate.",
+            "reasoning": {
+              "prompt": "What would you compare?",
+              "answer": "How far the skin moves after each tap",
+              "alternative": "Which drum looks newer",
+              "probe": "Can you describe something you can observe just after the tap?",
+              "wording": {
+                "answer": [
+                  "My explanation is how far the skin moves after each tap"
+                ],
+                "alternative": [
+                  "My explanation is which drum looks newer"
+                ]
+              }
+            },
+            "choiceHints": {
+              "The force of the tap": "What are you trying to change?",
+              "Both the movement and tap": "Which response of the skin are you looking for?"
+            },
+            "example": {
+              "prompt": "Tariq compares gentle and strong strikes on a practice pad. Where should he put the sound meter for both tests?",
+              "answer": "At one marked spot",
+              "alternative": "Closer for the gentle strike",
+              "confirm": "A fixed measuring position makes the readings easier to compare.",
+              "retry": "Moving the meter changes what it measures even if the strike stays the same.",
+              "explain": "Keep the measuring position fixed and change the strength of the strike. Then distance cannot explain the difference between readings."
+            }
+          },
+          "extension": {
+            "prompt": "From different seats, Kim hears one bell more faintly than another. What extra information would help judge which really rang more loudly?",
+            "answer": "Each seat’s distance from its bell",
+            "alternatives": [
+              "The date on the calendar",
+              "The colour of Kim’s shoes"
+            ],
+            "hint": "Think about where the listener was.",
+            "explanation": "Different distances can change the loudness the listener experiences.",
+            "reasoning": {
+              "prompt": "Why try both from the same distance?",
+              "answer": "It removes one possible cause of the difference",
+              "alternative": "It changes the material of the bells",
+              "probe": "Which feature of the two listening tests would now match?",
+              "wording": {
+                "answer": [
+                  "My explanation is it removes one possible cause of the difference"
+                ],
+                "alternative": [
+                  "My explanation is it changes the material of the bells"
+                ]
+              }
+            },
+            "choiceHints": {
+              "The date on the calendar": "Can a date tell you how far away a listener was?",
+              "The colour of Kim’s shoes": "Would changing shoes move the listener nearer?"
+            },
+            "example": {
+              "prompt": "Two alarms are being compared. One recorded a lower reading, but its meter was behind a cushion. What would improve the comparison?",
+              "answer": "Measure both with no cushion and the same gap",
+              "alternative": "Let each meter stay wherever it was",
+              "confirm": "That controls two things that can affect the readings.",
+              "retry": "The cushion and the position could affect how much sound arrives at the meter.",
+              "explain": "Compare at equal distances with a clear path. The meter can then give better evidence about which alarm is louder."
+            }
+          },
+          "example": {
+            "prompt": "A phone plays a steady chime in a quiet garden. Where would you expect a sound meter to show a lower reading?",
+            "answer": "Several steps from the phone",
+            "alternative": "Beside the phone",
+            "confirm": "The larger gap is the useful comparison.",
+            "retry": "Beside the phone, the meter is closer to the source.",
+            "explain": "Sound spreads out from the phone, so an equal-sized sensor usually receives less of it at the place farther from the source."
+          }
+        },
+        "alignment": {
+          "standard": "Year 4 · loudness and distance",
+          "evidence": "Separate strength at the source from distance to the listener.",
+          "gap": "Collect repeat distance observations and compare different room conditions.",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study"
+        },
+        "try": "Two pupils tap the same practice drum from the same spot. One taps gently and one a little harder. Where should a listener sit to compare the taps fairly?",
+        "inquiries": [
+          {
+            "questions": [
+              "Why does the same sound get fainter when I move away?",
+              "Why is it quieter farther away?",
+              "Why does the sound get quieter when I move away?"
+            ],
+            "first": "Sound spreads out as it moves away from a source. Farther away, a small patch of air usually receives a smaller share of the sound energy. Which setting should stay fixed if you want to check distance?",
+            "again": "Think about one splash spreading into wider ripples. The disturbance has more space to cover farther out. How would you compare two listening positions if the room also had echoes?"
+          },
+          {
+            "questions": [
+              "What if I can still hear it clearly from the far door?",
+              "Can echoes change how loud it sounds?",
+              "Does the room make a difference to loudness?"
+            ],
+            "first": "Hard surfaces can reflect sound back into a room. Reflections, walls and background sounds can affect the loudness you hear. Compare the same source at two distances more than once.",
+            "again": "Try drawing two paths from the source to a listener. One goes straight there and one bounces off a wall. Which path might go away if you tried the comparison outdoors?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "us-grade4-energy",
+    "path": "us",
+    "year": "Grade 4",
+    "subject": "Science",
+    "stage": "ks2",
+    "title": "Follow energy through a toy lab",
+    "reference": "Physical science · energy, collisions and transfer",
+    "lessons": [
+      {
+        "title": "Compare two runs of the same cart",
+        "teach": "A faster-moving cart has more energy of motion than the same cart moving more slowly. A change it makes in the same object can give evidence about that difference.",
+        "check": "The quicker run. The quicker cart moved the same block farther under the same conditions. That observation supports the comparison.",
+        "coach": {
+          "answer": "The quicker run",
+          "reason": "The quicker cart moved the same block farther under the same conditions. That observation supports the comparison.",
+          "hint": "In which run did the block move farther from the line?",
+          "extend": "Which observation would make you change your mind?",
+          "selfCheck": "Explain which detail in your test matters most.",
+          "retry": {
+            "The slower run": "In which run did the block move farther from the line?",
+            "Both runs must be equal": "Did the same cart arrive at the same speed?"
+          },
+          "rethink": {
+            "The slower run": "Compare the changes the cart made to the block.",
+            "Both runs must be equal": "The cart and block stayed the same. List the things you saw change."
+          },
+          "method": {
+            "prompt": "Which comparison helps you connect the cart’s speed to its energy of motion?",
+            "answer": "Compare the block’s movement",
+            "alternative": "Compare the cart’s paint",
+            "clue": "What could you mark on the table after each run?",
+            "reason": "A change in the block’s position gives an observable effect of the cart’s arrival.",
+            "countercheck": "Would counting the paint colors show how far the block moved?",
+            "practice": {
+              "prompt": "A toy train rolls past the same marker twice. One run is quick and the other is slow. Which run has more energy of motion at that marker?",
+              "answer": "The quick run",
+              "alternative": "The slow run",
+              "clue": "Compare the same train at two speeds.",
+              "rethink": "Which run crosses the marker sooner after passing a nearby mark?",
+              "reason": "At the marker the train moving faster has more energy of motion.",
+              "aliases": {
+                "answer": [
+                  "the quick run"
+                ],
+                "alternative": [
+                  "the slow run"
+                ]
+              }
+            }
+          },
+          "transfer": "A quick tennis ball and a slow tennis ball reach matching stacks of paper cups. Explain what a repeated difference in the cups’ movement might tell you. Name a control.",
+          "transferHint": "Keep the balls identical and build the stacks the same way.",
+          "worked": "If the quicker ball repeatedly makes more cups move, that supports an explanation based on its greater energy of motion. Use the same ball and rebuild the same stack on the same surface for each run.",
+          "concept": {
+            "terms": [
+              "speed",
+              "surface"
+            ],
+            "meaning": "A faster-moving cart has more energy of motion than the same cart moving more slowly. A change it makes in the same object can give evidence about that difference."
+          },
+          "discussion": {
+            "ideas": [
+              {
+                "label": "Speed evidence",
+                "terms": [
+                  "speed"
+                ],
+                "ask": "What would tell you which ball arrived faster?"
+              },
+              {
+                "label": "Control",
+                "terms": [
+                  "surface"
+                ],
+                "ask": "How could a different floor change where the cups end up?"
+              }
+            ],
+            "connect": "Link what happens to the cups to the speed of the ball, and name a condition that must match.",
+            "test": {
+              "claim": "An AI says a cart’s energy of motion stays equal whenever you use the same cart, even if it comes in faster.",
+              "answer": "Try the same cart at two speeds",
+              "alternative": "Compare a red cart with a blue cart",
+              "clue": "Which kind of energy is being discussed?",
+              "reason": "Changing the speed of the same cart changes its energy of motion. The two runs give a way to look for evidence.",
+              "countercheck": "If the cart comes to a complete stop, what happens to its energy of motion?"
+            },
+            "prediction": {
+              "prompt": "A loaded toy wagon and an empty one roll past a mark at the same speed. Which has more energy of motion?",
+              "answer": "The loaded wagon",
+              "alternative": "The empty wagon",
+              "aliases": {
+                "answer": [
+                  "the heavier wagon",
+                  "the wagon with a load"
+                ],
+                "alternative": [
+                  "the lighter wagon",
+                  "the wagon without a load"
+                ]
+              },
+              "clue": "What differs between the wagons when they reach the mark?",
+              "reason": "At equal speed the wagon with greater mass has more energy of motion.",
+              "countercheck": "If one wagon were parked, what other detail would matter in your comparison?",
+              "cues": {
+                "Maya": "Make a prediction from a single moment in the two runs.",
+                "Daniel": "Explain to a friend what the two wagons share.",
+                "Anika": "Try checking two wagons moving side by side.",
+                "Robin": "Say what stays the same. Pause. Say what changes.",
+                "Samira": "Imagine riding beside both wagons past the same mark.",
+                "Rafael": "Look at what the loaded wagon carries.",
+                "Alex": "Sketch the same motion arrow beside each wagon.",
+                "Elena": "Which words say the speed has been controlled?"
+              },
+              "probe": {
+                "terms": [
+                  "only speed",
+                  "speed alone",
+                  "same speed means"
+                ],
+                "question": "What differs when the speed matches but one wagon carries books?"
+              },
+              "evidence": {
+                "prompt": "What detail supports that comparison?",
+                "answer": "The load adds mass at the same speed",
+                "alternative": "The wagon paint makes it quicker",
+                "aliases": {
+                  "answer": [
+                    "greater mass at the same speed",
+                    "the loaded wagon has more mass and the same speed"
+                  ],
+                  "alternative": [
+                    "the paint changes the speed",
+                    "its paint makes it faster"
+                  ]
+                },
+                "clue": "Look for one relevant difference from the given conditions.",
+                "reason": "The load increases mass while the speed condition stays fixed.",
+                "rephrase": "What was added to one wagon before the runs?",
+                "countercheck": "Could the color of a wagon tell you what it carries?"
+              },
+              "practice": {
+                "prompt": "Two identical toy buses are still. One has a pile of coins inside. Which bus has energy of motion?",
+                "answer": "Neither bus",
+                "alternative": "The loaded bus",
+                "aliases": {
+                  "answer": [
+                    "neither",
+                    "both have no motion energy"
+                  ],
+                  "alternative": [
+                    "the bus with coins",
+                    "the heavier bus"
+                  ]
+                },
+                "clue": "What does the word still tell you about both speeds?",
+                "reason": "Both speeds are zero, so neither bus has energy of motion.",
+                "rethink": "Picture the parked buses beside a moving bus. Which has changed position?"
+              }
+            }
+          },
+          "investigation": {
+            "cues": [
+              ["run", "runs", "trial", "trials"],
+              ["repeat", "repeated", "repeats", "variation", "track"]
+            ],
+            "probe": "The same cart hits the same block at slow, medium and fast speeds. Would you trust one slide at each speed, or look at repeat runs too?",
+            "experiment": "Use the smooth surface throughout and show all three runs. Does every fast run move the block farther than every slow run, or do any slow runs reach as far?",
+            "answer": "All three fast runs went farther",
+            "alternative": "A slow run went as far as a fast run",
+            "observations": ["all the fast runs went farther", "the shortest fast slide was longer than the longest slow slide"],
+            "misconceptions": ["the slow and fast distances overlap", "a slow run matched a fast run"],
+            "retry": "Some repeats differ at the same speed. Compare the shortest fast slide with the longest slow slide. Which reached farther?",
+            "reason": "On the smooth surface, the shortest fast slide was 9 inches and the longest slow slide was 6 inches. With the same cart and surface, the pattern supports more energy of motion when the cart arrives faster.",
+            "extend": "The runs still varied at each speed. What might happen if the surface changed too?",
+            "follow": "what should i try",
+            "setups": [
+              {
+                "values": ["smooth", "3"],
+                "prompt": "Find the shortest fast slide and the longest slow slide. Compare them before you choose."
+              }
+            ],
+            "evidence": {
+              "terms": [
+                ["cart", "block", "slide", "slides", "arrival speed", "arrival speeds"],
+                ["rough", "smooth", "farther", "further", "longer", "shorter", "same", "changed", "always"]
+              ],
+              "risk": ["always goes farther", "always goes further", "surface does not matter", "surface does not affect"],
+              "challenge": "Could the block slide differently on a rough surface even if the cart arrived in the same way?",
+              "experiment": "Switch the surface after the slow runs and show all three runs. Slow runs use the smooth surface. Medium and fast runs use the rough surface. Which claim can you make about comparing slow and fast?",
+              "answer": "This comparison cannot isolate speed",
+              "alternative": "Only speed can explain the difference",
+              "retry": "Look beside the slow and fast labels. Did the block slide on the same surface both times?",
+              "reason": "Both the arrival speed and the surface under the block changed. The distances alone cannot tell you the effect of speed. Compare speeds on the same surface.",
+              "setups": [
+                {
+                  "values": ["mixed", "3"],
+                  "prompt": "Read the surface beside each speed. Name what changed besides the arrival speed."
+                }
+              ],
+              "reasoning": {
+                "topics": ["cart", "block", "slide", "arrival speed", "rough surface", "smooth surface", "surface does not matter"],
+                "risk": ["surface does not matter", "faster always goes farther", "faster always goes further"],
+                "probe": "Compare slow on smooth with slow on rough. What can change the slide even at the same arrival speed?",
+                "review": "Name both changes between slow on smooth and fast on rough before deciding what the readings tell you."
+              }
+            }
+          }
+        },
+        "review": {
+          "prompt": "A green ball rolls quickly and then slowly. When does that same ball have more energy of motion?",
+          "answer": "While it rolls quickly",
+          "alternatives": [
+            "While it rolls slowly",
+            "After it stops"
+          ],
+          "hint": "Compare how it moves in each case.",
+          "explanation": "The faster a given ball is moving, the more energy of motion it has.",
+          "reasoning": {
+            "prompt": "What was kept the same in the comparison?",
+            "answer": "The ball itself",
+            "alternative": "The speed of the ball",
+            "probe": "Which thing changed between the two runs?",
+            "wording": {
+              "answer": [
+                "My explanation is the ball itself"
+              ],
+              "alternative": [
+                "My explanation is the speed of the ball"
+              ]
+            }
+          },
+          "choiceHints": {
+            "While it rolls slowly": "Which part of the trip was faster?",
+            "After it stops": "Is the ball still moving at that point?"
+          },
+          "alternate": {
+            "prompt": "A cart moves a paper cup farther on a fast run. Which change would make a repeat less fair?",
+            "answer": "Switch to a heavier cup",
+            "alternatives": [
+              "Use the same cart again",
+              "Put the cup back on the line"
+            ],
+            "hint": "Think about which change adds a second difference.",
+            "explanation": "Using a heavier cup changes what the cart has to move, making it harder to isolate speed.",
+            "reasoning": {
+              "prompt": "What should the starting mark help you measure?",
+              "answer": "The cup’s change in position",
+              "alternative": "The paper cup’s mass",
+              "probe": "Can a ruler along the floor tell you how much paper the cup contains?",
+              "wording": {
+                "answer": [
+                  "My explanation is the cup’s change in position"
+                ],
+                "alternative": [
+                  "My explanation is the paper cup’s mass"
+                ]
+              }
+            },
+            "choiceHints": {
+              "Use the same cart again": "Was the cart the same in the two original runs?",
+              "Put the cup back on the line": "Would starting from the original place let you compare distances?"
+            },
+            "example": {
+              "prompt": "A marble rolls down a ramp into a block. You want to compare two release heights. Which change would make the comparison harder to interpret?",
+              "answer": "Replace the block with a larger one",
+              "alternative": "Move the release mark up the ramp",
+              "confirm": "A different target could change the result by itself.",
+              "retry": "Changing where you release it is what this comparison is designed to test.",
+              "explain": "Keep the marble and block fixed. Use the release mark to change the marble’s speed at the bottom."
+            }
+          },
+          "extension": {
+            "prompt": "A toy cart bumps into soft clay in two trials. Its speed is measured just before contact. The dent is deeper in the faster trial. What helps link the difference to speed?",
+            "answer": "The same cart hit matching pieces of clay",
+            "alternatives": [
+              "The clay was thicker next time",
+              "The cart was swapped for a heavier one"
+            ],
+            "hint": "Look for a comparison where just one intended feature changes.",
+            "explanation": "Keeping the cart and clay comparable makes speed a plausible cause. Repeat at each speed to see whether the result holds.",
+            "reasoning": {
+              "prompt": "How could you strengthen this evidence?",
+              "answer": "Repeat at both speeds on fresh matching clay",
+              "alternative": "Keep rolling over one damaged patch",
+              "probe": "How might an old dent change the next measurement?",
+              "wording": {
+                "answer": [
+                  "My explanation is repeat at both speeds on fresh matching clay"
+                ],
+                "alternative": [
+                  "My explanation is keep rolling over one damaged patch"
+                ]
+              }
+            },
+            "choiceHints": {
+              "The clay was thicker next time": "Could extra clay affect the depth?",
+              "The cart was swapped for a heavier one": "Would the new cart introduce another possible cause?"
+            },
+            "example": {
+              "prompt": "A wheel rolls into a stack of blocks. At greater speed it topples more blocks. Which detail improves the evidence?",
+              "answer": "The stack was rebuilt the same way",
+              "alternative": "The fast trial started with a taller stack",
+              "confirm": "Resetting the stack makes the trials more comparable.",
+              "retry": "A taller stack could topple differently even at the same speed.",
+              "explain": "Repeating a test with the same setup helps you look for an effect of the wheel’s speed."
+            }
+          },
+          "example": {
+            "prompt": "The same scooter rolls past two marks, moving more slowly past the second. At which mark does it have greater energy of motion?",
+            "answer": "At the first mark",
+            "alternative": "At the second mark",
+            "confirm": "At the first mark the scooter is moving faster.",
+            "retry": "By the second mark the scooter has slowed down.",
+            "explain": "When the object is the same, more speed means more energy of motion."
+          }
+        },
+        "alignment": {
+          "standard": "4-PS3-1",
+          "evidence": "Compare repeated slide distances at three arrival speeds and explain why the surface must stay fixed.",
+          "gap": "Collect your own runs, verify the order of arrival speeds and compare with the invented readings.",
+          "source": "https://www2.cde.ca.gov/cacs/id/web/29030"
+        },
+        "try": "The same toy cart rolls into the same foam block on two runs. The block starts on the same line and slides farther on the quicker run. Which run gives evidence of more energy of motion before contact?",
+        "practical": {
+          "title": "Record three cart arrivals",
+          "intro": "Predict how far a foam block will slide at slower and faster arrivals. Try three release points on one low ramp.",
+          "materials": [
+            "One toy cart and one lightweight foam block",
+            "Stiff cardboard, a book and removable tape",
+            "A ruler and a pencil"
+          ],
+          "steps": [
+            "Use the cardboard and book as a low ramp on a clear floor. Mark three release points on the ramp and one starting line for the block beyond the foot.",
+            "Put the block at the line. Let the cart go from the lowest mark without pushing it. Watch just before contact. Mark where the block stops and measure how far it slid.",
+            "Reset the cart and block and use the middle and highest marks. Repeat at each mark until you have three observations. A partner can watch the arrival and check which looked quicker. If a run misses, note it and repeat."
+          ],
+          "table": {
+            "caption": "Write the distance the block slid in each run. Note separately if you could not tell which arrival was quicker.",
+            "columns": ["Release point", "Run 1", "Run 2", "Run 3"],
+            "rows": [
+              ["Low", "", "", ""],
+              ["Middle", "", "", ""],
+              ["High", "", "", ""]
+            ]
+          },
+          "questions": [
+            "How did the slide change between the slowest and fastest arrivals? Give evidence from two runs.",
+            "Did two runs from the same release point move the block by exactly the same distance?",
+            "Why should the surface stay the same when comparing the arrivals?"
+          ]
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Does a heavier cart always have more energy of motion than a lighter one?",
+              "Does the heavier cart always have more motion energy?",
+              "What if the heavier cart is going slower?"
+            ],
+            "first": "Mass and speed both matter for energy of motion. At the same speed a heavier cart has more, but a heavy parked cart has no energy of motion. Which feature should stay the same when you compare mass?",
+            "again": "Imagine a small cart rolling past a large parked cart. Now imagine both rolling at the same speed. What changed about the comparison between the two pictures?"
+          },
+          {
+            "questions": [
+              "Does a faster cart always move the block farther?",
+              "What if the block sticks to the floor?",
+              "Can a rough floor change the result?"
+            ],
+            "first": "Under the same conditions, a faster run can move a target farther. Changing the floor or how the carts meet can also change the distance. What would you keep fixed to test the effect of speed?",
+            "again": "Picture the same cart and block on tile and then on a rug. The rug can slow the block sooner. How could two trials on the same surface help you judge the cart’s arrival?"
+          }
+        ]
+      },
+      {
+        "title": "Ask a question about a collision",
+        "teach": "When a moving object collides with a resting one, it can give some of its energy of motion to the other object. Look for a change in how each moves.",
+        "check": "The resting marble begins rolling. It went from rest to moving when the first marble hit it.",
+        "coach": {
+          "answer": "The resting marble begins rolling",
+          "reason": "It went from rest to moving when the first marble hit it.",
+          "hint": "Was it round before contact as well?",
+          "extend": "Which observation would make you change your mind?",
+          "selfCheck": "Explain which detail in your test matters most.",
+          "retry": {
+            "The resting marble is round": "Was it round before contact as well?",
+            "The moving marble had a name": "How could you see a change happening?"
+          },
+          "rethink": {
+            "The resting marble is round": "Compare what the second marble did just before and just after contact.",
+            "The moving marble had a name": "Track something a video could show, such as the position of each marble."
+          },
+          "method": {
+            "prompt": "Which question could you investigate about the first marble’s arrival?",
+            "answer": "Does a faster arrival change the second marble’s movement?",
+            "alternative": "Does the second marble like being bumped?",
+            "clue": "Choose something you can observe each time.",
+            "reason": "You can control arrival speed and compare the second marble’s motion afterward.",
+            "countercheck": "Could a video answer a question about which marble liked the collision?",
+            "practice": {
+              "prompt": "Two toy trains touch. One had been parked and now rolls. Which toy gained energy of motion?",
+              "answer": "The parked train",
+              "alternative": "The station sign",
+              "clue": "Which object started moving?",
+              "rethink": "Look at what changes rather than what just sits nearby.",
+              "reason": "The train that had been parked now has energy of motion.",
+              "aliases": {
+                "answer": [
+                  "the parked train"
+                ],
+                "alternative": [
+                  "the station sign"
+                ]
+              }
+            }
+          },
+          "transfer": "A rolling cart hits a resting cart. You want to find out how the arrival speed affects the resting cart. Write a testable question, a prediction and one measurement.",
+          "transferHint": "Pick one thing to change and another to observe.",
+          "worked": "Ask whether the same resting cart travels farther when struck by a faster cart. Predict farther travel on the same surface. Mark its starting point and compare distances on repeat runs.",
+          "concept": {
+            "terms": [
+              "faster",
+              "distance"
+            ],
+            "meaning": "When a moving object collides with a resting one, it can give some of its energy of motion to the other object. Look for a change in how each moves."
+          },
+          "discussion": {
+            "ideas": [
+              {
+                "label": "Prediction",
+                "terms": [
+                  "faster"
+                ],
+                "ask": "What do you expect the resting cart to do after a faster arrival?"
+              },
+              {
+                "label": "Measurement",
+                "terms": [
+                  "distance"
+                ],
+                "ask": "What starting and ending positions will you mark?"
+              }
+            ],
+            "connect": "State what could happen in a repeat that would make you revise the prediction.",
+            "test": {
+              "claim": "An AI says the resting cart rolls because the track tilts, even though it starts moving on contact.",
+              "answer": "Compare contact with a no-contact trial",
+              "alternative": "Ask which cart has a nicer shape",
+              "clue": "What would the resting cart do if the moving cart stopped just before it?",
+              "reason": "A no-contact trial on the unchanged track checks whether the track alone makes the resting cart move.",
+              "countercheck": "If the resting cart also rolls without being hit, would you need a better-controlled track?"
+            },
+            "prediction": {
+              "prompt": "A rubber ball bumps a paper cup. The cup slides along the table. A nearby person hears no click. Did the cup gain energy of motion?",
+              "answer": "Yes the cup began moving",
+              "alternative": "No the collision was quiet",
+              "aliases": {
+                "answer": [
+                  "yes",
+                  "yes the cup moved"
+                ],
+                "alternative": [
+                  "no",
+                  "no there was no sound"
+                ]
+              },
+              "clue": "Look at the cup before and after the ball touches it.",
+              "reason": "The cup gains energy of motion when it starts to slide. A quiet collision can still change motion.",
+              "countercheck": "Would a video with the sound switched off show the cup’s change in position?",
+              "cues": {
+                "Maya": "Predict what the cup’s motion tells you.",
+                "Daniel": "Tell a friend what you could learn from a silent replay.",
+                "Anika": "Test the claim by looking across the moment of contact.",
+                "Robin": "First the cup. Then the bump. Then the cup again.",
+                "Samira": "Imagine a silent clip of the cup sliding.",
+                "Rafael": "Watch where the cup begins to move.",
+                "Alex": "Sketch one position before contact and one after.",
+                "Elena": "What does “slides” tell you in this comparison?"
+              },
+              "probe": {
+                "terms": [
+                  "no sound",
+                  "heard nothing",
+                  "quiet collision"
+                ],
+                "question": "Could you still see a cup move when there is no soundtrack?"
+              },
+              "evidence": {
+                "prompt": "Which detail best supports your prediction?",
+                "answer": "The cup changes position after contact",
+                "alternative": "The cup makes a loud noise",
+                "aliases": {
+                  "answer": [
+                    "it moves after the ball hits",
+                    "the cup starts moving after the bump"
+                  ],
+                  "alternative": [
+                    "a loud noise",
+                    "you could hear the crash"
+                  ]
+                },
+                "clue": "Which observation can come from a silent video?",
+                "reason": "The cup’s change from rest to sliding shows that it gained energy of motion.",
+                "rephrase": "What happened to the cup that a camera could record?",
+                "countercheck": "Which observation belongs to the cup rather than to the surrounding air?"
+              },
+              "practice": {
+                "prompt": "A foam ball is still before it is nudged. It rolls afterward. Which moment shows it has energy of motion?",
+                "answer": "While it rolls",
+                "alternative": "While it sits still",
+                "aliases": {
+                  "answer": [
+                    "when it rolls",
+                    "after it starts rolling"
+                  ],
+                  "alternative": [
+                    "when it sits still",
+                    "before the nudge"
+                  ]
+                },
+                "clue": "Watch for a change in position over time.",
+                "reason": "The rolling ball has energy of motion.",
+                "rethink": "Picture a floor mark beside it before and after the nudge. Which part of the record shows movement?"
+              }
+            }
+          }
+        },
+        "review": {
+          "prompt": "A moving foam ball touches a resting ball. Which observation shows the resting ball gained energy of motion?",
+          "answer": "It begins rolling",
+          "alternatives": [
+            "It stays still",
+            "Its color remains yellow"
+          ],
+          "hint": "Compare the second ball before and after contact.",
+          "explanation": "A change from rest to rolling shows that the second ball gained energy of motion.",
+          "reasoning": {
+            "prompt": "When should you watch the second ball?",
+            "answer": "Just before and after the contact",
+            "alternative": "Only after both balls are put away",
+            "probe": "Can you tell that it started if you did not see the earlier state?",
+            "wording": {
+              "answer": [
+                "My explanation is just before and after the contact"
+              ],
+              "alternative": [
+                "My explanation is only after both balls are put away"
+              ]
+            }
+          },
+          "choiceHints": {
+            "It stays still": "What change in movement would that show?",
+            "Its color remains yellow": "Did its paint tell you whether it moved?"
+          },
+          "alternate": {
+            "prompt": "In two trials, the same cart hits the same target at different measured speeds. What question can you investigate with a ruler after each collision?",
+            "answer": "Does the target travel farther in the faster trial?",
+            "alternatives": [
+              "Is the impact louder in the faster trial?",
+              "Does the impact last longer in the faster trial?"
+            ],
+            "hint": "Think about what a ruler can measure.",
+            "explanation": "Measure how far the target travels after each impact. Compare those distances across repeated trials at each arrival speed.",
+            "reasoning": {
+              "prompt": "What would you mark for each distance measurement?",
+              "answer": "Where the target starts and where it stops",
+              "alternative": "Only where the moving cart starts",
+              "probe": "Which object’s movement do you want to measure?",
+              "wording": {
+                "answer": [
+                  "My explanation is where the target starts and where it stops"
+                ],
+                "alternative": [
+                  "My explanation is only where the moving cart starts"
+                ]
+              }
+            },
+            "choiceHints": {
+              "Is the impact louder in the faster trial?": "What does a ruler measure when you lay it beside the track?",
+              "Does the impact last longer in the faster trial?": "Would you need a tool that records time?"
+            },
+            "example": {
+              "prompt": "You roll a toy car into the same stack of blocks from two release points. Your only record is a tally of blocks that fall. Which question can you answer?",
+              "answer": "Does changing the release point change how many blocks fall?",
+              "alternative": "Does changing the release point make the car arrive sooner?",
+              "confirm": "The tally measures what happens to the stack in each run.",
+              "retry": "The tally counts blocks. You would need a time measurement to compare how soon the car arrives.",
+              "explain": "Use a measurable outcome such as the number of fallen blocks. Set the stack up the same way each time."
+            }
+          },
+          "extension": {
+            "prompt": "A fast marble hits a resting marble, producing motion and a click. Which statement fits the observations?",
+            "answer": "Energy was transferred",
+            "alternatives": [
+              "No energy can move between objects",
+              "All the energy became sound"
+            ],
+            "hint": "Look at what happens to the resting marble as well as the noise.",
+            "explanation": "The second marble moves and some energy is transferred through sound to the surroundings.",
+            "reasoning": {
+              "prompt": "Which detail shows energy went into motion?",
+              "answer": "The second marble rolls away",
+              "alternative": "A click reaches someone nearby",
+              "probe": "Which detail would still show motion if you turned off the video sound?",
+              "wording": {
+                "answer": [
+                  "My explanation is the second marble rolls away"
+                ],
+                "alternative": [
+                  "My explanation is a click reaches someone nearby"
+                ]
+              }
+            },
+            "choiceHints": {
+              "No energy can move between objects": "What did the second marble do after being touched?",
+              "All the energy became sound": "What besides the click can you observe?"
+            },
+            "example": {
+              "prompt": "A moving toy truck strikes a springy bumper and the bumper flexes. What observation gives evidence that the truck affected the bumper?",
+              "answer": "The bumper changes shape on contact",
+              "alternative": "The truck has red wheels",
+              "confirm": "The change happens where the objects interact.",
+              "retry": "The color of the wheels does not show what the collision did.",
+              "explain": "The truck does work on the bumper as it pushes and changes its shape. That is evidence of a transfer during contact."
+            }
+          },
+          "example": {
+            "prompt": "A toy truck bumps a toy bus that was standing still. What would show that the bus gained energy of motion?",
+            "answer": "The bus rolls across the tape mark",
+            "alternative": "The bus remains where it was",
+            "confirm": "The bus was still, then you saw it move.",
+            "retry": "A bus that stays still has gained no energy of motion you can see.",
+            "explain": "Observe the target before and after contact. Starting to move is evidence of a change."
+          }
+        },
+        "alignment": {
+          "standard": "4-PS3-3",
+          "evidence": "Predict and test how a change before an impact affects motion after it.",
+          "gap": "Collect repeat observations with varied incoming speeds and compare outcomes on two surfaces.",
+          "source": "https://www2.cde.ca.gov/cacs/science?page=6"
+        },
+        "try": "A marble rolls into a resting marble on a level tray. After the collision, the first slows down and the second starts rolling. Which observation shows that the second gained energy of motion?",
+        "practical": {
+          "title": "Compare two arrivals at a resting cart",
+          "intro": "Predict what the target cart will do when the same incoming cart arrives at two different speeds.",
+          "materials": [
+            "Two small toy carts",
+            "A stiff piece of cardboard, a book and removable tape",
+            "A clear floor and a pencil for your notes"
+          ],
+          "steps": [
+            "Make a low ramp with cardboard and a book. Set both trials on the same flat floor. Mark two release positions on the ramp and a starting line for the target beyond its foot.",
+            "Place the target at the line. Release the incoming cart from the lower mark without a push. Record where the target stops. Reset both carts and try the higher mark.",
+            "Repeat both runs on the same track. If a cart misses or turns, record that in the table and check what changed before repeating."
+          ],
+          "table": {
+            "caption": "Record the target’s stopping position relative to its starting line, or write missed if the carts did not meet.",
+            "columns": [
+              "Release mark",
+              "First run",
+              "Second run"
+            ],
+            "rows": [
+              [
+                "Lower",
+                "",
+                ""
+              ],
+              [
+                "Higher",
+                "",
+                ""
+              ]
+            ]
+          },
+          "questions": [
+            "Did the same release mark generally make the target travel farther?",
+            "What did you hold steady so the two speeds would be easier to compare?",
+            "Which result would make you change your original prediction?"
+          ]
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Where does the motion energy go when both carts stop?",
+              "Where does the energy go when they stop moving?",
+              "Is the energy gone when the carts stop?"
+            ],
+            "first": "Some energy can be transferred as sound or into a change of shape during a bump. Friction also warms the wheels and surface slightly as the carts slow. What could you look or listen for during a repeat?",
+            "again": "Think of a rolling ball that hits a cushion. The ball stops, the cushion squashes and the sound may be faint. Which change would show that something happened even after the ball stopped moving?"
+          },
+          {
+            "questions": [
+              "How could I tell which cart arrived faster?",
+              "How could I compare their speeds without a speedometer?",
+              "How can I check arrival speed?"
+            ],
+            "first": "Mark two places a short distance apart just before the collision. Compare the time the cart takes to cross that same stretch on each run. Which time would go with the faster arrival?",
+            "again": "Imagine a slow-motion video with a mark on the floor at each end of the stretch. Count how many frames the cart spends between the marks. Why should the distance between marks stay the same?"
+          }
+        ]
+      },
+      {
+        "title": "Find evidence across an air gap",
+        "teach": "Light can carry energy across a space. A small solar cell can use light to make an electric current that runs a tiny motor.",
+        "check": "The fan slows when the light is blocked. The fan receives less light, so the solar cell has less energy available to run the motor.",
+        "coach": {
+          "answer": "The fan slows when the light is blocked",
+          "reason": "The fan receives less light, so the solar cell has less energy available to run the motor.",
+          "hint": "What is happening at the receiver across the gap?",
+          "extend": "Which observation would make you change your mind?",
+          "selfCheck": "Explain which detail in your test matters most.",
+          "retry": {
+            "The lamp changes color": "What is happening at the receiver across the gap?",
+            "The fan spins faster whenever light is blocked": "What reaches the solar cell with the card in place?"
+          },
+          "rethink": {
+            "The lamp changes color": "Keep watching the fan as you move the card out again.",
+            "The fan spins faster whenever light is blocked": "Think about whether the card lets the same light reach the cell."
+          },
+          "method": {
+            "prompt": "Which comparison tests the path from the lamp to the cell?",
+            "answer": "Block the light, then uncover the cell",
+            "alternative": "Change the fan and lamp together",
+            "clue": "Try a change between the same source and receiver.",
+            "reason": "Blocking and uncovering the same cell tests whether the light reaching it affects the fan.",
+            "countercheck": "If both devices are changed together, can you tell which change affected the fan?",
+            "practice": {
+              "prompt": "A flashlight lights a white card across a gap. Which change would make a shadow on the card?",
+              "answer": "Put an opaque card in the path",
+              "alternative": "Move an extra card behind the flashlight",
+              "clue": "Follow the beam from the flashlight to the first card.",
+              "rethink": "Place the blocker between the source and what you can see.",
+              "reason": "Blocking the beam keeps some of its light from reaching the white card.",
+              "aliases": {
+                "answer": [
+                  "put an opaque card in the path"
+                ],
+                "alternative": [
+                  "move an extra card behind the flashlight"
+                ]
+              }
+            }
+          },
+          "transfer": "A solar toy slows while a cloud covers the Sun and speeds up after it passes. Plan a fair indoor test that would strengthen the explanation.",
+          "transferHint": "Change what reaches the toy while keeping the toy in one place.",
+          "worked": "Use the same toy and lamp. Block and unblock the beam without touching the toy. Repeat and compare whether the motor slows and speeds up with the same light changes.",
+          "concept": {
+            "terms": [
+              "lamp",
+              "cell"
+            ],
+            "meaning": "Light can carry energy across a space. A small solar cell can use light to make an electric current that runs a tiny motor."
+          },
+          "discussion": {
+            "ideas": [
+              {
+                "label": "Source",
+                "terms": [
+                  "lamp"
+                ],
+                "ask": "Which object supplies light in your indoor test?"
+              },
+              {
+                "label": "Receiver",
+                "terms": [
+                  "cell"
+                ],
+                "ask": "How will you know something changed at the receiver?"
+              }
+            ],
+            "connect": "Describe the change in the path and the change you expect at the receiver.",
+            "test": {
+              "claim": "An AI says the blocking card powers the motor by touching it, even when the card stays in the air gap.",
+              "answer": "Watch the motor while keeping the card clear of the toy",
+              "alternative": "Touch the fan blades with the card",
+              "clue": "What would the contact explanation predict if the card never touches the toy?",
+              "reason": "A repeat across a gap tests whether blocking light changes motion without contact.",
+              "countercheck": "When the card slides out of the beam and still touches nothing, can the fan speed change?"
+            },
+            "prediction": {
+              "prompt": "A flashlight powers a toy’s solar cell from one fixed spot. In one trial there is a clear sheet in the beam. In the next there is a thick opaque card. When is the motor more likely to run?",
+              "answer": "With the clear sheet",
+              "alternative": "With the thick card",
+              "aliases": {
+                "answer": [
+                  "the clear sheet",
+                  "with the transparent sheet"
+                ],
+                "alternative": [
+                  "the thick card",
+                  "with the opaque card"
+                ]
+              },
+              "clue": "Trace the beam from the flashlight through each material toward the cell.",
+              "reason": "The clear sheet generally lets more light reach the solar cell than the opaque card. A dim beam may still fail to run the motor.",
+              "countercheck": "What might happen if the clear sheet also let very little light reach the cell?",
+              "cues": {
+                "Maya": "Predict which material gives the toy the better chance to run.",
+                "Daniel": "Explain to a partner what is between the source and receiver.",
+                "Anika": "Test your prediction while holding the light in one place.",
+                "Robin": "Follow the light. Pause at the sheet. Then follow the remaining beam.",
+                "Samira": "Imagine swapping just the sheet in front of the toy.",
+                "Rafael": "Notice which material is opaque.",
+                "Alex": "Draw two paths between the same flashlight and cell.",
+                "Elena": "What does the word “opaque” tell you about the card?"
+              },
+              "probe": {
+                "terms": [
+                  "the clear sheet adds energy",
+                  "touches the cell",
+                  "touching the cell"
+                ],
+                "question": "Which path brings energy to the toy even if neither sheet touches it?"
+              },
+              "evidence": {
+                "prompt": "Which observation checks whether the material changed how much light reached the cell?",
+                "answer": "Compare the light at the cell",
+                "alternative": "Compare the weight of the sheets",
+                "aliases": {
+                  "answer": [
+                    "compare how bright it is at the cell",
+                    "check how much light gets through"
+                  ],
+                  "alternative": [
+                    "weigh both sheets",
+                    "compare the weights"
+                  ]
+                },
+                "clue": "Which measurement is about the path from the flashlight?",
+                "reason": "Comparing the light at the same position checks what each material let through.",
+                "rephrase": "Where should you look for the difference in how much light got through?",
+                "countercheck": "Would the heavier material always let less light through?"
+              },
+              "practice": {
+                "prompt": "A flashlight shines on a white card. Where can a blocker cast a shadow on the card?",
+                "answer": "In the beam before it hits",
+                "alternative": "Behind the flashlight",
+                "aliases": {
+                  "answer": [
+                    "between the flashlight and the card",
+                    "in the path of the light"
+                  ],
+                  "alternative": [
+                    "behind the light",
+                    "behind the lamp"
+                  ]
+                },
+                "clue": "Start at the flashlight and follow the beam to the white card.",
+                "reason": "A blocker between the source and the white card stops some of the light reaching it.",
+                "rethink": "Draw the start and end of the beam. Which location lies between those two points?"
+              }
+            }
+          }
+        },
+        "review": {
+          "prompt": "A solar toy moves only when a nearby lamp shines on its cell. What carries energy from the lamp to the cell?",
+          "answer": "Light",
+          "alternatives": [
+            "The toy’s wheels",
+            "A wire between the lamp and cell"
+          ],
+          "hint": "Trace the path through the air gap.",
+          "explanation": "Light travels from the lamp to the cell, which produces current for the toy.",
+          "reasoning": {
+            "prompt": "What can you change without moving the toy?",
+            "answer": "Block the beam using a card in the gap",
+            "alternative": "Unscrew a wheel from the toy",
+            "probe": "Which change acts between source and receiver?",
+            "wording": {
+              "answer": [
+                "My explanation is block the beam using a card in the gap"
+              ],
+              "alternative": [
+                "My explanation is unscrew a wheel from the toy"
+              ]
+            }
+          },
+          "choiceHints": {
+            "The toy’s wheels": "Can the wheels reach across the gap?",
+            "A wire between the lamp and cell": "Where in the setup is the cable that would connect them?"
+          },
+          "alternate": {
+            "prompt": "A lamp-powered solar fan slows when a notebook blocks its cell. What repeat would most directly check the effect?",
+            "answer": "Uncover the same cell and watch the fan",
+            "alternatives": [
+              "Use a different motor",
+              "Slide the fan to another table"
+            ],
+            "hint": "Keep the lamp and fan where they were.",
+            "explanation": "Returning the light checks whether the same fan responds in the reverse direction.",
+            "reasoning": {
+              "prompt": "What does this control for?",
+              "answer": "Differences between motors",
+              "alternative": "The color on the notebook cover",
+              "probe": "Are you comparing one motor or two?",
+              "wording": {
+                "answer": [
+                  "My explanation is differences between motors"
+                ],
+                "alternative": [
+                  "My explanation is the color on the notebook cover"
+                ]
+              }
+            },
+            "choiceHints": {
+              "Use a different motor": "Would a different motor behave the same in every respect?",
+              "Slide the fan to another table": "Would moving the fan also change its distance from the lamp?"
+            },
+            "example": {
+              "prompt": "A small solar motor stops when a hand shades its panel. What would make the evidence more convincing?",
+              "answer": "Repeat shading and unshading while keeping the lamp fixed",
+              "alternative": "Move the lamp and use a different motor",
+              "confirm": "Repeated changes in step with the shadow would strengthen the evidence.",
+              "retry": "Changing the lamp and motor together introduces other possible causes.",
+              "explain": "Keep the setup still and watch whether the motor repeatedly changes when the shadow reaches or leaves the panel."
+            }
+          },
+          "extension": {
+            "prompt": "Two tests disagree. One places a blocking card in the beam and one presses it on the fan blades. Which test better isolates the effect of light?",
+            "answer": "The card in the beam",
+            "alternatives": [
+              "The card against the blades",
+              "Both isolate light equally"
+            ],
+            "hint": "Which setup leaves the motor free to turn?",
+            "explanation": "A card in the beam avoids directly stopping the fan.",
+            "reasoning": {
+              "prompt": "What second cause does touching the blades introduce?",
+              "answer": "The card resists their turning",
+              "alternative": "The cell moves nearer the lamp",
+              "probe": "What changes at the fan when the card touches a moving blade?",
+              "wording": {
+                "answer": [
+                  "My explanation is the card resists their turning"
+                ],
+                "alternative": [
+                  "My explanation is the cell moves nearer the lamp"
+                ]
+              }
+            },
+            "choiceHints": {
+              "The card against the blades": "What can the card do to the blades by contact alone?",
+              "Both isolate light equally": "Is the card touching the motor in both tests?"
+            },
+            "example": {
+              "prompt": "A solar-powered wheel slows. Which trial helps tell whether the shadow alone caused the change?",
+              "answer": "Shade the panel without touching the wheel",
+              "alternative": "Press the wheel while shading the panel",
+              "confirm": "The panel is shaded and the wheel can still turn freely.",
+              "retry": "A hand pressing the wheel can slow it even with no change in illumination.",
+              "explain": "Change what reaches the panel while leaving the wheel free. Then braking cannot explain a slowdown."
+            }
+          },
+          "example": {
+            "prompt": "The handle of a spoon near a sunny window warms before an identical spoon in shade. What from the Sun can heat the spoon?",
+            "answer": "Radiation reaching the spoon",
+            "alternative": "Metal traveling from the Sun",
+            "confirm": "Sunshine delivers energy to the spoon.",
+            "retry": "No metal from the Sun needs to reach the spoon.",
+            "explain": "Energy from the Sun can cross space as radiation. Some of that energy is absorbed by the spoon."
+          }
+        },
+        "alignment": {
+          "standard": "4-PS3-2 · light transfer",
+          "evidence": "Connect a change in a light path to an observed effect across a gap.",
+          "gap": "Collect observations of sound, heat and electric-current transfer in separate investigations.",
+          "source": "https://www2.cde.ca.gov/cacs/id/web/29031"
+        },
+        "try": "A lamp shines on a small solar-powered fan. The fan spins. An opaque card blocks the light without touching the fan. What observation would support the idea that light was supplying energy?",
+        "inquiries": [
+          {
+            "questions": [
+              "Does the solar fan use up the light?",
+              "Where does the light energy go when it reaches the fan?",
+              "What happens to the light at the solar cell?"
+            ],
+            "first": "The solar cell takes in some of the light energy and transfers some of it to the motor by an electric current. The blades move, and some energy also warms the cell or motor. Which effect can you see?",
+            "again": "Imagine covering only part of the cell while keeping the lamp in place. The motor might slow or stop. What would you observe when you uncover the cell again?"
+          },
+          {
+            "questions": [
+              "Can a clear sheet stop the fan the same way as a card?",
+              "What if the sheet is transparent?",
+              "What if I use a clear sheet instead of a card?"
+            ],
+            "first": "A clear sheet usually lets more light through than a thick card. It can still reflect or absorb some light. What would you compare while keeping the distance from the lamp to the cell fixed?",
+            "again": "Try imagining three paths from the same lamp to the same cell. Leave one open, put a clear sheet in one and a card in the other. What result would make you check how much light each material lets through?"
+          }
+        ]
+      }
+    ]
+  }
+]

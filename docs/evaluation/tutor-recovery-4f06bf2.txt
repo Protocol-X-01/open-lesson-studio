@@ -1,0 +1,55 @@
+Classroom revision 4f06bf2b5e34c604ad4ae5bf74657dbe63eafa2a
+Classroom SHA-256 2bb163fe7b516e78a0336eecaf6befd7b7b1198aa4d744e7331df9d9e01d8ee8
+b3e1830f4d3375b702976b5b34838290cd747b5afacd501d4b9231fd56ef766a  Open-Lesson-Studio-offline.zip
+d7b018dc292b173d142dfd226fefd9a9018bdfac435808bcac1b8434ddd1de12  Spoken-Classroom.zip
+
+Baseline before the change: asking a follow-up replaced the previous board with “Let me think about that…”.
+Before the accessibility fix, focus returned to the question but Orca omitted the busy message.
+
+Offline download
+Busy reply kept the board, draft and chosen context without sending again.
+Stop and model failure kept the earlier reply. A delayed stopped reply was ignored.
+Reconnect sent no question. The learner chose when to retry and whether to include context.
+An experiment kept settings changed during the wait and restored its original choices.
+320 keyboard journey passed
+1280 keyboard journey passed
+Keyboard cancellation and question recovery passed
+No axe violations in the scanned states
+Generated reply labelled and announced. Evidence search, reflection and clearing stayed local.
+Simulated native relayout, interrupted preview, blank retry, cancellation and failure passed
+Simulated interrupted Android removal, replay and retirement passed
+Blank, personal and subsequent blank PDFs, missed afterprint and notebook switch passed
+Cancel, discard, named restore and fresh shared session after Back passed
+Five tabs, stale selection, open drafts, unrelated edits, erasure and nickname reuse passed
+Discard blocked a delayed model reply while a new question was pending
+Orca announced “The local AI is busy. You can try your question again.”
+
+Spoken download
+Busy reply kept the board, draft and chosen context without sending again.
+Stop and model failure kept the earlier reply. A delayed stopped reply was ignored.
+Reconnect sent no question. The learner chose when to retry and whether to include context.
+An experiment kept settings changed during the wait and restored its original choices.
+320 keyboard journey passed
+1280 keyboard journey passed
+Keyboard cancellation and question recovery passed
+No axe violations in the scanned states
+Generated reply labelled and announced. Evidence search, reflection and clearing stayed local.
+Simulated native relayout, interrupted preview, blank retry, cancellation and failure passed
+Simulated interrupted Android removal, replay and retirement passed
+Blank, personal and subsequent blank PDFs, missed afterprint and notebook switch passed
+Cancel, discard, named restore and fresh shared session after Back passed
+Five tabs, stale selection, open drafts, unrelated edits, erasure and nickname reuse passed
+Discard blocked a delayed model reply while a new question was pending
+Orca announced “The local AI is busy. You can try your question again.”
+
+Spoken download served byte for byte on loopback
+qwen2.5:1.5b 65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b
+Ollama 0.34.0 with cloud access disabled and isolated llama.cpp b13304 CPU runner
+The system executable initially found the model but could not run inference without a llama-server binary.
+A third local tutor request returned HTTP 429 while two requests were active.
+A typed detour reached the real model. Stopping the second request preserved the draft and active experiment.
+Unsent transcript: 'My toy car stopped when it reached the rug.'
+Clarification stayed in the browser. The follow-up sent one exchange only after submission and cleared it at the next classroom visit.
+Opt-in, minimal payload, both prompts, uncertain topic, service error, cancellation, completion and unchanged review passed.
+
+Node suite passed all 213 tests. Both archives passed their content checks and the catalog verified 1,657 links.

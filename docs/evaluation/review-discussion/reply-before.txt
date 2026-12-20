@@ -1,0 +1,5 @@
+Dedicated science opener: 0
+Available text boxes: ['review-writing']
+Speech control: Speak my reason
+Conversation still open after typing: False
+Teacher: Maya · I couldn’t check those words. Look at the long hand. Does changing how you write the time make that hand move? Edit your reason or choose “Show the reasons” to compare.

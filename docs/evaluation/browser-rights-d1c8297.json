@@ -1,0 +1,206 @@
+{
+  "scope": "Browser downloads only. This comparison records no rights decisions.",
+  "baseline": {
+    "revision": "94af78bd249ebbe6444a10a07b79f32e7684595b",
+    "inventory_sha256": "fdf2b8fc5b6a88adbb741a2fadd1c24c39861cc850d250ae1fd60c6edfcea045"
+  },
+  "current": {
+    "revision": "d1c829745ff23b06a8f237868ee4a7725c1286b8",
+    "html_sha256": "662fcd60bd6a57b76dd9d5ca47074b328d502852477369ec9db2122d37206043",
+    "sha256": {
+      "Open-Lesson-Studio-offline.zip": "207d80bcb4ca39ce136f44dcfbc489a4c968aea1725467880e3683bf19ac3395",
+      "Spoken-Classroom.zip": "cc8a5dc0dc03dabacaf444d6acece8a23730f90ebdb3a5533e8b6f48a2b5a4e1"
+    }
+  },
+  "totals": {
+    "same": 3118,
+    "changed": 13,
+    "added": 16
+  },
+  "groups": {
+    "art": {
+      "same": 4
+    },
+    "card": {
+      "same": 612
+    },
+    "classroom source": {
+      "same": 23,
+      "changed": 6
+    },
+    "course": {
+      "same": 818,
+      "changed": 4
+    },
+    "download notice": {
+      "same": 3
+    },
+    "embedded": {
+      "same": 296
+    },
+    "guided": {
+      "same": 72
+    },
+    "reading": {
+      "same": 54
+    },
+    "spoken download": {
+      "same": 42,
+      "changed": 3
+    },
+    "teacher introduction": {
+      "same": 8
+    },
+    "tracks": {
+      "same": 1186,
+      "added": 16
+    }
+  },
+  "changes": [
+    {
+      "group": "classroom source",
+      "source": "lesson-dialogue.js",
+      "status": "changed"
+    },
+    {
+      "group": "classroom source",
+      "source": "lesson-speech.js",
+      "status": "changed"
+    },
+    {
+      "group": "classroom source",
+      "source": "library.js",
+      "status": "changed"
+    },
+    {
+      "group": "classroom source",
+      "source": "styles.css",
+      "status": "changed"
+    },
+    {
+      "group": "classroom source",
+      "source": "tutor-client.js",
+      "status": "changed"
+    },
+    {
+      "group": "classroom source",
+      "source": "worksheet.js",
+      "status": "changed"
+    },
+    {
+      "group": "course",
+      "source": "courses/pathways.json#26/lessons/1",
+      "status": "changed"
+    },
+    {
+      "group": "course",
+      "source": "courses/pathways.json#27/lessons/0",
+      "status": "changed"
+    },
+    {
+      "group": "course",
+      "source": "courses/pathways.json#29/lessons/1",
+      "status": "changed"
+    },
+    {
+      "group": "course",
+      "source": "courses/pathways.json#29/lessons/2",
+      "status": "changed"
+    },
+    {
+      "group": "spoken download",
+      "source": "courses/pathways.json",
+      "status": "changed"
+    },
+    {
+      "group": "spoken download",
+      "source": "library-data.mjs",
+      "status": "changed"
+    },
+    {
+      "group": "spoken download",
+      "source": "serve.mjs",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year5-mixtures__1__approach_1_alex.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year5-mixtures__1__approach_1_anika.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year5-mixtures__1__approach_1_daniel.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year5-mixtures__1__approach_1_elena.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year5-mixtures__1__approach_1_maya.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year5-mixtures__1__approach_1_rafael.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year5-mixtures__1__approach_1_robin.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year5-mixtures__1__approach_1_samira.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade5-matter__0__approach_1_alex.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade5-matter__0__approach_1_anika.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade5-matter__0__approach_1_daniel.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade5-matter__0__approach_1_elena.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade5-matter__0__approach_1_maya.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade5-matter__0__approach_1_rafael.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade5-matter__0__approach_1_robin.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade5-matter__0__approach_1_samira.mp3",
+      "status": "added"
+    }
+  ]
+}

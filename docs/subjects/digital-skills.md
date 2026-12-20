@@ -4,13 +4,13 @@
 
 [All subjects](../subjects.md) · [Reading shelf](../reading.md)
 
-- [undefined · Stay safe online](#course-adult)
-- [undefined · Spot a scam](#course-adult-spot-a-scam)
+- [Adult &amp; community · Stay safe online](#course-adult)
+- [Adult &amp; community · Spot a scam](#course-adult-spot-a-scam)
 
 ![Digital skills subject illustration](../images/subjects/digital-skills-art.svg)
 
 <a name="course-adult"></a>
-## undefined · Stay safe online
+## Adult & community · Stay safe online
 
 <a name="course-adult-lesson-1"></a>
 ### 1. Passwords and second factors
@@ -61,7 +61,7 @@ Three permissions and two connections were revoked with reasons, and dead-accoun
 </details>
 
 <a name="course-adult-spot-a-scam"></a>
-## undefined · Spot a scam
+## Adult & community · Spot a scam
 
 <a name="course-adult-spot-a-scam-lesson-1"></a>
 ### 1. Urgency is the tell

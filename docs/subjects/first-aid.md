@@ -4,14 +4,14 @@
 
 [All subjects](../subjects.md) · [Reading shelf](../reading.md)
 
-- [undefined · Respond to an emergency](#course-adult)
-- [undefined · CPR and AED basics](#course-adult-cpr-and-aed-basics)
-- [undefined · Bleeding and burns](#course-adult-bleeding-and-burns)
+- [Adult &amp; community · Respond to an emergency](#course-adult)
+- [Adult &amp; community · CPR and AED basics](#course-adult-cpr-and-aed-basics)
+- [Adult &amp; community · Bleeding and burns](#course-adult-bleeding-and-burns)
 
 ![First aid subject illustration](../images/subjects/first-aid-art.svg)
 
 <a name="course-adult"></a>
-## undefined · Respond to an emergency
+## Adult & community · Respond to an emergency
 
 <a name="course-adult-lesson-1"></a>
 ### 1. Safe, check, call
@@ -62,7 +62,7 @@ The script fits thirty seconds, carries mechanism, findings, actions and times, 
 </details>
 
 <a name="course-adult-cpr-and-aed-basics"></a>
-## undefined · CPR and AED basics
+## Adult & community · CPR and AED basics
 
 <a name="course-adult-cpr-and-aed-basics-lesson-1"></a>
 ### 1. Push hard, push fast
@@ -113,7 +113,7 @@ A real local course is identified with details, and your note lists child depth 
 </details>
 
 <a name="course-adult-bleeding-and-burns"></a>
-## undefined · Bleeding and burns
+## Adult & community · Bleeding and burns
 
 <a name="course-adult-bleeding-and-burns-lesson-1"></a>
 ### 1. Pressure stops bleeding

@@ -1,0 +1,171 @@
+"""Exercise the private observation protocols with synthetic data."""
+import csv
+import importlib.util
+from pathlib import Path
+from tempfile import TemporaryDirectory
+import unittest
+
+SCRIPT = Path(__file__).with_name('summarize-teacher-comparison.py')
+spec = importlib.util.spec_from_file_location('pilot_summary',SCRIPT)
+pilot = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(pilot)
+FIELDS = pilot.TEMPLATE.read_text(encoding='utf-8').strip().split(',')
+PHYSICS_FIELDS = pilot.PHYSICS_TEMPLATE.read_text(encoding='utf-8').strip().split(',')
+
+
+def session(code,route,slot,cards):
+    rows = []
+    for phase,card in zip(pilot.PHASES,cards,strict=True):
+        row = dict.fromkeys(FIELDS,'')
+        row.update(session=code,build='33d03fa',route=route,slot=str(slot),phase=phase,card=card,
+                   days='7' if phase == 'delayed' else '0',platform='offline_html',
+                   access='keyboard',status='done',claim='correct',reason='justified',support='independent')
+        if phase == 'immediate':
+            row.update(answer_exposed='no',false_correction='no',access_barrier='no')
+        if phase == 'delayed':
+            row['intervening_practice'] = 'no'
+        rows.append(row)
+    return rows
+
+
+def physics_session(code, route, slot, cards):
+    rows = session(code, route, slot, cards)
+    for row in rows:
+        row.pop('claim')
+        row.pop('reason')
+        row.update(dict.fromkeys(pilot.PHYSICS_SKILLS, '1'))
+        row['build'] = '1424bb7e6407148c80d96ea4dcafced5858e399c'
+    return rows
+
+
+class PilotSummaryTest(unittest.TestCase):
+    def parse(self,rows,protocol='matter',*,fields=None):
+        if fields is None:
+            fields = PHYSICS_FIELDS if protocol == 'physics' else FIELDS
+        with TemporaryDirectory() as scratch:
+            path = Path(scratch)/'observations.csv'
+            with path.open('w',newline='',encoding='utf-8') as handle:
+                writer = csv.DictWriter(handle,fieldnames=fields)
+                writer.writeheader()
+                writer.writerows(rows)
+            return pilot.read_sessions(path,protocol)
+
+    def test_matter_tracks_independent_pairs_after_lesson_and_retains_missing_visits(self):
+        gained = session('T001','mixing',1,'ABC')
+        gained[0].update(claim='incorrect',reason='partial')
+        gained[1]['answer_exposed'] = 'yes'
+        gained[2]['intervening_practice'] = 'unknown'
+        assisted = session('T002','mixing',2,'BCA')
+        assisted[1]['support'] = 'prompted'
+        absent = session('T003','mixing',3,'CAB')
+        absent[2].update(days='',status='missed',claim='',reason='',support='',intervening_practice='unknown')
+        rows = gained+assisted+absent+session('T004','boundary',1,'ABC')
+        groups = pilot.summarize(self.parse(rows),'matter')
+        boundary,mixing = groups
+        self.assertEqual(boundary['route'],'boundary')
+        self.assertEqual(mixing['activity'],'lesson')
+        self.assertEqual(mixing['phases']['delayed']['status'],{'done':2,'missed':1})
+        self.assertEqual(mixing['phases']['before']['completed_by_card'],{'A':1,'B':1,'C':1})
+        self.assertEqual(mixing['completed_delayed_by_days'],{7:2})
+        self.assertEqual(mixing['paired_with_before']['delayed']['transitions'],
+                         {'not_met_to_met':1,'met_to_met':1,'excluded':1})
+        self.assertEqual(mixing['paired_with_immediate']['delayed'],{
+            'transitions':{'met_to_met':1,'excluded':2},
+            'lesson_answer_exposure_in_pairs':{'yes':1},
+            'intervening_practice_in_pairs':{'unknown':1},
+        })
+        self.assertNotIn('T001',str(groups))
+
+    def test_each_route_covers_three_card_rotations(self):
+        for protocol in ('matter','maths','physics'):
+            with self.subTest(protocol=protocol):
+                rows = []
+                routes = sorted(pilot.PROTOCOLS[protocol][0])
+                make_session = physics_session if protocol == 'physics' else session
+                for route_number, route in enumerate(routes):
+                    for slot, cards in enumerate(pilot.CARDS,1):
+                        rows.extend(make_session(f'T{3*route_number+slot:03d}',route,slot,cards))
+                self.assertEqual(len(rows),9*len(routes))
+                groups = pilot.summarize(self.parse(rows,protocol),protocol)
+                self.assertEqual(len(groups),len(routes))
+                for group in groups:
+                    for phase in pilot.PHASES:
+                        self.assertEqual(group['phases'][phase]['assigned'],3)
+                        self.assertEqual(group['phases'][phase]['completed_by_card'],{'A':1,'B':1,'C':1})
+
+    def test_physics_tracks_separate_skills_in_independent_pairs(self):
+        observed = physics_session('T001','circuits',1,'ABC')
+        observed[0].update(uncertainty='0', next_test='0')
+        observed[1].update(next_test='0')
+        observed[2].update(days='9',intervening_practice='yes')
+        assisted = physics_session('T002','circuits',2,'BCA')
+        assisted[1]['support'] = 'prompted'
+        assisted[2].update(dict.fromkeys(pilot.PHYSICS_SKILLS,''))
+        assisted[2].update(status='missed',days='',support='',intervening_practice='unknown')
+        group, = pilot.summarize(self.parse(observed+assisted,'physics'),'physics')
+        self.assertEqual(group['phases']['immediate']['support'],{'independent':1,'prompted':1})
+        self.assertEqual(group['phases']['immediate']['independent_by_card'],{'B':1})
+        self.assertEqual(group['phases']['immediate']['independent_skills']['uncertainty'],{'1':1})
+        self.assertEqual(group['phases']['immediate']['independent_skills']['next_test'],{'0':1})
+        self.assertEqual(group['phases']['immediate']['independent_all_four'],0)
+        self.assertEqual(group['phases']['delayed']['independent_all_four'],1)
+        self.assertEqual(group['phases']['delayed']['status'],{'done':1,'missed':1})
+        self.assertEqual(group['completed_delayed_by_days'],{9:1})
+        immediate = group['paired_with_before']['immediate']
+        self.assertEqual(immediate['transitions'],{'not_met_to_not_met':1,'excluded':1})
+        self.assertEqual(immediate['skill_transitions_in_independent_pairs']['uncertainty'],{'0_to_1':1})
+        self.assertEqual(immediate['skill_transitions_in_independent_pairs']['next_test'],{'0_to_0':1})
+        delayed = group['paired_with_immediate']['delayed']
+        self.assertEqual(delayed['transitions'],{'not_met_to_met':1,'excluded':1})
+        self.assertEqual(delayed['skill_transitions_in_independent_pairs']['next_test'],{'0_to_1':1})
+        self.assertEqual(delayed['intervening_practice_in_pairs'],{'yes':1})
+        self.assertNotIn('T001',str(group))
+        self.assertNotIn('T002',str(group))
+
+    def test_physics_rejects_legacy_headers_and_incomplete_or_unsupported_scores(self):
+        with self.assertRaisesRegex(ValueError,'unmodified observation columns'):
+            self.parse(session('T001','circuits',1,'ABC'),'physics',fields=FIELDS)
+        for key,value,reason in [('calculation','2','valid calculation'),('model_check','','valid model_check'),
+                                 ('build','1424bb7','classroom revision hash'),('status','skipped','valid calculation')]:
+            rows = physics_session('T001','momentum',1,'ABC')
+            rows[0][key] = value
+            with self.subTest(field=key), self.assertRaisesRegex(ValueError,reason):
+                self.parse(rows,'physics')
+
+    def test_maths_does_not_count_assisted_transfer_as_independent(self):
+        independent = session('T001','rate',1,'ABC')
+        independent[2].update(claim='incorrect',reason='justified')
+        missed = session('T002','rate',2,'BCA')
+        missed[2].update(days='',status='missed',claim='',reason='',support='',intervening_practice='unknown')
+        assisted = session('T003','rate',3,'CAB')
+        assisted[1]['support'] = 'worked'
+        group, = pilot.summarize(self.parse(independent+missed+assisted,'maths'),'maths')
+        self.assertEqual(group['paired_with_immediate']['delayed']['transitions'],
+                         {'met_to_not_met':1,'excluded':2})
+        self.assertEqual(group['paired_with_immediate']['delayed']['intervening_practice_in_pairs'],{'no':1})
+        self.assertEqual(group['phases']['delayed']['status'],{'done':2,'missed':1})
+        independent[2]['days'] = '0'
+        with self.assertRaisesRegex(ValueError,'actual days'):
+            self.parse(independent,'maths')
+
+    def test_invalid_card_days_and_missing_phase_are_rejected(self):
+        for index,key,value,reason in [(1,'card','A','Card does not match'),(2,'days','0','actual days'),
+                                       (1,'platform','android','must agree'),(0,'route','cups','Invalid route')]:
+            rows = session('T001','freezing',1,'ABC')
+            rows[index][key] = value
+            with self.subTest(field=key), self.assertRaisesRegex(ValueError,reason):
+                self.parse(rows)
+        with self.assertRaisesRegex(ValueError,'Include all three phases'):
+            self.parse(session('T001','solution',1,'ABC')[:2])
+
+    def test_original_comparison_keeps_its_six_slot_rotation_and_reports(self):
+        rows = session('T001','cups',6,'CAB')
+        reports = pilot.summarize(self.parse(rows,'teacher-comparison'))
+        self.assertEqual(reports[0]['activity'],'compare')
+        self.assertEqual(reports[0]['paired_with_before']['delayed'],
+                         {'transitions':{'met_to_met':1},'lesson_answer_exposure_in_pairs':{'no':1}})
+        self.assertNotIn('paired_with_immediate',reports[0])
+
+
+if __name__ == '__main__':
+    unittest.main()

@@ -1,0 +1,84 @@
+{
+  "before": {
+    "html_sha256": "c5a7dca16bfd74e362a29a91d1dc22712b0269b79db9db2244bbcfc5825f356d",
+    "summary": {
+      "rounds": 192,
+      "leak": 192,
+      "guided": 0,
+      "resumed": 0
+    },
+    "by_lesson": {
+      "Build a ticket code": {
+        "leak": 32,
+        "guided": 0,
+        "resumed": 0
+      },
+      "Carry to the next light": {
+        "leak": 32,
+        "guided": 0,
+        "resumed": 0
+      },
+      "Count a busy bike rack": {
+        "leak": 32,
+        "guided": 0,
+        "resumed": 0
+      },
+      "Publish the rack report": {
+        "leak": 32,
+        "guided": 0,
+        "resumed": 0
+      },
+      "Read a light panel": {
+        "leak": 32,
+        "guided": 0,
+        "resumed": 0
+      },
+      "Repair a double scan": {
+        "leak": 32,
+        "guided": 0,
+        "resumed": 0
+      }
+    }
+  },
+  "after": {
+    "html_sha256": "8c8dd0a8e0da4f6727ca0478b70cf16ec110d4965edc24b0684b785559c9178e",
+    "summary": {
+      "rounds": 192,
+      "leak": 0,
+      "guided": 192,
+      "resumed": 192
+    },
+    "by_lesson": {
+      "Build a ticket code": {
+        "leak": 0,
+        "guided": 32,
+        "resumed": 32
+      },
+      "Carry to the next light": {
+        "leak": 0,
+        "guided": 32,
+        "resumed": 32
+      },
+      "Count a busy bike rack": {
+        "leak": 0,
+        "guided": 32,
+        "resumed": 32
+      },
+      "Publish the rack report": {
+        "leak": 0,
+        "guided": 32,
+        "resumed": 32
+      },
+      "Read a light panel": {
+        "leak": 0,
+        "guided": 32,
+        "resumed": 32
+      },
+      "Repair a double scan": {
+        "leak": 0,
+        "guided": 32,
+        "resumed": 32
+      }
+    }
+  }
+}

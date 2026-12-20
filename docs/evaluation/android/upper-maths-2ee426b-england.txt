@@ -1,0 +1,26 @@
+Selected welcome-skip
+Selected school-courses
+Selected course-path
+Selected England · National Curriculum
+Selected course-stage
+Selected Key Stage 4
+Selected course-subject
+Selected Mathematics
+Selected course-picker
+Selected Design a model arch
+Selected 1. Find where a model arch meets the floor
+Selected course-discuss
+Selected Read the table
+Selected Plot the readings
+Selected Trace (8, 0). Read across to 8 (Distance in centimetres), then up to 0 (Height in centimetres).
+Selected Show me another way
+Selected Compare with Daniel
+Selected Back to my question
+Selected Keep both readings in the same row
+Selected Try the original problem
+Selected Check my method
+Selected The height at the tallest point
+Selected The distance at a floor contact
+Selected New problem
+Selected Compare my working
+Restored the plotted point and choice order, revised a method and opened worked transfer feedback.

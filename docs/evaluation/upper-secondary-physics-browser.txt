@@ -1,0 +1,64 @@
+Exact browser classroom b4273ad, Chromium 156.0.8078.129
+d140cac5693277d00212c728cea211dd4a419f4964c6b5b93204a75b9aed248c  index.html
+09ad81d4a38e81e006cba6d7929f809c56f7516b632b7e158a70cc2114c8dda7  examples/Open-Lesson-Studio-offline.zip
+782ce71d8cd445cd9787badcad1a0422bb0061961cec17f10eebe1e01ec1b334  examples/Spoken-Classroom.zip
+
+offline archive
+Six recordings and 48 offline teacher-and-lesson combinations passed
+Day 1 verified 6 questions and a gap of 3
+Day 4 verified 6 questions and a gap of 7
+Day 11 verified 6 questions and a gap of 14
+england-ks4-circuits A4 personal 5 pages
+england-ks4-circuits A4 blank 5 pages
+england-ks4-circuits A5 personal 9 pages
+england-ks4-circuits A5 blank 9 pages
+england-ks4-circuits Letter personal 5 pages
+england-ks4-circuits Letter blank 5 pages
+us-hs-momentum A4 personal 5 pages
+us-hs-momentum A4 blank 5 pages
+us-hs-momentum A5 personal 9 pages
+us-hs-momentum A5 blank 9 pages
+us-hs-momentum Letter personal 5 pages
+us-hs-momentum Letter blank 5 pages
+102 method conversations passed
+Eight teacher reflections passed
+
+spoken archive
+Six recordings and 48 offline teacher-and-lesson combinations passed
+Day 1 verified 6 questions and a gap of 3
+Day 4 verified 6 questions and a gap of 7
+Day 11 verified 6 questions and a gap of 14
+england-ks4-circuits A4 personal 5 pages
+england-ks4-circuits A4 blank 5 pages
+england-ks4-circuits A5 personal 9 pages
+england-ks4-circuits A5 blank 9 pages
+england-ks4-circuits Letter personal 5 pages
+england-ks4-circuits Letter blank 5 pages
+us-hs-momentum A4 personal 5 pages
+us-hs-momentum A4 blank 5 pages
+us-hs-momentum A5 personal 9 pages
+us-hs-momentum A5 blank 9 pages
+us-hs-momentum Letter personal 5 pages
+us-hs-momentum Letter blank 5 pages
+102 method conversations passed
+Eight teacher reflections passed
+
+Keyboard and scoped axe-core 4.11.1
+offline 320 england method focus, Escape, viewport and scoped axe passed
+offline 320 us method focus, Escape, viewport and scoped axe passed
+offline 1280 england method focus, Escape, viewport and scoped axe passed
+offline 1280 us method focus, Escape, viewport and scoped axe passed
+spoken 320 england method focus, Escape, viewport and scoped axe passed
+spoken 320 us method focus, Escape, viewport and scoped axe passed
+spoken 1280 england method focus, Escape, viewport and scoped axe passed
+spoken 1280 us method focus, Escape, viewport and scoped axe passed
+
+Node suite
+ℹ tests 213
+ℹ suites 0
+ℹ pass 213
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5258.199816

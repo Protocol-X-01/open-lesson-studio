@@ -1,0 +1,4 @@
+{"path": "england", "cards": 18, "answer": {"characters": [5.67, 5.67, 6.67], "words": [5.33, 5.83, 6.83]}, "reason": {"characters": [6.5, 11.5], "words": [8.5, 9.5]}}
+{"path": "us", "cards": 18, "answer": {"characters": [5.33, 7.33, 5.33], "words": [6.5, 6.0, 5.5]}, "reason": {"characters": [10.5, 7.5], "words": [7.5, 10.5]}}
+{"path": "shared", "cards": 9, "answer": {"characters": [3.33, 3.83, 1.83], "words": [2.83, 3.33, 2.83]}, "reason": {"characters": [3.5, 5.5], "words": [5.0, 4.0]}}
+{"path": "all", "cards": 45, "answer": {"characters": [14.33, 16.83, 13.83], "words": [14.67, 15.17, 15.17]}, "reason": {"characters": [20.5, 24.5], "words": [21.0, 24.0]}}

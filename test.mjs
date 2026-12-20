@@ -12,7 +12,7 @@ const [curriculum, portraits] = await Promise.all([
   readFile(new URL('assets/teachers.webp', root)),
 ]);
 const parts = {
-  template: '<style>@@STYLE@@</style><script>const curriculum=@@CURRICULUM@@;\n@@SCRIPT@@</script>',
+  template: '<style>@@STYLE@@</style>@@AUDIO@@<script>const curriculum=@@CURRICULUM@@;\n@@SCRIPT@@</script>',
   styles: ".teacher{background-image:url('@@PORTRAITS@@')}",
   leavesStyles: '.leaf{color:green}',
   app: "const literalDollar = '$&';",
@@ -96,6 +96,8 @@ test('early science shortcuts open authored three-activity courses with the shad
     return course.lessons;
   });
   assert.equal(new Set(activities.map(lesson => lesson.title)).size, 6);
+  assert.deepEqual(activities.map(lesson => lesson.picture.scene), ['shade','roll','buzz','stream','leaf','sky']);
+  assert.equal(new Set(activities.flatMap(({picture:p}) => [p.ask,p.hint,p.explain,p.first,p.second])).size,30);
   assert.deepEqual(activities.filter(lesson => lesson.model === 'shadow').map(lesson => lesson.title), ['Make a shadow appear']);
 });
 
@@ -135,7 +137,7 @@ test('assembly keeps source order and lesson text literal within inline script',
 });
 
 test('missing and duplicate placeholders and unsafe source delimiters fail the build', () => {
-  for (const token of ['@@STYLE@@', '@@SCRIPT@@', '@@CURRICULUM@@']) {
+  for (const token of ['@@STYLE@@', '@@SCRIPT@@', '@@AUDIO@@', '@@CURRICULUM@@']) {
     assert.throws(() => renderPage({ ...parts, template: parts.template.replace(token, '') }), /exactly one/);
     assert.throws(() => renderPage({ ...parts, template: parts.template + token }), /exactly one/);
   }
@@ -153,7 +155,18 @@ test('the built offline page matches current inputs, contains its assets and par
     buildPage(),
   ]);
   assert.ok(page === expected, 'index.html is stale. Run node build.mjs before testing.');
-  assert.doesNotMatch(page, /@@(?:STYLE|SCRIPT|PORTRAITS|CURRICULUM)@@/);
+  assert.doesNotMatch(page, /@@(?:STYLE|SCRIPT|AUDIO|PORTRAITS|CURRICULUM)@@/);
+  const privacy = await readFile(new URL('privacy.html', root), 'utf8');
+  const policyText = privacy.match(/<!-- classroom privacy starts -->([\s\S]+?)<!-- classroom privacy ends -->/)[1];
+  assert.doesNotMatch(page, /@@(?:CLASSROOM|WELCOME)_PRIVACY@@/);
+  for (const id of ['classroom-privacy','welcome-privacy']) {
+    const disclosure = page.match(new RegExp(`<details class="privacy-policy" id="${id}">([\\s\\S]+?)</details>`))[1];
+    assert.ok(disclosure.includes('<summary>Privacy policy</summary>'));
+    assert.ok(disclosure.includes('The Android classroom does not request microphone access.'));
+    assert.ok(disclosure.includes('Forget this notebook removes the selected named notebook'));
+    assert.doesNotMatch(disclosure, /<a\b/);
+  }
+  assert.ok(policyText.includes('The Android classroom does not request microphone access.'));
   assert.ok(page.includes(scriptLiteral(curriculum)), 'Embedded curriculum is missing');
   assert.ok(page.includes(`data:image/webp;base64,${portraits.toString('base64')}`), 'Embedded portraits are missing');
   const scripts = [...page.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script\s*>/gi)];
@@ -175,4 +188,61 @@ test('the built offline page matches current inputs, contains its assets and par
   for (const match of markup.matchAll(/<(?:img|audio|video|source|iframe)\b[^>]*\s(?:src|poster)\s*=\s*["']([^"']+)["']/gi)) {
     assert.match(match[1], /^(?:data:|#)/i, 'Page assets must be embedded');
   }
+});
+
+test('England and US pathways have distinct lessons, feedback and recorded activities', async () => {
+  const {courses} = await readLibrary();
+  const paths = courses.filter(course => course.path);
+  const records = JSON.parse(await readFile(new URL('assets/lesson-voices/manifest.json', root)));
+  const tasks = new Set();
+  for (const region of ['england','us']) {
+    const selected = paths.filter(course => course.path === region);
+    for (const stage of ['ks1','ks2','ks3','ks4']) {
+      const subjects = selected.filter(course => course.stage === stage).map(course => course.subject);
+      assert.ok(subjects.includes('Mathematics'));
+      assert.ok(subjects.includes('Science'));
+      if (['ks2','ks3'].includes(stage)) assert.ok(subjects.includes('Computing'));
+      assert.ok(subjects.includes('English'));
+    }
+    for (const course of selected) {
+      for (const [step, lesson] of course.lessons.entries()) {
+        assert.ok(!tasks.has(lesson.try), lesson.try);
+        tasks.add(lesson.try);
+        assert.equal(new Set(Object.values(lesson.coach.retry)).size, 2);
+        const record = records['c__' + course.id + '__' + step];
+        assert.ok(record.seconds > 0);
+        assert.equal((await readFile(new URL('assets/lesson-voices/' + record.file, root))).length, record.bytes);
+      }
+    }
+  }
+});
+
+test('inline recordings stay inert until selected and can be replayed after releasing their data blocks', () => {
+  const voices = {Maya: '</script><script>throw Error()</script>'};
+  const earlyLessonAudio = {'early/Science/1': {Maya: 'spoken'}};
+  const words = {ja: {'青': 'blue'}};
+  const page = renderPage({...parts, voices, earlyLessonAudio,
+    cardAudio: 'const studioFirstCardAudio = ' + JSON.stringify(words) + ';'});
+  const blocks = new Map();
+  const document = {getElementById: id => blocks.get(id)};
+  for (const [,id,source] of page.matchAll(/<script type="application\/json" id="([^"]+)">([\s\S]*?)<\/script>/g)) {
+    blocks.set(id, {textContent:source, remove:() => blocks.delete(id)});
+  }
+  assert.equal(blocks.size, 3);
+  const scripts = [...page.matchAll(/<script>([\s\S]*?)<\/script>/g)];
+  assert.equal(scripts.length, 1);
+  const [teacher, lessons, cards] = new Script(scripts[0][1] +
+    '\n;[studioTeacherVoices, studioEarlyLessonAudio, studioFirstCardAudio]').runInNewContext({document});
+  assert.deepEqual(Object.keys(teacher), ['Maya']);
+  assert.equal(lessons.missing, undefined);
+  assert.equal(blocks.size, 3);
+  assert.equal(teacher.Maya, voices.Maya);
+  assert.equal(blocks.size, 2);
+  const selected = lessons['early/Science/1'];
+  assert.equal(selected.Maya, 'spoken');
+  assert.equal(blocks.size, 1);
+  assert.equal(cards.ja['青'], 'blue');
+  assert.equal(blocks.size, 0);
+  assert.equal(teacher.Maya, voices.Maya);
+  assert.equal(lessons['early/Science/1'], selected);
 });

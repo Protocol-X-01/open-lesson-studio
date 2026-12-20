@@ -7,6 +7,7 @@ import io
 import json
 import logging
 import os
+import re
 from importlib.util import find_spec
 from pathlib import Path
 import sys
@@ -63,6 +64,39 @@ def available(directory, files, packages):
     return all((directory / name).is_file() for name in files) and all(find_spec(name) for name in packages)
 
 
+def stable_details(text):
+    # Do not suggest a different identifier, number or explicit negation.
+    # This is a conservative filter, not a check of what the learner meant.
+    words = re.findall(r"[a-z]+(?:'[a-z]+)?|[0-9]+", text.casefold().replace("’", "'"))
+    fixed = {"no", "not", "never", "neither", "nor", "none", "cannot", "without",
+             "zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"}
+    return [word for word in words if len(word) == 1 or word.isdigit() or
+            word in fixed or word.endswith("n't")]
+
+
+# Read only a complete count followed by a noun. Questions, corrections,
+# signs and extra clauses stay in the original transcript for manual review.
+_SMALL = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+_TENS = "twenty thirty forty fifty sixty seventy eighty ninety".split()
+_UNITS = {"pence", "pennies", "cubes", "cubic feet"}
+
+
+def counted_phrase(text):
+    words = text.casefold().strip().removesuffix(".")
+    match = re.fullmatch(r"(0|[1-9][0-9]?|[a-z]+(?:[ -][a-z]+)?) (cubic feet|[a-z]+)", words)
+    if not match:
+        return None
+    amount, noun = match.groups()
+    if amount.isdigit():
+        return int(amount), noun
+    if amount in _SMALL:
+        return _SMALL.index(amount), noun
+    parts = amount.replace("-", " ").split()
+    if parts[0] not in _TENS or (len(parts) == 2 and parts[1] not in _SMALL[1:10]):
+        return None
+    return 10 * (_TENS.index(parts[0]) + 2) + (_SMALL.index(parts[1]) if len(parts) == 2 else 0), noun
+
+
 class Speech:
     def __init__(self):
         self.narrator = None
@@ -117,7 +151,7 @@ class Speech:
                 writer.writeframes((np.clip(samples, -1, 1) * 32767).astype("<i2").tobytes())
         return {"audio": base64.b64encode(output.getvalue()).decode("ascii"), "mime": "audio/wav"}
 
-    def transcribe(self, audio):
+    def transcribe(self, audio, language=None, digit=False, topic=None):
         data = pcm_audio(audio)
         if not self.stt_ready:
             raise Unavailable()
@@ -137,15 +171,62 @@ class Speech:
         samples = np.frombuffer(data, dtype="<i2").astype("float32") / 32768
         if not np.any(samples):
             raise NoSpeech()
-        segments, _ = self.listener.transcribe(
-            samples, language=None, beam_size=3, temperature=0, condition_on_previous_text=False,
-            vad_filter=True, vad_parameters={"threshold": 0.35, "min_speech_duration_ms": 100,
-                                             "min_silence_duration_ms": 350, "speech_pad_ms": 220},
-        )
-        text = " ".join(segment.text.strip() for segment in segments).strip()
+        # The learner explicitly chose a single English digit. Give neither
+        # the puzzle nor its answer to the recogniser. Keep open speech unchanged.
+        options = {}
+        if digit:
+            language = "en"
+            options = dict(without_timestamps=True, max_new_tokens=16,
+                           initial_prompt="What number did you hear? The number is")
+
+        def decode(**settings):
+            segments, _ = self.listener.transcribe(
+                samples, language=language, beam_size=3, temperature=0, condition_on_previous_text=False,
+                vad_filter=True, vad_parameters={"threshold": 0.35, "min_speech_duration_ms": 100,
+                                                 "min_silence_duration_ms": 350, "speech_pad_ms": 220},
+                **settings,
+            )
+            return " ".join(segment.text.strip() for segment in segments).strip()
+
+        text = decode(**options)
+        if digit:
+            words = "zero one two three four five six seven eight nine".split()
+            heard = text.lower().strip().rstrip(".,!?")
+            if heard in words:
+                text = str(words.index(heard))
+            elif heard in tuple("0123456789"):
+                text = heard
+            else:
+                raise NoSpeech()
         if not text:
             raise NoSpeech()
-        return {"text": text}
+        result = {"text": text}
+        # Short answers only. Never seed with choices, the solution or learner text.
+        # Preserve the first draft even when a second decoding disagrees.
+        if not digit and language == "en" and topic == "maths-step" and samples.size <= 12 * MIC_RATE:
+            first = counted_phrase(text)
+            # Avoid reinterpreting an existing measurement or a bare number.
+            if not first or first[1] in _UNITS or first[1] in {"p", "pounds", "penny", "cents", "centimetres", "centimeters"}:
+                return result
+            if not first[1].startswith(("p", "cu")):
+                return result
+            try:
+                other = decode(initial_prompt="Mathematics. Counting coins, pennies, cubes and cubic feet.")
+            except RuntimeError:
+                return result
+            second = counted_phrase(other)
+            if (second and second[0] == first[0] and second[1] in _UNITS and
+                    first[1][0] == second[1][0]):
+                result["alternative"] = other
+        if not digit and language == "en" and topic == "bike-counter" and samples.size <= 12 * MIC_RATE:
+            try:
+                other = decode(initial_prompt="Computing. A classroom discussion about a bicycle counter.")
+            except RuntimeError:
+                return result
+            if (other and len(other) <= 240 and stable_details(other) == stable_details(text) and
+                    other.casefold().rstrip(".,!?") != text.casefold().rstrip(".,!?")):
+                result["alternative"] = other
+        return result
 
     def handle(self, request):
         if not isinstance(request, dict):
@@ -157,7 +238,8 @@ class Speech:
         if operation == "speak":
             return self.speak(request.get("teacher"), request.get("text"))
         if operation == "transcribe":
-            return self.transcribe(request.get("audio"))
+            return self.transcribe(request.get("audio"), "en" if request.get("language") == "en" else None,
+                                   digit=request.get("digit") is True, topic=request.get("topic"))
         raise ValueError()
 
 

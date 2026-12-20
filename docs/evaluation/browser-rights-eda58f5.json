@@ -1,0 +1,94 @@
+{
+  "scope": "Browser downloads only. This comparison records no rights decisions.",
+  "baseline": {
+    "revision": "e376d0fef2972047d5c9dc1e5dc93f28259427a1",
+    "inventory_sha256": "6ccf34afe25539e774fdec9bd890d9de10f8574819a9b18068e51143d0443d74"
+  },
+  "current": {
+    "revision": "eda58f5fd40a0e651cae36cb3e50b1d07c554b0c",
+    "html_sha256": "7cb6ffda14dd969e62258ee364218949e0bf9bc3cef0979742f1985891b58b1c",
+    "sha256": {
+      "Open-Lesson-Studio-offline.zip": "49bf4d06903d383cfe4ed63b411740d3d525f313876ca81f94c9cbc7ba251128",
+      "Spoken-Classroom.zip": "bf70f795f96179ae835cfcae96d0680c22ea810fa931059c7215658a462978e0"
+    }
+  },
+  "totals": {
+    "same": 3208,
+    "changed": 7
+  },
+  "groups": {
+    "art": {
+      "same": 4
+    },
+    "card": {
+      "same": 612
+    },
+    "classroom source": {
+      "same": 27,
+      "changed": 2
+    },
+    "course": {
+      "same": 825,
+      "changed": 3
+    },
+    "download notice": {
+      "same": 3
+    },
+    "embedded": {
+      "same": 296
+    },
+    "guided": {
+      "same": 72
+    },
+    "reading": {
+      "same": 54
+    },
+    "spoken download": {
+      "same": 43,
+      "changed": 2
+    },
+    "teacher introduction": {
+      "same": 8
+    },
+    "tracks": {
+      "same": 1264
+    }
+  },
+  "changes": [
+    {
+      "group": "classroom source",
+      "source": "lesson-dialogue.js",
+      "status": "changed"
+    },
+    {
+      "group": "classroom source",
+      "source": "tutor-client.js",
+      "status": "changed"
+    },
+    {
+      "group": "course",
+      "source": "courses/pathways.json#30/lessons/0",
+      "status": "changed"
+    },
+    {
+      "group": "course",
+      "source": "courses/pathways.json#30/lessons/2",
+      "status": "changed"
+    },
+    {
+      "group": "course",
+      "source": "courses/pathways.json#31/lessons/1",
+      "status": "changed"
+    },
+    {
+      "group": "spoken download",
+      "source": "courses/pathways.json",
+      "status": "changed"
+    },
+    {
+      "group": "spoken download",
+      "source": "library-data.mjs",
+      "status": "changed"
+    }
+  ]
+}

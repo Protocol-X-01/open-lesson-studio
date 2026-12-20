@@ -1,0 +1,124 @@
+{
+  "scope": "Browser downloads only. This comparison records no rights decisions.",
+  "baseline": {
+    "revision": "81cb62da3ddaf99fe1cd12bf3e14b35eea88b421",
+    "inventory_sha256": "92e4cd33992689e988fd0e32c41fb0231a9c8f2914b28ba7ede6c8194673d5ba"
+  },
+  "current": {
+    "revision": "b4273adff69b9ca37229252904cec2e41997d4ac",
+    "html_sha256": "d140cac5693277d00212c728cea211dd4a419f4964c6b5b93204a75b9aed248c",
+    "sha256": {
+      "Open-Lesson-Studio-offline.zip": "09ad81d4a38e81e006cba6d7929f809c56f7516b632b7e158a70cc2114c8dda7",
+      "Spoken-Classroom.zip": "782ce71d8cd445cd9787badcad1a0422bb0061961cec17f10eebe1e01ec1b334"
+    }
+  },
+  "totals": {
+    "same": 3215,
+    "added": 13
+  },
+  "groups": {
+    "art": {
+      "same": 4
+    },
+    "card": {
+      "same": 612
+    },
+    "classroom source": {
+      "same": 29
+    },
+    "course": {
+      "same": 828,
+      "added": 6
+    },
+    "download notice": {
+      "same": 3
+    },
+    "embedded": {
+      "same": 296
+    },
+    "guided": {
+      "same": 72
+    },
+    "reading": {
+      "same": 54
+    },
+    "spoken download": {
+      "same": 45,
+      "added": 1
+    },
+    "teacher introduction": {
+      "same": 8
+    },
+    "tracks": {
+      "same": 1264,
+      "added": 6
+    }
+  },
+  "changes": [
+    {
+      "group": "course",
+      "source": "courses/upper-physical.json#0/lessons/0",
+      "status": "added"
+    },
+    {
+      "group": "course",
+      "source": "courses/upper-physical.json#0/lessons/1",
+      "status": "added"
+    },
+    {
+      "group": "course",
+      "source": "courses/upper-physical.json#0/lessons/2",
+      "status": "added"
+    },
+    {
+      "group": "course",
+      "source": "courses/upper-physical.json#1/lessons/0",
+      "status": "added"
+    },
+    {
+      "group": "course",
+      "source": "courses/upper-physical.json#1/lessons/1",
+      "status": "added"
+    },
+    {
+      "group": "course",
+      "source": "courses/upper-physical.json#1/lessons/2",
+      "status": "added"
+    },
+    {
+      "group": "spoken download",
+      "source": "courses/upper-physical.json",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-circuits__0.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-circuits__1.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-circuits__2.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-hs-momentum__0.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-hs-momentum__1.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-hs-momentum__2.mp3",
+      "status": "added"
+    }
+  ]
+}

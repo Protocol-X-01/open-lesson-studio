@@ -1,0 +1,13 @@
+TAB describe-the-start describe-the-start button stream-ask-1 stream-ask-2 stream-first-1 stream-first-2 stream-first-3 stream-second-1
+TAB choice-left choice-left button
+ENTER stream-hint-1 stream-hint-2
+TAB choice-right choice-right button
+ENTER stream-explain-1 stream-explain-2 stream-explain-3 sky-explain-1
+TAB next-picture next-picture button
+ENTER describe-the-start describe-the-start button stream-ask-1 stream-ask-2 stream-first-1 stream-second-1 stream-second-2 stream-second-3
+TAB choice-left choice-left button
+TAB choice-right choice-right button
+ENTER stream-hint-1 stream-hint-2
+DPAD_LEFT choice-left choice-left button
+ENTER stream-explain-1 stream-explain-2 stream-explain-3 sky-explain-1
+TalkBack requested both questions and starting positions before the choices, then both hints and explanations.

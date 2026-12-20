@@ -4,14 +4,14 @@
 
 [All subjects](../subjects.md) · [Reading shelf](../reading.md)
 
-- [undefined · Clay pinch pots](#course-adult)
-- [undefined · Weave a paper basket](#course-adult-weave-a-paper-basket)
-- [undefined · Make a card worth keeping](#course-adult-make-a-card-worth-keeping)
+- [Adult &amp; community · Clay pinch pots](#course-adult)
+- [Adult &amp; community · Weave a paper basket](#course-adult-weave-a-paper-basket)
+- [Adult &amp; community · Make a card worth keeping](#course-adult-make-a-card-worth-keeping)
 
 ![Crafts subject illustration](../images/subjects/crafts-art.svg)
 
 <a name="course-adult"></a>
-## undefined · Clay pinch pots
+## Adult & community · Clay pinch pots
 
 <a name="course-adult-lesson-1"></a>
 ### 1. One ball, two thumbs
@@ -62,7 +62,7 @@ The schedule slows edge drying and turns the piece, the label states body and ra
 </details>
 
 <a name="course-adult-weave-a-paper-basket"></a>
-## undefined · Weave a paper basket
+## Adult & community · Weave a paper basket
 
 <a name="course-adult-weave-a-paper-basket-lesson-1"></a>
 ### 1. Warp, weft and tension
@@ -113,7 +113,7 @@ No warp end pulls free under a gentle tug, and the loaded carry leaves the rim s
 </details>
 
 <a name="course-adult-make-a-card-worth-keeping"></a>
-## undefined · Make a card worth keeping
+## Adult & community · Make a card worth keeping
 
 <a name="course-adult-make-a-card-worth-keeping-lesson-1"></a>
 ### 1. One idea, one focal point

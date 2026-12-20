@@ -1,0 +1,4 @@
+{"authored_turns": 128, "teachers": 8}
+{"step": 1, "teacher": "Robin", "synthetic": "Does the plot prove a constant rate?", "transcript": "Does the plot prove a constant rate?", "confirmed": "Does the plot prove a constant rate?", "edited": false, "example_played": true, "method_restored": true}
+{"step": 2, "teacher": "Maya", "synthetic": "Could the tank pause between readings?", "transcript": "Could the tank pause between readings?", "confirmed": "Could the tank pause between readings?", "edited": false, "example_played": true, "method_restored": true}
+{"upstream":[{"method":"GET","path":"/api/tags"},{"method":"GET","path":"/api/tags"},{"method":"GET","path":"/api/tags"},{"method":"GET","path":"/api/tags"}]}

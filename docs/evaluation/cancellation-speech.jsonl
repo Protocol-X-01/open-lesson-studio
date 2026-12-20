@@ -1,0 +1,4 @@
+{"authored_turns": 48, "teachers": 8}
+{"teacher": "Anika", "synthetic": "One solution and every value works.", "transcript": "one solution and every value works.", "confirmed": "one solution and every value works.", "edited": false, "feedback": "Look again at plan A.", "method_restored": true}
+{"teacher": "Daniel", "synthetic": "Every value works and no solutions.", "transcript": "Every value works and no solutions.", "confirmed": "Every value works and no solutions.", "edited": false, "feedback": "Plan A leaves \u22125 = \u22125", "method_restored": true}
+{"upstream":[{"method":"GET","path":"/api/tags"},{"method":"GET","path":"/api/tags"},{"method":"GET","path":"/api/tags"},{"method":"GET","path":"/api/tags"}]}

@@ -1,0 +1,12 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.openlessonstudio.speechtest">
+    <uses-sdk android:minSdkVersion="30" android:targetSdkVersion="36"/>
+    <application android:label="Silent classroom test" android:allowBackup="false" android:testOnly="true">
+        <service android:name=".TestVoice" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.TTS_SERVICE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data android:name="android.speech.tts" android:resource="@xml/engine"/>
+        </service>
+    </application>
+</manifest>

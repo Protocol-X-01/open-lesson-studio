@@ -94,15 +94,18 @@ const studioTeacherArt = (() => {
       path('M22 43Q24 59 30 68Q37 80 49 84Q64 84 73 73Q66 84 53 87Q34 84 26 72Q23 66 22 59Z',skinShade,'opacity=".55"'),
       person.beard || '',
       line('M30 44Q36 40 43 43M56 42Q63 38 70 42',hair,2.6),
+      '<g class="stage-eyes">',
       path('M29 51Q36 46 43 50Q38 56 31 53Z','#fff5e4'),
       path('M55 50Q62 45 70 49Q65 55 58 53Z','#fff5e4'),
       oval(36.7,50.9,2.55,2.9,'#3c302a'),oval(62.9,50.2,2.55,2.9,'#3c302a'),
       oval(37.3,50.0,.74,.74,'#fff2d7'),oval(63.6,49.4,.74,.74,'#fff2d7'),
       line('M29 51Q36 46 43 50M55 50Q62 45 70 49',hair,1.45),
+      '</g>',
       line('M49 51Q49 56 46 61Q48 64 52 63',skinShade,1.6),
       person.teeth
         ? path('M36 70Q44 73 51 72Q59 72 66 67Q61 79 52 80Q42 80 36 70Z',lip)+path('M39 71Q53 76 64 69Q59 75 52 76Q44 76 39 71Z','#fff3df')
         : line('M37 71Q50 79 64 69',lip,2.3)+line('M45 77Q51 79 57 76',lip,1.1,.7),
+      '<ellipse class="stage-mouth" cx="50" cy="73.5" rx="8" ry="4" fill="#502a2a"/>',
       person.mature ? line('M28 56L32 58M66 55L70 53M32 66Q30 68 31 71M68 62Q70 65 69 68',skinShade,.85,.85) : '',
       person.earrings ? line('M20 62Q16 64 20 68Q23 69 24 65M77 62Q81 63 78 67Q75 68 74 65','#c5a165',1.6) : '',
       person.front,

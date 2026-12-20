@@ -1,0 +1,17 @@
+{
+  "bundle/universalRelease/app-universal-release.aab": {
+    "reference": "2b439cc6ec59bde8d6e84ed1538238f50b42bdb3ea6fbe47226db67fb98a2cdb",
+    "rebuild": "e3b1d9c407eb3bebc41c6b461d3443d85ba4f034ee6b8faf82562750608afb14",
+    "identical": false,
+    "only_reference": [],
+    "only_rebuild": [],
+    "changed": [
+      "base/resources.pb"
+    ]
+  },
+  "apk/universal/release/app-universal-release-unsigned.apk": {
+    "reference": "55920ee3245d97ed0d205899f048d6dd45ee5e9bf79a2e2270f85ffded10edce",
+    "rebuild": "55920ee3245d97ed0d205899f048d6dd45ee5e9bf79a2e2270f85ffded10edce",
+    "identical": true
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "scope": "Browser downloads only. This comparison records no rights decisions.",
+  "baseline": {
+    "revision": "e376d0fef2972047d5c9dc1e5dc93f28259427a1",
+    "inventory_sha256": "6ccf34afe25539e774fdec9bd890d9de10f8574819a9b18068e51143d0443d74"
+  },
+  "current": {
+    "revision": "41a3693ef13c93bbb3a32d51d265039972503468",
+    "html_sha256": "eca26f2fc1f4dde50c2a2d0cb12bf79b82cf225afe2ab9333b1eaea17d526d89",
+    "sha256": {
+      "Open-Lesson-Studio-offline.zip": "33eb21bfce37521df324c2527f3863a498210d6be5178fcd6466645e8cc091a7",
+      "Spoken-Classroom.zip": "f976165c1575244d9ad0fba0ebec06f5e09c8fdfdd221410615b1a14ac410870"
+    }
+  },
+  "totals": {
+    "same": 3206,
+    "changed": 9
+  },
+  "groups": {
+    "art": {
+      "same": 4
+    },
+    "card": {
+      "same": 612
+    },
+    "classroom source": {
+      "same": 25,
+      "changed": 4
+    },
+    "course": {
+      "same": 825,
+      "changed": 3
+    },
+    "download notice": {
+      "same": 3
+    },
+    "embedded": {
+      "same": 296
+    },
+    "guided": {
+      "same": 72
+    },
+    "reading": {
+      "same": 54
+    },
+    "spoken download": {
+      "same": 43,
+      "changed": 2
+    },
+    "teacher introduction": {
+      "same": 8
+    },
+    "tracks": {
+      "same": 1264
+    }
+  },
+  "changes": [
+    {
+      "group": "classroom source",
+      "source": "lesson-dialogue.js",
+      "status": "changed"
+    },
+    {
+      "group": "classroom source",
+      "source": "lesson-speech.js",
+      "status": "changed"
+    },
+    {
+      "group": "classroom source",
+      "source": "review.js",
+      "status": "changed"
+    },
+    {
+      "group": "classroom source",
+      "source": "tutor-client.js",
+      "status": "changed"
+    },
+    {
+      "group": "course",
+      "source": "courses/pathways.json#30/lessons/0",
+      "status": "changed"
+    },
+    {
+      "group": "course",
+      "source": "courses/pathways.json#30/lessons/2",
+      "status": "changed"
+    },
+    {
+      "group": "course",
+      "source": "courses/pathways.json#31/lessons/1",
+      "status": "changed"
+    },
+    {
+      "group": "spoken download",
+      "source": "courses/pathways.json",
+      "status": "changed"
+    },
+    {
+      "group": "spoken download",
+      "source": "library-data.mjs",
+      "status": "changed"
+    }
+  ]
+}

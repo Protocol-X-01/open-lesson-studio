@@ -1,0 +1,103 @@
+{
+  "before": {
+    "bundle": "28b4afabe188fa7103c694caa5009b7faccebdda46537d7175a439d69a2845ea",
+    "html": "ab71bd59e8ef74af9d62e06f04430bab60c1532f8b2d58416e38925bf94a4789",
+    "inventory_sha256": "bce749900eef93c615944ce6af90d3e5272a442f84dcde8e5f949c0175a1574b"
+  },
+  "after": {
+    "bundle": "15bbb8f759541e1b762c284a6e889fc08db87a2c45e19d72daef206a962a8212",
+    "html": "0ecb1b01859f763c06301d690004d2165436eeadfe8873942e904453b0193f29",
+    "inventory_sha256": "295fadcc7dff6961b7b56da875c53cd9b390e507bf9dddcab731fb9442fa34bb"
+  },
+  "groups": {
+    "Maven artifact": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 68
+    },
+    "Maven metadata": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 12
+    },
+    "Rust crate": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 171
+    },
+    "art": {
+      "added": 0,
+      "removed": 0,
+      "changed": 1,
+      "same": 3
+    },
+    "card": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 612
+    },
+    "classroom source": {
+      "added": 0,
+      "removed": 0,
+      "changed": 7,
+      "same": 19
+    },
+    "course": {
+      "added": 0,
+      "removed": 0,
+      "changed": 6,
+      "same": 768
+    },
+    "embedded": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 296
+    },
+    "guided": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 72
+    },
+    "launcher": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 15
+    },
+    "reading": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 54
+    },
+    "store": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 13
+    },
+    "teacher introduction": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 8
+    },
+    "tracks": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 846
+    }
+  },
+  "source_texts": {
+    "added": 0,
+    "removed": 0,
+    "same": 221
+  }
+}

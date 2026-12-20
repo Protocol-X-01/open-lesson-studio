@@ -5,8 +5,8 @@
 [All subjects](../subjects.md) · [Reading shelf](../reading.md)
 
 - [Post-16 · Voice and point of view](#course-post16)
-- [undefined · Find a true story](#course-adult)
-- [undefined · Write a scene that moves](#course-adult-write-a-scene-that-moves)
+- [Adult &amp; community · Find a true story](#course-adult)
+- [Adult &amp; community · Write a scene that moves](#course-adult-write-a-scene-that-moves)
 
 ![Creative writing subject illustration](../images/subjects/creative-writing-art.svg)
 
@@ -62,7 +62,7 @@ All accidental slips are fixed, and each kept break has a one-sentence artistic 
 </details>
 
 <a name="course-adult"></a>
-## undefined · Find a true story
+## Adult & community · Find a true story
 
 <a name="course-adult-lesson-1"></a>
 ### 1. Mine the specific memory
@@ -113,7 +113,7 @@ The note separates the three categories honestly, and the changed detail protect
 </details>
 
 <a name="course-adult-write-a-scene-that-moves"></a>
-## undefined · Write a scene that moves
+## Adult & community · Write a scene that moves
 
 <a name="course-adult-write-a-scene-that-moves-lesson-1"></a>
 ### 1. Want, obstacle, turn

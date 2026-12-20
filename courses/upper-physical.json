@@ -1,0 +1,1100 @@
+[
+  {
+    "id": "england-ks4-circuits",
+    "path": "england",
+    "year": "Key Stage 4",
+    "subject": "Science",
+    "stage": "ks4",
+    "title": "Test a circuit model",
+    "reference": "Physics · current, resistance and circuit measurements",
+    "prerequisites": "Read a ratio and know that current is measured in amperes, potential difference in volts and resistance in ohms.",
+    "outcomes": "Predict meter readings in ideal series and parallel circuits. Use paired readings and uncertainty to check a fixed-resistance model.",
+    "capstone": "Design a paper circuit check that distinguishes a branch from a single loop. Label the meter positions and predict what readings would change your conclusion.",
+    "lessons": [
+      {
+        "title": "Predict current in one loop",
+        "teach": "Use a paper model of an ideal 6 V supply and two fixed resistors, 4 Ω and 8 Ω, in one loop. The series resistance is 4 + 8 = 12 Ω. The current is the same through both resistors. Use V = IR to work out its size.",
+        "try": "What current should an ammeter show anywhere in this loop?",
+        "check": "0.5 amperes. The combined resistance is 12 Ω and 6 ÷ 12 = 0.5 A.",
+        "spoken": "Predict current in one loop. An ideal six volt supply drives two fixed resistors, four ohms and eight ohms, in a single loop. Their resistances add to twelve ohms. The current is the same through both. Use the rule: potential difference equals current times resistance. What current should an ammeter show anywhere in this loop?",
+        "coach": {
+          "answer": "0.5 amperes",
+          "reason": "The combined resistance is 12 Ω and 6 ÷ 12 = 0.5 A.",
+          "extend": "Predict what happens if a third fixed resistor is added in series.",
+          "hint": "Work out the resistance of the whole loop before using the supply voltage.",
+          "selfCheck": "Would moving the meter to the other side of one resistor change the current?",
+          "retry": {
+            "1.5 amperes": "Which resistor did that calculation leave out?",
+            "2 amperes": "What quantity are you trying to find from V = IR?"
+          },
+          "rethink": {
+            "1.5 amperes": "Follow the loop. Can charge pass through just the 4 Ω resistor and return to the supply?",
+            "2 amperes": "If your proposed current went through 12 Ω, what voltage would it require?"
+          },
+          "concept": {
+            "terms": [
+              "series",
+              "resistance",
+              "current",
+              "ammeter"
+            ],
+            "meaning": "In a series circuit there is just one path. The same current flows through its components, and series resistances add."
+          },
+          "method": {
+            "prompt": "What belongs in the denominator when using the full supply voltage?",
+            "answer": "The total series resistance",
+            "alternative": "Only the first resistor",
+            "clue": "Trace the complete path back to the source.",
+            "reason": "The supply voltage is across the whole loop, so divide by the resistance of both components.",
+            "countercheck": "If the resistors swap places, would you use different values in the calculation?",
+            "practice": {
+              "prompt": "A 9 V supply drives 3 Ω and 6 Ω in series. Find the loop current.",
+              "answer": "1 ampere",
+              "alternative": "3 amperes",
+              "clue": "Add the two resistances before dividing.",
+              "rethink": "Which component is omitted if you divide the supply voltage by the first resistance?",
+              "reason": "The total is 9 Ω. Nine volts divided by nine ohms gives one ampere.",
+              "aliases": {
+                "answer": [
+                  "one amp"
+                ],
+                "alternative": [
+                  "three amps"
+                ]
+              }
+            }
+          },
+          "transfer": "A 10 V supply drives 2 Ω and 3 Ω in series. Predict the current and the voltage across the 3 Ω resistor.",
+          "transferHint": "Find the single loop current first and then use that current with just the 3 Ω component.",
+          "worked": "The total resistance is 5 Ω, so the current is 2 A. The 3 Ω resistor then has 2 × 3 = 6 V across it. The remaining 4 V is across the other resistor.",
+          "discussion": {
+            "ideas": [
+              {
+                "label": "One path",
+                "terms": [
+                  "one loop",
+                  "one path",
+                  "same current"
+                ],
+                "ask": "Where could the charge travel if the single path were broken?"
+              },
+              {
+                "label": "Voltage across a part",
+                "terms": [
+                  "voltage drop",
+                  "potential difference",
+                  "voltage across"
+                ],
+                "ask": "How could you account for all the supply voltage using the two components?"
+              }
+            ],
+            "connect": "Sketch the single route and mark where you would measure the same current again.",
+            "test": {
+              "claim": "An AI says that the second resistor takes less current because the first resistor uses some up.",
+              "answer": "The same current flows through both resistors",
+              "alternative": "The second resistor gets only the leftover current",
+              "clue": "Could charge steadily collect between the components in this model?",
+              "reason": "Current is charge passing per second. At a steady rate, the charge entering the space between resistors equals the charge leaving it.",
+              "countercheck": "What would it mean for charge between the resistors if the two ammeters showed different steady readings?"
+            }
+          }
+        },
+        "review": {
+          "prompt": "An 8 V supply drives 6 Ω and 10 Ω in one loop. What is the current?",
+          "answer": "0.5 amperes",
+          "alternatives": [
+            "0.8 amperes",
+            "2 amperes"
+          ],
+          "hint": "What is the total resistance of the loop?",
+          "choiceHints": {
+            "0.8 amperes": "Which resistance is missing if you use the larger component alone?",
+            "2 amperes": "Which number should be divided by the resistance, according to V = IR?"
+          },
+          "explanation": "The total is 16 Ω. Dividing 8 V by 16 Ω gives 0.5 A.",
+          "reasoning": {
+            "prompt": "Why do both ammeters in this one loop show the same reading?",
+            "answer": "There is one path for charge",
+            "alternative": "The resistors use charge at different rates",
+            "probe": "Where would charge build up if the two steady readings differed?",
+            "wording": {
+              "answer": [
+                "The charges all follow the same path"
+              ],
+              "alternative": [
+                "The resistors use charge at different rates"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "Two series resistors of 3 Ω and 5 Ω carry 2 A. What is the supply voltage?",
+            "answer": "16 volts",
+            "alternatives": [
+              "10 volts",
+              "4 volts"
+            ],
+            "hint": "What would you get if you summed the two voltage drops?",
+            "choiceHints": {
+              "10 volts": "Would that account for the potential difference across both parts?",
+              "4 volts": "How can you combine a current and a resistance to get volts?"
+            },
+            "explanation": "The two drops are 2 × 3 = 6 V and 2 × 5 = 10 V. Their sum is 16 V.",
+            "reasoning": {
+              "prompt": "Why is it valid to use the same current to calculate both drops?",
+              "answer": "Both parts carry the loop current",
+              "alternative": "The larger resistor always carries more current",
+              "probe": "Can the current split anywhere in this single loop?",
+              "wording": {
+                "answer": [
+                  "The current is shared by the whole loop"
+                ],
+                "alternative": [
+                  "The larger resistor always carries more current"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "A 12 V loop carries 2 A. One of its two series resistors is 2 Ω. What is the other resistance?",
+            "answer": "4 ohms",
+            "alternatives": [
+              "6 ohms",
+              "8 ohms"
+            ],
+            "hint": "What total resistance gives the stated current?",
+            "choiceHints": {
+              "6 ohms": "Have you found the whole resistance or only the unknown part?",
+              "8 ohms": "When removing a known series contribution, should the remaining resistance get larger?"
+            },
+            "explanation": "The loop resistance is 12 ÷ 2 = 6 Ω. Subtract the known 2 Ω to get 4 Ω.",
+            "reasoning": {
+              "prompt": "How could you check the unknown resistance?",
+              "answer": "Add both resistances and recalculate the current",
+              "alternative": "Divide the supply voltage by the unknown alone",
+              "probe": "Which resistances would a charge encounter on one trip around the loop?",
+              "wording": {
+                "answer": [
+                  "Use both resistors to check the loop current"
+                ],
+                "alternative": [
+                  "Divide the supply voltage by the unknown alone"
+                ]
+              }
+            }
+          }
+        },
+        "alignment": {
+          "standard": "KS4 physics · current, potential difference and series resistance",
+          "evidence": "Use a single-loop model to calculate current and account for individual voltage drops.",
+          "gap": "Measure readings in supervised low-voltage circuit practicals and allow for component tolerances.",
+          "source": "https://www.gov.uk/government/publications/gcse-combined-science"
+        }
+      },
+      {
+        "title": "Follow current through a junction",
+        "teach": "A fixed resistor is connected across an ideal 6 V supply in each of two parallel branches. The branches have resistances of 3 Ω and 6 Ω. Each has 6 V across it. Each branch has its own current, and the currents add in the wire before the junction.",
+        "try": "What current flows out of the supply into the junction?",
+        "check": "3 amperes. The branch currents are 6 ÷ 3 = 2 A and 6 ÷ 6 = 1 A, giving 3 A total.",
+        "spoken": "Follow current through a junction. Two parallel branches have three ohms and six ohms of resistance. Each branch is connected across the same ideal six volt supply. Work out the current through each branch. What current flows out of the supply into the junction?",
+        "coach": {
+          "answer": "3 amperes",
+          "reason": "The branch currents are 6 ÷ 3 = 2 A and 6 ÷ 6 = 1 A, giving 3 A total.",
+          "extend": "Predict which reading will change if the higher-resistance branch is opened.",
+          "hint": "Calculate two currents using the same voltage, then look upstream of the split.",
+          "selfCheck": "Should an ammeter in just one branch show the same reading as the supply meter?",
+          "retry": {
+            "1 ampere": "Is that a branch current or the supply current?",
+            "Two thirds of an ampere": "Does charge in this model have to pass through both resistors?"
+          },
+          "rethink": {
+            "1 ampere": "If both branches are closed, does charge pass through only one of them?",
+            "Two thirds of an ampere": "Draw a line through the 3 Ω branch and back to the source. Did it need the 6 Ω branch?"
+          },
+          "concept": {
+            "terms": [
+              "parallel",
+              "branch",
+              "junction"
+            ],
+            "meaning": "In parallel, components connected between the same two points share a potential difference. The incoming current at a junction equals the sum leaving it."
+          },
+          "method": {
+            "prompt": "What changes when the ammeter moves from the supply wire into a branch?",
+            "answer": "It measures only that branch’s current",
+            "alternative": "It measures the voltage of both branches",
+            "clue": "An ammeter measures charge per second through the wire where it sits.",
+            "reason": "Once the current splits, a branch meter counts only charge flowing along that branch.",
+            "countercheck": "Which current would a meter count after the two branches join again?",
+            "practice": {
+              "prompt": "At a junction, 6 A arrives and 2 A leaves through one branch. What leaves by the other?",
+              "answer": "4 amperes",
+              "alternative": "8 amperes",
+              "clue": "Which two readings must add up to the incoming reading?",
+              "rethink": "Would sending out more than arrives keep charge in the junction steady?",
+              "reason": "Subtract 2 A from 6 A. The two leaving readings then add back to the arriving 6 A.",
+              "aliases": {
+                "answer": [
+                  "four amps"
+                ],
+                "alternative": [
+                  "eight amps"
+                ]
+              }
+            }
+          },
+          "transfer": "An ideal 12 V supply feeds 4 Ω and 12 Ω in parallel. What happens to the total and to the 4 Ω branch current if the 12 Ω branch opens?",
+          "transferHint": "Compare each branch before and after, using the fixed supply voltage.",
+          "worked": "Before opening, the currents are 3 A and 1 A. Afterwards the 4 Ω branch is still at 12 V and carries 3 A. The total falls from 4 A to 3 A.",
+          "discussion": {
+            "ideas": [
+              {
+                "label": "Shared terminals",
+                "terms": [
+                  "voltage",
+                  "same points",
+                  "terminals"
+                ],
+                "ask": "What voltage would you measure between the two nodes that both branches share?"
+              },
+              {
+                "label": "Current at the join",
+                "terms": [
+                  "adding",
+                  "total current",
+                  "split current"
+                ],
+                "ask": "How would you check the sum without knowing either resistance?"
+              }
+            ],
+            "connect": "Mark a place for each of three ammeters and predict which reading is the sum of the other two.",
+            "test": {
+              "claim": "An AI says both branches get 3 V each because the 6 V supply is split between them.",
+              "answer": "Both branches connect to the same supply terminals",
+              "alternative": "Each branch receives half the supply voltage",
+              "clue": "Are the two branches connected end to end, or between the same pair of points?",
+              "reason": "Each parallel branch spans the two supply terminals. In this ideal model both have the full 6 V across them.",
+              "countercheck": "If a third branch were connected across the same terminals, what voltage would it have?"
+            }
+          }
+        },
+        "review": {
+          "prompt": "A 9 V source supplies parallel resistors of 3 Ω and 9 Ω. What is the total current?",
+          "answer": "4 amperes",
+          "alternatives": [
+            "3 amperes",
+            "0.75 amperes"
+          ],
+          "hint": "How much current goes down each path?",
+          "choiceHints": {
+            "3 amperes": "Where is the other branch in your total?",
+            "0.75 amperes": "Does one path in this circuit take charge through both resistors?"
+          },
+          "explanation": "The branch currents are 3 A and 1 A, so the source supplies 4 A.",
+          "reasoning": {
+            "prompt": "Why can the full supply voltage be used in both calculations?",
+            "answer": "Both resistors span the same two nodes",
+            "alternative": "The first resistor transfers its spare voltage to the second",
+            "probe": "Which endpoints would you use to measure each branch voltage?",
+            "wording": {
+              "answer": [
+                "Each branch connects to both supply terminals"
+              ],
+              "alternative": [
+                "The first resistor transfers its spare voltage to the second"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "At a junction the total current is 7 A. The upper branch carries 5 A. What does the lower branch carry?",
+            "answer": "2 amperes",
+            "alternatives": [
+              "12 amperes",
+              "5 amperes"
+            ],
+            "hint": "What must be added to the first branch current to match the total?",
+            "choiceHints": {
+              "12 amperes": "Which side of the equality represents the combined current?",
+              "5 amperes": "Must branches have equal currents when their resistances are unknown?"
+            },
+            "explanation": "Seven amperes enters the junction and five leaves in one branch, so two leaves in the other.",
+            "reasoning": {
+              "prompt": "What assumption makes this balance work?",
+              "answer": "Charge does not steadily accumulate at the junction",
+              "alternative": "Current must have the same value in each branch",
+              "probe": "What would happen in the junction if more charge arrived each second than left?",
+              "wording": {
+                "answer": [
+                  "The charge at the junction stays steady"
+                ],
+                "alternative": [
+                  "Current must have the same value in each branch"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "In an ideal 8 V parallel circuit, an 8 Ω branch opens while a 4 Ω branch remains closed. What current still flows through the 4 Ω branch?",
+            "answer": "2 amperes",
+            "alternatives": [
+              "3 amperes",
+              "1 ampere"
+            ],
+            "hint": "What voltage is still across the live branch?",
+            "choiceHints": {
+              "3 amperes": "Does the old total include the path that is now open?",
+              "1 ampere": "Which resistance belongs to the branch that still conducts?"
+            },
+            "explanation": "The remaining branch still has 8 V across 4 Ω, so it continues to carry 2 A.",
+            "reasoning": {
+              "prompt": "Why is the surviving branch unchanged in this model?",
+              "answer": "Its voltage and resistance are unchanged",
+              "alternative": "The open branch redirects all of its old current into it",
+              "probe": "What does a fixed supply hold steady in this ideal circuit?",
+              "wording": {
+                "answer": [
+                  "The branch still has the same voltage and resistance"
+                ],
+                "alternative": [
+                  "The open branch redirects all of its old current into it"
+                ]
+              }
+            }
+          }
+        },
+        "alignment": {
+          "standard": "KS4 physics · series and parallel circuits",
+          "evidence": "Predict branch and supply readings using shared potential difference and current conservation.",
+          "gap": "Measure at several junctions in a supervised low-voltage circuit and compare readings within their uncertainty.",
+          "source": "https://www.gov.uk/government/publications/gcse-combined-science"
+        }
+      },
+      {
+        "title": "Use readings to question a fixed-resistance model",
+        "teach": "For a resistor at constant temperature, doubling the voltage doubles the current. A filament can warm up as the current rises. A model lamp draws 0.2 A at 2 V and 0.3 A at 4 V. Compare V ÷ I for the two readings to test a fixed-resistance model.",
+        "try": "Does one fixed resistance explain both readings?",
+        "check": "No, the resistance increases. The first ratio is 10 Ω and the second is about 13.3 Ω.",
+        "spoken": "Use readings to question a fixed resistance model. A model lamp draws zero point two amperes at two volts, and zero point three amperes at four volts. Compare voltage divided by current for both readings. Does one fixed resistance explain them?",
+        "coach": {
+          "answer": "No, the resistance increases",
+          "reason": "The first ratio is 10 Ω and the second is about 13.3 Ω.",
+          "extend": "Describe one way to check how much experimental variation affects this conclusion.",
+          "hint": "Calculate the two ratios separately before comparing them.",
+          "selfCheck": "If the second point shared the first resistance, what current would you predict?",
+          "retry": {
+            "Yes, the current goes up": "Would any increase be enough for direct proportion?",
+            "No, the resistance decreases": "Which reading has the larger voltage per ampere?"
+          },
+          "rethink": {
+            "Yes, the current goes up": "Compare the factor for the voltage with the factor for the current.",
+            "No, the resistance decreases": "Calculate the lower reading first, then check whether the higher reading gives more or fewer ohms."
+          },
+          "concept": {
+            "terms": [
+              "filament",
+              "ohmic",
+              "proportional",
+              "constant resistance"
+            ],
+            "meaning": "When resistance is constant, current is directly proportional to voltage. You can test that prediction with paired readings."
+          },
+          "method": {
+            "prompt": "What comparison would check for constant resistance?",
+            "answer": "Compare voltage divided by current at both points",
+            "alternative": "Subtract the two current readings only",
+            "clue": "The model makes a claim about how two quantities relate.",
+            "reason": "The ratio V ÷ I gives the resistance at each reading and should stay constant in the fixed-resistance model.",
+            "countercheck": "Why would one ordered pair of voltage and current be insufficient to test constancy?",
+            "practice": {
+              "prompt": "A component draws 0.25 A at 2 V. If its resistance is fixed, what should it draw at 6 V?",
+              "answer": "0.75 amperes",
+              "alternative": "0.5 amperes",
+              "clue": "How many times larger is the new voltage?",
+              "rethink": "If the model is fixed, apply that same multiplier to the old current.",
+              "reason": "Six volts is three times the original voltage, so the current should triple to 0.75 A.",
+              "aliases": {
+                "answer": [
+                  "zero point seven five amps"
+                ],
+                "alternative": [
+                  "half an amp"
+                ]
+              }
+            }
+          },
+          "transfer": "A second lamp gives 0.5 A at 3 V and 0.8 A at 6 V. Predict the second reading from the first assuming fixed resistance. Compare it with what was observed.",
+          "transferHint": "Double the first voltage in the model and ask what proportional current means.",
+          "worked": "The first reading gives 6 Ω. At 6 V the fixed model predicts 1 A. The observed current is 0.8 A, corresponding to 7.5 Ω, so these exact readings do not fit one fixed resistance.",
+          "discussion": {
+            "ideas": [
+              {
+                "label": "Compare multipliers",
+                "terms": [
+                  "double the voltage",
+                  "triples",
+                  "factor"
+                ],
+                "ask": "What current would the fixed model predict if you tripled the voltage?"
+              },
+              {
+                "label": "Measurement uncertainty",
+                "terms": [
+                  "repeat",
+                  "uncertainty",
+                  "measurement"
+                ],
+                "ask": "What repeated readings at one set voltage would help you judge the size of a discrepancy?"
+              }
+            ],
+            "connect": "Explain what repeated readings could tell you that a single comparison could not.",
+            "test": {
+              "claim": "An AI says any upward current–voltage graph shows that current is directly proportional to voltage.",
+              "answer": "Check the ratio at several readings",
+              "alternative": "Any increase confirms direct proportion",
+              "clue": "What happens to the current when you double the voltage in a proportional model?",
+              "reason": "An increasing current can rise by a smaller or larger factor than voltage. Direct proportion requires a constant ratio and, on this graph, a straight line through the origin.",
+              "countercheck": "How could a straight line that misses the origin fail the proportionality test?"
+            }
+          }
+        },
+        "review": {
+          "prompt": "A lamp draws 0.2 A at 1 V and 0.4 A at 3 V. Which resistance comparison fits the readings?",
+          "answer": "Resistance rises from 5 to 7.5 ohms",
+          "alternatives": [
+            "Resistance stays at 5 ohms",
+            "Resistance falls from 5 to 2.5 ohms"
+          ],
+          "hint": "Compare the voltage for each ampere at both points.",
+          "choiceHints": {
+            "Resistance stays at 5 ohms": "What ratio do you get using the second pair alone?",
+            "Resistance falls from 5 to 2.5 ohms": "Should the second ratio use the same voltage as the first?"
+          },
+          "explanation": "One divided by 0.2 gives 5 Ω. Three divided by 0.4 gives 7.5 Ω.",
+          "reasoning": {
+            "prompt": "Why does increasing current alone fail to confirm direct proportion?",
+            "answer": "The ratio can change as both quantities rise",
+            "alternative": "Increasing quantities always have a fixed ratio",
+            "probe": "Can the voltage triple while current only doubles?",
+            "wording": {
+              "answer": [
+                "Two increasing readings can have different ratios"
+              ],
+              "alternative": [
+                "Increasing quantities always have a fixed ratio"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A component draws 0.4 A at 2 V. What should a fixed-resistance model predict at 5 V?",
+            "answer": "1 ampere",
+            "alternatives": [
+              "0.8 amperes",
+              "2 amperes"
+            ],
+            "hint": "Could you find resistance first and then predict current?",
+            "choiceHints": {
+              "0.8 amperes": "Is the new voltage exactly twice the old voltage?",
+              "2 amperes": "Is the new voltage five times the old voltage, or just five volts?"
+            },
+            "explanation": "The resistance is 2 ÷ 0.4 = 5 Ω, so the model predicts 5 ÷ 5 = 1 A.",
+            "reasoning": {
+              "prompt": "What needs to stay the same for that prediction?",
+              "answer": "The resistance of the component",
+              "alternative": "The current through the component",
+              "probe": "Which quantity changes in response to the new voltage?",
+              "wording": {
+                "answer": [
+                  "The resistance must stay fixed"
+                ],
+                "alternative": [
+                  "The current through the component"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "A student reads 0.4 A at 2 V and 0.81 A at 4 V. The ammeter uncertainty is about 0.05 A per reading. What is the best next step?",
+            "answer": "Repeat the readings before deciding the model fails",
+            "alternatives": [
+              "Reject the model because the decimals differ",
+              "Declare resistance exactly constant"
+            ],
+            "hint": "Compare the size of the difference with the size of the uncertainty.",
+            "choiceHints": {
+              "Reject the model because the decimals differ": "How large is the apparent mismatch compared with the uncertainty in the reading?",
+              "Declare resistance exactly constant": "Can these measurements establish an exact relationship?"
+            },
+            "explanation": "Doubling 0.4 A predicts 0.8 A. The difference of 0.01 A is smaller than the stated uncertainty. Repeated measurements across the range can help test the model.",
+            "reasoning": {
+              "prompt": "Why does a small mismatch not settle the question?",
+              "answer": "The difference may be within measurement uncertainty",
+              "alternative": "A fixed model predicts any nearby current exactly",
+              "probe": "How precise are the readings compared with the difference you found?",
+              "wording": {
+                "answer": [
+                  "The measuring uncertainty can cover the mismatch"
+                ],
+                "alternative": [
+                  "A fixed model predicts any nearby current exactly"
+                ]
+              }
+            }
+          }
+        },
+        "alignment": {
+          "standard": "KS4 physics · current–potential difference characteristics",
+          "evidence": "Compare resistance ratios, test a model prediction and interpret a small discrepancy.",
+          "gap": "Collect and plot current–potential difference readings in a supervised practical while controlling heating and reporting uncertainty.",
+          "source": "https://www.gov.uk/government/publications/gcse-combined-science"
+        }
+      }
+    ]
+  },
+  {
+    "id": "us-hs-momentum",
+    "path": "us",
+    "year": "High school",
+    "subject": "Science",
+    "stage": "ks4",
+    "title": "Explain a cart collision",
+    "reference": "CA NGSS · forces and motion · HS-PS2-2",
+    "prerequisites": "Multiply and add signed numbers, and distinguish velocity from speed.",
+    "outcomes": "Compare signed momentum totals for two bodies. Predict a joined velocity and assess when an isolated-system model is supported by a motion log.",
+    "capstone": "Draw a two-cart system boundary and compare matched runs with and without a track brake. Report signed before and after totals and explain what uncertainty allows you to conclude.",
+    "lessons": [
+      {
+        "title": "Keep direction in the momentum sum",
+        "teach": "Choose right as positive. A 2 kg cart moves right at 3 m/s and a 1 kg cart moves left at 2 m/s. Momentum p = mv is signed in this one-dimensional model. The individual momenta are +6 and −2 kg m/s.",
+        "try": "What is the total momentum of the two carts?",
+        "check": "4 kilogram meters per second to the right. Adding +6 and −2 gives +4 kg m/s.",
+        "spoken": "Keep direction in the momentum sum. Choose right as positive. A two kilogram cart moves right at three meters per second. A one kilogram cart moves left at two meters per second. Multiply mass by signed velocity for each cart, then add those momenta. What is the total momentum?",
+        "coach": {
+          "answer": "4 kilogram meters per second to the right",
+          "reason": "Adding +6 and −2 gives +4 kg m/s.",
+          "extend": "Predict the sum if you reverse the choice of positive direction.",
+          "hint": "Keep the leftward cart’s negative sign when you add.",
+          "selfCheck": "Which cart contributes the larger magnitude?",
+          "retry": {
+            "8 kilogram meters per second to the right": "Were the carts moving in the same direction?",
+            "4 kilogram meters per second to the left": "Which cart has the greater momentum magnitude?"
+          },
+          "rethink": {
+            "8 kilogram meters per second to the right": "How would you write the second cart’s velocity on a number line with right positive?",
+            "4 kilogram meters per second to the left": "Compare mass times speed for each cart before deciding the direction."
+          },
+          "concept": {
+            "terms": [
+              "momentum",
+              "signed velocity",
+              "direction"
+            ],
+            "meaning": "Momentum combines mass and velocity. Leftward motion has a negative sign when right is chosen as positive."
+          },
+          "method": {
+            "prompt": "Which quantities should you add to find the system momentum?",
+            "answer": "The two signed momenta",
+            "alternative": "The two speeds",
+            "clue": "Mass and direction both matter in this model.",
+            "reason": "Multiply each mass by its own velocity before adding the signed results.",
+            "countercheck": "Can carts with different speeds have the same momentum magnitude?",
+            "practice": {
+              "prompt": "A 1 kg cart moves right at 4 m/s and a 2 kg cart moves left at 2 m/s. What is their total momentum?",
+              "answer": "Zero",
+              "alternative": "8 kilogram meters per second",
+              "clue": "Compare momentum magnitudes and then include directions.",
+              "rethink": "Put both arrows on a number line. How far and in which directions do they point?",
+              "reason": "The signed momenta are +4 and −4 kg m/s. They cancel even though neither cart is at rest.",
+              "aliases": {
+                "answer": [
+                  "zero net momentum"
+                ],
+                "alternative": [
+                  "eight kilogram meters per second"
+                ]
+              }
+            }
+          },
+          "transfer": "A 3 kg cart moves left at 2 m/s and a 1 kg cart moves right at 1 m/s. Predict the total and show what it becomes if you choose left as positive.",
+          "transferHint": "Calculate both signed products again after reversing the axis convention.",
+          "worked": "With right positive the products are −6 and +1, giving −5 kg m/s. With left positive the sum is +5 kg m/s. Both describe motion toward the left.",
+          "discussion": {
+            "ideas": [
+              {
+                "label": "Sign convention",
+                "terms": [
+                  "positive direction",
+                  "negative sign",
+                  "number line"
+                ],
+                "ask": "What changes about the number when the positive axis is reversed?"
+              },
+              {
+                "label": "Equal magnitude",
+                "terms": [
+                  "cancel",
+                  "same magnitude",
+                  "opposite momenta"
+                ],
+                "ask": "Give two different masses and speeds that would make equal and opposite momentum terms."
+              }
+            ],
+            "connect": "Draw arrows for both terms and then show how their sum depends on their lengths and directions.",
+            "test": {
+              "claim": "An AI says a zero total momentum means neither cart can be moving.",
+              "answer": "Opposite momenta can cancel",
+              "alternative": "Every moving cart makes the total nonzero",
+              "clue": "Could a positive product and a negative product have equal magnitudes?",
+              "reason": "Zero total describes the sum. Equal and opposite momenta can cancel without either cart stopping.",
+              "countercheck": "What would change if both carts with equal momentum magnitudes moved to the right?"
+            }
+          }
+        },
+        "review": {
+          "prompt": "A 3 kg cart moves right at 2 m/s and a 2 kg cart moves left at 4 m/s. What is the total momentum?",
+          "answer": "2 kilogram meters per second to the left",
+          "alternatives": [
+            "14 kilogram meters per second to the left",
+            "2 kilogram meters per second to the right"
+          ],
+          "hint": "Write a signed term for each cart.",
+          "choiceHints": {
+            "14 kilogram meters per second to the left": "Did you add both magnitudes without keeping their signs?",
+            "2 kilogram meters per second to the right": "Which cart has a larger value of mass times speed?"
+          },
+          "explanation": "With right positive the terms are +6 and −8, giving −2 kg m/s.",
+          "reasoning": {
+            "prompt": "Why is the result leftward?",
+            "answer": "The negative term has the larger magnitude",
+            "alternative": "The lighter cart always sets the direction",
+            "probe": "Which product has the bigger absolute value?",
+            "wording": {
+              "answer": [
+                "The leftward momentum magnitude is bigger"
+              ],
+              "alternative": [
+                "The lighter cart always sets the direction"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A 2 kg cart moves east at 3 m/s. A 3 kg cart moves west at 2 m/s. Find the total momentum.",
+            "answer": "Zero",
+            "alternatives": [
+              "12 kilogram meters per second east",
+              "1 kilogram meter per second west"
+            ],
+            "hint": "Compare the two signed products.",
+            "choiceHints": {
+              "12 kilogram meters per second east": "Are both contributions eastward?",
+              "1 kilogram meter per second west": "Have you calculated mass times velocity for each cart?"
+            },
+            "explanation": "The two terms are +6 and −6 kg m/s when east is positive. Their sum is zero.",
+            "reasoning": {
+              "prompt": "How can the total be zero while both carts move?",
+              "answer": "The individual momenta cancel",
+              "alternative": "Both carts have zero speed in the chosen frame",
+              "probe": "Are either of the measured speeds zero?",
+              "wording": {
+                "answer": [
+                  "Their momenta are equal and opposite"
+                ],
+                "alternative": [
+                  "Both carts have zero speed in the chosen frame"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "A two-cart interaction has total momentum 7 kg m/s west. What number represents that total if east is positive?",
+            "answer": "Negative seven",
+            "alternatives": [
+              "Positive seven",
+              "Zero"
+            ],
+            "hint": "Distinguish the physical direction from its numerical sign.",
+            "choiceHints": {
+              "Positive seven": "Which direction did the chosen axis label positive?",
+              "Zero": "Does changing an axis make a nonzero magnitude disappear?"
+            },
+            "explanation": "West is opposite positive east, so the signed number is −7 in units of kg m/s.",
+            "reasoning": {
+              "prompt": "What quantity stays the same if west is declared positive instead?",
+              "answer": "The magnitude of the total momentum",
+              "alternative": "The numerical sign of the total",
+              "probe": "Does relabeling the axis change how the carts are moving?",
+              "wording": {
+                "answer": [
+                  "The size of the momentum is unchanged"
+                ],
+                "alternative": [
+                  "The numerical sign of the total"
+                ]
+              }
+            }
+          }
+        },
+        "alignment": {
+          "standard": "HS-PS2-2 · represent signed momentum",
+          "evidence": "Calculate individual momenta and the total using a consistent reference direction.",
+          "gap": "Use before-and-after data from a measured two-body interaction and justify the external-force assumption.",
+          "source": "https://www2.cde.ca.gov/cacs/id/web/29148"
+        }
+      },
+      {
+        "title": "Predict the speed after carts stick",
+        "teach": "A 2 kg cart moves right at 3 m/s. It sticks to a stationary 1 kg cart on a level track. Assume the net outside force on the two-cart system is negligible during contact. The total before contact is +6 kg m/s. After contact, the joined carts have one velocity.",
+        "try": "What is the common velocity just after the carts stick?",
+        "check": "2 meters per second to the right. The bunch has mass 3 kg, so +6 kg m/s divided by 3 kg gives +2 m/s.",
+        "spoken": "Predict the speed after carts stick. A two kilogram cart moves right at three meters per second and sticks to a stationary one kilogram cart. Treat the net outside force during contact as negligible. The total initial momentum is six kilogram meters per second to the right. What is the common velocity just after they stick?",
+        "coach": {
+          "answer": "2 meters per second to the right",
+          "reason": "The bunch has mass 3 kg, so +6 kg m/s divided by 3 kg gives +2 m/s.",
+          "extend": "Compare the total momentum and kinetic energy before and after.",
+          "hint": "Use the mass of everything that moves together after contact.",
+          "selfCheck": "Would the same total momentum move a larger joined mass faster or slower?",
+          "retry": {
+            "3 meters per second to the right": "What mass did you divide by to keep the first cart’s old speed?",
+            "6 meters per second to the right": "The number six describes a different quantity. What are its units?"
+          },
+          "rethink": {
+            "3 meters per second to the right": "After they join, can the other cart move without contributing to the mass in your calculation?",
+            "6 meters per second to the right": "What must you divide by to change kilogram meters per second into meters per second?"
+          },
+          "concept": {
+            "terms": [
+              "stick together",
+              "system",
+              "common velocity"
+            ],
+            "meaning": "If carts stick, they share a final velocity. With negligible net external impulse during contact, divide their initial total momentum by their combined mass."
+          },
+          "method": {
+            "prompt": "Which mass should multiply the common velocity in the final momentum equation?",
+            "answer": "The sum of the two masses",
+            "alternative": "Only the mass of the moving cart before contact",
+            "clue": "Both carts now have the same velocity.",
+            "reason": "The final terms are m₁v and m₂v, so their sum is (m₁ + m₂)v.",
+            "countercheck": "If the carts rebound instead of sticking, could you still use a single final velocity?",
+            "practice": {
+              "prompt": "A 1 kg cart at 6 m/s sticks to a stationary 2 kg cart with negligible outside impulse. What is the final speed?",
+              "answer": "2 meters per second",
+              "alternative": "6 meters per second",
+              "clue": "How much mass now shares the initial momentum?",
+              "rethink": "Write the final momentum as the total mass times an unknown speed.",
+              "reason": "The initial momentum is 6 kg m/s. Three kilograms travel together, so the shared speed is 2 m/s.",
+              "aliases": {
+                "answer": [
+                  "two meters per second"
+                ],
+                "alternative": [
+                  "six meters per second"
+                ]
+              }
+            }
+          },
+          "transfer": "A 2 kg cart at +4 m/s sticks to a 2 kg cart at −2 m/s. Find the velocity and check the total momentum on both sides of the collision.",
+          "transferHint": "Add the signed before terms, then express the after state as one product.",
+          "worked": "The initial total is +8 − 4 = +4 kg m/s. The joined mass is 4 kg, so its velocity is +1 m/s. Its final momentum is +4 kg m/s.",
+          "discussion": {
+            "ideas": [
+              {
+                "label": "Combined mass",
+                "terms": [
+                  "total mass",
+                  "both masses",
+                  "common velocity"
+                ],
+                "ask": "Which bodies move at the final velocity in your equation?"
+              },
+              {
+                "label": "Keep the system fixed",
+                "terms": [
+                  "momentum before",
+                  "momentum after",
+                  "stationary cart"
+                ],
+                "ask": "How does the previously stationary cart contribute after contact?"
+              }
+            ],
+            "connect": "Explain why two different after velocities would change the equation you write.",
+            "test": {
+              "claim": "An AI says sticking together means the carts must lose total momentum because they move more slowly.",
+              "answer": "Compare the momentum of the whole system",
+              "alternative": "Compare only the faster cart’s old and new speeds",
+              "clue": "What else changes along with the moving cart’s speed in the joined state?",
+              "reason": "The initially stationary cart gains momentum as the other loses some. With negligible net external impulse, the sum is unchanged. Kinetic energy can decrease.",
+              "countercheck": "Could one cart lose momentum while the system as a whole keeps the same total?"
+            }
+          }
+        },
+        "review": {
+          "prompt": "A 3 kg cart at 4 m/s sticks to a stationary 1 kg cart with negligible outside impulse. What is their final speed?",
+          "answer": "3 meters per second",
+          "alternatives": [
+            "4 meters per second",
+            "12 meters per second"
+          ],
+          "hint": "Write the final momentum using the joined mass.",
+          "choiceHints": {
+            "4 meters per second": "How does bringing the other cart along change the mass now in motion?",
+            "12 meters per second": "Is that the speed or the initial momentum magnitude?"
+          },
+          "explanation": "The initial momentum is 12 kg m/s and the total mass is 4 kg. The common speed is 3 m/s.",
+          "reasoning": {
+            "prompt": "Why divide by four kilograms?",
+            "answer": "Both carts move together after impact",
+            "alternative": "Only the heavier cart has momentum at the end",
+            "probe": "Which carts would a camera see moving at the common speed?",
+            "wording": {
+              "answer": [
+                "The joined system has both masses"
+              ],
+              "alternative": [
+                "Only the heavier cart has momentum at the end"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "Two 2 kg carts stick. The first moves at +3 m/s and the second at −1 m/s. With negligible outside impulse, what is the final velocity?",
+            "answer": "1 meter per second in the positive direction",
+            "alternatives": [
+              "2 meters per second in the positive direction",
+              "1 meter per second in the negative direction"
+            ],
+            "hint": "Is the initial total positive or negative?",
+            "choiceHints": {
+              "2 meters per second in the positive direction": "Did both initial terms keep their direction signs?",
+              "1 meter per second in the negative direction": "Which cart contributes the larger magnitude before impact?"
+            },
+            "explanation": "The sum is +6 − 2 = +4 kg m/s. Dividing by the combined mass of 4 kg gives +1 m/s.",
+            "reasoning": {
+              "prompt": "Why does the second initial term reduce the total?",
+              "answer": "Its velocity is opposite the positive direction",
+              "alternative": "Its mass is negative",
+              "probe": "What can have a negative sign in this model?",
+              "wording": {
+                "answer": [
+                  "The second cart is moving in the negative direction"
+                ],
+                "alternative": [
+                  "Its mass is negative"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "The joined carts have mass 5 kg and move at +2 m/s. The initial total was +10 kg m/s. What claim do these exact readings support?",
+            "answer": "The two system totals agree",
+            "alternatives": [
+              "Momentum decreased to two",
+              "Momentum increased because both carts move"
+            ],
+            "hint": "Compare the product after contact with the stated total before contact.",
+            "choiceHints": {
+              "Momentum decreased to two": "Do speed and momentum have the same units?",
+              "Momentum increased because both carts move": "Would gaining momentum in one cart require the sum to increase?"
+            },
+            "explanation": "Five kilograms times +2 m/s gives +10 kg m/s, matching the initial total.",
+            "reasoning": {
+              "prompt": "Does equality here establish that kinetic energy stayed the same?",
+              "answer": "No, the comparison tested momentum",
+              "alternative": "Yes, any conserved momentum conserves kinetic energy",
+              "probe": "Which expression was used to check the final total?",
+              "wording": {
+                "answer": [
+                  "Kinetic energy was not calculated from those readings"
+                ],
+                "alternative": [
+                  "Yes, any conserved momentum conserves kinetic energy"
+                ]
+              }
+            }
+          }
+        },
+        "alignment": {
+          "standard": "HS-PS2-2 · compare momentum before and after",
+          "evidence": "Predict and check the shared velocity after two bodies stick in one dimension.",
+          "gap": "Use measured masses and velocities with uncertainties and compare to a rebound with two different final velocities.",
+          "source": "https://www2.cde.ca.gov/cacs/id/web/29148"
+        }
+      },
+      {
+        "title": "Decide whether the track affects the result",
+        "teach": "Keep the system as both carts. A motion log gives total momentum of +8 kg m/s just before contact and +5 kg m/s just after it. Each total is known within 0.2 kg m/s. On this run a track brake is outside the two-cart system.",
+        "try": "What should you investigate before using a no-outside-impulse model?",
+        "check": "Check for a net impulse from the track. The 3 kg m/s decrease exceeds the stated uncertainty. Check the brake and the measurements before drawing a conclusion.",
+        "spoken": "Decide whether the track affects the result. Use both carts as your system. The log gives total momentum of eight kilogram meters per second before contact and five after, both to the right. Each reading is known within zero point two kilogram meters per second. The track brake is outside the system. What should you investigate before trusting a model that assumes no outside impulse?",
+        "coach": {
+          "answer": "Check for a net impulse from the track",
+          "reason": "The 3 kg m/s decrease exceeds the stated uncertainty. Check the brake and the measurements before drawing a conclusion.",
+          "extend": "Propose a repeat with the brake removed and the same starting conditions.",
+          "hint": "Check whether something outside the two carts can act during the measured interval.",
+          "selfCheck": "Could a force between the two carts change their sum by itself?",
+          "retry": {
+            "Assume the collision used up momentum": "Does momentum transferred from one cart simply vanish?",
+            "Accept the difference as meter rounding": "How large is the difference compared with a few tenths?"
+          },
+          "rethink": {
+            "Assume the collision used up momentum": "Include both carts and compare the momentum lost by one with the gain of the other.",
+            "Accept the difference as meter rounding": "Compare the lowest plausible before total with the highest plausible after total."
+          },
+          "concept": {
+            "terms": [
+              "external impulse",
+              "system boundary",
+              "track brake"
+            ],
+            "meaning": "A net outside impulse changes a system’s total momentum. Forces between the two objects are internal when both are included."
+          },
+          "method": {
+            "prompt": "In a two-cart system, which interaction is external?",
+            "answer": "The track brake pushing on a cart",
+            "alternative": "One cart pushing on the other cart",
+            "clue": "Draw a boundary enclosing just the two carts.",
+            "reason": "The brake is outside the defined system and can change its net momentum.",
+            "countercheck": "How would your accounting change if your system included the track and Earth?",
+            "practice": {
+              "prompt": "Both carts are inside the boundary. One gains 2 kg m/s and the other loses 2 kg m/s. What is the net change?",
+              "answer": "Zero",
+              "alternative": "4 kilogram meters per second",
+              "clue": "Give the loss a negative sign before adding.",
+              "rethink": "If you move two tokens from one cart’s ledger to the other, how does the combined ledger change?",
+              "reason": "Adding +2 and −2 gives zero change. This could be momentum transferred within the two-cart system.",
+              "aliases": {
+                "answer": [
+                  "zero net momentum"
+                ],
+                "alternative": [
+                  "four kilogram meters per second"
+                ]
+              }
+            }
+          },
+          "transfer": "Repeat the run with the brake off. The measured totals are +8.0 and +7.9 kg m/s, each within 0.2 kg m/s. What does this support, and what does it still leave uncertain?",
+          "transferHint": "Check whether the plausible before and after ranges overlap.",
+          "worked": "The totals differ by just 0.1 kg m/s, which the uncertainties could explain. The repeat is consistent with negligible net external impulse. It does not prove the impulse was exactly zero.",
+          "discussion": {
+            "ideas": [
+              {
+                "label": "Check the boundary",
+                "terms": [
+                  "outside force",
+                  "brake",
+                  "track"
+                ],
+                "ask": "Which object outside your boundary could exchange momentum with a cart?"
+              },
+              {
+                "label": "Check the readings",
+                "terms": [
+                  "uncertainty",
+                  "repeat run",
+                  "rounding"
+                ],
+                "ask": "What would a set of repeats show about the size and consistency of the shift?"
+              }
+            ],
+            "connect": "Suggest a comparison that changes the brake configuration while holding other conditions fixed.",
+            "test": {
+              "claim": "An AI says a recorded difference between the two totals proves momentum conservation is false.",
+              "answer": "Check the system boundary and the measurements",
+              "alternative": "Treat any difference as a failure of conservation",
+              "clue": "What assumptions does the isolated two-cart model make about its surroundings and readings?",
+              "reason": "A discrepancy can indicate net outside impulse or unreliable measurement. Test the conditions before rejecting the model’s conclusion for an isolated system.",
+              "countercheck": "If a controlled repeat still showed a large shift, what extra measurement could test the brake explanation?"
+            }
+          }
+        },
+        "review": {
+          "prompt": "The two-cart totals are +12.0 and +11.9 kg m/s, each known within 0.3 kg m/s. Which inference is best?",
+          "answer": "The readings are consistent with an unchanged total",
+          "alternatives": [
+            "The 0.1 shift proves a large outside impulse",
+            "An exactly zero outside impulse has been proved"
+          ],
+          "hint": "Check whether the intervals for the two readings overlap.",
+          "choiceHints": {
+            "The 0.1 shift proves a large outside impulse": "Is a tenth large compared with the uncertainty of each reading?",
+            "An exactly zero outside impulse has been proved": "Can overlapping measurement ranges establish exact equality?"
+          },
+          "explanation": "Both intervals include, for example, 12.0 kg m/s. The measured difference is small enough to be explained by uncertainty.",
+          "reasoning": {
+            "prompt": "What makes the unchanged-total model compatible with the readings?",
+            "answer": "Their plausible ranges overlap",
+            "alternative": "Any small difference must be a real change",
+            "probe": "Could one total lie inside both intervals?",
+            "wording": {
+              "answer": [
+                "The uncertainty ranges can share a value"
+              ],
+              "alternative": [
+                "Any small difference must be a real change"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "One cart gains 3 kg m/s and the other loses 5 kg m/s while a brake acts. What is the net change for both carts?",
+            "answer": "2 kilogram meters per second in the negative direction",
+            "alternatives": [
+              "8 kilogram meters per second in the negative direction",
+              "2 kilogram meters per second in the positive direction"
+            ],
+            "hint": "Add the gain and loss with signs.",
+            "choiceHints": {
+              "8 kilogram meters per second in the negative direction": "Did you add a gain as though it were a loss?",
+              "2 kilogram meters per second in the positive direction": "Which change has the larger magnitude?"
+            },
+            "explanation": "The change is +3 − 5 = −2 kg m/s.",
+            "reasoning": {
+              "prompt": "Which interaction could account for a change in the two-cart total?",
+              "answer": "The brake acting from outside the system",
+              "alternative": "One cart pushing on the other inside the system",
+              "probe": "Which action crosses the boundary around both carts?",
+              "wording": {
+                "answer": [
+                  "The brake supplies an external impulse"
+                ],
+                "alternative": [
+                  "One cart pushing on the other inside the system"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "Before contact the total is +6.0 kg m/s. After contact it is +4.0 kg m/s. Each measurement is within 0.1 kg m/s. What would best test a track-brake explanation?",
+            "answer": "Repeat with and without the brake at matching starting speeds",
+            "alternatives": [
+              "Use a different starting speed in every run",
+              "Keep the brake on and reverse every sign in the log"
+            ],
+            "hint": "Which condition should vary between comparison trials?",
+            "choiceHints": {
+              "Use a different starting speed in every run": "Could changing two variables distinguish their effects?",
+              "Keep the brake on and reverse every sign in the log": "Does changing the sign convention change the size of the discrepancy?"
+            },
+            "explanation": "Change the brake while holding starting conditions fixed, repeat the measurements, and compare the momentum shifts against uncertainty.",
+            "reasoning": {
+              "prompt": "Why hold the starting conditions fixed?",
+              "answer": "To isolate the effect of changing the brake",
+              "alternative": "To make both carts have the same velocity at all times",
+              "probe": "Which other change might confuse the comparison?",
+              "wording": {
+                "answer": [
+                  "Only the brake should change between the comparison runs"
+                ],
+                "alternative": [
+                  "To make both carts have the same velocity at all times"
+                ]
+              }
+            }
+          }
+        },
+        "alignment": {
+          "standard": "HS-PS2-2 · limits of a conservation model",
+          "evidence": "Use signed totals and measurement uncertainty to decide whether a two-body model is supported.",
+          "gap": "Measure or estimate the outside impulse and account for sources of timing and velocity uncertainty.",
+          "source": "https://www2.cde.ca.gov/cacs/id/web/29148"
+        }
+      }
+    ]
+  }
+]

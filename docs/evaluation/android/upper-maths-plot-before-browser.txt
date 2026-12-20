@@ -1,0 +1,31 @@
+Traceback (most recent call last):
+  File "/home/protocol-x/open-lesson-studio/tools/check-primary-evidence.py", line 154, in <module>
+    expect(trace).to_have_attribute('aria-pressed','true')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ols-upper-android.UiWT4V/verify-browser/lib/python3.14/site-packages/playwright/sync_api/_generated.py", line 19303, in to_have_attribute
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.to_have_attribute(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            name=name, value=value, ignoreCase=ignore_case, timeout=timeout
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        )
+        ^
+    )
+    ^
+  File "/tmp/ols-upper-android.UiWT4V/verify-browser/lib/python3.14/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "/tmp/ols-upper-android.UiWT4V/verify-browser/lib/python3.14/site-packages/playwright/_impl/_assertions.py", line 264, in to_have_attribute
+    await self._expect_impl(
+    ...<7 lines>...
+    )
+  File "/tmp/ols-upper-android.UiWT4V/verify-browser/lib/python3.14/site-packages/playwright/_impl/_assertions.py", line 83, in _expect_impl
+    raise AssertionError(
+        f"{out_message}\nActual value: {actual} {format_call_log(result.get('log'))}"
+    )
+AssertionError: Locator expected to have attribute 'true'
+Actual value: <element(s) not found>
+Call log:
+  - Expect "to_have_attribute" with timeout 5000ms
+  - waiting for locator("#teacher-figure").get_by_role("button", name="Trace (8, 0). Read across to 8 (Distance in centimetres), then up to 0 (Height in centimetres).", exact=True)

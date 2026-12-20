@@ -6,9 +6,23 @@
 
 - [Early years · Watch water, leaves and clouds](#course-early)
 - [Key Stage 1 · Choose a material for a job](#course-ks1)
+- [England · Be a plant detective](#course-ks1-be-a-plant-detective)
+- [US · California · Borrow a design from nature](#course-ks1-borrow-a-design-from-nature)
 - [Key Stage 2 · Follow water as it changes](#course-ks2)
+- [England · Year 3 · Direct a shadow play](#course-ks2-year-3-direct-a-shadow-play)
+- [US · California · Grade 3 · Design a magnetic rescue game](#course-ks2-grade-3-design-a-magnetic-rescue-game)
+- [England · Separate the allotment mixtures](#course-ks2-separate-the-allotment-mixtures)
+- [US · California · Keep track of matter](#course-ks2-keep-track-of-matter)
+- [England · Test the sounds you hear](#course-ks2-test-the-sounds-you-hear)
+- [US · California · Follow energy through a toy lab](#course-ks2-follow-energy-through-a-toy-lab)
 - [Key Stage 3 · Build a particle explanation](#course-ks3)
+- [England · Run a daylight observatory](#course-ks3-run-a-daylight-observatory)
+- [US · California · Read a changing California landscape](#course-ks3-read-a-changing-california-landscape)
 - [GCSE / Key Stage 4 · Read an investigation critically](#course-ks4)
+- [England · Audit energy in a household](#course-ks4-audit-energy-in-a-household)
+- [US · California · Test a temperature model](#course-ks4-test-a-temperature-model)
+- [England · Test a circuit model](#course-ks4-test-a-circuit-model)
+- [US · California · Explain a cart collision](#course-ks4-explain-a-cart-collision)
 - [Post-16 · Astronomical and atomic numbers](#course-post16)
 - [Post-16 · Calibrate an instrument](#course-post16-calibrate-an-instrument)
 - [Undergraduate · Infer a physical law from light readings](#course-undergrad)
@@ -123,6 +137,534 @@ The plastic sheet is a reasonable first choice. Check that it covers the figure 
 
 </details>
 
+<a name="course-ks1-be-a-plant-detective"></a>
+## England · Be a plant detective
+
+Plants · identify parts and observe change
+
+<a name="course-ks1-be-a-plant-detective-lesson-1"></a>
+### 1. Follow a plant from root to tip
+
+On a bean plant, roots branch under the soil. A stem holds up the leaves. A flower may grow on a stalk above them. Start where the plant meets the soil and trace one part at a time.
+
+**Try it**
+
+A bean plant comes out of its pot. What are the branching threads below the soil called?
+
+- Flowers
+- Leaves
+- Roots
+
+<details>
+<summary>Give me a hint</summary>
+
+Where do the little threads run, under the soil or up into the light?
+
+</details>
+
+<details>
+<summary>Are all the roots underneath?</summary>
+
+Start with the bean in its pot. What does the soil hide when you look from the side?
+
+A clear pot can let you see some roots along the edge. What view would show more of them without guessing from the leaves?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Roots. The threads below the soil are roots. The stem is the part that leads up towards the leaves.
+
+</details>
+
+**Explain your thinking**
+
+Can you show where the roots and stem meet?
+
+**Try it in a new situation**
+
+Draw a strawberry plant with one leaf, one flower and the parts that hold it in the soil. How would you show where each part joins?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Put the roots below the line. Draw a stem rising from them and attach a leaf and a flower above the line. Use labels that point to each part.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says that much of a seedling is hidden, so any line under the soil must show a leaf. Which picture would you check?
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- A view of the flower colour
+- A view of the whole seedling
+
+<details>
+<summary>Give me a clue</summary>
+
+Which picture lets you trace where the parts join?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+A view of the whole seedling
+
+A view that shows above and below the soil lets you compare the hidden parts with the leaves.
+
+</details>
+
+<a name="course-ks1-be-a-plant-detective-lesson-2"></a>
+### 2. Compare two flower heads
+
+Look at two plant cards. The common daisy card has a ring of white rays round a yellow centre. The dandelion card has an all-yellow flower head and a row of deeply cut leaves near the ground. Look at more than one feature.
+
+**Try it**
+
+Your card shows a yellow centre with white rays all round it. Which of our two plant cards does it match?
+
+- Both cards
+- Common daisy
+- Dandelion
+
+<details>
+<summary>Give me a hint</summary>
+
+Do both cards show yellow somewhere?
+
+</details>
+
+<details>
+<summary>Can I name it by the colour?</summary>
+
+Try finding yellow on both of our cards. What shape or edge can you compare next?
+
+Use two clues in your description. Ask a friend to point to the centre and then find one detail on a leaf.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Common daisy. It matches the common daisy card. Both cards show yellow, so look for the white rays around the centre.
+
+</details>
+
+**Explain your thinking**
+
+What second detail would you draw so another pupil can check?
+
+**Try it in a new situation**
+
+A friend writes “yellow plant” in the garden book. Make a better description of a flower you know, so a friend could compare two plant cards.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+For a daisy-like head, I might draw a ring of narrow white rays around the yellow middle and sketch one leaf beside it. A friend can compare those details with more than one card.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says every yellow flower head is a dandelion. Which evidence would help test that claim?
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Compare named plants with yellow heads
+- Find a yellow pencil
+
+<details>
+<summary>Give me a clue</summary>
+
+Which evidence comes from real plants?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Compare named plants with yellow heads
+
+Named plants can show whether more than one kind has a yellow head. Colour alone cannot identify every plant.
+
+</details>
+
+<a name="course-ks1-be-a-plant-detective-lesson-3"></a>
+### 3. Watch leaves across the year
+
+An English oak usually loses most of its leaves in autumn. Holly keeps green leaves through winter and sheds old leaves at other times. Look at the same tree in different seasons before describing its pattern.
+
+**Try it**
+
+The same tree has green leaves in July and mostly bare branches in January. Which named example fits this pattern better?
+
+- English oak
+- Holly
+- Neither tree
+
+<details>
+<summary>Give me a hint</summary>
+
+What is different about the branches in the second record?
+
+</details>
+
+<details>
+<summary>Is the oak dead in winter?</summary>
+
+The picture shows mostly bare branches. What new sign of growth could you look for on the same tree in spring?
+
+Return to the branch you drew. If a new bud opens there, what does that tell you about the branch you saw in winter?
+
+</details>
+
+**Make a two-date tree record**
+
+Use a tree you can see from a safe place, or use the classroom descriptions as if you had two pictures.
+
+**What you need**
+
+- Paper and pencil
+- A view from a path or window, or the two classroom descriptions
+
+**Plan and measure**
+
+1. Choose one tree and write today’s date.
+2. Draw the trunk and one branch. Add the leaves you can see.
+3. Write a landmark beside the picture so you can find the same tree again.
+4. Return in another season, or use the classroom description for a second dated drawing.
+
+My tree on two visits
+
+| Visit | Date | Leaves or buds I can see |
+| --- | --- | --- |
+| First visit |  |  |
+| Later visit |  |  |
+
+**Explain your evidence**
+
+1. What changed between the records?
+2. What still looks the same?
+3. Which picture would you want next?
+
+<details>
+<summary>Check your thinking</summary>
+
+English oak. English oak fits the record. It usually loses most of its leaves by winter, while holly keeps green leaves.
+
+</details>
+
+**Explain your thinking**
+
+Which two dates helped you decide?
+
+**Try it in a new situation**
+
+Tree L has a winter photo with green leaves. Tree M has only a summer photo with green leaves. What would you still ask before sorting both trees?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Ask for a winter view of Tree M and compare a summer view of Tree L. Repeated records of the same trees are stronger evidence than green leaves on one visit.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says a tree with bare branches in January must be dead. Which new evidence would be most useful?
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Check for new buds in spring
+- Count stones near it
+
+<details>
+<summary>Give me a clue</summary>
+
+Which change could show the tree is still growing?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Check for new buds in spring
+
+If new buds open on that tree in spring, the tree was alive even when its branches looked bare.
+
+</details>
+
+<a name="course-ks1-borrow-a-design-from-nature"></a>
+## US · California · Borrow a design from nature
+
+1-LS1-1 · shape and job
+
+<a name="course-ks1-borrow-a-design-from-nature-lesson-1"></a>
+### 1. Make a cover like a shell
+
+A turtle’s shell helps protect its body. A cover for a paper parcel can borrow that idea. A drawing of a turtle might decorate the parcel. A stiff cover can take a bump before it reaches the paper inside.
+
+**Try it**
+
+A paper parcel will ride in a crowded model delivery cart. What part of a turtle could inspire a cover that takes the bumps?
+
+- Its picture
+- Its shell
+- Its tail
+
+<details>
+<summary>Give me a hint</summary>
+
+Which part covers much of the body?
+
+</details>
+
+<details>
+<summary>Does it have to look like a turtle?</summary>
+
+Think of the job the shell does. Which change to the parcel might help it survive a nudge?
+
+Sketch two covers that look different. Predict which would keep the paper flat, then try the same small push on each.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Its shell. A turtle’s shell helps protect its body. A stiff cover can do a similar job for the paper parcel.
+
+</details>
+
+**Explain your thinking**
+
+How could you tell whether your cover actually helps?
+
+**Try it in a new situation**
+
+A paper name badge crumples in a model school bag. Show a cover that might help and describe one test of your design.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Make a folded card case around the badge. Compare it with an uncovered paper badge under the same gentle push. Check which badge has fewer creases.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says the case that looks most like a turtle must work best. What could check that claim?
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Give both cases the same light bump
+- Pick the greener case
+
+<details>
+<summary>Give me a clue</summary>
+
+What would show protection instead of decoration?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Give both cases the same light bump
+
+A matched bump test lets you compare how much each case protects its paper.
+
+</details>
+
+<a name="course-ks1-borrow-a-design-from-nature-lesson-2"></a>
+### 2. Make a paddle like a duck’s foot
+
+Skin joins toes on a duck’s foot. When the duck spreads its toes for a push, it can push water backward. A paddle can borrow the idea of a broad surface to move water.
+
+**Try it**
+
+A paddle for a little model boat needs to push water. Which part of a duck gives a useful idea?
+
+- Its bill
+- Its feather color
+- Its webbed foot
+
+<details>
+<summary>Give me a hint</summary>
+
+Which part moves against the water?
+
+</details>
+
+<details>
+<summary>Why are the toes joined?</summary>
+
+Picture the duck spreading its toes as it pushes water. What changes about the patch of water its foot touches?
+
+Compare two shapes on paper. Hold the length the same, then point to the shape that would meet more water. Try it with the same stroke.
+
+</details>
+
+**Compare two model paddle blades**
+
+Use a shallow tray and two pieces of card. Make a prediction before moving any water.
+
+**What you need**
+
+- A shallow tray with a little water
+- Two paddles cut by an adult from the same stiff card, with equal lengths and different blade widths
+- A scrap of paper to float
+- A pencil and the table below
+
+**Plan and measure**
+
+1. Put the paddles side by side. Mark the same depth on both blades.
+2. Float the scrap at one end. Mark a place to start each paddle.
+3. Dip each paddle to its mark. Give it one gentle push from the same place and in the same direction.
+4. Set the scrap back in its starting place for every run. Compare the new position after two runs with each blade.
+
+Where the paper scrap went
+
+| Blade and run | Starting place | Ending place |
+| --- | --- | --- |
+| Narrow 1 |  |  |
+| Narrow 2 |  |  |
+| Wide 1 |  |  |
+| Wide 2 |  |  |
+
+**Explain your evidence**
+
+1. Which result matched your prediction?
+2. What might you keep more alike next time?
+3. How does the wide shape borrow the duck-foot idea?
+
+<details>
+<summary>Check your thinking</summary>
+
+Its webbed foot. The webbed foot spreads to push water. A broad paddle can give a model boat a way to push water, too.
+
+</details>
+
+**Explain your thinking**
+
+What could you change on the paddle so you can test that idea?
+
+**Try it in a new situation**
+
+Design a paddle for a small model boat. Explain how you would compare it with a second paddle in a shallow tray.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Try equal-length cardboard handles with narrow and wide blades. Give each blade one matched push in the water. Watch how far a floating piece of paper moves and repeat before deciding.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says a red paddle will move a boat faster than a blue paddle. What comparison tests whether blade size matters?
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Use a different push for each color
+- Use different widths with the same stroke
+
+<details>
+<summary>Give me a clue</summary>
+
+Which change lets you check the shape?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Use different widths with the same stroke
+
+Changing width while keeping the strokes alike gives a test of blade size. Color alone says little about the push.
+
+</details>
+
+<a name="course-ks1-borrow-a-design-from-nature-lesson-3"></a>
+### 3. Steady a sign like roots steady a plant
+
+Some plant roots spread through soil and help hold the plant in place. A model sign can borrow the spreading idea. Feet that reach out from the base can keep a sign from tipping as easily.
+
+**Try it**
+
+A small card sign falls over when the table gets a gentle nudge. What feature of a plant could inspire a steadier base?
+
+- A bright flower
+- A stem made taller
+- Roots that spread out
+
+<details>
+<summary>Give me a hint</summary>
+
+Which plant part holds the plant in place?
+
+</details>
+
+<details>
+<summary>Do roots make all plants stay up?</summary>
+
+Look at the spread of roots under a plant. Where would your sign need a support so it touches the desk before it falls?
+
+Test two versions of the same sign. Give each the same gentle nudge and notice which way each base tilts.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Roots that spread out. Roots spreading through the soil help anchor a plant. A model sign can copy the wide spread with feet that extend from its base.
+
+</details>
+
+**Explain your thinking**
+
+How could you compare two different bases?
+
+**Try it in a new situation**
+
+A small model bus-stop sign needs to stand on a desk. Sketch two feet inspired by roots. How will you find out whether your change helps?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Draw tabs reaching out from the sign near desk level. Give the same sign with short tabs and with long tabs the same light push. Compare whether it tips.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says a sign painted with roots is already better supported. How can you check the support?
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Count the root lines in the painting
+- Nudge a painted flat sign and one with spreading feet
+
+<details>
+<summary>Give me a clue</summary>
+
+Which test looks at whether the signs tip?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Nudge a painted flat sign and one with spreading feet
+
+Matching nudges can show whether the change in shape affects the sign. The drawing alone does not extend its base.
+
+</details>
+
 <a name="course-ks2"></a>
 ## Key Stage 2 · Follow water as it changes
 
@@ -134,6 +676,65 @@ Ice keeps its own shape. Liquid water flows into the shape of its container. Bot
 **Try it**
 
 An ice cube becomes a puddle in a dish. Name the starting state, ending state and change.
+
+<details>
+<summary>Give me a hint</summary>
+
+Sketch the ice cube and the puddle in separate pictures. Which one could you stack on another cube?
+
+Imagine tipping the dish a little. Would each sample slide as one piece or spread across the dish?
+
+</details>
+
+**Check your method**
+
+An ice cube slides to the lower end of a tilted tray without melting. Which state is it in?
+
+- Liquid
+- Solid
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Look at the corners of the cube as it slides. What has changed about its shape?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Solid
+
+The cube moved as one piece and kept its shape. Moving across a tray is different from flowing to fill a space.
+
+</details>
+
+**Try a new example**
+
+A frozen ring of water in a shallow dish warms up. Soon the water spreads into the middle and the hole is gone. What happened?
+
+- Melting
+- Freezing
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Picture the hole in the ring. How could water reach that space?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Melting
+
+The ice ring was solid. The water now flows into the centre of the dish. Warming changed the solid to a liquid.
+
+</details>
 
 <details>
 <summary>Check your thinking</summary>
@@ -152,6 +753,65 @@ A damp cloth can dry at room temperature. Some liquid water leaves its surface a
 A shallow tray of water gets lighter while sitting in a room without spilling. Where could the missing water have gone?
 
 <details>
+<summary>Give me a hint</summary>
+
+Draw a line around just the tray. What might have crossed that line even if you saw no spill?
+
+Compare the surface before and after. Is there a route from the surface into the room?
+
+</details>
+
+**Check your method**
+
+A wet handprint fades on a dry, waterproof table. Nobody wipes it. Where could the water go?
+
+- Into the air
+- Through the table
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Imagine following one drop. Which side of it touches the room?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Into the air
+
+A waterproof surface blocks soaking. Some liquid water can escape from the surface as invisible water vapour.
+
+</details>
+
+**Try a new example**
+
+A damp sponge sits in a sealed transparent box. The sponge gets lighter. What happens to the mass of the whole closed box and its contents?
+
+- It decreases
+- It stays the same
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Imagine weighing everything at once. Is the air inside the box also on the scale?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+It stays the same
+
+The sponge loses water to the air inside the box. Nothing leaves the closed box, so the mass on the scale stays the same.
+
+</details>
+
+<details>
 <summary>Check your thinking</summary>
 
 Some water could have evaporated into the air. It has changed state, even though the tray did not boil.
@@ -168,9 +828,1919 @@ Water vapour in air can turn back into liquid on a cold surface. This change is 
 Draw a path from a puddle to water vapour and then to droplets on a cold window. Label both changes.
 
 <details>
+<summary>Give me a hint</summary>
+
+Follow a little water on its journey. Where does it leave a liquid surface and where does it become visible again?
+
+Make three boxes for the puddle, the air and the drops. Mark the state of the water in each box.
+
+</details>
+
+**Check your method**
+
+You wipe a cold mirror dry. Tiny drops form again in a humid room. Which change made the new drops?
+
+- Evaporation
+- Condensation
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Focus on the moment a drop appears. Was the water visible just before that?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Condensation
+
+Water vapour in the room cooled near the mirror and turned into liquid drops. That change from gas to liquid is condensation.
+
+</details>
+
+**Try a new example**
+
+Two identical dry metal plates start in the same humid room. One is chilled and the other stays at room temperature. Where are drops more likely to appear?
+
+- On the chilled plate
+- On the room temperature plate
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Both plates touch the same room air. Which one changes the temperature of the air beside it more?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+On the chilled plate
+
+The chilled plate cools the air beside it. If that air cools enough, some water vapour condenses on the plate.
+
+</details>
+
+<details>
 <summary>Check your thinking</summary>
 
 Puddle to water vapour is evaporation. Water vapour to droplets is condensation. Liquid droplets and invisible water vapour are different states.
+
+</details>
+
+<a name="course-ks2-year-3-direct-a-shadow-play"></a>
+## England · Year 3 · Direct a shadow play
+
+Light · shadow formation and patterns in shadow size
+
+<a name="course-ks2-year-3-direct-a-shadow-play-lesson-1"></a>
+### 1. The missing dragon
+
+A torch shines on a white screen. An opaque card dragon blocks light. A clear sheet lets nearly all the light through. We need a dark dragon shape for our play.
+
+**Try it**
+
+Where should the card dragon go?
+
+- Behind the screen
+- Behind the torch
+- Between the torch and the screen
+
+<details>
+<summary>Give me a hint</summary>
+
+Where could the dragon interrupt the beam on its way to the screen?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Between the torch and the screen. The card stops some light reaching the screen. Light still reaches the space around the dragon.
+
+</details>
+
+**Explain your thinking**
+
+Explain to your stage partner why the shadow has no painted scales.
+
+**Try it in a new situation**
+
+A card castle has a window cut out. Describe the light inside the window shape on the screen.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Light goes through the hole. A bright window appears inside the dark castle shadow.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — A solid card moon blocks a torch beam. Cutting a star-shaped hole lets light reach part of the dark patch.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Light can travel through the opening
+- The card blocks light even where it is cut away
+
+<details>
+<summary>Give me a clue</summary>
+
+Trace a straight path from the torch through the middle of the hole.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Light can travel through the opening
+
+A ray through the opening can reach the screen. Nearby solid card still blocks other rays, so a bright shape can appear within the shadow.
+
+</details>
+
+<a name="course-ks2-year-3-direct-a-shadow-play-lesson-2"></a>
+### 2. A giant on cue
+
+Keep a small light and the screen still. Slide a puppet towards the light. Its shadow grows. Move it towards the screen and the shadow shrinks. Try this in your mind with a tiny mouse.
+
+**Try it**
+
+How could the mouse appear to shrink without changing the puppet?
+
+- Cut off its tail
+- Slide it towards the light
+- Slide it towards the screen
+
+<details>
+<summary>Give me a hint</summary>
+
+Which direction would undo the move that made the giant grow?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Slide it towards the screen. Closer to the screen, the blocked region has less space to spread out behind the puppet.
+
+</details>
+
+**Explain your thinking**
+
+Show with your hands how far apart the edges of the shadow might be.
+
+**Try it in a new situation**
+
+A rocket shadow must grow and then return to its starting size. Plan two moves with the screen and light fixed.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Move the rocket towards the light to grow its shadow. Slide it back to the mark to restore the size.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — With a small lamp and a fixed wall, sliding a card towards the wall makes its shadow bigger.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Moving it towards the lamp would make it bigger
+- The shadow always grows as the card nears the wall
+
+<details>
+<summary>Give me a clue</summary>
+
+Imagine lines from the lamp past both card edges. Where do they meet the wall?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Moving it towards the lamp would make it bigger
+
+Near the lamp the card blocks a wider spread of rays. Near the wall the shadow approaches the size of the card.
+
+</details>
+
+<a name="course-ks2-year-3-direct-a-shadow-play-lesson-3"></a>
+### 3. Trust the stage notes
+
+The crew use the same puppet, lamp and screen. At ten centimetres from the lamp the shadow is thirty centimetres tall. At twenty it is fifteen tall. At thirty it is ten tall.
+
+**Try it**
+
+What pattern do all three readings support?
+
+- Each move cuts the height in half
+- Further from the lamp, shorter shadow
+- Further from the lamp, taller shadow
+
+<details>
+<summary>Give me a hint</summary>
+
+Write the distances in one row and the matching heights below. Trace each row with a finger.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Further from the lamp, shorter shadow. As the distance grows from ten to twenty to thirty, the height falls from thirty to fifteen to ten.
+
+</details>
+
+**Explain your thinking**
+
+Ask a partner to draw the three shadows on squared paper using one square for five centimetres.
+
+**Try it in a new situation**
+
+A different crew moves both the puppet and the screen. Can they tell which move made the shadow taller? Plan a fairer test.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Both moves might matter. Fix the screen and lamp. Move only the same puppet along the beam, keeping it upright, and measure its shadow at each stop.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — To test the effect of lamp distance on shadow size, we can move only the lamp and keep the card and screen still.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- No, we must move the card at the same time
+- Yes, the lamp distance is the planned change
+
+<details>
+<summary>Give me a clue</summary>
+
+If two distances change, which one could explain a difference?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Yes, the lamp distance is the planned change
+
+Moving the same lamp along a straight line while keeping the card and screen fixed lets us compare different lamp distances. Measure the shadow the same way each time.
+
+</details>
+
+<a name="course-ks2-grade-3-design-a-magnetic-rescue-game"></a>
+## US · California · Grade 3 · Design a magnetic rescue game
+
+3-PS2-3 · questions about magnetic forces and 3-PS2-4 · design problems
+
+<a name="course-ks2-grade-3-design-a-magnetic-rescue-game-lesson-1"></a>
+### 1. Rescue across a gap
+
+In our imaginary game, a steel boat rests on a flat cardboard lake. A magnet sliding under the cardboard pulls the boat along. They never touch. The boat sometimes follows the magnet and sometimes stays still.
+
+**Try it**
+
+Which question tests whether the gap matters?
+
+- Does the same boat follow at two different gaps?
+- What color is the boat?
+- What if we change both the gap and the boat?
+
+<details>
+<summary>Give me a hint</summary>
+
+Which question changes one thing and tells you what to watch?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Does the same boat follow at two different gaps?. You can change just the gap. Keep the magnet, boat and starting position on the lake the same.
+
+</details>
+
+**Explain your thinking**
+
+Draw two side views of the lake. Label the space between the magnet and boat.
+
+**Try it in a new situation**
+
+A magnet moves a steel car across a track. Ask a testable question about the height of the magnet.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Does the car move farther in three seconds with the magnet one inch above it or two inches above it? Start at the same spot and move the magnet along the same route at the same speed.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — “How far does the same steel cart roll with a magnet at two different heights?” can be tested.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- No, invisible forces cannot be investigated
+- Yes, compare distances from the same start
+
+<details>
+<summary>Give me a clue</summary>
+
+What visible change could you measure with a ruler?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Yes, compare distances from the same start
+
+Mark the starting line and compare travel distances with the same magnet, cart and track. Motion gives evidence even when the force is invisible.
+
+</details>
+
+<a name="course-ks2-grade-3-design-a-magnetic-rescue-game-lesson-2"></a>
+### 2. The runaway tug
+
+Now each boat carries a bar magnet. Each magnet has a north end and a south end. Across a gap, matching ends push apart and different ends pull together. The boats can slide straight along a channel.
+
+**Try it**
+
+One north end faces another north end. What happens if we turn just one magnet end for end?
+
+- Nothing can happen across a gap
+- The boats pull together
+- The boats still push apart
+
+<details>
+<summary>Give me a hint</summary>
+
+Label the ends before the turn. Swap the labels on just one boat.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+The boats pull together. Turning one magnet leaves a south end facing a north end. Those ends attract.
+
+</details>
+
+**Explain your thinking**
+
+Ask a friend to predict what happens if both magnets turn. Compare drawings.
+
+**Try it in a new situation**
+
+Two south ends face each other. Both magnets turn end for end. Predict the motion and explain why.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Both south ends are replaced by north ends. The ends still match, so the boats push apart.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — A north pole faces a south pole. Turning just one magnet end for end will leave the facing poles opposite.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- The poles stay opposite unless both magnets turn
+- The turn puts matching poles together
+
+<details>
+<summary>Give me a clue</summary>
+
+Draw N and S on each end. Swap the labels on just one magnet.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+The turn puts matching poles together
+
+Turning one magnet changes only one facing pole. North facing south becomes two north poles or two south poles, which repel.
+
+</details>
+
+<a name="course-ks2-grade-3-design-a-magnetic-rescue-game-lesson-3"></a>
+### 3. Write the game challenge
+
+A good design problem names a need and a way to tell if the design works. Our ferry must stop before it hits the dock. No player can touch the ferry after launch.
+
+**Try it**
+
+Which goal could the team test using magnetic repulsion?
+
+- Make the best ferry ever
+- Pull the ferry into the dock
+- Stop the ferry with a gap before the dock
+
+<details>
+<summary>Give me a hint</summary>
+
+What must never happen at the dock? Picture a successful finish.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Stop the ferry with a gap before the dock. A push across a gap can slow the ferry. Watch for a space between the ferry and dock when it stops.
+
+</details>
+
+**Explain your thinking**
+
+Sketch the facing magnet ends and explain why a faster ferry might need a new test.
+
+**Try it in a new situation**
+
+Design a different challenge. A steel rescue boat must reach an island without a hand touching the boat. Give a magnetic idea and a test for success.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Move a magnet above the boat to pull it along. Mark a circle around the island. The boat must enter the circle while the magnet stays above it and hands stay off the boat.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — “Make the magnetic fishing game fun” is enough to tell if the magnet lifted the fish successfully.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- A visible finish line would make success checkable
+- Enjoying the game proves the fish was lifted
+
+<details>
+<summary>Give me a clue</summary>
+
+What could two players watch and agree happened?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+A visible finish line would make success checkable
+
+Players might enjoy an unsuccessful attempt. Lifting a model fish clear of the tray for a count of three gives observers a shared test.
+
+</details>
+
+<a name="course-ks2-separate-the-allotment-mixtures"></a>
+## England · Separate the allotment mixtures
+
+Year 5 · Properties and changes of materials
+
+<a name="course-ks2-separate-the-allotment-mixtures-lesson-1"></a>
+### 1. Choose a sieve or a filter
+
+At a model allotment, a sieve holds back pebbles while dry sand falls through. Filter paper has much smaller gaps. It can hold back fine, undissolved sand while water passes through. Match the gaps to the material you want to keep.
+
+**Try it**
+
+In the model, the sand grains pass through the sieve but the pebbles cannot. How could you recover the pebbles from dry sand?
+
+- Add water and wait
+- Use filter paper on the dry pile
+- Use the sieve
+
+<details>
+<summary>Give me a hint</summary>
+
+Compare the sieve gaps with the pebbles.
+
+</details>
+
+<details>
+<summary>Why does fine sand pass through my sieve?</summary>
+
+Draw one gap in the screen. Which grains could fit through that gap?
+
+A grain that fits can pass through. A finer barrier can catch smaller grains if its gaps are smaller than those grains.
+
+</details>
+
+**Compare two barriers**
+
+Try separating a small dry mixture. Tip the materials gradually and keep your samples for comparison.
+
+**What you need**
+
+- Dry lentils
+- Large buttons
+- A colander with gaps smaller than the buttons but large enough for lentils
+- Two shallow trays
+
+**Plan and measure**
+
+1. First check a button and a lentil against one hole. Predict where each will finish.
+2. Set the colander over a tray. Tip in a small mixed sample and gently shake it.
+3. Tip the pieces that stayed in the colander onto a second tray. Compare the pieces on the two trays.
+4. Repeat with a colander that has smaller holes or use a piece of paper with a smaller punched hole to test individual pieces.
+
+Record which pieces passed through
+
+| Barriers | Pieces underneath | Pieces retained |
+| --- | --- | --- |
+| Larger gaps |  |  |
+| Smaller gaps |  |  |
+
+**Explain your evidence**
+
+1. Which size of gap was better for this mixture? Explain using the size of both pieces.
+2. What type of tool could you try if the smaller pieces were grains of sand instead?
+
+<details>
+<summary>Check your thinking</summary>
+
+Use the sieve. The openings let grains of sand fall through and hold back the larger pebbles.
+
+</details>
+
+**Explain your thinking**
+
+Tell a partner what you would look for if you tried it.
+
+**Try it in a new situation**
+
+A wire screen lets muddy water through. Most of the mud particles are smaller than its holes. Choose a tool for collecting more mud and explain the change you would make.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Try filter paper with smaller gaps. It can trap more of the suspended solid while the water passes. Some very fine particles can still get through.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says any size of mesh will clean up the muddy water.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Compare gap sizes using the same muddy water
+- Use any mesh and stop after one pour
+
+<details>
+<summary>Give me a clue</summary>
+
+What was allowed through the first screen?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Compare gap sizes using the same muddy water
+
+Comparing two gap sizes with the same mixture tests whether a finer barrier traps more solids.
+
+</details>
+
+<a name="course-ks2-separate-the-allotment-mixtures-lesson-2"></a>
+### 2. Recover a dissolved solid
+
+At a model salt works, salt dissolves in fresh water and forms a clear solution. Ordinary filter paper lets the dissolved salt through with the water. In a shallow dish, water can evaporate into the air and leave salt crystals behind. Watch a small dish at room temperature with a grown-up. Use the salt for observation only.
+
+**Try it**
+
+A dish of clear salt solution dries out. What could be left on the dish?
+
+- Filter paper
+- Only dry water
+- Salt crystals
+
+<details>
+<summary>Give me a hint</summary>
+
+Which ingredient can remain when the water leaves?
+
+</details>
+
+<details>
+<summary>Does salt disappear when it dissolves?</summary>
+
+The water looks clear after stirring. What could you look for once that water has left the dish?
+
+Dissolved salt is still there. Ordinary filter paper lets it through. Evaporation leaves evidence of it as crystals.
+
+</details>
+
+<details>
+<summary>What if both dishes leave marks?</summary>
+
+A mark in both dishes gives you a reason to compare them more closely. Look at where each mark formed and how much of the dish it covers. What would you keep the same if you repeated the test?
+
+A white mark alone does not tell you what solid made it. A clean, matching dish with plain water from the same source helps you check what that water can leave. If the salt-water dish repeatedly leaves more visible residue, that supports the idea that adding salt contributed to it.
+
+</details>
+
+**Compare what two dishes leave behind**
+
+Use a plain-water dish to help decide where a residue came from. Make a prediction before checking either dish. If you cannot set up the dishes, draw the comparison and explain what observations would help you decide.
+
+**What you need**
+
+- Two clean matching shallow dishes
+- Water from one source
+- Table salt
+- A clean teaspoon
+- Labels and a tray
+
+**Plan and measure**
+
+1. Label the dishes Plain water and Salt solution. Put three teaspoons of water in each dish. Add a small pinch of salt to the second dish and stir until the grains disappear.
+2. Look at both dishes from the side and from above. Record whether you can see grains or marks before leaving the dishes to dry.
+3. With a grown-up, leave the two dishes side by side at room temperature on a stable tray away from pets. Use the dishes for observation only. Do not taste the liquids or residues.
+4. Check both dishes each day for several days. Record what you see while wet and after drying. If a dish is still wet, record that and check again later.
+
+Record what you observe in each dish
+
+| When | Plain water | Salt water |
+| --- | --- | --- |
+| At the start |  |  |
+| While drying |  |  |
+| When dry |  |  |
+
+**Explain your evidence**
+
+1. How does the plain-water dish help you decide whether the salt contributed to the residue?
+2. If both dishes leave marks, what differences can you describe? What could you change or repeat before deciding where the marks came from?
+
+<details>
+<summary>Check your thinking</summary>
+
+Salt crystals. Water leaves as vapour and salt remains. The salt was in the solution even when you could not see grains.
+
+</details>
+
+**Explain your thinking**
+
+Tell a partner what you would look for if you tried it.
+
+**Try it in a new situation**
+
+A gardener stirs soluble fertiliser into water. A small spill dries on a tray. Suggest a test with only plain water to help decide where the marks came from.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Let equal samples of fertiliser solution and plain water dry in matching trays. Use low-residue water from the same bottle for both. Compare the marks to tell whether the fertiliser could account for the extra residue.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says clear salt water contains only water.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Compare dried salt solution and dried plain water
+- Decide by checking which one looks clearer
+
+<details>
+<summary>Give me a clue</summary>
+
+What could you compare after the same amount of liquid dries?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Compare dried salt solution and dried plain water
+
+A residue that is present only after the salt solution dries is evidence that the clear solution contained something besides water.
+
+</details>
+
+<a name="course-ks2-separate-the-allotment-mixtures-lesson-3"></a>
+### 3. Plan a separation in steps
+
+An allotment model contains grit, water and dissolved salt. Filtering removes the suspended grit but leaves salt dissolved in the water. Evaporating water from the filtered liquid is a separate step. The order matters if you want to collect the two solids separately.
+
+**Try it**
+
+To collect grit and salt in separate dishes, which step should come first?
+
+- Dry the whole mixture
+- Filter out the grit
+- Stir until the grit dissolves
+
+<details>
+<summary>Give me a hint</summary>
+
+Which solid is already separate from the liquid?
+
+</details>
+
+<details>
+<summary>Can I evaporate the water before filtering the grit?</summary>
+
+Picture the dish after drying the whole mixture. Where would the two solids be?
+
+Drying first leaves grit and salt together. Filtering first sends dissolved salt through with the water while the grit stays behind.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Filter out the grit. The grit stays on the filter and the salt goes through with the liquid. Evaporating the filtered liquid leaves the salt in a separate dish.
+
+</details>
+
+**Explain your thinking**
+
+Tell a partner what you would look for if you tried it.
+
+**Try it in a new situation**
+
+A tray contains large beads, undissolved silt and dissolved salt in water. Outline three steps that could give you three separate solid samples. Explain what passes on to each step.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Use a sieve coarse enough to pass the silt to catch the beads. Filter the liquid to collect the silt. Let the water evaporate from the filtered salt solution to recover the salt.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says drying the original mixture gives two separate solids.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Assume solids sort themselves as water dries
+- Trace where both solids will finish
+
+<details>
+<summary>Give me a clue</summary>
+
+Which step sends grit away from the salt solution?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Trace where both solids will finish
+
+If the whole mix dries in one dish, it can leave grit and salt together. A separate filter step collects the grit first.
+
+</details>
+
+<a name="course-ks2-keep-track-of-matter"></a>
+## US · California · Keep track of matter
+
+Grade 5 · 5-PS1-2 · Conservation of matter
+
+<a name="course-ks2-keep-track-of-matter-lesson-1"></a>
+### 1. Weigh a mixture before and after stirring
+
+At a school science table, a lidded cup with water reads 80 grams. A packet of sugar reads 17 grams with its wrapper. The group puts the sugar into the water and weighs the closed cup and empty wrapper together. Nothing spills or escapes. Their invented combined reading is 97 grams.
+
+**Try it**
+
+The sugar grains are no longer visible. How does the combined reading after mixing compare with the total before mixing?
+
+- The reading doubles
+- The reading goes down
+- The readings match
+
+<details>
+<summary>Give me a hint</summary>
+
+Add the two starting readings.
+
+</details>
+
+<details>
+<summary>Does the sugar weigh less after dissolving?</summary>
+
+List what is on the scale before and after. Which part has moved from the packet into the cup?
+
+The sugar moves into the water and the wrapper is still counted. With no loss, the two totals match even though you cannot see the grains.
+
+</details>
+
+<details>
+<summary>Does the same reading mean the wrapper weighs nothing?</summary>
+
+A digital scale shows readings in steps. The size of one step is called its resolution. A small change can leave the same number on the display. What could you weigh together to make that change easier to see?
+
+A small change can leave the display unchanged. Compare a stack of several empty wrappers with the empty scale, or use a scale that shows smaller steps. Report what each display shows before deciding what the reading supports.
+
+</details>
+
+**Check what was on the scale**
+
+Predict what will happen when the same materials are weighed before and after mixing. Then see how leaving one item off the scale can change what the reading means. Without a scale, use the lesson's example to plan which items to include and sketch the fair comparison.
+
+**What you need**
+
+- A clear plastic cup with a snug lid
+- Room-temperature water
+- Two small sugar packets with their wrappers
+- A kitchen scale that shows grams
+- Paper for a graph
+
+**Plan and measure**
+
+1. Note the smallest change the scale can display. Put it on a level surface and set it to zero with nothing on it.
+2. Put water in the cup and close the lid. Place the closed cup and an unopened sugar packet on the scale together. Record the total in grams.
+3. Take both items off the scale. Pour the sugar into the water, keep its wrapper, close the cup and gently swirl until the grains are hard to see. Record the weight of the closed cup and the empty wrapper together. If something spilled, note it and repeat the trial with a fresh setup.
+4. Take the wrapper off and record the cup by itself. Repeat with a fresh cup of water and the second packet. Record both sets of readings even if they differ.
+5. Graph the before and full after totals in pairs on one vertical scale starting at zero. Label each pair by trial and use grams. Compare the cup-only readings with the full after totals separately.
+
+Record what the scale read with each set of items
+
+| On the scale | Trial 1 in grams | Trial 2 in grams |
+| --- | --- | --- |
+| Before mixing |  |  |
+| After, all items |  |  |
+| After, cup only |  |  |
+
+**Explain your evidence**
+
+1. Which two readings give a fair comparison of the total before and after dissolving? Explain what was on the scale each time.
+2. If taking off the wrapper does not change the displayed number, can you tell whether the wrapper has no weight or the change is too small for that scale? What check could help?
+
+<details>
+<summary>Check your thinking</summary>
+
+The readings match. The starting total is 80 plus 17, or 97 grams. After mixing, everything is still on the scale, including the empty wrapper.
+
+</details>
+
+**Explain your thinking**
+
+Tell a partner what you would look for if you tried it.
+
+**Try it in a new situation**
+
+A group claims mixing erased powder because the reading dropped. Their starting total included a measuring spoon. The after reading left it off. Explain how to repeat the test and what pattern you expect.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Put the spoon on the scale both times and include all powder and water. With no losses the before and after bars should have the same height within the scale’s precision.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says invisible sugar should be subtracted from the reading.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Compare scale totals before and after
+- Count how many grains remain visible
+
+<details>
+<summary>Give me a clue</summary>
+
+Which tool responds to the whole mixture?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Compare scale totals before and after
+
+The scale responds to the cup and its contents. Dissolved sugar contributes to the reading.
+
+</details>
+
+<a name="course-ks2-keep-track-of-matter-lesson-2"></a>
+### 2. Compare readings as water freezes
+
+A group imagines freezing water in a closed, flexible freezer container with spare space above it. They wipe the outside dry each time before weighing. The container and its contents read 120 grams before and 120 grams after. The ice takes up more space than the liquid water did.
+
+**Try it**
+
+Which graph would match these two scale readings on one axis?
+
+- A shorter bar for the ice
+- A taller bar for the ice
+- Two bars of the same height
+
+<details>
+<summary>Give me a hint</summary>
+
+Read the two scale values before looking at size.
+
+</details>
+
+<details>
+<summary>Does taking up more space make the ice weigh more?</summary>
+
+Which observation tells you about space and which one tells you what the scale reads?
+
+The ice may take up more space. In this closed setup the matter stays put, and the equal readings show that the total did not increase.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Two bars of the same height. Both readings are 120 grams. A greater volume of ice does not require extra matter to enter the container.
+
+</details>
+
+**Explain your thinking**
+
+Tell a partner what you would look for if you tried it.
+
+**Try it in a new situation**
+
+Another group uses the same closed container, but after cooling sees droplets on its outside and a higher reading. Explain a check before concluding that the water inside gained matter.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Dry the outer surface before taking each reading. Compare on the same scale and repeat. Water collected on the outside adds to the reading but is not part of the original contents.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says the ice must weigh more because it takes up more space.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Compare only the heights of the water and ice
+- Compare scale readings from the same container
+
+<details>
+<summary>Give me a clue</summary>
+
+What does the height show?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Compare scale readings from the same container
+
+Scale readings measure a different property from how much space the ice takes up.
+
+</details>
+
+<a name="course-ks2-keep-track-of-matter-lesson-3"></a>
+### 3. Trace what left the scale
+
+An uncovered dish and its water read 100 grams at the start and 94 grams later. A matching dish is weighed inside a closed, transparent box and reads 160 grams at the start and 160 grams later. These readings are invented. Drops collect inside the box. In the uncovered test, some water can leave the dish as water vapor and mix with the room air.
+
+**Try it**
+
+Why can the measured total fall for the uncovered dish?
+
+- The dish destroys some of the water
+- Water stops being matter when invisible
+- Water vapor can leave the measured dish
+
+<details>
+<summary>Give me a hint</summary>
+
+What was still on the scale after the water left the dish?
+
+</details>
+
+<details>
+<summary>Where did the missing water go when the dish dried?</summary>
+
+Draw a boundary around what the scale supports. Where could the water be after it crosses that line?
+
+In the open setup, water can leave the dish as vapor and enter the air. That water is outside the scale reading, even though it is still matter.
+
+</details>
+
+**Compare an open and a closed setup**
+
+Predict the result before weighing. If you can work with a partner, take turns reading the scale and checking what is included.
+
+**What you need**
+
+- Two shallow plastic cups
+- Water
+- A clear lidded plastic container big enough for one cup
+- Kitchen scale
+- Paper for a graph
+
+**Plan and measure**
+
+1. Put a small, equal amount of water in each cup. Put one cup inside the clear container and close the lid.
+2. Record the reading for the open cup, then for the entire closed setup. The starting readings may differ because you are weighing different containers.
+3. Leave both near each other. After a day or longer, weigh both setups again. Keep the lid closed until after the reading. If an open cup change is too small to see on the scale, wait another day.
+4. Draw two pairs of bars with one vertical scale starting at zero. Label each pair before and after and compare the changes within each pair. Note the smallest change your scale can show.
+
+Record your own measurements
+
+| Setup | Before in grams | After in grams |
+| --- | --- | --- |
+| Open cup |  |  |
+| Whole closed setup |  |  |
+
+**Explain your evidence**
+
+1. Which pair changed more? Use your recorded readings.
+2. Could the lid let any water escape? How could that affect your measurement?
+3. Do you see any drops inside the lid? Where might they have come from?
+
+<details>
+<summary>Check your thinking</summary>
+
+Water vapor can leave the measured dish. Only the dish and what remains inside were weighed. Water in the room air still exists outside that measurement.
+
+</details>
+
+**Explain your thinking**
+
+Tell a partner what you would look for if you tried it.
+
+**Try it in a new situation**
+
+One group pounds clay flat on a plate. Another dries a damp sponge on an open plate. Give a different prediction for each comparison and say what must stay on each scale.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+If all the clay stays, squashing it should leave its total reading unchanged. The sponge setup can give a lower reading as water leaves for the air. Weigh each plate with its contents both times and document any material that leaves.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says the drop from 100 to 94 proves six grams of matter were destroyed.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Ask whether water left the area measured
+- Treat the drop as proof of destruction
+
+<details>
+<summary>Give me a clue</summary>
+
+What was weighed at each time?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Ask whether water left the area measured
+
+The lower reading shows that the measured setup lost material. It gives no evidence that matter was destroyed.
+
+</details>
+
+<a name="course-ks2-test-the-sounds-you-hear"></a>
+## England · Test the sounds you hear
+
+Sound · vibration, pitch and volume
+
+<a name="course-ks2-test-the-sounds-you-hear-lesson-1"></a>
+### 1. Find what is vibrating
+
+A vibration is a quick back-and-forth movement. A ruler’s vibrating tip makes nearby air vibrate as the sound travels to your ear.
+
+**Try it**
+
+Press one end of a ruler against a table edge. Flick the free end gently. What starts the sound?
+
+- The ruler stays still
+- The ruler tip moves back and forth
+- The table decides the note
+
+<details>
+<summary>Give me a hint</summary>
+
+What can you see moving right after the flick?
+
+</details>
+
+<details>
+<summary>Does the air from the ruler travel all the way into my ear?</summary>
+
+The ruler pushes and pulls on nearby air. Each bit of air moves back and forth around its usual place and passes the disturbance along. The sound reaches your ear across the gap.
+
+Imagine a row of people passing along a clap. The pattern reaches the far end while each person stays near their own spot. What is travelling along the row?
+
+</details>
+
+<details>
+<summary>Can sound travel through the table?</summary>
+
+A tap can make the solid desk vibrate. The moving desk can pass vibrations to air near your ear. What two materials carry the vibration in that example?
+
+Imagine tapping one end of a wooden bench. Someone touching the other end can feel a small vibration. Which part of that path is solid?
+
+</details>
+
+**Compare two paths for a tap**
+
+Use a cup phone to compare how a gentle tap sounds when the string is free and when its movement is damped.
+
+**What you need**
+
+- Two paper cups already joined by a short string through their bases
+- A partner to help listen or hold the middle of the string
+- A pencil for recording your observations
+
+**Plan and measure**
+
+1. Move the cups apart until the string is taut and clear of other objects. Mark where each person stands. Tap one cup gently near its base and ask a partner to listen near the other cup.
+2. Keep the same positions and tap a second time while someone gently pinches the middle of the string. If needed, ask a third person to pinch the string. Try again with the string free.
+3. Repeat both conditions with the same cups, string and positions. Ask the listener to describe what they heard without telling them which result you expect.
+
+Write what you heard, or write unclear if you could not tell. Air around the cups can also carry sound.
+
+| String condition | First run | Second run |
+| --- | --- | --- |
+| Free to vibrate |  |  |
+| Gently pinched |  |  |
+
+**Explain your evidence**
+
+1. What changed when the middle of the string was pinched? What did you try to keep the same?
+2. If you could still hear a tap, what other route might the sound have taken?
+3. If you wanted to compare cotton and nylon lines, what else should stay the same?
+
+<details>
+<summary>Check your thinking</summary>
+
+The ruler tip moves back and forth. The free end alternates between rising and falling and sets the nearby air vibrating.
+
+</details>
+
+**Explain your thinking**
+
+Which observation would make you change your mind?
+
+**Try it in a new situation**
+
+A handbell rings. A pupil gently stops the bell’s metal body with their hand. Predict what happens to the ringing and explain.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The ringing fades quickly because holding the metal damps its vibration. A nearby listener hears less sound once the bell moves less.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says a drum can keep sounding normally while its drum skin is held firmly still.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Compare free and held drum skin
+- Read the colour label
+
+<details>
+<summary>Give me a clue</summary>
+
+What part can be allowed to move in just one trial?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Compare free and held drum skin
+
+Holding the skin damps the movement that produces the sound.
+
+</details>
+
+**Make a prediction**
+
+Tap a baking tray gently. It rings. Repeat the tap and then rest a hand on the tray. What do you predict?
+
+- The ring fades sooner
+- The ring lasts longer
+
+<details>
+<summary>Give me a clue</summary>
+
+What changes while the tray is ringing when the hand is in contact?
+
+</details>
+
+Which observation most directly checks how the hand affected the tray?
+
+- The shaking died down
+- The tray changed colour
+
+<details>
+<summary>Check your prediction</summary>
+
+The ring fades sooner
+
+The shaking died down
+
+Less movement at the same edge is evidence that the vibration was damped.
+
+The hand damps the vibrations, so the ringing fades sooner.
+
+</details>
+
+<a name="course-ks2-test-the-sounds-you-hear-lesson-2"></a>
+### 2. Change the pitch
+
+Pitch tells you whether a note sounds high or low. Faster vibrations give a higher pitch. With the same ruler and grip, a shorter free end usually vibrates faster.
+
+**Try it**
+
+A ruler hangs 4 centimetres over a desk in one trial and 10 centimetres in another. Which free length will usually give the higher note?
+
+- The 10 centimetre overhang
+- The 4 centimetre overhang
+- They always sound equally high
+
+<details>
+<summary>Give me a hint</summary>
+
+Which length takes less time to bend and return?
+
+</details>
+
+<details>
+<summary>Will plucking harder make the note higher?</summary>
+
+With the same string and a gentle pluck, a bigger movement mostly makes the note louder. Pitch follows how fast the string repeats its movement. Which feature would you listen for to compare pitch?
+
+Imagine playing the same guitar note softly and then a little louder. You can still hum the same note. What changed between the two sounds?
+
+</details>
+
+<details>
+<summary>Why does shortening a string change the note?</summary>
+
+For identical strings at the same tension, a shorter free section repeats its motion more quickly. A quicker vibration gives a higher pitch. Which part of the string is free to vibrate?
+
+Imagine watching two videos for the same length of time. One string completes more back-and-forth movements. Which sound should be higher, and what have you kept fixed?
+
+</details>
+
+**Test two free lengths of a ruler**
+
+Predict which overhang will make a higher note. Try the two lengths on the same ruler.
+
+**What you need**
+
+- One flexible plastic ruler
+- A firm table and a pencil for your notes
+
+**Plan and measure**
+
+1. Hold the ruler firmly against a table with 10 centimetres free over the edge. Flick it gently and listen from one position.
+2. Keep the same ruler, desk and listening position. Move the ruler to leave 4 centimetres over the edge, then flick it gently again.
+3. Compare the pitch. Record higher, lower, similar or unclear. Repeat with the 4 centimetre length first. Ask a partner to compare if you prefer, or use the written string example in the lesson.
+
+Use one column for each order. Note what you heard or what your partner described.
+
+| Free length | Long first | Short first |
+| --- | --- | --- |
+| 10 cm |  |  |
+| 4 cm |  |  |
+
+**Explain your evidence**
+
+1. Was the relative pitch similar when you reversed the order?
+2. Why did you keep the ruler the same?
+3. If the comparison is unclear, what further evidence would you look for?
+
+<details>
+<summary>Check your thinking</summary>
+
+The 4 centimetre overhang. With this ruler, the shorter free length vibrates faster.
+
+</details>
+
+**Explain your thinking**
+
+Which observation would make you change your mind?
+
+**Try it in a new situation**
+
+Two guitar strings are identical and pulled equally tight. A player presses one against the fingerboard so less of it is free to vibrate. Which one is likely to have a higher note?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The string with the shortened vibrating section should have a higher pitch because it vibrates faster.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says a higher pitch always means a louder sound.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Ask only which is louder
+- Compare two notes at a similar loudness
+
+<details>
+<summary>Give me a clue</summary>
+
+Can you describe a quiet, high note?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Compare two notes at a similar loudness
+
+Pitch and loudness describe different things. A note can be high and quiet.
+
+</details>
+
+**Make a prediction**
+
+In a slow-motion clip, two strips complete three and five vibrations in the same time. Which strip gives the higher note?
+
+- The five-vibration strip
+- The three-vibration strip
+
+<details>
+<summary>Give me a clue</summary>
+
+Compare how many back-and-forth movements fit in the same time.
+
+</details>
+
+Which comparison supports your pitch prediction?
+
+- Cycles in equal time
+- How wide each swing looks
+
+<details>
+<summary>Check your prediction</summary>
+
+The five-vibration strip
+
+Cycles in equal time
+
+The count of cycles in equal time compares the vibration rates.
+
+The strip with five vibrations repeats its motion faster, so its pitch is higher.
+
+</details>
+
+<a name="course-ks2-test-the-sounds-you-hear-lesson-3"></a>
+### 3. Make a fair loudness comparison
+
+A bigger vibration of the same source tends to make a louder sound at the same listening position. The same sound often seems quieter farther away.
+
+**Try it**
+
+Two pupils tap the same practice drum from the same spot. One taps gently and one a little harder. Where should a listener sit to compare the taps fairly?
+
+- At the same place for both taps
+- Move farther away for the harder tap
+- Swap to a larger drum midway
+
+<details>
+<summary>Give me a hint</summary>
+
+If the sounds seem equal, which change caused that?
+
+</details>
+
+<details>
+<summary>Why does the same sound get fainter when I move away?</summary>
+
+Sound spreads out as it moves away from a source. Farther away, a small patch of air usually receives a smaller share of the sound energy. Which setting should stay fixed if you want to check distance?
+
+Think about one splash spreading into wider ripples. The disturbance has more space to cover farther out. How would you compare two listening positions if the room also had echoes?
+
+</details>
+
+<details>
+<summary>What if I can still hear it clearly from the far door?</summary>
+
+Hard surfaces can reflect sound back into a room. Reflections, walls and background sounds can affect the loudness you hear. Compare the same source at two distances more than once.
+
+Try drawing two paths from the source to a listener. One goes straight there and one bounces off a wall. Which path might go away if you tried the comparison outdoors?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+At the same place for both taps. Keeping the distance fixed helps isolate how the strength of the tap affects loudness.
+
+</details>
+
+**Explain your thinking**
+
+Which observation would make you change your mind?
+
+**Try it in a new situation**
+
+A classroom timer stands at one end of a quiet room. You want to check if it sounds fainter at the far door. What should you do?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Compare the same timer at two measured distances, with the same listener and setting. Repeat and compare the pattern. Room echoes and background noise can affect what you hear.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says the quieter sound must have come from a gentler tap, even if the listener moved.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Choose a bigger drum
+- Repeat from one listening position
+
+<details>
+<summary>Give me a clue</summary>
+
+Which condition changed besides the tap?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Repeat from one listening position
+
+A change in distance could also affect loudness, so repeat with distance fixed.
+
+</details>
+
+**Make a prediction**
+
+A recording makes the second clap sound louder. The recorder was twice as close for the second clap. Can you tell which clap was stronger at its source?
+
+- I cannot tell yet
+- The second clap was stronger
+
+<details>
+<summary>Give me a clue</summary>
+
+Which part of the setup changed when the recorder moved?
+
+</details>
+
+Which replay would isolate the strength of the claps better?
+
+- Move the recorder again
+- Record from the same spot
+
+<details>
+<summary>Check your prediction</summary>
+
+I cannot tell yet
+
+Record from the same spot
+
+A fixed distance leaves fewer possible explanations for a difference in the recording.
+
+A closer recorder can pick up a louder sound from the same source. This comparison alone leaves the clap strength uncertain.
+
+</details>
+
+<a name="course-ks2-follow-energy-through-a-toy-lab"></a>
+## US · California · Follow energy through a toy lab
+
+Physical science · energy, collisions and transfer
+
+<a name="course-ks2-follow-energy-through-a-toy-lab-lesson-1"></a>
+### 1. Compare two runs of the same cart
+
+A faster-moving cart has more energy of motion than the same cart moving more slowly. A change it makes in the same object can give evidence about that difference.
+
+**Try it**
+
+The same toy cart rolls into the same foam block on two runs. The block starts on the same line and slides farther on the quicker run. Which run gives evidence of more energy of motion before contact?
+
+- Both runs must be equal
+- The quicker run
+- The slower run
+
+<details>
+<summary>Give me a hint</summary>
+
+In which run did the block move farther from the line?
+
+</details>
+
+<details>
+<summary>Does a heavier cart always have more energy of motion than a lighter one?</summary>
+
+Mass and speed both matter for energy of motion. At the same speed a heavier cart has more, but a heavy parked cart has no energy of motion. Which feature should stay the same when you compare mass?
+
+Imagine a small cart rolling past a large parked cart. Now imagine both rolling at the same speed. What changed about the comparison between the two pictures?
+
+</details>
+
+<details>
+<summary>Does a faster cart always move the block farther?</summary>
+
+Under the same conditions, a faster run can move a target farther. Changing the floor or how the carts meet can also change the distance. What would you keep fixed to test the effect of speed?
+
+Picture the same cart and block on tile and then on a rug. The rug can slow the block sooner. How could two trials on the same surface help you judge the cart’s arrival?
+
+</details>
+
+**Record three cart arrivals**
+
+Predict how far a foam block will slide at slower and faster arrivals. Try three release points on one low ramp.
+
+**What you need**
+
+- One toy cart and one lightweight foam block
+- Stiff cardboard, a book and removable tape
+- A ruler and a pencil
+
+**Plan and measure**
+
+1. Use the cardboard and book as a low ramp on a clear floor. Mark three release points on the ramp and one starting line for the block beyond the foot.
+2. Put the block at the line. Let the cart go from the lowest mark without pushing it. Watch just before contact. Mark where the block stops and measure how far it slid.
+3. Reset the cart and block and use the middle and highest marks. Repeat at each mark until you have three observations. A partner can watch the arrival and check which looked quicker. If a run misses, note it and repeat.
+
+Write the distance the block slid in each run. Note separately if you could not tell which arrival was quicker.
+
+| Release point | Run 1 | Run 2 | Run 3 |
+| --- | --- | --- | --- |
+| Low |  |  |  |
+| Middle |  |  |  |
+| High |  |  |  |
+
+**Explain your evidence**
+
+1. How did the slide change between the slowest and fastest arrivals? Give evidence from two runs.
+2. Did two runs from the same release point move the block by exactly the same distance?
+3. Why should the surface stay the same when comparing the arrivals?
+
+<details>
+<summary>Check your thinking</summary>
+
+The quicker run. The quicker cart moved the same block farther under the same conditions. That observation supports the comparison.
+
+</details>
+
+**Explain your thinking**
+
+Which observation would make you change your mind?
+
+**Try it in a new situation**
+
+A quick tennis ball and a slow tennis ball reach matching stacks of paper cups. Explain what a repeated difference in the cups’ movement might tell you. Name a control.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+If the quicker ball repeatedly makes more cups move, that supports an explanation based on its greater energy of motion. Use the same ball and rebuild the same stack on the same surface for each run.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says a cart’s energy of motion stays equal whenever you use the same cart, even if it comes in faster.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Compare a red cart with a blue cart
+- Try the same cart at two speeds
+
+<details>
+<summary>Give me a clue</summary>
+
+Which kind of energy is being discussed?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Try the same cart at two speeds
+
+Changing the speed of the same cart changes its energy of motion. The two runs give a way to look for evidence.
+
+</details>
+
+**Make a prediction**
+
+A loaded toy wagon and an empty one roll past a mark at the same speed. Which has more energy of motion?
+
+- The empty wagon
+- The loaded wagon
+
+<details>
+<summary>Give me a clue</summary>
+
+What differs between the wagons when they reach the mark?
+
+</details>
+
+What detail supports that comparison?
+
+- The load adds mass at the same speed
+- The wagon paint makes it quicker
+
+<details>
+<summary>Check your prediction</summary>
+
+The loaded wagon
+
+The load adds mass at the same speed
+
+The load increases mass while the speed condition stays fixed.
+
+At equal speed the wagon with greater mass has more energy of motion.
+
+</details>
+
+<a name="course-ks2-follow-energy-through-a-toy-lab-lesson-2"></a>
+### 2. Ask a question about a collision
+
+When a moving object collides with a resting one, it can give some of its energy of motion to the other object. Look for a change in how each moves.
+
+**Try it**
+
+A marble rolls into a resting marble on a level tray. After the collision, the first slows down and the second starts rolling. Which observation shows that the second gained energy of motion?
+
+- The moving marble had a name
+- The resting marble begins rolling
+- The resting marble is round
+
+<details>
+<summary>Give me a hint</summary>
+
+Was it round before contact as well?
+
+</details>
+
+<details>
+<summary>Where does the motion energy go when both carts stop?</summary>
+
+Some energy can be transferred as sound or into a change of shape during a bump. Friction also warms the wheels and surface slightly as the carts slow. What could you look or listen for during a repeat?
+
+Think of a rolling ball that hits a cushion. The ball stops, the cushion squashes and the sound may be faint. Which change would show that something happened even after the ball stopped moving?
+
+</details>
+
+<details>
+<summary>How could I tell which cart arrived faster?</summary>
+
+Mark two places a short distance apart just before the collision. Compare the time the cart takes to cross that same stretch on each run. Which time would go with the faster arrival?
+
+Imagine a slow-motion video with a mark on the floor at each end of the stretch. Count how many frames the cart spends between the marks. Why should the distance between marks stay the same?
+
+</details>
+
+**Compare two arrivals at a resting cart**
+
+Predict what the target cart will do when the same incoming cart arrives at two different speeds.
+
+**What you need**
+
+- Two small toy carts
+- A stiff piece of cardboard, a book and removable tape
+- A clear floor and a pencil for your notes
+
+**Plan and measure**
+
+1. Make a low ramp with cardboard and a book. Set both trials on the same flat floor. Mark two release positions on the ramp and a starting line for the target beyond its foot.
+2. Place the target at the line. Release the incoming cart from the lower mark without a push. Record where the target stops. Reset both carts and try the higher mark.
+3. Repeat both runs on the same track. If a cart misses or turns, record that in the table and check what changed before repeating.
+
+Record the target’s stopping position relative to its starting line, or write missed if the carts did not meet.
+
+| Release mark | First run | Second run |
+| --- | --- | --- |
+| Lower |  |  |
+| Higher |  |  |
+
+**Explain your evidence**
+
+1. Did the same release mark generally make the target travel farther?
+2. What did you hold steady so the two speeds would be easier to compare?
+3. Which result would make you change your original prediction?
+
+<details>
+<summary>Check your thinking</summary>
+
+The resting marble begins rolling. It went from rest to moving when the first marble hit it.
+
+</details>
+
+**Explain your thinking**
+
+Which observation would make you change your mind?
+
+**Try it in a new situation**
+
+A rolling cart hits a resting cart. You want to find out how the arrival speed affects the resting cart. Write a testable question, a prediction and one measurement.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Ask whether the same resting cart travels farther when struck by a faster cart. Predict farther travel on the same surface. Mark its starting point and compare distances on repeat runs.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says the resting cart rolls because the track tilts, even though it starts moving on contact.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Ask which cart has a nicer shape
+- Compare contact with a no-contact trial
+
+<details>
+<summary>Give me a clue</summary>
+
+What would the resting cart do if the moving cart stopped just before it?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Compare contact with a no-contact trial
+
+A no-contact trial on the unchanged track checks whether the track alone makes the resting cart move.
+
+</details>
+
+**Make a prediction**
+
+A rubber ball bumps a paper cup. The cup slides along the table. A nearby person hears no click. Did the cup gain energy of motion?
+
+- No the collision was quiet
+- Yes the cup began moving
+
+<details>
+<summary>Give me a clue</summary>
+
+Look at the cup before and after the ball touches it.
+
+</details>
+
+Which detail best supports your prediction?
+
+- The cup changes position after contact
+- The cup makes a loud noise
+
+<details>
+<summary>Check your prediction</summary>
+
+Yes the cup began moving
+
+The cup changes position after contact
+
+The cup’s change from rest to sliding shows that it gained energy of motion.
+
+The cup gains energy of motion when it starts to slide. A quiet collision can still change motion.
+
+</details>
+
+<a name="course-ks2-follow-energy-through-a-toy-lab-lesson-3"></a>
+### 3. Find evidence across an air gap
+
+Light can carry energy across a space. A small solar cell can use light to make an electric current that runs a tiny motor.
+
+**Try it**
+
+A lamp shines on a small solar-powered fan. The fan spins. An opaque card blocks the light without touching the fan. What observation would support the idea that light was supplying energy?
+
+- The fan slows when the light is blocked
+- The fan spins faster whenever light is blocked
+- The lamp changes color
+
+<details>
+<summary>Give me a hint</summary>
+
+What is happening at the receiver across the gap?
+
+</details>
+
+<details>
+<summary>Does the solar fan use up the light?</summary>
+
+The solar cell takes in some of the light energy and transfers some of it to the motor by an electric current. The blades move, and some energy also warms the cell or motor. Which effect can you see?
+
+Imagine covering only part of the cell while keeping the lamp in place. The motor might slow or stop. What would you observe when you uncover the cell again?
+
+</details>
+
+<details>
+<summary>Can a clear sheet stop the fan the same way as a card?</summary>
+
+A clear sheet usually lets more light through than a thick card. It can still reflect or absorb some light. What would you compare while keeping the distance from the lamp to the cell fixed?
+
+Try imagining three paths from the same lamp to the same cell. Leave one open, put a clear sheet in one and a card in the other. What result would make you check how much light each material lets through?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+The fan slows when the light is blocked. The fan receives less light, so the solar cell has less energy available to run the motor.
+
+</details>
+
+**Explain your thinking**
+
+Which observation would make you change your mind?
+
+**Try it in a new situation**
+
+A solar toy slows while a cloud covers the Sun and speeds up after it passes. Plan a fair indoor test that would strengthen the explanation.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Use the same toy and lamp. Block and unblock the beam without touching the toy. Repeat and compare whether the motor slows and speeds up with the same light changes.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says the blocking card powers the motor by touching it, even when the card stays in the air gap.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Touch the fan blades with the card
+- Watch the motor while keeping the card clear of the toy
+
+<details>
+<summary>Give me a clue</summary>
+
+What would the contact explanation predict if the card never touches the toy?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Watch the motor while keeping the card clear of the toy
+
+A repeat across a gap tests whether blocking light changes motion without contact.
+
+</details>
+
+**Make a prediction**
+
+A flashlight powers a toy’s solar cell from one fixed spot. In one trial there is a clear sheet in the beam. In the next there is a thick opaque card. When is the motor more likely to run?
+
+- With the clear sheet
+- With the thick card
+
+<details>
+<summary>Give me a clue</summary>
+
+Trace the beam from the flashlight through each material toward the cell.
+
+</details>
+
+Which observation checks whether the material changed how much light reached the cell?
+
+- Compare the light at the cell
+- Compare the weight of the sheets
+
+<details>
+<summary>Check your prediction</summary>
+
+With the clear sheet
+
+Compare the light at the cell
+
+Comparing the light at the same position checks what each material let through.
+
+The clear sheet generally lets more light reach the solar cell than the opaque card. A dim beam may still fail to run the motor.
 
 </details>
 
@@ -222,6 +2792,418 @@ A sealed syringe holds air. Its volume falls slowly while the temperature stays 
 <summary>Check your thinking</summary>
 
 Pressure rises. The same particles have less space and strike each unit area of the walls more often.
+
+</details>
+
+<a name="course-ks3-run-a-daylight-observatory"></a>
+## England · Run a daylight observatory
+
+Space physics · seasons, tilt and day length
+
+<a name="course-ks3-run-a-daylight-observatory-lesson-1"></a>
+### 1. The late light club
+
+Our club meets outdoors at five. A model diary gives sunrise and sunset in the same clock system. In January the Sun rises at eight and sets at four in the afternoon. In May it rises at five and sets at eight in the evening.
+
+**Try it**
+
+In which month could the club start in daylight at five in the afternoon?
+
+- Both months
+- January
+- May
+
+<details>
+<summary>Give me a hint</summary>
+
+Mark the meeting on each day’s time line.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+May. In May the meeting falls between sunrise and sunset. In January it starts an hour after sunset.
+
+</details>
+
+**Explain your thinking**
+
+Would a meeting at noon give the same evidence? Explain.
+
+**Try it in a new situation**
+
+Two autumn records show sunrise at seven and sunset at six in the evening, then sunrise at eight and sunset at five in the evening. Explain the change in daylight.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Daylight falls from eleven hours to nine. The later sunrise loses an hour and the earlier sunset loses another.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — A town puts every clock forward one hour overnight. That alone adds an hour of daylight.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Both endpoint labels move together
+- The later sunset creates an extra hour
+
+<details>
+<summary>Give me a clue</summary>
+
+What happens to the morning clock reading?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Both endpoint labels move together
+
+Renaming both endpoints leaves the interval between them unchanged.
+
+</details>
+
+<a name="course-ks3-run-a-daylight-observatory-lesson-2"></a>
+### 2. A tilted globe
+
+Imagine a globe beside a lamp. The axis is the line through the poles about which Earth spins. It is tilted. In June the north end leans towards the Sun. Follow a dot in England for one turn of the globe.
+
+**Try it**
+
+Around the June solstice, which part of the turn lasts longer for the dot in England?
+
+- Both parts are equal
+- The dark part
+- The sunlit part
+
+<details>
+<summary>Give me a hint</summary>
+
+Imagine tracing the dot’s circle around the tilted axis.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+The sunlit part. The tilt carries the dot through a longer arc in sunlight than in darkness. The whole turn still takes about a day.
+
+</details>
+
+**Explain your thinking**
+
+Explain to a partner why a longer daylight interval need not mean a slower spin.
+
+**Try it in a new situation**
+
+A second model has an upright axis perpendicular to its orbit. What daylight pattern would you predict at an English latitude as this model travels round the lamp?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+In this ideal model the boundary divides the ring in half throughout the year. Each turn gives about twelve hours of daylight, without the seasonal swing caused by tilt.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — A model globe spins twice as fast with its tilt fixed. The fraction of each turn spent in light must double.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- The dot visits twice as much of the ring in one turn
+- The same arc stays lit
+
+<details>
+<summary>Give me a clue</summary>
+
+How far does the dot travel in one complete turn?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+The same arc stays lit
+
+One turn still traces the same circle. Both the light and dark intervals take half as long.
+
+</details>
+
+<a name="course-ks3-run-a-daylight-observatory-lesson-3"></a>
+### 3. Two stations in June
+
+Two fictional stations lie equally far north and south of the equator. At the June solstice, North records fifteen hours of daylight and South records nine. Both share the same Earth and the same orbit.
+
+**Try it**
+
+Which station would you expect to have the longer daylight interval around the December solstice?
+
+- Neither station
+- North
+- South
+
+<details>
+<summary>Give me a hint</summary>
+
+Keep the axis pointing in the same direction in space as Earth travels halfway round its orbit.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+South. Six months later the south end of the axis leans towards the Sun. The longer illuminated arc is now at the southern station.
+
+</details>
+
+**Explain your thinking**
+
+Describe what the two stations could report to each other around an equinox.
+
+**Try it in a new situation**
+
+In March two stations have about twelve hours of daylight each. By June, station X has fourteen and station Y has ten. Infer their hemispheres and explain the pattern.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+X is in the northern hemisphere and Y in the southern. The lean of the north pole towards the Sun in June places more of the northern ring and less of the southern ring in light.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — Two places have equal daylight near an equinox. They must be in the same hemisphere.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Only northern places can have twelve hours
+- Places on opposite sides can also match
+
+<details>
+<summary>Give me a clue</summary>
+
+Think of the line between night and day passing near both poles.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Places on opposite sides can also match
+
+At an equinox the ideal light boundary passes through both poles and halves latitude rings on both sides of the equator.
+
+</details>
+
+<a name="course-ks3-read-a-changing-california-landscape"></a>
+## US · California · Read a changing California landscape
+
+California MS-ESS2-2 · Earth surface processes across scales
+
+<a name="course-ks3-read-a-changing-california-landscape-lesson-1"></a>
+### 1. The missing bank
+
+A fictional California creek team maps a bend before and after a winter storm. The outer bank is two meters farther back than before. The team sees exposed roots there and a new sand bar on the inside bend.
+
+**Try it**
+
+Which finding most directly shows that the outer bank lost material?
+
+- A new sand bar appeared
+- Rain fell upstream
+- The bank edge moved inland
+
+<details>
+<summary>Give me a hint</summary>
+
+Which measurement compares the same edge at two times?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+The bank edge moved inland. Maps tied to the same fixed points show land missing along the bank. Flowing water can carry loosened grains away. The maps alone cannot track each grain.
+
+</details>
+
+**Explain your thinking**
+
+What evidence could connect the new sand to the missing bank?
+
+**Try it in a new situation**
+
+At another bend, a surveyed bank retreats one meter and a gravel patch grows downstream over two days. Explain a possible link and one thing still uncertain.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Water could erode the bank, carry gravel and drop it where flow slows. The maps show both changes in two days but cannot establish where every pebble came from.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — A downstream sand bar grew after a flood. Every grain must have come from the nearest bend.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Other sources could supply sand
+- The nearest source is the only possible one
+
+<details>
+<summary>Give me a clue</summary>
+
+Follow the creek upstream beyond the bend.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Other sources could supply sand
+
+A flood can carry material from multiple locations. Growth shows accumulation without identifying a unique source.
+
+</details>
+
+<a name="course-ks3-read-a-changing-california-landscape-lesson-2"></a>
+### 2. A hillside in two frames
+
+In a model California canyon, a Friday image shows an intact slope. A Monday image shows a fresh scar above a pile of matching angular rock at the foot of the slope. A camera log is missing for the weekend.
+
+**Try it**
+
+Which explanation best connects the two new features?
+
+- Rock moved downhill from the scar
+- The entire canyon formed that weekend
+- The pile traveled uphill
+
+<details>
+<summary>Give me a hint</summary>
+
+What could link a loss high up to a gain below?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Rock moved downhill from the scar. A landslide can remove rock from high on a slope and leave debris below. The matching material and positions support this explanation, though the exact time and trigger remain unknown.
+
+</details>
+
+**Explain your thinking**
+
+What evidence would help you tell one slide from several smaller ones?
+
+**Try it in a new situation**
+
+A trail camera shows an empty gully at eight and a fan of muddy debris at ten. The hillside above has a fresh groove. Explain a possible event and the tightest time interval supported for the new fan.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Water and loose material could have flowed down the groove and spread into a fan. The fan appeared between eight and ten. Its formation may have taken much less than two hours.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — A fresh pile appeared between two photos taken a day apart. That proves a landslide lasted exactly one day.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- The gap equals the duration
+- The photos leave the duration open
+
+<details>
+<summary>Give me a clue</summary>
+
+What happens between camera frames?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+The photos leave the duration open
+
+The images limit when the pile formed. They do not show the start and end of the motion.
+
+</details>
+
+<a name="course-ks3-read-a-changing-california-landscape-lesson-3"></a>
+### 3. Build a delta story
+
+A fictional California river enters a lake. Equal-scale surveys show the delta edge advanced sixty meters in thirty years. A camera also caught a new three-meter sediment tongue forming in one flood. Both distances follow the same survey line.
+
+**Try it**
+
+Which account fits both records?
+
+- It grew exactly two meters every year
+- Rapid changes can contribute to long-term growth
+- The single flood built the whole delta
+
+<details>
+<summary>Give me a hint</summary>
+
+Compare the time covered by each record.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Rapid changes can contribute to long-term growth. Sediment can settle as a river slows near its mouth. A flood can add a patch quickly while many episodes reshape a larger area over decades.
+
+</details>
+
+**Explain your thinking**
+
+Ask a partner what might remove sediment between floods.
+
+**Try it in a new situation**
+
+A marsh edge advanced twelve meters in six years. It advanced seven meters during one wet month within that period. Explain how both measurements could be true and what the average hides.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The average is two meters per year. One month added seven meters, leaving five meters of net advance across the rest of the period. Deposition can come in bursts, with erosion between them.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — A shoreline advanced twenty meters in ten years. It must advance another two meters next year.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- A past average cannot guarantee next year’s change
+- The same advance must happen every year
+
+<details>
+<summary>Give me a clue</summary>
+
+What could a dry year or a storm change?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+A past average cannot guarantee next year’s change
+
+A mean rate summarizes past observations. Sediment supply and erosion can vary from year to year.
 
 </details>
 
@@ -278,22 +3260,1185 @@ The small-crystal runs were faster in this trial. Repeat with the same stirring 
 
 </details>
 
+<a name="course-ks4-audit-energy-in-a-household"></a>
+## England · Audit energy in a household
+
+Physics · power, transfers and efficiency
+
+<a name="course-ks4-audit-energy-in-a-household-lesson-1"></a>
+### 1. Predict the meter reading
+
+Power is the rate of energy transfer. One watt is one joule each second. To compare energy use, consider both power and operating time.
+
+**Try it**
+
+Which transfers more energy, a 1 kW heater running for 30 minutes or a 2 kW heater running for 10 minutes?
+
+- Both use the same energy
+- The 1 kW heater
+- The 2 kW heater
+
+<details>
+<summary>Give me a hint</summary>
+
+What would the meter do if the same heater ran twice as long?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+The 1 kW heater. Half an hour at 1 kW uses 0.5 kWh. One sixth of an hour at 2 kW uses about 0.33 kWh.
+
+</details>
+
+**Explain your thinking**
+
+Explain which observation would make you change your prediction.
+
+**Try it in a new situation**
+
+A 60 W lamp runs for two hours. A 20 W lamp runs for seven hours. Predict which adds more to the meter and justify the comparison.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The first lamp uses 120 watt-hours. The second uses 140 watt-hours and adds more to the meter. The calculation assumes each lamp draws its stated power throughout.
+
+</details>
+
+**Change one number**
+
+A model heater draws a steady 120 watts. How much energy does it use in 8 minutes?
+
+Make a prediction. What stays the same when you change the number?
+
+<details>
+<summary>Give me a clue</summary>
+
+How many minutes make an hour? Write the running time as part of an hour first.
+
+</details>
+
+<details>
+<summary>Check the calculation</summary>
+
+Divide 8 minutes by 60 to express the time in hours. Multiply that time by 120 watts to get 16 watt hours.
+
+Steady power model
+
+| Time in minutes | Energy in watt hours |
+| --- | --- |
+| 0 | 0 |
+| 8 | 16 |
+| 16 | 32 |
+
+</details>
+
+**Try another**
+
+What if the heater runs for 9 minutes?
+
+**Check an AI claim**
+
+Fictional AI claim — At a constant power, a fictional AI says halving the time doubles the energy used.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Fewer minutes add less energy
+- Fewer minutes add more energy
+
+<details>
+<summary>Give me a clue</summary>
+
+What does a single minute contribute at a fixed power?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Fewer minutes add less energy
+
+At fixed power, halving time halves energy.
+
+</details>
+
+<a name="course-ks4-audit-energy-in-a-household-lesson-2"></a>
+### 2. Compare two cooling trials
+
+Energy transfers from warmer objects to cooler surroundings. Insulation can slow this transfer. Compare temperature drops using the same starting temperature, time and container.
+
+**Try it**
+
+In a model trial two identical cups start at 50 °C. After ten minutes a wrapped cup is at 44 °C and a bare one at 38 °C. Which cooled more slowly?
+
+- The bare cup
+- The wrapped cup
+- They cooled equally
+
+<details>
+<summary>Give me a hint</summary>
+
+Could the larger temperature difference change the rate of cooling?
+
+</details>
+
+**Compare two cups as they warm**
+
+The classroom model cools warm cups. Here, cool water starts below room temperature. Predict which cup will change temperature more over the same interval. An unwrapped cup and a wrapped cup should differ only in the sleeve.
+
+**What you need**
+
+- Two matching cups and the same amount of cool tap water for each
+- A strip of dry cloth or paper for one sleeve
+- A thermometer, a measure for water, a timer and paper
+
+**Plan and measure**
+
+1. Put the cups next to each other away from sun and draughts. Pour equal amounts of water from the same container. Wrap one cup and leave the other bare. Keep both tops uncovered.
+2. Measure the room temperature and both starting temperatures. If the water is already close to room temperature, record that the trial may show too small a change to compare.
+3. Start the timer and measure both cups at five and ten minutes. Place the thermometer at the same depth away from the cup wall. Note the time if one reading takes longer.
+4. Run a fresh pair with the wrapped cup on the opposite side of the table. Record the new starting readings. Compare the temperature changes within each run.
+
+Temperatures in degrees Celsius. Copy this table and record room temperature for each run.
+
+| Reading time | Wrapped cup | Bare cup |
+| --- | --- | --- |
+| Start |  |  |
+| 5 minutes |  |  |
+| 10 minutes |  |  |
+
+**Explain your evidence**
+
+1. Did the same cup’s temperature move farther toward room temperature in both runs? Compare the changes from each cup’s own starting reading.
+2. Is the gap between the cups’ changes bigger than two thermometer steps? You used four readings. If the results are close or disagree, say what you can conclude and name one improvement.
+3. Would a similar sleeve be useful for keeping a warm drink warm? Explain how changing the direction of the temperature difference affects your prediction.
+
+<details>
+<summary>Check your thinking</summary>
+
+The wrapped cup. It fell by six degrees while the bare cup fell by twelve over the same interval.
+
+</details>
+
+**Explain your thinking**
+
+Explain which observation would make you change your prediction.
+
+**Try it in a new situation**
+
+Two equally warm boxes cool outdoors. One is in wind and one in still air. The wind-exposed box cools faster. What would you change to compare their insulation fairly?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Place both boxes in the same sheltered conditions. Match their size, contents and start temperature. Change only the insulation, record both temperatures at fixed times and repeat.
+
+</details>
+
+**Change one number**
+
+In this model the cups start at 50 degrees Celsius. The wrapped cup drops half a degree each minute. The bare cup drops one degree each minute. After 12 minutes, what is the wrapped cup’s temperature?
+
+Make a prediction. What stays the same when you change the number?
+
+<details>
+<summary>Give me a clue</summary>
+
+Find the change for the wrapped cup. Subtract it from that cup’s starting reading.
+
+</details>
+
+<details>
+<summary>Check the calculation</summary>
+
+The wrapped cup drops 6 degrees to 44. The bare cup drops 12 degrees to 38. The model holds both rates fixed for this short check.
+
+Cooling model in degrees Celsius
+
+| Minutes | Wrapped | Bare |
+| --- | --- | --- |
+| 0 | 50 | 50 |
+| 12 | 44 | 38 |
+
+</details>
+
+**Try another**
+
+What if the cups cool for 13 minutes?
+
+**Check an AI claim**
+
+Fictional AI claim — A fictional AI says a blanket increases a cooling cup’s temperature by supplying energy.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- The blanket supplies energy
+- The wrapped cup still cools
+
+<details>
+<summary>Give me a clue</summary>
+
+Compare the wrapped cup’s later reading with its own starting reading.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+The wrapped cup still cools
+
+A smaller drop can mean slower transfer. It supplies no evidence that the cover heated the water.
+
+</details>
+
+<a name="course-ks4-audit-energy-in-a-household-lesson-3"></a>
+### 3. Trace a lamp’s energy
+
+An energy budget tracks where energy goes. Efficiency is the useful output divided by the total input. Which output counts as useful depends on the purpose.
+
+**Try it**
+
+A reading lamp transfers 100 J electrically. It transfers 20 J to useful light. What is its efficiency for lighting?
+
+- All the input
+- Eighty percent
+- Twenty percent
+
+<details>
+<summary>Give me a hint</summary>
+
+Where must the energy arrive to do the intended job?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Twenty percent. Divide twenty by a hundred. The remaining energy is transferred in other ways, largely heating the lamp and surroundings.
+
+</details>
+
+**Explain your thinking**
+
+Explain which observation would make you change your prediction.
+
+**Try it in a new situation**
+
+Two display lamps produce the same useful light. One draws less electrical energy. What does this say about their efficiency for lighting?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The lamp drawing less energy has the larger useful fraction for lighting because the useful output is equal. Efficiency for heating would require measuring useful warming separately.
+
+</details>
+
+**Change one number**
+
+A model lamp receives 20 joules. It gives 6 joules of useful light. What percentage serves the lighting purpose?
+
+Make a prediction. What stays the same when you change the number?
+
+<details>
+<summary>Give me a clue</summary>
+
+Which share goes on top of the fraction if the goal is to light a page?
+
+</details>
+
+<details>
+<summary>Check the calculation</summary>
+
+6 divided by 20, multiplied by 100, gives 30 percent.
+
+Lighting energy budget
+
+| Transfer | Joules |
+| --- | --- |
+| Electrical input | 20 |
+| Useful light | 6 |
+| Other transfers | 14 |
+
+</details>
+
+**Try another**
+
+What if 7 joules become useful light?
+
+**Check an AI claim**
+
+Fictional AI claim — A fictional AI says energy conservation makes every lamp fully efficient.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Trace useful light and other transfers
+- Treat every transfer as useful
+
+<details>
+<summary>Give me a clue</summary>
+
+Which transfers serve the reader’s aim?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Trace useful light and other transfers
+
+Conservation accounts for all energy. It does not say all of that energy serves the purpose.
+
+</details>
+
+<a name="course-ks4-test-a-temperature-model"></a>
+## US · California · Test a temperature model
+
+CA NGSS · physical science investigations and systems models
+
+<a name="course-ks4-test-a-temperature-model-lesson-1"></a>
+### 1. Predict a shared temperature
+
+In a model that exchanges no energy with the room, energy transfers from warmer water to cooler water. Equal masses of water with the same specific heat capacity reach the midpoint temperature when mixed, if the container stores negligible energy.
+
+**Try it**
+
+In this model, equal masses of water starting at 20 °C and 40 °C mix. What temperature do you predict?
+
+- Forty degrees
+- Sixty degrees
+- Thirty degrees
+
+<details>
+<summary>Give me a hint</summary>
+
+Watch both readings at the same times. Which direction should each move?
+
+</details>
+
+**Test a prediction about mixing water**
+
+Use cool tap water and water that has sat indoors until it reaches room temperature. The classroom model treats the cup and room as having negligible effects. Decide what would count as agreement with that model.
+
+**What you need**
+
+- Cool tap water and room-temperature water
+- Two matching cups and a larger cup with a loose cover or lid
+- A thermometer, measuring cup or scale, and paper
+
+**Plan and measure**
+
+1. Measure both starting temperatures. Use the same mass of each sample. If you use a measuring cup, equal volumes of water are a close approximation to equal masses here.
+2. Find the model’s midpoint from the two readings. Record the prediction before pouring.
+3. Pour the samples into the larger cup, mix gently and cover it loosely. Measure the mixture away from the cup wall. Record the time after mixing and a second reading shortly afterward.
+4. Repeat with the same amounts and comparable starting temperatures. Then try twice as much cool water as room-temperature water. Write a new prediction that accounts for the ratio before mixing.
+
+Record temperatures in degrees Celsius. Record how much water each portion contains.
+
+| Record | Equal run 1 | Equal run 2 | Unequal run |
+| --- | --- | --- | --- |
+| Cool amount |  |  |  |
+| Room temp. amount |  |  |  |
+| Cool start |  |  |  |
+| Room temp. start |  |  |  |
+| Predicted final |  |  |  |
+| First mixed reading and time |  |  |  |
+| Second mixed reading and time |  |  |  |
+
+**Explain your evidence**
+
+1. How far was each equal-mass result from its own predicted midpoint? Compare those differences with the thermometer’s smallest step.
+2. Did increasing the cool portion move the reading toward its starting temperature? Use both starting readings and the mass ratio in your explanation.
+3. When might warming the cup, transfer to the air, or delay in measuring matter? Propose one repeat that checks one of those effects.
+
+<details>
+<summary>Check your thinking</summary>
+
+Thirty degrees. Each portion changes by ten degrees. For equal masses of the same liquid, the energy lost by the warmer portion equals the energy gained by the cooler one.
+
+</details>
+
+**Explain your thinking**
+
+Explain which observation would make you change your prediction.
+
+**Try it in a new situation**
+
+Two equal-mass sealed water pouches start at 18 °C and 30 °C. They touch inside the model. Sketch how the two readings could change before settling.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The warmer pouch cools and the cooler pouch warms. The readings approach 24 °C if they contain equal masses and transfers outside the pouches are negligible.
+
+</details>
+
+**Change one number**
+
+Equal masses of water start at 14 and 30 degrees Celsius. They mix without energy exchange with the container or room. What is their shared temperature in the model?
+
+Make a prediction. What stays the same when you change the number?
+
+<details>
+<summary>Give me a clue</summary>
+
+Where is the point halfway between the starting temperatures?
+
+</details>
+
+<details>
+<summary>Check the calculation</summary>
+
+The two equal masses start 16 degrees apart. They change by equal amounts toward 22 degrees.
+
+Ideal equal-mass water model in degrees Celsius
+
+| Water portion | Start | Final |
+| --- | --- | --- |
+| Cooler | 14 | 22 |
+| Warmer | 30 | 22 |
+
+</details>
+
+**Try another**
+
+What if the cool sample starts at 15 degrees?
+
+**Check an AI claim**
+
+Fictional AI claim — A fictional AI says water starting at 15 °C and 25 °C will settle at 40 °C after mixing without another energy source.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Temperatures always add when liquids mix
+- The result is above both starting temperatures
+
+<details>
+<summary>Give me a clue</summary>
+
+Find the range that the two starting readings bound.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+The result is above both starting temperatures
+
+Energy is transferred between portions. An isolated mixture cannot exceed the warmer start in this model.
+
+</details>
+
+<a name="course-ks4-test-a-temperature-model-lesson-2"></a>
+### 2. Change how much water there is
+
+Two masses of the same liquid need different quantities of energy for the same change in temperature. In an otherwise isolated mix, a larger portion pulls the final temperature closer to its own start.
+
+**Try it**
+
+A small warm water sample at 36 °C joins a water sample three times its mass at 20 °C. Compared with the midpoint, where is the final temperature?
+
+- Closer to thirty-six degrees
+- Closer to twenty degrees
+- Exactly at the midpoint
+
+<details>
+<summary>Give me a hint</summary>
+
+Which two initial conditions would otherwise change the energy balance?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Closer to twenty degrees. The larger cooler portion needs more energy for each degree of warming. In the ideal model the final temperature is 24 °C.
+
+</details>
+
+**Explain your thinking**
+
+Explain which observation would make you change your prediction.
+
+**Try it in a new situation**
+
+Keep the starting temperatures fixed but swap which portion has the larger mass. Predict how the final reading changes and name one control.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+With the same total mass and same starts, making the warm portion three times as massive as the cool portion moves the ideal balance from 24 to 32 °C. Keep the container and measurement procedure fixed.
+
+</details>
+
+**Change one number**
+
+In an isolated model, mix 5 equal portions of water at 20 degrees Celsius with two portions at 32 degrees. Will the shared reading be nearer 20 degrees or at the midpoint?
+
+Make a prediction. What stays the same when you change the number?
+
+<details>
+<summary>Give me a clue</summary>
+
+How many portions contribute each starting temperature? A midpoint gives equal weight to both starting temperatures.
+
+</details>
+
+<details>
+<summary>Check the calculation</summary>
+
+Weight each starting temperature by the number of equal portions. The model gives 23.4 degrees Celsius to the nearest tenth.
+
+Water mixing model
+
+| Water | Portions | Degrees Celsius at the start |
+| --- | --- | --- |
+| Cool | 5 | 20 |
+| Warm | 2 | 32 |
+
+</details>
+
+**Try another**
+
+What if the cool sample has 6 portions?
+
+**Check an AI claim**
+
+Fictional AI claim — A fictional AI says the unweighted average works for any masses.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Change every variable between runs
+- Compare equal and unequal masses with the same starts
+
+<details>
+<summary>Give me a clue</summary>
+
+Which single change would isolate the mass ratio?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Compare equal and unequal masses with the same starts
+
+An unweighted midpoint is an ideal equal-mass result for the same liquid. Changing the ratio changes the energy balance.
+
+</details>
+
+<a name="course-ks4-test-a-temperature-model-lesson-3"></a>
+### 3. Find the missing transfer
+
+Choose a system boundary before balancing energy changes. The energy gained inside plus energy leaving equals energy supplied or lost by other components. An unexpected balance can suggest an omitted component or a measurement error.
+
+**Try it**
+
+A model warm block loses 120 J. The water gains 90 J. Its cup gains 10 J. If no other store changes inside, how much energy leaves the boundary?
+
+- All the energy
+- Thirty joules
+- Twenty joules
+
+<details>
+<summary>Give me a hint</summary>
+
+Can you measure what happens to the cup itself?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Twenty joules. The water and cup gain 100 J together. The remaining 20 J leave the chosen system.
+
+</details>
+
+**Explain your thinking**
+
+Explain which observation would make you change your prediction.
+
+**Try it in a new situation**
+
+A model records a warm plate losing 80 J and a box gaining only 50 J. Describe two ways you could investigate the remaining 30 J before deciding it all escaped to the room.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Measure the container as well as the box and repeat with better insulation. Check both sensors and the measurement uncertainty. Those tests could explain part of the missing transfer before assigning it to the room.
+
+</details>
+
+**Change one number**
+
+A model block loses 50 joules. Water inside the system gains 30 joules and its cup gains 8. No other store inside changes. How much energy leaves the system?
+
+Make a prediction. What stays the same when you change the number?
+
+<details>
+<summary>Give me a clue</summary>
+
+Include both gains before finding the difference from the block’s loss.
+
+</details>
+
+<details>
+<summary>Check the calculation</summary>
+
+The water and cup gain 38 joules together. This leaves 12 joules for the transfer out.
+
+Model energy transfers
+
+| Component | Joules lost | Joules gained |
+| --- | --- | --- |
+| Block | 50 | 0 |
+| Water | 0 | 30 |
+| Cup | 0 | 8 |
+| Surroundings | 0 | 12 |
+
+</details>
+
+**Try another**
+
+What if the cup gains 9 joules?
+
+**Check an AI claim**
+
+Fictional AI claim — A fictional AI says a difference between two readings proves energy was destroyed.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Accept the first two readings as the full system
+- Look for unmeasured stores and transfers
+
+<details>
+<summary>Give me a clue</summary>
+
+What is inside the line you drew and what can leave it?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Look for unmeasured stores and transfers
+
+A mismatch can result from omitted transfers or uncertainty. It is evidence to investigate, not evidence of destruction.
+
+</details>
+
+<a name="course-ks4-test-a-circuit-model"></a>
+## England · Test a circuit model
+
+Physics · current, resistance and circuit measurements
+
+**Before you begin**
+
+Read a ratio and know that current is measured in amperes, potential difference in volts and resistance in ohms.
+
+**What you will learn**
+
+Predict meter readings in ideal series and parallel circuits. Use paired readings and uncertainty to check a fixed-resistance model.
+
+**Final project**
+
+Design a paper circuit check that distinguishes a branch from a single loop. Label the meter positions and predict what readings would change your conclusion.
+
+<a name="course-ks4-test-a-circuit-model-lesson-1"></a>
+### 1. Predict current in one loop
+
+Use a paper model of an ideal 6 V supply and two fixed resistors, 4 Ω and 8 Ω, in one loop. The series resistance is 4 + 8 = 12 Ω. The current is the same through both resistors. Use V = IR to work out its size.
+
+**Try it**
+
+What current should an ammeter show anywhere in this loop?
+
+- 0.5 amperes
+- 1.5 amperes
+- 2 amperes
+
+<details>
+<summary>Give me a hint</summary>
+
+Work out the resistance of the whole loop before using the supply voltage.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+0.5 amperes. The combined resistance is 12 Ω and 6 ÷ 12 = 0.5 A.
+
+</details>
+
+**Explain your thinking**
+
+Predict what happens if a third fixed resistor is added in series.
+
+**Try it in a new situation**
+
+A 10 V supply drives 2 Ω and 3 Ω in series. Predict the current and the voltage across the 3 Ω resistor.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The total resistance is 5 Ω, so the current is 2 A. The 3 Ω resistor then has 2 × 3 = 6 V across it. The remaining 4 V is across the other resistor.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says that the second resistor takes less current because the first resistor uses some up.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- The same current flows through both resistors
+- The second resistor gets only the leftover current
+
+<details>
+<summary>Give me a clue</summary>
+
+Could charge steadily collect between the components in this model?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+The same current flows through both resistors
+
+Current is charge passing per second. At a steady rate, the charge entering the space between resistors equals the charge leaving it.
+
+</details>
+
+<a name="course-ks4-test-a-circuit-model-lesson-2"></a>
+### 2. Follow current through a junction
+
+A fixed resistor is connected across an ideal 6 V supply in each of two parallel branches. The branches have resistances of 3 Ω and 6 Ω. Each has 6 V across it. Each branch has its own current, and the currents add in the wire before the junction.
+
+**Try it**
+
+What current flows out of the supply into the junction?
+
+- 1 ampere
+- 3 amperes
+- Two thirds of an ampere
+
+<details>
+<summary>Give me a hint</summary>
+
+Calculate two currents using the same voltage, then look upstream of the split.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+3 amperes. The branch currents are 6 ÷ 3 = 2 A and 6 ÷ 6 = 1 A, giving 3 A total.
+
+</details>
+
+**Explain your thinking**
+
+Predict which reading will change if the higher-resistance branch is opened.
+
+**Try it in a new situation**
+
+An ideal 12 V supply feeds 4 Ω and 12 Ω in parallel. What happens to the total and to the 4 Ω branch current if the 12 Ω branch opens?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Before opening, the currents are 3 A and 1 A. Afterwards the 4 Ω branch is still at 12 V and carries 3 A. The total falls from 4 A to 3 A.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says both branches get 3 V each because the 6 V supply is split between them.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Both branches connect to the same supply terminals
+- Each branch receives half the supply voltage
+
+<details>
+<summary>Give me a clue</summary>
+
+Are the two branches connected end to end, or between the same pair of points?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Both branches connect to the same supply terminals
+
+Each parallel branch spans the two supply terminals. In this ideal model both have the full 6 V across them.
+
+</details>
+
+<a name="course-ks4-test-a-circuit-model-lesson-3"></a>
+### 3. Use readings to question a fixed-resistance model
+
+For a resistor at constant temperature, doubling the voltage doubles the current. A filament can warm up as the current rises. A model lamp draws 0.2 A at 2 V and 0.3 A at 4 V. Compare V ÷ I for the two readings to test a fixed-resistance model.
+
+**Try it**
+
+Does one fixed resistance explain both readings?
+
+- No, the resistance decreases
+- No, the resistance increases
+- Yes, the current goes up
+
+<details>
+<summary>Give me a hint</summary>
+
+Calculate the two ratios separately before comparing them.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+No, the resistance increases. The first ratio is 10 Ω and the second is about 13.3 Ω.
+
+</details>
+
+**Explain your thinking**
+
+Describe one way to check how much experimental variation affects this conclusion.
+
+**Try it in a new situation**
+
+A second lamp gives 0.5 A at 3 V and 0.8 A at 6 V. Predict the second reading from the first assuming fixed resistance. Compare it with what was observed.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The first reading gives 6 Ω. At 6 V the fixed model predicts 1 A. The observed current is 0.8 A, corresponding to 7.5 Ω, so these exact readings do not fit one fixed resistance.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says any upward current–voltage graph shows that current is directly proportional to voltage.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Any increase confirms direct proportion
+- Check the ratio at several readings
+
+<details>
+<summary>Give me a clue</summary>
+
+What happens to the current when you double the voltage in a proportional model?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Check the ratio at several readings
+
+An increasing current can rise by a smaller or larger factor than voltage. Direct proportion requires a constant ratio and, on this graph, a straight line through the origin.
+
+</details>
+
+<a name="course-ks4-explain-a-cart-collision"></a>
+## US · California · Explain a cart collision
+
+CA NGSS · forces and motion · HS-PS2-2
+
+**Before you begin**
+
+Multiply and add signed numbers, and distinguish velocity from speed.
+
+**What you will learn**
+
+Compare signed momentum totals for two bodies. Predict a joined velocity and assess when an isolated-system model is supported by a motion log.
+
+**Final project**
+
+Draw a two-cart system boundary and compare matched runs with and without a track brake. Report signed before and after totals and explain what uncertainty allows you to conclude.
+
+<a name="course-ks4-explain-a-cart-collision-lesson-1"></a>
+### 1. Keep direction in the momentum sum
+
+Choose right as positive. A 2 kg cart moves right at 3 m/s and a 1 kg cart moves left at 2 m/s. Momentum p = mv is signed in this one-dimensional model. The individual momenta are +6 and −2 kg m/s.
+
+**Try it**
+
+What is the total momentum of the two carts?
+
+- 4 kilogram meters per second to the left
+- 4 kilogram meters per second to the right
+- 8 kilogram meters per second to the right
+
+<details>
+<summary>Give me a hint</summary>
+
+Keep the leftward cart’s negative sign when you add.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+4 kilogram meters per second to the right. Adding +6 and −2 gives +4 kg m/s.
+
+</details>
+
+**Explain your thinking**
+
+Predict the sum if you reverse the choice of positive direction.
+
+**Try it in a new situation**
+
+A 3 kg cart moves left at 2 m/s and a 1 kg cart moves right at 1 m/s. Predict the total and show what it becomes if you choose left as positive.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+With right positive the products are −6 and +1, giving −5 kg m/s. With left positive the sum is +5 kg m/s. Both describe motion toward the left.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says a zero total momentum means neither cart can be moving.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Every moving cart makes the total nonzero
+- Opposite momenta can cancel
+
+<details>
+<summary>Give me a clue</summary>
+
+Could a positive product and a negative product have equal magnitudes?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Opposite momenta can cancel
+
+Zero total describes the sum. Equal and opposite momenta can cancel without either cart stopping.
+
+</details>
+
+<a name="course-ks4-explain-a-cart-collision-lesson-2"></a>
+### 2. Predict the speed after carts stick
+
+A 2 kg cart moves right at 3 m/s. It sticks to a stationary 1 kg cart on a level track. Assume the net outside force on the two-cart system is negligible during contact. The total before contact is +6 kg m/s. After contact, the joined carts have one velocity.
+
+**Try it**
+
+What is the common velocity just after the carts stick?
+
+- 2 meters per second to the right
+- 3 meters per second to the right
+- 6 meters per second to the right
+
+<details>
+<summary>Give me a hint</summary>
+
+Use the mass of everything that moves together after contact.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+2 meters per second to the right. The bunch has mass 3 kg, so +6 kg m/s divided by 3 kg gives +2 m/s.
+
+</details>
+
+**Explain your thinking**
+
+Compare the total momentum and kinetic energy before and after.
+
+**Try it in a new situation**
+
+A 2 kg cart at +4 m/s sticks to a 2 kg cart at −2 m/s. Find the velocity and check the total momentum on both sides of the collision.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The initial total is +8 − 4 = +4 kg m/s. The joined mass is 4 kg, so its velocity is +1 m/s. Its final momentum is +4 kg m/s.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says sticking together means the carts must lose total momentum because they move more slowly.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Compare only the faster cart’s old and new speeds
+- Compare the momentum of the whole system
+
+<details>
+<summary>Give me a clue</summary>
+
+What else changes along with the moving cart’s speed in the joined state?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Compare the momentum of the whole system
+
+The initially stationary cart gains momentum as the other loses some. With negligible net external impulse, the sum is unchanged. Kinetic energy can decrease.
+
+</details>
+
+<a name="course-ks4-explain-a-cart-collision-lesson-3"></a>
+### 3. Decide whether the track affects the result
+
+Keep the system as both carts. A motion log gives total momentum of +8 kg m/s just before contact and +5 kg m/s just after it. Each total is known within 0.2 kg m/s. On this run a track brake is outside the two-cart system.
+
+**Try it**
+
+What should you investigate before using a no-outside-impulse model?
+
+- Accept the difference as meter rounding
+- Assume the collision used up momentum
+- Check for a net impulse from the track
+
+<details>
+<summary>Give me a hint</summary>
+
+Check whether something outside the two carts can act during the measured interval.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Check for a net impulse from the track. The 3 kg m/s decrease exceeds the stated uncertainty. Check the brake and the measurements before drawing a conclusion.
+
+</details>
+
+**Explain your thinking**
+
+Propose a repeat with the brake removed and the same starting conditions.
+
+**Try it in a new situation**
+
+Repeat the run with the brake off. The measured totals are +8.0 and +7.9 kg m/s, each within 0.2 kg m/s. What does this support, and what does it still leave uncertain?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The totals differ by just 0.1 kg m/s, which the uncertainties could explain. The repeat is consistent with negligible net external impulse. It does not prove the impulse was exactly zero.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI says a recorded difference between the two totals proves momentum conservation is false.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Check the system boundary and the measurements
+- Treat any difference as a failure of conservation
+
+<details>
+<summary>Give me a clue</summary>
+
+What assumptions does the isolated two-cart model make about its surroundings and readings?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Check the system boundary and the measurements
+
+A discrepancy can indicate net outside impulse or unreliable measurement. Test the conditions before rejecting the model’s conclusion for an isolated system.
+
+</details>
+
 <a name="course-post16"></a>
 ## Post-16 · Astronomical and atomic numbers
 
 <a name="course-post16-lesson-1"></a>
 ### 1. Distances that need light-years
 
-A light-year is the distance light travels in a year: 9.46 x 10^15 m. The Sun is 1.50 x 10^11 m away (8.3 light-minutes), Proxima Centauri 4.25 light-years, the Milky Way about 10^5 light-years across, and the observable universe about 9 x 10^10 light-years in radius. Astronomers also use the parsec, 3.09 x 10^16 m or 3.26 light-years, defined by parallax of one arcsecond. Each unit exists because the metre stops being useful.
+A light-year is the distance light travels in a year, about 9.46 × 10^15 m. Use 1.50 × 10^11 m for the distance from Earth to the Sun. A parsec is about 3.09 × 10^16 m or 3.26 light-years. Choose a unit that makes comparisons easy to read.
 
 **Try it**
 
 Convert the Sun's distance to light-minutes using c = 3.00 x 10^8 m/s, and Proxima's 4.25 light-years to metres and parsecs. State which unit you would use for a galaxy survey and why.
 
 <details>
+<summary>Give me a hint</summary>
+
+Find the distance light covers in one minute. Keep the units beside the speed.
+
+Divide each distance by the length of the unit you want. Which unit gives a convenient number for a very long distance?
+
+</details>
+
+**Check your method**
+
+What does a light-year measure?
+
+- Distance
+- Duration
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Think about a kilometre travelled in a minute. What does the path measure?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Distance
+
+The year gives the travel time. The unit names the path length.
+
+</details>
+
+**Try a new example**
+
+A signal takes 12 minutes to reach a probe at light speed. How far away is it?
+
+- 12 light-minutes
+- 12 light-years
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+How long was the signal actually travelling?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+12 light-minutes
+
+Match the travel time to the time in the distance unit.
+
+</details>
+
+<details>
 <summary>Check your thinking</summary>
 
-Sun: 1.50 x 10^11 / 3.00 x 10^8 = 500 s = 8.3 light-minutes. Proxima: 4.25 x 9.46 x 10^15 = 4.02 x 10^16 m = 1.30 pc. Galaxy surveys use megaparsecs because parsecs scale to inter-galactic distances without enormous exponents.
+Light travel time is (1.50 × 10^11 m) ÷ (3.00 × 10^8 m/s) = 500 s. The distance is about 8.3 light-minutes. Proxima is about 4.25 × 9.46 × 10^15 m ≈ 4.02 × 10^16 m, or 4.25 ÷ 3.26 ≈ 1.30 parsecs. A megaparsec groups a million parsecs, convenient for large distances between galaxies.
 
 </details>
 
@@ -305,6 +4450,65 @@ At the small end, counting atoms needs the mole: one mole is exactly 6.02214076 
 **Try it**
 
 Compute molecules in 9 g of water and in 1 kg of water, and compare the 1 kg count with a stated estimate of stars in the observable universe (10^23). Show the mole mass you used and why 18 g per mole.
+
+<details>
+<summary>Give me a hint</summary>
+
+Put both sample masses in grams. Count the hydrogen and oxygen atoms in one water molecule.
+
+First convert grams to moles. Then use molecules per mole. Which units disappear at each step?
+
+</details>
+
+**Check your method**
+
+To get moles from grams, what do you do with grams per mole?
+
+- Multiply by it
+- Divide by it
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+For a sample with the mass of one mole, which operation would give one?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Divide by it
+
+Count how many mole-sized masses fit in the sample.
+
+</details>
+
+**Try a new example**
+
+A substance has molar mass 30 grams per mole. How many moles in 45 grams?
+
+- One and a half
+- Two thirds
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Does the sample weigh more or less than one mole?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+One and a half
+
+One full 30 and half of another make 45.
+
+</details>
 
 <details>
 <summary>Check your thinking</summary>
@@ -321,6 +4525,65 @@ The observable universe spans about 10^26 m; a proton is about 10^-15 m; that is
 **Try it**
 
 Place these on the metre ladder with prefixes: a virus (10^-7 m), a cell (10^-5 m), a person (10^0 m), a mountain (10^4 m), Earth (10^7 m), the Sun's diameter (10^9 m). Then state how many orders of magnitude separate a virus from Earth.
+
+<details>
+<summary>Give me a hint</summary>
+
+Mark one metre as zero on an exponent line. Put smaller lengths to its left.
+
+Count intervals across zero. Check by dividing the larger length by the smaller.
+
+</details>
+
+**Check your method**
+
+What measures the gap in orders of magnitude between powers of ten?
+
+- Ratio of exponents
+- Difference of exponents
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Imagine one length has exponent zero. Would division by that exponent work?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Difference of exponents
+
+A ratio of lengths becomes a subtraction of exponents.
+
+</details>
+
+**Try a new example**
+
+How many steps from exponent minus four to exponent three?
+
+- One
+- Seven
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Draw zero between the two exponents. Count both parts of the journey.
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Seven
+
+Four steps reach zero and three more reach three.
+
+</details>
 
 <details>
 <summary>Check your thinking</summary>

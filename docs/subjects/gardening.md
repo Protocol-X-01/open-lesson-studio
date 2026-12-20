@@ -4,14 +4,14 @@
 
 [All subjects](../subjects.md) · [Reading shelf](../reading.md)
 
-- [undefined · Grow food in small spaces](#course-adult)
-- [undefined · Soil, water, light](#course-adult-soil-water-light)
-- [undefined · Prune without harm](#course-adult-prune-without-harm)
+- [Adult &amp; community · Grow food in small spaces](#course-adult)
+- [Adult &amp; community · Soil, water, light](#course-adult-soil-water-light)
+- [Adult &amp; community · Prune without harm](#course-adult-prune-without-harm)
 
 ![Gardening subject illustration](../images/subjects/gardening-art.svg)
 
 <a name="course-adult"></a>
-## undefined · Grow food in small spaces
+## Adult & community · Grow food in small spaces
 
 <a name="course-adult-lesson-1"></a>
 ### 1. Light audit before planting
@@ -62,7 +62,7 @@ Sow dates are spaced so harvests overlap without gluts, and the label carries da
 </details>
 
 <a name="course-adult-soil-water-light"></a>
-## undefined · Soil, water, light
+## Adult & community · Soil, water, light
 
 <a name="course-adult-soil-water-light-lesson-1"></a>
 ### 1. Read your soil by hand
@@ -113,7 +113,7 @@ The plan uses rotted material at sane rates, rotates heavy feeders with legumes 
 </details>
 
 <a name="course-adult-prune-without-harm"></a>
-## undefined · Prune without harm
+## Adult & community · Prune without harm
 
 <a name="course-adult-prune-without-harm-lesson-1"></a>
 ### 1. Know why before you cut

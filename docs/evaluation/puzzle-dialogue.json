@@ -1,0 +1,239 @@
+{
+  "offline_84bf38e": [
+    {
+      "teacher": "Maya",
+      "round": 1,
+      "retained": false,
+      "reply": "Two models are observationally equivalent under a design if they assign the same probability to every possible result of that design. More data collected in that way can refine an estimate shared by both models. To distinguish them, find a feasible observation for which their predictions differ.",
+      "posts": 0
+    },
+    {
+      "teacher": "Maya",
+      "round": 2,
+      "retained": false,
+      "reply": "Fit the exact replacement washer or cartridge, clean the seat of grit, and reassemble in reverse order without over-tightening: snug plus a quarter turn, not force. Reopen the isolation valve slowly, then run the tap and watch every joint for a full minute with dry tissue paper, which shows weeps your eye misses.",
+      "posts": 0
+    },
+    {
+      "teacher": "Daniel",
+      "round": 1,
+      "retained": false,
+      "reply": "A map is a drawing of a place. It can show a big thing with a little sign. A map key tells you what each sign stands for.",
+      "posts": 0
+    },
+    {
+      "teacher": "Daniel",
+      "round": 2,
+      "retained": false,
+      "reply": "Identification is a decision path: opposite or alternate leaves, simple or compound, margin and venation, then buds, bark and fruit. A dichotomous key forces observable choices at each step; a photo app gives a guess with no reasoning. Use the key first and the app as a cross-check.",
+      "posts": 0
+    },
+    {
+      "teacher": "Anika",
+      "round": 1,
+      "retained": false,
+      "reply": "A fair test gives two groups the same start. Pick one thing to change. Keep the other things that could affect your result as alike as you can. Decide what to measure before you begin.",
+      "posts": 0
+    },
+    {
+      "teacher": "Anika",
+      "round": 2,
+      "retained": false,
+      "reply": "Start with a reason the other side would recognise. Preserve its limits. Then ask what evidence would answer the disagreement. Giving the strongest fair version of a view is sometimes called steelmanning.",
+      "posts": 0
+    },
+    {
+      "teacher": "Robin",
+      "round": 1,
+      "retained": false,
+      "reply": "A grown-up points a torch at a plain wall and shows a large round coaster. Ask, “What might appear on the bright patch if I hold the coaster in the light?” A child can look at the wall, make a circle in the air or wait and watch.",
+      "posts": 0
+    },
+    {
+      "teacher": "Robin",
+      "round": 2,
+      "retained": false,
+      "reply": "Secure thread ends inside the mend, trim bulk, and press again. Test the mend through the movement the garment actually makes: sit, reach, bend. A mend that survives handling but fails in wear was tested for the wrong thing; finish for the life it will live.",
+      "posts": 0
+    },
+    {
+      "teacher": "Samira",
+      "round": 1,
+      "retained": false,
+      "reply": "A grown-up points a torch at a plain wall and shows a large round coaster. Ask, “What might appear on the bright patch if I hold the coaster in the light?” A child can look at the wall, make a circle in the air or wait and watch.",
+      "posts": 0
+    },
+    {
+      "teacher": "Samira",
+      "round": 2,
+      "retained": false,
+      "reply": "Tap your knee four times, keeping the spaces even. A beat is a place in time. You can put a clap on a beat or let it pass quietly. That quiet space is a rest.",
+      "posts": 0
+    },
+    {
+      "teacher": "Rafael",
+      "round": 1,
+      "retained": false,
+      "reply": "A grown-up holds up a large, broad leaf from a plant you know is safe to handle, with a visible line down its middle. Turn it over together. Let the child predict where a little line from the middle might lead by looking or pointing.",
+      "posts": 0
+    },
+    {
+      "teacher": "Rafael",
+      "round": 2,
+      "retained": false,
+      "reply": "Poets can end a line before the sentence has finished. This is called enjambment. Read the line by itself, then continue. The next words can complete, complicate or overturn the first impression.",
+      "posts": 0
+    },
+    {
+      "teacher": "Alex",
+      "round": 1,
+      "retained": false,
+      "reply": "Write the number of full seats over the total number of seats. If you multiply both numbers by the same factor, the fraction still describes the same share.",
+      "posts": 0
+    },
+    {
+      "teacher": "Alex",
+      "round": 2,
+      "retained": false,
+      "reply": "A count tells you how many. A rate tells you how many out of all the chances there were. When two groups have different sizes, write down the total for each group before comparing them.",
+      "posts": 0
+    },
+    {
+      "teacher": "Elena",
+      "round": 1,
+      "retained": false,
+      "reply": "Rounding chooses the nearest bundle: to the nearest million, look at the hundred-thousands digit; 1 499 999 rounds to 1 million while 1 500 000 rounds to 2 million. Headlines round for sense, not precision: a crowd of 48 712 becomes 'about 50 thousand'. Always say what you rounded to, because 'about 50 thousand' and 'about 49 thousand' carry different claims.",
+      "posts": 0
+    },
+    {
+      "teacher": "Elena",
+      "round": 2,
+      "retained": false,
+      "reply": "Now store both the increment and its event ID in one transactional database. A unique event ID and an atomic increment on first insertion protect against repeating an effect. Separately, a checkpoint p promises every event through p has been processed. Parallel workers can finish out of order, so the largest completed offset need not be a completed prefix.",
+      "posts": 0
+    }
+  ],
+  "loopback_84bf38e": [
+    {
+      "teacher": "Maya",
+      "round": 1,
+      "retained": false,
+      "reply": "You're right! You only counted the first pair of leaves, but Mia also counted the second pair. You can show a friend that your bean plant has more leaves because Mia has more pairs of leaves. Two because you only counted the first pair.",
+      "posts": 1
+    }
+  ],
+  "loopback_updated": [
+    {
+      "teacher": "Maya",
+      "round": 1,
+      "retained": true,
+      "reply": "Tap the table twice, pause, then tap twice more. How many taps did you hear altogether?\nHold up a finger for each tap. At the pause, what happens to the fingers already up?",
+      "posts": 0
+    },
+    {
+      "teacher": "Maya",
+      "round": 2,
+      "retained": true,
+      "reply": "Now tap three times, pause, then twice. How many taps?\nThis time I’m making a tally. What makes me draw a mark?",
+      "posts": 0
+    },
+    {
+      "teacher": "Daniel",
+      "round": 1,
+      "retained": true,
+      "reply": "On the way to a bench you pass a gate and then a tree. Which of those two will you reach first on the way back?\nSketch three dots in walking order. Where do we start the return journey?",
+      "posts": 0
+    },
+    {
+      "teacher": "Daniel",
+      "round": 2,
+      "retained": true,
+      "reply": "Add a pond between the tree and the bench. Coming back from the bench, what comes first?\nAdd the pond to your sketch. Which part of the path changes?",
+      "posts": 0
+    },
+    {
+      "teacher": "Anika",
+      "round": 1,
+      "retained": true,
+      "reply": "One sugar cube is in warm water and another is in cold water. If we want to test temperature, what should stay the same?\nLet’s plan the comparison. Which difference are we trying to investigate?",
+      "posts": 0
+    },
+    {
+      "teacher": "Anika",
+      "round": 2,
+      "retained": true,
+      "reply": "One cup gets stirred much faster. Can we still tell whether temperature alone changed the result?\nCount the changes with me. Besides temperature, what else differs between the cups?",
+      "posts": 0
+    },
+    {
+      "teacher": "Robin",
+      "round": 1,
+      "retained": true,
+      "reply": "Tap on one, stay quiet on two, then tap on three and four. Has the second beat disappeared?\nLet’s sway once per beat. What keeps us ready for the tap on three?",
+      "posts": 0
+    },
+    {
+      "teacher": "Robin",
+      "round": 2,
+      "retained": true,
+      "reply": "In four beats, tap only on one and four. How many silent beats are between them?\nDraw a box for each beat. Which boxes should we cross out before counting the quiet ones?",
+      "posts": 0
+    },
+    {
+      "teacher": "Samira",
+      "round": 1,
+      "retained": true,
+      "reply": "The torch lights the wall. What do you think will change when I hold the coaster in the beam?\nTrace one ray heading towards the middle of the coaster. What does it hit first?",
+      "posts": 0
+    },
+    {
+      "teacher": "Samira",
+      "round": 2,
+      "retained": true,
+      "reply": "Slide the coaster completely out of the beam. What happens to its shadow?\nPicture a line from the torch to the old shadow. What crosses that line after the move?",
+      "posts": 0
+    },
+    {
+      "teacher": "Rafael",
+      "round": 1,
+      "retained": true,
+      "reply": "If you follow a little vein on a leaf, must you be able to see it all the way to the edge?\nImagine a pencil line getting thinner. What could help you follow a very fine part?",
+      "posts": 0
+    },
+    {
+      "teacher": "Rafael",
+      "round": 2,
+      "retained": true,
+      "reply": "Which observation can you defend if you lose sight of the vein?\nImagine we swap places and I bring a magnifier. Could we discover more detail?",
+      "posts": 0
+    },
+    {
+      "teacher": "Alex",
+      "round": 1,
+      "retained": true,
+      "reply": "Fold two strips of the same length. If you shade half of one and two quarters of the other, will the shaded lengths match?\nDraw equal strips. Which single piece is smaller?",
+      "posts": 0
+    },
+    {
+      "teacher": "Alex",
+      "round": 2,
+      "retained": true,
+      "reply": "On equal strips, which length matches one half?\nSketch six equal boxes. How many equal groups do we need to show halves?",
+      "posts": 0
+    },
+    {
+      "teacher": "Elena",
+      "round": 1,
+      "retained": true,
+      "reply": "Pip gives a toy bear a pocket just big enough for a pea. What might Pip put in it? Which part of the sentence helped you guess?\nLet’s underline the words that tell us what will fit. What do they describe?",
+      "posts": 0
+    },
+    {
+      "teacher": "Elena",
+      "round": 2,
+      "retained": true,
+      "reply": "The next line says “Something round and green rolled out.” Is that proof it was a pea?\nSuppose a tiny green bead rolled out. Would that also fit the words “round and green”?",
+      "posts": 0
+    }
+  ]
+}

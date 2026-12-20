@@ -1,0 +1,14 @@
+Open Lesson Studio uses synthetic voices for its recorded teachers.
+The recordings use Kokoro voices. Flashcard words use eSpeak.
+The classroom includes illustrated characters, cards and teaching materials.
+These materials are outside the software licence. Keep their provenance and
+permissions under review before redistribution.
+
+Voice model and runtime references
+https://huggingface.co/hexgrad/Kokoro-82M
+https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0
+https://espeak.sourceforge.net/
+
+Optional local speech and chat models have separate terms. Model weights
+are installed separately. See docs/media.md in the source repository for
+the inventory, evidence and outstanding checks.

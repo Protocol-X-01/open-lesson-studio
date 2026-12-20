@@ -1,0 +1,23 @@
+{
+  "bundle_sha256": "28b4afabe188fa7103c694caa5009b7faccebdda46537d7175a439d69a2845ea",
+  "html_sha256": "ab71bd59e8ef74af9d62e06f04430bab60c1532f8b2d58416e38925bf94a4789",
+  "rows": {
+    "classroom source": 26,
+    "teacher introduction": 8,
+    "course": 774,
+    "guided": 72,
+    "reading": 54,
+    "tracks": 846,
+    "embedded": 296,
+    "card": 612,
+    "art": 4,
+    "launcher": 15,
+    "store": 13,
+    "Maven artifact": 68,
+    "Maven metadata": 12,
+    "Rust crate": 171
+  },
+  "total": 2971,
+  "source_files": 221,
+  "inventory_sha256": "bce749900eef93c615944ce6af90d3e5272a442f84dcde8e5f949c0175a1574b"
+}

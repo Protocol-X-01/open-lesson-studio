@@ -1,0 +1,10 @@
+{"variant":"before","id":"addition-clue","status":200,"ms":6181,"fallback":true,"answer":"What do you already know about the question? Try naming one fact and one thing you still need to find out."}
+{"variant":"before","id":"division-clue","status":200,"ms":854,"answer":"Sure, could you try dividing 72 by 8?"}
+{"variant":"before","id":"pinwheel-clue","status":200,"ms":1174,"fallback":true,"answer":"What do you already know about the question? Try naming one fact and one thing you still need to find out."}
+{"variant":"before","id":"next-equation-step","status":200,"ms":4816,"fallback":true,"answer":"What do you already know about the question? Try naming one fact and one thing you still need to find out."}
+{"variant":"before","id":"free-writing","status":200,"ms":2131,"answer":"A short title for the story could be: \"The Umbrella Collector's Tale.\""}
+{"variant":"updated","id":"addition-clue","status":200,"ms":5,"answer":"Line up matching place values. How can you undo the addition?","source":"calculation"}
+{"variant":"updated","id":"division-clue","status":200,"ms":5,"answer":"Which number times the divisor would give the starting amount?","source":"calculation"}
+{"variant":"updated","id":"pinwheel-clue","status":200,"ms":2,"answer":"Watch one blade first. What could you change about its slant while keeping the direction of the air the same?","source":"lesson"}
+{"variant":"updated","id":"next-equation-step","status":200,"ms":2769,"fallback":true,"answer":"What do you already know about the question? Try naming one fact and one thing you still need to find out."}
+{"variant":"updated","id":"free-writing","status":200,"ms":817,"answer":"A short title for a story about a dragon collecting umbrellas could be: \"The Dragon's Umbrella Adventure.\""}

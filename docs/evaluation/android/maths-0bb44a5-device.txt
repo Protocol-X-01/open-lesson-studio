@@ -1,0 +1,48 @@
+Android 16, Google APIs x86-64 with ARM64 translation, Pixel 6
+16 KB pages, airplane mode on, Wi-Fi off
+WebView 133.0.6943.137, classroom revision 0bb44a5
+
+england
+Selected welcome-skip
+Selected school-courses
+Selected course-path
+Selected England · National Curriculum
+Selected course-stage
+Selected Key Stage 3
+Selected course-subject
+Selected Mathematics
+Selected course-picker
+Selected Balance the theatre workshop
+Selected 1. Keep the equation balanced
+Selected Read activity aloud
+Selected Stop listening
+Played and stopped the embedded lesson narration.
+Selected course-discuss
+Selected Check my method
+Selected New problem
+Selected Compare my working
+Mixed and definite revisions, fresh problem and worked comparison passed.
+
+us
+Selected welcome-skip
+Selected school-courses
+Selected course-path
+Selected US · California standards
+Selected course-stage
+Selected Grade 8
+Selected course-subject
+Selected Mathematics
+Selected 1. Check each input in a trail log
+Selected Read activity aloud
+Selected Stop listening
+Played and stopped the embedded lesson narration.
+Selected course-discuss
+Selected Read the table
+Selected Cedar already has conflicting distances
+Selected Different inputs share one distance
+Selected Try the original problem
+Function table heading, row labels and method feedback passed.
+Selected Check my method
+Selected New problem
+Selected Compare my working
+Mixed and definite revisions, fresh problem and worked comparison passed.

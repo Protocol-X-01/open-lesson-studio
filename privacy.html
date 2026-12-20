@@ -25,12 +25,13 @@
 <main>
   <a class="back" href="index.html">← Back to the classroom</a>
   <h1>Privacy Policy</h1>
-  <p class="updated">Open Lesson Studio · Effective 7 December 2026</p>
+  <!-- classroom privacy starts -->
+  <p class="updated">Open Lesson Studio · Effective 15 December 2026</p>
 
   <div class="card">
-    <strong>The short version:</strong> Open Lesson Studio does not collect, transmit or sell
-    any personal data. There are no accounts, no analytics, no advertising and no tracking.
-    Everything the app saves stays on your own device.
+    <strong>Your notebook stays in local storage.</strong> There are no classroom accounts,
+    analytics, advertising or tracking. Other people using the same browser profile can
+    read saved work. Optional speech, local AI and printing are described below.
   </div>
 
   <h2>Who we are</h2>
@@ -42,36 +43,63 @@
   <h2>What the app stores — and where</h2>
   <ul>
     <li><strong>Lesson progress and notebooks.</strong> Saved only in your browser's or the
-        app's local storage, on your device. They are never uploaded anywhere. Anyone using
-        the same browser profile can open them; you can clear them inside the app
-        (“My notebook &amp; printing” / clear progress) or by clearing the browser/app storage.</li>
+        app's local storage, on your device. Open Lesson Studio does not upload them.
+        The Android release requests that system backups and device transfers exclude app data.
+        Browser settings and device transfer tools can differ. Anyone using
+        the same browser profile can open a notebook.</li>
+    <li><strong>Removing work.</strong> In My notebook &amp; printing, Clear saved place removes
+        the saved copy. The open lesson stays on screen and can be saved again.
+        Discard unsaved work clears drafts and teacher conversations in this tab and
+        reopens the latest saved place. To start fresh, clear the saved place first,
+        then discard unsaved work. Other tabs keep their open lessons.
+        Forget this notebook removes the selected named notebook, including its nickname.
+        Supported Android WebViews temporarily keep a random notebook ID on this device
+        to retry removal after an interruption. It contains no nickname or work.
+        A later launch clears the ID once the notebook is absent.
+        Other open tabs sharing that storage close the removed notebook when they detect
+        the change. Close any remaining tabs on a shared device.</li>
+    <li><strong>Printing.</strong> Print course workbook leaves out your notes.
+        Print with my answers includes the working entered for all three lessons of that course,
+        including unsaved work. Check the preview before sharing. Forgetting a notebook
+        cannot remove printed pages, printer jobs or PDFs you have already saved.</li>
+    <li><strong>Optional reviews.</strong> If you enable review and save your place, your
+        notebook keeps the lesson identifiers, due dates, intervals and which review question comes next on this device. The schedule stores no answers.
+        Turn review off to erase that schedule while keeping your notes.</li>
     <li><strong>Settings</strong> (language, display options, lesson pace): local storage only.</li>
   </ul>
 
   <h2>What we do not do</h2>
   <ul>
-    <li>No sign-up, sign-in, names, email addresses or ages are requested.</li>
+    <li>No sign-in is required. An optional age band and notebook nickname help you choose a level and find your saved work. Use a nickname that does not identify you.</li>
     <li>No analytics, crash reporting, advertising or tracking SDKs are included.</li>
-    <li>No personal data is sent to us or to any third party, and none is sold or shared.</li>
-    <li>The apps work fully offline; all lessons, audio and illustrations are bundled.</li>
+    <li>We do not sell your information or receive the contents of your notebook.</li>
+    <li>The written lessons, illustrations and packaged recordings work offline. Open-ended AI replies require a separately configured local classroom.</li>
   </ul>
 
   <h2>Voice features</h2>
-  <p>Lessons can be read aloud using bundled audio or your device's own text-to-speech voice.
-  Where “answer out loud” speech recognition is available, it uses your device's or browser's
-  built-in speech service, governed by that provider's privacy terms; the app itself never
-  records, stores or uploads audio, and we never receive it. If the device offers no speech
-  service, the feature simply stays off and every lesson works in text.</p>
+  <p>The classroom includes lesson recordings. For other read-aloud text, it only selects
+  device voices that the browser identifies as local. If no matching voice is available,
+  the text stays on screen. We cannot verify how your device’s voice service processes
+  text. Its settings and privacy policy apply.
+  The Android classroom does not request microphone access. In the separate local
+  speech classroom, starting a spoken answer records microphone audio with permission.
+  The browser sends that recording to the classroom server on this computer for
+  transcription. The server does not save recordings. You can review the transcript
+  before using it. Text answers work without microphone permission.</p>
 
   <h2>Optional local AI tutor</h2>
-  <p>The optional tutor connects only to software (Ollama) running on your own computer or
-  local network. It is off by default, nothing is sent to any cloud service run by us, and
-  the classroom is complete without it.</p>
+  <p>In the separately installed local classroom, asking the AI teacher sends your question,
+  selected lesson, teaching preferences and any previous exchange you explicitly include to
+  Ollama on this computer. Translation sends the selected text and language. The classroom
+  server does not save this conversation. Avoid entering identifying information.</p>
+
+  <p>During a maths or science review, choosing “Suggest a topic with local AI” sends the
+  current draft, lesson identifier and, where needed, review version to the local classroom server. It asks Ollama on this
+  computer to compare the draft with two topic descriptions. This request excludes your
+  notebook and earlier drafts. You can choose a discussion topic without using AI.</p>
 
   <h2>Children's privacy</h2>
-  <p>The classroom is designed for children to use with a parent, carer or teacher, and for
-  independent older learners. Because the app collects no personal information from anyone,
-  it collects no personal information from children (COPPA / GDPR-K by design). We show no
+  <p>Children should use the classroom with a parent, carer or teacher. We show no
   ads and no external links are required to use any lesson.</p>
 
   <h2>Changes</h2>
@@ -79,8 +107,10 @@
   effective date. Continued use of the app after a change means the new policy applies.</p>
 
   <h2>Contact</h2>
-  <p>Questions or requests: open an issue at
-  <a href="https://github.com/Protocol-X-01/open-lesson-studio/issues">github.com/Protocol-X-01/open-lesson-studio</a>.</p>
+  <p>For general questions, use the
+  <a href="https://github.com/Protocol-X-01/open-lesson-studio/issues">project issue tracker</a>.
+  Treat issues as public. Do not post a child’s name, schoolwork, recordings or notebook files.</p>
+  <!-- classroom privacy ends -->
 </main>
 </body>
 </html>

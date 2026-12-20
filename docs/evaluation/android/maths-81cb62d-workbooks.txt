@@ -1,0 +1,23 @@
+Android native workbook checks | classroom source 81cb62d
+Both exports used Android Save as PDF, API 36 and 16 KB pages, with Wi-Fi off and airplane mode on.
+
+England | Print course workbook | synthetic working was present in the app
+england-ks4-quadratics 7 pages
+Page size:       612 x 792 pts (letter)
+File size:       63821 bytes
+
+California | Print with my answers | synthetic working appears once in the first lesson
+us-algebra1-growth 7 pages
+Page size:       612 x 792 pts (letter)
+File size:       64630 bytes
+
+SHA-256
+6b351e4b8cc97b19cd57f04dca41c8a5c477f93cd05a5bb91e7392d747199d16  england-blank.pdf
+bae537a04bdfa1548f09e4db9f411d14562f4d1e08a8ffa7c6ce3ff208b2115c  california-personal.pdf
+
+California recovery
+The first save left a zero-byte Downloads file. The second save also failed.
+Android reported a low-memory WebView renderer kill followed by a print process failure.
+12-20 08:50:08.837   211   211 I lowmemorykiller: Kill 'com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0' (7588), uid 99005, oom_score_adj 910 to free 345264kB rss, 19336kB swap; reason: min watermark is breached
+12-20 08:50:08.977  6896  6896 W PrintActivity: Printing app died unexpectedly
+Cold reboot with 4096 MB configured. The same installation saved a new PDF alongside the empty file.

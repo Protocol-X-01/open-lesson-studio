@@ -1,0 +1,7 @@
+Toggle ['space', '1, row A, lamp worth 8', 'toggle button pressed']
+Sum Use unsigned binary. Add 1101 and 1001. Will any column send a carry?
+Overflow Use unsigned binary. Add 1101 and 1001. Will the full sum need a fifth lamp?
+Trace Column worth 1. 1 plus 1. Write 0. Carry one to the column worth 2.
+Trace Column worth 2. 0 plus 0 plus one carried in. Write 1. No carry goes left.
+Trace Column worth 4. 1 plus 0. Write 1. No carry goes left.
+Trace Column worth 8. 1 plus 1. Write 0. Carry one to the column worth 16. The extra one needs a fifth lamp. It is outside this display.

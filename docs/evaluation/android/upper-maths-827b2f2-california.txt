@@ -1,0 +1,19 @@
+Selected 2. Recover a missing weekly multiplier
+Selected course-discuss
+A review of this skill is planned for 21 Dec 2026. Choose Save my place to keep the plan.
+Selected Check my method
+Selected Show me another way
+Selected Show me another way
+Selected Try it with numbers
+Selected Back to my question
+Revised the numerical misconception and restored the original method and choices.
+Selected stage-close
+Saved the review after offline coaching.
+Day 1 A test begins with 4 items and reaches 100 after two equal steps. What is the positive factor per step?
+Next review on 24 Dec 2026.
+Day 4 A fixed factor of one third acts each day. The starting count is 81. How many remain after two days in the model?
+Next review on 31 Dec 2026.
+Day 11: A museum newsletter has 120 subscribers at week 3 and 15 at week 6. Assume a fixed positive weekly factor between these readings. What does the model predict for week 4?
+Day 11 revised reasoning: Maya · You revised your answer. You revised your reasoning. Why does the overall ratio come from three copies of the weekly factor? There are three changes from week three to week six. The ratio 15 divided by 120 is one eighth over three weeks. One half applied three times takes 120 to 60, then 30, then 15. Week 4 is one step after week 3, so the model predicts 60 subscribers. Try again tomorrow.
+Next review on 1 Jan 2027.
+Day 12 reopened the next variant without the earlier draft.

@@ -1,0 +1,18 @@
+{"subject":"course/england-ks1-english/0","reason":"The sun has just gone below the horizon.","expected":"A","focus":"A"}
+{"subject":"course/england-ks1-english/0","reason":"Sand by the sea is never bright.","expected":"B","focus":"B"}
+{"subject":"course/england-ks1-english/0","reason":"The parade was fun.","expected":"X","focus":"X"}
+{"subject":"course/england-ks1-english/1","reason":"I could pat my legs in time.","expected":"A","focus":"X"}
+{"subject":"course/england-ks1-english/1","reason":"You cannot join in silently because you need your voice.","expected":"B","focus":"B"}
+{"subject":"course/england-ks1-english/1","reason":"I can see boats.","expected":"X","focus":"X"}
+{"subject":"course/england-ks1-english/2","reason":"She used up the whole lot.","expected":"A","focus":"A"}
+{"subject":"course/england-ks1-english/2","reason":"There is a second one tucked away.","expected":"B","focus":"X"}
+{"subject":"course/england-ks1-english/2","reason":"The star is shiny.","expected":"X","focus":"X"}
+{"subject":"course/us-ks1-english/0","reason":"The sticker shows where each book belongs.","expected":"A","focus":"A"}
+{"subject":"course/us-ks1-english/0","reason":"They will look different on the outside.","expected":"B","focus":"X"}
+{"subject":"course/us-ks1-english/0","reason":"Reading is my hobby.","expected":"X","focus":"X"}
+{"subject":"course/us-ks1-english/1","reason":"It shows where to leave it.","expected":"A","focus":"X"}
+{"subject":"course/us-ks1-english/1","reason":"It shows what to do with your foot to stop it.","expected":"B","focus":"X"}
+{"subject":"course/us-ks1-english/1","reason":"I like the wheels.","expected":"X","focus":"X"}
+{"subject":"course/us-ks1-english/2","reason":"It means more time before I give it back.","expected":"A","focus":"A"}
+{"subject":"course/us-ks1-english/2","reason":"It says which morning to go there.","expected":"B","focus":"B"}
+{"subject":"course/us-ks1-english/2","reason":"I chose a funny story.","expected":"X","focus":"X"}

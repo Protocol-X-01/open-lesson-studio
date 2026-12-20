@@ -1,0 +1,103 @@
+{
+  "before": {
+    "bundle": "a2561ac2c5ace58f362aa4e943d501f2f91c4b9193ad4ff7f465930bbcb04ab3",
+    "html": "81620bc869fe05bf2b2ab4ebf541b28cf18d827b68d5aa94708f94e5bcb19bd1",
+    "inventory_sha256": null
+  },
+  "after": {
+    "bundle": "7bab02d282e428f313ebd681892ded2ba9b2095400da3350c1350ee053c3abd9",
+    "html": "c04c4328edc24350e6e62974495d0318160e4bd40f24f9549ecd974782ab33c1",
+    "inventory_sha256": "5b4776f3957d756a997cf9ca6c8b72c3400b877d6b8d12c0d3415dd8d9a8adce"
+  },
+  "groups": {
+    "Maven artifact": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 68
+    },
+    "Maven metadata": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 12
+    },
+    "Rust crate": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 171
+    },
+    "art": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 4
+    },
+    "card": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 612
+    },
+    "classroom source": {
+      "added": 0,
+      "removed": 0,
+      "changed": 7,
+      "same": 19
+    },
+    "course": {
+      "added": 0,
+      "removed": 0,
+      "changed": 30,
+      "same": 744
+    },
+    "embedded": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 296
+    },
+    "guided": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 72
+    },
+    "launcher": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 15
+    },
+    "reading": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 54
+    },
+    "store": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 13
+    },
+    "teacher introduction": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 8
+    },
+    "tracks": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "same": 846
+    }
+  },
+  "source_texts": {
+    "added": 0,
+    "removed": 0,
+    "same": 221
+  }
+}

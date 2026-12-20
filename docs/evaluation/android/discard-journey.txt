@@ -1,0 +1,13 @@
+Starting: Intent { cmp=org.openlessonstudio.classroom/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: org.openlessonstudio.classroom/.MainActivity
+TotalTime: 1091
+WaitTime: 1094
+Complete
+Saved a synthetic course note in Birch
+Recovered the saved note on cold start
+Discard dialog passed for Cancel
+Discard dialog passed for OK
+Notebook absent on two cold starts after interrupted deletion
+Reused nickname opened with a blank course note

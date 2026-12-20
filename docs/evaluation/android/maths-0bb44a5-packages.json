@@ -1,0 +1,133 @@
+{
+  "app/src-tauri/gen/android/app/build/outputs/bundle/universalRelease/app-universal-release.aab": {
+    "sha256": "88822a0699fa77ada48fab1596d32d9b8551dadbe1e303c77275e01fd6605ab2",
+    "load_alignments": {
+      "base/lib/arm64-v8a/libopen_lesson_studio_lib.so": [
+        16384,
+        16384,
+        16384,
+        16384
+      ],
+      "base/lib/armeabi-v7a/libopen_lesson_studio_lib.so": [
+        16384,
+        16384,
+        16384,
+        16384
+      ]
+    },
+    "verified_credit_files": 30,
+    "embedded": {
+      "arm64-v8a": {
+        "library_sha256": "a7dd6f784d4b9568fa4b6d45a6dce40ff9692db761968fcb7bdef0f0f2d6061f",
+        "paths": 1188,
+        "distinct_payloads": 1188,
+        "html_sha256": "7cfd38432ea55a371a677f686d82fc17d1a541dddd74a4e2daa8f7ebdb81627e"
+      },
+      "armeabi-v7a": {
+        "library_sha256": "2284eae9e18fda82b0bf29ee4140935932544c80fb8bcd4d1e0acb2df4e1bd73",
+        "paths": 1188,
+        "distinct_payloads": 1188,
+        "html_sha256": "7cfd38432ea55a371a677f686d82fc17d1a541dddd74a4e2daa8f7ebdb81627e"
+      }
+    },
+    "package": "org.openlessonstudio.classroom",
+    "versionCode": "1000000",
+    "permissions": [
+      "org.openlessonstudio.classroom.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+    ],
+    "alignment": "PAGE_ALIGNMENT_16K",
+    "backup_rules": {
+      "variants": 1,
+      "allowBackup": false,
+      "fullBackupContent": false,
+      "cloudBackupExclusions": 9,
+      "deviceTransferExclusions": 9
+    }
+  },
+  "app/src-tauri/gen/android/app/build/outputs/rehearsal/classroom-unsigned.aab": {
+    "sha256": "60ec4bb363ba60fd0300e3302531e08622d04b1268edfb5b45e617036e081a86",
+    "load_alignments": {
+      "base/lib/arm64-v8a/libopen_lesson_studio_lib.so": [
+        16384,
+        16384,
+        16384,
+        16384
+      ],
+      "base/lib/armeabi-v7a/libopen_lesson_studio_lib.so": [
+        16384,
+        16384,
+        16384,
+        16384
+      ]
+    },
+    "verified_credit_files": 30,
+    "embedded": {
+      "arm64-v8a": {
+        "library_sha256": "a7dd6f784d4b9568fa4b6d45a6dce40ff9692db761968fcb7bdef0f0f2d6061f",
+        "paths": 1188,
+        "distinct_payloads": 1188,
+        "html_sha256": "7cfd38432ea55a371a677f686d82fc17d1a541dddd74a4e2daa8f7ebdb81627e"
+      },
+      "armeabi-v7a": {
+        "library_sha256": "2284eae9e18fda82b0bf29ee4140935932544c80fb8bcd4d1e0acb2df4e1bd73",
+        "paths": 1188,
+        "distinct_payloads": 1188,
+        "html_sha256": "7cfd38432ea55a371a677f686d82fc17d1a541dddd74a4e2daa8f7ebdb81627e"
+      }
+    },
+    "package": "org.openlessonstudio.classroom",
+    "versionCode": "1000000",
+    "permissions": [
+      "org.openlessonstudio.classroom.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+    ],
+    "alignment": "PAGE_ALIGNMENT_16K",
+    "backup_rules": {
+      "variants": 1,
+      "allowBackup": false,
+      "fullBackupContent": false,
+      "cloudBackupExclusions": 9,
+      "deviceTransferExclusions": 9
+    }
+  },
+  "app/src-tauri/gen/android/app/build/outputs/apk/universal/release/app-universal-release-unsigned.apk": {
+    "sha256": "99f1fe7787ae6c66904025aba5eaebe9ca9839494244b1223de92a076d628916",
+    "load_alignments": {
+      "lib/arm64-v8a/libopen_lesson_studio_lib.so": [
+        16384,
+        16384,
+        16384,
+        16384
+      ],
+      "lib/armeabi-v7a/libopen_lesson_studio_lib.so": [
+        16384,
+        16384,
+        16384,
+        16384
+      ]
+    },
+    "verified_credit_files": 30,
+    "embedded": {
+      "arm64-v8a": {
+        "library_sha256": "a7dd6f784d4b9568fa4b6d45a6dce40ff9692db761968fcb7bdef0f0f2d6061f",
+        "paths": 1188,
+        "distinct_payloads": 1188,
+        "html_sha256": "7cfd38432ea55a371a677f686d82fc17d1a541dddd74a4e2daa8f7ebdb81627e"
+      },
+      "armeabi-v7a": {
+        "library_sha256": "2284eae9e18fda82b0bf29ee4140935932544c80fb8bcd4d1e0acb2df4e1bd73",
+        "paths": 1188,
+        "distinct_payloads": 1188,
+        "html_sha256": "7cfd38432ea55a371a677f686d82fc17d1a541dddd74a4e2daa8f7ebdb81627e"
+      }
+    },
+    "package": "org.openlessonstudio.classroom",
+    "zipalign": "passed",
+    "backup_rules": {
+      "variants": 1,
+      "allowBackup": false,
+      "fullBackupContent": false,
+      "cloudBackupExclusions": 9,
+      "deviceTransferExclusions": 9
+    }
+  }
+}

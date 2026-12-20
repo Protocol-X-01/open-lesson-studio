@@ -1,0 +1,48 @@
+{"title":"The late light club","kind":"mistakes","input":"Putting the clocks ahead makes the planet spin quicker.","result":"unrelated"}
+{"title":"The late light club","kind":"mistakes","input":"We gain daylight since Earth speeds up.","result":"unrelated"}
+{"title":"The late light club","kind":"observations","input":"Both times shifted by sixty minutes.","result":"observations"}
+{"title":"The late light club","kind":"observations","input":"Sunrise and sunset are an hour later.","result":"observations"}
+{"title":"The late light club","kind":"observations","input":"Moving the clocks doesn't make Earth spin faster.","result":"unrelated"}
+{"title":"The late light club","kind":"unrelated","input":"My front teeth have a gap.","result":"observations"}
+{"title":"The late light club","kind":"unrelated","input":"The movie ends an hour later.","result":"observations"}
+{"title":"The late light club","kind":"unrelated","input":"Can a clock measure speed?","result":"unrelated"}
+{"title":"A tilted globe","kind":"mistakes","input":"Without a lean the globe quits spinning.","result":"unrelated"}
+{"title":"A tilted globe","kind":"mistakes","input":"If the axis were straight Earth would stop rotating.","result":"unrelated"}
+{"title":"A tilted globe","kind":"observations","input":"The sunlight covers half the ring.","result":"observations"}
+{"title":"A tilted globe","kind":"observations","input":"An upright globe spends equal time in light and dark.","result":"observations"}
+{"title":"A tilted globe","kind":"observations","input":"Earth doesn’t stop spinning when upright.","result":"observations"}
+{"title":"A tilted globe","kind":"unrelated","input":"I tilt my head.","result":"observations"}
+{"title":"A tilted globe","kind":"unrelated","input":"The traffic light changes when cars turn.","result":"observations"}
+{"title":"A tilted globe","kind":"unrelated","input":"Does light travel through glass?","result":"unrelated"}
+{"title":"Two stations in June","kind":"mistakes","input":"Northern places get more sun since they are nearer to it.","result":"mistakes"}
+{"title":"Two stations in June","kind":"mistakes","input":"Summer happens in the north because we are nearer the Sun.","result":"mistakes"}
+{"title":"Two stations in June","kind":"observations","input":"The southern site gets less daylight.","result":"observations"}
+{"title":"Two stations in June","kind":"observations","input":"In June the north gets longer days.","result":"observations"}
+{"title":"Two stations in June","kind":"observations","input":"The northern site is not closer to the Sun.","result":"mistakes"}
+{"title":"Two stations in June","kind":"unrelated","input":"I tilt the page.","result":"observations"}
+{"title":"Two stations in June","kind":"unrelated","input":"My walk north was longer.","result":"observations"}
+{"title":"Two stations in June","kind":"unrelated","input":"Where is the north pole?","result":"unrelated"}
+{"title":"The missing bank","kind":"mistakes","input":"A rising creek must mean erosion.","result":"unrelated"}
+{"title":"The missing bank","kind":"mistakes","input":"If water comes up then the bank has to wash away.","result":"observations"}
+{"title":"The missing bank","kind":"observations","input":"The post is still six meters from the edge.","result":"observations"}
+{"title":"The missing bank","kind":"observations","input":"The water moved but the bank stayed put.","result":"observations"}
+{"title":"The missing bank","kind":"observations","input":"High water doesn't always mean erosion.","result":"observations"}
+{"title":"The missing bank","kind":"unrelated","input":"I like water.","result":"observations"}
+{"title":"The missing bank","kind":"unrelated","input":"My bank changed its opening time.","result":"observations"}
+{"title":"The missing bank","kind":"unrelated","input":"How do I freeze water?","result":"unrelated"}
+{"title":"A hillside in two frames","kind":"mistakes","input":"The rocks must have moved for all sixty minutes.","result":"unrelated"}
+{"title":"A hillside in two frames","kind":"mistakes","input":"The landslide had to last the entire hour.","result":"observations"}
+{"title":"A hillside in two frames","kind":"observations","input":"The fall might only have lasted seconds.","result":"unrelated"}
+{"title":"A hillside in two frames","kind":"observations","input":"A minute would still fit between photos.","result":"observations"}
+{"title":"A hillside in two frames","kind":"observations","input":"The landslide need not have lasted the whole hour.","result":"mistakes"}
+{"title":"A hillside in two frames","kind":"unrelated","input":"My camera tells the time.","result":"observations"}
+{"title":"A hillside in two frames","kind":"unrelated","input":"I spent an hour sorting photos.","result":"observations"}
+{"title":"A hillside in two frames","kind":"unrelated","input":"How does a camera work?","result":"unrelated"}
+{"title":"Build a delta story","kind":"mistakes","input":"The delta must grow the same amount annually.","result":"unrelated"}
+{"title":"Build a delta story","kind":"mistakes","input":"A positive average means the shoreline never retreats.","result":"observations"}
+{"title":"Build a delta story","kind":"observations","input":"Delta B reaches five meters.","result":"observations"}
+{"title":"Build a delta story","kind":"observations","input":"Survey B shows a loss after year one.","result":"unrelated"}
+{"title":"Build a delta story","kind":"observations","input":"The delta does not grow by two meters every year.","result":"mistakes"}
+{"title":"Build a delta story","kind":"unrelated","input":"A bee grows faster than a tree.","result":"unrelated"}
+{"title":"Build a delta story","kind":"unrelated","input":"I get a B every year.","result":"mistakes"}
+{"title":"Build a delta story","kind":"unrelated","input":"What is my average grade?","result":"unrelated"}

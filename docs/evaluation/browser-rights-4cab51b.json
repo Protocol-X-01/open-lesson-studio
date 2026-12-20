@@ -1,0 +1,72 @@
+{
+  "scope": "Browser downloads only. This comparison records no rights decisions.",
+  "baseline": {
+    "revision": "3bfae96b8747a27bb703eca0fc3caf6280d12c36",
+    "inventory_sha256": "1f9f609cc7aac8a012efd3f7e342cae434a3ce2ad05544a39967076630fcd8f6"
+  },
+  "current": {
+    "revision": "4cab51bd9ff397630585340acd6f8537eb36e192",
+    "html_sha256": "534800e7220a2376a54c33c85ad5937edb22544d686d39a3ea3d0be3351dde41",
+    "sha256": {
+      "Open-Lesson-Studio-offline.zip": "8e2c9378c8e467f157960382a57491634653a8b5621e337f4b46b4c2ddb91e4f",
+      "Spoken-Classroom.zip": "818053f46f243b9903cc0be02f348fb921754c4b046c5e2fb287e8177f35cda3"
+    }
+  },
+  "totals": {
+    "same": 3144,
+    "changed": 3
+  },
+  "groups": {
+    "art": {
+      "same": 4
+    },
+    "card": {
+      "same": 612
+    },
+    "classroom source": {
+      "same": 26,
+      "changed": 3
+    },
+    "course": {
+      "same": 822
+    },
+    "download notice": {
+      "same": 3
+    },
+    "embedded": {
+      "same": 296
+    },
+    "guided": {
+      "same": 72
+    },
+    "reading": {
+      "same": 54
+    },
+    "spoken download": {
+      "same": 45
+    },
+    "teacher introduction": {
+      "same": 8
+    },
+    "tracks": {
+      "same": 1202
+    }
+  },
+  "changes": [
+    {
+      "group": "classroom source",
+      "source": "library.js",
+      "status": "changed"
+    },
+    {
+      "group": "classroom source",
+      "source": "styles.css",
+      "status": "changed"
+    },
+    {
+      "group": "classroom source",
+      "source": "worksheet.js",
+      "status": "changed"
+    }
+  ]
+}

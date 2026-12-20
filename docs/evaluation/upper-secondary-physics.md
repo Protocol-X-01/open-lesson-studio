@@ -1,0 +1,17 @@
+# Circuits and momentum in upper-secondary science
+
+England's **Test a circuit model** follows current through one loop and at a junction, then checks a fixed-resistance prediction against a lamp's readings. California's **Explain a cart collision** compares signed momenta, predicts a common velocity after contact and uses uncertainty to test whether outside effects need investigation. Each lesson has two misconception clues, a smaller worked example, a transfer problem, a fictional AI claim to check and three rotating review questions. The readings are authored examples. The coverage map identifies further work with physical measurements. [Lesson standards and gaps](../coverage.md#england--science--test-a-circuit-model) · [England GCSE science](https://www.gov.uk/government/publications/gcse-combined-science) · [California HS-PS2-2 assessment specifications](https://www.cde.ca.gov/ta/tg/ca/documents/hsphysicalscience.pdf#page=15)
+
+## Offline rehearsal
+
+Both extracted classroom archives loaded offline in Chromium 156. Each passed six recorded narration starts, 48 teacher-and-lesson journeys, 102 method conversations across the new and existing pathways, and eight teacher reflection checks. The journeys exercised misconception-specific feedback, requests that should leave the learner's choice open, transfer discussions and revisions to fictional claims. Anika narrated the England lessons and Maya narrated California's using the checksum-pinned Kokoro voice pack. The recording check established playback state. Pronunciation and listening quality remain for a human review.
+
+The review fixture scheduled all six lessons, saved the notebook and reopened it on simulated days 1, 4 and 11. The 18 questions in each archive required a reasoning step and advanced the schedule once. Turning review off removed the local saved schedule. The two workbooks passed their blank and personal PDF checks at A4, A5 and US Letter in each archive. The keyboard opened the method, reached the feedback and returned focus to the lesson via Escape. Scoped axe-core checks found no A or AA violations in those method states at 320 and 1280 CSS pixels.
+
+Independent arithmetic checked the written values, including 6 ÷ (4 + 8) = 0.5 A, the combined momentum of +6 and −2 kg m/s, the effect of dividing by the joined mass, and the size of mismatches against the stated uncertainties. All 213 Node tests and 1,669 catalogue links passed. The later Android rehearsal used the same classroom on offline emulators. These checks use synthetic prompts and dates. Independent learner sessions, audible quality and physical Android testing remain open. [Browser verification trace](upper-secondary-physics-browser.txt) · [Android rehearsal](android/physics-1424bb7.md)
+
+The two tested downloads match classroom source `b4273ad`. Compared with the frozen `81cb62d` distribution, 3,215 browser rights rows matched and 13 were added. The additions cover six lessons, six recordings and one source file in the spoken download. Rights decisions remain open. [Exact archives and rights comparison](browser-rights-b4273ad.json)
+
+## Independent transfer session
+
+The private pilot pack gives learners two readings to compare on every card. It separates four reasoning skills and tracks before, immediate and delayed attempts by build, form and route. The results so far come from automated rehearsals. [Pilot instructions and observer key](upper-secondary-physics-pilot.md) · [Learner cards](upper-secondary-physics-cards.md)

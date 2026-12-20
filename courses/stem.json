@@ -8,21 +8,644 @@
         "title": "Fill the ten frame",
         "teach": "Draw two rows of five spaces. If six spaces are filled, four spaces are empty. Six and four are partners that make ten.",
         "try": "Draw a ten frame and fill seven spaces. How many more would fill it?",
-        "check": "Three spaces are empty. Seven and three make ten."
+        "check": "Three spaces are empty. Seven and three make ten.",
+        "frame": {
+          "start": 7,
+          "target": 10,
+          "prompt": "Fill both rows. Stop when the frame is full."
+        },
+        "checkpoint": {
+          "requireReason": true,
+          "hint": "Which spaces still need a counter?",
+          "nextHint": "Cover the full row. Point to each gap in the other row.",
+          "method": {
+            "prompt": "A box holds ten eggs. Six are inside. How many more fit?",
+            "choices": [
+              "4",
+              "6"
+            ],
+            "answer": "4",
+            "reason": "Six eggs and four gaps fill the ten places.",
+            "retry": "Did you count the eggs or their empty places?",
+            "reasoning": {
+              "idea": "I counted the empty places.",
+              "paraphrase": "I found the gaps in the box.",
+              "misconception": "I counted the eggs already inside.",
+              "probe": "Where could a new egg go?",
+              "dialogue": {
+                "idea": [
+                  "I counted the gaps",
+                  "I counted the empty egg spaces",
+                  "6 + 4 = 10",
+                  "10 - 6 = 4"
+                ],
+                "misconception": [
+                  "I counted the eggs",
+                  "I counted the full spaces"
+                ],
+                "questions": [
+                  "Why not six?",
+                  "Do I count the eggs?",
+                  "What does fit mean?"
+                ],
+                "guide": "Imagine putting a new egg on top of an old one. It needs a place of its own. Where can it go?",
+                "follow": "Try drawing a ring around each egg already there. Which places are outside the rings?"
+              },
+              "countParts": [
+                [
+                  6,
+                  4
+                ]
+              ]
+            }
+          },
+          "transfer": {
+            "prompt": "Eight children sit on ten chairs. How many chairs are free?",
+            "choices": [
+              "2",
+              "8"
+            ],
+            "answer": "2",
+            "reason": "Eight seats are taken. Nine and ten are the two free seats.",
+            "retry": "Could someone sit on a chair you counted?",
+            "reasoning": {
+              "idea": "I counted chairs with nobody on them.",
+              "paraphrase": "I left out the seats people took.",
+              "misconception": "I counted the children sitting down.",
+              "probe": "Which chairs would you offer a friend?",
+              "dialogue": {
+                "idea": [
+                  "I counted the empty chairs",
+                  "I counted the free chairs",
+                  "8 + 2 = 10",
+                  "10 - 8 = 2"
+                ],
+                "misconception": [
+                  "I counted the children",
+                  "I counted the full chairs"
+                ],
+                "questions": [
+                  "Why not eight?",
+                  "Do I count the children?",
+                  "What does free mean?"
+                ],
+                "guide": "A free chair has nobody sitting on it. If a friend came in now, where could they sit?",
+                "follow": "Draw a smile on each seat that someone took. Which chairs have no smile?"
+              },
+              "countParts": [
+                [
+                  8,
+                  2
+                ]
+              ]
+            }
+          }
+        },
+        "review": {
+          "prompt": "Ten pegs are on a line. Three hold socks. How many pegs are free?",
+          "answer": "7",
+          "alternatives": [
+            "3",
+            "8"
+          ],
+          "hint": "Draw a mark for each peg. Circle the busy ones.",
+          "choiceHints": {
+            "3": "Did you count the pegs with socks?",
+            "8": "Did you include the last busy peg?"
+          },
+          "explanation": "From three, count four through ten. That takes seven more pegs.",
+          "reasoning": {
+            "prompt": "Which pegs matter?",
+            "answer": "I counted unused pegs.",
+            "alternative": "I counted pegs with socks.",
+            "probe": "Could you hang a new sock on every peg you counted?",
+            "wording": {
+              "answer": [
+                "I counted the free ones"
+              ],
+              "alternative": [
+                "I counted the busy ones"
+              ]
+            },
+            "countParts": [
+              [
+                3,
+                7
+              ]
+            ]
+          },
+          "alternate": {
+            "prompt": "A tray has ten holes. Nine hold seeds. How many holes are empty?",
+            "answer": "1",
+            "alternatives": [
+              "9",
+              "0"
+            ],
+            "hint": "Draw two rows of five holes.",
+            "choiceHints": {
+              "9": "Are those holes full or empty?",
+              "0": "Does nine fill both rows?"
+            },
+            "explanation": "Five seeds fill one row and four fill the next. One hole is empty.",
+            "reasoning": {
+              "prompt": "How did you check?",
+              "answer": "I looked for a hole without a seed.",
+              "alternative": "I counted every seed.",
+              "probe": "Which holes could still take a seed?",
+              "wording": {
+                "answer": [
+                  "I counted gaps"
+                ],
+                "alternative": [
+                  "I counted the seeds"
+                ]
+              },
+              "countParts": [
+                [
+                  9,
+                  1
+                ]
+              ]
+            }
+          },
+          "extension": {
+            "prompt": "Four of ten flags are up. How many still need to go up?",
+            "answer": "6",
+            "alternatives": [
+              "4",
+              "5"
+            ],
+            "hint": "Mark the flags already up on a frame.",
+            "choiceHints": {
+              "4": "Did you count flags already flying?",
+              "5": "Would another full row finish the job if the first row still has a gap?"
+            },
+            "explanation": "One more makes five, then another five make ten. Six flags are still down.",
+            "reasoning": {
+              "prompt": "Which flags did you count?",
+              "answer": "I counted flags still down.",
+              "alternative": "I counted flags already up.",
+              "probe": "Which flags still need lifting?",
+              "wording": {
+                "answer": [
+                  "I counted the ones on the ground"
+                ],
+                "alternative": [
+                  "I counted the flying ones"
+                ]
+              },
+              "countParts": [
+                [
+                  4,
+                  6
+                ]
+              ]
+            }
+          }
+        }
       },
       {
         "title": "Bridge across ten",
         "teach": "To add 8 + 5, split the five into two and three. Eight plus two fills the frame, and the three left over make thirteen.",
         "try": "Use the same idea for 9 + 4. How do you split the four?",
-        "check": "Split four into one and three. Nine plus one is ten, then ten plus three is thirteen."
+        "check": "Split four into one and three. Nine plus one is ten, then ten plus three is thirteen.",
+        "frame": {
+          "start": 9,
+          "target": 13,
+          "prompt": "Add four counters. Pause at ten. How many go below the frame?"
+        },
+        "checkpoint": {
+          "requireReason": true,
+          "hint": "What would fill the top two rows?",
+          "nextHint": "Keep four fingers up. Fold one for each new counter. What is left when you reach ten?",
+          "method": {
+            "prompt": "Start at eight and add six. How many of the six go in the frame to reach ten?",
+            "choices": [
+              "2",
+              "6"
+            ],
+            "answer": "2",
+            "reason": "Nine and ten use two counters. Four of the six are left.",
+            "retry": "Would all six fit in the gaps?",
+            "reasoning": {
+              "idea": "I stopped as soon as I reached ten.",
+              "paraphrase": "I counted just the gaps up to ten.",
+              "misconception": "I put all the new counters in the frame.",
+              "probe": "When should you pause?",
+              "dialogue": {
+                "idea": [
+                  "I counted the gaps",
+                  "I counted up to ten",
+                  "8 + 2 = 10",
+                  "10 - 8 = 2"
+                ],
+                "misconception": [
+                  "I counted all six",
+                  "I counted all the new counters"
+                ],
+                "questions": [
+                  "Why not six?",
+                  "Do I use all six?",
+                  "Why stop at ten?"
+                ],
+                "guide": "Ten marks the edge of the frame. We can keep the spare counters for later. Which ones fit before the edge?",
+                "follow": "Hold up a finger for each new counter you put in a gap. When do you run out of gaps?"
+              },
+              "countParts": [
+                [
+                  8,
+                  2
+                ]
+              ]
+            }
+          },
+          "transfer": {
+            "prompt": "Seven birds sit on a rail with ten places. Seven more arrive. How many of the new birds need a second rail?",
+            "choices": [
+              "4",
+              "3"
+            ],
+            "answer": "4",
+            "reason": "Three fill the first rail. Seven split into three and four, so four need the next rail.",
+            "retry": "Is that the group that fits or the group still waiting?",
+            "reasoning": {
+              "idea": "I took the birds that fit away from the seven.",
+              "paraphrase": "I counted arrivals left after filling the rail.",
+              "misconception": "I counted spaces on the first rail.",
+              "probe": "Which birds still need a place after the first rail fills?",
+              "dialogue": {
+                "idea": [
+                  "I counted the birds left over",
+                  "I counted the birds still waiting",
+                  "7 - 3 = 4",
+                  "3 + 4 = 7"
+                ],
+                "misconception": [
+                  "I counted the gaps",
+                  "I counted the birds that fit"
+                ],
+                "questions": [
+                  "Why not three?",
+                  "Do I count the gaps?",
+                  "What is the second rail for?"
+                ],
+                "guide": "A bird that fills a gap already has a perch. Which new birds still need somewhere to sit?",
+                "follow": "Draw each arrival once. Cross one off each time you fill a gap. Who is left on your list?"
+              },
+              "countParts": [
+                [
+                  3,
+                  4
+                ],
+                [
+                  10,
+                  4
+                ]
+              ]
+            }
+          }
+        },
+        "review": {
+          "prompt": "Nine beads are on a string. Add six more. How many beads now?",
+          "answer": "15",
+          "alternatives": [
+            "16",
+            "5"
+          ],
+          "hint": "Make ten first. Keep track of the beads you used.",
+          "choiceHints": {
+            "16": "Did you add a bead twice when you made ten?",
+            "5": "Have you included the full group?"
+          },
+          "explanation": "One of the six makes ten. The other five make fifteen.",
+          "reasoning": {
+            "prompt": "What happened to the six?",
+            "answer": "I split six between the two steps.",
+            "alternative": "I added all six again after reaching ten.",
+            "probe": "Where did the bead that filled the ten come from?",
+            "wording": {
+              "answer": [
+                "I used one then five"
+              ],
+              "alternative": [
+                "I used one then six"
+              ]
+            },
+            "countParts": [
+              [
+                9,
+                6
+              ],
+              [
+                10,
+                5
+              ]
+            ],
+            "splitAddends": true
+          },
+          "alternate": {
+            "prompt": "Eight frogs sit on a log. Eight join them. How many frogs in all?",
+            "answer": "16",
+            "alternatives": [
+              "18",
+              "15"
+            ],
+            "hint": "Draw the first eight and move the eight in one at a time.",
+            "choiceHints": {
+              "18": "Which frogs helped you reach ten?",
+              "15": "Did you move every new frog?"
+            },
+            "explanation": "Two of the eight bring the count to ten. Six more make sixteen.",
+            "reasoning": {
+              "prompt": "How did you keep count?",
+              "answer": "I used each new frog once.",
+              "alternative": "I counted the first two new frogs twice.",
+              "probe": "Would each frog have just one mark in your drawing?",
+              "wording": {
+                "answer": [
+                  "I added two then six"
+                ],
+                "alternative": [
+                  "I added two then eight"
+                ]
+              },
+              "countParts": [
+                [
+                  8,
+                  8
+                ],
+                [
+                  10,
+                  6
+                ]
+              ],
+              "splitAddends": true
+            }
+          },
+          "extension": {
+            "prompt": "Six cars are parked. Eight more arrive. How many cars are there now?",
+            "answer": "14",
+            "alternatives": [
+              "18",
+              "4"
+            ],
+            "hint": "Use a ten frame for the first parking spaces.",
+            "choiceHints": {
+              "18": "Did you reuse cars that filled the frame?",
+              "4": "Did you count only the cars outside the frame?"
+            },
+            "explanation": "Four cars fill the gaps. Four of the eight remain. Ten and four make fourteen.",
+            "reasoning": {
+              "prompt": "How did you split the arrivals?",
+              "answer": "I used half to reach ten and half after.",
+              "alternative": "I used all eight after making ten.",
+              "probe": "How many arrivals have you used across both steps?",
+              "wording": {
+                "answer": [
+                  "I added four then four"
+                ],
+                "alternative": [
+                  "I added four then eight"
+                ]
+              },
+              "countParts": [
+                [
+                  6,
+                  8
+                ],
+                [
+                  10,
+                  4
+                ]
+              ],
+              "splitAddends": true
+            }
+          }
+        }
       },
       {
         "title": "Find the missing part",
         "teach": "If there are twelve buttons and nine are red, count up from nine to twelve. One step reaches ten and two more reach twelve. Three buttons are another colour.",
         "try": "Fifteen counters are in a bag. Eight are blue. How many are another colour? Show the jump through ten.",
-        "check": "Eight to ten takes two. Ten to fifteen takes five. Two and five make seven, so seven counters are another colour."
+        "check": "Eight to ten takes two. Ten to fifteen takes five. Two and five make seven, so seven counters are another colour.",
+        "frame": {
+          "start": 8,
+          "target": 15,
+          "prompt": "Start with the blue counters. Add squares until there are fifteen counters in all."
+        },
+        "checkpoint": {
+          "requireReason": true,
+          "hint": "What do the blue counters stand for?",
+          "nextHint": "Count each new square once. Pause when the frame fills, then keep going to fifteen.",
+          "method": {
+            "prompt": "There are fourteen pens. Nine are green. How many are not green?",
+            "choices": [
+              "5",
+              "4"
+            ],
+            "answer": "5",
+            "reason": "One step to ten and four more to fourteen make five steps.",
+            "retry": "Did you count the jump from nine to ten too?",
+            "reasoning": {
+              "idea": "I joined both jumps.",
+              "paraphrase": "I counted steps before and after ten.",
+              "misconception": "I counted only the steps after ten.",
+              "probe": "Where does your first jump begin?",
+              "dialogue": {
+                "idea": [
+                  "I counted both jumps",
+                  "I counted up from nine",
+                  "1 + 4 = 5",
+                  "14 - 9 = 5"
+                ],
+                "misconception": [
+                  "I started at ten",
+                  "I just counted after ten"
+                ],
+                "questions": [
+                  "Why not four?",
+                  "Does ten count?",
+                  "Do I start at ten?"
+                ],
+                "guide": "The last green pen is number nine. What colour could the next pen be if all the green pens are already in the row?",
+                "follow": "Line up the green pens first. Touch each new pen as you count. Which pen did you touch first?"
+              },
+              "countParts": [
+                [
+                  9,
+                  5
+                ],
+                [
+                  1,
+                  4
+                ]
+              ]
+            }
+          },
+          "transfer": {
+            "prompt": "A tower needs sixteen blocks. Seven are in place. How many must you add?",
+            "choices": [
+              "9",
+              "10"
+            ],
+            "answer": "9",
+            "reason": "Three reach ten and six more reach sixteen. Three plus six is nine.",
+            "retry": "Was the seventh block already there?",
+            "reasoning": {
+              "idea": "I counted only new blocks.",
+              "paraphrase": "My first new block was the eighth.",
+              "misconception": "I counted the last old block too.",
+              "probe": "Which block did you put on first?",
+              "dialogue": {
+                "idea": [
+                  "I started at eight",
+                  "I counted from eight to sixteen",
+                  "3 + 6 = 9",
+                  "16 - 7 = 9"
+                ],
+                "misconception": [
+                  "I counted seven too",
+                  "I counted the seventh block"
+                ],
+                "questions": [
+                  "Why not ten?",
+                  "Do I count seven?",
+                  "Why start at eight?",
+                  "Where do I start?"
+                ],
+                "guide": "The seventh block is already in the tower. If you lift your first new block, what number will it be when you put it down?",
+                "follow": "Pretend to place a block each time you say a number. Did you put down a block when you said seven?"
+              },
+              "countParts": [
+                [
+                  7,
+                  9
+                ],
+                [
+                  3,
+                  6
+                ]
+              ]
+            }
+          }
+        },
+        "review": {
+          "prompt": "There are thirteen apples. Eight are red. The rest are green. How many are green?",
+          "answer": "5",
+          "alternatives": [
+            "3",
+            "6"
+          ],
+          "hint": "Make a mark for each apple after the red ones.",
+          "choiceHints": {
+            "3": "Did you count the green apples inside the frame?",
+            "6": "Is the eighth apple already red?"
+          },
+          "explanation": "Two green apples make ten. Three more make thirteen. Five are green.",
+          "reasoning": {
+            "prompt": "How did you track the green ones?",
+            "answer": "I counted new apples on both sides of ten.",
+            "alternative": "I counted only apples past ten.",
+            "probe": "What colour filled the last gaps in the frame?",
+            "wording": {
+              "answer": [
+                "I added both jumps"
+              ],
+              "alternative": [
+                "I left out the first jump"
+              ]
+            },
+            "countParts": [
+              [
+                8,
+                5
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          },
+          "alternate": {
+            "prompt": "A path needs seventeen tiles. Nine are down. How many more tiles do you need?",
+            "answer": "8",
+            "alternatives": [
+              "7",
+              "9"
+            ],
+            "hint": "Start at the last tile and count new ones.",
+            "choiceHints": {
+              "7": "What about the tile that takes you to ten?",
+              "9": "Did you include a tile already down?"
+            },
+            "explanation": "One tile reaches ten and seven more reach seventeen. Eight are needed.",
+            "reasoning": {
+              "prompt": "What did you count?",
+              "answer": "I counted the moves from nine.",
+              "alternative": "I included nine as a move.",
+              "probe": "Would the first new tile be number nine or the next one?",
+              "wording": {
+                "answer": [
+                  "I started with tile ten"
+                ],
+                "alternative": [
+                  "I started with tile nine"
+                ]
+              },
+              "countParts": [
+                [
+                  9,
+                  8
+                ],
+                [
+                  1,
+                  7
+                ]
+              ]
+            }
+          },
+          "extension": {
+            "prompt": "A team needs eighteen points. It has six. How many more does it need?",
+            "answer": "12",
+            "alternatives": [
+              "8",
+              "4"
+            ],
+            "hint": "Draw the jump to ten and the jump from ten to the goal.",
+            "choiceHints": {
+              "8": "Which jump got you to ten?",
+              "4": "Have you reached the goal or just ten?"
+            },
+            "explanation": "Four points reach ten. Eight more reach eighteen. Four and eight make twelve.",
+            "reasoning": {
+              "prompt": "How did you use ten?",
+              "answer": "I added the lengths of both jumps.",
+              "alternative": "I used only the jump to ten.",
+              "probe": "Where does each jump end?",
+              "wording": {
+                "answer": [
+                  "I counted all the points still needed"
+                ],
+                "alternative": [
+                  "I stopped at ten"
+                ]
+              },
+              "countParts": [
+                [
+                  6,
+                  12
+                ],
+                [
+                  4,
+                  8
+                ]
+              ]
+            }
+          }
+        }
       }
-    ]
+    ],
+    "id": "ks1/Mathematics"
   },
   {
     "subject": "Mathematics",
@@ -33,21 +656,445 @@
         "title": "Name equal parts",
         "teach": "A fraction counts equal parts of one whole. Fold a paper strip into four equal parts. Two of those parts together cover half the strip.",
         "try": "Draw a strip divided into eight equal parts and shade half. Write the fraction you shaded in eighths.",
-        "check": "Shade four parts. Four eighths cover exactly half of the same whole strip."
+        "check": "Shade four parts. Four eighths cover exactly half of the same whole strip.",
+        "checkpoint": {
+          "requireReason": true,
+          "hint": "Mark the halfway point before counting any pieces.",
+          "nextHint": "Compare the two sides of your mark. Each side should have the same number of spaces.",
+          "method": {
+            "prompt": "A ribbon is split into six equal lengths. How many of these lengths make half a ribbon?",
+            "choices": [
+              "3",
+              "2"
+            ],
+            "answer": "3",
+            "reason": "Three of the six lengths make one half. The other three cover the same length.",
+            "retry": "Could you fold one group over the other without anything sticking out?",
+            "reasoning": {
+              "idea": "Both halves have the same number of lengths.",
+              "paraphrase": "I split the six lengths into two equal groups.",
+              "misconception": "The word half means shade two lengths.",
+              "probe": "What does the two in one half count?"
+            }
+          },
+          "transfer": {
+            "prompt": "Twenty equal spaces fill a tray. How many spaces make up one quarter of the tray?",
+            "choices": [
+              "5",
+              "4"
+            ],
+            "answer": "5",
+            "reason": "Share twenty spaces into four equal groups. Each group contains five spaces.",
+            "retry": "Draw groups for all four quarters, then check their sizes.",
+            "reasoning": {
+              "idea": "I shared the whole tray into four groups.",
+              "paraphrase": "I found one of four equal groups.",
+              "misconception": "A quarter always contains four spaces.",
+              "probe": "Are you counting the groups or the spaces in one group?"
+            }
+          }
+        },
+        "review": {
+          "prompt": "A tray has ten equal spaces. Half the spaces hold cups. How many spaces hold cups?",
+          "answer": "5",
+          "alternatives": [
+            "2",
+            "10"
+          ],
+          "hint": "Split the tray into two matching groups.",
+          "choiceHints": {
+            "2": "Does the denominator tell you the number of cups?",
+            "10": "Would filling every space leave an equal group empty?"
+          },
+          "explanation": "Five spaces hold cups and five are empty. That splits all ten spaces into two equal groups.",
+          "reasoning": {
+            "prompt": "Why is that half?",
+            "answer": "I made two equal groups.",
+            "alternative": "I filled as many spaces as the denominator says.",
+            "probe": "Can you pair every filled space with one empty space?",
+            "wording": {
+              "answer": [
+                "I matched filled and empty spaces"
+              ],
+              "alternative": [
+                "I used the number below the fraction line"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A bead string has twelve beads. One third are red. How many beads are red?",
+            "answer": "4",
+            "alternatives": [
+              "3",
+              "6"
+            ],
+            "hint": "Share the string into three equal groups.",
+            "choiceHints": {
+              "3": "Did you count groups or beads in a group?",
+              "6": "Would dividing the string in half make enough groups?"
+            },
+            "explanation": "Three groups of four make twelve. One of those groups is a third.",
+            "reasoning": {
+              "prompt": "What did the denominator tell you?",
+              "answer": "It told me how many groups to make.",
+              "alternative": "It told me how many beads were red.",
+              "probe": "Could you repeat your red group to make the whole string?",
+              "wording": {
+                "answer": [
+                  "It gave me the number of equal groups"
+                ],
+                "alternative": [
+                  "It gave me the size of one group"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "Sixteen equal paper squares cover a poster. Three quarters are green. How many squares are green?",
+            "answer": "12",
+            "alternatives": [
+              "4",
+              "3"
+            ],
+            "hint": "Make four equal groups and mark three of the groups.",
+            "choiceHints": {
+              "4": "Does that cover one group or three groups?",
+              "3": "Are you counting individual squares or whole groups?"
+            },
+            "explanation": "Each quarter contains four squares. Three groups of four contain twelve squares.",
+            "reasoning": {
+              "prompt": "What did you count after sharing?",
+              "answer": "I counted the squares in three groups.",
+              "alternative": "I counted one square for each green group.",
+              "probe": "How many green groups would you still need if you shaded only one?",
+              "wording": {
+                "answer": [
+                  "I counted every square in the chosen groups"
+                ],
+                "alternative": [
+                  "I counted just the groups"
+                ]
+              }
+            }
+          }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Can I cut a ribbon into any two pieces and call them halves?",
+              "Do the halves have to be equal?",
+              "Why do fractions need equal parts?"
+            ],
+            "first": "Put the two ribbon pieces side by side with their ends lined up. They are halves only if they finish together. What would a longer piece tell you?",
+            "again": "Fold a strip so its ends meet exactly. Open it and mark the fold. How could you check the pieces have the same length?"
+          },
+          {
+            "questions": [
+              "Why does a quarter not always mean four pieces?",
+              "Does one quarter mean four pieces?",
+              "How many pieces are in one quarter?"
+            ],
+            "first": "One quarter is one of four equal shares. The whole could be a group of objects. If you share twelve buttons equally among four people, how many does one person get?",
+            "again": "Imagine one box for each person. Deal buttons round the boxes one at a time until all twelve are gone. Count the buttons in just one box."
+          }
+        ]
       },
       {
         "title": "Compare two shares",
         "teach": "Use equal-length strips to compare shares. One quarter is two eighths. Three eighths is therefore more than one quarter by one eighth.",
         "try": "Compare three quarters with five eighths of the same whole. Which is larger and by how much?",
-        "check": "Three quarters is six eighths. Six eighths exceeds five eighths by one eighth."
+        "check": "Three quarters is six eighths. Six eighths exceeds five eighths by one eighth.",
+        "checkpoint": {
+          "requireReason": true,
+          "hint": "Draw both strips the same length.",
+          "nextHint": "Mark eighths on both strips so you can compare the shaded lengths.",
+          "method": {
+            "prompt": "A quarter and an eighth refer to the same whole. How many eighths are in one quarter?",
+            "choices": [
+              "2",
+              "4"
+            ],
+            "answer": "2",
+            "reason": "Four quarters cover the same whole as eight eighths. Each quarter covers two eighths.",
+            "retry": "Split only one quarter down the middle and compare those pieces with the eighths.",
+            "reasoning": {
+              "idea": "Each quarter covers two of the smaller pieces.",
+              "paraphrase": "I split each quarter into two equal pieces.",
+              "misconception": "The four in quarters tells me how many eighths one quarter covers.",
+              "probe": "What happens to the size of a piece when you double the number of pieces?"
+            }
+          },
+          "transfer": {
+            "prompt": "Sam reads seven tenths of a book. Lee reads one half of the same book. How many more tenths does Sam read?",
+            "choices": [
+              "2",
+              "6"
+            ],
+            "answer": "2",
+            "reason": "Half the book is five tenths. Seven tenths exceeds five tenths by two tenths.",
+            "retry": "Describe the half in tenths before finding the gap.",
+            "reasoning": {
+              "idea": "I compared shares using the same size pieces.",
+              "paraphrase": "I wrote one half as five tenths before subtracting.",
+              "misconception": "I subtracted the top numbers without changing the units.",
+              "probe": "How many tenths would cover the same pages as one half?"
+            }
+          }
+        },
+        "review": {
+          "prompt": "One runner finishes three fifths of a route. Another finishes eight tenths of the same route. What is the gap in tenths?",
+          "answer": "2",
+          "alternatives": [
+            "5",
+            "6"
+          ],
+          "hint": "Write both distances in tenths.",
+          "choiceHints": {
+            "5": "Did you subtract the original top numbers?",
+            "6": "Is that the first distance or the gap between them?"
+          },
+          "explanation": "Three fifths is six tenths. The gap from six tenths to eight tenths is two tenths.",
+          "reasoning": {
+            "prompt": "Why change fifths to tenths?",
+            "answer": "Then both counts use pieces of the same size.",
+            "alternative": "Then the route gets longer.",
+            "probe": "What changes when you split each fifth in half?",
+            "wording": {
+              "answer": [
+                "The pieces have matching sizes"
+              ],
+              "alternative": [
+                "The total distance changes"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "One tray is covered to one half and another equal tray to three eighths. What is the gap in eighths?",
+            "answer": "1",
+            "alternatives": [
+              "2",
+              "4"
+            ],
+            "hint": "Mark halfway on an eight-part strip.",
+            "choiceHints": {
+              "2": "Are you subtracting counts of different sizes?",
+              "4": "Is that all of half the tray or the extra part?"
+            },
+            "explanation": "Half is four eighths. Four eighths is one eighth more than three eighths.",
+            "reasoning": {
+              "prompt": "How did you line up the shares?",
+              "answer": "I put both shares on identical eight-part strips.",
+              "alternative": "I compared the numbers on top without converting.",
+              "probe": "On the half strip, which eighth reaches furthest past the smaller share?",
+              "wording": {
+                "answer": [
+                  "I used the same eighths on both trays"
+                ],
+                "alternative": [
+                  "I subtracted the numerators as written"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "Two identical tanks are five sixths full and one third full. How many sixths more does the fuller tank hold?",
+            "answer": "3",
+            "alternatives": [
+              "4",
+              "2"
+            ],
+            "hint": "Find the number of sixths covered by a third before comparing.",
+            "choiceHints": {
+              "4": "How many sixths does the smaller share take up?",
+              "2": "Did you find just the small share or the difference?"
+            },
+            "explanation": "One third is two sixths. Five sixths minus two sixths leaves three sixths.",
+            "reasoning": {
+              "prompt": "Which counts can you subtract?",
+              "answer": "Two counts of sixths.",
+              "alternative": "A count of sixths and a count of thirds.",
+              "probe": "Can you use the same marks on both tanks?",
+              "wording": {
+                "answer": [
+                  "I used sixths for both counts"
+                ],
+                "alternative": [
+                  "I kept different piece sizes"
+                ]
+              }
+            }
+          }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Why can’t I compare fractions by looking only at the bottom numbers?",
+              "Why does a bigger denominator give a smaller piece?",
+              "Does a bigger bottom number mean a bigger fraction?"
+            ],
+            "first": "The bottom number tells you the size of a piece when the whole is fixed. The top number tells you how many pieces you have. Take one piece from each of two equal strips, one cut into thirds and one into sixths. Which strip gives the larger piece?",
+            "again": "Fold each third in half to make sixths. What happens to the number of pieces and to the size of each piece?"
+          },
+          {
+            "questions": [
+              "Can I compare shares if the two strips are different lengths?",
+              "What if the two strips are different lengths?",
+              "Can half a short strip be smaller than a quarter of a long strip?"
+            ],
+            "first": "You can compare the fractions as numbers. To compare the actual lengths, you also need the length of each whole strip. Sketch a short ribbon and one four times as long. Compare half the short one with a quarter of the long one.",
+            "again": "Try a strip two centimetres long and one eight centimetres long. Find the actual shaded lengths before deciding which is longer."
+          }
+        ]
       },
       {
         "title": "Scale a recipe",
         "teach": "A jug needs three quarters of a litre of water. For two jugs, add three quarters twice. Six quarters is one and a half litres.",
         "try": "One batch needs three eighths of a litre. How much is needed for four batches? Give the total in litres.",
-        "check": "Four lots of three eighths is twelve eighths. Eight eighths fill a litre, leaving four eighths. The total is one and a half litres."
+        "check": "Four lots of three eighths is twelve eighths. Eight eighths fill a litre, leaving four eighths. The total is one and a half litres.",
+        "checkpoint": {
+          "requireReason": true,
+          "hint": "Keep each eighth of a litre the same size for each batch.",
+          "nextHint": "Count all the eighths and circle a group that makes a whole litre.",
+          "method": {
+            "prompt": "One paint mix needs five eighths of a litre. How many eighths of a litre do two mixes need?",
+            "choices": [
+              "10",
+              "5"
+            ],
+            "answer": "10",
+            "reason": "Five eighths plus five eighths is ten eighths. The pieces are still eighths of a litre.",
+            "retry": "Draw a tick for every eighth needed by each mix.",
+            "reasoning": {
+              "idea": "I added both groups of five pieces.",
+              "paraphrase": "I counted the same sized pieces twice, one group per mix.",
+              "misconception": "The second mix does not add any eighths.",
+              "probe": "What does the second mix add to the tick marks?"
+            }
+          },
+          "transfer": {
+            "prompt": "A drink uses three quarters of a litre per jug. How many quarters of a litre do five jugs use?",
+            "choices": [
+              "15",
+              "8"
+            ],
+            "answer": "15",
+            "reason": "Five groups of three quarters contain fifteen quarter-litres.",
+            "retry": "Keep the measure the same as you draw a group for each jug.",
+            "reasoning": {
+              "idea": "I used five groups with three quarters in each.",
+              "paraphrase": "Each of the five jugs contributes three quarters.",
+              "misconception": "I added the number of jugs to the quarters in one jug.",
+              "probe": "What would change in your drawing if you made one more jug?"
+            }
+          }
+        },
+        "review": {
+          "prompt": "A sauce uses two fifths of a litre per batch. How many fifths of a litre do three batches need?",
+          "answer": "6",
+          "alternatives": [
+            "5",
+            "2"
+          ],
+          "hint": "Draw a group of fifths for each batch.",
+          "choiceHints": {
+            "5": "Did you add unlike counts instead of repeating a measure?",
+            "2": "Are you counting the sauce for just the first batch?"
+          },
+          "explanation": "Three groups of two fifths contain six fifths of a litre.",
+          "reasoning": {
+            "prompt": "What repeats?",
+            "answer": "The two fifths in each batch.",
+            "alternative": "The number of fifths in one litre grows.",
+            "probe": "Would the measuring marks on the jug move between batches?",
+            "wording": {
+              "answer": [
+                "I repeated the amount for one batch"
+              ],
+              "alternative": [
+                "I changed the size of the fraction piece"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "Each of four paint trays takes three sixths of a litre. How many whole litres fill the trays?",
+            "answer": "2",
+            "alternatives": [
+              "12",
+              "1"
+            ],
+            "hint": "Count all the sixths, then group them into litres.",
+            "choiceHints": {
+              "12": "What unit did you count before converting to whole litres?",
+              "1": "Did you use enough groups for every tray?"
+            },
+            "explanation": "Four groups of three sixths give twelve sixths. Every six sixths make one litre. The total is two litres.",
+            "reasoning": {
+              "prompt": "How did you count whole litres?",
+              "answer": "I counted complete groups of six sixths.",
+              "alternative": "I treated each sixth as a whole litre.",
+              "probe": "After filling a litre measure, what is left to pour?",
+              "wording": {
+                "answer": [
+                  "I grouped sixths into full litres"
+                ],
+                "alternative": [
+                  "I counted the small pieces as litres"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "Each serving uses five eighths of a litre. Three servings are poured into a one-litre jug until it fills. How many eighths do not fit?",
+            "answer": "7",
+            "alternatives": [
+              "15",
+              "5"
+            ],
+            "hint": "Work out the total in eighths, then take away the jug capacity in eighths.",
+            "choiceHints": {
+              "15": "Did you remove the part that fits?",
+              "5": "Did you count what was left from all three servings?"
+            },
+            "explanation": "Three servings use fifteen eighths. Eight eighths fill the jug and seven eighths remain.",
+            "reasoning": {
+              "prompt": "What did you take away?",
+              "answer": "I took one full jug from the total for all servings.",
+              "alternative": "I took away the amount for just one serving.",
+              "probe": "What is the capacity of the jug in eighths?",
+              "wording": {
+                "answer": [
+                  "I took away the jug capacity"
+                ],
+                "alternative": [
+                  "I removed a single serving"
+                ]
+              }
+            }
+          }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Why does the bottom number stay the same when I make more batches?",
+              "Why don’t I multiply the denominator too?",
+              "Do the pieces get smaller when I make more batches?"
+            ],
+            "first": "The bottom number tells you the size of each measure. Adding another batch repeats that measure. Imagine filling the same quarter-litre cup again. Which changes, the size of the cup or the number of cups you pour?",
+            "again": "Make one mark for every quarter-litre you pour. Count marks for the first batch, then add another group of marks. The amount represented by each mark stays the same."
+          },
+          {
+            "questions": [
+              "How do I tell when I have more than one litre?",
+              "How many pieces make one litre?",
+              "How do I count whole litres from fractions?"
+            ],
+            "first": "Count how many equal measures fill one litre, then compare that count with what you need. With a quarter-litre cup, four full cups make one litre. What happens if you need six cups?",
+            "again": "Circle a group of four cup marks and label it one litre. How many cup marks are outside your circle?"
+          }
+        ]
       }
-    ]
+    ],
+    "id": "ks2/Mathematics"
   },
   {
     "subject": "Mathematics",
@@ -133,21 +1180,385 @@
         "title": "Spot the state",
         "teach": "Ice keeps its own shape. Liquid water flows into the shape of its container. Both are water. When ice warms enough to become liquid, it melts.",
         "try": "An ice cube becomes a puddle in a dish. Name the starting state, ending state and change.",
-        "check": "It starts as solid water and ends as liquid water. The change is melting."
+        "check": "It starts as solid water and ends as liquid water. The change is melting.",
+        "checkpoint": {
+          "hint": "Sketch the ice cube and the puddle in separate pictures. Which one could you stack on another cube?",
+          "nextHint": "Imagine tipping the dish a little. Would each sample slide as one piece or spread across the dish?",
+          "method": {
+            "prompt": "An ice cube slides to the lower end of a tilted tray without melting. Which state is it in?",
+            "choices": [
+              "Liquid",
+              "Solid"
+            ],
+            "answer": "Solid",
+            "reason": "The cube moved as one piece and kept its shape. Moving across a tray is different from flowing to fill a space.",
+            "retry": "Look at the corners of the cube as it slides. What has changed about its shape?",
+            "reasoning": {
+              "idea": "The cube kept its shape",
+              "paraphrase": "It moved in one piece",
+              "misconception": "Anything that moves is liquid",
+              "probe": "A toy car rolls down a ramp. Does rolling tell you what state its wheels are in?"
+            }
+          },
+          "transfer": {
+            "prompt": "A frozen ring of water in a shallow dish warms up. Soon the water spreads into the middle and the hole is gone. What happened?",
+            "choices": [
+              "Melting",
+              "Freezing"
+            ],
+            "answer": "Melting",
+            "reason": "The ice ring was solid. The water now flows into the centre of the dish. Warming changed the solid to a liquid.",
+            "retry": "Picture the hole in the ring. How could water reach that space?",
+            "reasoning": {
+              "idea": "The solid turned into a liquid",
+              "paraphrase": "The ice became liquid water",
+              "misconception": "The water became solid",
+              "probe": "Which sample could you lift as a ring, the one before warming or the one afterwards?"
+            }
+          },
+          "requireReason": true
+        },
+        "review": {
+          "prompt": "A star of ice melts completely in a round cup. The water covers the flat bottom up to the sides. What shape does the water take at the bottom?",
+          "answer": "A round pool",
+          "alternatives": [
+            "A smaller star",
+            "A tall column"
+          ],
+          "hint": "Look down into the cup. What sets the edge of the pool?",
+          "explanation": "The solid ice held its points. Once the ice melted, the water spread to the wall. Seen from above, its edge follows the round bottom of the cup.",
+          "reasoning": {
+            "prompt": "Why does the shape change?",
+            "answer": "Liquid water spreads to the sides",
+            "alternative": "Water always keeps its first shape",
+            "probe": "Pour the same water into a square tray. What would stop it spreading farther?",
+            "wording": {
+              "answer": [
+                "It flows to the edge"
+              ],
+              "alternative": [
+                "It remembers the mould"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A block of ice breaks into three smaller chunks. Each keeps its own shape. What state are the chunks in?",
+            "answer": "Solid",
+            "alternatives": [
+              "Liquid",
+              "Gas"
+            ],
+            "hint": "Think about each piece by itself. Can you stack it?",
+            "explanation": "Breaking changes the size and number of pieces. The chunks are still solid ice and have not melted.",
+            "reasoning": {
+              "prompt": "What observation matters most?",
+              "answer": "Each piece holds its shape",
+              "alternative": "There is more than one piece",
+              "probe": "Break a biscuit in half. What does the number of pieces tell you about whether it can flow?",
+              "wording": {
+                "answer": [
+                  "The pieces keep their shapes"
+                ],
+                "alternative": [
+                  "There are three bits"
+                ]
+              }
+            },
+            "choiceHints": {
+              "Liquid": "Would a piece that could flow keep its own shape when you moved it?",
+              "Gas": "Could you pick up and stack separate chunks of air?"
+            }
+          },
+          "extension": {
+            "prompt": "Water in a snowflake mould becomes a hard piece that can be lifted out whole. Which change took place?",
+            "answer": "Freezing",
+            "alternatives": [
+              "Melting",
+              "Evaporation"
+            ],
+            "hint": "Compare the water as it went into the mould with the piece that came out.",
+            "explanation": "A liquid became a solid. The water froze and can now hold the snowflake shape without the mould.",
+            "reasoning": {
+              "prompt": "What shows the final state?",
+              "answer": "The piece holds its shape on its own",
+              "alternative": "The mould has a pattern",
+              "probe": "If the mould held juice that was still liquid, what would happen when you tipped it out?",
+              "wording": {
+                "answer": [
+                  "It keeps its shape outside the mould"
+                ],
+                "alternative": [
+                  "The mould is shaped like a snowflake"
+                ]
+              }
+            },
+            "choiceHints": {
+              "Melting": "Did the material start hard and end up flowing, or was it the other way round?",
+              "Evaporation": "Would water leaving the mould as vapour make a hard piece you could lift out?"
+            }
+          },
+          "choiceHints": {
+            "A smaller star": "Which part of the cup could keep the points of a star in place after the ice melts?",
+            "A tall column": "What would hold the sides of the column up once the ice has melted?"
+          }
+        }
       },
       {
         "title": "Explain a drying patch",
         "teach": "A damp cloth can dry at room temperature. Some liquid water leaves its surface as invisible water vapour. This change is evaporation.",
         "try": "A shallow tray of water gets lighter while sitting in a room without spilling. Where could the missing water have gone?",
-        "check": "Some water could have evaporated into the air. It has changed state, even though the tray did not boil."
+        "check": "Some water could have evaporated into the air. It has changed state, even though the tray did not boil.",
+        "checkpoint": {
+          "hint": "Draw a line around just the tray. What might have crossed that line even if you saw no spill?",
+          "nextHint": "Compare the surface before and after. Is there a route from the surface into the room?",
+          "method": {
+            "prompt": "A wet handprint fades on a dry, waterproof table. Nobody wipes it. Where could the water go?",
+            "choices": [
+              "Into the air",
+              "Through the table"
+            ],
+            "answer": "Into the air",
+            "reason": "A waterproof surface blocks soaking. Some liquid water can escape from the surface as invisible water vapour.",
+            "retry": "Imagine following one drop. Which side of it touches the room?",
+            "reasoning": {
+              "idea": "Water can evaporate at room temperature",
+              "paraphrase": "Water can enter the air without boiling",
+              "misconception": "Water must boil before it can evaporate",
+              "probe": "Think of washing left to dry indoors. Do you see bubbles forming in the fabric?"
+            }
+          },
+          "transfer": {
+            "prompt": "A damp sponge sits in a sealed transparent box. The sponge gets lighter. What happens to the mass of the whole closed box and its contents?",
+            "choices": [
+              "It decreases",
+              "It stays the same"
+            ],
+            "answer": "It stays the same",
+            "reason": "The sponge loses water to the air inside the box. Nothing leaves the closed box, so the mass on the scale stays the same.",
+            "retry": "Imagine weighing everything at once. Is the air inside the box also on the scale?",
+            "reasoning": {
+              "idea": "The water stays inside the box",
+              "paraphrase": "No water leaves the box",
+              "misconception": "Water vapour has no mass",
+              "probe": "If vapour forms drops on the lid, where was the water just before the drops appeared?"
+            }
+          },
+          "requireReason": true
+        },
+        "review": {
+          "prompt": "Two matching cloths hold equal amounts of water. One hangs in dry moving air and one in dry still air at the same temperature. Which usually dries faster?",
+          "answer": "The one in moving air",
+          "alternatives": [
+            "The one in still air",
+            "Both must dry at the same speed"
+          ],
+          "hint": "Imagine a small pocket of damp air next to each cloth. What moves it away?",
+          "explanation": "Moving air carries water vapour away. Drier air takes its place, helping more water leave the cloth overall.",
+          "reasoning": {
+            "prompt": "How does the breeze help?",
+            "answer": "It replaces damp air near the cloth",
+            "alternative": "It makes the water boil",
+            "probe": "A cool breeze can help too. Which part of your explanation still works when the air stays cool?",
+            "wording": {
+              "answer": [
+                "It carries damp air away"
+              ],
+              "alternative": [
+                "The wind boils it"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A wet slate weighs 80 grams. Later it weighs 74 grams. Only water left the slate. How much water went into the air?",
+            "answer": "6 grams",
+            "alternatives": [
+              "74 grams",
+              "154 grams"
+            ],
+            "hint": "Draw the two readings as bars starting together. Which part shows the loss?",
+            "explanation": "The missing part is 80 minus 74, or 6 grams. The final reading includes the slate itself.",
+            "reasoning": {
+              "prompt": "Why use the difference?",
+              "answer": "Both readings include the same slate",
+              "alternative": "The last reading is all water",
+              "probe": "What was resting on the scale both times, even after some water left?",
+              "wording": {
+                "answer": [
+                  "The slate is in both weights"
+                ],
+                "alternative": [
+                  "All the remaining weight is water"
+                ]
+              }
+            },
+            "choiceHints": {
+              "74 grams": "Does the final reading include the slate itself?",
+              "154 grams": "Did you weigh two separate slates or the same one twice?"
+            }
+          },
+          "extension": {
+            "prompt": "Equal amounts of water sit in two open dishes in the same room. In one dish the water spreads across a wider surface. Which should you check first for drying out?",
+            "answer": "The wider pool",
+            "alternatives": [
+              "The narrower pool",
+              "Both must dry at once"
+            ],
+            "hint": "Trace the part where each pool touches the air.",
+            "explanation": "The wider pool exposes more water to the air. With the same conditions it usually loses water faster.",
+            "reasoning": {
+              "prompt": "Why might the times differ?",
+              "answer": "More surface is open to the air",
+              "alternative": "The wider pool began with less water",
+              "probe": "Pour one spoonful onto each of two plates. Which can change even when the spoonfuls match?",
+              "wording": {
+                "answer": [
+                  "More water touches the air at once"
+                ],
+                "alternative": [
+                  "It started with less water"
+                ]
+              }
+            },
+            "choiceHints": {
+              "The narrower pool": "How much of that pool touches the air?",
+              "Both must dry at once": "Does the same amount of water always have the same area open to the air?"
+            }
+          },
+          "choiceHints": {
+            "The one in still air": "What happens to the damp air just beside a cloth if nothing blows it away?",
+            "Both must dry at the same speed": "Is the air next to the two cloths being replaced at the same rate?"
+          }
+        }
       },
       {
         "title": "Interpret droplets",
         "teach": "Water vapour in air can turn back into liquid on a cold surface. This change is condensation. Droplets outside a sealed cold bottle can come from the surrounding air.",
         "try": "Draw a path from a puddle to water vapour and then to droplets on a cold window. Label both changes.",
-        "check": "Puddle to water vapour is evaporation. Water vapour to droplets is condensation. Liquid droplets and invisible water vapour are different states."
+        "check": "Puddle to water vapour is evaporation. Water vapour to droplets is condensation. Liquid droplets and invisible water vapour are different states.",
+        "checkpoint": {
+          "hint": "Follow a little water on its journey. Where does it leave a liquid surface and where does it become visible again?",
+          "nextHint": "Make three boxes for the puddle, the air and the drops. Mark the state of the water in each box.",
+          "method": {
+            "prompt": "You wipe a cold mirror dry. Tiny drops form again in a humid room. Which change made the new drops?",
+            "choices": [
+              "Evaporation",
+              "Condensation"
+            ],
+            "answer": "Condensation",
+            "reason": "Water vapour in the room cooled near the mirror and turned into liquid drops. That change from gas to liquid is condensation.",
+            "retry": "Focus on the moment a drop appears. Was the water visible just before that?",
+            "reasoning": {
+              "idea": "Water vapour became liquid",
+              "paraphrase": "A gas turned into drops",
+              "misconception": "Liquid water turned into gas",
+              "probe": "Draw an arrow between vapour and a drop. Which end of the arrow shows what is on the mirror now?"
+            }
+          },
+          "transfer": {
+            "prompt": "Two identical dry metal plates start in the same humid room. One is chilled and the other stays at room temperature. Where are drops more likely to appear?",
+            "choices": [
+              "On the chilled plate",
+              "On the room temperature plate"
+            ],
+            "answer": "On the chilled plate",
+            "reason": "The chilled plate cools the air beside it. If that air cools enough, some water vapour condenses on the plate.",
+            "retry": "Both plates touch the same room air. Which one changes the temperature of the air beside it more?",
+            "reasoning": {
+              "idea": "The cold surface cools the nearby air",
+              "paraphrase": "Air cools beside the chilled plate",
+              "misconception": "Cold metal makes new water",
+              "probe": "Imagine the plate surrounded by air with no water vapour at all. Where could the drops come from?"
+            }
+          },
+          "requireReason": true
+        },
+        "review": {
+          "prompt": "Tiny drops appear on the outside of a cold, sealed drink can. Which observation shows that drops can form on a cold surface even without a drink inside?",
+          "answer": "Drops also form on a cold solid spoon",
+          "alternatives": [
+            "The label on the can also feels damp",
+            "The drink is colder than the room"
+          ],
+          "hint": "Look for an object with no drink inside it.",
+          "explanation": "A solid spoon has no drink to leak. Both surfaces can cool nearby air and collect liquid water from that air.",
+          "reasoning": {
+            "prompt": "Why is the spoon useful?",
+            "answer": "It can collect drops without holding a drink",
+            "alternative": "The spoon and the can are both shiny",
+            "probe": "Think of the drink inside the can. Could a solid spoon supply drops in the same way as a leak?",
+            "wording": {
+              "answer": [
+                "There is no drink in the spoon"
+              ],
+              "alternative": [
+                "Both surfaces shine"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A sealed bag holds a damp cloth. Later drops appear high on the cool inside wall, away from the cloth. Which change formed those visible drops?",
+            "answer": "Condensation",
+            "alternatives": [
+              "Evaporation",
+              "Melting"
+            ],
+            "hint": "Separate the journey away from the cloth from the arrival on the wall.",
+            "explanation": "Water evaporated from the cloth. At the cool wall water vapour became liquid again by condensation.",
+            "reasoning": {
+              "prompt": "Which part of the journey does the question ask about?",
+              "answer": "The change from vapour to drops",
+              "alternative": "The change from cloth water to vapour",
+              "probe": "Imagine watching only the top wall. What state of water can you see appearing there?",
+              "wording": {
+                "answer": [
+                  "The gas becomes liquid"
+                ],
+                "alternative": [
+                  "Water leaves the cloth"
+                ]
+              }
+            },
+            "choiceHints": {
+              "Evaporation": "Which way does water change when it leaves the cloth? Which way at the wall?",
+              "Melting": "Was there any ice on the inside of the bag to start with?"
+            }
+          },
+          "extension": {
+            "prompt": "A bathroom mirror fogs over with tiny water droplets. What state is the water in the mist you can see on the mirror?",
+            "answer": "Liquid",
+            "alternatives": [
+              "Gas",
+              "Solid"
+            ],
+            "hint": "Imagine the tiny beads joining to make a larger drop that runs down the glass.",
+            "explanation": "The visible beads are liquid water. The invisible vapour in the air supplied the water that condensed on the glass.",
+            "reasoning": {
+              "prompt": "Why can the beads run together?",
+              "answer": "They are tiny drops of liquid",
+              "alternative": "They are invisible gas",
+              "probe": "What could you collect by wiping a finger across a misty mirror?",
+              "wording": {
+                "answer": [
+                  "The droplets are liquid"
+                ],
+                "alternative": [
+                  "The mist is water vapour"
+                ]
+              }
+            },
+            "choiceHints": {
+              "Gas": "Can you see water vapour itself or only the little beads on the glass?",
+              "Solid": "What happens when two beads meet and run down the mirror together?"
+            }
+          },
+          "choiceHints": {
+            "The label on the can also feels damp": "Would a damp label tell you where the water came from?",
+            "The drink is colder than the room": "Can temperature alone tell you whether there is a hole in the can?"
+          }
+        }
       }
-    ]
+    ],
+    "id": "ks2/Science"
   },
   {
     "subject": "Science",

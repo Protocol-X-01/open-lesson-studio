@@ -1,0 +1,14 @@
+Day 1 You have two 10p coins and a 5p coin. Which single coin makes your total 45p?
+Date moved back: This review is due on 17 Dec 2026. Check the date on your device, then try again. Your schedule has stayed the same.
+Typed simplification, follow-up, unclear reply, replacement, hint and correction passed.
+Investigation: Maya · Tomorrow night the Moon can be in a different place at the same time. Its shadow can move to a different mark.
+Investigation: Maya · The Moon moves in its orbit around Earth. At the same clock time on different nights its direction can change. A moonlit shadow on an ordinary sundial cannot reliably give the time from the Sun’s markings alone.
+Investigation: Maya · Imagine a pencil standing on a sheet of paper. You move a lamp from one side of the pencil to the opposite side in a second. Would the shadow stay on the same side or switch sides?
+Investigation: Maya · Imagine a line from the lamp through the pencil and on across the paper. When the lamp crosses to the other side, where is the blocked light?
+Investigation: Maya · The shadow switches sides because it falls away from the lamp. You changed the light direction in a second. A big shadow movement need not mean hours have passed.
+Investigation: Maya · Let’s test the idea. A lamp is west of an upright post. The ground is level. Which way does the shadow stretch?
+Investigation: Maya · Trace the light from the lamp towards the post. Keep going past the post. A lamp is west of an upright post. The ground is level. Which way does the shadow stretch?
+Investigation: Maya · Light travels east from the lamp towards the post. The post blocks some of it, so the ground just east of the post is in shadow.
+Revised draft: Maya · Your answer fits. That reasoning fits too. How can you check your new coin? Add it to both tens and the five. Two tens and five make 25p. Counting on twenty takes you to 45p. Try again tomorrow.
+Next review on 18 Dec 2026.
+Day 2 A badge costs 35p. You put down one 20p coin. Which two coins finish the payment?

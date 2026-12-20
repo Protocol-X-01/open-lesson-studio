@@ -1,0 +1,7 @@
+144 three-turn topics, manual switches and independent completions passed
+Maya · The local AI suggested “Money still needed”. Choose either topic below or tell me neither fits.
+Unrelated reply: Maya · The local AI suggested “A single layer”. Choose either topic below or tell me neither fits.
+Science variant suggestion, explicit override and original draft passed.
+Sundial question: Maya · The local AI suggested “The two shifts”. Choose either topic below or tell me neither fits.
+Stop, example, edit, notebook reset, comparison, reflection and manual topic blocked stale suggestions.
+Editing, overriding, resetting and rejecting a displayed suggestion passed.

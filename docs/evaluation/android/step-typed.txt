@@ -1,0 +1,8 @@
+Resume saved synthetic day one
+Day 1 You have two 10p coins and a 5p coin. Which single coin makes your total 45p?
+Subtotal 20 Maya · That is too low. Put one ten beside the other. Now count five more pennies. Before the extra coin, what do the two tens and the five make in pence?
+Subtotal 30 Maya · That is too high. Put one ten beside the other. Now count five more pennies. Before the extra coin, what do the two tens and the five make in pence?
+Subtotal 25 Maya · That step fits. Two tens make twenty. Five more makes twenty-five pence. Start at that amount and add the extra coin.
+Revised draft: Maya · Your answer fits. You revised your reasoning. How can you check your new coin? Add it to both tens and the five. Two tens and five make 25p. Counting on twenty takes you to 45p. Try again tomorrow.
+Next review on 18 Dec 2026.
+Day 2 A badge costs 35p. You put down one 20p coin. Which two coins finish the payment?

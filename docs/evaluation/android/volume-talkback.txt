@@ -1,0 +1,19 @@
+TAB check-my-method check-my-method button
+TAB give-me-a-clue give-me-a-clue button
+TAB button
+TAB box-new box-new button
+TAB give-me-a-clue give-me-a-clue button
+TAB button
+TAB button
+TAB box-field box-ask box-field box-ask
+TAB button
+TAB box-ask box-ask button
+ENTER box-layer box-more
+TAB box-why box-why button
+ENTER box-rethink box-height box-rethink box-height
+TAB check-my-method check-my-method button
+ENTER box-method box-method
+TAB button
+TAB box-cubes button
+ENTER box-reason box-reason
+TalkBack requested the specific clue, second clue, method check and explanation.

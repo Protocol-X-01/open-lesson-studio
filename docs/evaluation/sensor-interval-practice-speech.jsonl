@@ -1,0 +1,4 @@
+{"authored_turns": 96, "teachers": 8}
+{"step": 1, "teacher": "Robin", "synthetic": "Eighteen gallons and eighteen gallons.", "transcript": "18 gallons and 18 gallons.", "confirmed": "18 gallons and 18 gallons.", "edited": false, "feedback": "The steady reading fits.", "method_restored": true}
+{"step": 2, "teacher": "Maya", "synthetic": "Twenty-four gallons and twenty gallons.", "transcript": "24 gallons and 20 gallons.", "confirmed": "24 gallons and 20 gallons.", "edited": false, "feedback": "20 gallons could occur", "method_restored": true}
+{"upstream":[{"method":"GET","path":"/api/tags"},{"method":"GET","path":"/api/tags"},{"method":"GET","path":"/api/tags"},{"method":"GET","path":"/api/tags"}]}

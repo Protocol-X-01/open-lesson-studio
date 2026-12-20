@@ -1,0 +1,20 @@
+{
+  "bundle_sha256": "371b810a541253f865828b06651fd757616c2fb74b8001303321fa538b66425f",
+  "html_sha256": "6fec93fd3c34d587e16d4df3563f22bf73f787be1766e2c40f0294d90ebfea07",
+  "rows": {
+    "course": 768,
+    "guided": 72,
+    "reading": 54,
+    "tracks": 840,
+    "embedded": 56,
+    "card": 612,
+    "art": 4,
+    "launcher": 15,
+    "store": 13,
+    "Maven artifact": 68,
+    "Maven metadata": 12,
+    "Rust crate": 171
+  },
+  "total": 2685,
+  "source_files": 221
+}

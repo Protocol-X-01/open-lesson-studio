@@ -1,0 +1,37 @@
+Selected welcome-skip
+Selected school-courses
+Selected course-path
+Selected England · National Curriculum
+Selected course-stage
+Selected Key Stage 3
+Selected course-subject
+Selected Computing
+Selected 3. Carry to the next light
+Selected course-discuss
+Selected Try my own lights
+Selected Add the rows
+Submitted What if I add 1111 and 0001 and saw Will any column send a carry
+Selected No
+Selected Yes
+Selected Back to my question
+Selected stage-close
+Offline binary question, carry, correction and return passed
+Selected course-path
+Selected US · California standards
+Selected course-stage
+Selected Grade 7
+Selected course-subject
+Selected Computing
+Selected 2. Repair a double scan
+Selected course-discuss
+Selected Build a gate log
+Selected Resend
+Submitted 5 crossings and saw That counts messages
+Submitted 3 crossings and saw 3 crossings from 5 rows
+Selected Chart these crossings
+Submitted 6 blocks and saw That multiplies
+Submitted one and a half blocks and saw Draw 1.5 blocks
+Submitted What about four bikes per block and saw Use a sample of 3 bikes
+Submitted three quarters and saw new key gives 0.75 blocks
+Selected Back to my question
+Offline scanner, duplicate, fractional bars, follow-up and return passed

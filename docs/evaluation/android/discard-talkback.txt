@@ -1,0 +1,8 @@
+TAB discard-button button
+ENTER discard-ok discard-cancel discard-button discard-prompt discard-restore discard-fresh discard-other
+BACK
+ENTER discard-ok discard-cancel discard-button discard-prompt discard-restore discard-fresh discard-other
+TAB discard-cancel
+TAB discard-ok discard-ok button
+ENTER discard-welcome
+TalkBack requested the discard warning twice and the welcome after confirmation.

@@ -5,9 +5,19 @@
 [All subjects](../subjects.md) · [Reading shelf](../reading.md)
 
 - [Key Stage 1 · From sounds to a tiny story](#course-ks1)
+- [England · Year 2 · Follow the lantern parade](#course-ks1-year-2-follow-the-lantern-parade)
+- [US · California · Grade 2 · Open the rolling library](#course-ks1-grade-2-open-the-rolling-library)
 - [Key Stage 2 · Give an explanation a clear shape](#course-ks2)
+- [England · Year 5 · Read a canal mystery](#course-ks2-year-5-read-a-canal-mystery)
+- [US · California · Grade 5 · Report on a neighborhood library](#course-ks2-grade-5-report-on-a-neighborhood-library)
+- [England · Check the repair café notice](#course-ks2-check-the-repair-cafe-notice)
+- [US · California · Report the mural unveiling](#course-ks2-report-the-mural-unveiling)
 - [Key Stage 3 · Build a persuasive letter](#course-ks3)
+- [England · Key Stage 3 · Stage a scene at the pier](#course-ks3-key-stage-3-stage-a-scene-at-the-pier)
+- [US · California · Grade 7 · Edit a student editorial](#course-ks3-grade-7-edit-a-student-editorial)
 - [GCSE / Key Stage 4 · Craft and evaluate an argument](#course-ks4)
+- [England · Key Stage 4 · Read the last ferry](#course-ks4-key-stage-4-read-the-last-ferry)
+- [US · California · Grades 9–10 · Audit a school news feed](#course-ks4-grades-9-10-audit-a-school-news-feed)
 - [Guided lessons · English](#guided-english)
 
 ![English classroom activity: Key Stage 3 · Use evidence with care](../images/subjects/english.webp)
@@ -67,6 +77,418 @@ One possible story is “The cat slept. A bell rang. The cat opened its eyes.”
 
 </details>
 
+<a name="course-ks1-year-2-follow-the-lantern-parade"></a>
+## England · Year 2 · Follow the lantern parade
+
+Reading comprehension · order, recurring language and inference
+
+<a name="course-ks1-year-2-follow-the-lantern-parade-lesson-1"></a>
+### 1. A sail in the wind
+
+At dusk, Kit drew a boat on a paper lantern. Gran tied a ribbon to its handle. A gust tore the paper sail. Kit patched it with a silver star. Then the parade set off along the seafront.
+
+**Try it**
+
+What did Kit do just after the sail tore?
+
+- Drew a boat
+- Patched the sail
+- Tied a ribbon
+
+<details>
+<summary>Give me a hint</summary>
+
+Find the gust. Read just one more sentence.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Patched the sail. The gust tore the paper. Kit fixed it with a star before anyone set off.
+
+</details>
+
+**Explain your thinking**
+
+Act out the three moments. Can a partner put them in order?
+
+**Try it in a new situation**
+
+“Rain fell. Mo opened a brolly. A dog crept under it. The rain stopped.” What happened on either side of the dog joining Mo?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Just before the dog came, Mo opened the brolly. Just after the dog came, the rain stopped. Rain falling is earlier still.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — A reading helper says, “I tied my laces. I stood up. I ran.” Running came straight after tying.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Running was next because it came last
+- Standing up came between them
+
+<details>
+<summary>Give me a clue</summary>
+
+Hold up a finger for each action. Which finger stands for running?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Standing up came between them
+
+Running was the third action. The helper missed the second one.
+
+</details>
+
+<a name="course-ks1-year-2-follow-the-lantern-parade-lesson-2"></a>
+### 2. A beat on the pier
+
+Listen to the parade. “Step, step, glow! Past the boats we go. Step, step, glow! Lanterns in a row. Step, step, glow! Hear the sea below.” Tap along if you like.
+
+**Try it**
+
+Which words start each new part of the chant?
+
+- Hear the sea
+- Past the boats
+- Step, step, glow
+
+<details>
+<summary>Give me a hint</summary>
+
+Listen just after each pause. Tap the opening beat.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Step, step, glow. These three words come back before each new place or sight.
+
+</details>
+
+**Explain your thinking**
+
+Make up another line for the parade and keep the opening beat.
+
+**Try it in a new situation**
+
+“Drip, drop, on my shoe. Drip, drop, on the gate.” Add a third line that keeps the pattern. Tell a friend what you kept and what you changed.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+One new line is “Drip, drop, on my hat.” I kept the sound words and changed where the water lands. Another place could work too.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — “Red kite, fly high! Blue kite, fly high!” A helper says the same call works for two different kites. What changes?
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Both lines are exactly alike
+- The colour changes
+
+<details>
+<summary>Give me a clue</summary>
+
+Read each first word on its own.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+The colour changes
+
+The kites share an ending, but red and blue are different.
+
+</details>
+
+<a name="course-ks1-year-2-follow-the-lantern-parade-lesson-3"></a>
+### 3. The last lantern
+
+At the end of the pier, Gran put her lantern down. A small boy stood alone, holding a torn paper boat. Kit looked at the silver star on her own lantern. She took the last patch from her pocket and held it out to him.
+
+**Try it**
+
+What does Kit most likely want the boy to do with the patch?
+
+- Carry Gran’s lantern
+- Give her a present
+- Mend his boat
+
+<details>
+<summary>Give me a hint</summary>
+
+What did a patch do for Kit earlier? Look at the boy’s boat.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Mend his boat. Kit used a patch on her own torn sail. Offering one to the boy suggests she wants to help with his tear too.
+
+</details>
+
+**Explain your thinking**
+
+Give the boy a line to say next. Does he have to accept?
+
+**Try it in a new situation**
+
+“Pip stood on tiptoe below the shelf. Sal slid a sturdy step towards Pip.” What might Sal have noticed? Use one clue from each person.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Pip may be trying to reach the shelf. Standing on tiptoe suggests it is high. Sal moves a step closer, which could give Pip more height. We do not know what is on the shelf.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — “A bell rang. Noor ran to the door.” A helper is certain that Noor’s friend had arrived.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- It could be someone else
+- Running proves it was a friend
+
+<details>
+<summary>Give me a clue</summary>
+
+Does the story name anyone outside?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+It could be someone else
+
+The bell and the run fit a visitor, but we have no name for that visitor.
+
+</details>
+
+<a name="course-ks1-grade-2-open-the-rolling-library"></a>
+## US · California · Grade 2 · Open the rolling library
+
+Informational reading · procedures, word meaning and purpose
+
+<a name="course-ks1-grade-2-open-the-rolling-library-lesson-1"></a>
+### 1. Before the cart rolls
+
+Our school has a rolling library. Here is how to pack it. First, read the room number on each box. Next, match each book’s room tag to a box. Put the book inside. Close the lids when all the books are sorted.
+
+**Try it**
+
+Why read the room numbers before putting books in boxes?
+
+- To count the pages
+- To find the right box for each book
+- To know when to close the lids
+
+<details>
+<summary>Give me a hint</summary>
+
+Imagine holding a book tagged Room 6. What do you need to know about each box?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+To find the right box for each book. The tag tells you a room. Reading the box number lets you match the two.
+
+</details>
+
+**Explain your thinking**
+
+Describe what might happen if two boxes traded labels.
+
+**Try it in a new situation**
+
+“Write your name on a paper strip. Slip the strip into your seed pot. After the class pots get mixed up, find yours.” How do the first two steps help you do the last one?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The name tells who owns the pot. Putting the strip in the pot keeps that name with it when the pots move. I can look for my name.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — “Draw a line. Fold the paper along your line.” A helper says drawing must come first. Does the order matter?
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- The order makes no difference
+- You need the mark to guide the fold
+
+<details>
+<summary>Give me a clue</summary>
+
+Point to what the second step asks you to follow.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+You need the mark to guide the fold
+
+You could fold anywhere, but you cannot follow your drawn line before you draw it.
+
+</details>
+
+<a name="course-ks1-grade-2-open-the-rolling-library-lesson-2"></a>
+### 2. A label for the wheel
+
+A note on the book cart says, “Park by the classroom door. Press the brake with your foot. The wheels will stay still while readers pick a book. Release the brake before you roll on.”
+
+**Try it**
+
+What is a brake on this cart?
+
+- A handle for pulling
+- A part that stops the wheels turning
+- A rest between classes
+
+<details>
+<summary>Give me a hint</summary>
+
+Read what happens to the wheels after the foot presses down.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+A part that stops the wheels turning. The wheels stay still after you press it. When you release it the cart can roll again.
+
+</details>
+
+**Explain your thinking**
+
+Use a toy wheel or draw two pictures. Show what changes when the brake is on.
+
+**Try it in a new situation**
+
+“Wrap the strap around the stack of books. Pull it tight. Now the books stay together when you carry them.” What might a strap be? Use a clue about its shape and a clue about its job.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+A strap could be a long bendy band. It wraps around the books. When it is tight it holds them together so they do not slide apart.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — “Snap on the cap so the marker will not dry out.” A helper says cap means a hat for a child.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Here it covers the end of a marker
+- It must be clothing
+
+<details>
+<summary>Give me a clue</summary>
+
+What is in danger of drying out?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Here it covers the end of a marker
+
+This cap protects a marker. Another meaning of cap fits a person instead.
+
+</details>
+
+<a name="course-ks1-grade-2-open-the-rolling-library-lesson-3"></a>
+### 3. A note for new readers
+
+Welcome to the rolling library! Want to keep your book for another week? Bring it to the cart on Friday. Ask the helper to stamp a new return date on your card. Take your book home again.
+
+**Try it**
+
+What does the writer mainly want to explain?
+
+- How to build the cart
+- How to keep a book longer
+- Why Friday is the best day
+
+<details>
+<summary>Give me a hint</summary>
+
+Imagine you are the reader asking the first question. What do you want to do?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+How to keep a book longer. The opening question names a need. The Friday visit and the new date show how to meet it.
+
+</details>
+
+**Explain your thinking**
+
+Give the note a short heading for someone in a hurry.
+
+**Try it in a new situation**
+
+“Too many backpacks by the door? Hang yours on a hook. Put your lunch bag on the shelf. Leave a clear path for everyone.” What does the writer want to help us do? Give one detail that supports your idea.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The writer wants us to keep the doorway clear. Hanging up backpacks gets them off the floor, so people can walk through. The shelf helps too.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — “To feed the fish, lift the lid and sprinkle in two flakes.” A helper says this belongs in a guide to caring for pets. What is the note for?
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- It explains how to feed the fish
+- It tells us what the lid looks like
+
+<details>
+<summary>Give me a clue</summary>
+
+Picture someone using the note. What job could they do?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+It explains how to feed the fish
+
+The lid is part of one step. We learn what to do with the food and nothing about the shape of the lid.
+
+</details>
+
 <a name="course-ks2"></a>
 ## Key Stage 2 · Give an explanation a clear shape
 
@@ -115,6 +537,884 @@ Write three sentences about the falling spinner: name it, explain one cause and 
 <summary>Check your thinking</summary>
 
 Look for a named spinner in the first sentence, a cause linked with because, and a landing place in the last. Read it aloud and check what each “it” means.
+
+</details>
+
+<a name="course-ks2-year-5-read-a-canal-mystery"></a>
+## England · Year 5 · Read a canal mystery
+
+Reading comprehension · inference and prediction
+
+<a name="course-ks2-year-5-read-a-canal-mystery-lesson-1"></a>
+### 1. Find a telling detail
+
+“The lock gate sighed. Leila slipped a folded map behind her back as the boatman approached.” An inference connects a detail with something the writer leaves unsaid.
+
+**Try it**
+
+Which detail best suggests Leila wants to hide something?
+
+- A boatman approached
+- The lock gate sighed
+- The map goes behind her back
+
+<details>
+<summary>Give me a hint</summary>
+
+Which action changes what the boatman can see?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+The map goes behind her back. Moving the map out of view gives evidence of concealment.
+
+</details>
+
+**Explain your thinking**
+
+Offer an innocent explanation for the same movement.
+
+**Try it in a new situation**
+
+“Asha heard footsteps and closed her sketchbook with both hands.” What could this suggest? Give a second explanation.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+She may want to keep a drawing private. She could also be ready to leave. Closing the book supports both possibilities.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — “Nia slipped the letter under a cushion as Dad came in.” This proves she had done something wrong.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- A surprise for Dad could fit the same action
+- Hiding the letter proves guilt
+
+<details>
+<summary>Give me a clue</summary>
+
+What happy reason might someone have for hiding a letter?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+A surprise for Dad could fit the same action
+
+The action suggests that Nia wants privacy. A surprise and a worry could both explain it. Another detail could help us decide.
+
+</details>
+
+<a name="course-ks2-year-5-read-a-canal-mystery-lesson-2"></a>
+### 2. Listen to the setting
+
+“The lock gate sighed again, tired of holding the river still.” A writer can lend a human feeling to an object. Try replacing sighed with opened.
+
+**Try it**
+
+Which phrase most strongly gives the gate a human feeling?
+
+- The lock gate
+- The river
+- Tired of holding
+
+<details>
+<summary>Give me a hint</summary>
+
+Which words describe a feeling that a piece of wood or metal cannot literally experience?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Tired of holding. The gate is described as if it could feel exhausted.
+
+</details>
+
+**Explain your thinking**
+
+Rewrite the line to make the gate sound excited.
+
+**Try it in a new situation**
+
+“The impatient kettle shouted across the kitchen.” Which two words give it human qualities, and what mood do they create?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Impatient and shouted give the kettle a temper and a voice. The kitchen feels noisy and urgent.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — In “The old stairs complained beneath my feet”, complained makes the stairs seem human.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- No, only the word old gives them a feeling
+- Yes, a creak is described like a human protest
+
+<details>
+<summary>Give me a clue</summary>
+
+Replace complained with creaked. What attitude disappears?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Yes, a creak is described like a human protest
+
+Complained suggests displeasure as well as sound. Old describes age and can apply to objects without giving them a human voice.
+
+</details>
+
+<a name="course-ks2-year-5-read-a-canal-mystery-lesson-3"></a>
+### 3. Predict with care
+
+“On the map a red circle marked the old bridge. Leila untied the rope and pointed downstream towards its arch.” A prediction should fit more than one clue.
+
+**Try it**
+
+What is the best supported prediction?
+
+- She will burn the map
+- She will go home for lunch
+- She will head towards the bridge
+
+<details>
+<summary>Give me a hint</summary>
+
+Which destination is supported by both the map and Leila’s gesture?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+She will head towards the bridge. The marked destination and the direction of her gesture agree.
+
+</details>
+
+**Explain your thinking**
+
+Write a surprising next line that still respects both clues.
+
+**Try it in a new situation**
+
+“Milo checked the cloudless sky, folded his umbrella and reached for his sunhat.” Predict what he might do next using two details.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+He might go outside in the sunshine. The clear sky and his choice of hat support that prediction, though he could change his mind.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — “Jen put on goggles and stepped towards the pool.” She might be about to swim.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- A prediction needs proof she has already entered the water
+- Both the equipment and the place support that possibility
+
+<details>
+<summary>Give me a clue</summary>
+
+Which words tell us what she has and where she is?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Both the equipment and the place support that possibility
+
+Goggles and the pool support a possible swim. She could still change her mind, so “might” fits the evidence.
+
+</details>
+
+<a name="course-ks2-grade-5-report-on-a-neighborhood-library"></a>
+## US · California · Grade 5 · Report on a neighborhood library
+
+California RI.5.1, RI.5.2 and RI.5.6
+
+<a name="course-ks2-grade-5-report-on-a-neighborhood-library-lesson-1"></a>
+### 1. Quote a precise detail
+
+The library notice reads, “Starting in June, the east branch will stay open until eight on Tuesdays. The other branches will close at six.” Quote only the words that support your claim.
+
+**Try it**
+
+Which words give the new closing time and day?
+
+- “Starting in June”
+- “until eight on Tuesdays”
+- “will close at six”
+
+<details>
+<summary>Give me a hint</summary>
+
+Which part of the notice tells you both when the branch closes and which day is different?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+“until eight on Tuesdays”. That phrase supplies both the hour and the day.
+
+</details>
+
+**Explain your thinking**
+
+Write a headline that names the branch and the change.
+
+**Try it in a new situation**
+
+“On Fridays, the mobile library visits Elm Park at noon.” Quote the words naming the place and time.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+“Elm Park at noon” includes the location and the time without adding an unsupported detail.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — The notice says “Meet by the oak at dusk.” The words “near the tree at sunset” are an exact quote.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Similar meaning is enough for a quotation
+- The meaning is similar but the words changed
+
+<details>
+<summary>Give me a clue</summary>
+
+Compare the words for the meeting place one at a time.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+The meaning is similar but the words changed
+
+An exact quotation preserves the words. The notice includes “by the oak at dusk” word for word. The other version is a paraphrase.
+
+</details>
+
+<a name="course-ks2-grade-5-report-on-a-neighborhood-library-lesson-2"></a>
+### 2. Connect ideas
+
+“The library now lends garden tools. It also runs a seed exchange. A weekly workshop pairs new gardeners with volunteers.” A summary connects details without inventing results.
+
+**Try it**
+
+Which summary accounts for all three services?
+
+- The library lends tools
+- The library sells produce
+- The library supports gardening with supplies and advice
+
+<details>
+<summary>Give me a hint</summary>
+
+What idea connects the tools, the seeds and the workshops?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+The library supports gardening with supplies and advice. Tools and seeds are supplies. The workshop provides guidance.
+
+</details>
+
+**Explain your thinking**
+
+Write a second sentence that gives one example of each kind of support.
+
+**Try it in a new situation**
+
+A center lends bikes, offers repair classes and gives out route maps. Write one sentence covering all three services.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The center helps people get around by bike with equipment, skills and directions. This covers all three services without guessing how many people use them.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — A farm grows fruit, teaches cooking and hosts school lessons. “The farm grows food and helps people learn about it” is a reasonable short summary.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- No, every summary must list all events separately
+- Yes, it groups the two learning activities
+
+<details>
+<summary>Give me a clue</summary>
+
+Look for an idea that can cover both a cooking class and a school lesson.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Yes, it groups the two learning activities
+
+The sentence keeps food production and learning. A short summary can group related details, although a timetable would need to list the activities.
+
+</details>
+
+<a name="course-ks2-grade-5-report-on-a-neighborhood-library-lesson-3"></a>
+### 3. Compare perspectives
+
+The director writes, “Evening hours brought thirty new visitors.” A volunteer writes, “We need a second person at the desk after six.” Both can describe the same change accurately.
+
+**Try it**
+
+How do these accounts differ?
+
+- Both ask to close earlier
+- One emphasizes attendance and one staffing
+- They disagree about the number of visitors
+
+<details>
+<summary>Give me a hint</summary>
+
+Which detail matters to the director, and what different concern does the volunteer raise?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+One emphasizes attendance and one staffing. The director counts visitors while the volunteer describes the work.
+
+</details>
+
+**Explain your thinking**
+
+Draft a follow-up question that would help both speakers.
+
+**Try it in a new situation**
+
+A coach says the new field doubles practice time. A neighbor says evening lights shine into homes. Can both be right?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Yes. The coach describes access for players, while the neighbor describes an effect on nearby residents. Each reports a different outcome.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — A driver says a new route is faster. A resident says it is louder. One of them must be wrong.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- The faster trip settles the noise question
+- Travel time and noise can change together
+
+<details>
+<summary>Give me a clue</summary>
+
+What could a stopwatch measure? What would need a different instrument?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Travel time and noise can change together
+
+Both reports could be true. Compare trip times and sound levels separately before deciding whether either report is accurate.
+
+</details>
+
+<a name="course-ks2-check-the-repair-cafe-notice"></a>
+## England · Check the repair café notice
+
+Years 5–6 reading · fact, opinion and nonfiction evidence
+
+<a name="course-ks2-check-the-repair-cafe-notice-lesson-1"></a>
+### 1. Separate the count from the judgement
+
+The fictional Strathmere library is trying a Saturday repair café. Its check-in sheet says, “Eighteen people signed in.” On the noticeboard a volunteer writes, “It was the best Saturday in town.” You could compare the first statement with the register. The other expresses the volunteer’s judgement. A factual claim can be checked and could turn out to be mistaken.
+
+**Try it**
+
+The notice adds “Three chairs were repaired” and “The chairs looked wonderful.” Which statement could the repair log check directly?
+
+- The chairs looked wonderful
+- The repair log can settle both statements
+- Three chairs were repaired
+
+<details>
+<summary>Give me a hint</summary>
+
+Which statement gives the log a number to compare?
+
+</details>
+
+<details>
+<summary>Does a number make a statement a fact?</summary>
+
+Imagine two copies of a register giving different totals. What would you inspect before trusting either copy?
+
+A number makes the claim specific enough to check. Compare it with the original record and ask how the count was made.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Three chairs were repaired. The repair log can record a count of finished chairs.
+
+</details>
+
+**Explain your thinking**
+
+Explain your choice to a partner and point to the words you used.
+
+**Try it in a new situation**
+
+A railway poster says “Six trains stopped here before noon” and “Our station is the friendliest in the county.” What could you look up, and whose opinion might differ?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+A departure log can check how many trains stopped before noon. Travellers might disagree about friendliness because their experiences differ.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — “Twelve people came” sounds like a fact, so it must be true.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- A checkable total could still be wrong
+- A number is always accurate
+
+<details>
+<summary>Give me a clue</summary>
+
+Could somebody misread the register?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+A checkable total could still be wrong
+
+The kind of claim tells us how to look into it. The count itself still needs checking.
+
+</details>
+
+<a name="course-ks2-check-the-repair-cafe-notice-lesson-2"></a>
+### 2. Ask who the tally represents
+
+At the same fictional repair café, a sign reads, “Everyone wants a second Saturday.” The organiser asked four people at the mending table and all four said yes. The four answers are useful. They cover only the people asked in that place. Before using “everyone”, check who the question reached and who it missed.
+
+**Try it**
+
+The organiser changes one headline. Which version fits four yes answers from the mending table?
+
+- All people in town said yes
+- Four people at the mending table said yes
+- Nobody had doubts
+
+<details>
+<summary>Give me a hint</summary>
+
+Where was the question asked?
+
+</details>
+
+<details>
+<summary>Why can’t the four people speak for everyone?</summary>
+
+Draw a circle around the people who answered. Who visited the café without entering that circle?
+
+Four replies tell us about four people. Saying “everyone” would need evidence about the people outside that group.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Four people at the mending table said yes. The revised headline names the group that provided the answers.
+
+</details>
+
+**Explain your thinking**
+
+Explain your choice to a partner and point to the words you used.
+
+**Try it in a new situation**
+
+A town newsletter says “All walkers prefer the new riverside route.” Three people near a bench praised it. Rewrite the claim fairly and name someone else to ask.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Three people near the bench praised the new riverside route. Ask walkers starting at the other end, or people who stopped using the route.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — “Nobody minds the library closing early.” The organiser only asked the last two people who left before lunchtime.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- The replies cover everyone who comes to the library
+- The replies leave later visitors’ views open
+
+<details>
+<summary>Give me a clue</summary>
+
+When do some people arrive?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+The replies leave later visitors’ views open
+
+Two early visitors cannot speak for people who use the library later.
+
+</details>
+
+<a name="course-ks2-check-the-repair-cafe-notice-lesson-3"></a>
+### 3. Rewrite a made-up promise
+
+A fictional council note says, “The repair café is booked for two further Saturdays. We will review visitor numbers after the second session.” A text generator drafts, “The café will open every Saturday permanently.” The claim adds a promise the council did not make. Keep the dates the record supports. Leave the later decision open.
+
+**Try it**
+
+Which update could you publish from the fictional council note?
+
+- All later sessions are cancelled
+- The repair café is now permanent
+- Two more Saturdays are booked and future dates will be reviewed
+
+<details>
+<summary>Give me a hint</summary>
+
+Where does the note make a commitment beyond the second session?
+
+</details>
+
+<details>
+<summary>Why can’t the draft promise every Saturday?</summary>
+
+Mark each phrase that says how long the booking lasts. Compare the draft’s time words with those marks.
+
+Two dates are booked. “Every Saturday permanently” covers dates outside the booking. A later review cannot confirm them yet.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Two more Saturdays are booked and future dates will be reviewed. The update keeps the confirmed booking and the review.
+
+</details>
+
+**Explain your thinking**
+
+Explain your choice to a partner and point to the words you used.
+
+**Try it in a new situation**
+
+A school note confirms a garden club on Thursday and says it may repeat if there is interest. A generated message promises a weekly club. Write a version the school note supports.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Garden club will meet on Thursday. It may run again if there is enough interest. The note gives no weekly schedule.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — The council will review the repair café, so it will definitely close.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Review is a decision to shut the café
+- Review leaves several outcomes open
+
+<details>
+<summary>Give me a clue</summary>
+
+Could a review lead to keeping a service?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Review leaves several outcomes open
+
+The review is an action to take. Its outcome is not written in the note.
+
+</details>
+
+<a name="course-ks2-report-the-mural-unveiling"></a>
+## US · California · Report the mural unveiling
+
+Grade 4 · RI.4.6 · Firsthand and secondhand accounts
+
+<a name="course-ks2-report-the-mural-unveiling-lesson-1"></a>
+### 1. Find the writer’s vantage point
+
+Two accounts describe an imaginary mural unveiling at Juniper Creek School. Volunteer Maya writes, “From beside the wall I heard three taps before we pulled the cover.” Student reporter Luis writes, “I interviewed Maya after the unveiling. She told me about the three taps.” Maya’s account is firsthand. Luis’s is secondhand for the unveiling because he learned about it from someone else.
+
+**Try it**
+
+Which words show how Luis learned about the three taps?
+
+- From beside the wall
+- I interviewed Maya after the unveiling
+- Three taps
+
+<details>
+<summary>Give me a hint</summary>
+
+Which writer describes standing at the wall?
+
+</details>
+
+<details>
+<summary>Can a secondhand report include a direct quote?</summary>
+
+Draw a time line with the unveiling first and the interview second. Which moment did Luis describe taking part in?
+
+Luis heard Maya speak about the event afterward. He can quote her words while keeping clear who heard the taps.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+I interviewed Maya after the unveiling. Luis tells the reader he learned about the event in a later interview.
+
+</details>
+
+**Explain your thinking**
+
+Explain your choice to a partner and point to the words you used.
+
+**Try it in a new situation**
+
+Anika writes “I felt a cold splash when the hose burst.” In a newsletter Pat writes “Anika described a cold splash in her email.” Name the firsthand account and explain how the newsletter got its detail.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Anika gives the firsthand account of the splash. Pat reports the detail secondhand from Anika’s email. Both could describe the same splash.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — Luis’s account has quotation marks, so he must have heard the taps during the unveiling.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Luis can quote an interview he held afterward
+- Quotation marks prove that Luis attended the unveiling
+
+<details>
+<summary>Give me a clue</summary>
+
+When did Luis speak with Maya?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Luis can quote an interview he held afterward
+
+A later interview can preserve what a witness said without making the interviewer a witness.
+
+</details>
+
+<a name="course-ks2-report-the-mural-unveiling-lesson-2"></a>
+### 2. Notice what each account makes important
+
+In her firsthand note, the Juniper Creek mural painter says, “The lower corner still needed blue when the cover went up. I had been working there all morning.” A student reporter’s secondhand account says, “The art club told me that four classes made tiles for the mural.” One account focuses on the painter’s immediate problem. The other focuses on who helped make the mural.
+
+**Try it**
+
+What information does the reporter add that the painter’s note does not give?
+
+- Four classes made tiles
+- The lower corner still needed blue
+- The reporter painted the lower corner
+
+<details>
+<summary>Give me a hint</summary>
+
+Which writer talks about working on the corner?
+
+</details>
+
+<details>
+<summary>Can two accounts focus on different details without disagreeing?</summary>
+
+Read one phrase from each account that could go in its headline. Would the two headlines tell you the same thing?
+
+The painter and reporter selected details for different reasons. An omitted detail can still be true.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Four classes made tiles. The article gives the number of participating classes. The note describes the painter’s work instead.
+
+</details>
+
+**Explain your thinking**
+
+Explain your choice to a partner and point to the words you used.
+
+**Try it in a new situation**
+
+A drummer writes that the bench shook during the concert. The school paper reports that ticket sales bought new music stands. Describe the focus of each account. What does each add?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The drummer focuses on what playing felt like and adds the shaking bench. The paper focuses on what the concert funded and adds the music stands.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — The reporter does not mention the unfinished corner. That proves the corner was finished.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Anything missing from the report must be false
+- The reporter could leave out a detail that is not their focus
+
+<details>
+<summary>Give me a clue</summary>
+
+What topic receives most of the space in the report?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+The reporter could leave out a detail that is not their focus
+
+Two accounts can select different details without disagreeing about those details.
+
+</details>
+
+<a name="course-ks2-report-the-mural-unveiling-lesson-3"></a>
+### 3. Match each account to a question
+
+At the same imaginary mural unveiling, a student at the wall says, “I saw the center panel swing open. I could not see the audience behind me.” A reporter writing later compared head counts collected by two volunteers. The student can describe a movement directly. The report has useful information about crowd size. What to use depends on the question.
+
+**Try it**
+
+Which source would you start with to describe how the center panel moved?
+
+- Either source contains the same information
+- The student at the wall
+- The volunteers’ head counts
+
+<details>
+<summary>Give me a hint</summary>
+
+What did the volunteers count?
+
+</details>
+
+<details>
+<summary>Is a firsthand source always the best one?</summary>
+
+List two questions: how did it move and how many people came? Which account has direct evidence for each?
+
+The witness knows about the movement. Counts from around the site may describe attendance better than one view from the wall.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+The student at the wall. The student saw the movement from nearby.
+
+</details>
+
+**Explain your thinking**
+
+Explain your choice to a partner and point to the words you used.
+
+**Try it in a new situation**
+
+At a cleanup, Niko describes how a bag of litter tore. A group newsletter combines tally sheets from both ends of the park. Which source answers a question about the tear? Which source helps estimate all the bags collected?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Ask Niko about the tear. Use the combined tally sheets for the total because they cover both ends. Check that the same bags do not appear on both sheets.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — A student was at the wall, so their account must answer every question about the unveiling.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Attendance lets the student see the entire event
+- What the student can tell us depends on what they could see
+
+<details>
+<summary>Give me a clue</summary>
+
+Where were the spectators compared with the student?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+What the student can tell us depends on what they could see
+
+A firsthand view has limits. Other sources can cover details outside that view.
 
 </details>
 
@@ -169,6 +1469,427 @@ A credible ending specifies who would agree to supervise and a measure such as w
 
 </details>
 
+<a name="course-ks3-key-stage-3-stage-a-scene-at-the-pier"></a>
+## England · Key Stage 3 · Stage a scene at the pier
+
+Reading and spoken English · drama and interpretation
+
+<a name="course-ks3-key-stage-3-stage-a-scene-at-the-pier-lesson-1"></a>
+### 1. Hear the subtext
+
+Jo says, “Of course I remembered.” The stage direction reads, “Jo searches both empty pockets.” Subtext is what an audience may sense underneath spoken words.
+
+**Try it**
+
+Which interpretation uses both speech and action?
+
+- Jo is certainly lying
+- Jo may be covering up a mistake
+- Jo proves the item is safe
+
+<details>
+<summary>Give me a hint</summary>
+
+Where do Jo’s words and actions pull in different directions?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Jo may be covering up a mistake. The confident words sit uneasily beside the frantic search.
+
+</details>
+
+**Explain your thinking**
+
+Act the line twice, once forgetful and once deliberately evasive.
+
+**Try it in a new situation**
+
+A character says “I’m in no hurry” while checking the clock twice. Suggest a reading and an alternative.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The clock checks may show concealed impatience. The character could also be watching the time for someone else.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — A character whispers “Wonderful” after dropping a cake. The word alone proves delight.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- A positive word always means a positive feeling
+- The accident and delivery could suggest irony
+
+<details>
+<summary>Give me a clue</summary>
+
+Speak the line once with a smile and once through gritted teeth.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+The accident and delivery could suggest irony
+
+The wording stays the same while the delivery changes the audience’s reading. The accident gives a reason to try an ironic delivery.
+
+</details>
+
+<a name="course-ks3-key-stage-3-stage-a-scene-at-the-pier-lesson-2"></a>
+### 2. Change the pace
+
+“Wait. Listen. There.” A full stop can give an actor a place to hold silence. Delivery shapes how a line feels to an audience.
+
+**Try it**
+
+Which direction best builds suspense before the last word?
+
+- Pause after “Listen”
+- Pause only after “There”
+- Say all three words in one rush
+
+<details>
+<summary>Give me a hint</summary>
+
+When should the audience have time to wonder what sound comes next?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Pause after “Listen”. The audience has time to wonder what sound will follow.
+
+</details>
+
+**Explain your thinking**
+
+Have a partner read both versions and describe what changes.
+
+**Try it in a new situation**
+
+Read “Look. Behind you.” twice. How could a pause change the effect?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Holding the silence after “Look” can build anticipation. Saying both parts quickly can make the line sound like an urgent warning.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — A pause before “now” in “Open it now” could build suspense.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- No, silence cannot affect an audience
+- Yes, it can delay the moment of action
+
+<details>
+<summary>Give me a clue</summary>
+
+Ask a partner to open a pretend box on the final word. Try two different gaps.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Yes, it can delay the moment of action
+
+Waiting for the cue can build anticipation. A brisk reading may instead sound urgent. The listener can compare the effects.
+
+</details>
+
+<a name="course-ks3-key-stage-3-stage-a-scene-at-the-pier-lesson-3"></a>
+### 3. Justify a staging choice
+
+The final line is “It came back.” Earlier, Jo had watched an empty stretch of sea. A director can connect the ending to that earlier image without adding dialogue.
+
+**Try it**
+
+Which choice most clearly echoes the earlier image?
+
+- A new character starts singing
+- Jo ties a shoelace
+- Jo turns towards the same patch of sea
+
+<details>
+<summary>Give me a hint</summary>
+
+Which movement could return the audience’s attention to the place Jo watched earlier?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Jo turns towards the same patch of sea. The repeated direction of Jo’s gaze connects the two moments.
+
+</details>
+
+**Explain your thinking**
+
+Invent a different ending using only light or movement.
+
+**Try it in a new situation**
+
+A play begins with an empty chair in a spotlight. How might lighting recall the opening at the end?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Return the spotlight to the same empty chair. The repeated image invites the audience to reconsider who is missing.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — A play opens on a blue doorway. Lighting the same doorway in gold at the end can recall the opening.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- The colour must stay identical for any link to exist
+- The repeated doorway links the scenes despite the change
+
+<details>
+<summary>Give me a clue</summary>
+
+List one thing that stays the same and one thing that changes.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+The repeated doorway links the scenes despite the change
+
+The repeated shape and position can trigger recognition. A new colour can invite the audience to reconsider what the doorway means.
+
+</details>
+
+<a name="course-ks3-grade-7-edit-a-student-editorial"></a>
+## US · California · Grade 7 · Edit a student editorial
+
+California RI.7.8 and W.7.1 · argument
+
+<a name="course-ks3-grade-7-edit-a-student-editorial-lesson-1"></a>
+### 1. Identify a claim
+
+“The courtyard has six benches. At lunch, students often sit on the ground. The school should add shaded tables.” A claim proposes a position that reasons can support.
+
+**Try it**
+
+Which sentence proposes an action?
+
+- Students often sit on the ground
+- The courtyard has six benches
+- The school should add shaded tables
+
+<details>
+<summary>Give me a hint</summary>
+
+Which sentence asks the reader to support a change rather than reporting an observation?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+The school should add shaded tables. The word should introduces the writer’s recommendation.
+
+</details>
+
+**Explain your thinking**
+
+Suggest another recommendation based on the same observations.
+
+**Try it in a new situation**
+
+“The hall seats 80. Last week 95 attended. We should move the meeting.” Identify the claim and the strongest reason.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The proposed move is the claim. Attendance exceeded capacity by fifteen, which provides a reason to move.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — “The path is dark. We should add lights.” The proposed action is to add lights.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- No, the description of darkness is the recommendation
+- Yes, that is the recommendation
+
+<details>
+<summary>Give me a clue</summary>
+
+Which part could the council vote to do?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Yes, that is the recommendation
+
+The description gives a reason. Adding lights is the action being argued for, though other solutions could also be considered.
+
+</details>
+
+<a name="course-ks3-grade-7-edit-a-student-editorial-lesson-2"></a>
+### 2. Evaluate evidence
+
+The editor asks whether a shortage of shaded seats affects lunch. Relevant evidence addresses the shortage directly and covers more than one unusual day.
+
+**Try it**
+
+Which evidence would best support the claim?
+
+- Daily counts of students without shaded seats over two weeks
+- One photo from a festival
+- The price of a new table
+
+<details>
+<summary>Give me a hint</summary>
+
+Which source measures the actual shortage on more than one ordinary day?
+
+</details>
+
+<details>
+<summary>Can I say the new crossing caused the shorter wait?</summary>
+
+Your record can show a shorter wait on the day you measured. Compare waits before and after at similar times, and look for other changes that could explain the difference.
+
+Try a quiet morning and a busy afternoon at the same crossing. What would those waits tell you about using one day to judge a change?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Daily counts of students without shaded seats over two weeks. Repeated observations measure the specific problem on several days.
+
+</details>
+
+**Explain your thinking**
+
+Describe one limitation of counting students who choose to sit in the sun.
+
+**Try it in a new situation**
+
+A student wants longer library hours. Compare a single complaint with a month of closing-time turnaway counts.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Repeated counts indicate how often people are affected. One complaint can explain an experience but cannot establish how widespread it is.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — A library logged 40 requests for more seats. That proves 40 different people asked.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Each request must represent a different person
+- One person could have asked several times
+
+<details>
+<summary>Give me a clue</summary>
+
+Imagine one visitor making a request on Monday and again on Friday.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+One person could have asked several times
+
+The log counts requests. Those two entries could come from one person. A count of distinct visitors would need different evidence.
+
+</details>
+
+<a name="course-ks3-grade-7-edit-a-student-editorial-lesson-3"></a>
+### 3. Answer an objection
+
+A classmate argues that tables could block the only wide walkway. A fair response takes the concern seriously and offers a way to test a solution.
+
+**Try it**
+
+Which revision directly addresses the objection?
+
+- Mark the proposed space and check the remaining walkway width
+- Repeat that shade matters
+- Say the classmate dislikes change
+
+<details>
+<summary>Give me a hint</summary>
+
+Which proposal would let the class test whether the walkway stays usable?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Mark the proposed space and check the remaining walkway width. A measured layout lets the group test whether the route stays clear.
+
+</details>
+
+**Explain your thinking**
+
+Write a closing sentence explaining when you would change your recommendation.
+
+**Try it in a new situation**
+
+A class wants more group tables. A student worries about noise. Suggest a trial that takes the concern seriously.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Try a small group area for a week, keep a quiet area and compare noise reports before and during the trial.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — Students worry a longer lunch will delay buses. Checking bus departure times before and during a trial addresses the concern.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- No, lunch popularity alone would settle it
+- Yes, it measures the delay students are worried about
+
+<details>
+<summary>Give me a clue</summary>
+
+What observation could show that a bus actually left late?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Yes, it measures the delay students are worried about
+
+Compare departure times on similar days against the timetable. A popular lunch could still delay buses, so checking popularity alone would miss the objection.
+
+</details>
+
 <a name="course-ks4"></a>
 ## GCSE / Key Stage 4 · Craft and evaluate an argument
 
@@ -217,6 +1938,418 @@ Write a three-sentence recommendation using the cost comparison, a counterargume
 <summary>Check your thinking</summary>
 
 A defensible recommendation proposes a limited evening trial, cites the £3 and £2 figures accurately, and measures access for people unable to attend by day. An alternative conclusion can earn full credit with comparable evidence.
+
+</details>
+
+<a name="course-ks4-key-stage-4-read-the-last-ferry"></a>
+## England · Key Stage 4 · Read the last ferry
+
+Critical reading · language, structure and comparison
+
+<a name="course-ks4-key-stage-4-read-the-last-ferry-lesson-1"></a>
+### 1. An impatient harbour
+
+At dusk, Nell waits for her brother. “The harbour clock chewed its way through the minutes. On the far bank, a single bicycle leaned against the rail.” Read the first sentence again with “marked” instead of “chewed”.
+
+**Try it**
+
+Which interpretation best explains what “chewed” adds to the wait?
+
+- It gives an exact length for the wait
+- The clock must be broken
+- Time seems to grind away painfully
+
+<details>
+<summary>Give me a hint</summary>
+
+Say “chewed” slowly. What movement does your jaw make?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Time seems to grind away painfully. Chewing suggests repeated effort. Giving that action to a clock makes each minute feel hard to get through for Nell.
+
+</details>
+
+**Explain your thinking**
+
+Try “swallowed” in place of “chewed”. How does the pace change?
+
+**Try it in a new situation**
+
+“The station swallowed the last passenger.” Replace “swallowed” with “welcomed”. How might each verb make the passenger seem?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+“Swallowed” makes the traveller vanish into something larger. “Welcomed” suggests a guest arriving somewhere friendly. Either reading needs support from the surrounding story.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — “The wind knocked impatiently” proves a visitor is at the door.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Knocking always identifies a visitor
+- The weather is described like a person
+
+<details>
+<summary>Give me a clue</summary>
+
+Which noun performs the action?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+The weather is described like a person
+
+The wind is doing the knocking. Impatience gives it a human motive without introducing a visitor.
+
+</details>
+
+<a name="course-ks4-key-stage-4-read-the-last-ferry-lesson-2"></a>
+### 2. The missing name
+
+“Off came the baker, with his empty basket. Off came the twins, still arguing. Off came the dog, trailing its lead. The deck was bare.” Notice where the pattern breaks. Nell is still looking for her brother.
+
+**Try it**
+
+How does the final sentence change the effect of the list?
+
+- The broken pattern makes the absence felt
+- The last line introduces another passenger
+- The list proves her brother missed the boat deliberately
+
+<details>
+<summary>Give me a hint</summary>
+
+Read the first three openings in rhythm. What were you ready to hear next?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+The broken pattern makes the absence felt. Three similar openings invite us to expect another arrival. The bare deck ends the sequence before the person Nell wants appears.
+
+</details>
+
+**Explain your thinking**
+
+Move the final sentence to the beginning. What suspense disappears?
+
+**Try it in a new situation**
+
+“One light went out. Another went out. A third went out. Upstairs, a match flared.” Explain the effect of placing the match last.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The repeated losses lead us towards darkness. The sudden spark reverses that movement and might bring relief or suspicion.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — “We waited. We waited. We waited.” Three sentences must mean three separate days.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Each sentence measures one day
+- Repetition can stretch a moment without dating it
+
+<details>
+<summary>Give me a clue</summary>
+
+Find a unit of time in the passage.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Repetition can stretch a moment without dating it
+
+The repeated sentence can make a wait feel long. It gives no calendar dates.
+
+</details>
+
+<a name="course-ks4-key-stage-4-read-the-last-ferry-lesson-3"></a>
+### 3. Two accounts of one crossing
+
+The log reads, “Three passengers landed at dusk. The service closed on time.” Nell writes, “Three faces in the lamplight. I searched each one twice.” Both accounts record the same landing.
+
+**Try it**
+
+Which comparison connects a choice in each account to its purpose?
+
+- The log explains how Nell feels
+- The log tracks punctuality while Nell searches for a person
+- The two writers disagree about the number
+
+<details>
+<summary>Give me a hint</summary>
+
+Underline what each writer counts or measures after the word “three”.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+The log tracks punctuality while Nell searches for a person. “On time” judges the service against a timetable. “Twice” draws attention to Nell checking faces, as if one look were not enough.
+
+</details>
+
+**Explain your thinking**
+
+Write a third account from the baker’s point of view. Which detail would matter most?
+
+**Try it in a new situation**
+
+Report: “The hall was cleared in four minutes.” Diary: “I kept one seat beside me empty until the lights went out.” Compare what the writers value about the evening’s end.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Four minutes makes efficiency visible. The empty seat suggests someone hoped for company. The diary does not tell us who was expected.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — A timetable says “Arrives at nine.” A diary says “At last, at nine!” The writers disagree about the time.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- An exclamation mark changes the time
+- They agree on the time but convey it differently
+
+<details>
+<summary>Give me a clue</summary>
+
+Separate the hour from the punctuation.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+They agree on the time but convey it differently
+
+Both give nine. “At last” and the exclamation suggest a feeling about the wait.
+
+</details>
+
+<a name="course-ks4-grades-9-10-audit-a-school-news-feed"></a>
+## US · California · Grades 9–10 · Audit a school news feed
+
+California RI.9-10.8 · claims, reasoning and evidence
+
+<a name="course-ks4-grades-9-10-audit-a-school-news-feed-lesson-1"></a>
+### 1. Who answered the poll?
+
+A fictional student news feed says, “Our whole school wants a later start.” The linked poll had 40 replies, all from students in a before-school club. Of those, 32 chose a later start. Separate the people in the headline from the people in the poll.
+
+**Try it**
+
+Which headline stays within the evidence?
+
+- 32 of 40 club respondents favor a later start
+- Every club member wants a later start
+- Four in five students at the school want a later start
+
+<details>
+<summary>Give me a hint</summary>
+
+Draw a circle around whoever could appear in the poll. Does the headline name the same group?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+32 of 40 club respondents favor a later start. The poll measures replies from one club. Other students might agree or disagree, but their views are missing.
+
+</details>
+
+**Explain your thinking**
+
+Invite a partner to propose a way to hear from students with different morning routines.
+
+**Try it in a new situation**
+
+A lunch app reports that 18 of 20 smoothie buyers want more fruit. Draft a defensible headline and suggest how to learn what other students want.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+“18 of 20 smoothie buyers surveyed want more fruit.” Randomly invite students from the full roster, including those who bring lunch, and track who responds.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An AI writes, “Everyone at school loves chess.” It cites a poll of 12 chess team members who all enjoy it.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- The evidence describes the team alone
+- Unanimity removes all sampling concerns
+
+<details>
+<summary>Give me a clue</summary>
+
+Whose views would be missing even with every team member replying?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+The evidence describes the team alone
+
+The team has a special interest in chess. Agreement within it cannot establish agreement across the school.
+
+</details>
+
+<a name="course-ks4-grades-9-10-audit-a-school-news-feed-lesson-2"></a>
+### 2. A jump in attendance
+
+A school post credits a new podcast with doubling attendance at a student art show. The first show drew 60 visitors and the next drew 120. The second show also moved from a weekday morning to Saturday afternoon.
+
+**Try it**
+
+Which part of the post still needs evidence?
+
+- The podcast caused the increase
+- The second show drew more visitors
+- The show moved to a different day
+
+<details>
+<summary>Give me a hint</summary>
+
+Write two columns headed “What changed?” and “Why?” Which one can the counts fill?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+The podcast caused the increase. The count doubled, but both the schedule and the publicity changed. The numbers cannot separate their effects.
+
+</details>
+
+**Explain your thinking**
+
+Design a comparison that keeps the day and time similar. What else might still differ?
+
+**Try it in a new situation**
+
+Book borrowing rose after a student video appeared. The library also extended its hours. Suggest another explanation and a comparison that could test the video’s effect.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Longer hours might allow more visits. Compare similar libraries with the same extended hours, only some of which show the video. Check earlier borrowing trends too.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — A post says, “The team won after changing its logo, so the logo caused the win.”
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Anything that happens first must be the cause
+- The order of events alone is insufficient
+
+<details>
+<summary>Give me a clue</summary>
+
+Think of another change that could affect a game.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+The order of events alone is insufficient
+
+Practice, opponents or chance could explain the result. A timeline alone cannot isolate the logo.
+
+</details>
+
+<a name="course-ks4-grades-9-10-audit-a-school-news-feed-lesson-3"></a>
+### 3. Check the source trail
+
+An AI summary says three independent reports confirm that the new bus route saves every rider ten minutes. A blog and a newsletter both quote the same student interview. The third report is the original interview about that student’s ride.
+
+**Try it**
+
+What is the strongest objection to the summary?
+
+- The reports repeat one experience and cannot establish every rider’s savings
+- The student must be lying about the ten minutes
+- Three publications guarantee three independent witnesses
+
+<details>
+<summary>Give me a hint</summary>
+
+Count original observations separately from mentions. Then underline the word that sets the scope of the claim.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+The reports repeat one experience and cannot establish every rider’s savings. The article count is three, but each account leads back to one rider. Other stops and times could have different results.
+
+</details>
+
+**Explain your thinking**
+
+Ask a partner what records could test a route-wide claim. Agree on how to compare trips.
+
+**Try it in a new situation**
+
+Three accounts say a campus fountain never works. All repost one Monday video. Explain what the video could show and propose an independent check.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+One clip could show a failure on Monday. Visit at other times and check maintenance records. A working fountain on Tuesday would challenge “never”.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — Two papers cite the same weather station reading. An AI says there were two independent measurements.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Each publication creates a fresh reading
+- One reading can appear in both papers
+
+<details>
+<summary>Give me a clue</summary>
+
+Where was the temperature actually measured?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+One reading can appear in both papers
+
+Both sources point to the same reading. A separate measurement would require new data.
 
 </details>
 

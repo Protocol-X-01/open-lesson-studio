@@ -1,0 +1,60 @@
+{"title":"The missing dragon","kind":"correction","input":"I used to think light goes through closed shutters but now I see a dark patch.","reply":"If light went straight through a closed shutter, would it cast a shadow? Reset the shutters. Close the middle one and open both pairs. What will the middle of the row look like?","matched":false}
+{"title":"The missing dragon","kind":"probe","input":"A dark gap because the other shutters let in light so the middle lights up too.","reply":null,"matched":false}
+{"title":"The missing dragon","kind":"probe","input":"The side shutters let light in so the middle lights up too.","reply":null,"matched":false}
+{"title":"The missing dragon","kind":"review","input":"A dark gap because each beam travels along its own path.","reply":null,"matched":false}
+{"title":"The missing dragon","kind":"review","input":"A bright spot because I guessed.","reply":null,"matched":false}
+{"title":"A giant on cue","kind":"correction","input":"I thought the dancer grew but I measured it again and it stayed the same.","reply":"Would a ruler against the card give a different reading just because you moved it? Move the same card from 15 cm to 20 cm from the lamp. Which height changes?","matched":false}
+{"title":"A giant on cue","kind":"probe","input":"Only the shadow height because the card shrinks when it moves away.","reply":null,"matched":false}
+{"title":"A giant on cue","kind":"probe","input":"The card shrinks when I move it.","reply":null,"matched":false}
+{"title":"A giant on cue","kind":"review","input":"Only the shadow height because the card is still four centimetres tall.","reply":null,"matched":false}
+{"title":"A giant on cue","kind":"review","input":"Both heights because I guessed.","reply":null,"matched":false}
+{"title":"Trust the stage notes","kind":"correction","input":"I was going to change both settings but I changed just the distance instead.","reply":"Can you tell which change mattered if two settings move together? Start again. To test distance alone, what should happen to the height of the card?","matched":false}
+{"title":"Trust the stage notes","kind":"probe","input":"Keep it fixed because both changes make it a fair test.","reply":null,"matched":false}
+{"title":"Trust the stage notes","kind":"probe","input":"Changing both makes it fair.","reply":null,"matched":false}
+{"title":"Trust the stage notes","kind":"review","input":"Keep it fixed because only the distance should change.","reply":null,"matched":false}
+{"title":"Trust the stage notes","kind":"review","input":"Change it too because I guessed.","reply":null,"matched":false}
+{"title":"Rescue across a gap","kind":"correction","input":"I thought the sled felt no pull but the rough track held it back.","reply":"If two teams pull equally on a rope and it stays still, is nobody pulling? Leave the track rough. Change the starting gap from two inches to one inch. What happens in these trials?","matched":false}
+{"title":"Rescue across a gap","kind":"probe","input":"The sled starts moving because rough tracks stop magnets working.","reply":null,"matched":false}
+{"title":"Rescue across a gap","kind":"probe","input":"The rough track switches off the magnet.","reply":null,"matched":false}
+{"title":"Rescue across a gap","kind":"review","input":"The sled starts moving because the shorter gap can increase the pull.","reply":null,"matched":false}
+{"title":"Rescue across a gap","kind":"review","input":"The sled stays put because I guessed.","reply":null,"matched":false}
+{"title":"The runaway tug","kind":"correction","input":"I used to think magnets always pull but matching ends push apart.","reply":"If magnets always acted the same way, would the names of the facing ends matter? Set the left end to south and the right end to north. Now turn only the right one to south. Predict the first move.","matched":false}
+{"title":"The runaway tug","kind":"probe","input":"Away from each other because there is always attraction.","reply":null,"matched":false}
+{"title":"The runaway tug","kind":"probe","input":"There is always attraction between magnets.","reply":null,"matched":false}
+{"title":"The runaway tug","kind":"review","input":"Away from each other because both ends facing the gap are south.","reply":null,"matched":false}
+{"title":"The runaway tug","kind":"review","input":"Toward each other because I guessed.","reply":null,"matched":false}
+{"title":"Write the game challenge","kind":"correction","input":"I thought touching the dock always counts but it depends on the rule.","reply":"Would two judges necessarily agree if they used different rules? Keep the boat from 3 to 5. Change to the any part rule. What happens to the score?","matched":false}
+{"title":"Write the game challenge","kind":"probe","input":"It earns a point because the whole boat has to fit.","reply":null,"matched":false}
+{"title":"Write the game challenge","kind":"probe","input":"The whole boat must fit inside.","reply":null,"matched":false}
+{"title":"Write the game challenge","kind":"review","input":"It earns a point because the two strips overlap.","reply":null,"matched":false}
+{"title":"Write the game challenge","kind":"review","input":"It still gets zero because I guessed.","reply":null,"matched":false}
+{"title":"The late light club","kind":"correction","input":"I thought Earth spins faster when the clocks move but that was wrong.","reply":"Two people can set their watches differently while standing side by side. Could Earth turn at two speeds for them? Try a different change. Sunrise stays at seven and sunset moves from six to seven in the evening. What happens to the daylight interval?","matched":false}
+{"title":"The late light club","kind":"probe","input":"It gains one hour because both times moved.","reply":null,"matched":false}
+{"title":"The late light club","kind":"probe","input":"Both ends shifted by an hour.","reply":null,"matched":false}
+{"title":"The late light club","kind":"review","input":"It gains one hour because only sunset changed.","reply":null,"matched":false}
+{"title":"The late light club","kind":"review","input":"It stays the same because I guessed.","reply":null,"matched":false}
+{"title":"A tilted globe","kind":"correction","input":"I thought Earth stops turning with no tilt but it still spins.","reply":"A dot on a globe that stops turning could stay in sunlight. How could that dot travel through both halves? Keep the globe upright. Imagine one full turn now takes thirty hours. How long would a dot on the equator spend in light?","matched":false}
+{"title":"A tilted globe","kind":"probe","input":"Fifteen hours because a day is always twenty four hours.","reply":null,"matched":false}
+{"title":"A tilted globe","kind":"probe","input":"It must still be a 24 hour day.","reply":null,"matched":false}
+{"title":"A tilted globe","kind":"review","input":"Fifteen hours because half of thirty is fifteen.","reply":null,"matched":false}
+{"title":"A tilted globe","kind":"review","input":"Twelve hours because I guessed.","reply":null,"matched":false}
+{"title":"Two stations in June","kind":"correction","input":"I used to think the northern site was closer to the Sun but I was wrong.","reply":"Both stations travel around the Sun on one Earth. Would a change in orbital distance explain opposite seasons at the same time? Keep both stations at twenty-five degrees from the equator. Change June to December. Which station now has the longer daylight interval?","matched":false}
+{"title":"Two stations in June","kind":"probe","input":"The southern station because the south is closer to the sun.","reply":null,"matched":false}
+{"title":"Two stations in June","kind":"probe","input":"The south is nearer the Sun.","reply":null,"matched":false}
+{"title":"Two stations in June","kind":"review","input":"The southern station because the southern end tilts toward the sun.","reply":null,"matched":false}
+{"title":"Two stations in June","kind":"review","input":"The northern station because I guessed.","reply":null,"matched":false}
+{"title":"The missing bank","kind":"correction","input":"I thought high water always means erosion but the bank stayed put.","reply":"Could rising water cover a paved step without carrying any pavement away? Switch the model to Erosion. Compare that survey with High water. Which reading distinguishes the two events?","matched":false}
+{"title":"The missing bank","kind":"probe","input":"The bank edge because the water level alone proves erosion.","reply":null,"matched":false}
+{"title":"The missing bank","kind":"probe","input":"The water line alone proves erosion.","reply":null,"matched":false}
+{"title":"The missing bank","kind":"review","input":"The bank edge because the water reading is the same in both surveys.","reply":null,"matched":false}
+{"title":"The missing bank","kind":"review","input":"The water line because I guessed.","reply":null,"matched":false}
+{"title":"A hillside in two frames","kind":"correction","input":"I thought the rocks fell for exactly an hour but it could be seconds.","reply":"Imagine a rock falling between two camera flashes. Must it move the entire time between flashes? A new camera shows the ledge intact at 2:40 and fallen by 3:00. Could a two-minute fall fit the evidence?","matched":false}
+{"title":"A hillside in two frames","kind":"probe","input":"Two minutes could fit because the fall took the whole time.","reply":null,"matched":false}
+{"title":"A hillside in two frames","kind":"probe","input":"The fall lasted the full twenty minutes.","reply":null,"matched":false}
+{"title":"A hillside in two frames","kind":"review","input":"Two minutes could fit because two minutes fits in the window.","reply":null,"matched":false}
+{"title":"A hillside in two frames","kind":"review","input":"It took twenty minutes because I guessed.","reply":null,"matched":false}
+{"title":"Build a delta story","kind":"correction","input":"I used to think the delta grows every year but I can see a retreat.","reply":"If a delta retreats one year and gains ground the next, what information disappears when you report only its average? Reveal all years. Between the third and fourth surveys, which delta retreated despite its positive four-year average?","matched":false}
+{"title":"Build a delta story","kind":"probe","input":"Delta B retreated because a positive average means growth every year.","reply":null,"matched":false}
+{"title":"Build a delta story","kind":"probe","input":"A positive average means it always grows.","reply":null,"matched":false}
+{"title":"Build a delta story","kind":"review","input":"Delta B retreated because the last two readings drop from nine to eight.","reply":null,"matched":false}
+{"title":"Build a delta story","kind":"review","input":"Delta A retreated because I guessed.","reply":null,"matched":false}

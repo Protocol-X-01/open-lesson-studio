@@ -4,14 +4,14 @@
 
 [All subjects](../subjects.md) · [Reading shelf](../reading.md)
 
-- [undefined · Measure, mark, cut](#course-adult)
-- [undefined · A joint that holds](#course-adult-a-joint-that-holds)
-- [undefined · Finish and protect](#course-adult-finish-and-protect)
+- [Adult &amp; community · Measure, mark, cut](#course-adult)
+- [Adult &amp; community · A joint that holds](#course-adult-a-joint-that-holds)
+- [Adult &amp; community · Finish and protect](#course-adult-finish-and-protect)
 
 ![Woodwork subject illustration](../images/subjects/woodwork-art.svg)
 
 <a name="course-adult"></a>
-## undefined · Measure, mark, cut
+## Adult & community · Measure, mark, cut
 
 <a name="course-adult-lesson-1"></a>
 ### 1. Measure twice from one face
@@ -62,7 +62,7 @@ All three checks pass or the remaining failure is named with a plan; corrections
 </details>
 
 <a name="course-adult-a-joint-that-holds"></a>
-## undefined · A joint that holds
+## Adult & community · A joint that holds
 
 <a name="course-adult-a-joint-that-holds-lesson-1"></a>
 ### 1. Glue surface, not glue volume
@@ -113,7 +113,7 @@ The reinforcement names a real load path, pilot holes match root diameter, and t
 </details>
 
 <a name="course-adult-finish-and-protect"></a>
-## undefined · Finish and protect
+## Adult & community · Finish and protect
 
 <a name="course-adult-finish-and-protect-lesson-1"></a>
 ### 1. Sand through the grits

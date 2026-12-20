@@ -1,0 +1,11 @@
+TAB step-original
+TAB step-original step-original button
+TAB step-open step-open button
+ENTER badge-prompt badge-prompt
+TAB badge-prompt
+TAB help-send help-send button
+TAB step-show step-show button
+ENTER badge-explain badge-bridge badge-explain badge-bridge
+TAB step-return help-return step-original step-return help-return step-original button
+ENTER step-original
+TalkBack requested the intermediate question, worked step and return to the reason.

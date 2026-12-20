@@ -129,3 +129,105 @@ test('a second tab cannot silently overwrite, clear or delete work saved since i
   other.save('new lesson');
   assert.equal(other.read(), 'new lesson');
 });
+
+test('erasing a review schedule preserves saved notes, dirty state and other notebooks', () => {
+  const { book, open } = setup();
+  const data = JSON.stringify({library:{notes:'saved',reviews:{version:1,records:{}}}});
+  book.read();
+  book.save(data);
+  const other = open();
+  other.read();
+  book.select(book.create('Sky'));
+  book.read();
+  book.save(data);
+  book.select('');
+  book.read();
+  book.markDirty();
+  book.eraseReviews();
+  assert.equal(book.isDirty(), true);
+  assert.throws(() => other.eraseReviews(), {name:'NotebookConflict'});
+  assert.deepEqual(JSON.parse(open().read()), {library:{notes:'saved'}});
+  book.select(book.list()[0].key);
+  assert.equal(book.read(), data);
+});
+
+test('only loss of the selected identity ends its session, and checking does not advance the save revision', () => {
+  const {book,open,storage} = setup();
+  const key = book.create('Birch');
+  book.select(key);
+  const other = open();
+  other.select(key);
+  book.markDirty();
+  other.save('changed');
+  assert.equal(book.removed(),false);
+  assert.equal(book.isDirty(),true);
+  assert.throws(() => book.save('stale'),{name:'NotebookConflict'});
+  other.forget();
+  assert.equal(book.removed(),true);
+  other.select(other.create('Birch'));
+  assert.equal(book.removed(),true);
+  storage.setItem(key,'broken');
+  assert.equal(book.removed(),false);
+  storage.getItem = () => { throw Error('denied'); };
+  assert.throws(() => book.removed(), /denied/);
+  assert.equal(book.isDirty(),true);
+  book.select('');
+  assert.equal(book.removed(),false);
+});
+
+test('replay an interrupted removal, then retire its token without deleting a reused nickname', () => {
+  const {book, open, storage} = setup();
+  const key = book.create('Birch');
+  book.select(key);
+  book.save('test note');
+  const token = book.prepareRemoval();
+  const original = storage.getItem(key);
+  const other = book.create('Rowan');
+  book.forget();
+  storage.setItem(key, original);
+  const next = open();
+  const retired = [];
+  next.recoverRemovals([token], id => retired.push(id));
+  assert.deepEqual(retired, []);
+  assert.equal(storage.getItem(key), null);
+  assert.equal(next.create('Birch'), key);
+  const again = open();
+  again.recoverRemovals([token], id => retired.push(id));
+  assert.deepEqual(retired, [token]);
+  again.select(key);
+  assert.equal(again.read(), null);
+  assert.equal(again.list().some(entry => entry.key === other), true);
+});
+
+test('an interrupted deletion cannot be selected even if storage refuses writes', () => {
+  const {book, open, storage} = setup();
+  const key = book.create('Birch');
+  book.select(key);
+  const token = book.prepareRemoval();
+  storage.removeItem = () => { throw Error('read only'); };
+  const next = open();
+  assert.throws(() => next.recoverRemovals([token], assert.fail), /read only/);
+  assert.deepEqual(next.list(), []);
+  assert.throws(() => next.select(key), /unavailable/);
+});
+
+test('a pending choice survives saves but cannot select a new owner of the same nickname', () => {
+  const { book, open } = setup();
+  const owner = open();
+  const key = owner.create('Finch');
+  owner.select(key);
+  const [{ token }] = book.list();
+  owner.save('updated');
+  book.select(key, token);
+  assert.equal(book.read(), 'updated');
+  book.select('');
+  book.markDirty();
+  owner.forget();
+  owner.select(owner.create('Finch'));
+  owner.save('different work');
+  assert.throws(() => book.select(key, token), /unavailable/);
+  assert.equal(book.activeKey(), '');
+  assert.ok(book.isDirty());
+  book.select(key, book.list()[0].token);
+  assert.equal(book.read(), 'different work');
+});

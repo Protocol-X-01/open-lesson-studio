@@ -4,14 +4,14 @@
 
 [All subjects](../subjects.md) · [Reading shelf](../reading.md)
 
-- [undefined · Cook a balanced week](#course-adult)
-- [undefined · Knife skills and safety](#course-adult-knife-skills-and-safety)
-- [undefined · Read a label](#course-adult-read-a-label)
+- [Adult &amp; community · Cook a balanced week](#course-adult)
+- [Adult &amp; community · Knife skills and safety](#course-adult-knife-skills-and-safety)
+- [Adult &amp; community · Read a label](#course-adult-read-a-label)
 
 ![Cooking subject illustration](../images/subjects/cooking-art.svg)
 
 <a name="course-adult"></a>
-## undefined · Cook a balanced week
+## Adult & community · Cook a balanced week
 
 <a name="course-adult-lesson-1"></a>
 ### 1. Plan from what you have
@@ -62,7 +62,7 @@ Each step changed one element with a tasted reason, and the note records a repea
 </details>
 
 <a name="course-adult-knife-skills-and-safety"></a>
-## undefined · Knife skills and safety
+## Adult & community · Knife skills and safety
 
 <a name="course-adult-knife-skills-and-safety-lesson-1"></a>
 ### 1. Grip, claw and board
@@ -113,7 +113,7 @@ The rule set separates raw and ready paths with named wash points and plate swap
 </details>
 
 <a name="course-adult-read-a-label"></a>
-## undefined · Read a label
+## Adult & community · Read a label
 
 <a name="course-adult-read-a-label-lesson-1"></a>
 ### 1. Serving size is the trick

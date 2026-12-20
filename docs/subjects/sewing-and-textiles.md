@@ -4,14 +4,14 @@
 
 [All subjects](../subjects.md) · [Reading shelf](../reading.md)
 
-- [undefined · Mend a tear](#course-adult)
-- [undefined · Run a straight seam](#course-adult-run-a-straight-seam)
-- [undefined · Read a pattern](#course-adult-read-a-pattern)
+- [Adult &amp; community · Mend a tear](#course-adult)
+- [Adult &amp; community · Run a straight seam](#course-adult-run-a-straight-seam)
+- [Adult &amp; community · Read a pattern](#course-adult-read-a-pattern)
 
 ![Sewing and textiles subject illustration](../images/subjects/sewing-and-textiles-art.svg)
 
 <a name="course-adult"></a>
-## undefined · Mend a tear
+## Adult & community · Mend a tear
 
 <a name="course-adult-lesson-1"></a>
 ### 1. Read the fabric first
@@ -62,7 +62,7 @@ Three wear movements leave the mend flat and secure, ends are buried, and any fa
 </details>
 
 <a name="course-adult-run-a-straight-seam"></a>
-## undefined · Run a straight seam
+## Adult & community · Run a straight seam
 
 <a name="course-adult-run-a-straight-seam-lesson-1"></a>
 ### 1. Needle, thread, tension
@@ -113,7 +113,7 @@ The pressed seam lies flat with crisp edges and no shine or scorch, and the comp
 </details>
 
 <a name="course-adult-read-a-pattern"></a>
-## undefined · Read a pattern
+## Adult & community · Read a pattern
 
 <a name="course-adult-read-a-pattern-lesson-1"></a>
 ### 1. Symbols, grain and cut list

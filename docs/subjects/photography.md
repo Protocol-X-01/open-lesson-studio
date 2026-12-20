@@ -5,8 +5,8 @@
 [All subjects](../subjects.md) · [Reading shelf](../reading.md)
 
 - [Post-16 · Edit honestly](#course-post16)
-- [undefined · Light and exposure](#course-adult)
-- [undefined · Compose with intent](#course-adult-compose-with-intent)
+- [Adult &amp; community · Light and exposure](#course-adult)
+- [Adult &amp; community · Compose with intent](#course-adult-compose-with-intent)
 
 ![Photography subject illustration](../images/subjects/photography-art.svg)
 
@@ -62,7 +62,7 @@ The rule distinguishes correction from content change, and the shared image carr
 </details>
 
 <a name="course-adult"></a>
-## undefined · Light and exposure
+## Adult & community · Light and exposure
 
 <a name="course-adult-lesson-1"></a>
 ### 1. Three controls, one balance
@@ -113,7 +113,7 @@ Compensated frames hold the important tone, histograms show reduced clipping, an
 </details>
 
 <a name="course-adult-compose-with-intent"></a>
-## undefined · Compose with intent
+## Adult & community · Compose with intent
 
 <a name="course-adult-compose-with-intent-lesson-1"></a>
 ### 1. Subtract before you add

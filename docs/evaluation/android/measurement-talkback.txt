@@ -1,0 +1,9 @@
+TalkBack 16.0.0.738667889 with the silent test engine
+
+england
+TAB measure-england-action-0 measure-england-action-0 button
+ENTER measure-england-observe-1-0 measure-england-observe-1-1
+
+us
+TAB measure-us-action-0 measure-us-action-0 button
+ENTER measure-us-observe-1-0 measure-us-observe-1-1

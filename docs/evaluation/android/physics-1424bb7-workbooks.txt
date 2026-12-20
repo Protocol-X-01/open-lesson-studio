@@ -1,0 +1,59 @@
+Android physics walkthroughs and workbook results | classroom source 1424bb7
+
+England circuit walkthrough
+Selected welcome-skip
+Selected school-courses
+Selected course-path
+Selected England · National Curriculum
+Selected course-stage
+Selected Key Stage 4
+Selected course-subject
+Selected Science
+Selected course-picker
+Selected Test a circuit model
+Selected 2. Follow current through a junction
+Selected Read activity aloud
+Selected Stop listening
+Played and stopped the embedded physics narration.
+Selected course-discuss
+Selected Check my method
+A typed reply completed the smaller problem and restored the choice order.
+Selected It measures only that branch’s current
+Selected New problem
+Follow current through a junction revised a method, kept its choice order and checked an AI claim.
+Selected stage-close
+Selected 1. Predict current in one loop
+Selected Print course workbook
+
+California momentum walkthrough, resumed at the claim after a shell input failure
+Selected welcome-skip
+Selected school-courses
+Selected course-path
+Selected US · California standards
+Selected course-stage
+Selected High school
+Selected course-subject
+Selected Science
+Selected course-picker
+Selected Explain a cart collision
+Selected 2. Predict the speed after carts stick
+Selected Read activity aloud
+Selected Stop listening
+Played and stopped the embedded physics narration.
+Selected course-discuss
+Selected Check my method
+Selected New problem
+Selected Compare only the faster cart’s old and new speeds
+Selected Compare the momentum of the whole system
+Predict the speed after carts stick revised a method, kept its choice order and checked an AI claim.
+Selected stage-close
+Selected 1. Keep direction in the momentum sum
+Selected Print with my answers
+
+Saved through Android Save as PDF
+england-ks4-circuits 5 pages
+us-hs-momentum 5 pages
+
+PDF SHA-256
+372fe1205e2bf3d0032a8ffbdc1a0e6b12990a11f3528a83552519d755bb79f9  england-blank.pdf
+b453493bb50451ac8f62fcd8563251b471eee7d6227ee30af27740209d3499b1  california-personal.pdf

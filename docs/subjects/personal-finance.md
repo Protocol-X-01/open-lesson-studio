@@ -4,14 +4,14 @@
 
 [All subjects](../subjects.md) · [Reading shelf](../reading.md)
 
-- [undefined · Budget on real income](#course-adult)
-- [undefined · Debt and interest](#course-adult-debt-and-interest)
-- [undefined · Save and protect](#course-adult-save-and-protect)
+- [Adult &amp; community · Budget on real income](#course-adult)
+- [Adult &amp; community · Debt and interest](#course-adult-debt-and-interest)
+- [Adult &amp; community · Save and protect](#course-adult-save-and-protect)
 
 ![Personal finance subject illustration](../images/subjects/personal-finance-art.svg)
 
 <a name="course-adult"></a>
-## undefined · Budget on real income
+## Adult & community · Budget on real income
 
 <a name="course-adult-lesson-1"></a>
 ### 1. Track before you plan
@@ -62,7 +62,7 @@ Buffer equals one tracked month of expenses, goal amounts fit after buffer contr
 </details>
 
 <a name="course-adult-debt-and-interest"></a>
-## undefined · Debt and interest
+## Adult & community · Debt and interest
 
 <a name="course-adult-debt-and-interest-lesson-1"></a>
 ### 1. APR is the price tag
@@ -113,7 +113,7 @@ Total payable is computed and compared, the exit names income and date, and the 
 </details>
 
 <a name="course-adult-save-and-protect"></a>
-## undefined · Save and protect
+## Adult & community · Save and protect
 
 <a name="course-adult-save-and-protect-lesson-1"></a>
 ### 1. Emergency fund mechanics

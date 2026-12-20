@@ -7,7 +7,10 @@
   const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
   const gestures = {
     welcome: {pose: 'wave', action: 'waves hello', label: 'Today’s question'},
+    reading: {pose: 'point', action: 'points to the words on the board', label: 'Read together'},
+    reply: {pose: 'point', action: 'points to the reply on the board', label: 'Teacher reply'},
     example: {pose: 'point', action: 'points to the worked example', label: 'Worked example'},
+    drawing: {pose: 'point', action: 'invites you to explore the drawing', label: 'Try it'},
     retry: {pose: 'listen', action: 'invites you to try again', label: 'Try again'},
     hint: {pose: 'point', action: 'points to the hint', label: 'A hint to try'},
     correct: {pose: 'nod', action: 'nods in agreement', label: 'Feedback'},
@@ -20,8 +23,8 @@
   let customMovement = false;
   const voiceButton = byId('stage-voice');
   const voice = createTeacherVoicePlayer(studioTeacherVoices, (name, error) => {
+    actor.dataset.greeting = name ? 'yes' : 'no';
     voiceButton.setAttribute('aria-pressed', String(Boolean(name)));
-    voiceButton.setAttribute('aria-label', (name ? 'Stop ' : 'Hear ') + teacher.name + '’s greeting');
     voiceButton.querySelector('.voice-icon').textContent = name ? '■' : '🔊';
     byId('stage-voice-label').textContent = name ? 'Stop greeting' : 'Hear my hello';
     byId('stage-voice-status').textContent = error;
@@ -90,7 +93,7 @@
     byId('stage-introduction').textContent = studioTeacherIntroductions[teacher.name].hello;
     byId('stage-name').textContent = 'In class with ' + teacher.name;
     updateGreeting();
-    opener.textContent = stage.hidden ? 'Meet ' + teacher.name : 'Hide teacher view';
+    opener.textContent = stage.hidden ? 'Talk to ' + teacher.name : 'Hide teacher view';
     if (introduce) {
       showStage();
       voice.toggle(teacher.name);
@@ -119,7 +122,14 @@
     motionButton.textContent = movement ? 'Movement on' : 'Movement off';
   }
 
-  function perform(kind) {
+  // Keep automatic gesture descriptions available for reading without
+  // queuing a second announcement over the newly focused teaching reply.
+  function describeGesture(text, requested = false) {
+    byId('stage-description').textContent = requested ? '' : text;
+    byId('stage-request').textContent = requested ? text : '';
+  }
+
+  function perform(kind, requested = false) {
     lastGesture = kind;
     byId('stage-introduction').hidden = kind !== 'welcome';
     const gesture = gestures[kind];
@@ -130,9 +140,9 @@
       actor.getBoundingClientRect();
       actor.dataset.playing = 'true';
     }
-    byId('stage-action').textContent = !movement && kind === 'welcome'
+    describeGesture(!movement && kind === 'welcome'
       ? teacher.name + ' holds up a hand to say hello. Movement is off.'
-      : teacher.name + ' ' + gesture.action + '.';
+      : teacher.name + ' ' + gesture.action + '.', requested);
   }
 
   function activeCue() {
@@ -142,6 +152,10 @@
   }
 
   function board(cue) {
+    byId('stage-cue').hidden = false;
+    byId('tutor-answer').hidden = true;
+    byId('teacher-decisions').replaceChildren();
+    byId('hear-tutor').hidden = true;
     byId('stage-board-label').textContent = gestures[cue.kind].label;
     byId('stage-cue').textContent = cue.cue;
   }
@@ -160,7 +174,24 @@
     byId('stage-name').focus({preventScroll:true});
     stage.scrollIntoView({block:'start'});
     perform('welcome');
+    document.dispatchEvent(new Event('studio:class-open'));
   }
+
+  document.addEventListener('studio:open-class', () => {
+    if (stage.hidden) showStage();
+    else stage.scrollIntoView({block:'start'});
+  });
+  document.addEventListener('studio:drawing-open', () => {
+    if (!stage.hidden) perform('drawing');
+  });
+  document.addEventListener('studio:dialogue', event => {
+    const {kind, label} = event.detail;
+    byId('stage-board-label').textContent = label;
+    byId('stage-cue').hidden = true;
+    byId('tutor-answer').hidden = false;
+    perform(kind);
+  });
+  document.addEventListener('studio:restore-board', () => board(activeCue()));
 
   function hideStage() {
     voice.stop();
@@ -168,14 +199,24 @@
     returnLink.after(byId('guided-check'));
     returnLink.hidden = true;
     byId('check-title').textContent = 'Try it yourself';
+    const origin = byId(stage.dataset.returnTo);
+    const returnTo = origin?.getClientRects().length ? origin : opener;
+    delete stage.dataset.returnTo;
     stage.hidden = true;
+    document.dispatchEvent(new Event('studio:class-close'));
     actor.dataset.playing = 'false';
     opener.setAttribute('aria-expanded', 'false');
-    opener.textContent = 'Meet ' + teacher.name;
-    opener.focus();
+    opener.textContent = 'Talk to ' + teacher.name;
+    returnTo.focus();
   }
   opener.addEventListener('click', () => stage.hidden ? showStage() : hideStage());
   byId('stage-close').addEventListener('click', hideStage);
+  stage.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || event.defaultPrevented || event.isComposing ||
+        event.target.matches('select, textarea, input') || !byId('cancel-tutor').hidden) return;
+    event.preventDefault();
+    hideStage();
+  });
   voiceButton.addEventListener('click', () => {
     if (voiceButton.getAttribute('aria-pressed') !== 'true') perform('welcome');
     voice.toggle(teacher.name);
@@ -183,11 +224,11 @@
   actor.addEventListener('animationend', event => {
     if (event.animationName === 'studio-wave' && actor.dataset.phase === 'wave') {
       actor.dataset.playing = 'false';
-      byId('stage-action').textContent = teacher.name + ' waved hello.';
+      describeGesture(teacher.name + ' waved hello.');
     }
   });
-  byId('stage-wave').addEventListener('click', () => perform('welcome'));
-  byId('stage-replay').addEventListener('click', () => perform(lastGesture));
+  byId('stage-wave').addEventListener('click', () => perform('welcome', true));
+  byId('stage-replay').addEventListener('click', () => perform(lastGesture, true));
   motionButton.addEventListener('click', () => {
     customMovement = true;
     movement = !movement;

@@ -1,0 +1,30 @@
+16384
+16
+  Current WebView package (name, version): (com.google.android.webview, 133.0.6943.137)
+Both ABIs embed the 357ea48 classroom and all 866 payload paths.
+Verified base-arm64_v8a.apk
+Verified base-master.apk
+Verified base-en.apk
+Verified base-xxhdpi.apk
+Status: ok
+LaunchState: COLD
+Testing england
+Status: ok
+LaunchState: COLD
+Day 1: “The lift sighed open.” What does “sighed” add to “opened”?
+Worked example: Maya · Does either verb tell you how long the sound lasts? “Squealed” suggests a high, piercing sound. “Rang” is more neutral about pitch. Neither version gives a duration. Now return to your question. Read the line twice with only the verb changed. If you also changed the setting, which difference would you be hearing?
+Next review on 18 Dec 2026.
+Day 2 “The lane coaxed us downhill.” Which reading uses the verb?
+Next review on 21 Dec 2026.
+Day 5 Compare “Fog crept into the square” with “Fog marched into the square”. Which contrast is best supported?
+Next review on 28 Dec 2026.
+Testing us
+Status: ok
+LaunchState: COLD
+Day 1: Of 60 students at a bike rack, 45 want more bike lanes. Which claim is supported?
+Worked example: Maya · Which students were invited to answer the question? The count applies to the robotics club members in the survey. To talk about the whole school, the reporter would need to hear from a broader range of students. Now return to your question. Imagine a student who arrives by bus and never passes the bike rack. How likely were they to be asked?
+Next review on 18 Dec 2026.
+Day 2 An online survey of 200 drama fans finds 150 want a musical. Which claim needs a different sample?
+Next review on 21 Dec 2026.
+Day 5 A student poll was sent to 500 families. Of 80 replies, 60 favored a later start. Which headline is supported?
+Next review on 28 Dec 2026.

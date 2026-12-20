@@ -5,8 +5,8 @@
 [All subjects](../subjects.md) · [Reading shelf](../reading.md)
 
 - [Post-16 · Identify local trees](#course-post16)
-- [undefined · Read a plant's structure](#course-adult)
-- [undefined · Seeds and dispersal](#course-adult-seeds-and-dispersal)
+- [Adult &amp; community · Read a plant's structure](#course-adult)
+- [Adult &amp; community · Seeds and dispersal](#course-adult-seeds-and-dispersal)
 
 ![Botany subject illustration](../images/subjects/botany-art.svg)
 
@@ -62,7 +62,7 @@ The record carries all fields plus character photos, confidence is stated honest
 </details>
 
 <a name="course-adult"></a>
-## undefined · Read a plant's structure
+## Adult & community · Read a plant's structure
 
 <a name="course-adult-lesson-1"></a>
 ### 1. Root, stem, leaf, flower
@@ -113,7 +113,7 @@ Counts and symmetry are recorded from the actual flower, the sketch labels match
 </details>
 
 <a name="course-adult-seeds-and-dispersal"></a>
-## undefined · Seeds and dispersal
+## Adult & community · Seeds and dispersal
 
 <a name="course-adult-seeds-and-dispersal-lesson-1"></a>
 ### 1. Seed as a packed survival kit

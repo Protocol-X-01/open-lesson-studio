@@ -1,0 +1,122 @@
+[
+  {
+    "teacher": "Maya",
+    "round": 1,
+    "attempt": "Two because I only counted the first pair",
+    "before_f25fda9": "Tap the table twice, pause, then tap twice more. How many taps did you hear altogether?\nHold up a finger for each tap. At the pause, what happens to the fingers already up?",
+    "after": "Tap the table twice, pause, then tap twice more. How many taps did you hear altogether?\nPut a counter down for each tap before the gap. Where could we put counters for the later taps?\nHold up a finger for each tap. At the pause, what happens to the fingers already up?",
+    "synthetic_transcript": "too because I only counted the first pair."
+  },
+  {
+    "teacher": "Maya",
+    "round": 2,
+    "attempt": "Six because the pause counts as a tap",
+    "before_f25fda9": "Now tap three times, pause, then twice. How many taps?\nThis time I’m making a tally. What makes me draw a mark?",
+    "after": "Now tap three times, pause, then twice. How many taps?\nStretch the pause until I can take a long breath. Did my hands make any extra sounds?\nThis time I’m making a tally. What makes me draw a mark?"
+  },
+  {
+    "teacher": "Daniel",
+    "round": 1,
+    "attempt": "The gate because I saw it first",
+    "before_f25fda9": "On the way to a bench you pass a gate and then a tree. Which of those two will you reach first on the way back?\nSketch three dots in walking order. Where do we start the return journey?",
+    "after": "On the way to a bench you pass a gate and then a tree. Which of those two will you reach first on the way back?\nFace the way you walked, then turn around. Is the first place you passed still ahead of all the others?\nSketch three dots in walking order. Where do we start the return journey?",
+    "synthetic_transcript": "The gate because I saw it first."
+  },
+  {
+    "teacher": "Daniel",
+    "round": 2,
+    "attempt": "The tree because I remember the first walk",
+    "before_f25fda9": "Add a pond between the tree and the bench. Coming back from the bench, what comes first?\nAdd the pond to your sketch. Which part of the path changes?",
+    "after": "Add a pond between the tree and the bench. Coming back from the bench, what comes first?\nLay your old map beside the new one. Which two neighbours now have a place between them?\nAdd the pond to your sketch. Which part of the path changes?"
+  },
+  {
+    "teacher": "Anika",
+    "round": 1,
+    "attempt": "Water temperature because it has to be fair",
+    "before_f25fda9": "One sugar cube is in warm water and another is in cold water. If we want to test temperature, what should stay the same?\nLet’s plan the comparison. Which difference are we trying to investigate?",
+    "after": "One sugar cube is in warm water and another is in cold water. If we want to test temperature, what should stay the same?\nImagine making everything identical. Would our experiment still compare warm water with cold water?\nLet’s plan the comparison. Which difference are we trying to investigate?",
+    "synthetic_transcript": "Water temperature because it has to be fair."
+  },
+  {
+    "teacher": "Anika",
+    "round": 2,
+    "attempt": "Yes because both cups have sugar",
+    "before_f25fda9": "One cup gets stirred much faster. Can we still tell whether temperature alone changed the result?\nCount the changes with me. Besides temperature, what else differs between the cups?",
+    "after": "One cup gets stirred much faster. Can we still tell whether temperature alone changed the result?\nKeep the sugar identical and imagine both cups are cold. Could a spoon still give one cube a head start?\nCount the changes with me. Besides temperature, what else differs between the cups?"
+  },
+  {
+    "teacher": "Robin",
+    "round": 1,
+    "attempt": "It disappears because there is no sound",
+    "before_f25fda9": "Tap on one, stay quiet on two, then tap on three and four. Has the second beat disappeared?\nLet’s sway once per beat. What keeps us ready for the tap on three?",
+    "after": "Tap on one, stay quiet on two, then tap on three and four. Has the second beat disappeared?\nHum a steady tune while your hands take a break. How do you know when to come back in?\nLet’s sway once per beat. What keeps us ready for the tap on three?",
+    "synthetic_transcript": "It disappears because there is no sound."
+  },
+  {
+    "teacher": "Robin",
+    "round": 2,
+    "attempt": "Three because I counted the last tap",
+    "before_f25fda9": "In four beats, tap only on one and four. How many silent beats are between them?\nDraw a box for each beat. Which boxes should we cross out before counting the quiet ones?",
+    "after": "In four beats, tap only on one and four. How many silent beats are between them?\nFreeze your hands on beat four. Are they making a sound or waiting?\nDraw a box for each beat. Which boxes should we cross out before counting the quiet ones?"
+  },
+  {
+    "teacher": "Samira",
+    "round": 1,
+    "attempt": "The wall gets brighter because the torch is on",
+    "before_f25fda9": "The torch lights the wall. What do you think will change when I hold the coaster in the beam?\nTrace one ray heading towards the middle of the coaster. What does it hit first?",
+    "after": "The torch lights the wall. What do you think will change when I hold the coaster in the beam?\nLeave the torch on. Compare a ray aimed at the coaster with one that passes beside it.\nTrace one ray heading towards the middle of the coaster. What does it hit first?",
+    "synthetic_transcript": "The wool gets brighter because the torch is on."
+  },
+  {
+    "teacher": "Samira",
+    "round": 2,
+    "attempt": "It stays in place because the wall is still there",
+    "before_f25fda9": "Slide the coaster completely out of the beam. What happens to its shadow?\nPicture a line from the torch to the old shadow. What crosses that line after the move?",
+    "after": "Slide the coaster completely out of the beam. What happens to its shadow?\nKeep your eye on one spot on the wall. What changes along the path to that spot when I move the coaster?\nPicture a line from the torch to the old shadow. What crosses that line after the move?"
+  },
+  {
+    "teacher": "Rafael",
+    "round": 1,
+    "attempt": "It must stay visible because it is part of the leaf",
+    "before_f25fda9": "If you follow a little vein on a leaf, must you be able to see it all the way to the edge?\nImagine a pencil line getting thinner. What could help you follow a very fine part?",
+    "after": "If you follow a little vein on a leaf, must you be able to see it all the way to the edge?\nA hair can lie on a page even when I cannot spot it from across the room. What changes as I move closer?\nImagine a pencil line getting thinner. What could help you follow a very fine part?",
+    "synthetic_transcript": "It must stay visible because it is part of the leaf."
+  },
+  {
+    "teacher": "Rafael",
+    "round": 2,
+    "attempt": "It certainly ends here because I cannot see it",
+    "before_f25fda9": "Which observation can you defend if you lose sight of the vein?\nImagine we swap places and I bring a magnifier. Could we discover more detail?",
+    "after": "Which observation can you defend if you lose sight of the vein?\nCover the end of a pencil with paper. Is the last bit you can see necessarily the tip?\nImagine we swap places and I bring a magnifier. Could we discover more detail?"
+  },
+  {
+    "teacher": "Alex",
+    "round": 1,
+    "attempt": "Two quarters is longer because two is bigger than one",
+    "before_f25fda9": "Fold two strips of the same length. If you shade half of one and two quarters of the other, will the shaded lengths match?\nDraw equal strips. Which single piece is smaller?",
+    "after": "Fold two strips of the same length. If you shade half of one and two quarters of the other, will the shaded lengths match?\nCut a slice of toast in two and push the pieces together. Has the toast grown?\nDraw equal strips. Which single piece is smaller?",
+    "synthetic_transcript": "Two quarters is longer because two is bigger than one."
+  },
+  {
+    "teacher": "Alex",
+    "round": 2,
+    "attempt": "Two sixths because we shaded two before",
+    "before_f25fda9": "On equal strips, which length matches one half?\nSketch six equal boxes. How many equal groups do we need to show halves?",
+    "after": "On equal strips, which length matches one half?\nKeep two pieces but swap quarters for sixths. What happens to the size of each piece?\nSketch six equal boxes. How many equal groups do we need to show halves?"
+  },
+  {
+    "teacher": "Elena",
+    "round": 1,
+    "attempt": "A full-size football because it is round",
+    "before_f25fda9": "Pip gives a toy bear a pocket just big enough for a pea. What might Pip put in it? Which part of the sentence helped you guess?\nLet’s underline the words that tell us what will fit. What do they describe?",
+    "after": "Pip gives a toy bear a pocket just big enough for a pea. What might Pip put in it? Which part of the sentence helped you guess?\nA marble and a bowling ball are both round. Would they fit in the same tiny pocket?\nLet’s underline the words that tell us what will fit. What do they describe?",
+    "synthetic_transcript": "a full-size football because it is round."
+  },
+  {
+    "teacher": "Elena",
+    "round": 2,
+    "attempt": "It proves it because peas are green",
+    "before_f25fda9": "The next line says “Something round and green rolled out.” Is that proof it was a pea?\nSuppose a tiny green bead rolled out. Would that also fit the words “round and green”?",
+    "after": "The next line says “Something round and green rolled out.” Is that proof it was a pea?\nLet’s give a green marble a part in our story. Which words in that line would rule it out?\nSuppose a tiny green bead rolled out. Would that also fit the words “round and green”?"
+  }
+]

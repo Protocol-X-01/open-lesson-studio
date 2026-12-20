@@ -4,14 +4,14 @@
 
 [All subjects](../subjects.md) · [Reading shelf](../reading.md)
 
-- [undefined · Fix a dripping tap](#course-adult)
-- [undefined · Hang a shelf safely](#course-adult-hang-a-shelf-safely)
-- [undefined · Paint a room well](#course-adult-paint-a-room-well)
+- [Adult &amp; community · Fix a dripping tap](#course-adult)
+- [Adult &amp; community · Hang a shelf safely](#course-adult-hang-a-shelf-safely)
+- [Adult &amp; community · Paint a room well](#course-adult-paint-a-room-well)
 
 ![DIY and home maintenance subject illustration](../images/subjects/diy-and-home-maintenance-art.svg)
 
 <a name="course-adult"></a>
-## undefined · Fix a dripping tap
+## Adult & community · Fix a dripping tap
 
 <a name="course-adult-lesson-1"></a>
 ### 1. Isolate water and power first
@@ -62,7 +62,7 @@ The order reverses dismantling exactly, and the test covers every disturbed join
 </details>
 
 <a name="course-adult-hang-a-shelf-safely"></a>
-## undefined · Hang a shelf safely
+## Adult & community · Hang a shelf safely
 
 <a name="course-adult-hang-a-shelf-safely-lesson-1"></a>
 ### 1. Find what is behind the wall
@@ -113,7 +113,7 @@ Bit size matches the fixing, depth is stopped, dust is captured, and the stop ru
 </details>
 
 <a name="course-adult-paint-a-room-well"></a>
-## undefined · Paint a room well
+## Adult & community · Paint a room well
 
 <a name="course-adult-paint-a-room-well-lesson-1"></a>
 ### 1. Preparation is the paint job

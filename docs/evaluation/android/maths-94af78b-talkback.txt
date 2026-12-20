@@ -1,0 +1,35 @@
+TAB
+TAB
+TAB
+TAB school-courses school-courses
+ENTER school-courses
+TAB school-courses
+TAB button
+TAB button
+TAB button
+TAB
+TAB button
+TAB button
+TAB button
+TAB button
+TAB
+TAB button
+TAB button
+TAB button
+TAB button
+TAB button
+TAB
+TAB
+TAB button
+TAB button
+TAB course-teacher course-teacher button
+ENTER
+TAB check-my-method check-my-method button
+TAB function-table-label function-table-label button
+ENTER function-table-prompt
+TAB function-table-answer function-table-answer button
+TAB function-table-alternative function-table-alternative button
+ENTER function-table-clue function-table-prompt
+TAB function-table-answer function-table-answer button
+ENTER function-table-reason
+TalkBack requested the table question, the retry clue and the corrected explanation.

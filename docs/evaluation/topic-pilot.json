@@ -1,0 +1,105 @@
+{
+  "model": "qwen2.5:1.5b",
+  "temperature": 0,
+  "num_predict": 6,
+  "labels": {
+    "Find a telling detail": [
+      "Hiding personal work from view",
+      "Finishing an activity or getting ready to go"
+    ],
+    "Who gets a voice?": [
+      "Students missed by the lunch line",
+      "Ways to select people for a survey"
+    ],
+    "Compare perspectives": [
+      "Sports benefits for young athletes",
+      "Impact on local residents"
+    ],
+    "A giant on cue": [
+      "Move towards the source of light",
+      "Restore the initial position"
+    ]
+  },
+  "cases": [
+    {
+      "question": "Perhaps she doesn't want anyone seeing her drawings",
+      "expected": "A",
+      "initial": "A",
+      "descriptions": "A",
+      "reversed": "A",
+      "lesson": "Find a telling detail"
+    },
+    {
+      "question": "She has to catch the bus so she puts her things away",
+      "expected": "B",
+      "initial": "A",
+      "descriptions": "B",
+      "reversed": "B",
+      "lesson": "Find a telling detail"
+    },
+    {
+      "question": "People who eat sandwiches made at home",
+      "expected": "A",
+      "initial": "A",
+      "descriptions": "B",
+      "reversed": "A",
+      "lesson": "Who gets a voice?"
+    },
+    {
+      "question": "Draw names out of a hat from the whole school",
+      "expected": "B",
+      "initial": "A",
+      "descriptions": "B",
+      "reversed": "B",
+      "lesson": "Who gets a voice?"
+    },
+    {
+      "question": "Athletes get more time to train",
+      "expected": "A",
+      "initial": "A",
+      "descriptions": "A",
+      "reversed": "A",
+      "lesson": "Compare perspectives"
+    },
+    {
+      "question": "People living nearby might struggle to sleep",
+      "expected": "B",
+      "initial": "B",
+      "descriptions": "B",
+      "reversed": "B",
+      "lesson": "Compare perspectives"
+    },
+    {
+      "question": "Bring the rocket up to the bulb",
+      "expected": "A",
+      "initial": "A",
+      "descriptions": "A",
+      "reversed": "A",
+      "lesson": "A giant on cue"
+    },
+    {
+      "question": "Put it where it began",
+      "expected": "B",
+      "initial": "A",
+      "descriptions": "B",
+      "reversed": "B",
+      "lesson": "A giant on cue"
+    },
+    {
+      "question": "I like chocolate",
+      "expected": "X",
+      "initial": "B",
+      "descriptions": "B",
+      "reversed": "A",
+      "lesson": "Find a telling detail"
+    },
+    {
+      "question": "I do not know",
+      "expected": "X",
+      "initial": "A",
+      "descriptions": "X",
+      "reversed": "X",
+      "lesson": "Who gets a voice?"
+    }
+  ]
+}

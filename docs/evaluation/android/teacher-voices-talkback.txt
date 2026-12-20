@@ -1,0 +1,38 @@
+TAB
+TAB
+TAB school-courses school-courses
+ENTER school-courses
+TAB school-courses
+TAB button
+TAB button
+TAB button
+TAB
+TAB button
+TAB button
+TAB button
+TAB button
+TAB measure-us-action-0 measure-us-action-0 button
+TAB button
+TAB button
+TAB button
+TAB measure-us-action-0 measure-us-action-0 button
+TAB button
+TAB button
+TAB
+TAB
+TAB button
+TAB button
+TAB course-teacher course-teacher button
+ENTER
+TAB check-my-method check-my-method button
+TAB tile-inquiry-0 tile-inquiry-0 button
+ENTER tile-why-0 tile-why-1 tile-why-0 tile-why-1
+TAB button
+TAB tile-compare tile-compare button
+ENTER tile-maya-0 tile-maya-1 tile-maya-2 tile-daniel-0 tile-daniel-1 tile-maya-0 tile-maya-1 tile-maya-2 tile-daniel-0 tile-daniel-1
+TAB button
+TAB button
+TAB check-my-method check-my-method button
+TAB tile-return chart-return tile-return chart-return button
+ENTER tile-original-0 tile-original-1 tile-original-2 tile-original-0 tile-original-1 tile-original-2
+TalkBack requested both named teacher prompts and the original problem.

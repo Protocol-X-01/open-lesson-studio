@@ -6,7 +6,11 @@
 
 - [Key Stage 1 · Give a floor robot clear steps](#course-ks1)
 - [Key Stage 2 · Program a score counter](#course-ks2)
+- [England · Year 4 · Investigate the search desk](#course-ks2-year-4-investigate-the-search-desk)
+- [US · California · Grade 4 · Redesign an AI trail guide](#course-ks2-grade-4-redesign-an-ai-trail-guide)
 - [Key Stage 3 · Represent pictures with bits](#course-ks3)
+- [England · Program a museum display](#course-ks3-program-a-museum-display)
+- [US · California · Audit a bike counter](#course-ks3-audit-a-bike-counter)
 - [GCSE / Key Stage 4 · Measure an algorithm’s work](#course-ks4)
 - [GCSE / Key Stage 4 · Trace programs and represent data](#course-ks4-trace-programs-and-represent-data)
 - [Post-16 · Bytes to petabytes](#course-post16)
@@ -135,6 +139,418 @@ Try nine for locked, ten for unlocked and eleven for unlocked. Ten checks the ex
 
 </details>
 
+<a name="course-ks2-year-4-investigate-the-search-desk"></a>
+## England · Year 4 · Investigate the search desk
+
+Key Stage 2 computing · search terms, ranking and evaluating digital information
+
+<a name="course-ks2-year-4-investigate-the-search-desk-lesson-1"></a>
+### 1. A better search
+
+Our pretend archive finds titles containing every word you type, in any order. It holds three titles. River walk. Canal walk. River fish guide.
+
+**Try it**
+
+Which two words together find the walk by the river and exclude both other titles?
+
+- Canal walk
+- River fish
+- River walk
+
+<details>
+<summary>Give me a hint</summary>
+
+Cross out every title missing either of your chosen words.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+River walk. Both words occur in the first title. The fish guide lacks “walk” and the canal walk lacks “river”.
+
+</details>
+
+**Explain your thinking**
+
+Make a fourth title that would also match your search.
+
+**Try it in a new situation**
+
+The titles are “Bat wing shapes”, “Cricket bat sizes” and “Bird wing shapes”. Find two words that together select only the bat animal title. Explain why one word alone might fail.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+“Bat wing” keeps Bat wing shapes. Bat alone also matches cricket equipment. Wing alone also matches birds.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — With the titles “River bank plants”, “Bank opening hours” and “River bridge”, the word river alone finds just the plant title.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Only the plant title uses river
+- Two titles contain river
+
+<details>
+<summary>Give me a clue</summary>
+
+Put a mark beside each title that contains the search word.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Two titles contain river
+
+Both the plants and the bridge titles contain river. Requiring bank as well selects just the plant title in this collection.
+
+</details>
+
+<a name="course-ks2-year-4-investigate-the-search-desk-lesson-2"></a>
+### 2. Who comes first?
+
+Our pretend search desk has two results for garden birds. A shop page has 90 visits and was updated in May. A bird club page has 20 visits and was updated in June of the same year. A ranking rule decides which comes first.
+
+**Try it**
+
+The shop is first when we sort by most visits. Which page comes first if we change the rule to newest update?
+
+- The bird club page
+- The shop page
+- They tie
+
+<details>
+<summary>Give me a hint</summary>
+
+Write the two months in calendar order.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+The bird club page. June comes after May in the same year, so its update is newer.
+
+</details>
+
+**Explain your thinking**
+
+Invent a rule that puts the shop first again.
+
+**Try it in a new situation**
+
+A film page has 80 visits and a March update. A museum page has 30 visits and an April update in the same year. Rank them by visits, then by newest update. Does either order settle which story is true?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Most visits puts the film first. Newest puts the museum first. Neither rule checks the story against evidence.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — The top result in a list sorted by visits must have the most reliable information.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Being first proves the page was fact-checked
+- Visits measure attention, so check the evidence separately
+
+<details>
+<summary>Give me a clue</summary>
+
+Could a funny mistake be shared many times?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Visits measure attention, so check the evidence separately
+
+A visit count records page traffic. It tells us nothing about who checked a claim. Compare the claim with a reliable record.
+
+</details>
+
+<a name="course-ks2-year-4-investigate-the-search-desk-lesson-3"></a>
+### 3. Check the AI bulletin
+
+A fictional park notice says, “Pond walk on Saturday at ten. Bring a pencil.” An AI summary says, “The pond walk starts at ten on Saturday. Pencils are provided.” Even a smooth sentence can change a detail.
+
+**Try it**
+
+Which part of the summary should you challenge before telling your group?
+
+- Pencils are provided
+- The start is at ten
+- The walk is on Saturday
+
+<details>
+<summary>Give me a hint</summary>
+
+Compare what each text says about equipment.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Pencils are provided. The notice asks you to bring one. It never promises that pencils will be supplied.
+
+</details>
+
+**Explain your thinking**
+
+Rewrite the bulletin so a friend knows what to pack.
+
+**Try it in a new situation**
+
+A club note says “Meet in the hall at three. Bring a book.” An AI says “Meet at three. Free books for everyone.” What can you keep and what would you correct?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Three is supported. The note does not offer free books. I would say “Meet in the hall at three and bring a book.”
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — The notice says “Tuesday chess club. Bring a board.” A summary says “Chess club is on Tuesday.” The summary is accurate but incomplete.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- It preserves the day and leaves out what to bring
+- Leaving out a detail makes the day false
+
+<details>
+<summary>Give me a clue</summary>
+
+Underline the words that support the day. Then look for the instruction.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+It preserves the day and leaves out what to bring
+
+Tuesday is supported by the notice. A useful reminder should also include the board. Missing information and invented information need different corrections.
+
+</details>
+
+<a name="course-ks2-grade-4-redesign-an-ai-trail-guide"></a>
+## US · California · Grade 4 · Redesign an AI trail guide
+
+3-5.IC.21 · propose improvements for access and usability
+
+<a name="course-ks2-grade-4-redesign-an-ai-trail-guide-lesson-1"></a>
+### 1. The silent trail
+
+A pretend AI trail guide speaks the next direction. A visitor who cannot hear the guide wants to follow the trail independently. Start with what the visitor needs to do.
+
+**Try it**
+
+The guide says, “Turn left at the oak.” Which change would communicate the same instruction without sound?
+
+- Display a picture of an oak alone
+- Make the voice louder
+- Show “Turn left at the oak” on screen
+
+<details>
+<summary>Give me a hint</summary>
+
+Check for two pieces of information, the action and the landmark.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Show “Turn left at the oak” on screen. The written direction keeps both the turn and the landmark available without audio.
+
+</details>
+
+**Explain your thinking**
+
+What option could you keep for a visitor who prefers to listen?
+
+**Try it in a new situation**
+
+A bird game plays a call twice to tell players to tap twice. How could someone play with sound off? Describe the cue and a way to check it.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Show two pulses with the words “Tap twice”. Ask a partner to mute the game and show what they would do without a spoken hint.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — A game uses a bell to signal a turn. Adding a visible turn marker can help when sound is off.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- No, the only solution is a louder bell
+- Yes, the marker gives the same cue visually
+
+<details>
+<summary>Give me a clue</summary>
+
+Mute the device. What can still change when your turn starts?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Yes, the marker gives the same cue visually
+
+A visible marker can identify the active player without sound. Ask players to take turns with audio muted and watch for missed turns.
+
+</details>
+
+<a name="course-ks2-grade-4-redesign-an-ai-trail-guide-lesson-2"></a>
+### 2. A moving target
+
+A trail app makes visitors drag an animal picture onto a small map pin. A visitor can use a keyboard but finds dragging difficult. A new way to play should still let the visitor decide where the animal belongs.
+
+**Try it**
+
+Which redesign lets the visitor make the same decision using a keyboard?
+
+- Have the app choose the correct pin
+- Let the visitor choose a pin with arrow keys and confirm with Enter
+- Make the pin bigger but still require dragging
+
+<details>
+<summary>Give me a hint</summary>
+
+Imagine that the mouse and touch screen are unavailable.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Let the visitor choose a pin with arrow keys and confirm with Enter. The visitor still decides which location to use and can complete the task without dragging.
+
+</details>
+
+**Explain your thinking**
+
+How will a visitor know which pin is selected before pressing Enter?
+
+**Try it in a new situation**
+
+A sorting game asks players to drag leaves into one of two baskets. Propose a way to choose and confirm a basket without dragging. How will the player know which basket is active?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Use the arrow keys to move a thick outline between baskets. Show the basket name beside it. Enter puts the leaf in the selected basket.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — A game replaces dragging with arrow keys but never shows which item is selected. Keyboard access is now complete.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Moving with arrows guarantees players know the selection
+- Players still need to identify the current selection
+
+<details>
+<summary>Give me a clue</summary>
+
+After pressing an arrow twice, how would you check where you landed?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Players still need to identify the current selection
+
+A clear focus outline and an announced label can tell players what is selected. Test movement and confirmation without using a pointer.
+
+</details>
+
+<a name="course-ks2-grade-4-redesign-an-ai-trail-guide-lesson-3"></a>
+### 3. Test the guide together
+
+An AI guide displays each clue for five seconds and then hides it. One reader needs more time. Another wants to move ahead quickly. You can sketch a new control and ask a partner to try it.
+
+**Try it**
+
+Which change lets both readers control the pace?
+
+- Always hide the clue after ten seconds
+- Keep the clue visible until the reader selects Next
+- Let the AI guess when everyone is ready
+
+<details>
+<summary>Give me a hint</summary>
+
+Give each reader a way to signal that they are ready.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Keep the clue visible until the reader selects Next. Each reader chooses when to move on. A longer fixed timer could still rush one reader and delay another.
+
+</details>
+
+**Explain your thinking**
+
+Sketch a Back button too. When would it help?
+
+**Try it in a new situation**
+
+An AI museum guide starts the next exhibit automatically. One visitor wants to repeat a clue. Another wants to skip ahead. Sketch two controls and plan a test with a partner.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Draw Replay and Next. Ask a partner to hear the same clue twice and then move on. Watch which buttons they choose without coaching. Ask what was unclear.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — A guide has replay and skip buttons. Watching a partner try both without coaching can reveal a confusing label.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- No, the buttons being present proves they are easy to find
+- Yes, watch where the partner hesitates or chooses differently
+
+<details>
+<summary>Give me a clue</summary>
+
+What might a visitor do if the button names were unclear?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Yes, watch where the partner hesitates or chooses differently
+
+A wrong first choice or a pause can suggest a problem. Ask what the visitor expected before changing the label and testing it again.
+
+</details>
+
 <a name="course-ks3"></a>
 ## Key Stage 3 · Represent pictures with bits
 
@@ -183,6 +599,610 @@ A 16-by-8 bitmap uses two bits per pixel. How many bytes of raw pixel data are n
 <summary>Check your thinking</summary>
 
 There are 128 pixels, so 256 bits are needed. Dividing by eight gives 32 bytes before any header or compression.
+
+</details>
+
+<a name="course-ks3-program-a-museum-display"></a>
+## England · Program a museum display
+
+Key Stage 3 computing · binary representation, conversion and addition
+
+<a name="course-ks3-program-a-museum-display-lesson-1"></a>
+### 1. Read a light panel
+
+A museum uses four lights to show a number in binary. From left to right the lights are worth eight, four, two and one. Each light that is on adds its value to the total. A light that is off adds zero. For instance, lighting only the two middle lamps gives six.
+
+**Try it**
+
+The lights show one, zero, one, one. What decimal number is on the panel?
+
+- 11
+- 13
+- 3
+
+<details>
+<summary>Give me a hint</summary>
+
+Write each weight above its light before you start.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+11. The first, third and fourth lights contribute eight, two and one. Together they make eleven.
+
+</details>
+
+**Explain your thinking**
+
+Light just two lamps. How many different totals can you make?
+
+**Try it in a new situation**
+
+A sign shows 0110. An AI says swapping the leftmost and rightmost digits always changes the value. Test that claim, then give a pattern where a swap does matter.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Both ends of 0110 are zero, so swapping them leaves six. In 0001 the ends differ. Swapping gives 1000, which is eight instead of one.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — The patterns 1000 and 0010 are worth the same because each has one lit lamp.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- The count of lit lamps decides the value
+- The lit positions have different weights
+
+<details>
+<summary>Give me a clue</summary>
+
+Compare where the lone one sits.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+The lit positions have different weights
+
+The leftmost light contributes eight and the third contributes two.
+
+</details>
+
+**Make a prediction**
+
+A sign changes from 0101 to 0110. How does its value change?
+
+- It rises by one
+- It stays the same
+
+<details>
+<summary>Give me a clue</summary>
+
+Ignore the two positions that did not change. What value went out and what came on?
+
+</details>
+
+What happened in the two rightmost positions?
+
+- A one replaced a two
+- A two replaced a one
+
+<details>
+<summary>Check your prediction</summary>
+
+It rises by one
+
+A two replaced a one
+
+The rightmost position turns off while its neighbour turns on.
+
+The four stays lit. Trading a one for a two raises the total from five to six.
+
+</details>
+
+<a name="course-ks3-program-a-museum-display-lesson-2"></a>
+### 2. Build a ticket code
+
+A printer needs a four bit code. The columns are worth eight, four, two and one. Start with the largest value that fits and subtract it. For nine, take eight and one. Keep a zero in every unused column.
+
+**Try it**
+
+Which four bit pattern represents thirteen?
+
+- 1011
+- 1101
+- 1110
+
+<details>
+<summary>Give me a hint</summary>
+
+After taking the largest value, compare the remainder with the next column.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+1101. Thirteen uses eight and four with one left. Skip the two and include the one.
+
+</details>
+
+**Explain your thinking**
+
+Can a different four bit pattern make the same value? Explain your answer.
+
+**Try it in a new situation**
+
+A ticket machine has four lamps. Can it label every ticket from 0 through 16 with a different code? Explain a change that would make it work.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+All four on give 8 + 4 + 2 + 1 = 15. There are sixteen patterns for seventeen tickets. A fifth lamp worth sixteen lets 10000 stand for 16.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — A three bit display can show the number eight because it has eight patterns.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- The last pattern means eight
+- Zero uses one of those patterns
+
+<details>
+<summary>Give me a clue</summary>
+
+List the patterns starting with all lamps off.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Zero uses one of those patterns
+
+Three positions have weights four, two and one. All on gives seven, and zero has its own code.
+
+</details>
+
+**Make a prediction**
+
+A display must label seats 1 to 8. You may use any pattern, even 000. Can three lights give each seat a unique label?
+
+- No, eight always needs four lights
+- Yes, with a code key
+
+<details>
+<summary>Give me a clue</summary>
+
+Must the pattern mean the seat number in ordinary binary, or could a key give it a different meaning?
+
+</details>
+
+What could the usher do with the all-off pattern?
+
+- Discard it because it means zero
+- Put it on the key as a seat label
+
+<details>
+<summary>Check your prediction</summary>
+
+Yes, with a code key
+
+Put it on the key as a seat label
+
+The key can assign a meaning to every pattern.
+
+A key could assign 000 to seat 1 and 111 to seat 8, using every pattern once. Writing eight as a binary number still takes four bits.
+
+</details>
+
+<a name="course-ks3-program-a-museum-display-lesson-3"></a>
+### 3. Carry to the next light
+
+A score panel adds binary numbers. Start at the right. Two ones in a column make one of the next weight, so write zero and carry one. Three ones make a pair to carry and a single one to keep.
+
+**Try it**
+
+Add the binary patterns zero one one one and zero zero zero one. Which four bit result fits?
+
+- 0110
+- 1000
+- 1111
+
+<details>
+<summary>Give me a hint</summary>
+
+Start with the ones. After each pair, mark a carry in the column on its left.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+1000. Seven plus one makes eight. Each of the three rightmost columns makes a pair, so the carry travels to the eights column.
+
+</details>
+
+**Explain your thinking**
+
+Invent an addition in which a carry stops after one column.
+
+**Try it in a new situation**
+
+A four bit scoreboard shows 1110. It gains 0011 points. A simulator keeps only the last four bits. What does it show and what information is lost?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Fourteen plus three is seventeen, or 10001. The panel shows 0001. It loses the leading one worth sixteen, so the display alone looks like one point.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — A four bit panel shows 0000 after adding one to 1111, so the true sum is zero.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- The addition produced no carry
+- The panel dropped a leading digit
+
+<details>
+<summary>Give me a clue</summary>
+
+Keep one more place than the panel can display.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+The panel dropped a leading digit
+
+The complete sum is 10000. The four visible zeroes omit the new position worth sixteen.
+
+</details>
+
+**Make a prediction**
+
+The same four lights now show 1111. You add 0010. What will the audience see?
+
+- 0001
+- 0010
+
+<details>
+<summary>Give me a clue</summary>
+
+Try adding one twice. What happens just after the lights all go out?
+
+</details>
+
+Which part of the full sum fits the panel?
+
+- The four places on the left
+- The four places on the right
+
+<details>
+<summary>Check your prediction</summary>
+
+0001
+
+The four places on the right
+
+The original lamps keep their weights when a carry goes beyond them.
+
+Fifteen plus two is seventeen. Its code is 10001, so the four lights show only 0001.
+
+</details>
+
+<a name="course-ks3-audit-a-bike-counter"></a>
+## US · California · Audit a bike counter
+
+California Grades 6–8 · data collection, transformation and representation
+
+<a name="course-ks3-audit-a-bike-counter-lesson-1"></a>
+### 1. Count a busy bike rack
+
+Our school wants to compare bike arrivals across mornings. Choose what counts before collecting data. Record each bike that enters during the same ten minute window. A snapshot of parked bikes measures something else.
+
+**Try it**
+
+Which record lets us compare arrivals on two mornings?
+
+- All bikes parked at noon
+- One entry per arrival in matching time windows
+- Ten minutes on Monday and an hour on Tuesday
+
+<details>
+<summary>Give me a hint</summary>
+
+Ask whether each record describes a new arrival or a bike already there.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+One entry per arrival in matching time windows. Keeping the same window and counting each arrival once makes the two totals comparable.
+
+</details>
+
+**Explain your thinking**
+
+What information would let a partner repeat your count?
+
+**Try it in a new situation**
+
+Practice with the gate log. Bikes arrive at 8:09, 8:10, 8:12 and 8:20. Count from 8:10 up to but excluding 8:20. Then move the start one minute earlier. How does the total change?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The first window includes 8:10 and 8:12, giving two arrivals. Starting at 8:09 adds one, giving three. The end stays excluded.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — An arrival at 9:10 belongs in both adjoining ten minute windows starting at 9:00 and 9:10, even though each window excludes its end.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Each window should count the bike
+- Only the later window includes that time
+
+<details>
+<summary>Give me a clue</summary>
+
+Which window starts at the boundary?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Only the later window includes that time
+
+The first window stops before 9:10. The next includes its start, so the arrival belongs there once.
+
+</details>
+
+**Make a prediction**
+
+A counter starts at 8:50 and stops just before 9:00. Two bikes enter at 8:59. One leaves at 9:00. How many arrivals count?
+
+- One arrival
+- Two arrivals
+
+<details>
+<summary>Give me a clue</summary>
+
+What kind of movement adds a mark to an arrivals tally?
+
+</details>
+
+What happens to an arrivals tally when a bike leaves?
+
+- Take one off the tally
+- The tally stays as it was
+
+<details>
+<summary>Check your prediction</summary>
+
+Two arrivals
+
+The tally stays as it was
+
+An arrivals tally records events, while a parking count records bikes present.
+
+Both bikes entered inside the window. Leaving changes how many bikes are parked, but it cannot undo an arrival.
+
+</details>
+
+<a name="course-ks3-audit-a-bike-counter-lesson-2"></a>
+### 2. Repair a double scan
+
+A gate scanner gives each crossing a unique event code. A retry sends the same code again. Keep the original log. In a working copy, group matching codes before counting. Two bikes can arrive in the same minute.
+
+**Try it**
+
+The log shows codes A, B, B and C. The second B is a retry of the same crossing. How many crossings do these rows represent?
+
+- 2 crossings
+- 3 crossings
+- 4 crossings
+
+<details>
+<summary>Give me a hint</summary>
+
+Make a separate mark for each code you have not seen before.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+3 crossings. The distinct codes are A, B and C. Keep one copy of B when counting crossings.
+
+</details>
+
+**Explain your thinking**
+
+What would you do if the same code came with conflicting times?
+
+**Try it in a new situation**
+
+The log shows D at 8:01, E at 8:01, E again at 8:01 and F at 8:04. Compare counting unique times with counting unique event codes. Which result should the school use?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+There are two different minutes and three different codes. Use three crossings. Grouping by minute hides a bike, while grouping by code removes the repeated E.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — Two rows with the same minute must be duplicates, even when their event codes differ.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Check the event codes before dropping a row
+- Discard every later row in that minute
+
+<details>
+<summary>Give me a clue</summary>
+
+Can two riders enter side by side?
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Check the event codes before dropping a row
+
+Separate crossings get separate codes. Equal times alone cannot identify a repeated message.
+
+</details>
+
+**Make a prediction**
+
+A log reads P at 8:01, Q at 8:01 and P at 8:02. A scanner retry can arrive late with its original code. How many crossings are recorded?
+
+- Three crossings
+- Two crossings
+
+<details>
+<summary>Give me a clue</summary>
+
+Find the two rows that share a code even though the clock changed.
+
+</details>
+
+Which detail links the first row to the last one?
+
+- The event code repeats
+- The minute repeats
+
+<details>
+<summary>Check your prediction</summary>
+
+Two crossings
+
+The event code repeats
+
+A retry can arrive later while keeping the identifier of the original crossing.
+
+P occurs twice and Q once. The later P repeats the original crossing. Counting each code once gives two crossings.
+
+</details>
+
+<a name="course-ks3-audit-a-bike-counter-lesson-3"></a>
+### 3. Publish the rack report
+
+Use a table to look up exact counts. A bar chart makes comparisons visible. Decide how many arrivals each block represents, start at zero and keep that scale for every day. Label the units so readers can recover the counts.
+
+**Try it**
+
+Monday has six arrivals and Tuesday has ten. Each block stands for two arrivals. How many blocks should Tuesday have?
+
+- 10 blocks
+- 4 blocks
+- 5 blocks
+
+<details>
+<summary>Give me a hint</summary>
+
+Build equal groups of the size shown in the key.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+5 blocks. Five equal blocks represent ten arrivals. Monday needs three of those blocks.
+
+</details>
+
+**Explain your thinking**
+
+How would you describe the difference to someone who cannot see the chart?
+
+**Try it in a new situation**
+
+Wednesday has eight arrivals and Thursday has twelve. Show both counts as bars using one arrival per block and then two per block. What changes and what stays true?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The lengths change from eight and twelve blocks to four and six. Both displays show four more arrivals on Thursday. That difference is two blocks under the second key.
+
+</details>
+
+**Check an AI claim**
+
+Fictional AI claim — A new chart has bars half as long, so only half as many bikes arrived. Its key changed from one to two arrivals per block.
+
+Which reply fits the evidence? Explain your choice to a partner.
+
+- Compare lengths without checking units
+- Read the bars with their respective keys
+
+<details>
+<summary>Give me a clue</summary>
+
+Try counting the arrivals represented by a single block in each chart.
+
+</details>
+
+<details>
+<summary>Check the evidence</summary>
+
+Read the bars with their respective keys
+
+Doubling the value of each block cancels the halving of the lengths. The same counts can produce both charts.
+
+</details>
+
+**Make a prediction**
+
+A new chart shows a red bar of four blocks worth three arrivals each and a blue bar of five blocks worth two each. Which represents more arrivals?
+
+- The blue bar
+- The red bar
+
+<details>
+<summary>Give me a clue</summary>
+
+Write an arrival count under each block before comparing the totals.
+
+</details>
+
+Which calculation gives the number of arrivals for one bar?
+
+- Multiply both block counts by the same key
+- Multiply its block count by its own key
+
+<details>
+<summary>Check your prediction</summary>
+
+The red bar
+
+Multiply its block count by its own key
+
+The key tells you how many arrivals each block represents.
+
+Red represents four groups of three, or twelve. Blue represents five groups of two, or ten. A common scale would make the comparison clearer.
 
 </details>
 
@@ -301,9 +1321,68 @@ Storage marketing uses decimal prefixes: kilobyte 10^3, megabyte 10^6, gigabyte 
 Compute how many GiB a 2 x 10^12 byte drive shows, and how many bytes a file labelled 4 GiB holds. Then explain the 7% gap in one sentence using 2^30 versus 10^9.
 
 <details>
+<summary>Give me a hint</summary>
+
+Write down how many bytes each unit represents before converting.
+
+Use the same byte total in both systems. For the percentage, which unit size is your reference?
+
+</details>
+
+**Check your method**
+
+Which is the larger unit?
+
+- One GB
+- One GiB
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Compare a single step of 1024 with a step of 1000. Repeat the same step three times.
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+One GiB
+
+A binary step uses 1024 in place of 1000. Three steps compound the difference.
+
+</details>
+
+**Try a new example**
+
+For the same file, which count is larger?
+
+- The count in GiB
+- The count in GB
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Imagine measuring one table with short and long rulers. Which takes more ruler lengths?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+The count in GB
+
+Smaller units take more of them to measure the same file.
+
+</details>
+
+<details>
 <summary>Check your thinking</summary>
 
-2 x 10^12 / 2^30 = 1862.6 GiB; 4 GiB = 4 x 2^30 = 4.295 x 10^9 bytes. The gap is (2^30 - 10^9)/10^9 = 7.4%, because binary prefixes grow by 1024 and decimal by 1000.
+A GiB holds 1 073 741 824 bytes. Divide 2 × 10^12 by that number to get about 1862.6 GiB. Multiply it by four to get exactly 4 294 967 296 bytes. A GiB contains about 7.4% more bytes than a GB, so a fixed file measures about 6.9% fewer GiB than GB.
 
 </details>
 
@@ -317,25 +1396,143 @@ Media size is rate times time: video at 25 megabits per second for two hours is 
 Compute the size of a 90-minute film at 8 megabits per second and of a 3-minute song at 320 kilobits per second, in bytes and in GB/MB. Then state how many such songs fit on a 64 GB phone with 20 GB already used.
 
 <details>
+<summary>Give me a hint</summary>
+
+Convert the running times to seconds. Mark whether each rate uses bits or bytes.
+
+Find one song’s size in bytes. Compare it with free space in bytes and keep only whole songs.
+
+</details>
+
+**Check your method**
+
+How do you turn a bit count into a byte count?
+
+- Multiply by eight
+- Divide by eight
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Think of packing eight loose bits into each box. Will there be more boxes or more bits?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Divide by eight
+
+A byte holds eight bits. Count complete groups of eight.
+
+</details>
+
+**Try a new example**
+
+At 16 megabits per second, how many megabytes arrive in three seconds?
+
+- Forty-eight
+- Six
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Check the unit after multiplying rate by time. Does it still say bits?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Six
+
+Forty-eight is the number of megabits. Group them into bytes.
+
+</details>
+
+<details>
 <summary>Check your thinking</summary>
 
-Film: 8 x 10^6 / 8 x 5400 = 5.4 x 10^9 bytes = 5.4 GB. Song: 320 x 10^3 / 8 x 180 = 7.2 x 10^6 bytes = 7.2 MB. Free space 44 x 10^9 / 7.2 x 10^6 = about 6100 songs.
+Film size is (8 × 10^6 ÷ 8) × 5400 = 5.4 × 10^9 bytes or 5.4 GB. Song size is (320 × 10^3 ÷ 8) × 180 = 7.2 × 10^6 bytes or 7.2 MB. Divide 44 000 MB by 7.2 MB. Ignoring overhead, 6111 whole songs fit, leaving 0.8 MB.
 
 </details>
 
 <a name="course-post16-lesson-3"></a>
 ### 3. Exponential growth in data and compute
 
-Data and compute grow multiplicatively, so linear intuition fails: doubling every two years means a thousand-fold in twenty years and a million-fold in forty. Chess positions, protein folds and training sets all explode this way. When a claim says 'data doubles every year', convert it to a power of two over the stated horizon before believing any storage plan built on today's numbers.
+Suppose a folder doubles in size every two years. After two years you have twice the original size. After four years you have twice that again. Draw a table with elapsed time, completed doublings and size. Check that each row doubles the previous size before extending the pattern.
 
 **Try it**
 
 A dataset is 10^12 bytes today and doubles every 2 years. Compute its size in 10 years and in 30 years as powers of ten, and state how many 2 x 10^12 byte drives the 30-year size needs.
 
 <details>
+<summary>Give me a hint</summary>
+
+Draw a timeline. Mark a tick only when a full doubling period ends.
+
+Use the number of completed periods as the exponent of two. Divide the unrounded total by drive capacity.
+
+</details>
+
+**Check your method**
+
+What goes in the exponent when a quantity doubles repeatedly?
+
+- Number of doubling periods
+- Number of years regardless of rate
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+If the period lasted a decade, would every birthday mark a doubling?
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Number of doubling periods
+
+A year only counts as a doubling if that is the period.
+
+</details>
+
+**Try a new example**
+
+A file doubles every three years. After nine years what is the growth factor?
+
+- Six
+- Eight
+
+Explain your choice in your own words.
+
+<details>
+<summary>Give me a clue</summary>
+
+Draw a tick every three years. Start with one copy and double at each tick.
+
+</details>
+
+<details>
+<summary>Compare your reasoning</summary>
+
+Eight
+
+Three periods give two times two times two.
+
+</details>
+
+<details>
 <summary>Check your thinking</summary>
 
-10 years = 5 doublings = 32 x 10^12 = 3.2 x 10^13 bytes; 30 years = 15 doublings = 32768 x 10^12 = 3.28 x 10^16 bytes, about 16 400 drives of 2 x 10^12 bytes. The million-fold intuition is confirmed: 2^15 is about 3.3 x 10^4, not a million; a million-fold needs 40 years (2^20).
+Ten years give five doublings, so the size is 2^5 × 10^12 = 3.2 × 10^13 bytes. Thirty years give fifteen doublings and 2^15 × 10^12 = 3.2768 × 10^16 bytes. Divide 32 768 by two to get exactly 16 384 drives assuming all capacity is usable. Reaching a million times the original size would take twenty doublings or forty years.
 
 </details>
 

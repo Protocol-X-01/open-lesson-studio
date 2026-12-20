@@ -142,6 +142,7 @@
         cleanChecks: Object.fromEntries(cleanChecks), keptQuestion, lessons: records,
         welcomeDone, ageBand, library: window.studioLibrary.snapshot()
       }));
+      window.studioReview.saved();
       saveStatus.textContent = 'Saved your place and written reflections in this browser.';
     } catch (error) {
       saveStatus.textContent = error.name === 'NotebookConflict' ? error.message
@@ -449,13 +450,13 @@
   byId('clear-progress')?.addEventListener('click', () => {
     try {
       notebooks.clear();
+      window.studioReview.restore(null);
       saveStatus.textContent = 'Cleared the saved copy from this browser. Your open lesson is still available.';
     } catch (error) {
       saveStatus.textContent = error.name === 'NotebookConflict' ? error.message
         : 'This browser did not allow the saved copy to be cleared.';
     }
   });
-  byId('print-lesson')?.addEventListener('click', () => window.print());
   const revisit = byId('revisit-question');
   function showKeptQuestion() {
     revisit.hidden = !keptQuestion;
@@ -507,30 +508,54 @@
   const notebookSelect = byId('welcome-notebook');
   let editingWelcome = false;
 
-  function showWelcome(editing = false, offerNotebooks = false) {
-    editingWelcome = editing;
-    ageSelect.value = ageBand;
-    byId('welcome-status').textContent = '';
+  function refreshWelcomeNotebooks(offerNotebooks) {
     let named = [];
     try { named = notebooks.list(); } catch { /* The classroom also works without storage. */ }
     returning.hidden = !offerNotebooks || !named.length;
     notebookSelect.replaceChildren(new Option('Choose a notebook', ''));
-    for (const entry of named) notebookSelect.add(new Option(entry.name, entry.key));
+    if (offerNotebooks) {
+      for (const entry of named) notebookSelect.add(notebooks.option(entry));
+    }
     if (offerNotebooks && restoredNotebook) notebookSelect.add(new Option('Shared notebook', '__shared__'));
     byId('welcome-resume').disabled = true;
+  }
+  window.addEventListener('studio:notebook-list', () => {
+    if (welcome.open && !returning.hidden) {
+      const selected = notebookSelect.selectedOptions[0];
+      refreshWelcomeNotebooks(true);
+      if (selected?.value && [...notebookSelect.options].some(option =>
+        option.value === selected.value && option.notebookToken === selected.notebookToken)) {
+        notebookSelect.value = selected.value;
+        byId('welcome-resume').disabled = false;
+      } else if (selected?.value) {
+        byId('welcome-status').textContent = 'That notebook has changed. Please choose again.';
+      }
+    }
+  });
+  function showWelcome(editing = false, offerNotebooks = false) {
+    editingWelcome = editing;
+    ageSelect.value = ageBand;
+    byId('welcome-status').textContent = '';
+    refreshWelcomeNotebooks(offerNotebooks);
     if (!welcome.open) welcome.showModal();
   }
 
   function finishWelcome() {
     welcomeDone = true;
     if (welcome.open) welcome.close();
+    notebookSelect.replaceChildren();
+    returning.hidden = true;
     byId(editingWelcome ? 'welcome-edit' : 'classroom').focus({preventScroll:true});
   }
-  notebookSelect.addEventListener('change', () => { byId('welcome-resume').disabled = !notebookSelect.value; });
+  notebookSelect.addEventListener('change', () => {
+    byId('welcome-status').textContent = '';
+    byId('welcome-resume').disabled = !notebookSelect.value;
+  });
   byId('welcome-resume').addEventListener('click', () => {
     const key = notebookSelect.value;
     if (!key) return;
-    if (!notebooks.openFromWelcome(key === '__shared__' ? '' : key)) {
+    if (!notebooks.openFromWelcome(key === '__shared__' ? '' : key, notebookSelect.selectedOptions[0]?.notebookToken)) {
+      refreshWelcomeNotebooks(true);
       byId('welcome-status').textContent = 'This notebook could not be opened. You can choose another.';
     } else if (restoredNotebook || welcomeDone) {
       finishWelcome();
@@ -563,7 +588,7 @@
   byId('welcome-edit').addEventListener('click', () => showWelcome(true));
   window.addEventListener('studio:notebook-change', () => {
     openNotebook();
-    if (!welcome.open && !restoredNotebook && !welcomeDone) showWelcome();
+    if (welcome.open || (!restoredNotebook && !welcomeDone)) showWelcome();
   });
   openNotebook();
   let hasNamed = false;

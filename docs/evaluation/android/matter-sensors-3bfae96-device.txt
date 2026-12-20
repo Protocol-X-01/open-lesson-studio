@@ -1,0 +1,24 @@
+Selected welcome-skip
+Selected school-courses
+Selected course-path
+Selected US · California standards
+Selected course-stage
+Selected Grade 8
+Selected course-subject
+Selected Mathematics
+Selected 2. Recover the start of a sensor log
+Selected course-discuss
+Selected Read the table
+Selected Plot the readings
+Selected Trace (5, 20). Read across to 5 (Time in minutes), then up to 20 (Volume in gallons).
+Selected Back to my question
+Recover the start of a sensor log Read across to 5 (Time in minutes), then up to 20 (Volume in gallons). and the restored method question passed.
+Selected Close classroom view
+Selected 3. Compare two sensors fairly
+Selected course-discuss
+Selected Read the table
+Selected Plot the readings
+Selected Trace (4, 16). Read across to 4 (Time in minutes), then up to 16 (Volume in gallons).
+Selected Back to my question
+Compare two sensors fairly Read across to 4 (Time in minutes), then up to 16 (Volume in gallons). and the restored method question passed.
+Selected Close classroom view

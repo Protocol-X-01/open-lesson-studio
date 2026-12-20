@@ -7,21 +7,337 @@
     "lessons": [
       {
         "title": "Ten hundreds make a thousand",
-        "teach": "Counting grows by bundles: ten ones make a ten, ten tens make a hundred, and ten hundreds make a thousand. A thousand is not just a big word; it is ten hundred-stacks, or a hundred ten-stacks. Base-ten blocks make it visible: ten flat hundred squares line up into a thousand cube. Every new place to the left is ten of the place before it, which is the whole engine of our number system.",
+        "teach": "Stack ten flat squares of a hundred little cubes each. The stack makes one large cube of a thousand. Each place to the left in a whole number is worth ten times as much as the place beside it.",
         "try": "Build or draw a thousand from hundred squares, ten rods and ones. Then count aloud from 900 in tens to 1000, and from 990 in ones, saying each bundle change as it happens.",
-        "check": "Ten hundreds equal 1000, and counting 990, 991 ... 999, 1000 shows nine ones making the next ten and ten tens making the next hundred. The thousand cube holds exactly ten hundred flats."
+        "check": "Ten hundreds make 1000. At 999, adding one completes ten ones. Exchange them for a ten, exchange ten tens for a hundred, then exchange ten hundreds for a thousand.",
+        "spoken": "Imagine stacking ten flat squares. Each square holds a hundred little cubes. How many little cubes are in the stack? Draw the stack, then count from nine hundred to a thousand in tens. Start again at nine hundred and ninety and count in ones. Which bundles change when you reach a thousand?",
+        "checkpoint": {
+          "hint": "Draw a box for each place. Which box fills first as you count in ones?",
+          "nextHint": "Start at 998. Swap each full group of ten for one in the next box. Can one more cube cause several swaps?",
+          "method": {
+            "prompt": "How many tens can you trade for one hundred?",
+            "choices": [
+              "One hundred",
+              "Ten"
+            ],
+            "answer": "Ten",
+            "reason": "A hundred tens would make a thousand. Count ten rods of ten.",
+            "retry": "Draw rods of ten. How many rows make a ten by ten square?",
+            "reasoning": {
+              "idea": "Each ten is worth ten ones",
+              "misconception": "Each ten is worth one",
+              "probe": "Label one rod with the number of little cubes in it. Would ten rods hold ten cubes or more?",
+              "paraphrase": "Ten tens make a hundred"
+            }
+          },
+          "transfer": {
+            "prompt": "At 399, which places change when you add one?",
+            "choices": [
+              "Only the ones",
+              "All three"
+            ],
+            "answer": "All three",
+            "reason": "Ten ones carry into the tens. Ten tens carry into the hundreds.",
+            "retry": "Start with the ones. When a column fills, which column receives the new bundle?",
+            "reasoning": {
+              "idea": "Both the ones and tens are full",
+              "misconception": "Only the ones can carry",
+              "probe": "Build 399 from bundles. When you add one, where will you put the extra ten?",
+              "paraphrase": "The ones and tens both carry"
+            }
+          }
+        },
+        "review": {
+          "prompt": "A counter shows 599 and counts up in ones. What appears after one more click?",
+          "answer": "600",
+          "alternatives": [
+            "590",
+            "610"
+          ],
+          "hint": "Start by adding to the ones column.",
+          "explanation": "Ten ones make a ten. The ten tens then make another hundred.",
+          "reasoning": {
+            "prompt": "Which columns receive a carry?",
+            "answer": "Tens and hundreds",
+            "alternative": "Only tens",
+            "probe": "After trading ten ones for a ten, add that ten to the nine already there. Does the new bundle fit?",
+            "wording": {
+              "answer": [
+                "Both the tens and the hundreds"
+              ],
+              "alternative": [
+                "Just the tens"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A box holds 89 sticks. Add a bundle of ten. How many now?",
+            "answer": "99",
+            "alternatives": [
+              "90",
+              "189"
+            ],
+            "hint": "Which place changes when you add one ten?",
+            "explanation": "Eight tens become nine tens. The nine loose sticks stay loose.",
+            "reasoning": {
+              "prompt": "Why do the ones stay the same?",
+              "answer": "The bundle is a whole ten",
+              "alternative": "Adding always leaves ones unchanged",
+              "probe": "Try adding a single stick to 89 instead. Does it have the same effect on the ones as adding a bundle?"
+            },
+            "choiceHints": {
+              "90": "Did you add one stick or one whole bundle?",
+              "189": "Which place changes when the bundle has ten sticks rather than a hundred?"
+            }
+          },
+          "extension": {
+            "prompt": "A display counts up in ones and now reads 1 000. What was the reading one step earlier?",
+            "answer": "999",
+            "alternatives": [
+              "990",
+              "900"
+            ],
+            "hint": "Trade one thousand for hundreds, then break one hundred into tens.",
+            "explanation": "After exchanging one ten for ones, remove one. Nine hundreds, nine tens and nine ones remain.",
+            "reasoning": {
+              "prompt": "What can you exchange for ten ones?",
+              "answer": "One ten",
+              "alternative": "One hundred",
+              "probe": "Draw ten dots and circle them together. How many circles like this would fill a hundred square?"
+            },
+            "choiceHints": {
+              "990": "How many single steps would take you back up from that reading?",
+              "900": "Did you move back one unit or one whole hundred?"
+            }
+          },
+          "choiceHints": {
+            "590": "Can a click that adds one make the display smaller?",
+            "610": "How many tens can you trade for a hundred when the ones roll over?"
+          }
+        }
       },
       {
         "title": "Read and write four-digit numbers",
-        "teach": "A four-digit number names thousands, hundreds, tens and ones: 3 472 is three thousand, four hundred and seventy-two. The space or comma after the thousands is a reading aid, not a digit. Zero holds an empty place: 3 072 has no hundreds, and dropping the zero would change the number to 372. Writing the places in a grid keeps every digit honest.",
-        "try": "Write 2 058, 4 600 and 1 999 in a thousands-hundreds-tens-ones grid, then say each aloud. Roll or pick four digits and make the largest and smallest number you can, including a zero in the middle.",
-        "check": "2 058 reads two thousand and fifty-eight with zero hundreds; 4 600 reads four thousand six hundred with zero tens and ones. Largest and smallest arrangements place the biggest digit leftmost and smallest leftmost respectively."
+        "teach": "The digits in 3 472 stand for three thousands, four hundreds, seven tens and two ones. Read it as three thousand, four hundred and seventy-two. In 3 072 the zero holds the hundreds place. Remove it and 372 is a different number.",
+        "try": "Write 2 058, 4 600 and 1 999 in a place-value grid and read them aloud. Then use 0, 2, 5 and 8 exactly once each to make the largest and smallest four-digit numbers.",
+        "check": "2 058 is two thousand and fifty-eight. 4 600 is four thousand six hundred. 1 999 is one thousand nine hundred and ninety-nine. The largest arrangement is 8 520. Start the smallest with 2, the smallest non-zero digit. Put 0 next, then 5 and 8, to make 2 058.",
+        "spoken": "Draw four columns for thousands, hundreds, tens and ones. Write the digits three, zero, seven, two. Read that as three thousand and seventy-two. The zero holds the hundreds place. Now try two thousand and fifty-eight, four thousand six hundred, and one thousand nine hundred and ninety-nine. Then rearrange zero, two, five and eight. Use every digit once. What are the largest and smallest four-digit numbers you can make?",
+        "checkpoint": {
+          "hint": "Pick the thousands digit first. What happens if it is zero?",
+          "nextHint": "Try swapping two neighbours. Which place decides whether the number grows?",
+          "method": {
+            "prompt": "Can 0631 be a four-digit whole number in ordinary notation?",
+            "choices": [
+              "No",
+              "Yes"
+            ],
+            "answer": "No",
+            "reason": "A leading zero adds no thousands. The value is 631.",
+            "retry": "Cover the first zero. Has the value changed?",
+            "reasoning": {
+              "idea": "A leading zero adds no value",
+              "misconception": "Every written digit makes a number bigger",
+              "probe": "Write 7 and 07 on two price tags. Would you pay more for the second?",
+              "paraphrase": "The zero at the start doesn't count"
+            }
+          },
+          "transfer": {
+            "prompt": "Which is smaller using the same digits?",
+            "choices": [
+              "1306",
+              "1036"
+            ],
+            "answer": "1036",
+            "reason": "Both have one thousand. Compare the hundreds before the tens.",
+            "retry": "Both begin with one thousand. Which column differs first?",
+            "reasoning": {
+              "idea": "Zero hundreds is less than three hundreds",
+              "misconception": "The smaller last digit decides",
+              "probe": "Hide the last two digits of each number. Can any pair of final digits overturn the gap you see?",
+              "paraphrase": "There are no hundreds in 1036"
+            }
+          }
+        },
+        "review": {
+          "prompt": "Use 6, 1, 0 and 4 once each. What is the smallest four-digit number?",
+          "answer": "1 046",
+          "alternatives": [
+            "1 406",
+            "0146"
+          ],
+          "hint": "Choose a non-zero digit for the first place.",
+          "explanation": "Start with 1, put zero in hundreds and put the smaller remaining digit in tens.",
+          "reasoning": {
+            "prompt": "Why leave zero out of the first place?",
+            "answer": "It would leave only three significant places",
+            "alternative": "Zero always has to go after the other digits",
+            "probe": "Compare 0146 and 1046. Cover the first digit of each. Which value changes?",
+            "wording": {
+              "answer": [
+                "A leading zero wouldn't count"
+              ],
+              "alternative": [
+                "The zero has to go at the end"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "Which number has six thousands, three tens and no other non-zero digits?",
+            "readDigits": true,
+            "answer": "6 030",
+            "alternatives": [
+              "6 300",
+              "6 003"
+            ],
+            "hint": "Find the place where three tens belong.",
+            "explanation": "Six thousands and three tens leave empty hundreds and ones.",
+            "reasoning": {
+              "prompt": "What does the zero immediately after six hold?",
+              "answer": "The hundreds place",
+              "alternative": "The tens place",
+              "probe": "Write the place names above 6 030 from right to left. Which box sits between thousands and tens?"
+            },
+            "choiceHints": {
+              "6 300": "Is the three in the hundreds column or the tens column?",
+              "6 003": "How many places from the right should the three sit?"
+            }
+          },
+          "extension": {
+            "prompt": "Use 7, 3, 9 and 0 once each. Find the largest number.",
+            "answer": "9 730",
+            "alternatives": [
+              "9 703",
+              "7 930"
+            ],
+            "hint": "Compare the most valuable place first.",
+            "explanation": "Put the largest digit in thousands, the next in hundreds, then tens and ones.",
+            "reasoning": {
+              "prompt": "Why does swapping 7 and 3 reduce it?",
+              "answer": "Seven hundreds are worth more than seven tens",
+              "alternative": "Numbers ending in zero are always largest",
+              "probe": "Both 9 730 and 9 370 end in zero. Where do you first see a difference as you read from the left?"
+            },
+            "choiceHints": {
+              "9 703": "Could swapping the final two digits make the tens worth more?",
+              "7 930": "Which available digit would be worth most in the thousands place?"
+            }
+          },
+          "choiceHints": {
+            "1 406": "After choosing the first digit, where can you put zero to keep the hundreds small?",
+            "0146": "If you cover the leading zero, how many digits still count?"
+          }
+        }
       },
       {
         "title": "A thousand in real life",
-        "teach": "A thousand is big enough to feel: a thousand steps is roughly seven hundred metres, a thousand paperclips fills a small jar, and a thousand days is nearly three years. Estimating with thousands means choosing a sensible bundle: count a hundred seeds, then imagine ten of those piles. Bundles turn an impossible count into a multiplication.",
-        "try": "Estimate a thousand of something safe at home: count 100 grains of rice or 100 beads, then picture ten equal piles. Compare your pile's size with a jar or cup and check by filling it ten times.",
-        "check": "Ten counted hundreds fill the container, confirming the estimate method; the answer names the bundle (100) and the multiplier (10), not a guessed total."
+        "teach": "Imagine a sheet of stickers with ten rows of ten. Counting one sheet and then counting sheets is quicker than counting every sticker. This works when each sheet holds the same number.",
+        "try": "Draw a sheet of 100 stickers and sketch enough matching sheets to reach a thousand. What if each sheet held only 50 stickers?",
+        "check": "One sheet has 10 × 10 = 100 stickers. Ten sheets hold 1000. Halving the number per sheet doubles the number of sheets needed, so you need 20 sheets of 50.",
+        "spoken": "Imagine a sticker sheet with ten rows of ten. Count one sheet and then count sheets. Draw a sheet of a hundred stickers and sketch enough matching sheets to reach a thousand. What if each sheet held only fifty stickers?",
+        "checkpoint": {
+          "hint": "Sketch one full sheet. How many half sheets cover it?",
+          "nextHint": "Keep the sticker total fixed. Pair the smaller sheets and count the pairs.",
+          "method": {
+            "prompt": "If you halve the stickers per page, what happens to the page count for the same total, using full pages?",
+            "choices": [
+              "It halves",
+              "It doubles"
+            ],
+            "answer": "It doubles",
+            "reason": "Each old page now needs two pages to hold its stickers.",
+            "retry": "Imagine cutting each old page down the middle. Do you have more pieces or fewer?",
+            "reasoning": {
+              "idea": "Each page holds half as many",
+              "misconception": "Half as many stickers means half as many pages",
+              "probe": "Imagine one full page cut down the middle. Are any stickers gone? Count the pieces needed to hold them all.",
+              "paraphrase": "Two new pages replace one old page"
+            }
+          },
+          "transfer": {
+            "prompt": "How many full pages hold 240 stickers at 40 per page?",
+            "choices": [
+              "Twelve",
+              "Six"
+            ],
+            "answer": "Six",
+            "reason": "Six groups of forty make 240. Twelve would hold twice as many.",
+            "retry": "Try counting up in groups of forty until you reach the target.",
+            "reasoning": {
+              "idea": "Six times forty is two hundred and forty",
+              "misconception": "Twelve times forty is two hundred and forty",
+              "probe": "Try dividing 240 by 4 first. What still needs to change when you divide by 40 instead?",
+              "paraphrase": "6 times 40 is 240"
+            }
+          }
+        },
+        "review": {
+          "prompt": "How many full packs of 25 labels make 200 labels?",
+          "answer": "8",
+          "alternatives": [
+            "4",
+            "16"
+          ],
+          "hint": "Pair packs to make an easier bundle.",
+          "explanation": "Two packs make 50 labels. Four pairs make 200.",
+          "reasoning": {
+            "prompt": "What does 200 divided by 25 count?",
+            "answer": "Packs",
+            "alternative": "Labels per pack",
+            "probe": "Put 25 labels in an envelope. When you repeat until all the labels are used, what did you just count?",
+            "wording": {
+              "answer": [
+                "The number of packs"
+              ],
+              "alternative": [
+                "How many labels go in each pack"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "Twelve trays hold 30 seeds each. How many trays of 60 would hold the same number?",
+            "answer": "6",
+            "alternatives": [
+              "24",
+              "12"
+            ],
+            "hint": "Can the contents of two old trays fit in one new tray?",
+            "explanation": "Pair the twelve trays to make six pairs of 60 seeds.",
+            "reasoning": {
+              "prompt": "Why are fewer trays needed?",
+              "answer": "Each holds twice as many",
+              "alternative": "The number of seeds has fallen",
+              "probe": "Picture tipping pairs of small trays into bigger trays without losing a seed. What changed?"
+            },
+            "choiceHints": {
+              "24": "If each tray holds more seeds, would you need more trays for the same seeds?",
+              "12": "How many old trays could you empty into one new tray?"
+            }
+          },
+          "extension": {
+            "prompt": "A printer makes 80 badges per sheet. How many sheets are needed for 410 badges?",
+            "answer": "6",
+            "alternatives": [
+              "5",
+              "4"
+            ],
+            "hint": "Check whether the last sheet needs to be full.",
+            "explanation": "Five sheets give 400 badges. Ten more need part of a sixth sheet.",
+            "reasoning": {
+              "prompt": "Why round up here?",
+              "answer": "Any shortfall needs another sheet",
+              "alternative": "Every division result rounds up",
+              "probe": "Would 400 badges at 80 per sheet need a spare sheet? What changes when ten more badges are ordered?"
+            },
+            "choiceHints": {
+              "5": "Once five sheets are full, are there badges left to print?",
+              "4": "How many badges can four sheets hold altogether?"
+            }
+          },
+          "choiceHints": {
+            "4": "What total do four groups of twenty-five give compared with the target?",
+            "16": "If four groups make a hundred, how many hundreds would sixteen groups make?"
+          }
+        }
       }
     ]
   },
@@ -35,19 +351,335 @@
         "title": "The place-value ladder to millions",
         "teach": "Places continue in threes: ones, tens, hundreds; then thousands, ten thousands, hundred thousands; then millions. One million is a thousand thousands, written 1 000 000 with six zeros. Grouping digits in threes from the right lets you read any size: each group gets its family name. 45 678 901 is forty-five million, six hundred seventy-eight thousand, nine hundred and one.",
         "try": "Write 7 006 040 and 123 456 789 in grouped form and say them aloud. Then write 'nine million, eighty thousand and six' as digits, keeping every empty place as a zero.",
-        "check": "7 006 040 reads seven million, six thousand and forty; 123 456 789 reads one hundred twenty-three million, four hundred fifty-six thousand, seven hundred eighty-nine. The written form is 9 080 006 with zeros holding the missing places."
+        "check": "7 006 040 reads seven million, six thousand and forty; 123 456 789 reads one hundred twenty-three million, four hundred fifty-six thousand, seven hundred eighty-nine. The written form is 9 080 006 with zeros holding the missing places.",
+        "spoken": "Group digits in threes from the right. Each group has a name. A million is a thousand thousands. Write seven million, six thousand and forty. Then write one hundred and twenty-three million, four hundred and fifty-six thousand, seven hundred and eighty-nine. Read both back. Can you write nine million, eighty thousand and six, keeping each empty place?",
+        "checkpoint": {
+          "hint": "Draw three boxes labelled millions, thousands and units.",
+          "nextHint": "Put three spaces in each box after the first. Which spaces are silent when you read the number?",
+          "method": {
+            "prompt": "How should five thousand appear in the thousands group after millions?",
+            "choices": [
+              "005",
+              "500"
+            ],
+            "answer": "005",
+            "reason": "The last slot in that group counts single thousands. The first counts hundreds of thousands.",
+            "retry": "Write hundreds, tens and ones above the three slots. Which slot holds a single five?",
+            "reasoning": {
+              "idea": "The five belongs in the units of thousands",
+              "misconception": "The five always goes on the left",
+              "probe": "First say the middle group without its label. Does 500 sound like five or five hundred?",
+              "paraphrase": "Five thousand is five groups of a thousand"
+            }
+          },
+          "transfer": {
+            "prompt": "Which number has two millions, nine thousands and four ones?",
+            "choices": [
+              "2 009 004",
+              "2 090 004"
+            ],
+            "answer": "2 009 004",
+            "reason": "090 stands for ninety groups of a thousand. Nine groups need 009.",
+            "retry": "Read the middle group on its own. Which group says nine?",
+            "reasoning": {
+              "idea": "The middle group is nine",
+              "misconception": "The middle group is ninety",
+              "probe": "Read only the middle three digits. How would you write nine and ninety in a three-slot box?",
+              "paraphrase": "009 means nine thousand in the middle group"
+            }
+          }
+        },
+        "review": {
+          "prompt": "Which number has four millions, six thousands, one ten and two ones?",
+          "readDigits": true,
+          "answer": "4 006 012",
+          "alternatives": [
+            "4 060 012",
+            "4 600 120"
+          ],
+          "hint": "Fill three slots in each group after millions.",
+          "explanation": "Six thousands occupy 006 and twelve units occupy 012.",
+          "reasoning": {
+            "prompt": "What does the 6 count?",
+            "answer": "Thousands",
+            "alternative": "Tens of thousands",
+            "probe": "Cover the last three places. Is the middle group 006 or 060? What is one step in that group worth?",
+            "wording": {
+              "answer": [
+                "The thousands place"
+              ],
+              "alternative": [
+                "The ten thousands place"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "How much is the 8 worth in 12 080 500?",
+            "answer": "80 000",
+            "alternatives": [
+              "8 000",
+              "800 000"
+            ],
+            "hint": "Read the middle group and give it a unit.",
+            "explanation": "The middle group is eighty thousands.",
+            "reasoning": {
+              "prompt": "Why multiply the middle group by a thousand?",
+              "answer": "Three digit places follow it",
+              "alternative": "There are three groups",
+              "probe": "Try 12 080 without the final group of three digits. How has the value of the 8 changed?"
+            },
+            "choiceHints": {
+              "8 000": "How many places lie between the eight and the units digit?",
+              "800 000": "Which digit sits at the left of the group of thousands?"
+            }
+          },
+          "extension": {
+            "prompt": "Which number is 50 million plus 70?",
+            "answer": "50 000 070",
+            "alternatives": [
+              "50 070 000",
+              "5 000 070"
+            ],
+            "hint": "Which entire group has nothing in it?",
+            "explanation": "Write 50 for millions, 000 for thousands and 070 for units.",
+            "reasoning": {
+              "prompt": "Why keep the middle zeros?",
+              "answer": "They keep 50 in the millions group",
+              "alternative": "Zero groups can always be dropped",
+              "probe": "Compare 50 000 070 with 50 070. How many places did the 5 move?"
+            },
+            "choiceHints": {
+              "50 070 000": "Does the seven belong in the group of thousands or the final group?",
+              "5 000 070": "How many digits do you need before the two groups of three to show fifty million?"
+            }
+          },
+          "choiceHints": {
+            "4 060 012": "Where should the six sit if it counts single units of the middle group?",
+            "4 600 120": "Check the final group. Where should the two ones go?"
+          }
+        }
       },
       {
         "title": "Compare and order large numbers",
-        "teach": "Compare by places, not by how long a number looks: more digits means larger, and with equal digits compare left to right until they differ. So 999 999 is smaller than 1 000 000 even though it is all nines, and 2 010 000 beats 2 009 999 at the ten-thousands place. Ordering a set means repeating that leftmost-difference test, not guessing from the leading digit alone.",
-        "try": "Order 999 999, 1 000 001, 1 000 010, 9 999 999 and 10 000 000 from smallest to largest. Then make two different numbers with the same digits 1, 1, 0, 0, 0, 0, 0 whose difference is as small as possible.",
-        "check": "Order: 999 999 < 1 000 001 < 1 000 010 < 9 999 999 < 10 000 000. With digits 1, 1, 0, 0, 0, 0, 0 the closest distinct pair is 1 000 001 and 1 000 010, differing by 9. State your pair and difference explicitly."
+        "teach": "Compare whole numbers written without leading zeros. More digits means a larger number. When both have the same number of digits, move from left to right until you find the first difference. For example, 2 010 000 beats 2 009 999 at the ten-thousands place.",
+        "try": "Order 999 999, 1 000 001, 1 000 010, 9 999 999 and 10 000 000 from smallest to largest. Then make two different seven-digit numbers with the same digits 1, 1, 0, 0, 0, 0, 0 whose difference is as small as possible.",
+        "check": "999 999 < 1 000 001 < 1 000 010 < 9 999 999 < 10 000 000. Each seven-digit arrangement starts with a 1. The other 1 can contribute 1, 10, 100 or a higher power of ten. The closest two contributions are 1 and 10, so 1 000 001 and 1 000 010 differ by 9.",
+        "spoken": "For whole numbers written without leading zeros, compare the number of digits. If the lengths match, compare digits from left to right. Stop at the first difference. Put the five numbers on screen in order. Then use two ones and five zeros to make two different seven-digit numbers. How small can you make the difference?",
+        "checkpoint": {
+          "hint": "Line up the units. Compare from the highest place where the digits differ.",
+          "nextHint": "Fix the leading digit. List the values the other non-zero digit can contribute. Compare neighbouring gaps.",
+          "method": {
+            "prompt": "Which is greater?",
+            "choices": [
+              "80 999",
+              "81 002"
+            ],
+            "answer": "81 002",
+            "reason": "The thousands place decides before the three nines matter.",
+            "retry": "Cover the final three digits of both numbers. Is there already a difference?",
+            "reasoning": {
+              "idea": "The thousands digit is bigger",
+              "misconception": "The last three digits are bigger",
+              "probe": "Try adding one to 80 999. Does even that reach 81 002?",
+              "paraphrase": "81 thousand is more than 80 thousand"
+            }
+          },
+          "transfer": {
+            "prompt": "Move a single 1 from ones to tens. How much does the number grow?",
+            "choices": [
+              "Ten",
+              "Nine"
+            ],
+            "answer": "Nine",
+            "reason": "You gain ten but lose the original one.",
+            "retry": "Imagine swapping a single coin worth one for a coin worth ten. What did you give up?",
+            "reasoning": {
+              "idea": "I lose the original one",
+              "misconception": "I just add ten",
+              "probe": "Use a coin worth one and swap it for a ten. Is the old coin still in your hand?",
+              "paraphrase": "Ten minus one is nine"
+            }
+          }
+        },
+        "review": {
+          "prompt": "Which is largest?",
+          "answer": "2 090 001",
+          "alternatives": [
+            "2 009 999",
+            "2 089 999"
+          ],
+          "hint": "Cover the last three digits and compare the remaining groups.",
+          "explanation": "All have two million. Ninety thousand beats eighty-nine thousand and nine thousand even with the last three digits.",
+          "reasoning": {
+            "prompt": "Which place first separates the two largest?",
+            "answer": "Ten thousands",
+            "alternative": "Hundreds",
+            "probe": "Write 2 090 001 above 2 089 999. Cover matching digits from the left. Where do you stop?",
+            "wording": {
+              "answer": [
+                "The ten thousands place"
+              ],
+              "alternative": [
+                "The hundreds place"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "What is the gap between 700 009 and 700 090?",
+            "answer": "81",
+            "alternatives": [
+              "9",
+              "90"
+            ],
+            "hint": "Remove the same seven hundred thousand from both.",
+            "explanation": "The remaining difference is 90 minus 9, which is 81.",
+            "reasoning": {
+              "prompt": "Why can we remove a common amount?",
+              "answer": "Both points shift equally",
+              "alternative": "Only the final digit matters",
+              "probe": "Mark 90 and 9 on a line. Slide the entire line to the right. Would you need a longer piece of string between the marks?"
+            },
+            "choiceHints": {
+              "9": "Would adding nine to the starting number reach the end?",
+              "90": "Did you start counting from the round hundred thousand or from nine above it?"
+            }
+          },
+          "extension": {
+            "prompt": "Which comes first in increasing order?",
+            "answer": "999 980",
+            "alternatives": [
+              "1 000 020",
+              "1 000 002"
+            ],
+            "hint": "Count whole-number digits before comparing the leading digits.",
+            "explanation": "Only one number has fewer than seven digits. It is below one million.",
+            "reasoning": {
+              "prompt": "Why does leading 9 lose to leading 1 here?",
+              "answer": "The 1 occupies a higher place",
+              "alternative": "Smaller leading digits always win",
+              "probe": "Compare 99 and 100, then compare 19 and 91. Does looking at the first digit alone work both times?"
+            },
+            "choiceHints": {
+              "1 000 020": "Which of the choices has yet to reach a million?",
+              "1 000 002": "Could a number with fewer digits come earlier than this one?"
+            }
+          },
+          "choiceHints": {
+            "2 009 999": "Do the groups of thousands match before you look at the final nines?",
+            "2 089 999": "What happens if you count on just one from your choice?"
+          }
+        }
       },
       {
         "title": "Round large numbers sensibly",
         "teach": "Rounding chooses the nearest bundle: to the nearest million, look at the hundred-thousands digit; 1 499 999 rounds to 1 million while 1 500 000 rounds to 2 million. Headlines round for sense, not precision: a crowd of 48 712 becomes 'about 50 thousand'. Always say what you rounded to, because 'about 50 thousand' and 'about 49 thousand' carry different claims.",
         "try": "Round 3 450 000, 3 500 000 and 3 449 999 to the nearest million and to the nearest hundred thousand. Write one headline sentence for each using 'about', naming the bundle.",
-        "check": "To nearest million: 3 million, 4 million, 3 million. To nearest hundred thousand: 3 500 000, 3 500 000, 3 400 000. Each headline names its bundle, and the half-way case 3 500 000 rounds up by convention."
+        "check": "To nearest million: 3 million, 4 million, 3 million. To nearest hundred thousand: 3 500 000, 3 500 000, 3 400 000. Each headline names its bundle, and the half-way case 3 500 000 rounds up by convention.",
+        "spoken": "Rounding means choosing the nearest bundle. To round to the nearest million, look at the hundred thousands digit. Round halfway cases up in this activity. Try three million four hundred and fifty thousand, three million five hundred thousand, and three million four hundred and forty-nine thousand nine hundred and ninety-nine. Try again to the nearest hundred thousand. Write a headline for each and name the bundle you chose.",
+        "checkpoint": {
+          "hint": "Mark neighbouring multiples of the rounding unit on a line.",
+          "nextHint": "Mark the midpoint. For these positive numbers, choose the higher multiple at a tie. Round from the original each time.",
+          "method": {
+            "prompt": "Which digit decides rounding to the nearest thousand?",
+            "choices": [
+              "Tens",
+              "Hundreds"
+            ],
+            "answer": "Hundreds",
+            "reason": "Half a thousand is five hundreds. Look immediately right of the thousands.",
+            "retry": "What place holds the midpoint between two neighbouring thousands?",
+            "reasoning": {
+              "idea": "Half a thousand is five hundred",
+              "misconception": "The last two digits decide",
+              "probe": "Compare 2 450 and 2 550. Their last two digits match. Are they on the same side of halfway?",
+              "paraphrase": "I look at the digit to the right of thousands"
+            }
+          },
+          "transfer": {
+            "prompt": "Round 6 499 directly to the nearest thousand.",
+            "choices": [
+              "7 000",
+              "6 000"
+            ],
+            "answer": "6 000",
+            "reason": "6 499 is below 6 500. Rounding to hundreds first would create a false tie.",
+            "retry": "Put a mark halfway between six and seven thousand. Which side contains 6 499?",
+            "reasoning": {
+              "idea": "It is below halfway",
+              "misconception": "I rounded to hundreds first",
+              "probe": "Mark 6 499 and 6 500 on a line. Did an intermediate rounding step put your point on the other side of the rule?",
+              "paraphrase": "6499 is less than 6500"
+            }
+          }
+        },
+        "review": {
+          "prompt": "Round 6 749 999 to the nearest hundred thousand.",
+          "answer": "6 700 000",
+          "alternatives": [
+            "6 800 000",
+            "7 000 000"
+          ],
+          "hint": "Mark the midpoint between the two nearest hundreds of thousands.",
+          "explanation": "The midpoint is 6 750 000. The number falls one short.",
+          "reasoning": {
+            "prompt": "Why avoid rounding to thousands first?",
+            "answer": "It would create a tie",
+            "alternative": "It would remove the millions digit",
+            "probe": "Try the extra rounding step. Where does 6 750 000 lie between 6 700 000 and 6 800 000?",
+            "wording": {
+              "answer": [
+                "It would put it exactly halfway"
+              ],
+              "alternative": [
+                "We would lose the millions digit"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "Round 8 500 000 to the nearest million, with halves rounded up.",
+            "answer": "9 000 000",
+            "alternatives": [
+              "8 000 000",
+              "8 600 000"
+            ],
+            "hint": "Find the distance to each neighbouring million.",
+            "explanation": "Each distance is half a million. The stated tie rule chooses the larger million.",
+            "reasoning": {
+              "prompt": "What decides the answer here?",
+              "answer": "The tie rule",
+              "alternative": "The number of trailing zeros",
+              "probe": "Compare 8 400 000 and 8 500 000. Both end with the same number of zeros. Where is the midpoint?"
+            },
+            "choiceHints": {
+              "8 000 000": "At an exact tie, which direction does the rule in the question specify?",
+              "8 600 000": "Would a whole number of millions leave anything in the hundred thousands place?"
+            }
+          },
+          "extension": {
+            "prompt": "A town has 1 251 200 residents. Round to the nearest ten thousand.",
+            "answer": "1 250 000",
+            "alternatives": [
+              "1 300 000",
+              "1 260 000"
+            ],
+            "hint": "Check the digit immediately right of ten thousands.",
+            "explanation": "The thousands digit is 1. The population is only 1 200 above 1 250 000.",
+            "reasoning": {
+              "prompt": "Which place decides this rounding?",
+              "answer": "Thousands",
+              "alternative": "Hundreds of thousands",
+              "probe": "Mark 1 250 000 and 1 260 000. How many steps of a thousand take you halfway?"
+            },
+            "choiceHints": {
+              "1 300 000": "Which digit did you keep when you rounded, and which place is it in?",
+              "1 260 000": "Is the digit just to the right of the rounding place large enough to reach halfway?"
+            }
+          },
+          "choiceHints": {
+            "6 800 000": "Where is the number compared with the halfway mark ending in fifty thousand?",
+            "7 000 000": "Which place are you rounding to, the millions or the hundred thousands?"
+          }
+        }
       }
     ]
   },
@@ -58,22 +690,337 @@
     "title": "How big is a million?",
     "lessons": [
       {
-        "title": "A million seconds is eleven days",
-        "teach": "Large numbers become real when converted into time. A million seconds is about 11.6 days; a billion seconds is about 31.7 years; a trillion seconds is about 31 700 years, longer than recorded history. The same three words that sound like neighbours on a page are separated by human lifetimes in seconds. Converting units is how you feel the gap between the bundles.",
-        "try": "Compute seconds in a day (86 400), then divide 1 000 000 by it to check the 11.6 days. Do the same for a billion using days per year (365.25) and state both answers with units.",
-        "check": "1 000 000 / 86 400 = 11.57 days; 1 000 000 000 / 86 400 / 365.25 = 31.69 years. Both answers carry units, and the billion is a thousand times the million, not 'a bit bigger'."
+        "title": "How long is a million seconds?",
+        "teach": "A day lasts 24 hours. Each hour holds 60 minutes of 60 seconds each. To compare a million seconds with a billion seconds, first express both durations in days. Use 365.25 days per year for an estimate.",
+        "try": "Find the number of seconds in a day. Estimate a million seconds in days and a billion seconds in years. How many times longer is the second duration?",
+        "check": "24 × 60 × 60 = 86 400 seconds per day. A million seconds is about 11.57 days. A billion seconds is about 11 574 days, or 31.69 years. Comparing seconds with seconds gives 1 000 000 000 ÷ 1 000 000 = 1000.",
+        "spoken": "A day lasts twenty-four hours. Each hour holds sixty minutes of sixty seconds each. Find the number of seconds in a day. How many days make a million seconds? How many years make a billion seconds? Use three hundred and sixty-five and a quarter days per year. Compare both durations in the same unit. How many times longer is the second duration?",
+        "checkpoint": {
+          "hint": "Build a chain from seconds to minutes to hours to days.",
+          "nextHint": "Write both durations in the same unit before taking their ratio.",
+          "method": {
+            "prompt": "To turn seconds into hours, what do you do with 3 600?",
+            "choices": [
+              "Multiply by it",
+              "Divide by it"
+            ],
+            "answer": "Divide by it",
+            "reason": "Count how many groups of 3 600 seconds fit.",
+            "retry": "Do you expect more hours or fewer hours than seconds?",
+            "reasoning": {
+              "idea": "An hour has 3600 seconds",
+              "misconception": "A second has 3600 hours",
+              "probe": "Imagine you started with exactly an hour in seconds. Which operation would leave one?",
+              "paraphrase": "There are 3600 seconds in an hour"
+            }
+          },
+          "transfer": {
+            "prompt": "How many hours are in 18 000 seconds?",
+            "choices": [
+              "Five",
+              "Fifty"
+            ],
+            "answer": "Five",
+            "reason": "Five groups of 3 600 give 18 000. Fifty would add an extra zero.",
+            "retry": "How many seconds are in ten hours? Is the target above or below that?",
+            "reasoning": {
+              "idea": "Five times 3600 is 18000",
+              "misconception": "Fifty times 3600 is 18000",
+              "probe": "Estimate ten hours in seconds. Is the target even that large?",
+              "paraphrase": "18000 divided by 3600 is 5"
+            }
+          }
+        },
+        "review": {
+          "prompt": "How many seconds pass in two hours and thirty minutes?",
+          "answer": "9 000",
+          "alternatives": [
+            "2 030",
+            "150"
+          ],
+          "hint": "Convert the whole duration to minutes first.",
+          "explanation": "Two hours give 120 minutes. Another 30 gives 150, each with 60 seconds.",
+          "reasoning": {
+            "prompt": "Why multiply 150 by 60?",
+            "answer": "Each minute includes 60 seconds",
+            "alternative": "Each second includes 60 minutes",
+            "probe": "Imagine watching the second hand go around once. Which hand moves forward by one mark on the minute scale?",
+            "wording": {
+              "answer": [
+                "There are sixty seconds in a minute"
+              ],
+              "alternative": [
+                "There are sixty minutes in a second"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A recorder runs for 172 800 seconds. How many full days is that?",
+            "answer": "2",
+            "alternatives": [
+              "48",
+              "20"
+            ],
+            "hint": "Count hours first and then days.",
+            "explanation": "Dividing by 3 600 gives 48 hours. Dividing by 24 gives two days.",
+            "reasoning": {
+              "prompt": "Why is 48 an intermediate result?",
+              "answer": "It counts hours",
+              "alternative": "It counts years",
+              "probe": "You have divided by 3 600. What length of time did each group of 3 600 seconds represent?"
+            },
+            "choiceHints": {
+              "48": "What does the count measure just after dividing by the seconds in an hour?",
+              "20": "How many seconds would ten full days already take?"
+            }
+          },
+          "extension": {
+            "prompt": "A timer runs for 3 million seconds and another for 12 million seconds. How many times as long does the second run?",
+            "answer": "4",
+            "alternatives": [
+              "9",
+              "36"
+            ],
+            "hint": "Compare the durations in matching units.",
+            "explanation": "Twelve million divided by three million gives four.",
+            "reasoning": {
+              "prompt": "Why can you compare 12 with 3?",
+              "answer": "Both counts use millions of seconds",
+              "alternative": "Elapsed times are always whole numbers",
+              "probe": "Try the same comparison with 12 seconds and 3 seconds. What happens to the ratio when both times are scaled equally?"
+            },
+            "choiceHints": {
+              "9": "Does the difference in millions tell you how many copies of the shorter run fit?",
+              "36": "Should you combine the two times by multiplying or count equal groups in the longer time?"
+            }
+          },
+          "choiceHints": {
+            "2 030": "Can hours and minutes be joined as digits when a minute contains sixty seconds?",
+            "150": "What unit have you reached after changing the hours into minutes?"
+          }
+        }
       },
       {
         "title": "A million things in front of you",
-        "teach": "A million grains of rice fills roughly a large bucket; a million pencil dots at one per second takes eleven and a half days of non-stop drawing; a stadium of 100 000 people needs ten full stadiums to reach a million. Choosing a familiar container and counting a small sample turns 'a million' from a word into a picture you can argue with.",
-        "try": "Count 100 grains of rice or 100 dots and measure their volume or area. Scale to a million by multiplying by 10 000, then name a container or space that size and check your scaling arithmetic.",
-        "check": "Sample times 10 000 equals the million-scale measure, and the named container is plausible for that measure; the work shows the sample count, the multiplier and the unit conversion."
+        "teach": "Suppose one hundred dots fit inside a square measuring one centimetre on each side. To estimate the space for a million dots, repeat that square without gaps. This assumes all the dots have the same spacing.",
+        "try": "How many squares would you need for a million dots? Arrange those squares into one larger square. How long would each side be?",
+        "check": "1 000 000 ÷ 100 = 10 000 squares. Arrange them in 100 rows of 100 squares. Each side measures 100 cm, or 1 m. The area is one square metre. Wider spacing would need more space.",
+        "spoken": "Imagine a square one centimetre on each side, filled with a hundred dots. Keep the spacing the same. How many such squares would hold a million dots? Arrange them into one large square without gaps. How long would each side be?",
+        "checkpoint": {
+          "hint": "Count tiles first. Which number counts dots inside one tile?",
+          "nextHint": "For a square, the number of rows equals the number of columns. Which number multiplied by itself gives the tile count?",
+          "method": {
+            "prompt": "Which tells you the side of a square made of unit tiles?",
+            "choices": [
+              "Square root of tile count",
+              "Half the tile count"
+            ],
+            "answer": "Square root of tile count",
+            "reason": "Rows times columns gives the area. Both counts must be equal.",
+            "retry": "Try a smaller square of nine tiles. Does halving nine give a whole side?",
+            "reasoning": {
+              "idea": "Rows and columns are equal",
+              "misconception": "There are two dimensions so I halve it",
+              "probe": "Try arranging sixteen tiles. If one edge took eight tiles, how many rows could you fill?",
+              "paraphrase": "The side times itself gives the tile count"
+            }
+          },
+          "transfer": {
+            "prompt": "A square uses 64 tiles each 2 cm wide. How wide is it?",
+            "choices": [
+              "16 cm",
+              "8 cm"
+            ],
+            "answer": "16 cm",
+            "reason": "Eight tiles fit across. Each contributes two centimetres.",
+            "retry": "First count tiles along one side. Is each tile one centimetre wide?",
+            "reasoning": {
+              "idea": "Each tile is two centimetres wide",
+              "misconception": "Eight tiles means eight centimetres",
+              "probe": "Mark the joins along one edge. Write 0 at the start and 2 at the first join. What comes next?",
+              "paraphrase": "8 times 2 is 16"
+            }
+          }
+        },
+        "review": {
+          "prompt": "A tile holds 25 dots. How many tiles make 2 500 dots?",
+          "answer": "100",
+          "alternatives": [
+            "10",
+            "625"
+          ],
+          "hint": "Group four tiles together and count the dots in each group.",
+          "explanation": "Four tiles give 100 dots, so 25 groups need 100 tiles.",
+          "reasoning": {
+            "prompt": "Which multiplication checks your answer?",
+            "answer": "Tiles times dots per tile",
+            "alternative": "Tiles times tiles",
+            "probe": "Imagine two tiles, each carrying 25 dots. Would multiplying the two tiles by two recover the dots?",
+            "wording": {
+              "answer": [
+                "I multiply the number of tiles by twenty five"
+              ],
+              "alternative": [
+                "I square the number of tiles"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "Arrange 225 square cards into one solid square. How many cards lie along one edge?",
+            "answer": "15",
+            "alternatives": [
+              "25",
+              "45"
+            ],
+            "hint": "Find equal row and column counts.",
+            "explanation": "Fifteen rows with fifteen cards each use 225 cards.",
+            "reasoning": {
+              "prompt": "Why must both counts match?",
+              "answer": "The shape is square",
+              "alternative": "Every rectangle has equal sides",
+              "probe": "Draw a rectangle with three rows of five tiles. Which extra condition would make its two side lengths match?"
+            },
+            "choiceHints": {
+              "25": "Would a square with twenty-five cards on each edge use too many cards?",
+              "45": "How many rows could you fill at that width, and would the sides match?"
+            }
+          },
+          "extension": {
+            "prompt": "A square has 12 rows of 12 tiles. Each tile is 3 cm wide. Find the side length.",
+            "answer": "36 cm",
+            "alternatives": [
+              "144 cm",
+              "432 cm"
+            ],
+            "hint": "Trace only the top edge.",
+            "explanation": "The edge spans twelve widths of three centimetres each.",
+            "reasoning": {
+              "prompt": "What does twelve times twelve count?",
+              "answer": "All the tiles",
+              "alternative": "Centimetres along one edge",
+              "probe": "Point to a single row. For a side length, do you need the width of each tile or the number of rows?"
+            },
+            "choiceHints": {
+              "144 cm": "Did you count every tile in the square or just the ones on one edge?",
+              "432 cm": "Would laying every tile in one line give the length of a single side?"
+            }
+          },
+          "choiceHints": {
+            "10": "How many dots are in ten tiles, and how does that compare with the target?",
+            "625": "Can you check your tile count by multiplying it by the dots per tile?"
+          }
+        }
       },
       {
-        "title": "Million, billion: not neighbours",
-        "teach": "Each step on the short-scale ladder multiplies by a thousand, so a billion is a thousand millions and a trillion is a thousand billions. People hear 'million, billion, trillion' as a gentle sequence; the reality is three jumps of a thousand each. Drawing the ladder as repeated thousand-fold jumps, or as powers of ten with exponents 6, 9, 12, keeps the true distance visible.",
+        "title": "From millions to trillions",
+        "teach": "In the short scale, a billion is a thousand millions. A trillion is a thousand billions. There are two jumps from a million to a trillion and three from a thousand to a trillion. Each jump multiplies the number by a thousand.",
         "try": "Draw the ladder from thousand to trillion with each arrow labelled 'times 1000', and write the power of ten under each name. Then answer: how many millions fit in a trillion, and show the multiplication.",
-        "check": "Ladder: 10^3, 10^6, 10^9, 10^12 with thousand-fold arrows; a trillion holds 1 000 000 millions because 10^12 / 10^6 = 10^6. The answer is a million millions, not a thousand."
+        "check": "Ladder: 10^3, 10^6, 10^9, 10^12 with thousand-fold arrows; a trillion holds 1 000 000 millions because 10^12 / 10^6 = 10^6. The answer is a million millions, not a thousand.",
+        "spoken": "Start a ladder with one thousand. Multiply by a thousand at each step. The next names are million, billion and trillion. Write a power of ten under each name. Count the jumps from a million to a trillion. How many millions fit into a trillion? Show the multiplication.",
+        "checkpoint": {
+          "hint": "Label each jump with its multiplier. Count jumps between the two names.",
+          "nextHint": "Start at the smaller name. Multiply once per arrow, then check by dividing the larger value by the smaller.",
+          "method": {
+            "prompt": "What does one thousandfold jump do to a power of ten?",
+            "choices": [
+              "Multiplies its exponent by three",
+              "Adds three to its exponent"
+            ],
+            "answer": "Adds three to its exponent",
+            "reason": "A thousand is ten cubed. Multiplying powers of ten adds exponents.",
+            "retry": "Try starting at ten to the power zero. Would multiplying the exponent change anything?",
+            "reasoning": {
+              "idea": "A thousand is ten cubed",
+              "misconception": "Multiplication always multiplies exponents",
+              "probe": "Start with ten to the first power. Count the zeros in ten times a thousand and compare with your rule.",
+              "paraphrase": "1000 has three zeros"
+            }
+          },
+          "transfer": {
+            "prompt": "Start at ten squared and take two thousandfold jumps. What is the exponent?",
+            "choices": [
+              "Twelve",
+              "Eight"
+            ],
+            "answer": "Eight",
+            "reason": "Start with two and add three twice.",
+            "retry": "Write a 1 and two zeros, then add a group of three zeros twice.",
+            "reasoning": {
+              "idea": "Two jumps add six zeros",
+              "misconception": "I multiplied the exponent by three twice",
+              "probe": "Begin with a hundred. Append three zeros and then three more. How many did you have before the jumps?",
+              "paraphrase": "2 plus 3 plus 3 is 8"
+            }
+          }
+        },
+        "review": {
+          "prompt": "On the short scale, how many thousands make a billion?",
+          "answer": "1 000 000",
+          "alternatives": [
+            "1 000",
+            "1 000 000 000"
+          ],
+          "hint": "Count the jumps from thousand to billion.",
+          "explanation": "Thousand to million and million to billion are two jumps. Multiply a thousand by a thousand.",
+          "reasoning": {
+            "prompt": "What happens to the exponent of ten on each thousandfold jump?",
+            "answer": "It rises by three",
+            "alternative": "It rises by one",
+            "probe": "Compare ten times ten with ten times a thousand. How many extra zeros does each product have?",
+            "wording": {
+              "answer": [
+                "I add three to the exponent"
+              ],
+              "alternative": [
+                "I add one to the exponent"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A counter reaches 7 billion. How many millions is that on the short scale?",
+            "answer": "7 000",
+            "alternatives": [
+              "700",
+              "7 000 000"
+            ],
+            "hint": "Work out how many millions make one billion.",
+            "explanation": "Seven groups of a thousand millions give seven thousand millions.",
+            "reasoning": {
+              "prompt": "Why does the numerical count grow?",
+              "answer": "A million is the smaller unit",
+              "alternative": "A million is the larger unit",
+              "probe": "Measure a metre in centimetres and then in millimetres. Which unit gives you more pieces for the same length?"
+            },
+            "choiceHints": {
+              "700": "How many groups of a million are needed for just one billion?",
+              "7 000 000": "Have you gone down to thousands instead of stopping at millions?"
+            }
+          },
+          "extension": {
+            "prompt": "A short-scale total of 5 trillion is shared equally among 1 000 regions. How many billions per region?",
+            "answer": "5",
+            "alternatives": [
+              "500",
+              "5 000"
+            ],
+            "hint": "Write the total in billions before sharing.",
+            "explanation": "Five trillion is five thousand billion. Divide that count by one thousand.",
+            "reasoning": {
+              "prompt": "What cancels the thousandfold conversion?",
+              "answer": "Sharing among a thousand regions",
+              "alternative": "Changing the label alone",
+              "probe": "Convert one trillion into billions before sharing. Which step takes you back to the original numerical count?"
+            },
+            "choiceHints": {
+              "500": "What size group takes you from billions up to trillions?",
+              "5 000": "Have you shared the total among the regions yet?"
+            }
+          },
+          "choiceHints": {
+            "1 000": "If you make a thousand groups of a thousand, which number name have you reached?",
+            "1 000 000 000": "Does your choice count individual units or bundles of a thousand?"
+          }
+        }
       }
     ]
   },
@@ -85,21 +1032,336 @@
     "lessons": [
       {
         "title": "The short-scale naming ladder",
-        "teach": "On the short scale used in modern English, each new name is a thousand times the last: million 10^6, billion 10^9, trillion 10^12, quadrillion 10^15, quintillion 10^18, sextillion 10^21, septillion 10^24, octillion 10^27, nonillion 10^30, decillion 10^33. The prefixes count thousands beyond the first: bi- means two thousand-groups, tri- three, and so on. Knowing the rule lets you name any power of ten that is a multiple of three without memorising a list.",
-        "try": "Write 10^15, 10^21 and 10^33 in words and in digits with grouped threes. Then invent the name for 10^36 using the prefix rule and check it against the standard list (undecillion).",
-        "check": "10^15 quadrillion, 10^21 sextillion, 10^33 decillion; 10^36 is undecillion because the prefix counts eleven thousand-groups beyond million. Digits show 15, 21 and 33 zeros grouped correctly."
+        "teach": "On the short scale, count groups of three zeros after the 1. A thousand has one group and a million has two. Each step adds one group. The sequence continues with billion, trillion, quadrillion, quintillion, sextillion, septillion, octillion, nonillion and decillion. For example, trillion has four groups because tri- counts three steps after thousand.",
+        "try": "Write 10^15, 10^21 and 10^33 in words and in digits with grouped threes. Then use the prefix undec- for eleven to predict the name for 10^36.",
+        "check": "Count groups by dividing each exponent by three. Five groups give a quadrillion (1 000 000 000 000 000), seven a sextillion (1 000 000 000 000 000 000 000), and eleven a decillion (1 000 000 000 000 000 000 000 000 000 000 000). Twelve groups put us eleven steps beyond thousand, giving undecillion.",
+        "checkpoint": {
+          "hint": "Group the zeros in threes. Start your name list at million.",
+          "nextHint": "Write the group count underneath each name. For the next name after decillion use the prefix undec- for eleven.",
+          "method": {
+            "prompt": "Which group count goes with a million?",
+            "choices": [
+              "One group of zeros",
+              "Two groups of zeros"
+            ],
+            "answer": "Two groups of zeros",
+            "reason": "One group of three makes a thousand. Two groups make a million.",
+            "retry": "Write a thousand twice on paper and multiply the two numbers. Count the zeros.",
+            "reasoning": {
+              "idea": "A million has six zeros",
+              "misconception": "I only counted the first three zeros",
+              "probe": "Write one thousand, then multiply by a thousand. Mark a line every three zeros from the right.",
+              "paraphrase": "There are six zeros in a million"
+            }
+          },
+          "transfer": {
+            "prompt": "On the short scale, how many groups of three zeros follow the 1 in a trillion?",
+            "choices": [
+              "Four",
+              "Three"
+            ],
+            "answer": "Four",
+            "reason": "Count thousand, million, billion, trillion. The prefix counts steps after thousand.",
+            "retry": "Write thousand under the first group. What name goes under the next group?",
+            "reasoning": {
+              "idea": "A trillion has twelve zeros",
+              "misconception": "Tri means three groups in total",
+              "probe": "Start with the thousand group already on paper. How many more groups does the prefix ask you to add?",
+              "paraphrase": "There are twelve zeros in a trillion"
+            }
+          }
+        },
+        "spoken": "Imagine a ladder. Start at a thousand. Each step adds three zeros. Next come million, billion and trillion. Keep going with quadrillion, quintillion, sextillion, septillion, octillion, nonillion and decillion. Write ten to the powers fifteen, twenty one and thirty three in groups of three zeros. What are their names? Use the prefix for eleven, undec, to predict the name at exponent thirty six.",
+        "review": {
+          "prompt": "On the short scale, which power names one quintillion?",
+          "answer": "10^18",
+          "alternatives": [
+            "10^15",
+            "10^21"
+          ],
+          "hint": "Begin with a million and take four thousandfold steps.",
+          "explanation": "Six zeros plus four groups of three zeros give eighteen.",
+          "reasoning": {
+            "prompt": "Why add twelve to six?",
+            "answer": "Four powers of a thousand multiply the starting value",
+            "alternative": "Each step adds four zeros to the previous number",
+            "probe": "Write a thousand as a power of ten. How many zeros would one jump append to a whole number?",
+            "wording": {
+              "answer": [
+                "Four jumps each add three zeros"
+              ],
+              "alternative": [
+                "Each jump adds four zeros"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "Which short-scale name goes with eight groups of three zeros following a 1?",
+            "answer": "Septillion",
+            "alternatives": [
+              "Octillion",
+              "Sextillion"
+            ],
+            "hint": "Count the first group as thousand before naming the steps.",
+            "explanation": "Eight groups give exponent 24. The prefix counts seven steps beyond thousand.",
+            "reasoning": {
+              "prompt": "Why is the prefix count one less?",
+              "answer": "The first group already means thousand",
+              "alternative": "The final group never counts towards the name",
+              "probe": "Start with 1 000 and then 1 000 000. At which group does the first name ending in “illion” appear?"
+            },
+            "choiceHints": {
+              "Octillion": "Does the first group after the one already stand for a million, or only a thousand?",
+              "Sextillion": "Count forward from a million at two groups. Which name comes after seven groups?"
+            }
+          },
+          "extension": {
+            "prompt": "How many zeros follow the 1 in a short-scale nonillion?",
+            "answer": "30",
+            "alternatives": [
+              "27",
+              "33"
+            ],
+            "hint": "Use nine thousandfold steps after a thousand.",
+            "explanation": "The initial thousand and nine more groups give ten groups of three zeros.",
+            "reasoning": {
+              "prompt": "What does each extra group multiply by?",
+              "answer": "One thousand",
+              "alternative": "Three",
+              "probe": "Start with 12 and append a group of zeros to get 12 000. Would tripling 12 give that value?"
+            },
+            "choiceHints": {
+              "27": "How many zeros must you add when moving on from octillion?",
+              "33": "Did you stop at nonillion or count one more group of three?"
+            }
+          },
+          "choiceHints": {
+            "10^15": "Which name comes immediately after quadrillion, and how many more zeros does it need?",
+            "10^21": "Have you stepped past quintillion by another group of three zeros?"
+          }
+        }
       },
       {
         "title": "Long scale, old books and other languages",
         "teach": "Historically Britain used the long scale, where a billion meant a million millions (10^12) and a trillion meant 10^18; the UK officially switched to the short scale in 1974, and many European languages still use the long scale today. So a 'billion' in an old British book or a French newspaper may mean 10^12, a thousand times the modern English billion. Reading the date and language of a source is part of reading its numbers.",
         "try": "Take a sentence using 'billion' from an imagined 1900 British report and from a modern US report. Write both values in powers of ten, then state the factor between them and which convention each uses.",
-        "check": "1900 British billion = 10^12 (long scale), modern US billion = 10^9 (short scale); factor 1000. The answer names both conventions and the switch date 1974 for the UK."
+        "check": "Assume the older British report uses the long scale and the US report uses the short scale. A billion then means 10^12 and 10^9 respectively. Dividing gives 10^3, a factor of 1000. Look for digits or a definition in a real report before assuming its scale.",
+        "checkpoint": {
+          "hint": "Underline the date and place. Which naming convention does each example assume?",
+          "nextHint": "Replace each name with a power of ten before comparing the two values.",
+          "method": {
+            "prompt": "Can the same number word have different values in two reports?",
+            "choices": [
+              "No",
+              "Yes"
+            ],
+            "answer": "Yes",
+            "reason": "Different naming scales can assign different powers of ten to the same word.",
+            "retry": "Imagine the writers used different naming scales. Would the spelling reveal that?",
+            "reasoning": {
+              "idea": "The two scales use different values",
+              "misconception": "Words always mean the same number",
+              "probe": "Compare a thousand millions with a million millions. Could the same label hide a difference?",
+              "paraphrase": "A billion can mean a thousand millions or a million millions"
+            }
+          },
+          "transfer": {
+            "prompt": "Which would settle the meaning most directly?",
+            "choices": [
+              "The author’s surname",
+              "A table giving the digits"
+            ],
+            "answer": "A table giving the digits",
+            "reason": "Digits in the same units let you check the convention directly.",
+            "retry": "Which clue tells you the actual value the writer used?",
+            "reasoning": {
+              "idea": "The digits show the value",
+              "misconception": "A name tells you which scale someone uses",
+              "probe": "Imagine two writers with the same surname using different scales. What could each print to settle the question?",
+              "paraphrase": "I can check the actual numbers"
+            }
+          }
+        },
+        "spoken": "Imagine reading about a billion pounds in a British report from nineteen hundred. Now imagine a billion dollars in a modern American report. Before thinking about exchange rates, compare the numbers alone. Assume the older writer used the long scale and the modern writer used the short scale. Write each number as a power of ten. What factor separates them?",
+        "review": {
+          "prompt": "One report uses a long-scale billion and another uses a short-scale billion. Which is larger?",
+          "answer": "Long-scale amount",
+          "alternatives": [
+            "Short-scale amount",
+            "Equal amounts"
+          ],
+          "hint": "Write a million millions and a thousand millions in digits.",
+          "explanation": "A long-scale billion is ten to the power twelve. A short-scale billion is ten to the power nine. Twelve minus nine is three, so the ratio is ten cubed. The long-scale amount is a thousand times as large.",
+          "reasoning": {
+            "prompt": "How do you find the exponent when dividing one power of ten by another?",
+            "answer": "Subtract the exponents",
+            "alternative": "Divide the exponents",
+            "probe": "Compare ten cubed with ten squared. How many hundreds fit into a thousand? What power of ten gives that count?",
+            "wording": {
+              "answer": [
+                "I take the second exponent away from the first"
+              ],
+              "alternative": [
+                "I divide one exponent by the other"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A report defines a billion as 1 000 000 000. Which convention is it using?",
+            "answer": "Short scale",
+            "alternatives": [
+              "Long scale",
+              "Impossible to tell"
+            ],
+            "hint": "Count groups of three zeros after the one.",
+            "explanation": "Three groups give ten to the nine, the short-scale billion.",
+            "reasoning": {
+              "prompt": "Which evidence decides this?",
+              "answer": "The explicit value",
+              "alternative": "The writer’s name",
+              "probe": "Suppose the same writer included a table showing twice that value for two billion. Which detail lets you check the scale?"
+            },
+            "choiceHints": {
+              "Long scale": "How many groups of three zeros would a long-scale billion require?",
+              "Impossible to tell": "Can the printed groups of digits distinguish a thousand millions from a million millions?"
+            }
+          },
+          "extension": {
+            "prompt": "A translation says two billion but gives no digits, date or definition. How many millions must it mean if either scale is possible?",
+            "answer": "Cannot tell",
+            "alternatives": [
+              "Exactly 2 000",
+              "Exactly 2 000 000"
+            ],
+            "hint": "Try reading the sentence under both conventions.",
+            "explanation": "The two conventions give different totals. Ask the author or look for a numeric table.",
+            "reasoning": {
+              "prompt": "What would settle the question?",
+              "answer": "A definition in the source",
+              "alternative": "A larger typeface",
+              "probe": "Imagine enlarging the same report on screen. Has that given you any new information about how the author uses the word?"
+            },
+            "choiceHints": {
+              "Exactly 2 000": "Which convention did you assume, and did the translation specify it?",
+              "Exactly 2 000 000": "What would change if the writer meant a thousand millions per billion?"
+            }
+          },
+          "choiceHints": {
+            "Short-scale amount": "How many millions make a billion under each naming convention?",
+            "Equal amounts": "If one report counts a million millions, does the other use that same grouping?"
+          }
+        }
       },
       {
         "title": "Read, write and compare at any scale",
         "teach": "At any scale the same three skills apply: group digits in threes, name each group, and compare by exponent first then mantissa. 9.99 x 10^11 is still smaller than 1.0 x 10^12 despite the longer string of nines. When numbers arrive in mixed forms — words, digits, powers — convert everything to powers of ten before comparing, because that is the only form where size is obvious at a glance.",
         "try": "Convert 'three quadrillion', 2.5 x 10^15 and 999 999 999 999 999 to powers of ten, order them, and state the difference between the largest and smallest in standard form.",
-        "check": "3 x 10^15, 2.5 x 10^15, 9.99999999999999 x 10^14; order smallest 9.99... x 10^14, then 2.5 x 10^15, then 3 x 10^15; difference 3 x 10^15 - 9.99999999999999 x 10^14 = 2.000000000000001 x 10^15, about 2 x 10^15."
+        "check": "3 x 10^15, 2.5 x 10^15, 9.99999999999999 x 10^14; order smallest 9.99... x 10^14, then 2.5 x 10^15, then 3 x 10^15; difference 3 x 10^15 - 9.99999999999999 x 10^14 = 2.000000000000001 x 10^15, about 2 x 10^15.",
+        "checkpoint": {
+          "hint": "Put the numbers over a common power of ten before subtracting.",
+          "nextHint": "Keep all the nines until the end. Can you rewrite that number as a round power of ten minus one?",
+          "method": {
+            "prompt": "Which comparison keeps the place values aligned?",
+            "choices": [
+              "Compare only the leading digits",
+              "Use the same power of ten"
+            ],
+            "answer": "Use the same power of ten",
+            "reason": "Nine hundreds can be less than two thousands. The unit matters.",
+            "retry": "Try comparing nine tens with two hundreds. Does the nine always win?",
+            "reasoning": {
+              "idea": "The units have to match",
+              "misconception": "The first digit is all that matters",
+              "probe": "Which would you prefer, nine pennies or two pounds? Think about the unit before comparing the digits.",
+              "paraphrase": "I need the same units"
+            }
+          },
+          "transfer": {
+            "prompt": "Which is greater?",
+            "choices": [
+              "Nine hundred thousand",
+              "Two million"
+            ],
+            "answer": "Two million",
+            "reason": "Two million is twenty hundred thousands.",
+            "retry": "Write both numbers in thousands. Which has more thousands?",
+            "reasoning": {
+              "idea": "Two million is twenty hundred thousands",
+              "misconception": "Nine is bigger than two",
+              "probe": "Count nine groups of a hundred thousand. Have you even reached one million?",
+              "paraphrase": "900000 is less than one million"
+            }
+          }
+        },
+        "spoken": "Which matters more, the first digit or its position? Compare three quadrillion, two point five times ten to the power fifteen, and a number made of fifteen nines. Put all three in standard form. Order them and find the difference between the largest and the smallest. Keep every digit until you subtract.",
+        "review": {
+          "prompt": "On the short scale, which is larger than 6 × 10^12?",
+          "answer": "7 trillion",
+          "alternatives": [
+            "900 billion",
+            "5 trillion"
+          ],
+          "hint": "Use the modern short scale and compare in trillions.",
+          "explanation": "On the short scale, the target is six trillion. Nine hundred billion is only 0.9 trillion. Five trillion is also below the target, while seven trillion exceeds it.",
+          "reasoning": {
+            "prompt": "Why is 900 billion smaller than one trillion?",
+            "answer": "A trillion is a thousand billion",
+            "alternative": "A billion is a thousand trillion",
+            "probe": "Count on from 900 billion in steps of 100 billion. What larger unit do you reach at 1 000 billion?",
+            "wording": {
+              "answer": [
+                "There are a thousand billions in a trillion"
+              ],
+              "alternative": [
+                "There are a thousand trillions in a billion"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "What is 4 quadrillion minus 1.5 quadrillion on the short scale?",
+            "answer": "2.5 × 10^15",
+            "alternatives": [
+              "2.5 × 10^12",
+              "5.5 × 10^15"
+            ],
+            "hint": "Keep the common unit while subtracting the counts.",
+            "explanation": "Four minus one point five gives two point five quadrillion. A quadrillion has exponent fifteen.",
+            "reasoning": {
+              "prompt": "Why keep the power of ten unchanged?",
+              "answer": "Both counts already use the same unit",
+              "alternative": "Subtraction always cancels exponents",
+              "probe": "Try four boxes minus one and a half boxes. What unit is left after you subtract?"
+            },
+            "choiceHints": {
+              "2.5 × 10^12": "Does subtracting amounts in quadrillions change the name of the unit?",
+              "5.5 × 10^15": "Should taking away a positive amount leave more than you started with?"
+            }
+          },
+          "extension": {
+            "prompt": "Which is smallest on the modern short scale?",
+            "answer": "8.8 × 10^11",
+            "alternatives": [
+              "1 trillion",
+              "990 billion"
+            ],
+            "hint": "Express each in billions.",
+            "explanation": "The three values in billions are 880, 1 000 and 990.",
+            "reasoning": {
+              "prompt": "What is the key conversion?",
+              "answer": "Ten to the eleven is a hundred billion",
+              "alternative": "Ten to the eleven is ten billion",
+              "probe": "Start at a billion and multiply by ten twice. How many billions are there now?"
+            },
+            "choiceHints": {
+              "1 trillion": "How many billions make a trillion, and how does that compare with the power-of-ten choice?",
+              "990 billion": "Try writing the scientific notation in billions. Does it reach nine hundred billion?"
+            }
+          },
+          "choiceHints": {
+            "900 billion": "Would nine hundred billion even reach a single trillion on this scale?",
+            "5 trillion": "How does five compare with the coefficient in the target once both use trillions?"
+          }
+        }
       }
     ]
   },
@@ -111,21 +1373,336 @@
     "lessons": [
       {
         "title": "Why standard form exists",
-        "teach": "Standard form writes a number as a x 10^n with 1 <= a < 10, so size lives in the exponent and precision lives in the mantissa. It exists because zeros hide meaning: 0.0000000045 and 4500000000 are both unreadable at a glance, but 4.5 x 10^-9 and 4.5 x 10^9 are instantly comparable. Calculators show it as 4.5E9; the E is not a variable, it means 'times ten to the'.",
+        "teach": "For a positive number in standard form, write a coefficient from 1 up to but excluding 10, multiplied by a power of ten. For example, 0.00072 is 7.2 × 10^-4 and 72 000 is 7.2 × 10^4. Move the point back four places in each case to check the direction. A calculator may display the second number as 7.2E4.",
         "try": "Convert 0.0000000045, 4 500 000 000, 602 200 000 000 000 000 000 000 and 0.000 000 000 000 000 000 000 001 to standard form, then read each exponent aloud as an order of magnitude.",
-        "check": "4.5 x 10^-9, 4.5 x 10^9, 6.022 x 10^23, 1 x 10^-24. Each mantissa lies in [1, 10) and each exponent matches the decimal shift counted from the original number."
+        "check": "4.5 x 10^-9, 4.5 x 10^9, 6.022 x 10^23, 1 x 10^-24. Each mantissa lies in [1, 10) and each exponent matches the decimal shift counted from the original number.",
+        "checkpoint": {
+          "hint": "Move the point until just one non-zero digit is to its left. Count the moves.",
+          "nextHint": "Reverse your moves to rebuild the original. Should a number between zero and one have a positive or negative exponent?",
+          "method": {
+            "prompt": "Which coefficient fits positive standard form?",
+            "choices": [
+              "62",
+              "6.2"
+            ],
+            "answer": "6.2",
+            "reason": "The coefficient must be at least one and less than ten.",
+            "retry": "Imagine placing a decimal point just after the first digit. Which number is already in that range?",
+            "reasoning": {
+              "idea": "The coefficient must be less than ten",
+              "misconception": "Any positive coefficient works",
+              "probe": "Can 62 be written with just one digit before the point by compensating in the power of ten?",
+              "paraphrase": "62 is too big for the coefficient"
+            }
+          },
+          "transfer": {
+            "prompt": "Write 0.062 as 6.2 times a power of ten. Which exponent fits?",
+            "choices": [
+              "Positive two",
+              "Negative two"
+            ],
+            "answer": "Negative two",
+            "reason": "Dividing 6.2 by a hundred moves its point two places left.",
+            "retry": "Should the power of ten shrink the coefficient or enlarge it?",
+            "reasoning": {
+              "idea": "I divide by a hundred",
+              "misconception": "I multiply by a hundred",
+              "probe": "Try multiplying 6.2 by a hundred. Does your result fall between zero and one?",
+              "paraphrase": "The number is smaller than one"
+            }
+          }
+        },
+        "spoken": "Start with a positive number. Slide the decimal point until the first nonzero digit is alone to its left. Count the moves and check the direction by undoing them. Try the four numbers on the page. As you read each exponent aloud, explain whether you expect a large number or a small fraction.",
+        "review": {
+          "prompt": "Write 0.00083 in standard form.",
+          "answer": "8.3 × 10^-4",
+          "alternatives": [
+            "8.3 × 10^4",
+            "83 × 10^-5"
+          ],
+          "hint": "Move the point until one non-zero digit sits to its left.",
+          "explanation": "Four places to the right put the point after eight. A negative exponent reverses that move.",
+          "reasoning": {
+            "prompt": "Why reject 83 times ten to the minus five as standard form?",
+            "answer": "The coefficient is too large",
+            "alternative": "It has a negative exponent",
+            "probe": "Compare the two equal values. Which part must be at least one and less than ten in standard form?",
+            "wording": {
+              "answer": [
+                "Eighty three is bigger than ten"
+              ],
+              "alternative": [
+                "The exponent is negative"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "Write 73 000 000 in standard form.",
+            "answer": "7.3 × 10^7",
+            "alternatives": [
+              "7.3 × 10^6",
+              "73 × 10^6"
+            ],
+            "hint": "Count point moves rather than just printed zeros.",
+            "explanation": "Move the point seven places to the left to get 7.3.",
+            "reasoning": {
+              "prompt": "Why is the exponent positive?",
+              "answer": "Multiplication must restore a much larger number",
+              "alternative": "A decimal point in the coefficient always makes it positive",
+              "probe": "Start at 7.3 and move the point in each direction. Which way takes you towards millions?"
+            },
+            "choiceHints": {
+              "7.3 × 10^6": "How many places must the decimal point move to get back to the original whole number?",
+              "73 × 10^6": "How many digits are allowed before the decimal point in the coefficient?"
+            }
+          },
+          "extension": {
+            "prompt": "Which decimal equals 5.6 × 10^-3?",
+            "answer": "0.0056",
+            "alternatives": [
+              "0.056",
+              "5 600"
+            ],
+            "hint": "Start with the point between five and six.",
+            "explanation": "Three moves to the left give 0.0056.",
+            "reasoning": {
+              "prompt": "What should multiplying the result by a thousand do?",
+              "answer": "Restore 5.6",
+              "alternative": "Move the point farther left",
+              "probe": "Try undoing a division by a thousand. Would a second division take you back to your starting point?"
+            },
+            "choiceHints": {
+              "0.056": "How many places did the point move left from the original coefficient?",
+              "5 600": "Does a negative exponent make the starting value grow or shrink?"
+            }
+          },
+          "choiceHints": {
+            "8.3 × 10^4": "Would a positive power make the coefficient smaller than one?",
+            "83 × 10^-5": "Is the coefficient at least one but less than ten, even if the value matches?"
+          }
+        }
       },
       {
         "title": "Multiply, divide, add with care",
         "teach": "Multiplying adds exponents and multiplies mantissas: (3 x 10^4)(2 x 10^5) = 6 x 10^9. Dividing subtracts exponents: (6 x 10^9)/(2 x 10^3) = 3 x 10^6. Addition is the trap: you must align exponents first, so 3 x 10^4 + 2 x 10^5 = 0.3 x 10^5 + 2 x 10^5 = 2.3 x 10^5. After any operation, renormalise so the mantissa returns to [1, 10).",
         "try": "Compute (4 x 10^7)(5 x 10^-3), (8 x 10^6)/(2 x 10^-2), and 7 x 10^5 + 6 x 10^4, renormalising each. Then explain in one sentence why adding exponents during addition would be wrong.",
-        "check": "2 x 10^5, 4 x 10^8, 7.6 x 10^5. Adding exponents would multiply the numbers instead of summing them; addition needs a common power of ten, exactly like common denominators for fractions."
+        "check": "2 x 10^5, 4 x 10^8, 7.6 x 10^5. Adding exponents would multiply the numbers instead of summing them; addition needs a common power of ten, exactly like common denominators for fractions.",
+        "checkpoint": {
+          "hint": "Circle the operation sign in each expression before touching the exponents.",
+          "nextHint": "For a sum, rename both quantities in the same units. For division, check the sign when subtracting a negative exponent.",
+          "method": {
+            "prompt": "To add two numbers in standard form, what needs to match first?",
+            "choices": [
+              "Powers of ten",
+              "Leading digits"
+            ],
+            "answer": "Powers of ten",
+            "reason": "You can add counts of thousands once both amounts are in thousands.",
+            "retry": "Imagine adding counts of metres and centimetres. What must you convert?",
+            "reasoning": {
+              "idea": "I need a common unit",
+              "misconception": "The first digits must be equal",
+              "probe": "Try adding three hundreds to five hundreds. Which part already matches?",
+              "paraphrase": "Both numbers need the same power of ten"
+            }
+          },
+          "transfer": {
+            "prompt": "What is three thousands plus two hundreds in thousands?",
+            "choices": [
+              "5 thousand",
+              "3.2 thousand"
+            ],
+            "answer": "3.2 thousand",
+            "reason": "Two hundreds are two tenths of a thousand.",
+            "retry": "How many hundreds would make another whole thousand?",
+            "reasoning": {
+              "idea": "Two hundred is 0.2 thousand",
+              "misconception": "I added three and two",
+              "probe": "Draw a thousand as ten equal blocks. How many blocks stand for two hundred?",
+              "paraphrase": "200 is a fifth of a thousand"
+            }
+          }
+        },
+        "spoken": "Look at the three expressions. In the product, multiply the leading numbers and add the exponents. In the quotient, watch what happens when you subtract a negative exponent. In the sum, first express both terms using the same power of ten. Put each result back in standard form. Why would adding the exponents fail for the sum?",
+        "review": {
+          "prompt": "Multiply 6 × 10^3 by 3 × 10^2. Give the result in standard form.",
+          "answer": "1.8 × 10^6",
+          "alternatives": [
+            "1.8 × 10^5",
+            "9 × 10^5"
+          ],
+          "hint": "Multiply the coefficients before checking the final exponent.",
+          "explanation": "The product is 18 times ten to the fifth. Moving the point left once requires another factor of ten.",
+          "reasoning": {
+            "prompt": "Why increase the exponent at the end?",
+            "answer": "The coefficient became ten times smaller",
+            "alternative": "Multiplication always adds one extra power",
+            "probe": "Compare 18 with 1.8. What must happen to the power of ten to keep the product unchanged?",
+            "wording": {
+              "answer": [
+                "I divided the coefficient by ten"
+              ],
+              "alternative": [
+                "I always add one when I multiply"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "Divide 9 × 10^4 by 3 × 10^-2.",
+            "answer": "3 × 10^6",
+            "alternatives": [
+              "3 × 10^2",
+              "3 × 10^-2"
+            ],
+            "hint": "Put brackets around the negative exponent you subtract.",
+            "explanation": "The coefficients give three. Four minus negative two is six.",
+            "reasoning": {
+              "prompt": "Why should the result exceed the starting number?",
+              "answer": "The divisor is positive and less than one",
+              "alternative": "Division always increases a number",
+              "probe": "How many halves fit in nine? Now compare that with how many threes fit in nine."
+            },
+            "choiceHints": {
+              "3 × 10^2": "Which way does the exponent move when you subtract a negative number?",
+              "3 × 10^-2": "Can dividing a large number by a positive fraction make it smaller than one?"
+            }
+          },
+          "extension": {
+            "prompt": "Add 2 × 10^6 and 5 × 10^5.",
+            "answer": "2.5 × 10^6",
+            "alternatives": [
+              "7 × 10^11",
+              "7 × 10^6"
+            ],
+            "hint": "Rename both amounts in millions.",
+            "explanation": "Five hundred thousand is half a million. Two million plus half a million gives two and a half million.",
+            "reasoning": {
+              "prompt": "What must match before adding coefficients?",
+              "answer": "The powers of ten",
+              "alternative": "The digits after the point",
+              "probe": "Could you add two thousands and five hundreds as seven thousands? What would you rename first?"
+            },
+            "choiceHints": {
+              "7 × 10^11": "Are you using the exponent rule for products on a sum?",
+              "7 × 10^6": "Have you expressed both coefficients in millions before adding?"
+            }
+          },
+          "choiceHints": {
+            "1.8 × 10^5": "When you make the coefficient ten times smaller, what must happen to the power to preserve the value?",
+            "9 × 10^5": "Did you multiply the two coefficients or add them?"
+          }
+        }
       },
       {
         "title": "Standard form with units and sanity checks",
-        "teach": "Real quantities carry units, and standard form keeps them honest: a light-year is 9.46 x 10^15 m, a red blood cell is about 7 x 10^-6 m across. Before trusting a calculator answer, estimate the exponent by rounding mantissas to one digit; if the estimate and the display disagree by more than one power of ten, a key was mispressed. The exponent estimate is your safety net, not an optional extra.",
+        "teach": "Put units beside every factor. To estimate the width of ten cells, each about 7 × 10^-6 m across, multiply their width by ten. The result should be near 10^-4 m. A big discrepancy is a reason to check units, assumptions and calculator input. A similar exponent alone cannot prove the answer.",
         "try": "Estimate then compute the number of seconds in 80 years (use 3.156 x 10^7 s per year) and the number of 7 x 10^-6 m cells laid end to end across 1 m. Compare estimate and computed exponent each time.",
-        "check": "Seconds: about 2.5 x 10^9 (80 x 3.156 x 10^7 = 2.5248 x 10^9). Cells: about 1.4 x 10^5 (1 / 7 x 10^-6 = 1.42857 x 10^5). Estimates match computed exponents, confirming no miskeyed power."
+        "check": "Time is 80 × 3.156 × 10^7 s = 2.5248 × 10^9 s, close to 80 × 3 × 10^7 s. Cell count is 1 m ÷ (7 × 10^-6 m) ≈ 1.43 × 10^5, close to 1 m ÷ (10^-5 m). Only whole cells fit, so this model gives 142 857 complete cells.",
+        "checkpoint": {
+          "hint": "Write each conversion as a fraction so the unwanted units cancel.",
+          "nextHint": "Check whether the result counts seconds or cells. Put the full cell width in brackets when dividing.",
+          "method": {
+            "prompt": "To find how many tiles fit along a line, which ratio works?",
+            "choices": [
+              "Tile width over line length",
+              "Line length over tile width"
+            ],
+            "answer": "Line length over tile width",
+            "reason": "A tile narrower than the line should fit more than once.",
+            "retry": "Imagine laying a very narrow tile along a long line. Should the count be below one?",
+            "reasoning": {
+              "idea": "I count how many widths fit",
+              "misconception": "I want the fraction covered by one tile",
+              "probe": "Suppose two equal tiles cover the line. Should your calculation give two or one half?",
+              "paraphrase": "I divide the length by the width"
+            }
+          },
+          "transfer": {
+            "prompt": "How many widths of 0.002 m fit in 1 m?",
+            "choices": [
+              "500",
+              "50"
+            ],
+            "answer": "500",
+            "reason": "Two millimetres fit into a thousand millimetres five hundred times.",
+            "retry": "Convert both lengths to millimetres before dividing.",
+            "reasoning": {
+              "idea": "Two millimetres fit five hundred times",
+              "misconception": "I divided by 0.02",
+              "probe": "Write 0.002 metres and 0.02 metres in millimetres. Which has the width in the question?",
+              "paraphrase": "1000 divided by 2 is 500"
+            }
+          }
+        },
+        "spoken": "How many seconds are there in eighty years? Use three point one five six times ten to the seven seconds per year. Then imagine cells lined up across one metre. Each is seven millionths of a metre wide. How many fit? Estimate first. Check your powers of ten against your calculations.",
+        "review": {
+          "prompt": "A sensor takes 2 × 10^3 readings per second for 4 × 10^2 seconds. How many readings?",
+          "answer": "8 × 10^5",
+          "alternatives": [
+            "8 × 10^6",
+            "5 × 10^5"
+          ],
+          "hint": "Write the time units above and below a fraction line.",
+          "explanation": "Two thousand readings each second for four hundred seconds gives eight hundred thousand readings.",
+          "reasoning": {
+            "prompt": "Why multiply the rate by time?",
+            "answer": "Seconds cancel",
+            "alternative": "The two exponents are equal",
+            "probe": "Write readings per second beside seconds. What would be left if the time units were crossed out?",
+            "wording": {
+              "answer": [
+                "The seconds cancel out"
+              ],
+              "alternative": [
+                "The powers are the same"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A fibre is 4 × 10^-5 m wide. How many widths fit side by side across 0.2 m without gaps?",
+            "answer": "5 000",
+            "alternatives": [
+              "500",
+              "50 000"
+            ],
+            "hint": "Write both lengths in micrometres.",
+            "explanation": "The span is 200 000 micrometres and each width is 40 micrometres. Divide to get 5 000.",
+            "reasoning": {
+              "prompt": "How can you check this count?",
+              "answer": "Multiply it by the fibre width",
+              "alternative": "Divide it by the fibre width",
+              "probe": "Lay five fibres side by side. How would you recover their combined width from the width of one?"
+            },
+            "choiceHints": {
+              "500": "If you multiply your count by the fibre width, does it span the full distance?",
+              "50 000": "Where does the decimal point go when you multiply your count by the width of one fibre?"
+            }
+          },
+          "extension": {
+            "prompt": "A wheel travels 3 × 10^2 m per minute for 5 × 10^2 minutes. Find the distance.",
+            "answer": "1.5 × 10^5 m",
+            "alternatives": [
+              "1.5 × 10^4 m",
+              "8 × 10^2 m"
+            ],
+            "hint": "Estimate with three hundred times five hundred.",
+            "explanation": "Fifteen times ten to the fourth metres equals 150 000 metres.",
+            "reasoning": {
+              "prompt": "How do you know the result should be in metres?",
+              "answer": "Minutes cancel against the rate denominator",
+              "alternative": "Both numbers you multiply are lengths in metres",
+              "probe": "Write metres per minute as a fraction and put the elapsed time beside it. Which unit occurs above and below the line?"
+            },
+            "choiceHints": {
+              "1.5 × 10^4 m": "After turning fifteen into a coefficient below ten, how should you adjust the exponent?",
+              "8 × 10^2 m": "Does adding the rate and time give a distance, or do you need equal groups?"
+            }
+          },
+          "choiceHints": {
+            "8 × 10^6": "How many zeros come from the thousands and the hundreds together?",
+            "5 × 10^5": "What operation combines a rate with the number of seconds it lasts?"
+          }
+        }
       }
     ]
   },
@@ -139,19 +1716,334 @@
         "title": "An order of magnitude is a factor of ten",
         "teach": "Two quantities differ by one order of magnitude when one is about ten times the other; 'within an order' means within a factor of ten either way. Fermi estimates aim for that accuracy, not digits: chain together assumptions you can defend, round each to one significant figure, and let the exponents do the work. A defensible wrong-by-three answer beats an undefensible exact-looking one.",
         "try": "Estimate the number of heartbeats in a human lifetime: state beats per minute, minutes per year and years, round each to one significant figure, and give the answer as a power of ten with your assumptions listed.",
-        "check": "About 70/min x 5 x 10^5 min/yr x 80 yr = 2.8 x 10^9, so a few billion, order 10^9. Assumptions are listed and each rounded value is within a factor of two of reality."
+        "check": "For an illustrative average of 70 beats per minute over 80 years, use about 5 × 10^5 minutes per year. Multiplying gives 2.8 × 10^9 beats, a few billion. Real rates and lifespans vary. How sensitive is your result to each assumption?",
+        "checkpoint": {
+          "hint": "Start with an assumed rate and a lifespan. What connects minutes and years?",
+          "nextHint": "Cancel minutes and years in your product. Try changing just the rate and see how the estimate moves.",
+          "method": {
+            "prompt": "Which cancels minutes in beats per minute to give beats per year?",
+            "choices": [
+              "Years per minute",
+              "Minutes per year"
+            ],
+            "answer": "Minutes per year",
+            "reason": "Minutes must appear on top to cancel the minutes underneath.",
+            "retry": "Write beats over minutes. Where must minutes appear in the next fraction?",
+            "reasoning": {
+              "idea": "Minutes cancel",
+              "misconception": "Years must cancel",
+              "probe": "Write beats over minutes as a fraction. Where does the next minutes label have to go to disappear?",
+              "paraphrase": "The minutes cancel out"
+            }
+          },
+          "transfer": {
+            "prompt": "At a fixed rate, how does doubling the time change the total?",
+            "choices": [
+              "It doubles",
+              "It quadruples"
+            ],
+            "answer": "It doubles",
+            "reason": "Only one factor changed. The rate stayed fixed.",
+            "retry": "Which changes here, the rate, the duration or both?",
+            "reasoning": {
+              "idea": "The rate stays the same",
+              "misconception": "The rate doubles too",
+              "probe": "Imagine playing the same recording twice. Do the taps speed up in the second play?",
+              "paraphrase": "Each half of the new time gives the original total"
+            }
+          }
+        },
+        "spoken": "What would you need to estimate the number of heartbeats in a lifetime? Choose a rate in beats per minute and a lifespan in years. Work out the minutes in a year. Round each input to one significant figure, then combine them. Which assumptions have the biggest effect on your answer?",
+        "review": {
+          "prompt": "Assume 60 taps per minute for 50 minutes. How many taps?",
+          "answer": "3 000",
+          "alternatives": [
+            "300",
+            "30 000"
+          ],
+          "hint": "Try six tens multiplied by five tens.",
+          "explanation": "Six times five makes thirty. Two factors of ten turn that into three thousand.",
+          "reasoning": {
+            "prompt": "Which assumption makes this estimate work?",
+            "answer": "The rate stays steady",
+            "alternative": "Every minute has fifty seconds",
+            "probe": "Suppose the tapper stops for ten minutes. Would the original estimate still fit?",
+            "wording": {
+              "answer": [
+                "They keep tapping at the same speed"
+              ],
+              "alternative": [
+                "There are fifty seconds in a minute"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A machine runs for roughly 500 minutes per day at 20 parts per minute. What power of ten estimates daily output?",
+            "answer": "10^4",
+            "alternatives": [
+              "10^3",
+              "10^5"
+            ],
+            "hint": "Separate the leading numbers from their powers of ten.",
+            "explanation": "Five hundred times twenty gives ten thousand parts per day.",
+            "reasoning": {
+              "prompt": "What would halving the running time do at the same rate?",
+              "answer": "Halve output",
+              "alternative": "Double output",
+              "probe": "Split the shift into two equal blocks. At the same pace, how many blocks of parts would one block of time produce?"
+            },
+            "choiceHints": {
+              "10^3": "What do you get by making twenty groups of five hundred?",
+              "10^5": "How many zeros are supplied by the two factors before you multiply their leading digits?"
+            }
+          },
+          "extension": {
+            "prompt": "A lamp flashes 30 times per minute for 10 hours. About how many flashes?",
+            "answer": "18 000",
+            "alternatives": [
+              "300",
+              "1 800"
+            ],
+            "hint": "Convert the hours into the time unit in the rate.",
+            "explanation": "Ten hours give 600 minutes. Thirty flashes per minute give 18 000 flashes.",
+            "reasoning": {
+              "prompt": "Why would multiplying 30 by 10 alone fail?",
+              "answer": "Hours and minutes have different lengths",
+              "alternative": "The number of flashes per minute changes every hour",
+              "probe": "What would 30 times 10 count if the lamp ran for just ten minutes? Compare that with the stated duration."
+            },
+            "choiceHints": {
+              "300": "Were the ten time units in hours or in minutes?",
+              "1 800": "Does your answer cover one hour or every hour the lamp runs?"
+            }
+          },
+          "choiceHints": {
+            "300": "How many minutes of tapping would three hundred taps cover at that rate?",
+            "30 000": "If you doubled the session to a hundred minutes, would even that reach your estimate?"
+          }
+        }
       },
       {
         "title": "Sanity-check headlines and claims",
-        "teach": "Large-number claims fail sanity checks constantly: 'a million pounds per second' is 3.15 x 10^13 per year, more than most national budgets; 'a billion grains of sand on one beach' is plausible, 'a billion beaches' grain-count on one beach' is not. Convert the claim into a familiar bundle, compare with a known quantity, and name the assumption that would have to be true for the claim to hold.",
+        "teach": "A rate only makes sense with a time interval. At £2 each minute for an hour, the total is £120. A comparison also needs matching units. A shop with 20 copies each of five different titles holds 100 books, even though its catalogue lists just five titles.",
         "try": "Sanity-check two claims: a person spending £1 000 every second for a year, and a library holding 10^12 books. Compute the yearly spend and compare the book count with world publishing output (about 10^6 new titles per year, order of magnitude).",
-        "check": "Spend: 1000 x 3.156 x 10^7 = 3.156 x 10^10 pounds per year, tens of billions, implausible for a person. Books: 10^12 is a million years of world publishing at 10^6/yr, implausible for one library; both verdicts name the comparison quantity."
+        "check": "At £1000 per second for about 3.156 × 10^7 seconds, one year costs about £3.156 × 10^10. Compare that with the person’s available funds. If every book were a different title, 10^12 titles at 10^6 new titles per year would take a million years at that rate. Multiple copies per title change the comparison. Ask for the catalogue and shelf capacity.",
+        "checkpoint": {
+          "hint": "Turn the spending rate into a yearly total. For books, separate titles from copies.",
+          "nextHint": "Ask what you would need to know about duplicate copies before drawing a conclusion from a count of titles.",
+          "method": {
+            "prompt": "Does counting new titles tell you how many physical copies were printed?",
+            "choices": [
+              "No",
+              "Yes"
+            ],
+            "answer": "No",
+            "reason": "One title might be printed many times.",
+            "retry": "Imagine two shops selling the same title. Could they each have a copy?",
+            "reasoning": {
+              "idea": "One title can have many copies",
+              "misconception": "Each title has one copy",
+              "probe": "Imagine two people buying the same story. How many different titles did they buy?",
+              "paraphrase": "There can be more than one copy"
+            }
+          },
+          "transfer": {
+            "prompt": "A publisher prints 300 copies of each of 20 titles. How many books is that?",
+            "choices": [
+              "6 000",
+              "320"
+            ],
+            "answer": "6 000",
+            "reason": "Each title contributes a whole group of 300 copies.",
+            "retry": "Draw one box for each title. Does every box hold a full set of copies?",
+            "reasoning": {
+              "idea": "There are twenty groups of three hundred",
+              "misconception": "I added the titles and copies",
+              "probe": "Imagine just two titles with 300 copies each. Would adding two to 300 count both piles?",
+              "paraphrase": "20 times 300 is 6000"
+            }
+          }
+        },
+        "spoken": "Suppose someone spent a thousand pounds every second for a year. What would that cost? Now imagine a library with a trillion books. Assume a million new titles appear each year. How many years of new titles would that represent if every book were different? What if the library kept several copies of each title?",
+        "review": {
+          "prompt": "A charity promises 50 meals every hour for a full week. How many meals is that?",
+          "answer": "8 400",
+          "alternatives": [
+            "350",
+            "1 200"
+          ],
+          "hint": "Count hours in a week before applying the rate.",
+          "explanation": "Seven days of 24 hours give 168 hours. Multiply by 50 to get 8 400.",
+          "reasoning": {
+            "prompt": "What assumption matters for the total?",
+            "answer": "Service continues through the night",
+            "alternative": "Each meal takes an hour to eat",
+            "probe": "What would happen to the promised total if the kitchen closed for eight hours each night?",
+            "wording": {
+              "answer": [
+                "They serve meals all night"
+              ],
+              "alternative": [
+                "It takes an hour to eat"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A catalogue lists 400 titles. The warehouse has exactly 3 copies per title. How many physical books?",
+            "answer": "1 200",
+            "alternatives": [
+              "400",
+              "403"
+            ],
+            "hint": "Sketch three shelves with a complete set on each.",
+            "explanation": "Three copies of each of four hundred titles make twelve hundred books.",
+            "reasoning": {
+              "prompt": "Why is title count alone insufficient?",
+              "answer": "Several copies can share a title",
+              "alternative": "Each title must be a different length",
+              "probe": "Imagine three identical books on a shelf. How many catalogue entries would you need to name them?"
+            },
+            "choiceHints": {
+              "400": "Are you counting different titles or individual copies on the shelves?",
+              "403": "Do the three copies belong to the whole warehouse or to every title?"
+            }
+          },
+          "extension": {
+            "prompt": "A venue has 200 seats and runs three shows in a day. Could it sell 550 seated admissions that day, with one admission per seat per show?",
+            "answer": "Yes",
+            "alternatives": [
+              "No",
+              "Only with standing room"
+            ],
+            "hint": "Count seat uses across all shows.",
+            "explanation": "There are 600 seat uses available over three shows. Selling 550 is possible though actual sales could be lower.",
+            "reasoning": {
+              "prompt": "What does 600 represent?",
+              "answer": "A capacity limit",
+              "alternative": "Proof of actual attendance",
+              "probe": "Picture one show with empty seats. Does the number of seats tell you how many tickets were actually sold?"
+            },
+            "choiceHints": {
+              "No": "Can the same seat be sold again for a later show?",
+              "Only with standing room": "What is the combined seated capacity across all three shows?"
+            }
+          },
+          "choiceHints": {
+            "350": "Have you counted one hour of meals per day or every hour of each day?",
+            "1 200": "How many days does a single group of twenty-four hours cover?"
+          }
+        }
       },
       {
         "title": "Estimate with areas, volumes and rates",
         "teach": "Most Fermi problems reduce to area times density, volume times packing, or rate times time. A crowd estimate is area times people per square metre; a jar of sweets is volume times sweets per litre; a download is size divided by rate. Choosing the right decomposition is the skill; the arithmetic afterwards is one-significant-figure multiplication.",
         "try": "Estimate the number of people in a 100 m x 50 m field at 2 people per square metre, and the time to download 5 x 10^10 bytes at 2 x 10^7 bytes per second. Give both as orders of magnitude with the decomposition named.",
-        "check": "Crowd: 5 x 10^3 m^2 x 2 = 1 x 10^4 people, order 10^4. Download: 5 x 10^10 / 2 x 10^7 = 2.5 x 10^3 s, about 42 minutes, order 10^3 seconds. Decompositions are area-times-density and size-divided-by-rate."
+        "check": "Crowd: 5 x 10^3 m^2 x 2 = 1 x 10^4 people, order 10^4. Download: (5 x 10^10) / (2 x 10^7) = 2.5 x 10^3 s, about 42 minutes, order 10^3 seconds. Decompositions are area-times-density and size-divided-by-rate.",
+        "checkpoint": {
+          "hint": "Label the area and the download size with their units.",
+          "nextHint": "Try multiplying or dividing by each rate. Which operation leaves people in one calculation and seconds in the other?",
+          "method": {
+            "prompt": "To get seconds from bytes, what do you do with bytes per second?",
+            "choices": [
+              "Multiply by the rate",
+              "Divide by the rate"
+            ],
+            "answer": "Divide by the rate",
+            "reason": "Dividing cancels bytes and brings seconds to the top.",
+            "retry": "Which operation leaves seconds after the two byte units cancel?",
+            "reasoning": {
+              "idea": "The bytes cancel",
+              "misconception": "I multiply size by speed",
+              "probe": "Try a file of ten bytes arriving at two bytes per second. How many seconds do you count?",
+              "paraphrase": "Size divided by speed gives time"
+            }
+          },
+          "transfer": {
+            "prompt": "At the same file size, how does twice the speed change the time?",
+            "choices": [
+              "It halves",
+              "It doubles"
+            ],
+            "answer": "It halves",
+            "reason": "Twice as many bytes arrive each second, so fewer seconds are needed.",
+            "retry": "Picture two identical files arriving together in the time one used to take.",
+            "reasoning": {
+              "idea": "Twice as much arrives each second",
+              "misconception": "Twice the speed means twice the time",
+              "probe": "Race two downloads of the same file. Which progress bar reaches the end first?",
+              "paraphrase": "It takes half the time at twice the speed"
+            }
+          }
+        },
+        "spoken": "Picture a field a hundred metres long and fifty metres wide, with two people per square metre. Estimate the crowd. Now imagine downloading fifty billion bytes at twenty million bytes per second. How long would that take? Explain which units you cancelled and give each order of magnitude.",
+        "review": {
+          "prompt": "A hall measures 30 m by 20 m. Estimate the crowd at three people per square metre.",
+          "answer": "1 800",
+          "alternatives": [
+            "600",
+            "150"
+          ],
+          "hint": "Start by measuring floor space in square metres.",
+          "explanation": "The floor covers 600 square metres. Three people per square metre give 1 800 people.",
+          "reasoning": {
+            "prompt": "Why use area instead of perimeter?",
+            "answer": "The density applies to the floor surface",
+            "alternative": "People only stand along walls",
+            "probe": "Imagine a crowd filling the middle of the room. Would counting only the people touching the walls include them?",
+            "wording": {
+              "answer": [
+                "People are counted per square metre"
+              ],
+              "alternative": [
+                "Everyone stands around the edge"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "How long does a 900 MB download take at a steady 15 MB per second?",
+            "answer": "60 seconds",
+            "alternatives": [
+              "15 seconds",
+              "13 500 seconds"
+            ],
+            "hint": "Count the groups of fifteen megabytes.",
+            "explanation": "Each second delivers 15 MB. Dividing 900 by 15 gives 60 seconds. Multiplying 60 by 15 gives the original 900 MB.",
+            "reasoning": {
+              "prompt": "Which calculation checks the time?",
+              "answer": "Multiply time by speed to recover file size",
+              "alternative": "Add the number of seconds to the download speed",
+              "probe": "In one second you receive one second’s worth of data. How would you combine sixty such chunks?"
+            },
+            "choiceHints": {
+              "15 seconds": "At the stated rate, how much would arrive in fifteen seconds?",
+              "13 500 seconds": "Are you finding how many batches fit in the file or making that many copies of the file?"
+            }
+          },
+          "extension": {
+            "prompt": "A rectangular plot has four plants per square metre. Double each side and keep the density fixed. By what factor does the plant count grow?",
+            "answer": "4",
+            "alternatives": [
+              "2",
+              "8"
+            ],
+            "hint": "Draw the enlarged rectangle using copies of the original.",
+            "explanation": "Two copies fit across and two down. Four equal areas need four times the plants.",
+            "reasoning": {
+              "prompt": "Why does density stay out of the ratio?",
+              "answer": "Both plots use the same rate per area",
+              "alternative": "Density doubles with the length",
+              "probe": "Write the plant count for each plot as area times four. What happens to the two fours when you divide the counts?"
+            },
+            "choiceHints": {
+              "2": "What happens to the number of rows as well as the plants in each row?",
+              "8": "Which two lengths change, and is the number of plants per square metre changing too?"
+            }
+          },
+          "choiceHints": {
+            "600": "Is your estimate counting square metres or the people standing in them?",
+            "150": "Did you add the two side lengths or find the area they enclose?"
+          }
+        }
       }
     ]
   },
@@ -163,21 +2055,336 @@
     "lessons": [
       {
         "title": "Distances that need light-years",
-        "teach": "A light-year is the distance light travels in a year: 9.46 x 10^15 m. The Sun is 1.50 x 10^11 m away (8.3 light-minutes), Proxima Centauri 4.25 light-years, the Milky Way about 10^5 light-years across, and the observable universe about 9 x 10^10 light-years in radius. Astronomers also use the parsec, 3.09 x 10^16 m or 3.26 light-years, defined by parallax of one arcsecond. Each unit exists because the metre stops being useful.",
+        "teach": "A light-year is the distance light travels in a year, about 9.46 × 10^15 m. Use 1.50 × 10^11 m for the distance from Earth to the Sun. A parsec is about 3.09 × 10^16 m or 3.26 light-years. Choose a unit that makes comparisons easy to read.",
         "try": "Convert the Sun's distance to light-minutes using c = 3.00 x 10^8 m/s, and Proxima's 4.25 light-years to metres and parsecs. State which unit you would use for a galaxy survey and why.",
-        "check": "Sun: 1.50 x 10^11 / 3.00 x 10^8 = 500 s = 8.3 light-minutes. Proxima: 4.25 x 9.46 x 10^15 = 4.02 x 10^16 m = 1.30 pc. Galaxy surveys use megaparsecs because parsecs scale to inter-galactic distances without enormous exponents."
+        "check": "Light travel time is (1.50 × 10^11 m) ÷ (3.00 × 10^8 m/s) = 500 s. The distance is about 8.3 light-minutes. Proxima is about 4.25 × 9.46 × 10^15 m ≈ 4.02 × 10^16 m, or 4.25 ÷ 3.26 ≈ 1.30 parsecs. A megaparsec groups a million parsecs, convenient for large distances between galaxies.",
+        "checkpoint": {
+          "hint": "Find the distance light covers in one minute. Keep the units beside the speed.",
+          "nextHint": "Divide each distance by the length of the unit you want. Which unit gives a convenient number for a very long distance?",
+          "method": {
+            "prompt": "What does a light-year measure?",
+            "choices": [
+              "Distance",
+              "Duration"
+            ],
+            "answer": "Distance",
+            "reason": "The year gives the travel time. The unit names the path length.",
+            "retry": "Think about a kilometre travelled in a minute. What does the path measure?",
+            "reasoning": {
+              "idea": "Light travels a distance in a year",
+              "misconception": "A light-year is a kind of year",
+              "probe": "A one-hour walk has a duration and a path length. Which one would you mark on a map of space?",
+              "paraphrase": "It's how far light goes in a year"
+            }
+          },
+          "transfer": {
+            "prompt": "A signal takes 12 minutes to reach a probe at light speed. How far away is it?",
+            "choices": [
+              "12 light-minutes",
+              "12 light-years"
+            ],
+            "answer": "12 light-minutes",
+            "reason": "Match the travel time to the time in the distance unit.",
+            "retry": "How long was the signal actually travelling?",
+            "reasoning": {
+              "idea": "The journey takes twelve minutes",
+              "misconception": "Space distances always use years",
+              "probe": "Imagine light travelling for one minute at a time. What name would you give each stretch?",
+              "paraphrase": "Light travels for twelve minutes"
+            }
+          }
+        },
+        "spoken": "Light travels about three hundred million metres in a second. Use the distance to the Sun on the page to work out how many light minutes separate us. Proxima Centauri is four point two five light years away. Convert that distance to metres and parsecs. Which unit would you use to compare distances between galaxies?",
+        "review": {
+          "prompt": "Light travels through space for 1 200 seconds before reaching a probe. What distance does it cover in light-minutes?",
+          "answer": "20 light-minutes",
+          "alternatives": [
+            "1 200 light-minutes",
+            "2 light-minutes"
+          ],
+          "hint": "Find the number of minutes the signal travels.",
+          "explanation": "Divide the 1 200 seconds by 60. Light covers twenty light-minutes in twenty minutes.",
+          "reasoning": {
+            "prompt": "Which quantity is a light-minute?",
+            "answer": "Distance light travels in one minute",
+            "alternative": "A speed measured per minute",
+            "probe": "If a beam travels for twice as long at the same speed, which changes, its speed or how far it gets?",
+            "wording": {
+              "answer": [
+                "How far light goes in a minute"
+              ],
+              "alternative": [
+                "How fast light goes"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "Use 3.26 light-years per parsec. A star is 6.52 light-years away. How many parsecs?",
+            "answer": "2 parsecs",
+            "alternatives": [
+              "3.26 parsecs",
+              "6.52 parsecs"
+            ],
+            "hint": "Compare the stated distance with the length of one parsec.",
+            "explanation": "Two lengths of 3.26 light-years make 6.52 light-years.",
+            "reasoning": {
+              "prompt": "Why does the numerical count shrink?",
+              "answer": "A parsec is a longer unit",
+              "alternative": "The star moved closer",
+              "probe": "Measure the same table in centimetres and in metres. Why does one measurement use a smaller number?"
+            },
+            "choiceHints": {
+              "3.26 parsecs": "Is that the number of light-years in one parsec or the number of parsecs to the star?",
+              "6.52 parsecs": "Should counting in a larger unit leave the numerical value unchanged?"
+            }
+          },
+          "extension": {
+            "prompt": "Light travels at about 300 000 km per second. How far does it go in five seconds?",
+            "answer": "1 500 000 km",
+            "alternatives": [
+              "60 000 km",
+              "150 000 km"
+            ],
+            "hint": "Draw five equal one-second segments.",
+            "explanation": "Five segments of 300 000 kilometres make one and a half million kilometres.",
+            "reasoning": {
+              "prompt": "Which units cancel in speed times time?",
+              "answer": "Seconds",
+              "alternative": "Kilometres",
+              "probe": "Write the speed as a fraction with distance above time. Which unit will appear both below the line and in the elapsed time?"
+            },
+            "choiceHints": {
+              "60 000 km": "Would light travel less if you gave it five times as long?",
+              "150 000 km": "Estimate the distance after one second. Is your five-second distance larger?"
+            }
+          },
+          "choiceHints": {
+            "1 200 light-minutes": "Which time unit is used in the question, and which one is built into the distance unit?",
+            "2 light-minutes": "Convert that travel time back to seconds. Does it account for the whole journey?"
+          }
+        }
       },
       {
         "title": "Counting atoms with the mole",
         "teach": "At the small end, counting atoms needs the mole: one mole is exactly 6.02214076 x 10^23 entities, the Avogadro constant. Twelve grams of carbon-12 contains one mole of atoms; 18 g of water contains one mole of molecules, about 18 mL. The mole is a counting bundle like 'dozen', chosen so that laboratory masses in grams map to particle counts. A teaspoon of water therefore holds about 10^23 molecules, more than all the stars in the observable universe (~10^22 to 10^24).",
         "try": "Compute molecules in 9 g of water and in 1 kg of water, and compare the 1 kg count with a stated estimate of stars in the observable universe (10^23). Show the mole mass you used and why 18 g per mole.",
-        "check": "9 g = 0.5 mol = 3.01 x 10^23 molecules; 1 kg = 55.6 mol = 3.35 x 10^25 molecules, about 300 times the 10^23 star estimate. Molar mass 18 g/mol follows from 2 x 1 + 16 for H2O."
+        "check": "9 g = 0.5 mol = 3.01 x 10^23 molecules; 1 kg = 55.6 mol = 3.35 x 10^25 molecules, about 300 times the 10^23 star estimate. Molar mass 18 g/mol follows from 2 x 1 + 16 for H2O.",
+        "checkpoint": {
+          "hint": "Put both sample masses in grams. Count the hydrogen and oxygen atoms in one water molecule.",
+          "nextHint": "First convert grams to moles. Then use molecules per mole. Which units disappear at each step?",
+          "method": {
+            "prompt": "To get moles from grams, what do you do with grams per mole?",
+            "choices": [
+              "Multiply by it",
+              "Divide by it"
+            ],
+            "answer": "Divide by it",
+            "reason": "Count how many mole-sized masses fit in the sample.",
+            "retry": "For a sample with the mass of one mole, which operation would give one?",
+            "reasoning": {
+              "idea": "The grams cancel",
+              "misconception": "I multiply the two masses",
+              "probe": "Imagine a sample with exactly the mass of one mole. Which operation would give one?",
+              "paraphrase": "I count how many mole sized groups fit in the sample"
+            }
+          },
+          "transfer": {
+            "prompt": "A substance has molar mass 30 grams per mole. How many moles in 45 grams?",
+            "choices": [
+              "One and a half",
+              "Two thirds"
+            ],
+            "answer": "One and a half",
+            "reason": "One full 30 and half of another make 45.",
+            "retry": "Does the sample weigh more or less than one mole?",
+            "reasoning": {
+              "idea": "Forty five divided by thirty is one and a half",
+              "misconception": "I divided thirty by forty five",
+              "probe": "One mole weighs thirty grams. Does a heavier sample contain more or less than a mole?",
+              "paraphrase": "45 divided by 30 is 1.5"
+            }
+          }
+        },
+        "spoken": "A water molecule has two hydrogen atoms and one oxygen atom. Explain why a mole of water has a mass of about eighteen grams. How many molecules are in nine grams, and how many in a kilogram? Compare the second count with an estimate of ten to the power twenty three stars in the observable universe.",
+        "review": {
+          "prompt": "Use 18 grams per mole for water. How many moles are in 54 grams?",
+          "answer": "3 moles",
+          "alternatives": [
+            "36 moles",
+            "972 moles"
+          ],
+          "hint": "Count groups of eighteen grams.",
+          "explanation": "Three portions of eighteen grams make fifty-four grams.",
+          "reasoning": {
+            "prompt": "Why divide the sample mass by molar mass?",
+            "answer": "The grams cancel to leave moles",
+            "alternative": "One gram always equals one mole",
+            "probe": "Imagine scoops that each hold one mole of this substance. Would every substance need the same number of grams per scoop?",
+            "wording": {
+              "answer": [
+                "The grams cancel out"
+              ],
+              "alternative": [
+                "A mole always weighs a gram"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "One mole of water contains about 6 × 10^23 water molecules. How many water molecules are in a quarter of a mole?",
+            "answer": "1.5 × 10^23",
+            "alternatives": [
+              "2.4 × 10^24",
+              "1.5 × 10^22"
+            ],
+            "hint": "Split the molecule count into four equal parts.",
+            "explanation": "Six divided by four gives one and a half. The power of ten can stay the same.",
+            "reasoning": {
+              "prompt": "Which operation represents taking a quarter?",
+              "answer": "Divide by four",
+              "alternative": "Multiply by four",
+              "probe": "Split a collection into four equal piles. Is one pile bigger or smaller than the collection?"
+            },
+            "choiceHints": {
+              "2.4 × 10^24": "Should a quarter of a sample contain more molecules than the whole sample?",
+              "1.5 × 10^22": "Multiply your count by four. Does the exponent get you back to the original count?"
+            }
+          },
+          "extension": {
+            "prompt": "A sample has molar mass 44 grams per mole. What mass is half a mole?",
+            "answer": "22 g",
+            "alternatives": [
+              "88 g",
+              "44 g"
+            ],
+            "hint": "Divide a one-mole sample into two equal portions.",
+            "explanation": "Half of forty-four grams is twenty-two grams.",
+            "reasoning": {
+              "prompt": "Why use multiplication by one half?",
+              "answer": "The mass scales with the number of moles",
+              "alternative": "The molar mass itself has halved",
+              "probe": "If you pour away half a sample, does the mass of one full mole of that substance change?"
+            },
+            "choiceHints": {
+              "88 g": "Should a smaller amount of the same substance have a greater mass?",
+              "44 g": "What amount of substance does the stated molar mass describe?"
+            }
+          },
+          "choiceHints": {
+            "36 moles": "If you subtract one portion, are you left with a mass or a count of portions?",
+            "972 moles": "If you multiply grams by grams per mole, do the mass units cancel?"
+          }
+        }
       },
       {
         "title": "Powers of ten across the whole universe",
         "teach": "The observable universe spans about 10^26 m; a proton is about 10^-15 m; that is 41 orders of magnitude between the largest and smallest meaningful lengths. Physics notation lives on this ladder: nanometre 10^-9, micrometre 10^-6, millimetre 10^-3, kilometre 10^3, megametre 10^6, gigametre 10^9. Placing any quantity on the ladder tells you which branch of physics owns it and which instruments can see it.",
         "try": "Place these on the metre ladder with prefixes: a virus (10^-7 m), a cell (10^-5 m), a person (10^0 m), a mountain (10^4 m), Earth (10^7 m), the Sun's diameter (10^9 m). Then state how many orders of magnitude separate a virus from Earth.",
-        "check": "100 nm, 10 micrometres, 1 m, 10 km, 10 Mm (Earth radius order; diameter 1.27 x 10^7 m), 1 Gm. Virus to Earth: 10^7 / 10^-7 = 10^14, fourteen orders of magnitude."
+        "check": "100 nm, 10 micrometres, 1 m, 10 km, 10 Mm (Earth radius order; diameter 1.27 x 10^7 m), 1 Gm. Virus to Earth: 10^7 / 10^-7 = 10^14, fourteen orders of magnitude.",
+        "checkpoint": {
+          "hint": "Mark one metre as zero on an exponent line. Put smaller lengths to its left.",
+          "nextHint": "Count intervals across zero. Check by dividing the larger length by the smaller.",
+          "method": {
+            "prompt": "What measures the gap in orders of magnitude between powers of ten?",
+            "choices": [
+              "Ratio of exponents",
+              "Difference of exponents"
+            ],
+            "answer": "Difference of exponents",
+            "reason": "A ratio of lengths becomes a subtraction of exponents.",
+            "retry": "Imagine one length has exponent zero. Would division by that exponent work?",
+            "reasoning": {
+              "idea": "Dividing powers subtracts exponents",
+              "misconception": "Dividing powers divides exponents",
+              "probe": "Compare a hundred with one. One has exponent zero. Could you divide the exponents in that example?",
+              "paraphrase": "I subtract the exponents"
+            }
+          },
+          "transfer": {
+            "prompt": "How many steps from exponent minus four to exponent three?",
+            "choices": [
+              "One",
+              "Seven"
+            ],
+            "answer": "Seven",
+            "reason": "Four steps reach zero and three more reach three.",
+            "retry": "Draw zero between the two exponents. Count both parts of the journey.",
+            "reasoning": {
+              "idea": "I count four to zero and three more",
+              "misconception": "I subtracted three from four",
+              "probe": "Put your fingers on minus four and plus three on a number line. Are the marks on the same side of zero?",
+              "paraphrase": "Four plus three is seven"
+            }
+          }
+        },
+        "spoken": "Draw a ladder of powers of ten in metres. Put a virus, a cell, a person, a mountain, the Earth and the Sun on it using the sizes on the page. Give each size a suitable metric prefix. How many orders of magnitude separate the virus and the Earth?",
+        "review": {
+          "prompt": "How many orders of magnitude separate 10^-6 m and 10^2 m?",
+          "answer": "8",
+          "alternatives": [
+            "4",
+            "12"
+          ],
+          "hint": "Count the jumps up to one metre, then continue.",
+          "explanation": "Six steps to exponent zero and two more to exponent two give eight.",
+          "reasoning": {
+            "prompt": "Why count across zero?",
+            "answer": "The exponents have opposite signs",
+            "alternative": "Negative lengths reverse direction",
+            "probe": "Mark minus six and plus two on a number line of exponents. What lies between the two marks?",
+            "wording": {
+              "answer": [
+                "One exponent is negative and the other is positive"
+              ],
+              "alternative": [
+                "Negative lengths go backwards"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A grain is 3 × 10^-3 m long. Which length matches it?",
+            "answer": "3 mm",
+            "alternatives": [
+              "3 micrometres",
+              "3 km"
+            ],
+            "hint": "Which prefix means a thousandth?",
+            "explanation": "A millimetre is a thousandth of a metre, so the length is three millimetres.",
+            "reasoning": {
+              "prompt": "Which conversion recovers metres?",
+              "answer": "Divide millimetres by one thousand",
+              "alternative": "Multiply millimetres by one thousand",
+              "probe": "A ruler shows 1 000 millimetres. Which calculation brings that reading back to one metre?"
+            },
+            "choiceHints": {
+              "3 micrometres": "Does the micro prefix represent a thousandth or a millionth of a metre?",
+              "3 km": "Is a kilometre larger or smaller than a metre? Which size does a negative exponent suggest?"
+            }
+          },
+          "extension": {
+            "prompt": "A wire is 2 micrometres wide. How many nanometres is that?",
+            "answer": "2 000 nm",
+            "alternatives": [
+              "200 nm",
+              "0.002 nm"
+            ],
+            "hint": "Compare exponents minus six and minus nine.",
+            "explanation": "A micrometre is one thousand nanometres. Two give two thousand.",
+            "reasoning": {
+              "prompt": "Why does the number increase?",
+              "answer": "A nanometre is smaller",
+              "alternative": "The physical width of the wire increases",
+              "probe": "Imagine swapping your ruler for one with a thousand times as many marks. Has the object changed?"
+            },
+            "choiceHints": {
+              "200 nm": "How many powers of ten separate micro and nano?",
+              "0.002 nm": "If the measuring unit gets smaller, should you need fewer of those units?"
+            }
+          },
+          "choiceHints": {
+            "4": "Does a move from a negative exponent to a positive one cross zero?",
+            "12": "Are steps between powers counted by multiplying exponents or finding their separation?"
+          }
+        }
       }
     ]
   },
@@ -191,19 +2398,334 @@
         "title": "Decimal and binary prefixes",
         "teach": "Storage marketing uses decimal prefixes: kilobyte 10^3, megabyte 10^6, gigabyte 10^9, terabyte 10^12, petabyte 10^15 bytes. Operating systems often count in binary: kibibyte 2^10 = 1024, mebibyte 2^20, gibibyte 2^30, tebibyte 2^40. A '1 TB' drive holds 10^12 bytes, which is 931 GiB, so the OS shows less than the label and neither is lying. Reading the prefix correctly is the difference between a bug report and a shrug.",
         "try": "Compute how many GiB a 2 x 10^12 byte drive shows, and how many bytes a file labelled 4 GiB holds. Then explain the 7% gap in one sentence using 2^30 versus 10^9.",
-        "check": "2 x 10^12 / 2^30 = 1862.6 GiB; 4 GiB = 4 x 2^30 = 4.295 x 10^9 bytes. The gap is (2^30 - 10^9)/10^9 = 7.4%, because binary prefixes grow by 1024 and decimal by 1000."
+        "check": "A GiB holds 1 073 741 824 bytes. Divide 2 × 10^12 by that number to get about 1862.6 GiB. Multiply it by four to get exactly 4 294 967 296 bytes. A GiB contains about 7.4% more bytes than a GB, so a fixed file measures about 6.9% fewer GiB than GB.",
+        "checkpoint": {
+          "hint": "Write down how many bytes each unit represents before converting.",
+          "nextHint": "Use the same byte total in both systems. For the percentage, which unit size is your reference?",
+          "method": {
+            "prompt": "Which is the larger unit?",
+            "choices": [
+              "One GB",
+              "One GiB"
+            ],
+            "answer": "One GiB",
+            "reason": "A binary step uses 1024 in place of 1000. Three steps compound the difference.",
+            "retry": "Compare a single step of 1024 with a step of 1000. Repeat the same step three times.",
+            "reasoning": {
+              "idea": "1024 is bigger than 1000",
+              "misconception": "The shorter name means a larger unit",
+              "probe": "Build each unit in three steps from one byte. Which path uses the larger multiplier at each step?",
+              "paraphrase": "A gibibyte has more bytes"
+            }
+          },
+          "transfer": {
+            "prompt": "For the same file, which count is larger?",
+            "choices": [
+              "The count in GiB",
+              "The count in GB"
+            ],
+            "answer": "The count in GB",
+            "reason": "Smaller units take more of them to measure the same file.",
+            "retry": "Imagine measuring one table with short and long rulers. Which takes more ruler lengths?",
+            "reasoning": {
+              "idea": "A GB is smaller",
+              "misconception": "A bigger unit gives a bigger count",
+              "probe": "Measure a tabletop in centimetres, then metres. Which measurement has the larger number?",
+              "paraphrase": "Gigabytes are smaller"
+            }
+          }
+        },
+        "spoken": "One gigabyte contains a billion bytes. One gibibyte contains two to the power thirty bytes. Express a two trillion byte drive in gibibytes. Then express four gibibytes in bytes. Why do the two unit sizes differ by about seven percent?",
+        "review": {
+          "prompt": "A file has 2 048 bytes. How many kibibytes does it contain?",
+          "answer": "2 KiB",
+          "alternatives": [
+            "2.048 KiB",
+            "2048 KiB"
+          ],
+          "hint": "Use the binary step size for a kibibyte.",
+          "explanation": "Dividing by 1 024 gives two kibibytes. Dividing by 1 000 would give kilobytes.",
+          "reasoning": {
+            "prompt": "What does the binary prefix tell you?",
+            "answer": "Use a power of two",
+            "alternative": "Use a power of ten",
+            "probe": "Start with one and double ten times. Does that reach 1 000 or 1 024?",
+            "wording": {
+              "answer": [
+                "It's based on powers of two"
+              ],
+              "alternative": [
+                "It's based on powers of ten"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A file is 5 MB in decimal units. How many bytes does it contain?",
+            "answer": "5 000 000",
+            "alternatives": [
+              "5 242 880",
+              "5 000"
+            ],
+            "hint": "Count two decimal prefix steps from bytes.",
+            "explanation": "Five groups of a million bytes give five million bytes.",
+            "reasoning": {
+              "prompt": "Why avoid multiplying twice by 1 024?",
+              "answer": "That would convert MiB",
+              "alternative": "That would convert bits to bytes",
+              "probe": "Look closely at the prefix in the question. Would you use the same multiplier for a mebibyte and a megabyte?"
+            },
+            "choiceHints": {
+              "5 242 880": "Which prefix would call for two steps of 1 024?",
+              "5 000": "How many decimal steps separate mega from the base unit?"
+            }
+          },
+          "extension": {
+            "prompt": "The same drive is labelled in TB and TiB. Which label has the smaller numerical count?",
+            "answer": "TiB",
+            "alternatives": [
+              "TB",
+              "Both are equal"
+            ],
+            "hint": "Imagine measuring a room with longer and shorter rulers.",
+            "explanation": "A tebibyte contains more bytes than a terabyte, so fewer tebibytes describe the same drive.",
+            "reasoning": {
+              "prompt": "What stays fixed when changing the unit?",
+              "answer": "The total byte count",
+              "alternative": "The number printed before the unit",
+              "probe": "Imagine copying the file to an identical drive whose display uses different units. Did you copy any extra bytes?"
+            },
+            "choiceHints": {
+              "TB": "Would a longer ruler take more or fewer lengths to cross a room?",
+              "Both are equal": "If the two labels counted equal groups, would their groups contain the same number of bytes?"
+            }
+          },
+          "choiceHints": {
+            "2.048 KiB": "What size step did you use for a binary prefix instead of a decimal one?",
+            "2048 KiB": "If one unit holds many bytes, should the count stay as large as the byte count?"
+          }
+        }
       },
       {
         "title": "Estimate media sizes from rates",
         "teach": "Media size is rate times time: video at 25 megabits per second for two hours is 25 x 10^6 / 8 bytes per second times 7200 s = 2.25 x 10^10 bytes, about 22.5 GB. Audio at 128 kilobits per second for an hour is 5.76 x 10^7 bytes, about 58 MB. Bits versus bytes is the classic factor-of-eight error; always convert to bytes before comparing with storage.",
         "try": "Compute the size of a 90-minute film at 8 megabits per second and of a 3-minute song at 320 kilobits per second, in bytes and in GB/MB. Then state how many such songs fit on a 64 GB phone with 20 GB already used.",
-        "check": "Film: 8 x 10^6 / 8 x 5400 = 5.4 x 10^9 bytes = 5.4 GB. Song: 320 x 10^3 / 8 x 180 = 7.2 x 10^6 bytes = 7.2 MB. Free space 44 x 10^9 / 7.2 x 10^6 = about 6100 songs."
+        "check": "Film size is (8 × 10^6 ÷ 8) × 5400 = 5.4 × 10^9 bytes or 5.4 GB. Song size is (320 × 10^3 ÷ 8) × 180 = 7.2 × 10^6 bytes or 7.2 MB. Divide 44 000 MB by 7.2 MB. Ignoring overhead, 6111 whole songs fit, leaving 0.8 MB.",
+        "checkpoint": {
+          "hint": "Convert the running times to seconds. Mark whether each rate uses bits or bytes.",
+          "nextHint": "Find one song’s size in bytes. Compare it with free space in bytes and keep only whole songs.",
+          "method": {
+            "prompt": "How do you turn a bit count into a byte count?",
+            "choices": [
+              "Multiply by eight",
+              "Divide by eight"
+            ],
+            "answer": "Divide by eight",
+            "reason": "A byte holds eight bits. Count complete groups of eight.",
+            "retry": "Think of packing eight loose bits into each box. Will there be more boxes or more bits?",
+            "reasoning": {
+              "idea": "There are eight bits in a byte",
+              "misconception": "There are eight bytes in a bit",
+              "probe": "Pack sixteen separate bits into groups of eight. Do you have more groups or more loose bits?",
+              "paraphrase": "A byte has eight bits"
+            }
+          },
+          "transfer": {
+            "prompt": "At 16 megabits per second, how many megabytes arrive in three seconds?",
+            "choices": [
+              "Forty-eight",
+              "Six"
+            ],
+            "answer": "Six",
+            "reason": "Forty-eight is the number of megabits. Group them into bytes.",
+            "retry": "Check the unit after multiplying rate by time. Does it still say bits?",
+            "reasoning": {
+              "idea": "Forty-eight megabits make six megabytes",
+              "misconception": "The rate is in bytes",
+              "probe": "Check the label on the rate. After multiplying by seconds, have you changed bits into bytes yet?",
+              "paraphrase": "48 divided by 8 is 6"
+            }
+          }
+        },
+        "spoken": "A film lasts ninety minutes at eight megabits per second. A song lasts three minutes at three hundred and twenty kilobits per second. How large is each file in bytes? Give the film size in gigabytes and the song size in megabytes. How many whole songs fit on a sixty four gigabyte phone if twenty gigabytes are already used?",
+        "review": {
+          "prompt": "A stream sends 24 megabits per second for 10 seconds. How many decimal megabytes arrive?",
+          "answer": "30 MB",
+          "alternatives": [
+            "240 MB",
+            "3 MB"
+          ],
+          "hint": "Check whether your total counts bits or bytes.",
+          "explanation": "The stream sends 240 megabits. Eight bits per byte gives 30 megabytes.",
+          "reasoning": {
+            "prompt": "Why divide by eight only once?",
+            "answer": "The time conversion leaves the bit unit unchanged",
+            "alternative": "A second has eight parts",
+            "probe": "Multiply megabits per second by seconds. Before converting, what unit labels the result?",
+            "wording": {
+              "answer": [
+                "I still have megabits after multiplying by time"
+              ],
+              "alternative": [
+                "There are eight parts in a second"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A podcast runs for 5 minutes at 80 kilobits per second. Find the decimal file size.",
+            "answer": "3 MB",
+            "alternatives": [
+              "24 MB",
+              "50 MB"
+            ],
+            "hint": "Change minutes to seconds and bits to bytes.",
+            "explanation": "Three hundred seconds at ten kilobytes per second give three thousand kilobytes or three megabytes.",
+            "reasoning": {
+              "prompt": "Which conversion handles time?",
+              "answer": "Multiply minutes by sixty",
+              "alternative": "Divide minutes by eight",
+              "probe": "The rate is given per second. How many one-second chunks make a minute of audio?"
+            },
+            "choiceHints": {
+              "24 MB": "After multiplying by the duration, are you still counting bits?",
+              "50 MB": "How many seconds are in each minute, and which conversion uses eight?"
+            }
+          },
+          "extension": {
+            "prompt": "A device has 1 000 MB free. Each file takes 120 MB. How many whole files fit without overhead?",
+            "answer": "8",
+            "alternatives": [
+              "9",
+              "7"
+            ],
+            "hint": "Check that the proposed files fit and one more would exceed the space.",
+            "explanation": "Eight files take 960 MB. Nine need 1 080 MB.",
+            "reasoning": {
+              "prompt": "What happens to the remaining 40 MB?",
+              "answer": "It cannot hold another complete file",
+              "alternative": "It rounds up to another file",
+              "probe": "Try fitting another 120 MB file into the space left. Could the complete file be opened from those bytes?"
+            },
+            "choiceHints": {
+              "9": "What capacity would nine complete files need?",
+              "7": "After seven files, how much space is left for one more?"
+            }
+          },
+          "choiceHints": {
+            "240 MB": "After multiplying the rate by time, what unit is left when seconds cancel?",
+            "3 MB": "Does that amount cover a single second or the whole transfer?"
+          }
+        }
       },
       {
         "title": "Exponential growth in data and compute",
-        "teach": "Data and compute grow multiplicatively, so linear intuition fails: doubling every two years means a thousand-fold in twenty years and a million-fold in forty. Chess positions, protein folds and training sets all explode this way. When a claim says 'data doubles every year', convert it to a power of two over the stated horizon before believing any storage plan built on today's numbers.",
+        "teach": "Suppose a folder doubles in size every two years. After two years you have twice the original size. After four years you have twice that again. Draw a table with elapsed time, completed doublings and size. Check that each row doubles the previous size before extending the pattern.",
         "try": "A dataset is 10^12 bytes today and doubles every 2 years. Compute its size in 10 years and in 30 years as powers of ten, and state how many 2 x 10^12 byte drives the 30-year size needs.",
-        "check": "10 years = 5 doublings = 32 x 10^12 = 3.2 x 10^13 bytes; 30 years = 15 doublings = 32768 x 10^12 = 3.28 x 10^16 bytes, about 16 400 drives of 2 x 10^12 bytes. The million-fold intuition is confirmed: 2^15 is about 3.3 x 10^4, not a million; a million-fold needs 40 years (2^20)."
+        "check": "Ten years give five doublings, so the size is 2^5 × 10^12 = 3.2 × 10^13 bytes. Thirty years give fifteen doublings and 2^15 × 10^12 = 3.2768 × 10^16 bytes. Divide 32 768 by two to get exactly 16 384 drives assuming all capacity is usable. Reaching a million times the original size would take twenty doublings or forty years.",
+        "checkpoint": {
+          "hint": "Draw a timeline. Mark a tick only when a full doubling period ends.",
+          "nextHint": "Use the number of completed periods as the exponent of two. Divide the unrounded total by drive capacity.",
+          "method": {
+            "prompt": "What goes in the exponent when a quantity doubles repeatedly?",
+            "choices": [
+              "Number of doubling periods",
+              "Number of years regardless of rate"
+            ],
+            "answer": "Number of doubling periods",
+            "reason": "A year only counts as a doubling if that is the period.",
+            "retry": "If the period lasted a decade, would every birthday mark a doubling?",
+            "reasoning": {
+              "idea": "I count how many times it doubles",
+              "misconception": "It doubles every year",
+              "probe": "Picture a six-year period between doublings. How many times would the size change in the first three years?",
+              "paraphrase": "I count the doublings"
+            }
+          },
+          "transfer": {
+            "prompt": "A file doubles every three years. After nine years what is the growth factor?",
+            "choices": [
+              "Six",
+              "Eight"
+            ],
+            "answer": "Eight",
+            "reason": "Three periods give two times two times two.",
+            "retry": "Draw a tick every three years. Start with one copy and double at each tick.",
+            "reasoning": {
+              "idea": "Two times two times two is eight",
+              "misconception": "I multiplied three by two",
+              "probe": "List the sizes after years three and six, starting at one. Do you add two or double the previous size?",
+              "paraphrase": "2 to the power of 3 is 8"
+            }
+          }
+        },
+        "spoken": "Start with a trillion bytes. The amount doubles every two years. Sketch a timeline and count completed doublings after ten years and after thirty years. Express each size in standard form. How many drives holding two trillion bytes each would the larger collection fill?",
+        "review": {
+          "prompt": "A 3 GB collection doubles every year. How large is it after four years?",
+          "answer": "48 GB",
+          "alternatives": [
+            "24 GB",
+            "12 GB"
+          ],
+          "hint": "Mark the starting size at year zero.",
+          "explanation": "Four doublings give 6, 12, 24 and 48 GB.",
+          "reasoning": {
+            "prompt": "Why multiply by sixteen?",
+            "answer": "Four factors of two accumulate",
+            "alternative": "Four years add four gigabytes",
+            "probe": "Start at 3 GB. After the first doubling, what amount will you double next?",
+            "wording": {
+              "answer": [
+                "It doubles four times"
+              ],
+              "alternative": [
+                "I add four gigabytes"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A dataset grows from 5 GB to 80 GB by doubling every six months. How long does that take?",
+            "answer": "24 months",
+            "alternatives": [
+              "16 months",
+              "48 months"
+            ],
+            "hint": "Count the jumps from five before converting to months.",
+            "explanation": "The sequence is 5, 10, 20, 40, 80. Four periods of six months take 24 months.",
+            "reasoning": {
+              "prompt": "Why count four periods for five readings?",
+              "answer": "The first reading is the starting point",
+              "alternative": "The first doubling takes no time",
+              "probe": "Draw five dots for the five readings. How many spaces between the dots represent elapsed time?"
+            },
+            "choiceHints": {
+              "16 months": "Can you mark each doubling on a timeline with half a year between marks?",
+              "48 months": "How many changes happen in one year at this rate?"
+            }
+          },
+          "extension": {
+            "prompt": "A 7 TB archive doubles twice. You can split it across drives. What is the fewest 5 TB drives needed if all capacity is usable?",
+            "answer": "6",
+            "alternatives": [
+              "5",
+              "4"
+            ],
+            "hint": "Work out the final size before dividing by drive capacity.",
+            "explanation": "Two doublings give 28 TB. Five drives hold 25 TB, so another is needed.",
+            "reasoning": {
+              "prompt": "Why use a whole drive for the remainder?",
+              "answer": "Three terabytes still need space",
+              "alternative": "All decimal answers must round up",
+              "probe": "After filling five drives, compare the unused data with the space available on those drives. Where could you put it?"
+            },
+            "choiceHints": {
+              "5": "How much of the archive would still need a home once five drives are full?",
+              "4": "How much can four drives hold compared with the size after the second doubling?"
+            }
+          },
+          "choiceHints": {
+            "24 GB": "Did you put the starting collection at year zero or year one?",
+            "12 GB": "What happens to the size at the end of each of the last two years?"
+          }
+        }
       }
     ]
   },
@@ -217,19 +2739,334 @@
         "title": "Factorials outrun exponentials",
         "teach": "Shuffling a 52-card deck has 52! outcomes, about 8.07 x 10^67; 100! is about 9.33 x 10^157. Factorials grow faster than any fixed-base exponential because each step multiplies by a growing number, not a constant. This is why brute-force search dies on permutations: adding one more item multiplies the work by the new count, so problems explode past any computer long before they look large.",
         "try": "Compute 10!, 20! and the ratio 20!/10! as powers of ten (use a calculator or Stirling's approximation). Then state how many times more work 21 items cost than 20, and 52 items than 51.",
-        "check": "10! = 3.63 x 10^6, 20! = 2.43 x 10^18, ratio about 6.7 x 10^11. One more item costs a factor of 21 at 20 items and 52 at 51 items; the multiplier grows with the problem, which is the explosion."
+        "check": "10! = 3.63 x 10^6, 20! = 2.43 x 10^18, ratio about 6.7 x 10^11. One more item costs a factor of 21 at 20 items and 52 at 51 items; the multiplier grows with the problem, which is the explosion.",
+        "checkpoint": {
+          "hint": "Expand a factorial into factors. Which factors cancel in a ratio?",
+          "nextHint": "Write the larger factorial as the smaller one times the leftover factors. What survives for consecutive inputs?",
+          "method": {
+            "prompt": "What changes from five factorial to six factorial?",
+            "choices": [
+              "Multiply by six",
+              "Add six"
+            ],
+            "answer": "Multiply by six",
+            "reason": "Every earlier factor stays in the product and one new factor joins it.",
+            "retry": "Write both products out. What does the extra factor do to the old product?",
+            "reasoning": {
+              "idea": "Six is an extra factor",
+              "misconception": "I add six to five factorial",
+              "probe": "Write the product for six factorial. What sign joins the six to the remaining product?",
+              "paraphrase": "Six factorial is six times five factorial"
+            }
+          },
+          "transfer": {
+            "prompt": "What is nine factorial divided by seven factorial?",
+            "choices": [
+              "Seventy-two",
+              "Two"
+            ],
+            "answer": "Seventy-two",
+            "reason": "After cancellation the factors eight and nine remain.",
+            "retry": "Strike out the common factors from one through seven. What remains?",
+            "reasoning": {
+              "idea": "Eight times nine is seventy two",
+              "misconception": "I subtracted seven from nine",
+              "probe": "Write out the two factorials. After crossing out the common factors, which operation still connects eight and nine?",
+              "paraphrase": "9 times 8 is 72"
+            }
+          }
+        },
+        "spoken": "A factorial counts ways to arrange distinct items. Use a calculator to compare ten factorial and twenty factorial. Find their ratio in standard form. If you try every arrangement, by what factor does the work increase from twenty items to twenty one? What about fifty one to fifty two?",
+        "review": {
+          "prompt": "How many orders can four distinct books have on a shelf?",
+          "answer": "24",
+          "alternatives": [
+            "16",
+            "10"
+          ],
+          "hint": "After placing a book, remove it from the available choices.",
+          "explanation": "Four choices, then three, then two, then one give twenty-four orders.",
+          "reasoning": {
+            "prompt": "Why does the count fall after each placement?",
+            "answer": "A book cannot occupy two positions",
+            "alternative": "The shelf becomes shorter",
+            "probe": "Mark the first book as used. How many books are still available for the second position?",
+            "wording": {
+              "answer": [
+                "I can't use the same book twice"
+              ],
+              "alternative": [
+                "The shelf gets shorter"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "How many times as many arrangements do eight distinct cards have as six?",
+            "answer": "56",
+            "alternatives": [
+              "2",
+              "14"
+            ],
+            "hint": "Cancel the factors common to both factorials.",
+            "explanation": "Eight factorial divided by six factorial leaves eight times seven.",
+            "reasoning": {
+              "prompt": "Why multiply the two remaining factors?",
+              "answer": "Each choice branches into more choices",
+              "alternative": "The difference in card counts is eight",
+              "probe": "Insert a seventh card into a row of six. For each resulting row, how many places could the eighth card go?"
+            },
+            "choiceHints": {
+              "2": "Does the difference in card counts measure all the possible places to insert them?",
+              "14": "Which factors survive when you cancel the first six factors of both factorials?"
+            }
+          },
+          "extension": {
+            "prompt": "A search tries every ordering of 11 distinct items once. Adding a twelfth item multiplies the number of trials by what factor?",
+            "answer": "12",
+            "alternatives": [
+              "11",
+              "2"
+            ],
+            "hint": "Look at the extra factor in the next factorial.",
+            "explanation": "Each ordering of eleven items has ten gaps between neighbours and two ends. The new item can go in any of those twelve positions. Removing it restores exactly one original ordering.",
+            "reasoning": {
+              "prompt": "What does the multiplier count?",
+              "answer": "Insertion positions for the new item",
+              "alternative": "Items already present before the insertion",
+              "probe": "Draw three items in a row. Count the gaps between them and the places at both ends. Is that the same as counting the items?"
+            },
+            "choiceHints": {
+              "11": "Have you counted the gap after the last item as a possible insertion point?",
+              "2": "How many places could the new item occupy in just one existing ordering?"
+            }
+          },
+          "choiceHints": {
+            "16": "After one book is placed, how many choices remain for the next space?",
+            "10": "Does each first choice lead to several later choices, or should the choices just be added?"
+          }
+        }
       },
       {
         "title": "Googol, googolplex and honest limits",
-        "teach": "A googol is 10^100, already more than the estimated 10^80 atoms in the observable universe. A googolplex is 10^googol, a 1 followed by a googol zeros: writing its digits would need more space than the universe contains particles. Graham's number, from a Ramsey-theory proof, is so far beyond a googolplex that even the number of digits in it is unknowably large. Named giants are useful as boundaries: they mark where physical representation ends and pure notation begins.",
-        "try": "Compare a googol with the atom estimate 10^80 as a ratio, and explain why a googolplex cannot be written out in full in this universe. Then state what kind of mathematical object Graham's number is (an upper bound in a proof), not a measured quantity.",
-        "check": "Googol / 10^80 = 10^20, a hundred billion billion times the atoms. A googolplex needs 10^100 digit positions, vastly more than 10^80 particles to store them. Graham's number is a proof upper bound, defined by recursive notation, not by counting anything physical."
+        "teach": "A googol is 10^100. A googolplex is ten raised to a googol. Compact notation lets us specify a number even when listing every digit would be impractical. Graham’s number is another example of a finite integer described using a short recursive rule.",
+        "try": "Compare a googol with an estimate of 10^80 atoms in the observable universe. Suppose writing each digit requires one atom. Could you write out a googolplex? Explain what it means for Graham’s number to be an upper bound in a proof.",
+        "check": "Dividing 10^100 by 10^80 gives 10^20. A googolplex needs a 1 followed by 10^100 zeros. Even the zeros exceed the assumed atom budget. This conclusion depends on the storage model. Graham’s number gives a ceiling for a quantity in a proof. The actual value can be smaller.",
+        "checkpoint": {
+          "hint": "Compare the powers by division. Separate the number of digits from the value they represent.",
+          "nextHint": "Suppose each zero needs one atom. Compare the available atoms with the required digit positions.",
+          "method": {
+            "prompt": "Is writing a power in compact notation the same as listing its digits?",
+            "choices": [
+              "Yes",
+              "No"
+            ],
+            "answer": "No",
+            "reason": "The exponent describes a pattern without printing every zero.",
+            "retry": "Compare writing ten squared with listing its decimal digits. Are they the same symbols?",
+            "reasoning": {
+              "idea": "The exponent describes a pattern",
+              "misconception": "The exponent lists every digit",
+              "probe": "Write ten cubed as a power and then in ordinary digits. Did your first version include three separate zeros?",
+              "paraphrase": "It's a shortcut for writing the number"
+            }
+          },
+          "transfer": {
+            "prompt": "How many digits does ten to the power of twelve have?",
+            "choices": [
+              "Twelve",
+              "Thirteen"
+            ],
+            "answer": "Thirteen",
+            "reason": "Count the initial one as well as the twelve zeros.",
+            "retry": "Try ten squared first. Does the exponent count the leading one?",
+            "reasoning": {
+              "idea": "There is a leading one",
+              "misconception": "I only counted the zeros",
+              "probe": "Write ten squared as an ordinary number. Compare the number of zeros with the total digit count.",
+              "paraphrase": "I have to count the one too"
+            }
+          }
+        },
+        "spoken": "A googol is ten to the power one hundred. A googolplex is ten raised to a googol. Compare a googol with an estimate of ten to the power eighty atoms in the observable universe. If each digit needed an atom, could you write a googolplex in full? What does it mean to say that Graham’s number is an upper bound in a proof?",
+        "review": {
+          "prompt": "How many times as large as 10^90 is a googol?",
+          "answer": "10^10",
+          "alternatives": [
+            "10^190",
+            "10^9"
+          ],
+          "hint": "Compare exponents by dividing the two powers.",
+          "explanation": "A googol is ten to the hundred. Subtracting ninety from a hundred leaves ten.",
+          "reasoning": {
+            "prompt": "Why subtract the exponents?",
+            "answer": "The comparison asks for a ratio",
+            "alternative": "The numbers are being added",
+            "probe": "Try asking how many hundreds fit into a thousand. Which operation compares their sizes this way?",
+            "wording": {
+              "answer": [
+                "I'm dividing one power by another"
+              ],
+              "alternative": [
+                "I'm adding the numbers"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "Write ten raised to a thousand in ordinary decimal notation. How many digit positions are needed?",
+            "answer": "1 001",
+            "alternatives": [
+              "1 000",
+              "1 010"
+            ],
+            "hint": "Try the same question for ten squared before scaling up.",
+            "explanation": "The leading one needs a position in addition to a thousand zeros.",
+            "reasoning": {
+              "prompt": "What does the exponent count here?",
+              "answer": "Trailing zeros",
+              "alternative": "All the digits including the leading one",
+              "probe": "Write ten squared in ordinary digits. How does the number of zeros compare with the total number of digits?"
+            },
+            "choiceHints": {
+              "1 000": "Have you reserved a position for the first non-zero digit too?",
+              "1 010": "How many positions does the leading one take before the string of zeros?"
+            }
+          },
+          "extension": {
+            "prompt": "A code writes 10^40 using a base and exponent. Does the short code prove that all decimal digits were individually stored?",
+            "answer": "No",
+            "alternatives": [
+              "Yes",
+              "Only for even exponents"
+            ],
+            "hint": "Compare a recipe with a list of everything it produces.",
+            "explanation": "The rule specifies one followed by forty zeros. Storing the rule need not store those digits individually.",
+            "reasoning": {
+              "prompt": "Why can the rule be short?",
+              "answer": "It describes a repeating pattern",
+              "alternative": "It changes the value",
+              "probe": "Compare the instruction “write a one followed by forty zeros” with the result of following it. Must the instruction contain every zero?"
+            },
+            "choiceHints": {
+              "Yes": "Could a program keep just the base and the exponent until someone asks to print the digits?",
+              "Only for even exponents": "Why would the parity of the exponent affect the storage format?"
+            }
+          },
+          "choiceHints": {
+            "10^190": "Which operation on powers answers how many times as large one quantity is as another?",
+            "10^9": "How many powers of ten separate the two exponents, including the last step up to a hundred?"
+          }
+        }
       },
       {
         "title": "Large numbers as proof tools",
-        "teach": "Mathematicians meet giants as bounds, not measurements: the Shannon number 10^120 estimates chess game-tree complexity; Skewes' number and TREE(3) arise where a theorem guarantees a threshold exists but cannot locate it small. Working with such numbers means manipulating their notation — towers, arrows, recursion — and comparing growth rates, because decimal expansion is meaningless at that scale. The skill is ordering functions by growth, not counting zeros.",
+        "teach": "Compare how expressions change when n increases. A huge constant stays put. An exponential with base two doubles at every step. A factorial multiplies by the next integer. In a proof, a bound gives a guarantee. An estimate based on plausible assumptions can help us judge size without giving that guarantee.",
         "try": "Order these by growth as n increases: 2^n, n!, n^n, and a tower of ten 2s (fixed). Then explain why 10^120 (Shannon) is a complexity estimate rather than a count of played games, and what 'upper bound' guarantees in a proof.",
-        "check": "For growing n: 2^n < n! < n^n; the fixed tower is a constant and eventually smallest. Shannon's 10^120 bounds possible game trees, not actual games; an upper bound guarantees the true value is at most that, which is enough for existence proofs even when far from tight."
+        "check": "Eventually the fixed tower is smallest, then 2^n, then n!, then n^n. At n = 4, 24 already exceeds 16, and subsequent factorial factors exceed two. For n greater than one, replacing all the smaller factorial factors by n increases the product. Shannon’s estimate uses assumptions about choices and game length. It counts no played games and gives no proven ceiling. An upper bound guarantees that the value cannot exceed it.",
+        "checkpoint": {
+          "hint": "Which expression stays fixed when you increase n? Compare the others one factor at a time.",
+          "nextHint": "Compare n copies of n with the factors from one to n. Then compare the later factorial factors with two.",
+          "method": {
+            "prompt": "Does a fixed tower get taller when n grows?",
+            "choices": [
+              "No",
+              "Yes"
+            ],
+            "answer": "No",
+            "reason": "A fixed height includes no variable n.",
+            "retry": "Point to the part of the tower that depends on n. Can you find one?",
+            "reasoning": {
+              "idea": "The height is fixed",
+              "misconception": "Every expression grows with n",
+              "probe": "Try changing n from two to three. Point to the symbol in the fixed tower that would need to change.",
+              "paraphrase": "The tower doesn't depend on n"
+            }
+          },
+          "transfer": {
+            "prompt": "If an upper bound is 80, must the quantity equal 80?",
+            "choices": [
+              "No",
+              "Yes"
+            ],
+            "answer": "No",
+            "reason": "The bound rules out larger values but leaves smaller ones possible.",
+            "retry": "If the value were 79, would it break the stated limit?",
+            "reasoning": {
+              "idea": "The value could be smaller",
+              "misconception": "An upper bound is always exact",
+              "probe": "Test a value of seventy. Does it break a promise that the value is at most eighty?",
+              "paraphrase": "It could be less than 80"
+            }
+          }
+        },
+        "spoken": "Imagine a fixed tower of ten twos, each raised to the power above it. Compare it with two raised to n, n factorial and n raised to n. As n grows, what order will they eventually settle into? Why is Shannon’s chess estimate of ten to the power one hundred and twenty different from a record of games played? What does a proven upper bound guarantee?",
+        "review": {
+          "prompt": "Which grows fastest eventually as positive integers n increase?",
+          "answer": "n^n",
+          "alternatives": [
+            "n factorial",
+            "2^n"
+          ],
+          "hint": "Count how many factors reach n in each product.",
+          "explanation": "In n to the n every factor is n. In the factorial most are smaller, and in two to the n each factor stays two.",
+          "reasoning": {
+            "prompt": "Why compare beyond the first few values?",
+            "answer": "Small inputs can give ties",
+            "alternative": "The formulas stop applying later",
+            "probe": "Try n equal to two. Do two of the expressions agree there? What happens when you try three?",
+            "wording": {
+              "answer": [
+                "They can be equal for small numbers"
+              ],
+              "alternative": [
+                "The formulas don't work for large numbers"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A proof puts a count between 20 and 50 inclusive. Which proposed value is ruled out?",
+            "answer": "51",
+            "alternatives": [
+              "50",
+              "21"
+            ],
+            "hint": "Check whether each endpoint is allowed.",
+            "explanation": "An inclusive upper bound permits fifty and excludes anything larger.",
+            "reasoning": {
+              "prompt": "What does the proof establish about 50?",
+              "answer": "It remains possible",
+              "alternative": "It must be the exact value",
+              "probe": "Could a count of 49 also satisfy the stated limits? What does that tell you about claiming exactly 50?"
+            },
+            "choiceHints": {
+              "50": "Does an inclusive upper limit allow the endpoint itself?",
+              "21": "Which boundary would a value just above twenty cross?"
+            }
+          },
+          "extension": {
+            "prompt": "A game estimate assumes ten choices per turn over twelve turns. How many sequences does that model predict?",
+            "answer": "10^12",
+            "alternatives": [
+              "120",
+              "12^10"
+            ],
+            "hint": "Imagine branching ten ways at every level.",
+            "explanation": "Twelve factors of ten give ten to the twelfth possible sequences in this model.",
+            "reasoning": {
+              "prompt": "Why might an actual count differ?",
+              "answer": "The number of legal choices can vary",
+              "alternative": "An estimate always exceeds the real count",
+              "probe": "Imagine one turn has just two legal choices and another has twenty. Would using ten for each still count the same paths?"
+            },
+            "choiceHints": {
+              "120": "For each first move, how many possible second moves branch out from it?",
+              "12^10": "Which quantity counts choices at a single turn and which counts how often you choose?"
+            }
+          },
+          "choiceHints": {
+            "n factorial": "Compare each factor in the factorial with the largest factor. Which product uses that largest factor every time?",
+            "2^n": "With the same number of factors, which base becomes larger as the input grows?"
+          }
+        }
       }
     ]
   }

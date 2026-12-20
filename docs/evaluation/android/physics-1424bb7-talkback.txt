@@ -1,0 +1,35 @@
+TAB
+TAB
+TAB
+TAB school-courses school-courses
+ENTER school-courses
+TAB school-courses
+TAB button
+TAB button
+TAB button
+TAB button
+TAB
+TAB button
+TAB button
+TAB button
+TAB button
+TAB
+TAB button
+TAB button
+TAB button
+TAB button
+TAB button
+TAB
+TAB
+TAB button
+TAB button
+TAB course-teacher course-teacher button
+ENTER
+TAB check-my-method check-my-method button
+ENTER circuits-prompt circuits-prompt
+TAB circuits-alternative circuits-alternative button
+ENTER circuits-clue circuits-prompt circuits-clue circuits-prompt
+TAB circuits-alternative circuits-alternative button
+TAB circuits-answer circuits-answer button
+ENTER circuits-reason circuits-reason
+TalkBack requested the circuit method, retry clue and worked reason.

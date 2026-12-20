@@ -1,0 +1,53 @@
+{
+  "counts": {
+    "trials": 80,
+    "original": 76,
+    "offered": 1,
+    "recovered": 1
+  },
+  "voices": [
+    "Maya",
+    "Daniel",
+    "Anika",
+    "Robin",
+    "Samira",
+    "Rafael",
+    "Alex",
+    "Elena"
+  ],
+  "phrases": [
+    "The code P is repeated.",
+    "The time repeats.",
+    "Both have the same letter.",
+    "The code does not repeat.",
+    "The minute does not repeat.",
+    "I do not know.",
+    "The cold weather is here.",
+    "The letter Q appears twice.",
+    "The times match.",
+    "The event codes are different."
+  ],
+  "differences": [
+    {
+      "voice": "Daniel",
+      "phrase": "The code P is repeated.",
+      "text": "The Cold P is repeated.",
+      "alternative": "The code P is repeated."
+    },
+    {
+      "voice": "Anika",
+      "phrase": "The times match.",
+      "text": "The Times Matchy."
+    },
+    {
+      "voice": "Samira",
+      "phrase": "The times match.",
+      "text": "The Times Matchy."
+    },
+    {
+      "voice": "Alex",
+      "phrase": "The times match.",
+      "text": "the time's match."
+    }
+  ]
+}

@@ -23,6 +23,12 @@ A grown-up may want to help. This edition speaks and listens in English.
    Choose “Use my answer” when they are right. Choose Cancel to discard.
    Spoken course notes can be kept with “Save my place”.
 
+In a teacher conversation, “Add to reply” puts the draft in the text box.
+Only “Ask” sends it to your teacher. In “Repair a double scan”, the classroom
+may offer another reading of a short spoken reason. Check both versions,
+especially names, letters and words like “not”. Selecting a reading only
+edits the draft. “Restore my draft” brings back your previous wording.
+
 The microphone also stops after 40 seconds. The classroom processes the
 recording on this computer and discards the audio. Stop the classroom with
 Ctrl+C in the launcher window. Use the same folder next time.

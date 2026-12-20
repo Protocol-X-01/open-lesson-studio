@@ -1,0 +1,44 @@
+[
+  [
+    "england",
+    0,
+    "Do the shutters change the spots?",
+    "Light goes through closed shutters.",
+    "Both pairs of shutters are open."
+  ],
+  [
+    "england",
+    1,
+    "What if I move the dancer nearer the lamp?",
+    "The dancer grew taller.",
+    "The shadow grew when the card moved."
+  ],
+  [
+    "england",
+    2,
+    "Can I change two settings in the shadow test?",
+    "I would change both settings.",
+    "The cards made the same shadow."
+  ],
+  [
+    "us",
+    0,
+    "Does the track change how the sled moves?",
+    "The sled felt no pull.",
+    "The sled stayed still on the rough track."
+  ],
+  [
+    "us",
+    1,
+    "What happens if I flip the left cart magnet?",
+    "Magnets always pull.",
+    "Both poles now show south."
+  ],
+  [
+    "us",
+    2,
+    "How can judges score the boat?",
+    "Touching the dock always counts.",
+    "Part of the boat is outside."
+  ]
+]

@@ -1,0 +1,76 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import quantity from './quantity.js';
+
+const {solve,reply,practice,assess} = quantity;
+
+test('exact decimal and fraction arithmetic respects grouping and left associativity', () => {
+  for (const [question,answer] of [
+    ['What is 0.7 minus 0.55?', '0.15'], ['.1 + .2','0.3'],['5 + 3 × 4','17'],
+    ['(5 + 3) * 4','32'], ['8 ÷ 4 × 2','4'],['9-3-2','4'],['-2*(4-7)','6'],
+    ['1/3 + 1/6','0.5'],['1/3 + 1/3','2/3'],['four divided by three','4/3'],
+    ['What’s nine times four?', '36'],['What is 12.5% of 96?', '12'],
+    ['2.5 per cent of 100','2.5'],['999999999999 × 999999999999','999999999998000000000001']
+  ]) assert.equal(solve(question)?.expected,answer,question);
+  assert.match(solve('1 / (3 - 3)').sum,/undefined/);
+  assert.match(solve('4.5 × 2 + 3').check,/4.5 × 2 = 9.*9 \+ 3 = 12/);
+  assert.equal(solve('nine times four').check,'36 ÷ 4 = 9');
+});
+
+test('dimension checks and conversions use the right power and compatible units', () => {
+  for (const [question,answer] of [
+    ['How many square centimetres are in 0.25 square metres?', '2500'],
+    ['2 cubic metres in cubic centimetres','2000000'], ['2 metres cubed in cm³','2000000'], ['0.01 m² in mm²','10000'],
+    ['How many inches in three feet?', '36'], ['Convert 3.5 feet to inches.', '42'],
+    ['1 foot in metres','0.3048'], ['1 mi in yards','1760'], ['1 inch in cm','2.54'],
+    ['3 ft³ to cubic inches','5184'], ['1 m³ in litres','1000'], ['1 mL in cubic centimeters','1'],
+    ['1 L in mm³','1000000'], ['50 grams in kg','0.05'], ['1 second in minutes','1/60'],
+    ['How many minutes are in 1.75 hours?', '105'],['2 hours in seconds','7200']
+  ]) assert.equal(solve(question)?.expected,answer,question);
+  for (const question of ['Convert 250 centimetres to square metres.', '1 kg in m', '1 m² in m³', '2 hours in g']) {
+    assert.match(solve(question).sum,/not possible/);
+    assert.equal(practice(question),undefined);
+  }
+  assert.match(solve('0.2 square meters in cm²').check,/100.*twice/);
+  assert.match(solve('1 m³ to cm³').check,/100.*three times/);
+});
+
+test('whole claims and modes avoid endorsing nearby numbers and exposing answers in clues', () => {
+  assert.match(reply('Is 2 cubic metres equal to 200 cubic centimetres?', 'check'),/unequal/);
+  assert.match(reply('Is 2 cubic metres equal to 2000000 cubic centimetres?', 'check'),/are equal/);
+  assert.match(reply('0.1 + 0.2 = 0.3', 'check'),/are equal/);
+  assert.match(reply('5 + 3 * 4 = 32','check'),/unequal/);
+  for (const question of ['12.5% of 96','5 + 3 × 4','Convert 3.5 feet to inches']) {
+    const result = solve(question);
+    const hint = reply(question,'hint');
+    assert.ok(!hint.includes(result.expected));
+    assert.equal(reply('Why?','auto',{question,answer:hint}),hint);
+    assert.ok(!reply(question,'check').includes(result.expected));
+    assert.equal(reply('Why?','auto',{question,answer:reply(question,'auto')}),result.check);
+    const task = practice(question);
+    assert.notEqual(task.expected,result.expected);
+    assert.equal(reply(question,'challenge'),'Try this one. '+task.prompt);
+  }
+  for (const text of ['','1.2.3 + 3','7 + 8 apples', '2+3 = 5 = 7','0/0 +','3.2e5+7',
+    'I did not get 3 + 4 = 7', '41 3 + 2', '1/2 kg to g','1 cm² to square cm²','2(3+4)',
+    '1 kg to kilograms and metres','2x-3', '3 × 4 -', '2**3','1+'.repeat(1000)+'1','1'.repeat(80)+' + 1']) {
+    assert.equal(solve(text),undefined,text);
+  }
+});
+
+test('practice checks both the submitted quantity and unit, including equivalent representations', () => {
+  const length = practice('3.5 feet to inches');
+  assert.equal(assess(length,'66 in'),null);
+  assert.match(assess(length,'66 cm'),/inches/);
+  assert.match(assess(length,'66'),/inches/);
+  assert.match(assess(length,'42 inches'),/Try again/);
+  assert.equal(assess(practice('2 square metres to cm²'),'40000 square centimeters'),null);
+  assert.equal(assess(practice('0.25 m² in cm²'),'22,500 centimeters squared'),null);
+  assert.equal(assess(practice('2 - 10'),'minus six'),null);
+  const fraction = practice('2 ÷ 6');
+  assert.equal(assess(fraction,'8/12'),null);
+  assert.match(assess(fraction,'4/0'),/zero/);
+  assert.ok(assess(fraction,'4/6 apples'));
+  assert.ok(assess(fraction,'not 4/6'));
+  assert.equal(practice('0 * 0'),undefined);
+});

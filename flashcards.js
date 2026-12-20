@@ -158,11 +158,11 @@
       <button type="button" data-early-subject="Physics" aria-controls="school-courses">Physics with light, rolling and sound</button>
     </div>
     <div class="cards-choices">
-      <label>Explore together<select id="first-card-stage">
+      <label>Explore together<select id="first-card-stage" autocomplete="off">
         <option value="baby">Baby with a grown-up</option><option value="toddler">Toddler</option><option value="reader">Early reader</option>
       </select></label>
-      <label>Card set<select id="first-card-deck"></select></label>
-      <label>Word language<select id="first-card-language"><option value="en">English</option><option value="es">Español</option><option value="ar">العربية</option><option value="zh">中文</option><option value="hi">हिन्दी</option><option value="pt-BR">Português (Brasil)</option><option value="it">Italiano</option><option value="ja">日本語</option></select></label>
+      <label>Card set<select id="first-card-deck" autocomplete="off"></select></label>
+      <label>Word language<select id="first-card-language" autocomplete="off"><option value="en">English</option><option value="es">Español</option><option value="ar">العربية</option><option value="zh">中文</option><option value="hi">हिन्दी</option><option value="pt-BR">Português (Brasil)</option><option value="it">Italiano</option><option value="ja">日本語</option></select></label>
     </div>
     <div class="cards-picture" id="first-card-face">
       <p id="first-card-count"></p>
@@ -217,7 +217,7 @@
   function getCard() { return decks[deckPicker.value].cards[index]; }
 
   function localVoice(lang) {
-    return window.speechSynthesis?.getVoices().find(v => v.localService && v.lang.toLowerCase().split(/[-_]/)[0] === lang);
+    return window.speechSynthesis?.getVoices().find(v => v.localService === true && v.lang.toLowerCase().split(/[-_]/)[0] === lang);
   }
 
   function wordClip(card, lang) {

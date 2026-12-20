@@ -5,8 +5,8 @@
 [All subjects](../subjects.md) · [Reading shelf](../reading.md)
 
 - [Post-16 · Plan a safe session](#course-post16)
-- [undefined · Watch, listen, feedback](#course-adult)
-- [undefined · Include every player](#course-adult-include-every-player)
+- [Adult &amp; community · Watch, listen, feedback](#course-adult)
+- [Adult &amp; community · Include every player](#course-adult-include-every-player)
 
 ![Coaching subject illustration](../images/subjects/coaching-art.svg)
 
@@ -62,7 +62,7 @@ The record includes attendance, incidents (or none), one success and one failure
 </details>
 
 <a name="course-adult"></a>
-## undefined · Watch, listen, feedback
+## Adult & community · Watch, listen, feedback
 
 <a name="course-adult-lesson-1"></a>
 ### 1. Observe before you speak
@@ -113,7 +113,7 @@ The milestone is measurable and dated, and the written agreement uses the learne
 </details>
 
 <a name="course-adult-include-every-player"></a>
-## undefined · Include every player
+## Adult & community · Include every player
 
 <a name="course-adult-include-every-player-lesson-1"></a>
 ### 1. Design for the margins

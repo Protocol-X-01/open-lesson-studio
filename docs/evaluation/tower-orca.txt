@@ -1,0 +1,4 @@
+Red has 4 blocks on the table. Blue has 4 blocks on the table. The tops line up.
+Red has 4 blocks on the book. Blue has 4 blocks on the table. The red top is higher.
+Green has 3 blocks on the table. Yellow has 4 blocks on the table. The green top is lower.
+Green has 3 blocks on the book. Yellow has 4 blocks on the table. The tops line up.

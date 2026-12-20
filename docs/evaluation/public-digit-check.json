@@ -1,0 +1,224 @@
+{
+  "revision": "26eb9aaf76e81b692f806f9140c2d2777410d7a1",
+  "clips": 300,
+  "total": {
+    "ordinary": {
+      "exact": 168,
+      "wrong_digit": 0,
+      "no_digit": 132
+    },
+    "digit": {
+      "exact": 235,
+      "wrong_digit": 2,
+      "no_digit": 63
+    }
+  },
+  "counting_puzzles": {
+    "ordinary": {
+      "exact": 65,
+      "wrong_digit": 0,
+      "no_digit": 85
+    },
+    "digit": {
+      "exact": 109,
+      "wrong_digit": 2,
+      "no_digit": 39
+    }
+  },
+  "by_digit": {
+    "0": {
+      "ordinary": {
+        "exact": 20,
+        "wrong_digit": 0,
+        "no_digit": 10
+      },
+      "digit": {
+        "exact": 23,
+        "wrong_digit": 0,
+        "no_digit": 7
+      }
+    },
+    "1": {
+      "ordinary": {
+        "exact": 29,
+        "wrong_digit": 0,
+        "no_digit": 1
+      },
+      "digit": {
+        "exact": 29,
+        "wrong_digit": 0,
+        "no_digit": 1
+      }
+    },
+    "2": {
+      "ordinary": {
+        "exact": 23,
+        "wrong_digit": 0,
+        "no_digit": 7
+      },
+      "digit": {
+        "exact": 25,
+        "wrong_digit": 0,
+        "no_digit": 5
+      }
+    },
+    "3": {
+      "ordinary": {
+        "exact": 18,
+        "wrong_digit": 0,
+        "no_digit": 12
+      },
+      "digit": {
+        "exact": 23,
+        "wrong_digit": 1,
+        "no_digit": 6
+      }
+    },
+    "4": {
+      "ordinary": {
+        "exact": 5,
+        "wrong_digit": 0,
+        "no_digit": 25
+      },
+      "digit": {
+        "exact": 20,
+        "wrong_digit": 0,
+        "no_digit": 10
+      }
+    },
+    "5": {
+      "ordinary": {
+        "exact": 6,
+        "wrong_digit": 0,
+        "no_digit": 24
+      },
+      "digit": {
+        "exact": 21,
+        "wrong_digit": 0,
+        "no_digit": 9
+      }
+    },
+    "6": {
+      "ordinary": {
+        "exact": 13,
+        "wrong_digit": 0,
+        "no_digit": 17
+      },
+      "digit": {
+        "exact": 20,
+        "wrong_digit": 1,
+        "no_digit": 9
+      }
+    },
+    "7": {
+      "ordinary": {
+        "exact": 14,
+        "wrong_digit": 0,
+        "no_digit": 16
+      },
+      "digit": {
+        "exact": 24,
+        "wrong_digit": 0,
+        "no_digit": 6
+      }
+    },
+    "8": {
+      "ordinary": {
+        "exact": 20,
+        "wrong_digit": 0,
+        "no_digit": 10
+      },
+      "digit": {
+        "exact": 21,
+        "wrong_digit": 0,
+        "no_digit": 9
+      }
+    },
+    "9": {
+      "ordinary": {
+        "exact": 20,
+        "wrong_digit": 0,
+        "no_digit": 10
+      },
+      "digit": {
+        "exact": 29,
+        "wrong_digit": 0,
+        "no_digit": 1
+      }
+    }
+  },
+  "by_speaker": {
+    "george": {
+      "ordinary": {
+        "exact": 26,
+        "wrong_digit": 0,
+        "no_digit": 24
+      },
+      "digit": {
+        "exact": 37,
+        "wrong_digit": 0,
+        "no_digit": 13
+      }
+    },
+    "jackson": {
+      "ordinary": {
+        "exact": 31,
+        "wrong_digit": 0,
+        "no_digit": 19
+      },
+      "digit": {
+        "exact": 45,
+        "wrong_digit": 0,
+        "no_digit": 5
+      }
+    },
+    "lucas": {
+      "ordinary": {
+        "exact": 43,
+        "wrong_digit": 0,
+        "no_digit": 7
+      },
+      "digit": {
+        "exact": 46,
+        "wrong_digit": 0,
+        "no_digit": 4
+      }
+    },
+    "nicolas": {
+      "ordinary": {
+        "exact": 9,
+        "wrong_digit": 0,
+        "no_digit": 41
+      },
+      "digit": {
+        "exact": 22,
+        "wrong_digit": 1,
+        "no_digit": 27
+      }
+    },
+    "theo": {
+      "ordinary": {
+        "exact": 33,
+        "wrong_digit": 0,
+        "no_digit": 17
+      },
+      "digit": {
+        "exact": 43,
+        "wrong_digit": 0,
+        "no_digit": 7
+      }
+    },
+    "yweweler": {
+      "ordinary": {
+        "exact": 26,
+        "wrong_digit": 0,
+        "no_digit": 24
+      },
+      "digit": {
+        "exact": 42,
+        "wrong_digit": 1,
+        "no_digit": 7
+      }
+    }
+  }
+}

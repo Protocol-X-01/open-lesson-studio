@@ -9,11 +9,12 @@
   const AudioPlayer = window.AudioContext || window.webkitAudioContext;
   const AudioDecoder = window.OfflineAudioContext || window.webkitOfflineAudioContext;
   const optionNames = ['one', 'two', 'three', 'four'];
+  const scopes = ['course','guided','story','tutor','recall'];
   let playing = null;
   let turn = null;
   let readFeedback = false;
-  const labels = new Map();
-  const readButtons = [...document.querySelectorAll('[data-read-lesson]'), id('spoken-replay')];
+  const labels = new WeakMap();
+  const readButtons = [...document.querySelectorAll('[data-read-lesson]'), id('spoken-replay'), id('spoken-hear-both')];
   for (const button of readButtons) labels.set(button, button.lastElementChild.textContent);
 
   function setupMessage(output, message) {
@@ -33,11 +34,156 @@
     if (!id('reflect-area').hidden) return words('reflect-prompt');
     return [words('prompt'), ...optionButtons().map((b,i) => 'Option ' + optionNames[i] + '. ' + b.textContent)].join(' ');
   }
+  const reviewButtons = () => [...id('review-options').querySelectorAll('button:enabled')];
+  const reviewLabel = button => button.getAttribute('aria-label');
+  const measurementReview = () => /^us-ks[12]-mathematics$/.test(id('review-options').dataset.course);
+  const evidenceReview = () => id('review-options').hasAttribute('data-evidence');
+  const questionMark = /[?？؟]/;
+  function reviewChoice(value) {
+    // Some review options are themselves questions. Only an explicit
+    // quotation can select one by text. Never strip a learner's question
+    // mark when matching a position, number or statement.
+    const explicit = value.trim().match(/^i (?:choose|chose|pick)\s+(.+)$/i);
+    const quoted = reviewButtons().filter(button => button.textContent.endsWith('?'));
+    if (questionMark.test(value) || quoted.length) {
+      const clean = line => line.trim().toLowerCase().replace(/[?.!]+$/,'').replace(/\s+/g,' ');
+      const matches = quoted.filter(button => clean(button.textContent) === clean(explicit?.[1] || value));
+      if (matches.length || questionMark.test(value)) return explicit && matches.length === 1 ? matches[0] : null;
+    }
+    // Preserve numeric signs, decimal points, currency and units. A number on
+    // its own can be an answer, so require an explicit position or ordinal.
+    const tidy = text => text.toLowerCase().replace(/’/g,"'").trim().replace(/[.!?]+$/, '').replace(/\s+/g,' ');
+    const said = id('review-options').dataset.course === 'england-ks3-computing' ?
+      window.studioWrittenReply.bitPattern(tidy(value),3) : tidy(value);
+    const match = said.match(/^(?:i (?:choose|chose|pick) )?(?:the )?(?:(?:option|choice|answer) (?:number )?(one|two|three|[123])|(first|second|third)(?: (?:one|option|choice|answer))?)$/);
+    const numbers = {one:1,two:2,three:3,first:1,second:2,third:3};
+    const unsure = (!id('review-step').hidden || id('review-options').dataset.example) && /^(?:i'm|i am|im) not sure$/.test(said);
+    // A recogniser can transcribe “At first light?” as “At first light”.
+    // Ask for intent before treating a repeated phrase as a choice.
+    if (evidenceReview() && !explicit && !unsure) return null;
+    const position = unsure ? 3 : match && (numbers[match[1] || match[2]] || Number(match[1]));
+    const numeric = id('review-options').hasAttribute('data-number-practice');
+    const quantities = id('review-options').hasAttribute('data-review-quantities');
+    const science = /^(england|us)-ks[23]-science$/.test(id('review-options').dataset.course);
+    const energy = /^(england|us)-ks4-science$/.test(id('review-options').dataset.course);
+    const scaleRate = /^(england|us)-ks[34]-mathematics$/.test(id('review-options').dataset.course);
+    const computingExample = id('review-options').dataset.example &&
+      /^(england|us)-ks2-computing$/.test(id('review-options').dataset.course);
+    const clock = id('review-options').dataset.course === 'england-ks2-mathematics';
+    const label = id('review-options').dataset.picture ?
+      said.replace(/^(?:i (?:choose|chose|pick) )?(?:the )?/,'') : said;
+    const candidates = reviewButtons().filter(button => {
+      if (Number(button.dataset.number) === position) return true;
+      if (scaleRate) return window.studioWrittenReply.scaleRateChoiceMatches(button.textContent,value);
+      if (science) return window.studioWrittenReply.scienceChoiceMatches(button.textContent,value);
+      if (energy) return window.studioWrittenReply.energyChoiceMatches(button.textContent,value);
+      if (id('review-options').dataset.course==='us-ks3-computing' &&
+          window.studioWrittenReply.chartChoiceMatches(button.textContent,value)) return true;
+      // Keep binary codes as fixed-width patterns. Only whole decimal counts
+      // in these practice choices may alternate between digits and words.
+      if (id('review-options').dataset.example && /^(england|us)-ks3-computing$/.test(id('review-options').dataset.course)
+          && !/^[01]{3,5}$/.test(button.textContent)) {
+        const number = window.studioWrittenReply.numericForm;
+        return number(tidy(button.textContent)) === number(said);
+      }
+      if (numeric || (quantities && /^\d/.test(button.textContent)) || (computingExample && /\d/.test(button.textContent))) {
+        return window.studioWrittenReply.reviewChoiceMatches(button.textContent,value);
+      }
+      return tidy(button.textContent) === (evidenceReview() && explicit ? tidy(explicit[1]) : label) ||
+        (clock && window.studioWrittenReply.clockChoiceMatches(button.textContent,value)) ||
+        (measurementReview() && window.studioWrittenReply.measurementChoiceMatches(button.textContent,value));
+    });
+    return candidates.length === 1 ? candidates[0] : null;
+  }
+  function currentQuestionSuggestion() {
+    if (turn?.scope !== 'tutor' || id('tutor-question').value) return;
+    return window.studioQuestionSuggestion?.(draft.value.trim());
+  }
+  function showQuestionSuggestion(button, suggestion) {
+    if (!button) return;
+    button.hidden = !suggestion;
+    button.textContent = suggestion ? 'Edit question to “'+suggestion+'”' : '';
+  }
+  function previewChoice() {
+    const recall = turn?.scope === 'recall' && !turn.explaining;
+    const choice = recall && reviewChoice(draft.value);
+    const note = id('spoken-match');
+    const tutorDraft = turn?.scope === 'tutor' && !id('tutor-question').value ?
+      window.studioReplyDraft(draft.value.trim()) : undefined;
+    const method = turn?.reply || tutorDraft?.request ? tutorDraft : undefined;
+    const suggestion = currentQuestionSuggestion();
+    showQuestionSuggestion(id('spoken-question-edit'),suggestion);
+    note.hidden = !recall && method === undefined;
+    note.textContent = !recall ? '' : choice ? 'You’re choosing ' + reviewLabel(choice) :
+      evidenceReview() ? 'No clear match. Say “I choose” and the words or option number, or pick a choice below.' :
+      questionMark.test(draft.value) ? 'No clear match. This sounds like a question. Pick an option below when you’ve decided.' :
+      reviewButtons().some(b => /^\d{1,2}:\d{2} [ap]m$/.test(b.textContent)) ?
+      'No clear match. Include am or pm with the time, or say an option number.' :
+      measurementReview() && (id('review-step').hidden || id('review-options').dataset.example) ?
+      'No clear match. Check the number and unit, or choose a replacement below the draft.' :
+      'No clear match. Edit the words to say “option two”, for example, or cancel and choose on screen.';
+    if (method !== undefined) {
+      note.textContent = method.evidence ? 'Check your explanation before pressing Ask.' :
+        method.equation ? 'Check the numbers and signs in your calculation before pressing Ask.' :
+        method.asking && suggestion ?
+        'Check the suggested wording or edit your question before pressing Ask.' :
+        method.asking && method.edit ? 'This is a question. Check your words and reason before asking.' :
+        method.asking ? 'This is a question. To choose an answer, remove the question mark or pick an option.' :
+        method.revision ? 'Say the step you would use now, or choose it on the board.' :
+        method.uncertain ? 'You’re still deciding. Ask your teacher for help or edit your reply before choosing.' :
+        method.request?.startsWith('Think about “') ? method.request + '. Check your question before pressing Ask.' :
+        method.request ? 'Your request is “' + method.request + '”. Check it before pressing Ask.' :
+        method.because ? 'You chose “' + method.choice + '” and gave a reason. Check both before pressing Ask.' :
+        method.choice ? 'This reply selects “' + method.choice + '”. Check it before pressing Ask.' :
+        turn.tts && id('teacher-decisions').querySelector('[data-spoken-choice][data-discuss]') ?
+        'No single choice matched. Hear each option below. Choose its words to edit your draft.' :
+        'No single choice matched. You can edit your words, pick a replacement or ask for a hint.';
+    }
+    if (method && !method.asking && !method.choice && /^\d-\d-\d[.!?]?$/.test(draft.value.trim()) &&
+        id('tutor-answer').hasAttribute('data-number-practice') &&
+        [...id('teacher-decisions').querySelectorAll('[data-spoken-choice]')].some(b => /^0\d\d$/.test(b.textContent))) {
+      note.textContent = 'I heard dashes between digits. If you meant a group of three digits, choose it above or type the digits together.';
+    }
+    if (turn?.scope === 'tutor' && !id('tutor-question').value) {
+      const preview = window.studioPanelPreview?.(draft.value.trim());
+      if (preview) {
+        note.hidden = false;
+        note.textContent = preview;
+      }
+    }
+    const confirm = id('spoken-use');
+    confirm.disabled = recall && !choice;
+    if (!note.hidden) confirm.setAttribute('aria-describedby','spoken-match');
+    else confirm.removeAttribute('aria-describedby');
+  }
   function scriptFor(kind) {
     switch (kind) {
       case 'guided': return [words('lesson-title'), words('lesson-question'), words('teaching'), words('example'), question()];
       case 'question': return [question()];
       case 'course': return [words('course-lesson-title'), words('course-teach'), words('course-task')];
+      case 'recall':
+        if (id('review-feedback').dataset.dateCheck) return [words('review-feedback')];
+        if (!id('review-inquiry').hidden) return [words('review-clue'), words('review-reply-note'),
+          ...Array.from(id('review-inquiry').children, button => button.textContent)];
+        if (id('review-options').dataset.example) return [words('review-clue'), ...reviewButtons().map(reviewLabel)];
+        return [words('review-prompt').replace(/\u00a0/g,' '), words('review-step'), words('review-clue'), ...reviewButtons().map(reviewLabel), words('review-feedback')];
+      case 'course-description': return [words('picture-start')];
+      case 'course-picture': return [words('picture-reply') || words('picture-question')];
+      case 'course-transfer': return [words('transfer-task')];
+      case 'course-practical': return Array.from(
+        id('course-practical-body').querySelectorAll('h4,h5,p,li,caption'), node=>node.textContent.trim());
+      case 'course-frame': return [words('frame-prompt'), words('frame-count')];
+      case 'course-measurement': return [words('measurement-observation')];
+      case 'course-coach': return [words('coach-line'), ...Array.from(
+        id('coach-choices').querySelectorAll('button:enabled'), button => button.textContent)];
+      case 'puzzle': return [words('puzzle-guide'),words('puzzle-observation')];
+      case 'tutor': return [id('model-reply-note').hidden ? '' : words('model-reply-note'), words('tutor-answer'),
+        ...(id('setup-guidance')?.textContent ? [words('setup-guidance')] : []), ...Array.from(
+        id('teacher-decisions').querySelectorAll('[data-spoken-choice]'),
+        (button, i) => (i ? 'Second. ' : 'First. ') + (id('tutor-answer').hasAttribute('data-number-practice') ?
+          window.studioWrittenReply.readNumberChoice(button.textContent) : button.textContent)),
+        ...Array.from(id('teacher-decisions').querySelectorAll('[data-spoken-action]'),
+          button => 'You can also say, “' + button.textContent + '”.')];
       case 'course-check': return [words('course-answer')];
       case 'story': return [words('story-heading'), ...Array.from(id('story-body').children, p => p.textContent), id('story-prompt').hidden ? '' : words('story-prompt')];
       default: return [];
@@ -68,111 +214,266 @@
     if (session.source) { try { session.source.stop(); } catch {} }
     session.context?.close().catch(() => {});
     if (session.device) window.speechSynthesis?.cancel();
+    session.speaking?.removeAttribute('data-speaking');
     if (session.button) {
       session.button.lastElementChild.textContent = labels.get(session.button);
       session.button.setAttribute('aria-pressed', 'false');
     }
     session.output.textContent = '';
   }
-  function playBuffer(session, audio) {
+  // Sample actual output energy, including the pauses between spoken words.
+  function animateVoice(session, analyser) {
+    const actor = id('stage-actor');
+    const data = new Uint8Array(analyser.fftSize);
+    let frame;
+    function update() {
+      if (session.abort.signal.aborted) return;
+      analyser.getByteTimeDomainData(data);
+      let energy = 0;
+      for (const sample of data) energy += (sample - 128) ** 2;
+      actor.style.setProperty('--jaw', Math.min(1.25, Math.sqrt(energy / data.length) / 12).toFixed(2));
+      frame = requestAnimationFrame(update);
+    }
+    update();
+    return () => {
+      cancelAnimationFrame(frame);
+      actor.style.removeProperty('--jaw');
+      analyser.disconnect();
+    };
+  }
+  function playBuffer(session, audio, animate = true) {
     return new Promise((resolve, reject) => {
       const signal = session.abort.signal;
       if (signal.aborted) { reject(new DOMException('Stopped', 'AbortError')); return; }
       const source = session.context.createBufferSource();
       session.source = source;
       source.buffer = audio;
-      source.connect(session.context.destination);
-      const stopped = () => reject(new DOMException('Stopped', 'AbortError'));
+      let endVoice = () => {};
+      if (session.scope === 'tutor' && animate) {
+        const analyser = session.context.createAnalyser();
+        analyser.fftSize = 512;
+        source.connect(analyser);
+        analyser.connect(session.context.destination);
+        endVoice = animateVoice(session, analyser);
+      } else source.connect(session.context.destination);
+      const stopped = () => { endVoice(); reject(new DOMException('Stopped', 'AbortError')); };
       signal.addEventListener('abort', stopped, {once:true});
-      source.onended = () => { signal.removeEventListener('abort', stopped); source.disconnect(); resolve(); };
+      source.onended = () => { signal.removeEventListener('abort', stopped); if (!signal.aborted) endVoice(); source.disconnect(); resolve(); };
       source.start();
     });
   }
-  function readWithDeviceVoice(session, parts, output) {
+  // Chromium blocks fetch() of sibling files in an extracted classroom.
+  // A media element can read the packaged recording directly from disk.
+  function playRelativeRecording(session, url, started) {
+    return new Promise((resolve,reject) => {
+      // Continue on the element that received the listener's play gesture.
+      const media = session.media || new Audio(url);
+      if (session.media) media.src = url;
+      session.media = media;
+      const signal = session.abort.signal;
+      const cancel = () => {
+        media.pause();
+        finish(new DOMException('Stopped','AbortError'));
+      };
+      function finish(error) {
+        signal.removeEventListener('abort',cancel);
+        media.onended = media.onerror = null;
+        if (error) reject(error);
+        else resolve();
+      }
+      signal.addEventListener('abort',cancel,{once:true});
+      const unavailable = () => finish(new Error('The classroom voice file is missing.'));
+      media.onended = () => finish();
+      media.onerror = unavailable;
+      media.play().then(() => {
+        if (!signal.aborted) started();
+      },unavailable);
+    });
+  }
+  function readWithDeviceVoice(session, parts) {
+    const {button, output, abort} = session;
     const synth = window.speechSynthesis;
-    session.device = true;
-    const texts = parts.filter(Boolean);
-    let i = 0;
-    const next = () => {
+    const passages = chunks(parts);
+    let index = 0;
+    if (button) {
+      button.lastElementChild.textContent = 'Stop reading';
+      button.setAttribute('aria-pressed','true');
+    }
+    function failed() {
       if (playing !== session) return;
-      if (i >= texts.length) { stopReading(); output.textContent = 'Finished reading.'; return; }
-      const utterance = new SpeechSynthesisUtterance(texts[i++]);
-      utterance.lang = 'en-GB';
-      utterance.onend = next;
-      utterance.onerror = next;
-      output.textContent = 'Reading with this device’s voice.';
-      synth.speak(utterance);
-    };
-    session.abort.signal.addEventListener('abort', () => synth.cancel(), {once: true});
+      stopReading();
+      output.textContent = 'The device voice stopped. Try again or read along on screen.';
+    }
+    function unavailable() {
+      if (playing !== session) return;
+      stopReading();
+      output.textContent = 'No offline English voice found. You can read along or install an English voice on this device and try again.';
+    }
+    function next() {
+      if (playing !== session) return;
+      if (index >= passages.length) {
+        stopReading();
+        output.textContent = 'Finished reading.';
+        return;
+      }
+      try {
+        // The platform default may use a network service. Check each passage
+        // in case the selected voice disappears while the lesson is playing.
+        const voices = synth.getVoices().filter(v => v.localService === true && /^en(?:[-_]|$)/i.test(v.lang));
+        const voice = voices.find(v => v.default) || voices.find(v => /^en[-_]GB$/i.test(v.lang)) || voices[0];
+        if (!voice) {
+          if (index) return unavailable();
+          output.textContent = 'Looking for an offline English voice…';
+          return;
+        }
+        stopWaiting();
+        const utterance = new SpeechSynthesisUtterance(passages[index++]);
+        utterance.voice = voice;
+        utterance.lang = voice.lang;
+        utterance.onend = next;
+        utterance.onerror = failed;
+        output.textContent = 'Reading with an offline device voice.';
+        session.device = true;
+        synth.speak(utterance);
+      } catch { failed(); }
+    }
+    // Browser voice lists can arrive after the first user gesture.
+    const timeout = setTimeout(unavailable, 2000);
+    function stopWaiting() {
+      clearTimeout(timeout);
+      synth.removeEventListener('voiceschanged', next);
+    }
+    abort.signal.addEventListener('abort', stopWaiting, {once:true});
+    synth.addEventListener('voiceschanged', next);
     next();
   }
   async function read(scope, button, parts, clip = '', feedback = false) {
     if (!feedback && button && playing?.button === button) { stopReading(); return; }
     stopReading();
+    const tutor = scope === 'tutor' || (scope === 'review' && turn?.scope === 'tutor');
+    const recall = scope === 'recall' || (scope === 'review' && turn?.scope === 'recall');
+    const course = scope === 'course' ? window.studioLibrary.tutorContext().subject.split('/')[1] :
+      tutor ? id('tutor-answer').dataset.course : recall ? id('review-options').dataset.course : '';
+    const numberTutor = tutor && id('tutor-answer').hasAttribute('data-number-practice');
+    if (numberTutor || (recall && id('review-options').hasAttribute('data-number-practice'))) {
+      // Keep an exponent's sign and the distinction between bits and bytes
+      // audible even on device voices that skip mathematical symbols.
+      parts = parts.map(line => line
+        .replace(/\b(\d{1,3}(?: \d{3})+)\b/g, group => group.replaceAll(' ',''))
+        // Read leading digits only after joining groups. Leave decimal fractions intact.
+        .replace(/(^|[^.\w])(0\d+)\b/g, (match,prefix,digits) => numberTutor ?
+          prefix + [...digits].map(n => 'zero one two three four five six seven eight nine'.split(' ')[n]).join(' ') : match)
+        .replace(/10\^(-?)(\d+)/g, (_,sign,power) => 'ten to the power '+(sign ? 'minus ' : '')+power)
+        .replaceAll('×','times').replaceAll('2^n','two to the power n').replaceAll('n^n','n to the power n')
+        .replace(/\b(KiB|MiB|GiB|TiB|MB|GB|TB)\b/g, unit => ({
+          KiB:'kibibytes',MiB:'mebibytes',GiB:'gibibytes',TiB:'tebibytes',MB:'megabytes',GB:'gigabytes',TB:'terabytes'
+        })[unit]));
+    }
+    if (tutor && course === 'us-ks3-computing' && id('gate-lab')?.dataset.kind==='chart') {
+      parts = parts.map(line=>window.studioWrittenReply.speakChart(line,scope==='review'));
+    }
+    if (course === 'england-ks3-computing') {
+      const width = tutor && id('tutor-answer').hasAttribute('data-short-bits') ? 2 : recall ? 3 : 4;
+      parts = parts.map(line => window.studioWrittenReply.speakBits(line,width));
+    }
     const output = scope === 'review' ? status : button?.closest('.hero') ? id('hero-speech-status') : id(scope + '-speech-status');
-    if (!clip && !local) {
+    const teacher = words('teacher-name');
+    const recordings = Array.isArray(clip) ? clip : clip ? [{url:clip,teacher}] : [];
+    if (!recordings.length && !local) {
       if (window.speechSynthesis) {
         const deviceSession = {scope, button, output, abort: new AbortController(), context: null, source: null};
         playing = deviceSession;
         ownAudio();
-        if (button) { button.lastElementChild.textContent = 'Stop reading'; button.setAttribute('aria-pressed', 'true'); }
-        readWithDeviceVoice(deviceSession, parts, output);
+        readWithDeviceVoice(deviceSession, parts);
         return;
       }
       setupMessage(output, 'You can hear this in the voice classroom.'); return;
     }
-    if (!AudioPlayer) { output.textContent = 'This browser cannot play classroom audio.'; return; }
+    const relative = location.protocol === 'file:' && recordings.length &&
+      recordings.every(recording => recording.url.startsWith('assets/lesson-voices/'));
+    if (!relative && !AudioPlayer) { output.textContent = 'This browser cannot play classroom audio.'; return; }
     ownAudio();
     const session = {scope, button, output, abort:new AbortController(), context:null, source:null};
     playing = session;
-    const teacher = words('teacher-name');
     try {
-      session.context = new AudioPlayer();
-      await session.context.resume();
+      if (!relative) {
+        session.context = new AudioPlayer();
+        await session.context.resume();
+      }
       if (playing !== session) return;
       if (button) { button.lastElementChild.textContent = 'Stop listening'; button.setAttribute('aria-pressed','true'); }
       output.textContent = 'Getting ' + teacher + ' ready…';
-      const passages = clip ? [clip] : chunks(parts);
-      for (const passage of passages) {
+      const passages = recordings.length ? recordings : chunks(parts).map(text => ({text,teacher}));
+      for (const [position, passage] of passages.entries()) {
+        const {url = '', node} = passage;
+        session.speaking?.removeAttribute('data-speaking');
+        const status = node ? passage.teacher + ' is reading aloud.' :
+          url.startsWith('assets/') ? 'Playing the lesson recording.' : teacher + ' is reading aloud.';
+        const announce = () => {
+          session.speaking = node;
+          node?.setAttribute('data-speaking','');
+          output.textContent = status;
+        };
+        if (relative) {
+          await playRelativeRecording(session,url,announce);
+          if (playing !== session) return;
+          continue;
+        }
         let bytes;
-        if (clip.startsWith('data:')) {
-          bytes = Uint8Array.from(atob(clip.slice(clip.indexOf(',') + 1)), c => c.charCodeAt(0)).buffer;
-        } else if (clip) {
-          const response = await fetch(clip, {signal: session.abort.signal});
+        if (url.startsWith('data:')) {
+          bytes = Uint8Array.from(atob(url.slice(url.indexOf(',') + 1)), c => c.charCodeAt(0)).buffer;
+        } else if (url) {
+          const response = await fetch(url, {signal: session.abort.signal});
           if (!response.ok) throw new Error('The classroom voice file is missing.');
           bytes = await response.arrayBuffer();
         } else {
           const response = await fetch('/api/speech/speak', {method:'POST', headers:{'Content-Type':'application/json'},
-            body:JSON.stringify({teacher, text:passage}), signal:session.abort.signal, cache:'no-store', redirect:'error'});
+            body:JSON.stringify({teacher, text:passage.text}), signal:session.abort.signal, cache:'no-store', redirect:'error'});
+          if (playing !== session) return;
+          // Only switch before any audio plays. Keep microphone transcripts
+          // inside the voice classroom even when its synthesiser is offline.
+          if (!position && response.status === 503 && scope !== 'review' && window.speechSynthesis) {
+            return readWithDeviceVoice(session, parts);
+          }
           if (!response.ok) throw new Error(response.status === 429 ? 'A voice is busy. Try again in a moment.' : 'The classroom voice is unavailable.');
           bytes = await response.arrayBuffer();
         }
         if (playing !== session) return;
         const audio = await session.context.decodeAudioData(bytes);
         if (playing !== session) return;
-        output.textContent = teacher + ' is reading aloud.';
-        await playBuffer(session, audio);
+        announce();
+        await playBuffer(session,audio,passage.teacher === teacher);
       }
-      if (playing === session) { stopReading(); output.textContent = scope === 'review' ? 'You can change the words, try again, or use this answer.' : 'Finished reading.'; }
+      if (playing === session) { stopReading(); output.textContent = scope === 'review' ? 'Check the words before you confirm. You can also edit or try again.' : 'Finished reading.'; }
     } catch (error) {
       if (playing !== session) return;
       stopReading();
-      setupMessage(output, error.message === 'A voice is busy. Try again in a moment.' ? error.message : 'The classroom voice is unavailable. Try again or read along on screen.');
+      if (relative) output.textContent = 'Keep the assets folder beside the classroom HTML file to hear recordings.';
+      else setupMessage(output, error.message === 'A voice is busy. Try again in a moment.' ? error.message : 'The classroom voice is unavailable. Try again or read along on screen.');
     }
   }
   document.querySelectorAll('[data-read-lesson]').forEach(button => button.addEventListener('click', () => {
     const kind = button.dataset.readLesson;
-    const scope = kind.startsWith('course') ? 'course' : kind === 'story' ? 'story' : 'guided';
-    const path = kind === 'course' ? window.studioLibrary.tutorContext().subject.slice('course/'.length) : '';
-    const clip = studioEarlyLessonAudio[path]?.[words('teacher-name')] || bundledClip(kind, path);
+    if (kind === 'course-picture') id('picture-quiet').hidden = playing?.button === button;
+    const scope = kind.startsWith('course') ? 'course' : kind === 'story' ? 'story' : ['tutor','puzzle'].includes(kind) ? 'tutor' : kind === 'recall' ? 'recall' : 'guided';
+    const pictureClip = kind === 'course-picture' || kind === 'course-description';
+    const path = pictureClip || kind === 'course' || kind === 'course-measurement'
+      ? window.studioLibrary.tutorContext().subject.slice('course/'.length) +
+        (pictureClip ? '/' + button.dataset.part : '') : '';
+    const approaches = kind === 'tutor' ? [...id('tutor-answer').querySelectorAll('[data-approach-speaker]')].map(node => ({
+      node, teacher:node.dataset.approachSpeaker, url:studioLessonVoiceFiles[node.dataset.recording]
+    })) : [];
+    const clip = approaches.length && approaches.every(passage => passage.url) ? approaches :
+      studioEarlyLessonAudio[path]?.[words('teacher-name')] || bundledClip(kind, path);
     if (scope === 'guided') readFeedback = local && playing?.button !== button;
     read(scope, button, scriptFor(kind), clip);
   }));
   const slugKey = value => value.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
   function bundledClip(kind, path) {
-    if (kind === 'course' && path) {
+    if ((kind === 'course' || kind === 'course-measurement') && path) {
       const cut = path.lastIndexOf('/');
       const key = 'c__' + slugKey(path.slice(0, cut)) + '__' + path.slice(cut + 1);
+      if (kind === 'course-measurement') return studioLessonVoiceFiles[key+'__measure_'+id('measurement-model').dataset.state] || '';
       return studioLessonVoiceFiles[key] || '';
     }
     if (kind === 'guided') {
@@ -197,7 +498,169 @@
     }
     if (playing?.scope === 'review') stopReading();
     draft.value = '';
+    clearReplacements();
+    previewChoice();
+    id('spoken-question').textContent = '';
+    status.textContent = '';
+    id('count-only').checked = false;
+    id('count-mode').hidden = true;
     if (dialog.open) dialog.close();
+  }
+  function clearReplacements() {
+    const comparison = id('spoken-comparison'), both = id('spoken-hear-both');
+    comparison.hidden = both.hidden = true;
+    comparison.textContent = '';
+    both.onclick = null;
+    id('spoken-replacements').replaceChildren();
+    id('spoken-corrections').hidden = true;
+  }
+  function offerReplacements() {
+    clearReplacements();
+    const recall = turn?.scope === 'recall' && !turn.explaining;
+    // Keep both original readings stable through edits and undo. Compare
+    // only on request, without changing the draft or submitting either text.
+    if (turn?.alternative) {
+      const comparison = id('spoken-comparison'), both = id('spoken-hear-both');
+      const sentence = text => /[.!?]$/.test(text) ? text : text + '.';
+      const readings = ['First wording. ' + sentence(turn.original), 'Second wording. ' + sentence(turn.alternative)];
+      comparison.textContent = readings.join(' ');
+      comparison.hidden = false;
+      if (turn.tts) {
+        both.hidden = false;
+        both.onclick = () => read('review',both,readings);
+      }
+    }
+    const maths = turn?.mathsStep && turn.alternative;
+    if (!maths && !recall && turn?.scope !== 'tutor') return;
+    const options = maths ? [] : recall ? reviewButtons() : [...id('teacher-decisions').querySelectorAll('[data-spoken-choice]')];
+    const prediction = !maths && !recall && id('teacher-decisions').dataset.prediction;
+    const lamps = !maths && !recall && !id('tutor-question').value && id('binary-lab') ?
+      ['Will it overflow?','Will there be a carry?','What if I swap the rows?','What if I add them?']
+        .filter(line=>window.studioReplyDraft(line)?.request==='Try these binary lights') : [];
+    const suggestion = currentQuestionSuggestion();
+    const actions = new Set();
+    if (!maths && !recall) {
+      for (const button of id('teacher-decisions').querySelectorAll('[data-spoken-action]')) {
+        actions.add(button.textContent);
+      }
+    }
+    if (!maths && (recall ? !options.length :
+      options.length !== 2 && !prediction && !lamps.length && !suggestion && !actions.size)) return;
+    const group = id('spoken-replacements');
+    const optionIsReading = options.some(option => option.dataset.discuss);
+    const undo = document.createElement('button');
+    // Retain one draft for this open dialogue only. Never decide what a
+    // learner meant from a near match or send a choice on their behalf.
+    let prior;
+    function edit(value) {
+      draft.value = value;
+      draft.dispatchEvent(new Event('input', {bubbles:true}));
+      // Focus the current words directly. A screen reader may still
+      // cache the previous description when focus returns to a text field.
+      (recall ? id('spoken-match') : draft).focus();
+    }
+    function applyReplacement(value) {
+      prior ??= draft.value;
+      undo.hidden = false;
+      edit(value);
+    }
+    function replacement(text, label = text, changeChoice = false, parent = group) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = label;
+      button.onclick = () => {
+        if (!group.contains(button)) return;
+        let revised = text;
+        // Correct the selected choice without discarding the learner's reason.
+        // A request for help still replaces the whole draft and can be undone.
+        const preview = changeChoice && window.studioReplyDraft(draft.value.trim());
+        if (optionIsReading && preview?.edit) {
+          revised = preview.edit.prefix + text + preview.edit.suffix;
+          if (!preview.choice && (preview.uncertain || preview.asking || preview.request) && window.studioReplyDraft(revised)?.choice) {
+            status.textContent = 'Edit your words to keep or change how sure you are.';
+            return;
+          }
+        } else if (id('teacher-decisions').dataset.picture && preview?.because) {
+          const original = draft.value.trim();
+          const suffix = original.match(/(?:^|\s)((?:because|cos|cuz|since)\s+[\s\S]+)$/i);
+          revised += ' ' + (suffix ? suffix[1] : 'because ' + original);
+        }
+        if (draft.maxLength > 0 && revised.length > draft.maxLength) {
+          status.textContent = 'Shorten your reason before changing your choice.';
+          return;
+        }
+        applyReplacement(revised);
+      };
+      parent.append(button);
+    }
+    function listeningRow(text, index) {
+      const row = document.createElement('div');
+      row.className = 'spoken-option';
+      const listen = document.createElement('button');
+      listen.type = 'button';
+      listen.innerHTML = '<span aria-hidden="true">🔊</span> <span>Hear</span>';
+      listen.lastElementChild.textContent = 'Hear ' + (index + 1);
+      listen.setAttribute('aria-pressed', 'false');
+      labels.set(listen, listen.lastElementChild.textContent);
+      listen.onclick = () => {
+        if (group.contains(listen)) read('review', listen, [text]);
+      };
+      row.append(listen);
+      group.append(row);
+      return row;
+    }
+    if (maths) {
+      replacement(turn.alternative, 'Another possible transcript — ' + turn.alternative);
+    } else if (recall) {
+      // Offer only active choices in display order. Selecting one edits
+      // the transcript and never submits the underlying answer.
+      for (const option of options) {
+        const label = reviewLabel(option);
+        const number = Number(option.dataset.number);
+        const parent = evidenceReview() && turn.tts ? listeningRow(label,number-1) : group;
+        replacement((evidenceReview() ? 'I choose option ' : 'Option ')+number,label,false,parent);
+      }
+    } else {
+      const questionEdit = document.createElement('button');
+      questionEdit.id = 'spoken-question-edit';
+      questionEdit.type = 'button';
+      showQuestionSuggestion(questionEdit,suggestion);
+      questionEdit.onclick = () => {
+        const current = currentQuestionSuggestion();
+        if (current && group.contains(questionEdit)) applyReplacement(current);
+      };
+      group.append(questionEdit);
+      if (turn.alternative) replacement(turn.alternative, 'Another possible transcript — ' + turn.alternative);
+      for (const [index, option] of options.entries()) {
+        const label = option.textContent;
+        const parent = optionIsReading && turn.tts ? listeningRow(label, index) : group;
+        const reading = id('tutor-answer').hasAttribute('data-number-practice') ?
+          window.studioWrittenReply.readNumberChoice(label) : label;
+        replacement(label,reading.toLowerCase() === label.toLowerCase() ? label : label + ' · ' + reading,true,parent);
+      }
+      for (const option of options) {
+        if (option.dataset.discuss) replacement(option.dataset.discuss);
+      }
+      // The clue control lives in the toolbar. Offer its current meaning here
+      // too, without adding a second button to the teaching board.
+      if (prediction || id('teacher-decisions').dataset.picture) {
+        const clue = window.studioReplyDraft('Give me a clue')?.request;
+        if (clue) actions.add(clue);
+      }
+      for (const action of actions) replacement(action);
+      for (const line of lamps) replacement(line);
+    }
+    undo.type = 'button';
+    undo.hidden = true;
+    undo.textContent = 'Restore my draft';
+    undo.onclick = () => {
+      if (prior === undefined || !group.contains(undo)) return;
+      edit(prior);
+      prior = undefined;
+      undo.hidden = true;
+    };
+    group.append(undo);
+    id('spoken-corrections').hidden = false;
   }
   function controls(phase) {
     const review = phase === 'review';
@@ -205,7 +668,10 @@
     id('mic-start').textContent = review ? '🎙 Try again' : '🎙 Start microphone';
     id('mic-finish').hidden = phase !== 'listening';
     id('spoken-review').hidden = !review;
+    if (review) { previewChoice(); offerReplacements(); }
+    else clearReplacements();
     id('mic-instructions').hidden = review;
+    id('count-only').disabled = phase !== 'idle' && !review;
   }
   async function openAnswer(scope) {
     closeAnswer();
@@ -213,7 +679,28 @@
     const session = {scope, abort:new AbortController(), stream:null, recorder:null, buffers:[], timer:0, tts:false};
     turn = session;
     controls('waiting');
-    id('spoken-question').textContent = scope === 'course' ? words('course-task') : question();
+    const asking = scope === 'tutor';
+    const labels = [...id('teacher-decisions').querySelectorAll('[data-spoken-choice]')];
+    // A practice pair also offers an uncertainty button. Exclude that button
+    // from the format check and never use digit mode for a binary pattern.
+    const practice = scope === 'recall' && id('review-options').dataset.example &&
+      /^(england|us)-ks3-computing$/.test(id('review-options').dataset.course);
+    const counts = practice ? reviewButtons().slice(0,2) : asking ? labels : [];
+    id('count-mode').hidden = !(counts.length === 2 &&
+      counts.every(b => /^(zero|one|two|three|four|five|six|seven|eight|nine)$/i.test(b.textContent.trim())));
+    session.reply = asking && (labels.length === 2 || id('teacher-decisions').dataset.prediction === 'true') && Boolean(words('tutor-answer'));
+    id('spoken-answer-title').textContent = session.reply ? 'Speak a reply' : asking ? 'Speak a question' : 'Speak an answer';
+    const recall = scope === 'recall';
+    session.inquiry = recall && !id('review-dialogue').hidden;
+    session.mathsStep = session.inquiry && id('review-dialogue').dataset.mathsStep === 'true';
+    session.explaining = session.inquiry || (recall && !id('review-explain').hidden);
+    id('spoken-replace-reason').hidden = !session.explaining || !id(session.inquiry ? 'review-reply' : 'review-writing').value.trim();
+    id('spoken-replace-reason').textContent = session.inquiry ? 'Replace my reply' : 'Replace my reason';
+    if (session.explaining) id('spoken-answer-title').textContent = session.inquiry ? words('review-voice') : 'Speak my reason';
+    id('spoken-accept-label').textContent = session.inquiry ? 'Add to my reply' : session.explaining ? 'Add to my reason' : session.reply ? 'Add to reply' : asking ? 'Add to question' : recall ? 'Confirm my choice' : 'Use my answer';
+    id('spoken-question').textContent = session.reply ? words('tutor-answer') : asking ? 'What would you like to ask ' + words('teacher-name') + '? Check your words before sending them.' :
+      recall ? scriptFor('recall').filter(Boolean).join('\n') :
+      scope === 'course' ? words('course-task') : question();
     dialog.showModal();
     if (scope === 'guided' && id('reflect-area').hidden && optionButtons()[0]?.getAttribute('aria-disabled') === 'true') {
       status.textContent = 'You’ve finished this question. Choose Continue for the next one.'; return;
@@ -232,7 +719,11 @@
       session.tts = available.tts;
       id('spoken-replay').hidden = !session.tts;
       controls('idle');
-      status.textContent = scope === 'guided' && id('reflect-area').hidden ? 'Say the answer or say “option one”, “option two” or “option three”.' : 'Take a moment to think. Start when you’re ready.';
+      status.textContent = session.mathsStep ? 'Say just the number or include the unit. Check the words before adding them to your reply.' :
+        session.inquiry ? 'Ask a science question or reply to the teacher. Check the words before adding them.' : session.explaining ? 'Explain your thinking. You can edit the words before checking your reason.' :
+        recall && evidenceReview() ? 'Say “I choose” followed by the words or option number. Check your choice before confirming.' :
+        recall ? 'Say the choice or its position, such as “option two”. Check it before confirming.' :
+        scope === 'guided' && id('reflect-area').hidden ? 'Say the answer or say “option one”, “option two” or “option three”.' : 'Take a moment to think. Start when you’re ready.';
       id('mic-start').focus();
     } catch {
       if (turn === session) setupMessage(status, 'The listening pack is unavailable. Try again in a moment.');
@@ -264,22 +755,46 @@
       session.buffers = [];
       const audio = await new AudioDecoder(1,1,16000).decodeAudioData(raw);
       if (turn !== session) return;
-      const response = await fetch('/api/speech/transcribe', {method:'POST', headers:{'Content-Type':'audio/wav'},
+      // Short answers need language help in authored English choice rounds.
+      const headers = {'Content-Type':'audio/wav'};
+      if (session.scope === 'recall' || (session.scope === 'tutor' && id('teacher-decisions').querySelector('[data-spoken-choice]'))) {
+        headers['Content-Language'] = 'en';
+      }
+      if (session.digit) headers['X-Classroom-Speech'] = 'digit';
+      else if (session.mathsStep) headers['X-Classroom-Speech'] = 'maths-step';
+      else if (session.scope === 'tutor' && id('teacher-decisions').dataset.speechTopic === 'bike-counter') {
+        headers['X-Classroom-Speech'] = 'bike-counter';
+      }
+      const response = await fetch('/api/speech/transcribe', {method:'POST', headers,
         body:encodeWav(audio), signal:session.abort.signal, cache:'no-store', redirect:'error'});
+      if (response.status === 422 && session.digit) throw new Error('digit');
       if (response.status === 429) throw new Error('busy');
       if (response.status === 503) throw new Error('unavailable');
       if (!response.ok) throw new Error();
       const result = await response.json();
       if (turn !== session) return;
       if (typeof result.text !== 'string' || !result.text.trim()) throw new Error();
-      draft.value = result.text.trim();
+      if ((session.mathsStep || headers['X-Classroom-Speech'] === 'bike-counter') && typeof result.alternative === 'string') {
+        session.alternative = result.alternative;
+      }
+      session.original = draft.value = result.text.trim();
       controls('review');
-      status.textContent = session.tts ? 'Hear or edit the words before you choose Use my answer.' : 'Check the words before you choose Use my answer. You can edit them or try again.';
-      (session.tts ? id('spoken-replay') : draft).focus();
+      status.textContent = session.alternative ? 'I heard two possibilities. Check the draft below. You can edit it or choose another wording before sending.' :
+        session.inquiry ? 'Check the words, then add them to your reply. You decide when to send it.' :
+        session.explaining ? 'Review your words, then add them to your reason. You can still edit before checking.' :
+        session.scope === 'recall' ? 'Check the choice below. Edit or try again if needed. Only confirming submits it.' :
+        session.reply ? 'Check your words. Add to reply lets you review them again before sending.' :
+        session.scope === 'tutor' ? 'Review the words. Add to question puts them in the text box for you to edit.' : session.tts ? 'Hear or edit the words before you choose Use my answer.' : 'Check the words before you choose Use my answer. You can edit them or try again.';
+      const reviewingChoice = session.scope === 'recall' && !session.explaining;
+      (session.alternative ? id('spoken-comparison') : reviewingChoice ? id('spoken-match') : session.tts ? id('spoken-replay') : draft).focus();
     } catch (error) {
       if (turn !== session) return;
       controls(draft.value ? 'review' : 'idle');
-      if (error.message === 'unavailable') setupMessage(status,'The listening pack is unavailable.');
+      if (error.message === 'digit') {
+        controls('review');
+        status.textContent = 'I couldn’t pick out one digit. Type your count below, try again, or switch off the digit box to explain.';
+        draft.focus();
+      } else if (error.message === 'unavailable') setupMessage(status,'The listening pack is unavailable.');
       else status.textContent = error.message === 'busy' ? 'The classroom is busy. Try speaking again in a moment.' : 'I couldn’t hear that clearly. Try again, or cancel to type or tap your answer.';
     }
   }
@@ -298,6 +813,12 @@
     ownAudio();
     controls('waiting');
     session.finished = false;
+    session.original = session.alternative = undefined;
+    session.digit = !id('count-mode').hidden && id('count-only').checked;
+    // Try again replaces the unconfirmed recording. A failed retry must
+    // never make the previous words look like a fresh transcription.
+    draft.value = '';
+    previewChoice();
     session.buffers = [];
     status.textContent = 'Allow this classroom to use the microphone when you’re ready.';
     try {
@@ -338,41 +859,83 @@
     });
     return candidates.size === 1 ? choices[[...candidates][0]] : null;
   }
-  function useAnswer() {
+  function useAnswer(replaceReason = false) {
     if (!turn || id('spoken-review').hidden) return;
+    if (replaceReason && (!turn.explaining || id('spoken-replace-reason').hidden)) return;
     const value = draft.value.trim(), scope = turn.scope;
     if (!value) { status.textContent = 'Say or type an answer first.'; return; }
+    if (scope === 'recall' && !turn.explaining) {
+      const choice = reviewChoice(value);
+      if (!choice) { previewChoice(); return; }
+      closeAnswer();
+      choice.click();
+      return;
+    }
     if (scope === 'guided' && id('reflect-area').hidden) {
       const choice = spokenChoice(value);
       if (!choice) { status.textContent = 'I couldn’t match that to one choice. Say “option two”, for example, edit your words, or cancel and tap a choice.'; return; }
       closeAnswer(); choice.click(); return;
     }
-    const field = id(scope === 'course' ? 'course-response' : 'reflection');
-    const combined = field.value ? field.value + '\n' + value : value;
-    if (field.maxLength > 0 && combined.length > field.maxLength) { status.textContent = 'Your notes are full. Shorten this answer or cancel and edit your notes.'; return; }
+    const inquiry = turn.inquiry;
+    const field = id(inquiry ? 'review-reply' : turn.explaining ? 'review-writing' : scope === 'tutor' ? 'tutor-question' : scope === 'course' ? 'course-response' : 'reflection');
+    const combined = field.value && !replaceReason ? field.value + '\n' + value : value;
+    if (field.maxLength > 0 && combined.length > field.maxLength) { status.textContent = 'The text box is full. Shorten this answer or cancel and edit your notes.'; return; }
     field.value = combined;
     field.dispatchEvent(new Event('input', {bubbles:true}));
     closeAnswer();
-    id(scope + '-speech-status').textContent = 'Your words were added. Choose Save my place to keep them.';
+    id(scope + '-speech-status').textContent = inquiry ? 'Check your reply, then choose Send to teacher.' : scope === 'recall' ? 'Check your words, then choose Check my reason.' : scope === 'tutor' ? 'Check your words, then press Ask ' + words('teacher-name') + ' when ready.' : 'Your words were added. Choose Save my place to keep them.';
     field.focus();
   }
   document.querySelectorAll('[data-speak-answer]').forEach(b => b.addEventListener('click', () => openAnswer(b.dataset.speakAnswer)));
   id('mic-start').addEventListener('click', startMic);
   id('mic-finish').addEventListener('click', finishSpeaking);
-  id('spoken-replay').addEventListener('click', () => { if (turn && draft.value.trim()) read('review', id('spoken-replay'), [draft.value]); });
-  id('spoken-use').addEventListener('click', useAnswer);
+  id('spoken-replay').addEventListener('click', () => {
+    if (!turn || !draft.value.trim()) return;
+    const choice = turn.scope === 'recall' && !turn.explaining && reviewChoice(draft.value);
+    read('review', id('spoken-replay'), [choice ? reviewLabel(choice) : draft.value]);
+  });
+  id('spoken-use').addEventListener('click', () => useAnswer());
+  id('spoken-replace-reason').addEventListener('click', () => useAnswer(true));
   id('spoken-cancel').addEventListener('click', closeAnswer);
   dialog.addEventListener('cancel', closeAnswer);
   dialog.addEventListener('close', () => { if (!dialog.open) closeAnswer(); });
-  draft.addEventListener('input', () => { if (playing?.scope === 'review') stopReading(); });
+  draft.addEventListener('input', () => {
+    if (playing?.scope === 'review') stopReading();
+    previewChoice();
+  });
   function leave(scope) {
     if (!scope || scope === 'guided') readFeedback = false;
     if (turn && (!scope || turn.scope === scope)) closeAnswer();
     if (playing && (!scope || playing.scope === scope)) stopReading();
-    if (scope) id(scope + '-speech-status').textContent = '';
+    for (const name of scope ? [scope] : scopes) id(name + '-speech-status').textContent = '';
     if (!scope || scope === 'guided') id('hero-speech-status').textContent = '';
   }
-  for (const scope of ['course','guided','story']) document.addEventListener('studio:' + scope + '-change', () => leave(scope));
+  document.addEventListener('studio:frame-change', () => {
+    if (playing?.button?.dataset.readLesson === 'course-frame') stopReading();
+  });
+  document.addEventListener('studio:measurement-change', () => {
+    if (playing?.button?.dataset.readLesson === 'course-measurement') {
+      stopReading();
+      id('course-speech-status').textContent = '';
+    }
+  });
+  document.addEventListener('studio:drawing-change', () => {
+    if (playing?.button === id('puzzle-read')) stopReading();
+  });
+  id('picture-quiet').addEventListener('click', () => {
+    leave('course');
+    id('picture-quiet').hidden = true;
+    id('picture-hear').focus();
+  });
+  document.addEventListener('studio:coach-change', () => leave('course'));
+  document.addEventListener('studio:setup-clear', () => {
+    if (playing?.scope === 'tutor') stopReading();
+  });
+  document.addEventListener('studio:setup-read', ({detail}) => {
+    if (id('speak-replies').checked) read('tutor',id('hear-tutor'),[detail],'',true);
+  });
+  document.addEventListener('studio:class-close', () => leave('tutor'));
+  for (const scope of scopes) document.addEventListener('studio:' + scope + '-change', () => leave(scope));
   document.addEventListener('studio:teacher', () => leave());
   window.addEventListener('studio:notebook-change', () => leave());
   document.addEventListener('studio:audio-start', event => { if (event.detail !== 'lesson-speech') leave(); });

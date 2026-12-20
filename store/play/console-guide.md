@@ -1,76 +1,62 @@
-# Play Console upload guide — Open Lesson Studio v1.0.0
+# Google Play release checklist
 
-Everything below is prepared; the steps marked **you** need the developer account
-(one-time $25 at play.google.com/console). New *personal* accounts must run a closed
-test with ≥20 opted-in testers for ≥14 continuous days before production access.
+## Account and production access · 20 December 2026
 
-## 1. Create the app (you)
-- App name: `Open Lesson Studio`; default language: English (UK)
-- App or game: **App**; Free or paid: **Free**
-- Declarations: contains ads **No**; content rating questionnaire — see §4;
-  target audience includes children (see §5); data safety — see §6.
+| Milestone | Evidence |
+| --- | --- |
+| Developer account verification | The account owner reported verification on 15 December 2026 and confirmed on 20 December that the developer account was available. |
+| App testing | Applicability and progress unknown. Check the app dashboard in [Play Console](https://play.google.com/console/) for account type, testing track and continuous opt-in progress. |
+| Production access | No approval or submission recorded here. Local emulator installs do not establish Play testing progress. |
 
-## 2. Store listing (copy from `listing.md`)
-- Short + full description, category Education, contact website + privacy URL.
-- Graphics: `icon-512.png`, `feature-graphic-1024x500.png`,
-  6 phone screenshots (1080×1920) and 2 tablet screenshots (1920×1200).
+For personal accounts created after 13 November 2023, open the app dashboard and check production access. Google requires at least **12 testers** continuously opted into a closed test for the preceding **14 days** when you apply. Internal testing is useful for smoke tests and does not count towards this requirement. Invite extra participants to allow for dropouts. Check the Console counter before applying. Access requires review. See [Google’s testing requirements](https://support.google.com/googleplay/android-developer/answer/14151465?hl=en).
 
-## 3. Release (you upload, or ask me to drive the Console in the browser)
-- Track: **Internal testing** first, then closed test (20 testers / 14 days), then production.
-- Upload the signed bundle:
-  `~/OpenBot/Agents/agent-73d3104b-05d7-4431-ab3a-ba20bed1d666/open-lesson-studio-signing/open-lesson-studio-1.0.0-final.aab`
-  (filename may be updated after the rebuild — check that folder for the newest `*-final.aab`).
-- Enrol in **Play App Signing**: Google holds the app-signing key; the key in this
-  repo's signing folder is the **upload key**. Keep it safe — losing it means a
-  key-reset request to Play support.
-- Direct-download APK for families who sideload: same folder,
-  `open-lesson-studio-1.0.0-universal-final.apk` (also attached to the GitHub v1.0.0 release).
-  Note: an install from Play and a sideloaded install use different signing keys
-  (Play App Signing), so switching source requires a reinstall.
+## Verify the candidate before inviting testers
 
-## 4. Content rating questionnaire (IARC)
-Answer truthfully; for this app every violence / sexuality / language / controlled-substance
-/ gambling / horror question is **No**. Category: **Education / reference**.
-User-generated content: **No** (notebooks are local only, never shared).
-Result should be PEGI 3 / Everyone.
+- Confirm the application ID is `org.openlessonstudio.classroom`. Check the highest version code already uploaded. Choose a higher unused code for an update. Keep the upload keystore, passwords and signing properties outside Git. Confirm the certificate against the Console.
+- The archived 1.0.0 bundle (1000000) requests 16 KB ZIP alignment but the ARM64 library has 4 KB ELF LOAD alignment. The [local unsigned rebuild of 0bb44a5](../../docs/evaluation/android/maths-0bb44a5.md) passed alignment checks and ran offline on a 16 KB emulator. It retains the old version code. Check the **final** signed AAB with `jarsigner -verify`, `bundletool validate` and `bundletool dump config`. Require PAGE_ALIGNMENT_16K and inspect every arm64-v8a .so with `readelf -lW` for LOAD alignments of at least 0x4000. Exercise a Play-delivered build on a [16 KB device or emulator](https://developer.android.com/guide/practices/page-sizes).
+- Stage the current classroom before building. Check bundled voices in airplane mode. Verify download size per device in App Bundle Explorer. Check Android backup and restore behaviour for saved notebooks.
+- The [unsigned rehearsal of `3bfae96`](../../docs/evaluation/android/matter-sensors-3bfae96.md) passed the 16 KB package checks and ran both sensor plots offline on a 16 KB emulator with temporary test signatures. The [earlier `f8e326d` rehearsal](../../docs/evaluation/android/maths-f8e326d.md) launched on a physical phone with 4 KB pages.
+- Review [listing.md](listing.md), artwork, screenshots and the [privacy evidence](privacy-evidence.md) against this exact build. Confirm the developer contact. Complete the audience, Families, content rating, ads and Data safety forms from observed behaviour, including external links, device voices, permissions and third-party components. Do not assume automatic eligibility or a particular age rating.
 
-## 5. Target audience & Families
-- Target age groups: include **4–6, 7–9, 10–12, 13–15, 16–18** (content spans early years to adult).
-- Because the app shows **no ads** and collects **no personal data**, it meets the
-  Families policy self-certification; declare "not designed to appeal to children
-  exclusively" only if you prefer — the honest declaration is that it *is* used by
-  children with adults, with no data collection and no ads.
-- No external links are required for any lesson; the only outbound links are the
-  privacy policy and project page, aimed at parents.
+## Compare a signed bundle with its reviewed build
 
-## 6. Data safety form
-- Data collected: **None**. Data shared: **None**.
-- No account, no analytics, no ads SDKs, no crash reporting; all content bundled.
-- Progress/notebooks: stored **on-device only**, user-clearable → "data not collected"
-  (ephemeral/local processing, not transmitted).
-- Speech recognition, where available, uses the **device's own speech service**;
-  the app never records or uploads audio. This is disclosed in the privacy policy.
-- Security practices: data encrypted in transit — n/a (no transmission); you may
-  answer "no data collected" and skip.
+For a future authorised release, first reproduce the unsigned build with the final version code. Keep its bundle digest in the review record. Obtain the expected **upload** certificate SHA-256 separately from the Console. The Play app signing certificate can differ. Use a local JDK 21 with the signed file, the corresponding unsigned file and the two independently recorded values.
 
-## 7. Signing material (keep private, never commit)
-Folder: `~/OpenBot/Agents/agent-73d3104b-05d7-4431-ab3a-ba20bed1d666/open-lesson-studio-signing/`
-- `upload-keystore.jks` — RSA 2048 upload key, alias `upload`, validity 10000 days
-- `keystore.properties` — store/key passwords (chmod 600). **Back this folder up off-machine.**
-- Certificate SHA-256: `a6c633264b241b04ffc0a9859ee5b8a8626fee5fe20f7433b052147f3a3cb3c2`
-- Future builds: set `OLS_KEYSTORE_PROPS=/path/to/keystore.properties` and Gradle
-  signs release automatically (see `app/src-tauri/gen/android/app/build.gradle.kts`).
+```sh
+java tools/CheckUpload.java "$UNSIGNED_AAB" "$SIGNED_AAB" "$REVIEWED_SHA256" "$UPLOAD_CERT_SHA256"
+jarsigner -verify "$SIGNED_AAB"
+python3 tools/check-android.py --bundletool "$BUNDLETOOL_JAR" \
+  --abi arm64-v8a --abi armeabi-v7a "$SIGNED_AAB"
+```
 
-## 8. After approval
-- Production rollout staged (e.g. 10% → 50% → 100%).
-- Next content update (v1.1: Mandarin audio, US English option, post-16 sciences)
-  ships as versionCode 1000001+ once its review board checks finish.
+Stop on any failure. The first command reads every payload through the JDK signature verifier, checks the certificate fingerprint and validity dates, and compares the payload names and hashes. It permits JAR signature metadata to be added. It expects the classroom’s ordered layout without explicit directory entries. Investigate a packaging difference before proceeding. Keep the signed hash with the release record. The remaining commands verify the archive and inspect the packaged Android configuration. These checks cannot establish ownership of an upload key, production access or Play delivery. None of them needs the private key.
 
-## 9. Build sizes and ABI policy (2026-12-08)
-- Bundled voices: 774 MP3s (Kokoro, Maya), 57 MB, embedded in the app binary per ABI.
-- Android builds target aarch64 + armeabi-v7a only: four ABIs with voices exceeded
-  Play's 200 MB AAB limit (257 MB); two ABIs give a 129 MB AAB (~65 MB per-device download).
-- Sideload: arm64 APK 68 MB (modern devices), universal APK 133 MB (adds 32-bit ARM).
-  x86 Android devices use the live web classroom.
-- Windows installer 64 MB, Linux AppImage 168 MB, offline zip 63 MB (all include voices).
-- Upload key: alias `upload`, RSA 2048, SHA-256 a6c633264b241b04ffc0a9859ee5b8a8626fee5fe20f7433b052147f3a3cb3c2.
+Run `python3 tools/test-upload.py` to exercise this comparison with a disposable key and synthetic files. Check the store draft with `node --test store-listing.test.mjs` and review the screenshots on the final version.
+
+## Closed test plan
+
+The [adult computing review sheet](../../docs/evaluation/computing-pilot.md) includes a first task, a new example, a later visit and a separate observer key. Keep testing feedback separate from any participation records in Play Console.
+
+The [energy reviewer sheet](../../docs/evaluation/energy-reviewer-sheet.md)
+and [separate observer key](../../docs/evaluation/energy-observer-key.md)
+cover before, new and delayed tasks for the England and California
+science units. The practical can use cool water or a paper model.
+
+The [materials science pilot](../../docs/evaluation/primary-matter-pilot.md) separates independent transfer and delayed explanation from the classroom and Play checks.
+
+Recruit adult family members and educators who can test on their own devices. Provide the opt-in link and a private feedback channel. Use fictional notebook names. Do not request children's names, voice samples, notebook exports or screenshots containing personal details.
+
+| When | What to try | What to record |
+| --- | --- | --- |
+| Day 1 | Opt in, install via Play, start offline and hear a lesson | App version, Android version, layout or audio failures |
+| Days 2–6 | Switch levels, try a wrong answer, use feedback, search for another subject | Whether the feedback helps the learner revise their answer |
+| Days 7–10 | Open a translated story, enlarge text, use TalkBack, save two notebooks and restart | Missing labels, clipping or progress crossing notebooks |
+| Days 11–14 | Update through Play, retest fixes, clear a notebook and relaunch offline | Regressions, unresolved issues and impact |
+
+For each report keep steps, expected and observed results, fix version and retest outcome. Summarise actual participation, feedback, changes and release readiness in the production application. Keep testers opted in through the application.
+
+## Media permissions
+
+Resolve and record the outstanding media and dependency checks for the exact bundle and store materials before distribution. Run the rights decision check with the private review folder, separately retained summary and four frozen downloads. [Media and dependency checks](../../docs/media.md)
+
+The `1424bb7` rehearsal binds the circuits and momentum classroom to a reproducible unsigned Android build and two browser downloads. All 3,507 rights rows await review. Recheck the final distribution when allocating the version and signing the upload. [Android rehearsal](../../docs/evaluation/android/physics-1424bb7.md) · [Rights inventory summary](../../docs/evaluation/android/physics-1424bb7-rights-summary.json)
