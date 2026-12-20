@@ -12,24 +12,30 @@ const hash = value => createHash('sha256').update(value).digest('hex');
 const read = path => readFile(new URL(path,root));
 const slug = key => key.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
 
-export function expectedTracks(library,curriculum) {
+export function expectedTracks(library,curriculum, onTrack) {
   const tracks = {};
-  function add(key,source,teacher,locale) {
+  function add(key,source,teacher,locale,context) {
     if (Object.hasOwn(tracks,key)) throw Error('Ambiguous narration key '+key);
     tracks[key] = {teacher,source:hash(JSON.stringify(source))};
     if (locale) tracks[key].locale = locale;
+    onTrack?.(key,context);
   }
   for (const course of library.courses) {
+    const courseId = courseKey(course);
     course.lessons.forEach(({title,teach,try:task,spoken,measurementModel,inquiries},i) => {
-      const key = 'c__'+slug(courseKey(course))+'__'+i;
+      const key = 'c__'+slug(courseId)+'__'+i;
       const teacher = course.narrator || 'Maya';
       const locale = course.path === 'england' ? 'en-GB' : course.path === 'us' ? 'en-US' : '';
       const script = [title,teach,task,spoken];
-      add(key,script,teacher,locale);
-      measurementModel?.observations.forEach((line,state) => add(key+'__measure_'+state,line,teacher,locale));
+      const context = {course:course.title,courseId,title,lesson:i+1,region:course.path || 'library'};
+      add(key,script,teacher,locale,{...context,kind:'Lesson',text:spoken || [title,teach,task].join('\n')});
+      measurementModel?.observations.forEach((line,state) =>
+        add(key+'__measure_'+state,line,teacher,locale,{...context,kind:'Measurement '+(state+1),text:line}));
       inquiries?.forEach((inquiry,index) => {
         for (const [speaker,prompt] of Object.entries(inquiry.approaches || {})) {
-          add(key+'__approach_'+index+'_'+speaker.toLowerCase(),speaker+' here. '+prompt,speaker,locale);
+          const text = speaker+' here. '+prompt;
+          add(key+'__approach_'+index+'_'+speaker.toLowerCase(),text,speaker,locale,
+            {...context,kind:'Comparison '+(index+1),text});
         }
       });
     });
@@ -37,8 +43,11 @@ export function expectedTracks(library,curriculum) {
   for (const [key,units] of Object.entries(curriculum)) {
     units.forEach((unit,i) => {
       const track = 'u__'+key+'__'+i;
-      add(track,unit,'Maya','en-US');
-      add(track+'__en-gb',[unit.title,unit.question,unit.teaching,unit.example],'Maya','en-GB');
+      const lines = [unit.title,unit.question,unit.teaching,unit.example];
+      const context = {course:key.replaceAll('-',' '),courseId:'guided/'+key,title:unit.title,lesson:i+1,
+        kind:'Guided lesson',text:lines.join('\n')};
+      add(track,unit,'Maya','en-US',{...context,region:'us'});
+      add(track+'__en-gb',lines,'Maya','en-GB',{...context,region:'england'});
     });
   }
   return tracks;

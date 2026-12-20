@@ -10,6 +10,18 @@ The offline Chromium check decoded and matched all 304 embedded teacher clips an
 
 The browser rights comparison binds both `49ff628` downloads to the earlier `99d7c7a` inventory. It identifies 171 added items and 302 changed items for review. The added items are the 72 guided recordings, eight greetings and 91 card words. The changed items include 277 lesson recordings. [Browser review comparison](evaluation/browser-rights-49ff628.json)
 
+### Prepare a private listening packet
+
+Run the following from the source checkout for the downloads being reviewed. Choose a new private directory outside the repository.
+
+```sh
+node tools/prepare-listening-review.mjs "$NEW_PRIVATE_DIRECTORY"
+```
+
+Open `review.html` to play recordings while reading the current lesson wording. The page runs offline and groups England, California or US-English guided recordings, and the full-library courses. The listening worksheet identifies the course key and lesson, expected teacher and accent, audio fingerprint and source fingerprint. Record listener, date and observations in its blank columns. Treat an unspecified accent as an evidence gap. For older recordings, current lesson wording provides the comparison passage. The historical rendering script may have differed.
+
+The packet for `b29d8df` contains all 1,380 downloadable lesson tracks, including 702 without an explicit locale in the media inventory. Every packet MP3 matched both classroom downloads byte for byte. Chromium played one verified example per group offline and opened the course groups by keyboard. The packet excludes inline greetings, early picture clips and flashcard words, which require their own listening checks. It records listening observations separately from the permissions and attribution decisions in the rights inventory.
+
 The `1424bb7` private rehearsal binds the circuits and momentum APK, AAB and both browser downloads to one inventory. All 3,507 rows await decisions, including the 13 additions for this classroom. All 221 previously collected native dependency source texts matched. [Native rehearsal and rights inventory](evaluation/android/physics-1424bb7.md#release-review)
 
 The browser downloads at `b4273ad` add six circuit and momentum lessons, six recorded narrations and one source file in the spoken ZIP. The other 3,215 browser rights rows match the privately frozen `81cb62d` rehearsal, including all 1,264 earlier tracks. Keep the new written material and recordings in review with the associated voice pack evidence. [Exact browser comparison](evaluation/browser-rights-b4273ad.json) · [Science rehearsal](evaluation/upper-secondary-physics.md)
