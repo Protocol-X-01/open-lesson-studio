@@ -94,6 +94,19 @@ with sync_playwright() as pw:
         assert js(f'calls.length===1 && calls[0].voice==={voice}')
         button.click()
     print('England and California used their own installed accents and skipped the other accent.')
+    page.fill('#tutor-question', 'Group A got 8 correct out of 10. Group B got 18 correct out of 30. What percentage were correct overall?')
+    page.locator('#ask-tutor').click()
+    page.get_by_role('button', name='Try a new combined rate', exact=True).click()
+    js('change([offline]); calls.length = 0')
+    button.click()
+    js('for (let i = 0; i < calls.length; i++) calls[i].onend()')
+    assert status.inner_text() == 'Finished reading.'
+    assert js('calls.slice(1, 4).map(c => c.text)') == ['First. 80%', 'Second. 70%', 'Third. 90%']
+    page.click('[data-speak-answer=tutor]')
+    assert page.locator('#spoken-answer-title').inner_text() == 'Speak a reply'
+    assert page.locator('#spoken-accept-label').inner_text() == 'Add to reply'
+    page.keyboard.press('Escape')
+    print('All three rates were read with distinct ordinals and offered as a reply.')
     if args.port:
         origin = f'http://127.0.0.1:{args.port}'
         page.route('**/api/speech/status', lambda route: route.fulfill(json={'stt':True, 'tts':True}))

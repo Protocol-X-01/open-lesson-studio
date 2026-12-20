@@ -11,6 +11,7 @@
   const AudioPlayer = window.AudioContext || window.webkitAudioContext;
   const AudioDecoder = window.OfflineAudioContext || window.webkitOfflineAudioContext;
   const optionNames = ['one', 'two', 'three', 'four'];
+  const choiceOrdinals = ['First', 'Second', 'Third', 'Fourth'];
   const scopes = ['course','guided','story','tutor','recall'];
   let playing = null;
   let turn = null;
@@ -188,7 +189,7 @@
       case 'tutor': return [id('model-reply-note').hidden ? '' : words('model-reply-note'), words('tutor-answer'),
         ...(id('setup-guidance')?.textContent ? [words('setup-guidance')] : []), ...Array.from(
         id('teacher-decisions').querySelectorAll('[data-spoken-choice]'),
-        (button, i) => (i ? 'Second. ' : 'First. ') + (id('tutor-answer').hasAttribute('data-number-practice') ?
+        (button, i) => choiceOrdinals[i] + '. ' + (id('tutor-answer').hasAttribute('data-number-practice') ?
           window.studioWrittenReply.readNumberChoice(button.textContent) : button.textContent)),
         ...Array.from(id('teacher-decisions').querySelectorAll('[data-spoken-action]'),
           button => 'You can also say, “' + button.textContent + '”.')];
@@ -620,7 +621,7 @@
       }
     }
     if (!maths && (recall ? !options.length :
-      options.length !== 2 && !prediction && !lamps.length && !suggestion && !actions.size)) return;
+      options.length < 2 && !prediction && !lamps.length && !suggestion && !actions.size)) return;
     const group = id('spoken-replacements');
     const optionIsReading = options.some(option => option.dataset.discuss);
     const undo = document.createElement('button');
@@ -763,7 +764,7 @@
     const counts = practice ? reviewButtons().slice(0,2) : asking ? labels : [];
     id('count-mode').hidden = !(counts.length === 2 &&
       counts.every(b => /^(zero|one|two|three|four|five|six|seven|eight|nine)$/i.test(b.textContent.trim())));
-    session.reply = asking && (labels.length === 2 || id('teacher-decisions').dataset.prediction === 'true') && Boolean(words('tutor-answer'));
+    session.reply = asking && (labels.length >= 2 || id('teacher-decisions').dataset.prediction === 'true') && Boolean(words('tutor-answer'));
     id('spoken-answer-title').textContent = session.reply ? 'Speak a reply' : asking ? 'Speak a question' : 'Speak an answer';
     const recall = scope === 'recall';
     session.inquiry = recall && !id('review-dialogue').hidden;
