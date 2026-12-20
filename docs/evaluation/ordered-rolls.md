@@ -17,7 +17,7 @@ The offline teacher uses **Compare two spinner totals** to start fresh practice 
 
 The exact extracted downloads passed 16 teacher walkthroughs at 320 CSS pixels with text at 200%. Checks included a typed request for a hint, repeat errors, a new context, a reason check, a loaded-dice question and an unchanged optional review plan. The packaged spoken server returned written replies for all 11 target and held-out questions and used Qwen for two unrelated creative questions. The held-out set included equal totals, an upper bound, an impossible sum, a repeated pair and two loaded-dice questions.
 
-All 232 Node tests passed. The evaluation covers these phrasings, assumptions and examples. Natural speech, new Android package evidence for this revision, independent learner outcomes and other generated probability questions remain open.
+All 232 Node tests passed. The evaluation covers these phrasings, assumptions and examples. The matching Android package passed the typed lesson, transfer and reasoning walkthrough on an offline 16 KB emulator. Natural speech, physical testing of this package, independent learner outcomes and other generated probability questions remain open. [Android rehearsal](android/ordered-rolls-f6d60f3.md)
 
 | Browser archive | SHA-256 |
 | --- | --- |
