@@ -13,6 +13,8 @@ FLAGS = ('answer_exposed', 'false_correction', 'access_barrier', 'intervening_pr
 TEMPLATE = (Path(__file__).resolve().parents[1] / 'docs/evaluation/teacher-comparison-observations.csv')
 PHYSICS_TEMPLATE = TEMPLATE.with_name('upper-secondary-physics-observations.csv')
 PHYSICS_SKILLS = ('calculation', 'model_check', 'uncertainty', 'next_test')
+UNCERTAINTY_PRACTICE = 'uncertainty_practice'
+PRACTICE_STAGES = {'not_started', 'started', 'completed', 'unknown'}
 OPTIONS = {
     'phase': set(PHASES),
     'platform': {'offline_html', 'android', 'local_voice'},
@@ -43,14 +45,15 @@ def read_sessions(path, protocol='teacher-comparison'):
     sessions = defaultdict(dict)
     with path.open(newline='', encoding='utf-8-sig') as source:
         rows = csv.DictReader(source)
-        if rows.fieldnames != fields:
+        legacy_physics = physics and rows.fieldnames == fields[:-1]
+        if rows.fieldnames != fields and not legacy_physics:
             raise ValueError('Use the unmodified observation columns.')
         for row in rows:
             def require(condition, message):
                 if not condition:
                     raise ValueError(f'Row {rows.line_num}: {message}')
 
-            require(set(row) == set(fields) and None not in row.values(), 'Wrong number of fields.')
+            require(set(row) == set(rows.fieldnames) and None not in row.values(), 'Wrong number of fields.')
             require(re.fullmatch(r'T[0-9]{3,}', row['session']), 'Use a local code such as T001.')
             revision = r'[0-9a-f]{40}' if physics else r'[0-9a-f]{7,40}'
             require(re.fullmatch(revision, row['build']), 'Use the classroom revision hash.')
@@ -74,6 +77,14 @@ def read_sessions(path, protocol='teacher-comparison'):
             for key in FLAGS:
                 require(row[key] in {'yes', 'no', 'unknown'} if key in relevant else not row[key],
                         f'Use yes, no or unknown for {key} only at the specified phase.')
+            if physics:
+                if legacy_physics:
+                    row[UNCERTAINTY_PRACTICE] = 'unknown' if phase == 'immediate' else ''
+                stage = row[UNCERTAINTY_PRACTICE]
+                require(stage in PRACTICE_STAGES if phase == 'immediate' else not stage,
+                        'Record uncertainty practice only on the immediate row.')
+                require(stage != 'completed' or row['answer_exposed'] == 'yes',
+                        'Completing uncertainty practice includes seeing the worked calculations.')
             session = sessions[row['session']]
             require(phase not in session, 'A session can have only one row per phase.')
             if session:
@@ -100,6 +111,7 @@ def criterion(row, physics=False):
 
 def paired(group, earlier, later, *, include_practice=False, physics=False):
     changes, exposure, practice = Counter(), Counter(), Counter()
+    uncertainty_practice = Counter()
     skills = {key: Counter() for key in PHYSICS_SKILLS} if physics else {}
     for session in group:
         first, last = session[earlier], session[later]
@@ -111,11 +123,14 @@ def paired(group, earlier, later, *, include_practice=False, physics=False):
         for key, counts in skills.items():
             counts[first[key]+'_to_'+last[key]] += 1
         exposure[session['immediate']['answer_exposed']] += 1
+        if physics:
+            uncertainty_practice[session['immediate'][UNCERTAINTY_PRACTICE]] += 1
         if include_practice:
             practice[session['delayed']['intervening_practice']] += 1
     result = {'transitions': dict(changes), 'lesson_answer_exposure_in_pairs': dict(exposure)}
     if physics:
         result['skill_transitions_in_independent_pairs'] = {key: dict(counts) for key, counts in skills.items()}
+        result['uncertainty_practice_in_independent_pairs'] = dict(uncertainty_practice)
     if include_practice:
         result['intervening_practice_in_pairs'] = dict(practice)
     return result
@@ -165,6 +180,10 @@ def summarize(sessions, protocol='teacher-comparison'):
             key: dict(Counter(session['immediate' if key in FLAGS[:3] else 'delayed'][key] for session in group))
             for key in FLAGS
         }
+        if physics:
+            flag_counts[UNCERTAINTY_PRACTICE] = dict(Counter(
+                session['immediate'][UNCERTAINTY_PRACTICE] for session in group
+            ))
         result.append({
             'build': build, 'route': route, 'platform': platform, 'activity': activity,
             'phases': phases, 'paired_with_before': pairs, 'completed_delayed_by_days': dict(sorted(delays.items())),

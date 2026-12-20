@@ -35,6 +35,7 @@ def physics_session(code, route, slot, cards):
         row.pop('reason')
         row.update(dict.fromkeys(pilot.PHYSICS_SKILLS, '1'))
         row['build'] = '1424bb7e6407148c80d96ea4dcafced5858e399c'
+        row['uncertainty_practice'] = 'not_started' if row['phase'] == 'immediate' else ''
     return rows
 
 
@@ -96,10 +97,10 @@ class PilotSummaryTest(unittest.TestCase):
     def test_physics_tracks_separate_skills_in_independent_pairs(self):
         observed = physics_session('T001','circuits',1,'ABC')
         observed[0].update(uncertainty='0', next_test='0')
-        observed[1].update(next_test='0')
+        observed[1].update(next_test='0', answer_exposed='yes', uncertainty_practice='completed')
         observed[2].update(days='9',intervening_practice='yes')
         assisted = physics_session('T002','circuits',2,'BCA')
-        assisted[1]['support'] = 'prompted'
+        assisted[1].update(support='prompted', uncertainty_practice='started')
         assisted[2].update(dict.fromkeys(pilot.PHYSICS_SKILLS,''))
         assisted[2].update(status='missed',days='',support='',intervening_practice='unknown')
         group, = pilot.summarize(self.parse(observed+assisted,'physics'),'physics')
@@ -119,6 +120,8 @@ class PilotSummaryTest(unittest.TestCase):
         self.assertEqual(delayed['transitions'],{'not_met_to_met':1,'excluded':1})
         self.assertEqual(delayed['skill_transitions_in_independent_pairs']['next_test'],{'0_to_1':1})
         self.assertEqual(delayed['intervening_practice_in_pairs'],{'yes':1})
+        self.assertEqual(delayed['uncertainty_practice_in_independent_pairs'], {'completed':1})
+        self.assertEqual(group['observations']['uncertainty_practice'], {'completed':1,'started':1})
         self.assertNotIn('T001',str(group))
         self.assertNotIn('T002',str(group))
 
@@ -130,6 +133,25 @@ class PilotSummaryTest(unittest.TestCase):
             rows = physics_session('T001','momentum',1,'ABC')
             rows[0][key] = value
             with self.subTest(field=key), self.assertRaisesRegex(ValueError,reason):
+                self.parse(rows,'physics')
+
+    def test_prior_physics_observations_preserve_unknown_practice(self):
+        rows = physics_session('T001','momentum',1,'ABC')
+        for row in rows:
+            del row['uncertainty_practice']
+        records = self.parse(rows,'physics',fields=PHYSICS_FIELDS[:-1])
+        group, = pilot.summarize(records,'physics')
+        self.assertEqual(group['observations']['uncertainty_practice'],{'unknown':1})
+        self.assertEqual(group['paired_with_before']['immediate']['uncertainty_practice_in_independent_pairs'],
+                         {'unknown':1})
+
+    def test_physics_rejects_missing_or_inconsistent_practice_evidence(self):
+        for index, stage, reason in [(0,'started','only on the immediate row'),
+                                     (1,'','only on the immediate row'),
+                                     (1,'completed','includes seeing the worked calculations')]:
+            rows = physics_session('T001','momentum',1,'ABC')
+            rows[index]['uncertainty_practice'] = stage
+            with self.subTest(index=index, stage=stage), self.assertRaisesRegex(ValueError,reason):
                 self.parse(rows,'physics')
 
     def test_maths_does_not_count_assisted_transfer_as_independent(self):
