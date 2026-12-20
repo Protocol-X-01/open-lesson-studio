@@ -256,6 +256,9 @@
 }
 #teacher-rhythm:not([hidden]) { display:flex; flex-wrap:wrap; align-items:center; gap:.6rem; color:#ffe1a1 }
 #play-rhythm { min-height:44px; background:transparent; border:1px solid currentColor; color:inherit }
+#beat-pattern { display:flex; flex-wrap:wrap; gap:.35rem }
+#beat-pattern span { padding:.12rem .3rem; border:1px solid transparent; border-radius:.3rem }
+#beat-pattern [aria-current] { border-color:currentColor; text-decoration:underline; background:#23443a }
 .teacher-toolbar { align-items:center }
 .teacher-toolbar select { margin:0 }
 

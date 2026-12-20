@@ -186,35 +186,58 @@
     id('stage-actor').dataset.thinking = on ? 'yes' : 'no';
   }
   let rhythmAudio;
+  let rhythmFrame;
   let playingPattern = false;
   const rhythmButton = id('play-rhythm');
+  const beatPattern = id('beat-pattern');
   const RhythmContext = window.AudioContext || window.webkitAudioContext;
+  const beatLength = .48;
   function silenceRhythm() {
     rhythmAudio?.close().catch(() => {});
     rhythmAudio = undefined;
+    cancelAnimationFrame(rhythmFrame);
+    beatPattern.querySelector('[aria-current]')?.removeAttribute('aria-current');
     playingPattern = false;
-    rhythmButton.textContent = 'Hear the rhythm';
+    rhythmButton.textContent = RhythmContext ? 'Play rhythm' : 'Follow the rhythm';
   }
   const pattern = (round, variation) => name() === 'Maya'
     ? (variation ? '10111' : round ? '111011' : '11011')
     : (variation ? '101001' : round ? '1001' : '1011');
+  function followRhythm(start, now) {
+    let active = -1;
+    function frame() {
+      const beat = Math.floor((now() - start) / beatLength);
+      if (beat >= beatPattern.children.length) return silenceRhythm();
+      if (beat !== active) {
+        beatPattern.children[active]?.removeAttribute('aria-current');
+        beatPattern.children[beat]?.setAttribute('aria-current','step');
+        active = beat;
+      }
+      rhythmFrame = requestAnimationFrame(frame);
+    }
+    rhythmFrame = requestAnimationFrame(frame);
+  }
   async function playRhythm(beats, wholePattern) {
     silenceRhythm();
-    if (!RhythmContext) return;
+    if (wholePattern) {
+      playingPattern = true;
+      rhythmButton.textContent = 'Stop rhythm';
+    }
+    const visualOnly = () => followRhythm(performance.now() / 1000, () => performance.now() / 1000);
+    if (!RhythmContext) {
+      if (wholePattern) visualOnly();
+      return;
+    }
     send('audio-start','rhythm');
     let audio;
     try {
       audio = rhythmAudio = new RhythmContext();
-      if (wholePattern) {
-        playingPattern = true;
-        rhythmButton.textContent = 'Stop rhythm';
-      }
       await audio.resume();
       if (audio !== rhythmAudio) return;
       const start = audio.currentTime + .08;
       [...beats].forEach((beat, index) => {
         if (beat === '0') return;
-        const at = start + index * .48;
+        const at = start + index * beatLength;
         const tone = audio.createOscillator(), volume = audio.createGain();
         tone.frequency.setValueAtTime(660, at);
         tone.frequency.exponentialRampToValueAtTime(220, at + .08);
@@ -224,12 +247,18 @@
         tone.connect(volume).connect(audio.destination);
         tone.start(at);
         tone.stop(at + .13);
-        if (index === beats.length - 1) tone.onended = () => {
+        if (!wholePattern) tone.onended = () => {
           if (audio === rhythmAudio) silenceRhythm();
         };
       });
+      if (wholePattern) followRhythm(start, () => audio.currentTime);
     } catch {
-      if (audio === rhythmAudio) silenceRhythm();
+      if (audio !== rhythmAudio) return;
+      if (wholePattern) {
+        audio?.close().catch(() => {});
+        rhythmAudio = undefined;
+        visualOnly();
+      } else silenceRhythm();
     }
   }
   rhythmButton.onclick = () => {
@@ -636,8 +665,11 @@
     id('teacher-question-label').textContent = 'Tell ' + name() + ' your choice or how you worked it out.';
     if (['Maya','Robin'].includes(name())) {
       id('teacher-rhythm').hidden = false;
-      rhythmButton.hidden = !RhythmContext;
-      id('beat-pattern').textContent = [...beats].map(b => b === '1' ? 'Tap' : 'Rest').join(' · ');
+      beatPattern.replaceChildren(...[...beats].map((bit,index) => {
+        const beat = document.createElement('span');
+        beat.textContent = (index + 1) + ' ' + (bit === '1' ? 'Tap' : 'Rest');
+        return beat;
+      }));
     }
     id('teacher-example').textContent = 'Show the solution';
   }

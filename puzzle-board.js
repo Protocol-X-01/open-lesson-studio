@@ -22,7 +22,7 @@ const studioBoard = (() => {
       beats,
       actions: ['Next beat','Previous beat'],
       ask: n => n===beats.length ? (countTaps ? 'Which marks belong in your total?' : 'Where did you keep time without tapping?') :
-        beats[n-1]==='0' ? 'What did your hands do during that space?' : 'What sound do you expect next?',
+        beats[n-1]==='0' ? 'What did your hands do during that space?' : 'Will you tap or rest on the next beat?',
       update: (n,_,action) => [Math.max(0, Math.min(beats.length,n + (action ? -1 : 1))),0],
       draw(n) {
         const w = 276 / beats.length;

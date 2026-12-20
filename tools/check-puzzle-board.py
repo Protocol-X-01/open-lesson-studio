@@ -101,13 +101,32 @@ with tempfile.TemporaryDirectory() as directory, sync_playwright() as pw:
             assert expected not in initial, (name,index,initial)
             before = page.inner_html('#puzzle-sketch')
             if name == 'Robin' and index == 2:
-                assert page.inner_text('#beat-pattern') == 'Tap · Rest · Tap · Rest · Rest · Tap'
+                assert page.locator('#beat-pattern span').all_inner_texts() == [
+                    '1 Tap', '2 Rest', '3 Tap', '4 Rest', '5 Rest', '6 Tap']
+                page.evaluate("""() => {
+                  window.beatsSeen = [];
+                  new MutationObserver(records => {
+                    for (const {target} of records) {
+                      if (target.hasAttribute('aria-current')) beatsSeen.push(target.textContent);
+                    }
+                  }).observe(document.querySelector('#beat-pattern'), {
+                    attributes: true, subtree: true, attributeFilter: ['aria-current']
+                  });
+                }""")
                 page.evaluate('rhythmStarts.length = 0')
                 page.locator('#play-rhythm').press('Enter')
                 page.wait_for_function('rhythmStarts.length === 3')
                 times = page.evaluate('rhythmStarts')
                 assert [round(t - times[0],2) for t in times] == [0,.96,2.4], times
+                page.wait_for_function("document.querySelector('#play-rhythm').textContent === 'Play rhythm'")
+                assert page.evaluate('beatsSeen') == [
+                    '1 Tap', '2 Rest', '3 Tap', '4 Rest', '5 Rest', '6 Tap']
+                assert not page.locator('#beat-pattern [aria-current]').count()
+                assert initial == observation.inner_text()
                 page.locator('#play-rhythm').press('Enter')
+                page.wait_for_selector('#beat-pattern [aria-current]')
+                page.locator('#play-rhythm').press('Enter')
+                assert not page.locator('#beat-pattern [aria-current]').count()
                 page.evaluate('rhythmStarts.length = 0')
                 act('a')
                 page.wait_for_function('rhythmStarts.length === 1')
