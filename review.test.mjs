@@ -31,6 +31,39 @@ test('warming and phase-change prompts use authored investigation and transfer f
 const { schedule, today } = createRequire(import.meta.url)('./review.js');
 const writtenReviews = lessons => lessons.flatMap(l => [l.review,l.coach?.reading?.review]).filter(Boolean);
 
+test('underdetermined evaporation and shadow predictions lead to a testable comparison', () => {
+  const cases = [
+    ['Two cups started with equal amounts of water. One is cooler but underneath a fan. Which will evaporate first?',
+      /not enough information/, 'What if the fan cup loses more?', 'Yes, the fan caused the whole difference',
+      'No, starting temperature also differed', /starting condition/, /airflow alone/],
+    ["When a torch shines at a wall, which will make my shadow disappear: moving the torch, moving myself, or moving the wall? I didn't say in which direction I moved anything.",
+      /where it ends up/, 'What if I stay in the beam?', 'Yes, any step removes the shadow',
+      'No, I still block light to the wall', /straight path/, /shadow can remain/]
+  ];
+  for (const [question,opening,follow,wrong,right,hint,worked] of cases) {
+    const entry = scienceReply.lookup(question);
+    assert.match(entry.text,opening);
+    const task = scienceReply.lookup(follow,entry.text);
+    const retry = scienceReply.lookup(wrong,task.text);
+    assert.deepEqual(retry.choices,[right,wrong]);
+    assert.match(retry.text,hint);
+    assert.doesNotMatch(retry.text,worked);
+    assert.match(scienceReply.lookup(right,retry.text).text,worked);
+    const transfer = scienceReply.lookup('Test my idea',task.text);
+    assert.notEqual(transfer.text,task.text);
+    for (const teacher of ['Maya','Daniel','Anika','Robin','Samira','Rafael','Alex','Elena']) {
+      assert.ok(scienceReply.lookup('Another way',transfer.text,teacher)?.text,teacher);
+    }
+  }
+  for (const control of [
+    'Two cups have equal amounts of water at the same temperature. Which evaporates faster when one sits by a fan?',
+    'Two cool cups of water sit under the same fan. One dish is wider. Which dries sooner?',
+    'Two cups hold equal amounts of water. The cooler cup has no fan. Which dries first?',
+    'Two cups hold equal amounts of water. The cooler cup sits still and the warmer cup is by a fan. Which dries first?',
+    'Will my shadow disappear if I step sideways out of the light between the torch and wall, or will it stay?'
+  ]) assert.equal(scienceReply.lookup(control),undefined,control);
+});
+
 test('review waits for a new calendar day and only advances once', () => {
   let day = today(new Date(2026, 11, 31, 23));
   const plan = schedule(['a'], null, () => day);

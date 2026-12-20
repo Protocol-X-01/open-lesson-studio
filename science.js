@@ -389,6 +389,92 @@
       shorter:['Both readings can match even if the objects feel different.', 'Metal can move energy away from your skin faster.', 'Measure the starting temperatures before you touch the objects.']
     },
     {
+      title:'Comparing cooling and airflow in evaporation',
+      question:/^(?=.*\b(?:two|both|matching)\b)(?=.*\b(?:cups?|bowls?|dishes|trays)\b)(?=.*\bwater\b)(?=.*\b(?:evaporat\w*|dry|dries|drying)\b)(?=.*\b(?:which|faster|first|sooner)\b)(?=.*\b(?:colder|cooler)(?: (?:cup|bowl|dish|tray|one))?(?:,? but| is)? (?:under(?:neath)?|by|in front of|gets|has) (?:a |the )?(?:fan|breeze)\b)(?!.*\b(?:boil\w*|freez\w*|salt|ice|grams?|minutes?|seconds?|hours?|degrees?|ml|percent)\b).+$/,
+      text:'There is not enough information to tell which will dry first. Warmer water usually evaporates faster when other conditions match. Airflow can also speed evaporation by carrying moist air away from the surface. The cooler water has more airflow, so compare how much water each container loses under the actual conditions before choosing.',
+      simple:'You changed the warmth and the airflow. We need evidence before we can say which cup loses its water first.',
+      starter:'Write down what differs between the two setups. If you wanted to test only the breeze, what would you match at the start and what change would you measure?',
+      steps:[
+        ['What if the fan cup loses more?', /^(?:what if|suppose) the (?:cup (?:by|under) the fan|fan cup) loses more(?: water)?$/,
+          'The cooler cup by the fan lost more water over the first hour. Does that tell you how much difference the fan alone made?']
+      ],
+      check:{
+        choices:['No, starting temperature also differed','Yes, the fan caused the whole difference'],
+        fits:['no','starting temperature also differed','no starting temperature also differed'],
+        rethink:['yes','the fan caused the whole difference','yes the fan caused the whole difference'],
+        probe:'Besides the airflow, which starting condition was different? Could you change just one of those things in a second test?',
+        explain:'The trial compares the two actual setups. To estimate the effect of airflow alone, start with matching water temperatures and keep the other conditions comparable.'
+      },
+      evidence:{
+        task:'You want to compare evaporation rates with and without a breeze. Which trial starts with matching amounts of water, matching dishes and comparable conditions?',
+        choices:['Start both dishes at the same water temperature and give one a breeze','Start the dish in the breeze with colder water'],
+        answer:0,
+        hint:'Which choice changes one planned condition? Decide when you would measure the water loss in both dishes.',
+        why:'Start both at the same temperature, in comparable air, and give one a breeze. Weigh each dish before and after the same length of time. Compare the mass lost in that time and repeat the trial.'
+      },
+      coaching:{
+        Maya:'Imagine giving both dishes the same starting temperature. What difference could you keep?',
+        Daniel:'List your controls separately from the one condition you want to vary.',
+        Anika:'Could you swap which dish receives the breeze and repeat the trial? What would that check?',
+        Robin:'Same start. Same time. Weigh both. Which reading changes?',
+        Samira:'Picture a still side and a breezy side of your table. How would you place matching dishes?',
+        Rafael:'Look for the reading you need twice, once before the trial and once after it.',
+        Alex:'Draw a row for each dish and columns for starting and finishing mass.',
+        Elena:'Read “airflow alone” aloud. Which other difference would make that statement hard to defend?'
+      },
+      reason:{
+        question:'One dish lost more water after an hour. What can you conclude from those two readings?',
+        choices:['That dish lost more in the hour you measured','That dish must always become empty first'],
+        answer:0,
+        hint:'Did the measurements cover the whole time until each dish was empty?',
+        explain:'The readings show the loss during the measured hour. Conditions and rates can change later. Measure the actual finish times to compare when the dishes empty.'
+      },
+      shorter:['The cooler cup is also in a breeze. Both changes matter.','Match both dishes and their starting temperatures. Change just the airflow.','A reading after one hour tells you about that hour.']
+    },
+    {
+      title:'Which move takes a shadow off a wall?',
+      question:/^(?=.*\bshadow\b)(?=.*\b(?:torch|flashlight|lamp|light source)\b)(?=.*\b(?:wall|screen)\b)(?=.*\b(?:disappear|vanish|go away|off (?:the )?(?:wall|screen))\b)(?=.*\b(?:move|moving|shift|shifting|step|stepping)\b)(?=.*\b(?:or|which|what direction|does it matter)\b)(?!.*\b(?:left|right|upwards|downwards|sideways|closer|farther|further|turn off|switch off|away from|out of)\b).+$/,
+      text:'It depends on what moves and where it ends up. A shadow falls on a surface where a person or object blocks some of the light that would have reached it. Moving a little might shift the shadow. Where would the light, the blocker and the surface end up after the move?',
+      simple:'The shadow can stay, move or leave the wall. Show where the light, the blocker and the wall will be after the move.',
+      starter:'Draw the light, the person or object in its path, and the wall from above. Trace a line from the light through the blocker to the wall. Which position do you want to change first, and in which direction?',
+      steps:[
+        ['What if I stay in the beam?', /^(?:what if|suppose) (?:i|you) (?:stay|remain) in the (?:light|beam)$/,
+          'You take a small step and still block part of the torchlight that would reach the wall. Must the shadow disappear from the wall?']
+      ],
+      check:{
+        choices:['No, I still block light to the wall','Yes, any step removes the shadow'],
+        fits:['no','i still block light to the wall','no i still block light to the wall'],
+        rethink:['yes','any step removes the shadow','yes any step removes the shadow'],
+        probe:'After the step, can you trace a straight path from the torch to the wall that still passes through where you stand?',
+        explain:'You still block light that would have reached the wall, so a shadow can remain on it. Moving can change its position or shape.'
+      },
+      evidence:{
+        task:'A lamp shines on a card screen and a toy casts a shadow on it. The lamp and toy stay put. Slide the screen sideways until it no longer crosses any of the light paths the toy blocks. Will the toy’s shadow still appear on that screen?',
+        choices:['No, the screen is outside those paths','Yes, the fixed toy keeps its shadow on that screen'],
+        answer:0,
+        hint:'Trace the paths the toy blocks. Do any reach the screen at its new position?',
+        why:'The toy still blocks light, but the moved screen no longer catches the shadow. A different surface in the blocked paths could still show it.'
+      },
+      coaching:{
+        Maya:'Predict what you would see if you moved the card screen back into its old place.',
+        Daniel:'Describe where the screen is before and after the move, relative to the blocked paths.',
+        Anika:'Keep the torch and toy fixed. How could you check that the shadow returns when you put the screen back?',
+        Robin:'Light. Toy. Screen. Trace the line. What does it reach now?',
+        Samira:'Picture a little dark region stretching beyond the toy. Where would the card have to go to miss it?',
+        Rafael:'Follow the light that would have hit the card from its new position. Look for what gets in the way.',
+        Alex:'Sketch the lamp and toy from above. Draw straight lines from the lamp past each edge of the toy.',
+        Elena:'The question says “on that screen”. Which words tell you where to look for evidence?'
+      },
+      reason:{
+        question:'Which detail would help predict the shadow after moving the torch?',
+        choices:['Where the torch ends up relative to the blocker and wall','Whether the torch was moved by your left or right hand'],
+        answer:0,
+        hint:'Which detail helps you draw the paths from the light after the move?',
+        explain:'The positions of the source, blocker and wall tell you whether the blocked paths reach that wall.'
+      },
+      shorter:['Trace the light again after the move.','The screen can move clear of the shadow.','Mark the final positions before predicting the shadow.']
+    },
+    {
       title:'Mirror images and echoes',
       question:/^(?:(?:how|why) (?:is|are) (?:a |the )?mirror (?:image|reflection)s? (?:like|different from|and similar to) (?:a |an |the )?(?:sound |tunnel )?echo(?:es)?|why do we see (?:an echo of something|a reflection(?: of something)?|an image) in (?:a |the )?mirror,? but hear (?:an )?echo in (?:a |the )?tunnel(?:[.?!]? (?:explain the two and compare them|compare (?:the two|them)))?|what is the difference between (?:a |the )?mirror (?:image|reflection) and (?:a |an |the )?(?:sound |tunnel )?echo)$/,
       text:'Both involve reflection. A flat mirror reflects light from an object into your eyes. An echo happens when reflected sound reaches your ears after the direct sound. The gap you hear comes from the sound taking a longer trip to a surface and back.',

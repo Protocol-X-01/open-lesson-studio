@@ -822,6 +822,25 @@ test('exact calculations, conversions and checks run without model requests',asy
   assert.equal(calls.length,0);
 });
 
+test('missing setup information gets authored guidance instead of a model prediction', async t => {
+  const {post,calls} = await setup(t);
+  for (const [question, teacher, auto, hint] of [
+    ['Two matching bowls hold the same amount of water. The colder bowl is under a fan. Which dries first?',
+      'Samira', /not enough information/, /test only the breeze/],
+    ['Will moving the lamp or moving the screen make the shadow disappear from the screen?',
+      'Rafael', /where it ends up/, /which direction/]
+  ]) {
+    for (const [mode, expected] of [['auto',auto], ['hint',hint]]) {
+      const response = await post({...input, question, teacher, mode});
+      assert.equal(response.status,200);
+      const result = await response.json();
+      assert.equal(result.source,'lesson',question);
+      assert.match(result.answer,expected);
+    }
+  }
+  assert.equal(calls.length,0);
+});
+
 test('all teachers can discuss a second reading without grading the learner or calling a model', async t => {
   const {post, calls} = await setup(t);
   const library = await readLibrary();
