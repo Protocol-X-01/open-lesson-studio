@@ -6821,12 +6821,73 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
     }
   }
 
+  const associationOpening = 'The measurements tend to rise together. The pattern alone cannot tell you whether one caused the other. What else could change both measurements at the same time?';
+  const associationApproaches = {
+    Maya:'Predict what might happen to both counts on a warmer day. Does that prediction need a direct link between the two counts?',
+    Daniel:'Tell a partner what the graph shows first. Then name a possible explanation you would still need to test.',
+    Anika:'Imagine nobody changes their plans because of a sale. What could still make both counts rise on the same day?',
+    Robin:'Read the two measures. Say what changed together. Pause before saying why.',
+    Samira:'Picture a quiet, cool day and a busy, warm day. What might change for both the people outside and the people selling things?',
+    Rafael:'Find the two measured variables. Which potentially important variable could be missing from the graph?',
+    Alex:'Draw two arrows from a possible shared influence, one to each measure. How could you check whether that story fits?',
+    Elena:'Try writing two sentences. Start the first with “The data show” and the second with “One possible reason”.'
+  };
+  const associationPractice = [
+    {
+      task:'These invented data show cold drink sales and park visitors. Across all four days, the warmer days have more of both. Compare the two days at 25 degrees. Did the day with more sales also have more visitors?',
+      choices:['The day with more sales had fewer visitors','The day with more sales had more visitors'],
+      answer:0,
+      clue:'Look at the two rows marked 25 degrees. Sales rose from 38 to 42. What happened to the visitor count?',
+      figure:{kind:'table',caption:'Cold drink sales and park visitors on four example days',rowHeaders:true,
+        columns:['Day','Temperature (°C)','Cold drinks sold','Park visitors'],
+        rows:[['Monday','15','10','27'],['Tuesday','15','12','24'],['Wednesday','25','38','74'],['Thursday','25','42','69']]}
+    },
+    {
+      task:'On rainier days, shops sell more umbrellas and more people ride the bus. Which comparison would help you investigate a possible link beyond rainfall?',
+      choices:['Compare the wettest day with the driest day','Compare umbrella sales and bus rides on days with similar rainfall'],
+      answer:1,
+      clue:'If rain can influence both measurements, which comparison keeps rainfall roughly the same?'
+    }
+  ];
+  const associationWorked = 'Among the two 25-degree days, sales rose from 38 to 42 while visitors fell from 74 to 69. The warm and cool days together showed a different pattern. Temperature is one possible shared influence. For the bus example, compare days with similar rainfall. Even a pattern within those groups could have other causes, such as a weekend or a road closure.';
+
+  function association(input,text,last,teacher) {
+    const evidence = /\b(?:graph|plot|chart|data)\b[^!?]*\b(?:rise together|increase together|positive (?:association|correlation)|(?:more|higher)\b[^.!?]*\b(?:more|higher))\b/.test(text);
+    const causalQuestion = /\b(?:does|do|did|can (?:we|i) conclude that)\b[^.!?]*\b(?:causes?|makes?|leads? to|because)\b/.test(text);
+    const intervention = /\b(?:experiment|randomly assigned|control group|placebo)\b/.test(text);
+    if (evidence && causalQuestion && !intervention) return guide(associationOpening,['Another way','Test the pattern']);
+    const known = last === associationOpening || Object.values(associationApproaches).includes(last);
+    if (known && coachRequests.test(text)) {
+      const approach = Object.hasOwn(associationApproaches,teacher) ? associationApproaches[teacher] : associationApproaches.Maya;
+      return guide(approach,['Test the pattern']);
+    }
+    const exercise = row => guide(row.task,['Give me a clue'],row.choices,row.figure);
+    if ((known || last === associationWorked) && text === 'test the pattern') return exercise(associationPractice[0]);
+    for (const [i,row] of associationPractice.entries()) {
+      if (last !== row.task && last !== row.clue) continue;
+      const selected = choiceIndex(input,text,row.choices);
+      if (selected === row.answer) {
+        const next = associationPractice[i+1];
+        return {...(next ? exercise(next) : guide(associationWorked,['Test the pattern'])),selected:row.choices[selected]};
+      }
+      if (selected >= 0 || coachRequests.test(text)) {
+        return {...guide(row.clue,['Give me a clue'],row.choices,row.figure),selected:row.choices[selected]};
+      }
+    }
+  }
+
   function respond(input,last,teacher) {
     const text = normalize(input);
     const poll = survey(input,text,last,teacher);
     if (poll) return poll;
     const chart = barChart(input,text,last,teacher);
     if (chart) return chart;
+    const missingLabels = /\b(?:haven?t shared (?:its|the) labels|have not shared (?:its|the) labels|(?:graph|plot|chart) (?:has no|doesnt have) (?:axis )?labels|(?:its|the) axis labels are missing)\b/.test(text);
+    if (missingLabels && /\bwhich axis\b/.test(text) && /\b(?:graph|plot|chart)\b/.test(text)) {
+      return guide('The labels tell you what each axis measures. A bar chart can have horizontal or vertical bars. Can you read the title and units next to each axis, or find them in the caption or data table?');
+    }
+    const causal = association(input,text,last,teacher);
+    if (causal) return causal;
     const match = text.match(opening);
     const found = match && examples.find(item => item.phrases.includes(match[1] || match[2]));
     const startActions = ['Another way','Read one interpretation','Try a new line'];

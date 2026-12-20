@@ -118,3 +118,39 @@ test('bar charts distinguish screen height, proportions of each group, and count
     'What is the difference between a bar chart and a line graph?'
   ]) assert.equal(respond(other),undefined,other);
 });
+
+test('a positive association is examined within comparable conditions before discussing a cause', () => {
+  const prompts = [
+    'A graph shows more ice creams were sold on days with more people swimming. Does buying ice cream make more people swim?',
+    'The chart shows that more umbrellas are sold on days when buses carry more passengers. Does selling umbrellas cause people to ride the bus?',
+    'The scatter plot shows that on days with more people at the park, more cold drinks are sold. Can we conclude that buying a cold drink makes people visit the park?'
+  ];
+  const opening = respond(prompts[0]);
+  for (const prompt of prompts) assert.deepEqual(respond(prompt),opening);
+  assert.match(opening.text,/pattern alone cannot tell you whether one caused the other/);
+  const teachers = ['Maya','Daniel','Anika','Robin','Samira','Rafael','Alex','Elena'];
+  assert.equal(new Set(teachers.map(teacher=>respond('Another way',opening.text,teacher).text)).size,8);
+  const task = respond('Test the pattern',opening.text);
+  assert.deepEqual(task.figure.rows.slice(2),[['Wednesday','25','38','74'],['Thursday','25','42','69']]);
+  const retry = respond(task.choices[1],task.text);
+  assert.equal(retry.figure,task.figure);
+  assert.doesNotMatch(retry.text,/74|69|fewer/);
+  assert.equal(respond(task.choices[0]+'?',retry.text),undefined);
+  const transfer = respond(task.choices[0],retry.text);
+  const clue = respond(transfer.choices[0],transfer.text);
+  assert.match(clue.text,/keeps rainfall roughly the same/);
+  assert.match(respond(transfer.choices[1],clue.text).text,/38 to 42 while visitors fell from 74 to 69.*could have other causes/);
+  for (const other of [
+    'Which axis shows the number of passengers on this graph?',
+    'The experiment randomly assigned a warm day and a cold day in a simulation. Its chart shows more sales and more visitors. Does temperature make a difference?',
+    'My graph shows that more fuel was used with more distance. How many litres were used after six miles?'
+  ]) assert.equal(respond(other),undefined,other);
+});
+
+test('the independent guide asks for the missing axes instead of inferring orientation', () => {
+  for (const prompt of [
+    'Which axis represents the number of passengers on this bar graph? I have not shared its labels.',
+    'The plot has no axis labels. Which axis shows the temperature?'
+  ]) assert.match(respond(prompt).text,/read the title and units next to each axis/);
+  assert.equal(respond('Which axis shows distance? In this graph the horizontal axis reads distance.'),undefined);
+});

@@ -1098,3 +1098,7 @@ The [independent materials science evaluation pack](primary-matter-pilot.md) pro
 ## Secondary algebra in England and California
 
 The [secondary maths evaluation](secondary-algebra.md) follows England’s equation solving and California’s function tables through written inquiries, fresh problems and delayed review. The [independent evaluation pack](secondary-maths-pilot.md) adds rotated transfer cards and a separate observer key.
+
+## Association and cause
+
+The [association and cause evaluation](association-and-cause.md) records an offline data discussion with a fresh rainfall question, eight teaching approaches and a replay against a real local model.
