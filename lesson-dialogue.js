@@ -298,13 +298,18 @@ function inquiryPractice(steps,input,last) {
   const text = input.trim().toLowerCase().replaceAll('’',"'");
   if (nextHintRequest.test(text) || bareHintRequest.test(text)) return retry(step.clue);
   const value = numericForm(text.replace(/[.!]+$/,'').replace(/^(?:i got |i think (?:it is |it's )?)/,''))
-    .replace(/^(\d+) point (\w+)(?= |$)/,(_,whole,digit) => {
-      const number = numbers.get(digit) ?? digit;
-      return /^\d$/.test(number) ? whole+'.'+number : whole+' point '+digit;
-    });
+    .replace(/^(?:(\d+) )?point ((?:\w+ ){0,2}\w+)(?= |$)/, (match,whole='0',words) => {
+      const parts = words.split(' ');
+      const digits = parts.map(word => numbers.get(word) ?? word);
+      const decimalDigits = digits.findIndex(digit => !/^\d$/.test(digit));
+      const count = decimalDigits < 0 ? digits.length : decimalDigits;
+      if (!count) return match;
+      const rest = parts.slice(count).join(' ');
+      return whole+'.'+digits.slice(0,count).join('')+(rest ? ' '+rest : '');
+    }).replace(/^\.(?=\d)/,'0.').replace(/\bkg\s*[⋅·]\s*m\s*\/\s*s\b/g,'kg m/s');
   const division = value.match(/^(\d{1,4})\s*(?:\/|÷| divided by )\s*(.+)$/);
   if (division) return retry(step.retry?.[division[1]+'/'+numericForm(division[2])] ?? step.clue);
-  const match = value.match(/^(\d{1,4}(?:\.\d{1,3})?)(?: ([a-z]+))?$/);
+  const match = value.match(/^(\d{1,4}(?:\.\d{1,3})?)(?: *([a-z]+(?:[ /][a-z]+)*))?$/);
   if (!match) {
     if (/^\d|^(?:is it|could it be|maybe)\b/.test(value)) return retry('Share one value when you are ready to check it.');
     return;

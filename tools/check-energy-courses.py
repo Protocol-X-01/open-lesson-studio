@@ -152,6 +152,25 @@ with sync_playwright() as pw:
               }
               check(board()===inquiry.again&&!record(),'grounded follow-up');
             }
+            if(inquiry.practice){
+              const examples=course.path==='england' ?
+                [['0.14 A','zero point two eight amps'],['0.02 A','.03A']] :
+                [['0.03 kg·m/s','point three zero kilogram metres per second'],['0.08 kg m/s','zero point one six kg m/s']];
+              choose('Try it with numbers');
+              for(const [n,practice] of inquiry.practice.entries()){
+                check(board().endsWith(practice.prompt)&&!board().includes(practice.worked),'practice offered before working');
+                const [wrong,right]=examples[n];
+                await ask(wrong);
+                const retry=board();
+                check(Object.values(practice.retry).some(clue=>retry===clue+' '+practice.prompt) &&
+                  !retry.includes(practice.worked)&&!record(),'misconception clue while answer remains open');
+                studioReplyDraft(right);
+                check(board()===retry&&!record(),'speech preview advanced the practice');
+                await ask(right);
+                check(board()===practice.worked+(inquiry.practice[n+1] ? ' '+inquiry.practice[n+1].prompt : '') &&
+                  !board().includes(coach.worked)&&!record(),'accepted calculation changed the original activity');
+              }
+            }
             if(j===0){
               check(studioReplyDraft('Back to my question')?.request==='Back to my question','return preview');
               await ask('Back to my question');

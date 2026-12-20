@@ -1847,6 +1847,38 @@ test('upper maths inquiries give scoped feedback before moving to new numerical 
 });
 
 
+test('both physics investigations coach uncertainty without revealing an unfinished calculation', () => {
+  for (const [title,wrong,correct] of [
+    ['Use readings to question a fixed-resistance model',['0.14 A','0.02 A'],['zero point two eight amps','.03A']],
+    ['Decide whether the track affects the result',['.03 kg·m/s','0.08 kg m/s'],
+      ['point three zero kilogram metres per second','zero point one six kg m/s']],
+  ]) {
+    const lesson = lessons.find(item => item.title === title);
+    const topic = lesson.inquiries[0];
+    const {practice} = topic;
+    for (const teacher of Object.keys(topic.approaches)) {
+      const first = reply.lessonInquiry(lesson,topic.questions[0],undefined,teacher);
+      assert.equal(first.followup.text,topic.approaches[teacher]);
+      assert.deepEqual(first.followup.followup.followup,{label:'Try it with numbers',text:practice[0].prompt});
+      const ask = (text,previous) => reply.lessonInquiry(lesson,text,previous,teacher)?.text;
+      assert.equal(ask(correct[0],topic.again),undefined);
+      assert.equal(ask(correct[0],lesson.coach.transfer),undefined);
+      let previous = practice[0].prompt;
+      for (const [index,step] of practice.entries()) {
+        assert.equal(ask('Is it '+correct[index]+'?',previous),
+          'Share one value when you are ready to check it. '+step.prompt);
+        assert.equal(ask(step.answer+' liters',previous),step.clue+' '+step.prompt);
+        const hint = ask(wrong[index],previous);
+        assert.ok(Object.values(step.retry).some(clue => hint === clue+' '+step.prompt));
+        assert.ok(!hint.includes(step.worked));
+        previous = ask(correct[index],hint);
+        assert.equal(previous,step.worked+(practice[index+1] ? ' '+practice[index+1].prompt : ''));
+      }
+      assert.equal(ask(correct[1],previous),undefined);
+    }
+  }
+});
+
 test('an ungraded KS3 algebra check accepts equivalent steps without revealing a solution', () => {
   const balance = lessons.find(lesson => lesson.title === 'Keep the equation balanced');
   for (const step of ['4x = 20','27 = 4x + 7','8x + 14 = 54','-4x = -20','x = 20/4',

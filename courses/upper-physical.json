@@ -413,7 +413,25 @@
               "Rafael": "Which readings could help you separate a meter problem from a change in the lamp?",
               "Alex": "Where would you put the two predicted and measured currents on a shared scale?",
               "Elena": "How would you write a conclusion that names the component you changed and the uncertainty that remains?"
-            }
+            },
+            "practice": [
+              {
+                "prompt": "A component draws 0.14 amperes at 3 volts. If the resistance stays fixed, what current in amperes would you predict at 6 volts?",
+                "answer": 0.28,
+                "units": ["a","amp","amps","ampere","amperes"],
+                "clue": "Compare the two voltages by dividing. Use the same multiplier for the current.",
+                "retry": {"0.14":"Keeping the resistance fixed still allows current to change. Compare the two voltages."},
+                "worked": "The voltage doubles from 3 to 6 volts, so the predicted current doubles to 0.28 amperes."
+              },
+              {
+                "prompt": "Each current measurement has a bound of 0.01 amperes. For the same doubling from 3 to 6 volts, what is the largest difference in amperes between the prediction and the new reading that these bounds could explain?",
+                "answer": 0.03,
+                "units": ["a","amp","amps","ampere","amperes"],
+                "clue": "First scale the lower-voltage reading's bound. Then consider a prediction and a new reading that differ in opposite directions.",
+                "retry": {"0.01":"That is one meter reading's bound. Work out the prediction's bound too.","0.02":"That accounts for the prediction. The new meter reading also has its own uncertainty."},
+                "worked": "Doubling the original current doubles its bound to 0.02 amperes. Add the new reading's 0.01 amperes to get 0.03 amperes. A reading of 0.32 amperes differs from 0.28 amperes by 0.04 amperes, so those bounds alone cannot explain it."
+              }
+            ]
           }
         ],
         "coach": {
@@ -1004,7 +1022,25 @@
               "Rafael": "What pattern across the repeated runs would make the brake worth investigating?",
               "Alex": "Where would zero sit if you plotted signed momentum changes for both settings?",
               "Elena": "How would you explain the difference between evidence of a net impulse and evidence about what caused it?"
-            }
+            },
+            "practice": [
+              {
+                "prompt": "The carts' total momentum goes from 3.40 to 3.10 kilogram meters per second, both rightward. By how much, in kilogram meters per second, did the total decrease?",
+                "answer": 0.3,
+                "units": ["kg m/s","kg m s","kilogram meters per second","kilogram metres per second","kilograms meters per second","kilograms metres per second"],
+                "clue": "Both totals point right. Find the positive distance between the two readings on a number line.",
+                "retry": {"0.03":"Line up the decimal points before subtracting the two totals.","6.5":"Adding the totals would combine two measurements of the same system at different times. Find how much they differ."},
+                "worked": "The decrease is 3.40 minus 3.10, which is 0.30 kilogram meters per second."
+              },
+              {
+                "prompt": "Each of those momentum totals has a bound of 0.08 kilogram meters per second. What is the greatest gap, in the same units, that the two measurement bounds could explain?",
+                "answer": 0.16,
+                "units": ["kg m/s","kg m s","kilogram meters per second","kilogram metres per second","kilograms meters per second","kilograms metres per second"],
+                "clue": "Imagine that one total is above its true value and the other is below. Use both bounds.",
+                "retry": {"0.08":"That is the bound for only one total. Think about the other total moving the opposite way.","0.3":"That is the observed gap. Find how large a gap the uncertainties alone could account for."},
+                "worked": "The two bounds can add to 0.16 kilogram meters per second. The observed decrease of 0.30 kilogram meters per second is larger, so check for outside impulse and for measurement problems."
+              }
+            ]
           }
         ],
         "coach": {

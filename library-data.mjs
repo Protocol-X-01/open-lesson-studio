@@ -282,7 +282,7 @@ export async function readLibrary() {
           }
           practicePrompts.add(step.prompt);
           if (step.units !== undefined && (!Array.isArray(step.units) || !step.units.length ||
-              step.units.some(unit => typeof unit !== 'string' || !/^[a-z]+$/.test(unit)))) {
+              step.units.some(unit => typeof unit !== 'string' || !/^[a-z]+(?:[ /][a-z]+)*$/.test(unit)))) {
             throw Error('Invalid inquiry practice units: '+id);
           }
           if (step.retry !== undefined) {
