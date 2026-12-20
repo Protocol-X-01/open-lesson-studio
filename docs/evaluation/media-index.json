@@ -5241,6 +5241,138 @@
       "locale": "en-US",
       "sha256": "1d57db15a474a4cefe187308245de8fc67d97371c99db0660387ebaf825b2269"
     },
+    "c__england-year2-habitats__0": {
+      "teacher": "Anika",
+      "source": "0bdf0550dbadfeb46b77556894c2ecb628432c03ec505c9481587b3c29aa9ba7",
+      "locale": "en-GB",
+      "sha256": "ae9b1eddfa7268f4ca4087d376f8c43c26b6875c2eec663f2066a7de3a2efc23"
+    },
+    "c__england-year2-habitats__1": {
+      "teacher": "Anika",
+      "source": "3d38efb86f73d2c2e70f27ee02cc871602c2903aed52bdd0cab2d7078b721ac6",
+      "locale": "en-GB",
+      "sha256": "18d350b5ad4566d2e4d1a99253ab81f99ffd6f956c386a7ac1356705eb675365"
+    },
+    "c__england-year2-habitats__2": {
+      "teacher": "Anika",
+      "source": "82e999756741862874e31094f6420eca9aa6f50014c570a0533aa37f794affe4",
+      "locale": "en-GB",
+      "sha256": "a428725eb84debed40b95983baaefc11c5f1e927634e73c44e3cfc14d3b7f923"
+    },
+    "c__england-year2-habitats__2__approach_0_maya": {
+      "teacher": "Maya",
+      "source": "b8a781aad2b1701050d306f164bddafa020fe423083e5bcc459b46e99324ed74",
+      "locale": "en-GB",
+      "sha256": "7458c25d5e3e5b4cd9d501195f8417c724872ec896f0811fed2514eb7c2dbb56"
+    },
+    "c__england-year2-habitats__2__approach_0_daniel": {
+      "teacher": "Daniel",
+      "source": "380e7df17c30755d0d5caf1d61134267c9338c6a367b92a576625cd2c1e73186",
+      "locale": "en-GB",
+      "sha256": "c66414dd0ea235bab5e5b11a280ff6e995688a710b58f170b679764f52b2d2b8"
+    },
+    "c__england-year2-habitats__2__approach_0_anika": {
+      "teacher": "Anika",
+      "source": "492aec8cad1f8e47a7eefaef408a54f2e7a02cf4459a580d935a47a95836029d",
+      "locale": "en-GB",
+      "sha256": "1234ab73c9785f9323f2ff3ed7924a6793c3720130250b47c8a43c44389edc00"
+    },
+    "c__england-year2-habitats__2__approach_0_robin": {
+      "teacher": "Robin",
+      "source": "1e79d61c35d4ad596f36f788749dbcc54e365d00878b7170b64240866adb8154",
+      "locale": "en-GB",
+      "sha256": "751de26da971606cf28c6b9b968fb34eee13abaf1d3aba2a8b000a68fbeca762"
+    },
+    "c__england-year2-habitats__2__approach_0_samira": {
+      "teacher": "Samira",
+      "source": "3d617e3617a6c89bf0d2d4ac970f6fdf17eb8b5ae40a31e8cf7ed5427d464690",
+      "locale": "en-GB",
+      "sha256": "bfc4e15647c467df5c2594fbef0bb43204769ad0da876218f241defc9e25bac4"
+    },
+    "c__england-year2-habitats__2__approach_0_rafael": {
+      "teacher": "Rafael",
+      "source": "9b366e5a2e17ae1e400e6b50776a90c15da57553e5b37a4822ace843ba46c687",
+      "locale": "en-GB",
+      "sha256": "66144e7589c0283a70d0fca69005e15a5c2af7de193192fb6be842343da26811"
+    },
+    "c__england-year2-habitats__2__approach_0_alex": {
+      "teacher": "Alex",
+      "source": "bfa5435c14027626bdfa6dc4533ec68757188c8cf2182217fbee37162cdf197e",
+      "locale": "en-GB",
+      "sha256": "fa90f45c4be3b7c42d01504e285a765dd2c9c9fd1566a434c0a9486467a022c5"
+    },
+    "c__england-year2-habitats__2__approach_0_elena": {
+      "teacher": "Elena",
+      "source": "75a7e9f33747ff0f802565e2991959267b6c877e03124b6f656e877804a153c5",
+      "locale": "en-GB",
+      "sha256": "1d14c5f1c8fc20f7578e77cecf5390edb70ea5f340f1215f7c4094bc1a24187e"
+    },
+    "c__us-grade2-plant-tests__0": {
+      "teacher": "Daniel",
+      "source": "713a18390e32099a744882bd15f18f9985ba477eca84e4f159f13e3e2e6abe68",
+      "locale": "en-US",
+      "sha256": "0c94effa48e5e098b61d647e04e06db76d4cc03df4914f3d14b759c3a9c94b6c"
+    },
+    "c__us-grade2-plant-tests__1": {
+      "teacher": "Daniel",
+      "source": "4cde076b256fe47172efcd93e71b5fb6d8140495951c4d725754c55de9436b55",
+      "locale": "en-US",
+      "sha256": "9e921bb2fb158056dfe2f681ad02d26ad69d54faf4116abf54dee9506acaeba6"
+    },
+    "c__us-grade2-plant-tests__2": {
+      "teacher": "Daniel",
+      "source": "841ba505899c2cb4bf1d72a8ef78b67541a5e99b198ccc9a8f3b5d27da7ec399",
+      "locale": "en-US",
+      "sha256": "592efb47a639a708345d0f8107c74c4c2827bbec0eac4f13de62b0e6ecdb9d74"
+    },
+    "c__us-grade2-plant-tests__2__approach_0_maya": {
+      "teacher": "Maya",
+      "source": "db6f4265e2a8f13356478fcf34f15900d0faa09a1e325b46c040ebc23f80b8d0",
+      "locale": "en-US",
+      "sha256": "3c6291139238d6f7160a5a7b03617b70c4d4f840d80c542c65e0a868ec81179e"
+    },
+    "c__us-grade2-plant-tests__2__approach_0_daniel": {
+      "teacher": "Daniel",
+      "source": "eb089ffc07c398b824d2ef4c46152632f5d4d3b637a84c6760284699ad24bed2",
+      "locale": "en-US",
+      "sha256": "3066f8b1f033afe4ca1520659c5cf98d3bf6fd1ec6b907150d46b65d391cfa85"
+    },
+    "c__us-grade2-plant-tests__2__approach_0_anika": {
+      "teacher": "Anika",
+      "source": "cdd0e03d08ee080408c32bb96ee1ee95db4cec5509c5dc718308d5f248b12dbb",
+      "locale": "en-US",
+      "sha256": "52c65c1f7cbc79cea5445a3c789bc1f46cb78472c817caabe1d0529749855382"
+    },
+    "c__us-grade2-plant-tests__2__approach_0_robin": {
+      "teacher": "Robin",
+      "source": "c7007cdf859aa23af8f06a1aff7d9357fbffa0605dd01ddeb6b98c1a5ed46c57",
+      "locale": "en-US",
+      "sha256": "88e8ae18d9e11b419d77dd0fb60acda3d44367a7dab42d3a9ea04fc9eed8eceb"
+    },
+    "c__us-grade2-plant-tests__2__approach_0_samira": {
+      "teacher": "Samira",
+      "source": "0118d5d64efa7341a439588a4a8b6c194bccf76eb9e513317d038027bd7475f2",
+      "locale": "en-US",
+      "sha256": "ada58a5f004252bb8f1e2fd99422a36b743e593d8a143308b9dda17324421990"
+    },
+    "c__us-grade2-plant-tests__2__approach_0_rafael": {
+      "teacher": "Rafael",
+      "source": "a0c5b7604b7adc55417d1f3106a5ae9c0ccbc37df717167f3bcf762e814d27c5",
+      "locale": "en-US",
+      "sha256": "e8856593260aeeaf2f358cb89adc578ac402fdbbbe0153c5185b9e3863762891"
+    },
+    "c__us-grade2-plant-tests__2__approach_0_alex": {
+      "teacher": "Alex",
+      "source": "0a03de6851cf3f220010790e5a95ebbabc147a5d3cf048814ca8b1c84c80bce6",
+      "locale": "en-US",
+      "sha256": "7c2a30e166b3385df766d85aada4b501c1240f01f89730dc514dc51aa1158a0d"
+    },
+    "c__us-grade2-plant-tests__2__approach_0_elena": {
+      "teacher": "Elena",
+      "source": "49210bdd0554dd1518921805dc97726b7bd2c0bd92709ff86c2da2ce9ca4ae6c",
+      "locale": "en-US",
+      "sha256": "3b08eb7c059362bb820019e7ef15b253860b87ab000a9d16d828248e96735451"
+    },
     "c__england-year4-sound__0": {
       "teacher": "Anika",
       "source": "a6d6c493db2ef8e62e70c6ec032e3688a1cc4d908737a7bbeaf7c3fdb9b85cf4",

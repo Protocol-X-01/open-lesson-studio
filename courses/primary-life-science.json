@@ -1,0 +1,1264 @@
+[
+  {
+    "id": "england-year2-habitats",
+    "path": "england",
+    "year": "Year 2",
+    "subject": "Science",
+    "stage": "ks1",
+    "title": "Explore life under a hedge",
+    "reference": "Living things and their habitats",
+    "lessons": [
+      {
+        "title": "Was it ever alive?",
+        "teach": "A living thing is alive now. A dead thing was once alive. A stone was never alive. A rooted plant can grow without walking from place to place.",
+        "try": "A snail is crawling. Beside it are a dry leaf that fell last autumn and a stone. Which thing was once alive and is dead now?",
+        "check": "The dry leaf. It grew on a living plant and is dead now.",
+        "alignment": {
+          "standard": "Year 2 · living, dead and never alive",
+          "evidence": "Classify examples and use their origin as evidence.",
+          "gap": "Compare local examples over time and discuss how to tell if a living thing is resting.",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study"
+        },
+        "coach": {
+          "answer": "The dry leaf",
+          "reason": "It grew on a living plant and is dead now.",
+          "hint": "What did each thing come from?",
+          "extend": "What new example could you use to test your explanation?",
+          "selfCheck": "Tell someone what you noticed and how it helped you decide.",
+          "retry": {
+            "The stone": "Did the stone ever grow on a plant?",
+            "The crawling snail": "Is the snail alive right now?"
+          },
+          "rethink": {
+            "The stone": "Think about where each thing started.",
+            "The crawling snail": "Look for an action the snail is doing by itself."
+          },
+          "concept": {
+            "terms": [
+              "alive",
+              "dead",
+              "living",
+              "never alive"
+            ],
+            "meaning": "A living thing is alive now. A dead thing was once alive. A stone was never alive. A rooted plant can grow without walking from place to place."
+          },
+          "method": {
+            "prompt": "How could you tell a dry leaf from something that has never lived?",
+            "answer": "Find out what it came from",
+            "alternative": "Check whether wind can move it",
+            "clue": "What would tell you about its past?",
+            "reason": "Its origin can show that it once grew on a living thing.",
+            "countercheck": "Can wind move a bit of plastic too?",
+            "practice": {
+              "prompt": "A dry petal and a piece of glass lie on a sill. Which was part of a flower?",
+              "answer": "The petal",
+              "alternative": "The glass",
+              "clue": "What can fall from a flower?",
+              "rethink": "Which thing once grew?",
+              "reason": "The petal grew as part of the flower.",
+              "aliases": {
+                "answer": [
+                  "the petal"
+                ],
+                "alternative": [
+                  "the glass"
+                ]
+              }
+            }
+          },
+          "transfer": "A dry twig snapped off a tree last year. A glass bead lies beside it. Which was once alive and is dead now?",
+          "transferHint": "Think about what each object was part of.",
+          "transferAnswers": [
+            "the twig",
+            "twig",
+            "dry twig"
+          ],
+          "transferRetry": [
+            {
+              "values": [
+                "the bead",
+                "the glass bead",
+                "glass bead"
+              ],
+              "feedback": "Where did the glass come from?",
+              "rethink": "Could the bead have grown on a tree?"
+            },
+            {
+              "values": [
+                "neither",
+                "neither was alive",
+                "both were never alive"
+              ],
+              "feedback": "Think back to before the twig broke.",
+              "rethink": "What was growing at the end of the branch?"
+            }
+          ],
+          "reasoningStep": {
+            "prompt": "Which fact explains your choice?",
+            "answer": "It grew as part of a tree",
+            "alternative": "It cannot roll down a hill",
+            "clue": "Which clue tells you about its past?",
+            "reason": "Looking at its source tells us which object was part of a living thing.",
+            "countercheck": "Could an object made in a factory also stay still?"
+          },
+          "transferMethod": {
+            "prompt": "A paper windmill spins. Which clue matters when deciding if the windmill itself is alive?",
+            "answer": "Wind makes it spin",
+            "alternative": "Spinning proves it is alive",
+            "clue": "What starts the movement?",
+            "reason": "An object can be moved by wind. That alone does not show it is alive.",
+            "countercheck": "Would the same wind turn a toy wheel?"
+          },
+          "worked": "The twig grew as part of a living tree. It is dead now. A glass bead was never a living thing. Wind can move a paper windmill without making it alive."
+        },
+        "review": {
+          "prompt": "A green plant is rooted in a pot. A dried flower and a metal toy sit beside it. Which is alive now?",
+          "answer": "The green plant",
+          "alternatives": [
+            "The dried flower",
+            "The metal toy"
+          ],
+          "hint": "Look for something that can keep growing.",
+          "choiceHints": {
+            "The dried flower": "What has happened to the flower since it dried out?",
+            "The metal toy": "Who made the toy and what is it made of?"
+          },
+          "explanation": "The rooted plant is alive even though it stays in one place.",
+          "reasoning": {
+            "prompt": "What could you observe over a few weeks?",
+            "answer": "Whether fresh leaves appear",
+            "alternative": "Whether the pot rolls",
+            "probe": "Which change would tell you about the plant itself?",
+            "wording": {
+              "answer": [
+                "whether fresh leaves appear"
+              ],
+              "alternative": [
+                "whether the pot rolls"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A dry leaf from last year, a snail that is feeding, and a coin are on a path. Which was once alive and is dead now?",
+            "answer": "The old leaf",
+            "alternatives": [
+              "The feeding snail",
+              "The coin"
+            ],
+            "hint": "Think about what was alive in the past.",
+            "choiceHints": {
+              "The feeding snail": "What is the snail doing at the moment?",
+              "The coin": "Was the coin grown or made?"
+            },
+            "explanation": "The leaf was once part of a living plant.",
+            "reasoning": {
+              "prompt": "What tells you about its past?",
+              "answer": "It grew on a tree",
+              "alternative": "It rests on the ground",
+              "probe": "Could a new toy also rest on the ground?",
+              "wording": {
+                "answer": [
+                  "it grew on a tree"
+                ],
+                "alternative": [
+                  "it rests on the ground"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "A shell-shaped plastic button, a living snail and a dead petal lie near a plant pot. Which has never been alive?",
+            "answer": "The plastic button",
+            "alternatives": [
+              "The snail",
+              "The dead petal"
+            ],
+            "hint": "Look for something made from plastic.",
+            "choiceHints": {
+              "The snail": "What can the animal do for itself?",
+              "The dead petal": "What kind of living thing made the petal?"
+            },
+            "explanation": "The button is a manufactured object, even though its shape looks like a shell.",
+            "reasoning": {
+              "prompt": "What is the best clue?",
+              "answer": "How the button was made",
+              "alternative": "The shape of the button",
+              "probe": "Can two objects have the same shape and very different histories?",
+              "wording": {
+                "answer": [
+                  "how the button was made"
+                ],
+                "alternative": [
+                  "the shape of the button"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "title": "Look under the hedge",
+        "teach": "A habitat is the place a living thing lives. A microhabitat is a small place within it. A damp heap of fallen leaves under a hedge gives woodlice shade and shelter.",
+        "try": "A dry path and damp fallen leaves lie below the same hedge. Where would you look first for woodlice?",
+        "check": "In the damp leaves. The leaf litter gives them shelter and a place that stays moist.",
+        "alignment": {
+          "standard": "Year 2 · habitats and microhabitats",
+          "evidence": "Predict where to look using moisture and cover, then say how to check.",
+          "gap": "Compare several small habitats across more than one visit and record the living things observed.",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study"
+        },
+        "coach": {
+          "answer": "In the damp leaves",
+          "reason": "The leaf litter gives them shelter and a place that stays moist.",
+          "hint": "Which place is damp and has cover?",
+          "extend": "What new example could you use to test your explanation?",
+          "selfCheck": "Tell someone what you noticed and how it helped you decide.",
+          "retry": {
+            "On bare paving": "What could cover a woodlouse on the paving?",
+            "High on an exposed twig": "What would happen when the wind dries that twig?"
+          },
+          "rethink": {
+            "On bare paving": "Where would it stay out of the bright sun?",
+            "High on an exposed twig": "Which spot has fallen leaves close together?"
+          },
+          "concept": {
+            "terms": [
+              "habitat",
+              "microhabitat",
+              "shelter",
+              "moisture"
+            ],
+            "meaning": "A habitat is the place a living thing lives. A microhabitat is a small place within it. A damp heap of fallen leaves under a hedge gives woodlice shade and shelter."
+          },
+          "method": {
+            "prompt": "Which observation helps compare the two places?",
+            "answer": "Check how damp and sheltered they are",
+            "alternative": "Count the paving stones",
+            "clue": "What conditions might matter to a woodlouse?",
+            "reason": "Comparing cover and moisture helps explain where the animals are likely to be.",
+            "countercheck": "Would an extra paving stone add cover by itself?",
+            "practice": {
+              "prompt": "Which spot is better sheltered from sun, under a loose layer of leaves or in the middle of bare paving?",
+              "answer": "Under the leaf layer",
+              "alternative": "On bare paving",
+              "clue": "Where is something above the ground?",
+              "rethink": "Where would your finger be in shade?",
+              "reason": "The layer covers the spot below it.",
+              "aliases": {
+                "answer": [
+                  "under the leaf layer"
+                ],
+                "alternative": [
+                  "on bare paving"
+                ]
+              }
+            }
+          },
+          "transfer": "After a warm day there is a damp patch beside a log and dry gravel in the open. Where would you look first for woodlice?",
+          "transferHint": "Compare shelter and moisture in the two spots.",
+          "transferAnswers": [
+            "beside the log",
+            "the damp patch",
+            "the log",
+            "damp patch beside the log"
+          ],
+          "transferRetry": [
+            {
+              "values": [
+                "dry gravel",
+                "the gravel",
+                "the open gravel"
+              ],
+              "feedback": "What is missing on the open ground?",
+              "rethink": "Which spot feels less dry after a warm day?"
+            },
+            {
+              "values": [
+                "both equally",
+                "either spot",
+                "the same in both"
+              ],
+              "feedback": "How do the two spots differ?",
+              "rethink": "Which spot is more sheltered from the sun?"
+            }
+          ],
+          "reasoningStep": {
+            "prompt": "Which clue supports looking beside the log?",
+            "answer": "The ground stays damp under cover",
+            "alternative": "The gravel has more pieces",
+            "clue": "Think about what can help it avoid drying out.",
+            "reason": "A cool sheltered patch can hold moisture longer than exposed gravel.",
+            "countercheck": "Would a pile of dry pebbles tell you how much moisture there is?"
+          },
+          "transferMethod": {
+            "prompt": "You see no woodlice on one quick look. What would give stronger evidence?",
+            "answer": "Look again at another time",
+            "alternative": "Rule out the whole hedge",
+            "clue": "Could there be animals you did not see?",
+            "reason": "A short visit is one sample. Another look could give different evidence.",
+            "countercheck": "Might the result change after rain?"
+          },
+          "worked": "Start beside the damp log. It has shelter and moisture. A quiet look on another day helps check whether the pattern stays the same."
+        },
+        "review": {
+          "prompt": "Which place would you check first for a woodlouse on a dry afternoon?",
+          "answer": "Beneath damp leaf litter",
+          "alternatives": [
+            "An exposed flagstone",
+            "A dry window ledge"
+          ],
+          "hint": "Look for cover that keeps moisture in.",
+          "choiceHints": {
+            "An exposed flagstone": "Where could it shelter from the heat on the stone?",
+            "A dry window ledge": "What keeps the ledge moist?"
+          },
+          "explanation": "Damp litter gives woodlice shelter and helps them avoid drying out.",
+          "reasoning": {
+            "prompt": "Which condition matters here?",
+            "answer": "Moisture under the leaves",
+            "alternative": "The number of flagstones",
+            "probe": "Which condition could change after rain?",
+            "wording": {
+              "answer": [
+                "moisture under the leaves"
+              ],
+              "alternative": [
+                "the number of flagstones"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "What makes the damp area under a stone a microhabitat?",
+            "answer": "It is a small place with its own conditions",
+            "alternatives": [
+              "It is the whole garden",
+              "It must be empty"
+            ],
+            "hint": "Think about the size of the place.",
+            "choiceHints": {
+              "It is the whole garden": "How much of the garden lies under the stone?",
+              "It must be empty": "Could something small use the space below it?"
+            },
+            "explanation": "A microhabitat is a small part of a wider habitat where living things can find suitable conditions.",
+            "reasoning": {
+              "prompt": "How could it differ from the path beside it?",
+              "answer": "It may be darker and damper",
+              "alternative": "It must be a different garden",
+              "probe": "What would change when the sun reaches the path?",
+              "wording": {
+                "answer": [
+                  "it may be darker and damper"
+                ],
+                "alternative": [
+                  "it must be a different garden"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "A child sees two woodlice under one log and none during one look at another log. What can they say?",
+            "answer": "They saw more at the first log that time",
+            "alternatives": [
+              "No woodlice will ever visit the other log",
+              "All gardens have just two woodlice"
+            ],
+            "hint": "Keep the claim as small as the observation.",
+            "choiceHints": {
+              "No woodlice will ever visit the other log": "Can one visit tell you what happens next week?",
+              "All gardens have just two woodlice": "How many gardens did they look at?"
+            },
+            "explanation": "A record of what you saw on one visit is useful evidence for that visit.",
+            "reasoning": {
+              "prompt": "What would strengthen their comparison?",
+              "answer": "Repeat the same search on other days",
+              "alternative": "Guess the total in every garden",
+              "probe": "Why might another search find something different?",
+              "wording": {
+                "answer": [
+                  "repeat the same search on other days"
+                ],
+                "alternative": [
+                  "guess the total in every garden"
+                ]
+              }
+            }
+          }
+        },
+        "practical": {
+          "title": "Compare two small places",
+          "intro": "With a grown-up, look from a path at two small places you can see without moving logs or stones.",
+          "materials": [
+            "Pencil and paper"
+          ],
+          "steps": [
+            "Choose one covered patch and one open patch.",
+            "Look at each from the same distance for one minute.",
+            "Draw or note what you can see. Record zero only if you looked and saw none."
+          ],
+          "questions": [
+            "What was different about the places?",
+            "What might you need to check on another day?"
+          ],
+          "table": {
+            "caption": "What we saw on our visit",
+            "columns": [
+              "Place",
+              "Cover or shade",
+              "Living things seen"
+            ],
+            "rows": [
+              [
+                "Covered patch",
+                "",
+                ""
+              ],
+              [
+                "Open patch",
+                "",
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "title": "Follow the food",
+        "teach": "A food chain shows who eats whom. In this diagram the arrow points from the food to the eater. Plants make their own food using light. Animals get food by eating plants or other animals.",
+        "try": "A caterpillar eats nettle leaves. A small bird eats the caterpillar. Which item comes first in this food chain?",
+        "check": "The nettle. The plant is food for the caterpillar.",
+        "alignment": {
+          "standard": "Year 2 · simple food chains",
+          "evidence": "Draw arrows from food to eater and explain an animal’s place in a chain.",
+          "gap": "Identify local feeding relationships from observations and trusted sources, then compare more than one chain.",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study"
+        },
+        "coach": {
+          "answer": "The nettle",
+          "reason": "The plant is food for the caterpillar.",
+          "hint": "Which living thing is eaten first?",
+          "extend": "What new example could you use to test your explanation?",
+          "selfCheck": "Tell someone what you noticed and how it helped you decide.",
+          "retry": {
+            "The small bird": "What did the bird find to eat?",
+            "The caterpillar": "What did the caterpillar eat before the bird found it?"
+          },
+          "rethink": {
+            "The small bird": "Work back from the bird to what fed the caterpillar.",
+            "The caterpillar": "Which living thing made the leaf?"
+          },
+          "concept": {
+            "terms": [
+              "food chain",
+              "arrow",
+              "eater",
+              "food"
+            ],
+            "meaning": "A food chain shows who eats whom. In this diagram the arrow points from the food to the eater. Plants make their own food using light. Animals get food by eating plants or other animals."
+          },
+          "method": {
+            "prompt": "Which arrow shows a caterpillar eating part of a nettle?",
+            "answer": "Nettle to caterpillar",
+            "alternative": "Caterpillar to nettle",
+            "clue": "Start with the food and ask who eats it.",
+            "reason": "The nettle is the food, so the arrow points to the caterpillar.",
+            "countercheck": "Would the meaning change if you drew the arrow the other way?",
+            "practice": {
+              "prompt": "A rabbit nibbles grass. Which arrow shows that meal?",
+              "answer": "Grass to rabbit",
+              "alternative": "Rabbit to grass",
+              "clue": "What is being eaten?",
+              "rethink": "Put your finger on the food first.",
+              "reason": "The grass is the rabbit’s food.",
+              "aliases": {
+                "answer": [
+                  "grass to rabbit"
+                ],
+                "alternative": [
+                  "rabbit to grass"
+                ]
+              }
+            }
+          },
+          "transfer": "An aphid feeds from a bean plant. A ladybird eats the aphid. What goes between the bean plant and the ladybird?",
+          "transferHint": "Find the living thing that gets food from the plant.",
+          "transferAnswers": [
+            "the aphid",
+            "aphid",
+            "an aphid"
+          ],
+          "transferRetry": [
+            {
+              "values": [
+                "the bean plant",
+                "bean plant"
+              ],
+              "feedback": "What eats from the bean plant?",
+              "rethink": "Which living thing is then eaten by the ladybird?"
+            },
+            {
+              "values": [
+                "the ladybird",
+                "ladybird"
+              ],
+              "feedback": "Who does the ladybird eat?",
+              "rethink": "Which animal belongs just before the ladybird?"
+            }
+          ],
+          "reasoningStep": {
+            "prompt": "What evidence puts this living thing in the middle?",
+            "answer": "It feeds from the plant and is eaten by the ladybird",
+            "alternative": "It is bigger than every other living thing",
+            "clue": "Read both feeding actions.",
+            "reason": "One arrow is about what the animal eats and the next is about who eats it.",
+            "countercheck": "Could an animal in the middle be very small?"
+          },
+          "transferMethod": {
+            "prompt": "A snail eats a leaf and a thrush eats the snail. Which arrow points to the snail?",
+            "answer": "Leaf to snail",
+            "alternative": "Thrush to snail",
+            "clue": "Which is food for the snail?",
+            "reason": "The arrow points from the leaf to its eater.",
+            "countercheck": "Which arrow would show the bird’s meal?"
+          },
+          "worked": "Bean plant, then aphid, then ladybird. The plant feeds the aphid. The aphid is food for the ladybird. Each arrow runs from food to eater."
+        },
+        "review": {
+          "prompt": "A slug eats a lettuce leaf. Which arrow shows this meal?",
+          "answer": "Lettuce to slug",
+          "alternatives": [
+            "Slug to lettuce",
+            "Lettuce to soil"
+          ],
+          "hint": "Trace from the food to the animal eating it.",
+          "choiceHints": {
+            "Slug to lettuce": "Which one is the food in this pair?",
+            "Lettuce to soil": "Who is actually eating the leaf?"
+          },
+          "explanation": "The lettuce is the food and the slug is the eater.",
+          "reasoning": {
+            "prompt": "What does the end of the arrow point to?",
+            "answer": "The living thing that eats the food",
+            "alternative": "The place where the plant grows",
+            "probe": "Which animal gets food in this example?",
+            "wording": {
+              "answer": [
+                "the living thing that eats the food"
+              ],
+              "alternative": [
+                "the place where the plant grows"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A mouse eats a seed from a plant. An owl eats the mouse. What will the arrow after the mouse point to?",
+            "answer": "The owl",
+            "alternatives": [
+              "The seed",
+              "The plant roots"
+            ],
+            "hint": "Read the arrow as “is food for”.",
+            "choiceHints": {
+              "The seed": "Did the seed eat the mouse?",
+              "The plant roots": "Which animal hunts for the mouse?"
+            },
+            "explanation": "The mouse is food for the owl in this chain.",
+            "reasoning": {
+              "prompt": "Which fact decides the next arrow?",
+              "answer": "The owl eats the mouse",
+              "alternative": "The owl can fly at night",
+              "probe": "Does flight tell you what the owl ate?",
+              "wording": {
+                "answer": [
+                  "the owl eats the mouse"
+                ],
+                "alternative": [
+                  "the owl can fly at night"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "A small fish eats a water flea, which feeds on tiny algae. What comes first in the chain shown?",
+            "answer": "The algae",
+            "alternatives": [
+              "The small fish",
+              "The water flea"
+            ],
+            "hint": "Follow both meals back to the start.",
+            "choiceHints": {
+              "The small fish": "What did the fish eat before this?",
+              "The water flea": "Where did the flea get food?"
+            },
+            "explanation": "The algae are food for the water flea, and the flea is food for the fish.",
+            "reasoning": {
+              "prompt": "Which link shows how the flea gets food?",
+              "answer": "Algae to water flea",
+              "alternative": "Small fish to water flea",
+              "probe": "Who is the eater when we talk about the flea’s own meal?",
+              "wording": {
+                "answer": [
+                  "algae to water flea"
+                ],
+                "alternative": [
+                  "small fish to water flea"
+                ]
+              }
+            }
+          }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Why does the arrow go that way?",
+              "What does a food chain arrow mean?"
+            ],
+            "first": "If a caterpillar eats a leaf, what would you point to first when you read “is food for”?",
+            "again": "If a bird then eats the caterpillar, which animal gets food from that second arrow?",
+            "approaches": {
+              "Maya": "Can you say the feeding link aloud, starting with the leaf?",
+              "Daniel": "What would you tell a partner who drew the arrow towards the nettle?",
+              "Anika": "Which meal would you observe to check the link from caterpillar to bird?",
+              "Robin": "If the caterpillar is first an eater and then food, where does it sit in the chain?",
+              "Samira": "If you drew one picture for each mouthful, which living thing belongs in both pictures?",
+              "Rafael": "What would a change from many caterpillars to very few make you wonder about the bird?",
+              "Alex": "Where would you put the arrowhead if your drawing starts with the food?",
+              "Elena": "Which words could you read over each arrow to keep its direction clear?"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "us-grade2-plant-tests",
+    "path": "us",
+    "year": "Grade 2",
+    "subject": "Science",
+    "stage": "ks1",
+    "title": "Run a seedling investigation",
+    "reference": "Plant growth and fair tests",
+    "lessons": [
+      {
+        "title": "Change the water",
+        "teach": "To find out what water does, compare seedlings that start alike. Keep their light, soil, and pots alike. Give one group water and leave the other group without added water for a short comparison.",
+        "try": "Two young bean plants start alike. Which plan tests what water changes?",
+        "check": "Keep light the same and change the water. That makes the amount of water the difference you planned.",
+        "alignment": {
+          "standard": "2-LS2-1 · investigate watering",
+          "evidence": "Choose a watering comparison and explain which conditions to keep alike.",
+          "gap": "Carry out the plan with several seedlings and compare observations recorded at the same times.",
+          "source": "https://www2.cde.ca.gov/cacs/science?page=2"
+        },
+        "coach": {
+          "answer": "Keep light the same and change the water",
+          "reason": "That makes the amount of water the difference you planned.",
+          "hint": "Which one thing are we trying to test?",
+          "extend": "What new example could you use to test your explanation?",
+          "selfCheck": "Tell someone what you noticed and how it helped you decide.",
+          "retry": {
+            "Change water and light together": "How would you tell which change mattered?",
+            "Give both plants the same water": "What difference in watering would that test?"
+          },
+          "rethink": {
+            "Change water and light together": "Which change could you leave out?",
+            "Give both plants the same water": "Which group will get the water you want to compare?"
+          },
+          "concept": {
+            "terms": [
+              "watering",
+              "compare",
+              "seedling",
+              "fair test"
+            ],
+            "meaning": "To find out what water does, compare seedlings that start alike. Keep their light, soil, and pots alike. Give one group water and leave the other group without added water for a short comparison."
+          },
+          "method": {
+            "prompt": "What should stay the same when you test water?",
+            "answer": "The amount of light",
+            "alternative": "The amount of water",
+            "clue": "What else might make seedlings grow differently?",
+            "reason": "Equal light lets you compare the watering plans.",
+            "countercheck": "What if the unwatered plant were also in a dark cupboard?",
+            "practice": {
+              "prompt": "When testing watering, should you use the same kind of seedling or two different kinds?",
+              "answer": "The same kind",
+              "alternative": "Two different kinds",
+              "clue": "What will make the seedlings easier to compare?",
+              "rethink": "Could two kinds grow at different rates?",
+              "reason": "Using the same kind reduces another reason for differences.",
+              "aliases": {
+                "answer": [
+                  "the same kind"
+                ],
+                "alternative": [
+                  "two different kinds"
+                ]
+              }
+            }
+          },
+          "transfer": "You want to see how watering changes lettuce seedlings. Which should you change, the water or the light?",
+          "transferHint": "Think about the question you want the test to answer.",
+          "transferAnswers": [
+            "water",
+            "the water",
+            "watering",
+            "the watering"
+          ],
+          "transferRetry": [
+            {
+              "values": [
+                "light",
+                "the light"
+              ],
+              "feedback": "What would a light test help you explain?",
+              "rethink": "Which thing did the question ask about?"
+            },
+            {
+              "values": [
+                "both",
+                "water and light",
+                "change both"
+              ],
+              "feedback": "What would two changes make hard to explain?",
+              "rethink": "Which one belongs in this test?"
+            }
+          ],
+          "reasoningStep": {
+            "prompt": "Why should both groups get the same light?",
+            "answer": "Only the watering plan should differ",
+            "alternative": "Equal light guarantees equal growth",
+            "clue": "What do you want to explain if one group grows more?",
+            "reason": "Keeping light alike makes the watering comparison easier to interpret.",
+            "countercheck": "Could seedlings still grow by different amounts with equal light?"
+          },
+          "transferMethod": {
+            "prompt": "One plant gets extra water and a larger pot. What makes this hard to interpret?",
+            "answer": "Two things changed",
+            "alternative": "Only one thing changed",
+            "clue": "Name what changed about the plant’s care and container.",
+            "reason": "A difference could be due to the water, the pot, or both.",
+            "countercheck": "What could you keep alike in a new trial?"
+          },
+          "worked": "Change the water. Use the same kind of lettuce and pots, with the same light. Record what changes for both groups at the same times."
+        },
+        "review": {
+          "prompt": "Which comparison tests the effect of water on pea seedlings?",
+          "answer": "Same light and different watering",
+          "alternatives": [
+            "Different light and different watering",
+            "Same light and same watering"
+          ],
+          "hint": "Think about the one thing you want to change.",
+          "choiceHints": {
+            "Different light and different watering": "Which difference would explain the result if both change?",
+            "Same light and same watering": "What difference in watering is left to test?"
+          },
+          "explanation": "Different watering with the same light makes a clearer comparison.",
+          "reasoning": {
+            "prompt": "What should both groups start with?",
+            "answer": "Pea seedlings about the same size",
+            "alternative": "One pea and one tall sunflower",
+            "probe": "Would two kinds of plant already differ before watering?",
+            "wording": {
+              "answer": [
+                "pea seedlings about the same size"
+              ],
+              "alternative": [
+                "one pea and one tall sunflower"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "Both groups get equal water. One group is in bright light and the other in low light. What are you testing?",
+            "answer": "The effect of light",
+            "alternatives": [
+              "The effect of water",
+              "The effect of pot color"
+            ],
+            "hint": "Name the one condition that changed.",
+            "choiceHints": {
+              "The effect of water": "Did the groups get different amounts of water?",
+              "The effect of pot color": "Did anyone change the pots?"
+            },
+            "explanation": "The groups get different light, so this plan tests light.",
+            "reasoning": {
+              "prompt": "What would make it a watering test?",
+              "answer": "Keep the light alike and change the water",
+              "alternative": "Keep both conditions alike",
+              "probe": "What must be different if the question is about water?",
+              "wording": {
+                "answer": [
+                  "keep the light alike and change the water"
+                ],
+                "alternative": [
+                  "keep both conditions alike"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "One tray of seedlings has a bigger pot and gets more water. Can you tell what caused its extra growth?",
+            "answer": "The cause is still uncertain",
+            "alternatives": [
+              "Only extra water caused it",
+              "Only the bigger pot caused it"
+            ],
+            "hint": "Count the differences between the groups.",
+            "choiceHints": {
+              "Only extra water caused it": "What else changed at the same time?",
+              "Only the bigger pot caused it": "How would you rule out the watering difference?"
+            },
+            "explanation": "The test cannot separate the effects of the pot and watering.",
+            "reasoning": {
+              "prompt": "How could you improve a new watering test?",
+              "answer": "Give both groups the same size container",
+              "alternative": "Use even more kinds of plants",
+              "probe": "What container change could you take out of the test?",
+              "wording": {
+                "answer": [
+                  "give both groups the same size container"
+                ],
+                "alternative": [
+                  "use even more kinds of plants"
+                ]
+              }
+            }
+          }
+        },
+        "practical": {
+          "title": "Plan a short watering comparison",
+          "intro": "Use the paper version first. If an adult helps with real plants, agree when to end the comparison and return them to normal care.",
+          "materials": [
+            "Two groups of similar seedlings or drawings of two groups",
+            "Paper and pencil"
+          ],
+          "steps": [
+            "Choose matching containers and decide where both groups will get the same light.",
+            "Record how the plants look before changing the watering.",
+            "Decide when to record each group. Record what you see separately for each."
+          ],
+          "questions": [
+            "What changes between the groups?",
+            "What other things will stay the same?"
+          ],
+          "table": {
+            "caption": "Seedling observations",
+            "columns": [
+              "Group",
+              "Start",
+              "Later"
+            ],
+            "rows": [
+              [
+                "Water added",
+                "",
+                ""
+              ],
+              [
+                "No water added",
+                "",
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "title": "Change the light",
+        "teach": "A light test compares similar growing seedlings that get more and less light. Keep the water and temperature alike. A change in color or in new leaf growth can tell you something different from height alone.",
+        "try": "Two groups of radish seedlings get equal water in the same room. One gets more light. What question does this plan test?",
+        "check": "How light affects seedlings. Light is the planned difference between the groups.",
+        "alignment": {
+          "standard": "2-LS2-1 · investigate light",
+          "evidence": "Remove a temperature difference and choose observations for both groups.",
+          "gap": "Agree on a light comparison with a partner and keep water and temperature alike during repeat observations.",
+          "source": "https://www2.cde.ca.gov/cacs/science?page=2"
+        },
+        "coach": {
+          "answer": "How light affects seedlings",
+          "reason": "Light is the planned difference between the groups.",
+          "hint": "Name what differs between the groups.",
+          "extend": "What new example could you use to test your explanation?",
+          "selfCheck": "Tell someone what you noticed and how it helped you decide.",
+          "retry": {
+            "How water affects seedlings": "Did the two groups get different water?",
+            "How pot size affects seedlings": "Is anything said about switching pot sizes?"
+          },
+          "rethink": {
+            "How water affects seedlings": "What changed when the groups were set up?",
+            "How pot size affects seedlings": "Read the one difference the groups are given."
+          },
+          "concept": {
+            "terms": [
+              "light",
+              "temperature",
+              "warmth",
+              "leaves"
+            ],
+            "meaning": "A light test compares similar growing seedlings that get more and less light. Keep the water and temperature alike. A change in color or in new leaf growth can tell you something different from height alone."
+          },
+          "method": {
+            "prompt": "Which plan gives a clearer test of light?",
+            "answer": "Keep water the same",
+            "alternative": "Give the brighter group extra water",
+            "clue": "Which extra change would make the result hard to explain?",
+            "reason": "Equal watering makes light easier to compare.",
+            "countercheck": "Could an unwatered plant look different even in bright light?",
+            "practice": {
+              "prompt": "In a light test, what should the groups have at the start, matching seedlings or a seedling and an older plant?",
+              "answer": "Matching seedlings",
+              "alternative": "A young and an old plant",
+              "clue": "Which pair starts in a more similar way?",
+              "rethink": "Who has already had more time to grow?",
+              "reason": "Similar starting plants give the groups a more useful comparison.",
+              "aliases": {
+                "answer": [
+                  "matching seedlings"
+                ],
+                "alternative": [
+                  "a young and an old plant"
+                ]
+              }
+            }
+          },
+          "transfer": "Two trays of basil get equal water. One is in brighter light and is also warmer. Which second change should you remove to test light?",
+          "transferHint": "Name both differences and keep only the one that answers the question.",
+          "transferAnswers": [
+            "warmth",
+            "temperature",
+            "the temperature",
+            "the warmth",
+            "the heat"
+          ],
+          "transferRetry": [
+            {
+              "values": [
+                "light",
+                "the light"
+              ],
+              "feedback": "What does the question ask you to test?",
+              "rethink": "Which difference needs to remain?"
+            },
+            {
+              "values": [
+                "water",
+                "the water"
+              ],
+              "feedback": "The amount of water is already equal.",
+              "rethink": "What is different about how warm the trays are?"
+            }
+          ],
+          "reasoningStep": {
+            "prompt": "Why keep the temperature alike?",
+            "answer": "Warmth could also change growth",
+            "alternative": "Warmth and light are always the same thing",
+            "clue": "What else besides light might affect a plant?",
+            "reason": "Removing the warmth difference makes it easier to explain what the light did.",
+            "countercheck": "Can a bright room be cool?"
+          },
+          "transferMethod": {
+            "prompt": "Two groups start with two green leaves. Later one has three green leaves and the other still has two. What should you write?",
+            "answer": "Record both leaf counts",
+            "alternative": "Only record the taller stem",
+            "clue": "Which observation did both groups provide?",
+            "reason": "Recording the same measure for both groups lets someone else check your comparison.",
+            "countercheck": "Could a stem get taller without another leaf appearing?"
+          },
+          "worked": "Keep the warmth alike and change the light. Record new leaf growth and color in both trays. Do not use stem height alone to decide which group grew well."
+        },
+        "review": {
+          "prompt": "One group of plants gets more light. What should both groups get in the same amount?",
+          "answer": "Water",
+          "alternatives": [
+            "Light",
+            "Extra time to grow in only one group"
+          ],
+          "hint": "Keep other growing conditions alike.",
+          "choiceHints": {
+            "Light": "Which condition is this test meant to change?",
+            "Extra time to grow in only one group": "Would one group then have longer to change?"
+          },
+          "explanation": "The groups need the same watering if the question is about light.",
+          "reasoning": {
+            "prompt": "Why keep watering the same?",
+            "answer": "Water could change plant growth too",
+            "alternative": "Water and light mean the same thing",
+            "probe": "What would two different conditions make harder to explain?",
+            "wording": {
+              "answer": [
+                "water could change plant growth too"
+              ],
+              "alternative": [
+                "water and light mean the same thing"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "The bright group is also warmer. Which other difference must you remove to test light?",
+            "answer": "The temperature difference",
+            "alternatives": [
+              "The light difference",
+              "The difference in plant names"
+            ],
+            "hint": "Look for a second change that affects growth.",
+            "choiceHints": {
+              "The light difference": "What are you trying to test?",
+              "The difference in plant names": "Does naming change how warm the plants are?"
+            },
+            "explanation": "The groups should have similar temperatures so light is the planned difference.",
+            "reasoning": {
+              "prompt": "How could you check the plan?",
+              "answer": "Compare how warm the two places are",
+              "alternative": "Rename each pot",
+              "probe": "Which check could help show if the places are equally warm?",
+              "wording": {
+                "answer": [
+                  "compare how warm the two places are"
+                ],
+                "alternative": [
+                  "rename each pot"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "A dim-grown seedling has a long pale stem. A bright-grown one has a shorter stem and new green leaves. What can you safely report?",
+            "answer": "The dim plant was taller and paler",
+            "alternatives": [
+              "The dim plant was healthier",
+              "The bright plant did not grow at all"
+            ],
+            "hint": "Report what you can see in both plants.",
+            "choiceHints": {
+              "The dim plant was healthier": "Does extra height tell you about the leaves?",
+              "The bright plant did not grow at all": "What new parts did the bright plant make?"
+            },
+            "explanation": "Height and signs such as leaf color give different information.",
+            "reasoning": {
+              "prompt": "What could you record next time?",
+              "answer": "Height and new green leaves",
+              "alternative": "Only the tallest stem",
+              "probe": "What else can change even if a stem stays the same length?",
+              "wording": {
+                "answer": [
+                  "height and new green leaves"
+                ],
+                "alternative": [
+                  "only the tallest stem"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "title": "Use the plant records",
+        "teach": "Record what each group looked like at the start and later. Use the same kinds of observations for both groups. A result from one trial gives evidence about that trial. A repeat can check whether the pattern happens again.",
+        "try": "In an invented watering test, both groups start with two green leaves. After a week, the watered plants have four green leaves each and the group without added water still has two each. Which group added green leaves?",
+        "check": "The watered group. Its count rose from two to four green leaves in this example.",
+        "alignment": {
+          "standard": "2-LS2-1 · compare plant observations",
+          "evidence": "Use start and later records, make a bounded claim and propose a repeat.",
+          "gap": "Collect real observations, compare variation across seedlings and discuss what to do if repeated results differ.",
+          "source": "https://www2.cde.ca.gov/cacs/science?page=2"
+        },
+        "coach": {
+          "answer": "The watered group",
+          "reason": "Its count rose from two to four green leaves in this example.",
+          "hint": "Compare the start and later counts for each group.",
+          "extend": "What new example could you use to test your explanation?",
+          "selfCheck": "Tell someone what you noticed and how it helped you decide.",
+          "retry": {
+            "The group without added water": "Did its count change from two?",
+            "Both groups added leaves": "Which count stayed the same?"
+          },
+          "rethink": {
+            "The group without added water": "Look at that group’s two entries.",
+            "Both groups added leaves": "Which group shows a larger later count than its own start?"
+          },
+          "concept": {
+            "terms": [
+              "record",
+              "evidence",
+              "repeat",
+              "count"
+            ],
+            "meaning": "Record what each group looked like at the start and later. Use the same kinds of observations for both groups. A result from one trial gives evidence about that trial. A repeat can check whether the pattern happens again."
+          },
+          "method": {
+            "prompt": "How can you tell which group added more leaves?",
+            "answer": "Compare start and later counts in each group",
+            "alternative": "Look only at the label on each pot",
+            "clue": "What would show a change over time?",
+            "reason": "A later count means more when you know the starting count.",
+            "countercheck": "Could a plant with more leaves have started with more leaves too?",
+            "practice": {
+              "prompt": "A plant has three green leaves on Monday and five on Friday. Did its leaf count go up or stay the same?",
+              "answer": "It went up",
+              "alternative": "It stayed the same",
+              "clue": "Which number came later?",
+              "rethink": "Compare three with five.",
+              "reason": "Five is more than three, so the count went up.",
+              "aliases": {
+                "answer": [
+                  "it went up"
+                ],
+                "alternative": [
+                  "it stayed the same"
+                ]
+              }
+            }
+          },
+          "transfer": "In a new invented light test, both groups start with one green leaf per plant. Later the bright group has three leaves per plant. The low-light group still has one. Which group added leaves?",
+          "transferHint": "Look at each group before and after.",
+          "transferAnswers": [
+            "bright group",
+            "the bright group",
+            "the group in bright light",
+            "bright"
+          ],
+          "transferRetry": [
+            {
+              "values": [
+                "low light group",
+                "the low-light group",
+                "low light"
+              ],
+              "feedback": "What changed in that group’s count?",
+              "rethink": "Is one at the end more than one at the start?"
+            },
+            {
+              "values": [
+                "both",
+                "both groups"
+              ],
+              "feedback": "Did both groups have a different count at the end?",
+              "rethink": "Which group’s count did not increase?"
+            }
+          ],
+          "reasoningStep": {
+            "prompt": "Which record supports your answer?",
+            "answer": "The bright group went from one leaf to three",
+            "alternative": "The bright tray had a longer label",
+            "clue": "Read the same group’s first and last entries.",
+            "reason": "That count increased by two leaves per plant in the bright group.",
+            "countercheck": "Would a longer label change how many leaves you counted?"
+          },
+          "transferMethod": {
+            "prompt": "What can you do to check whether the result repeats?",
+            "answer": "Run the same comparison with more seedlings",
+            "alternative": "Claim it will always happen",
+            "clue": "What would give you another set of observations?",
+            "reason": "A repeat can show whether the pattern holds with another group.",
+            "countercheck": "What if the second trial gives a different result?"
+          },
+          "worked": "The bright group added two green leaves per plant. The low-light group’s count stayed at one. Those are results from an invented trial. A real repeat could give the same pattern or a different one."
+        },
+        "review": {
+          "prompt": "A bean plant starts with two green leaves and later has five. How many green leaves did it add?",
+          "answer": "Three leaves",
+          "alternatives": [
+            "Five leaves",
+            "Two leaves"
+          ],
+          "hint": "Compare the later count with the starting count.",
+          "choiceHints": {
+            "Five leaves": "Which number includes leaves already counted at the start?",
+            "Two leaves": "Was that the starting count or the change?"
+          },
+          "explanation": "Five take away two gives three new green leaves.",
+          "reasoning": {
+            "prompt": "Why do you need the first count?",
+            "answer": "It shows how many leaves were already there",
+            "alternative": "It tells you how warm the room was",
+            "probe": "Could two plants with five leaves have started with different counts?",
+            "wording": {
+              "answer": [
+                "it shows how many leaves were already there"
+              ],
+              "alternative": [
+                "it tells you how warm the room was"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "Tray A goes from one green leaf to four. Tray B goes from three to four. Which adds more leaves?",
+            "answer": "Tray A",
+            "alternatives": [
+              "Tray B",
+              "Neither adds any"
+            ],
+            "hint": "Compare each tray with its own starting count.",
+            "choiceHints": {
+              "Tray B": "How many extra leaves does the second tray have?",
+              "Neither adds any": "Did either start with four?"
+            },
+            "explanation": "Tray A added three leaves and tray B added one even though they ended at four.",
+            "reasoning": {
+              "prompt": "Why is the final count alone not enough?",
+              "answer": "The trays started with different counts",
+              "alternative": "The trays finished at different counts",
+              "probe": "What would you miss if you wrote down only the last day?",
+              "wording": {
+                "answer": [
+                  "the trays started with different counts"
+                ],
+                "alternative": [
+                  "the trays finished at different counts"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "Two seedlings in a watering trial grew differently. What is a good next step before making a bigger claim?",
+            "answer": "Repeat with more seedlings",
+            "alternatives": [
+              "Assume all plants will do the same",
+              "Change water and light together"
+            ],
+            "hint": "Ask how you could collect another set of evidence.",
+            "choiceHints": {
+              "Assume all plants will do the same": "How many plants were in the first trial?",
+              "Change water and light together": "How could you tell which change mattered?"
+            },
+            "explanation": "A repeat tests whether the same pattern appears with other seedlings.",
+            "reasoning": {
+              "prompt": "What should stay the same in a repeat?",
+              "answer": "The comparison plan",
+              "alternative": "The result must be identical",
+              "probe": "Could the same plan sometimes lead to different observations?",
+              "wording": {
+                "answer": [
+                  "the comparison plan"
+                ],
+                "alternative": [
+                  "the result must be identical"
+                ]
+              }
+            }
+          }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Why do we need a starting count?",
+              "How do I know what changed?"
+            ],
+            "first": "If two plants finish with four leaves, how could you tell whether both added the same number?",
+            "again": "If one started with three leaves and the other with one, how would you compare their changes?",
+            "approaches": {
+              "Maya": "Which two numbers from one tray would you put side by side?",
+              "Daniel": "How would you explain to a partner why the last number is only part of the story?",
+              "Anika": "What would you write down before changing any of the growing conditions?",
+              "Robin": "Can you mark start and finish on a short line for each tray?",
+              "Samira": "If you came back to your windowsill after a week, what old note would you want to find?",
+              "Rafael": "Could two trays finish with the same count after adding different numbers of leaves?",
+              "Alex": "What two columns would help you sketch changes for each group?",
+              "Elena": "How might your claim change if you replace “has more” with “added more”?"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

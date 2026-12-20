@@ -15,7 +15,7 @@ These counts cover the full school and further study course library. A transfer 
 | Stage | Lessons | Regional mapping | Transfer | Written review | Guided example | Picture review | No scheduled review |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Early years | 30 | 0 | 0 | 0 | 0 | 6 | 24 |
-| Key Stage 1 | 75 | 24 | 27 | 27 | 18 | 0 | 48 |
+| Key Stage 1 | 81 | 30 | 33 | 33 | 18 | 0 | 48 |
 | Key Stage 2 | 111 | 48 | 63 | 63 | 30 | 0 | 48 |
 | Key Stage 3 | 108 | 39 | 42 | 42 | 27 | 0 | 66 |
 | GCSE / Key Stage 4 | 186 | 36 | 42 | 42 | 18 | 0 | 144 |
@@ -23,7 +23,7 @@ These counts cover the full school and further study course library. A transfer 
 | Adult & community | 108 | 0 | 0 | 0 | 0 | 0 | 108 |
 | Undergraduate | 81 | 0 | 0 | 0 | 0 | 0 | 81 |
 | Master’s | 81 | 0 | 0 | 0 | 0 | 0 | 81 |
-| Total | 849 | 147 | 183 | 183 | 93 | 6 | 660 |
+| Total | 855 | 153 | 189 | 189 | 93 | 6 | 660 |
 
 For shared practice, try [Count to a thousand](subjects/mathematics.md#course-ks2), [Millions, read and compared](subjects/mathematics.md#course-ks2-millions-read-and-compared), [How big is a million?](subjects/mathematics.md#course-ks2-how-big-is-a-million), [Billions, trillions and beyond](subjects/mathematics.md#course-ks3), [Standard form in calculations](subjects/mathematics.md#course-ks4), [Orders of magnitude and estimates](subjects/mathematics.md#course-ks4-orders-of-magnitude-and-estimates), [Astronomical and atomic numbers](subjects/science.md#course-post16), [Bytes to petabytes](subjects/computing.md#course-post16), [Named giants and combinatorial explosion](subjects/mathematics.md#course-post16), [Make ten and use it](subjects/mathematics.md#course-ks1), [Share one whole](subjects/mathematics.md#course-ks2-share-one-whole), [Follow water as it changes](subjects/science.md#course-ks2). These activities carry no regional standards claim.
 
@@ -410,6 +410,22 @@ Choose **Check an AI claim** in **Recover a missing weekly multiplier** to make 
 | [Cover a panel with unit squares](subjects/mathematics.md#course-ks2-tile-a-community-art-room-lesson-1) | [3.MD.6 · count unit squares](https://www2.cde.ca.gov/cacs/id/web/357) | Count covered cells once and record square units. | Use square inches, square centimeters and improvised units to measure real surfaces. |
 | [Tile the room in rows](subjects/mathematics.md#course-ks2-tile-a-community-art-room-lesson-2) | [3.MD.7.b · multiply side lengths](https://www2.cde.ca.gov/cacs/id/web/359) | Use equal rows to interpret multiplication as an area count. | Compare rectangles with the same perimeter and different areas, and reverse the calculation to find a missing side. |
 | [Split an L-shaped floor](subjects/mathematics.md#course-ks2-tile-a-community-art-room-lesson-3) | [3.MD.7.d · add areas of non-overlapping rectangles](https://www2.cde.ca.gov/cacs/id/web/361) | Partition a rectilinear surface and justify why adding the rectangular areas counts it once. | Find two different decompositions of a more complex floor plan and compare the totals. |
+
+## England · Science · Explore life under a hedge
+
+| Lesson | Standard or topic | What to look for | Further practice |
+| --- | --- | --- | --- |
+| [Was it ever alive?](subjects/science.md#course-ks1-explore-life-under-a-hedge-lesson-1) | [Year 2 · living, dead and never alive](https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study) | Classify examples and use their origin as evidence. | Compare local examples over time and discuss how to tell if a living thing is resting. |
+| [Look under the hedge](subjects/science.md#course-ks1-explore-life-under-a-hedge-lesson-2) | [Year 2 · habitats and microhabitats](https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study) | Predict where to look using moisture and cover, then say how to check. | Compare several small habitats across more than one visit and record the living things observed. |
+| [Follow the food](subjects/science.md#course-ks1-explore-life-under-a-hedge-lesson-3) | [Year 2 · simple food chains](https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study) | Draw arrows from food to eater and explain an animal’s place in a chain. | Identify local feeding relationships from observations and trusted sources, then compare more than one chain. |
+
+## US · California · Science · Run a seedling investigation
+
+| Lesson | Standard or topic | What to look for | Further practice |
+| --- | --- | --- | --- |
+| [Change the water](subjects/science.md#course-ks1-run-a-seedling-investigation-lesson-1) | [2-LS2-1 · investigate watering](https://www2.cde.ca.gov/cacs/science?page=2) | Choose a watering comparison and explain which conditions to keep alike. | Carry out the plan with several seedlings and compare observations recorded at the same times. |
+| [Change the light](subjects/science.md#course-ks1-run-a-seedling-investigation-lesson-2) | [2-LS2-1 · investigate light](https://www2.cde.ca.gov/cacs/science?page=2) | Remove a temperature difference and choose observations for both groups. | Agree on a light comparison with a partner and keep water and temperature alike during repeat observations. |
+| [Use the plant records](subjects/science.md#course-ks1-run-a-seedling-investigation-lesson-3) | [2-LS2-1 · compare plant observations](https://www2.cde.ca.gov/cacs/science?page=2) | Use start and later records, make a bounded claim and propose a repeat. | Collect real observations, compare variation across seedlings and discuss what to do if repeated results differ. |
 
 ## England · Science · Test the sounds you hear
 

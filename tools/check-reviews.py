@@ -1,4 +1,5 @@
 """Exercise all three sets of offline review questions with isolated synthetic schedules."""
+from datetime import datetime, timezone
 from pathlib import Path
 import argparse
 import json
@@ -155,4 +156,24 @@ with sync_playwright() as pw:
         assert page.is_visible('#review-start') == (not guided)
     assert not errors, errors
     print('Read-aloud text, interruption before reasoning and guided retry restoration passed')
+    # A finished card can stay on screen until its next scheduled day.
+    page.clock.set_fixed_time(datetime(2027, 1, 1, 12, tzinfo=timezone.utc))
+    page.evaluate('''key => {
+        const due = Math.floor(Date.UTC(2027,0,1)/86400000);
+        studioReview.restore({version:1,records:{[key]:{due,gap:1}}});
+        document.getElementById('review-list').open = true;
+    }''', key)
+    page.click('#review-start')
+    choices.get_by_text(card['answer'], exact=True).click()
+    choices.get_by_text(card['reasoning']['answer'], exact=True).click()
+    assert not page.is_visible('#review-start')
+    day = (datetime(2027, 1, 1, tzinfo=timezone.utc).timestamp() // 86400)
+    due = page.evaluate('key=>studioReview.snapshot().records[key].due', key)
+    assert due == day + 3
+    page.clock.set_fixed_time(datetime(2027, 1, 4, 12, tzinfo=timezone.utc))
+    page.evaluate("window.dispatchEvent(new Event('focus'))")
+    page.click('#review-start')
+    assert page.inner_text('#review-prompt') == card['alternate']['prompt']
+    assert not page.is_visible('#review-start')
+    print('A completed review left open until the next due day advances to its next question.')
     browser.close()

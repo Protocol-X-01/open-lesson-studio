@@ -8,6 +8,8 @@
 - [Key Stage 1 · Choose a material for a job](#course-ks1)
 - [England · Be a plant detective](#course-ks1-be-a-plant-detective)
 - [US · California · Borrow a design from nature](#course-ks1-borrow-a-design-from-nature)
+- [England · Explore life under a hedge](#course-ks1-explore-life-under-a-hedge)
+- [US · California · Run a seedling investigation](#course-ks1-run-a-seedling-investigation)
 - [Key Stage 2 · Follow water as it changes](#course-ks2)
 - [England · Year 3 · Direct a shadow play](#course-ks2-year-3-direct-a-shadow-play)
 - [US · California · Grade 3 · Design a magnetic rescue game](#course-ks2-grade-3-design-a-magnetic-rescue-game)
@@ -662,6 +664,507 @@ Which test looks at whether the signs tip?
 Nudge a painted flat sign and one with spreading feet
 
 Matching nudges can show whether the change in shape affects the sign. The drawing alone does not extend its base.
+
+</details>
+
+<a name="course-ks1-explore-life-under-a-hedge"></a>
+## England · Explore life under a hedge
+
+Living things and their habitats
+
+<a name="course-ks1-explore-life-under-a-hedge-lesson-1"></a>
+### 1. Was it ever alive?
+
+A living thing is alive now. A dead thing was once alive. A stone was never alive. A rooted plant can grow without walking from place to place.
+
+**Try it**
+
+A snail is crawling. Beside it are a dry leaf that fell last autumn and a stone. Which thing was once alive and is dead now?
+
+- The crawling snail
+- The dry leaf
+- The stone
+
+<details>
+<summary>Give me a hint</summary>
+
+What did each thing come from?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+The dry leaf. It grew on a living plant and is dead now.
+
+</details>
+
+**Explain your thinking**
+
+What new example could you use to test your explanation?
+
+**Try it in a new situation**
+
+A dry twig snapped off a tree last year. A glass bead lies beside it. Which was once alive and is dead now?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The twig grew as part of a living tree. It is dead now. A glass bead was never a living thing. Wind can move a paper windmill without making it alive.
+
+</details>
+
+Which fact explains your choice?
+
+- It cannot roll down a hill
+- It grew as part of a tree
+
+<details>
+<summary>Check this step</summary>
+
+It grew as part of a tree
+
+Looking at its source tells us which object was part of a living thing.
+
+</details>
+
+A paper windmill spins. Which clue matters when deciding if the windmill itself is alive?
+
+- Spinning proves it is alive
+- Wind makes it spin
+
+<details>
+<summary>Check this step</summary>
+
+Wind makes it spin
+
+An object can be moved by wind. That alone does not show it is alive.
+
+</details>
+
+<a name="course-ks1-explore-life-under-a-hedge-lesson-2"></a>
+### 2. Look under the hedge
+
+A habitat is the place a living thing lives. A microhabitat is a small place within it. A damp heap of fallen leaves under a hedge gives woodlice shade and shelter.
+
+**Try it**
+
+A dry path and damp fallen leaves lie below the same hedge. Where would you look first for woodlice?
+
+- High on an exposed twig
+- In the damp leaves
+- On bare paving
+
+<details>
+<summary>Give me a hint</summary>
+
+Which place is damp and has cover?
+
+</details>
+
+**Compare two small places**
+
+With a grown-up, look from a path at two small places you can see without moving logs or stones.
+
+**What you need**
+
+- Pencil and paper
+
+**Plan and measure**
+
+1. Choose one covered patch and one open patch.
+2. Look at each from the same distance for one minute.
+3. Draw or note what you can see. Record zero only if you looked and saw none.
+
+What we saw on our visit
+
+| Place | Cover or shade | Living things seen |
+| --- | --- | --- |
+| Covered patch |  |  |
+| Open patch |  |  |
+
+**Explain your evidence**
+
+1. What was different about the places?
+2. What might you need to check on another day?
+
+<details>
+<summary>Check your thinking</summary>
+
+In the damp leaves. The leaf litter gives them shelter and a place that stays moist.
+
+</details>
+
+**Explain your thinking**
+
+What new example could you use to test your explanation?
+
+**Try it in a new situation**
+
+After a warm day there is a damp patch beside a log and dry gravel in the open. Where would you look first for woodlice?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Start beside the damp log. It has shelter and moisture. A quiet look on another day helps check whether the pattern stays the same.
+
+</details>
+
+Which clue supports looking beside the log?
+
+- The gravel has more pieces
+- The ground stays damp under cover
+
+<details>
+<summary>Check this step</summary>
+
+The ground stays damp under cover
+
+A cool sheltered patch can hold moisture longer than exposed gravel.
+
+</details>
+
+You see no woodlice on one quick look. What would give stronger evidence?
+
+- Look again at another time
+- Rule out the whole hedge
+
+<details>
+<summary>Check this step</summary>
+
+Look again at another time
+
+A short visit is one sample. Another look could give different evidence.
+
+</details>
+
+<a name="course-ks1-explore-life-under-a-hedge-lesson-3"></a>
+### 3. Follow the food
+
+A food chain shows who eats whom. In this diagram the arrow points from the food to the eater. Plants make their own food using light. Animals get food by eating plants or other animals.
+
+**Try it**
+
+A caterpillar eats nettle leaves. A small bird eats the caterpillar. Which item comes first in this food chain?
+
+- The caterpillar
+- The nettle
+- The small bird
+
+<details>
+<summary>Give me a hint</summary>
+
+Which living thing is eaten first?
+
+</details>
+
+<details>
+<summary>Why does the arrow go that way?</summary>
+
+If a caterpillar eats a leaf, what would you point to first when you read “is food for”?
+
+If a bird then eats the caterpillar, which animal gets food from that second arrow?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+The nettle. The plant is food for the caterpillar.
+
+</details>
+
+**Explain your thinking**
+
+What new example could you use to test your explanation?
+
+**Try it in a new situation**
+
+An aphid feeds from a bean plant. A ladybird eats the aphid. What goes between the bean plant and the ladybird?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Bean plant, then aphid, then ladybird. The plant feeds the aphid. The aphid is food for the ladybird. Each arrow runs from food to eater.
+
+</details>
+
+What evidence puts this living thing in the middle?
+
+- It feeds from the plant and is eaten by the ladybird
+- It is bigger than every other living thing
+
+<details>
+<summary>Check this step</summary>
+
+It feeds from the plant and is eaten by the ladybird
+
+One arrow is about what the animal eats and the next is about who eats it.
+
+</details>
+
+A snail eats a leaf and a thrush eats the snail. Which arrow points to the snail?
+
+- Leaf to snail
+- Thrush to snail
+
+<details>
+<summary>Check this step</summary>
+
+Leaf to snail
+
+The arrow points from the leaf to its eater.
+
+</details>
+
+<a name="course-ks1-run-a-seedling-investigation"></a>
+## US · California · Run a seedling investigation
+
+Plant growth and fair tests
+
+<a name="course-ks1-run-a-seedling-investigation-lesson-1"></a>
+### 1. Change the water
+
+To find out what water does, compare seedlings that start alike. Keep their light, soil, and pots alike. Give one group water and leave the other group without added water for a short comparison.
+
+**Try it**
+
+Two young bean plants start alike. Which plan tests what water changes?
+
+- Change water and light together
+- Give both plants the same water
+- Keep light the same and change the water
+
+<details>
+<summary>Give me a hint</summary>
+
+Which one thing are we trying to test?
+
+</details>
+
+**Plan a short watering comparison**
+
+Use the paper version first. If an adult helps with real plants, agree when to end the comparison and return them to normal care.
+
+**What you need**
+
+- Two groups of similar seedlings or drawings of two groups
+- Paper and pencil
+
+**Plan and measure**
+
+1. Choose matching containers and decide where both groups will get the same light.
+2. Record how the plants look before changing the watering.
+3. Decide when to record each group. Record what you see separately for each.
+
+Seedling observations
+
+| Group | Start | Later |
+| --- | --- | --- |
+| Water added |  |  |
+| No water added |  |  |
+
+**Explain your evidence**
+
+1. What changes between the groups?
+2. What other things will stay the same?
+
+<details>
+<summary>Check your thinking</summary>
+
+Keep light the same and change the water. That makes the amount of water the difference you planned.
+
+</details>
+
+**Explain your thinking**
+
+What new example could you use to test your explanation?
+
+**Try it in a new situation**
+
+You want to see how watering changes lettuce seedlings. Which should you change, the water or the light?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Change the water. Use the same kind of lettuce and pots, with the same light. Record what changes for both groups at the same times.
+
+</details>
+
+Why should both groups get the same light?
+
+- Equal light guarantees equal growth
+- Only the watering plan should differ
+
+<details>
+<summary>Check this step</summary>
+
+Only the watering plan should differ
+
+Keeping light alike makes the watering comparison easier to interpret.
+
+</details>
+
+One plant gets extra water and a larger pot. What makes this hard to interpret?
+
+- Only one thing changed
+- Two things changed
+
+<details>
+<summary>Check this step</summary>
+
+Two things changed
+
+A difference could be due to the water, the pot, or both.
+
+</details>
+
+<a name="course-ks1-run-a-seedling-investigation-lesson-2"></a>
+### 2. Change the light
+
+A light test compares similar growing seedlings that get more and less light. Keep the water and temperature alike. A change in color or in new leaf growth can tell you something different from height alone.
+
+**Try it**
+
+Two groups of radish seedlings get equal water in the same room. One gets more light. What question does this plan test?
+
+- How light affects seedlings
+- How pot size affects seedlings
+- How water affects seedlings
+
+<details>
+<summary>Give me a hint</summary>
+
+Name what differs between the groups.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+How light affects seedlings. Light is the planned difference between the groups.
+
+</details>
+
+**Explain your thinking**
+
+What new example could you use to test your explanation?
+
+**Try it in a new situation**
+
+Two trays of basil get equal water. One is in brighter light and is also warmer. Which second change should you remove to test light?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Keep the warmth alike and change the light. Record new leaf growth and color in both trays. Do not use stem height alone to decide which group grew well.
+
+</details>
+
+Why keep the temperature alike?
+
+- Warmth and light are always the same thing
+- Warmth could also change growth
+
+<details>
+<summary>Check this step</summary>
+
+Warmth could also change growth
+
+Removing the warmth difference makes it easier to explain what the light did.
+
+</details>
+
+Two groups start with two green leaves. Later one has three green leaves and the other still has two. What should you write?
+
+- Only record the taller stem
+- Record both leaf counts
+
+<details>
+<summary>Check this step</summary>
+
+Record both leaf counts
+
+Recording the same measure for both groups lets someone else check your comparison.
+
+</details>
+
+<a name="course-ks1-run-a-seedling-investigation-lesson-3"></a>
+### 3. Use the plant records
+
+Record what each group looked like at the start and later. Use the same kinds of observations for both groups. A result from one trial gives evidence about that trial. A repeat can check whether the pattern happens again.
+
+**Try it**
+
+In an invented watering test, both groups start with two green leaves. After a week, the watered plants have four green leaves each and the group without added water still has two each. Which group added green leaves?
+
+- Both groups added leaves
+- The group without added water
+- The watered group
+
+<details>
+<summary>Give me a hint</summary>
+
+Compare the start and later counts for each group.
+
+</details>
+
+<details>
+<summary>Why do we need a starting count?</summary>
+
+If two plants finish with four leaves, how could you tell whether both added the same number?
+
+If one started with three leaves and the other with one, how would you compare their changes?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+The watered group. Its count rose from two to four green leaves in this example.
+
+</details>
+
+**Explain your thinking**
+
+What new example could you use to test your explanation?
+
+**Try it in a new situation**
+
+In a new invented light test, both groups start with one green leaf per plant. Later the bright group has three leaves per plant. The low-light group still has one. Which group added leaves?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The bright group added two green leaves per plant. The low-light group’s count stayed at one. Those are results from an invented trial. A real repeat could give the same pattern or a different one.
+
+</details>
+
+Which record supports your answer?
+
+- The bright group went from one leaf to three
+- The bright tray had a longer label
+
+<details>
+<summary>Check this step</summary>
+
+The bright group went from one leaf to three
+
+That count increased by two leaves per plant in the bright group.
+
+</details>
+
+What can you do to check whether the result repeats?
+
+- Claim it will always happen
+- Run the same comparison with more seedlings
+
+<details>
+<summary>Check this step</summary>
+
+Run the same comparison with more seedlings
+
+A repeat can show whether the pattern holds with another group.
 
 </details>
 

@@ -286,7 +286,8 @@
       : due ? due + (due === 1 ? ' question is' : ' questions are') + ' ready.'
       : next ? 'Next review on ' + dateLabel(next[1].due) + '.'
       : 'Try an early science picture, an England or California course question, or check your method in a large-number lesson or Follow water as it changes.';
-    start.hidden = retrying || !due || (active && ready.includes(active));
+    const unfinished = active && ready.includes(active) && get('review-back').hidden;
+    start.hidden = retrying || !due || unfinished;
     start.textContent = active ? 'Next review' : 'Start review';
   }
   function restore(saved) {
