@@ -9262,7 +9262,7 @@ function inquiryPractice(steps,input,last) {
   const index = steps.findIndex(step => last.endsWith(step.prompt));
   if (index < 0) return;
   const step = steps[index];
-  const retry = clue => ({text:clue+' '+step.prompt});
+  const retry = (clue,practiceDraft) => ({text:clue+' '+step.prompt,practiceDraft});
   const text = input.trim().toLowerCase().replaceAll('’',"'");
   if (nextHintRequest.test(text) || bareHintRequest.test(text)) return retry(step.clue);
   const value = numericForm(text.replace(/[.!]+$/,'').replace(/^(?:i got |i think (?:it is |it's )?)/,''))
@@ -9279,14 +9279,22 @@ function inquiryPractice(steps,input,last) {
   if (division) return retry(step.retry?.[division[1]+'/'+numericForm(division[2])] ?? step.clue);
   const match = value.match(/^(\d{1,4}(?:\.\d{1,3})?)(?: *([a-z]+(?:[ /][a-z]+)*))?$/);
   if (!match) {
+    if (/^\d{1,4}\.\d{1,3}(?:[;,]?\s+|[;,])\d/.test(value)) {
+      const clue = 'The decimal has separated digits. If you meant one number, check the digits and enter it together.';
+      return retry(clue,clue);
+    }
     if (/^\d|^(?:is it|could it be|maybe)\b/.test(value)) return retry('Share one value when you are ready to check it.');
     return;
   }
-  if (match[2] && !step.units?.includes(match[2])) return retry(step.clue);
+  const practiceDraft = 'Check the number and unit in your draft before pressing Ask.';
+  if (match[2] && !step.units?.includes(match[2])) {
+    const clue = 'Check that the unit matches the question.';
+    return retry(clue,clue);
+  }
   const answer = Number(match[1]);
-  if (answer !== step.answer) return retry(step.retry?.[answer] ?? step.clue);
+  if (answer !== step.answer) return retry(step.retry?.[answer] ?? step.clue,practiceDraft);
   const next = steps[index+1];
-  return {text:step.worked+(next ? ' '+next.prompt : '')};
+  return {text:step.worked+(next ? ' '+next.prompt : ''),practiceDraft};
 }
 // A full equation or expression in the active lesson is a request to check
 // the work. Neither a rough transcript nor a correct result is a review grade.
@@ -12949,6 +12957,7 @@ const studioBoard = (() => {
     const inquiryAction = lessonInquiryAction(input);
     if (inquiryAction) return {choice:'',request:inquiryAction[0]};
     const lessonHelp = currentLessonInquiry(input);
+    if (lessonHelp?.practiceDraft) return {practiceDraft:lessonHelp.practiceDraft};
     if (lessonHelp) return {choice:'',request:lessonHelp.example ? 'Try a smaller algebra example' :
       lessonHelp.algebra ? 'Check this algebra step' : 'Explore this idea'};
     if (transferPredictionRequest(input)) return {choice:'',request:'Test a prediction'};
@@ -14967,7 +14976,7 @@ const studioTeacherArt = (() => {
     const note = id('spoken-match');
     const tutorDraft = turn?.scope === 'tutor' && !id('tutor-question').value ?
       window.studioReplyDraft(draft.value.trim()) : undefined;
-    const method = turn?.reply || tutorDraft?.request ? tutorDraft : undefined;
+    const method = turn?.reply || tutorDraft?.request || tutorDraft?.practiceDraft ? tutorDraft : undefined;
     const suggestion = currentQuestionSuggestion();
     showQuestionSuggestion(id('spoken-question-edit'),suggestion);
     note.hidden = !recall && method === undefined;
@@ -14980,7 +14989,7 @@ const studioTeacherArt = (() => {
       'No clear match. Check the number and unit, or choose a replacement below the draft.' :
       'No clear match. Edit the words to say “option two”, for example, or cancel and choose on screen.';
     if (method !== undefined) {
-      note.textContent = method.evidence ? 'Check your explanation before pressing Ask.' :
+      note.textContent = method.practiceDraft ?? (method.evidence ? 'Check your explanation before pressing Ask.' :
         method.equation ? 'Check the numbers and signs in your calculation before pressing Ask.' :
         method.asking && suggestion ?
         'Check the suggested wording or edit your question before pressing Ask.' :
@@ -14994,7 +15003,7 @@ const studioTeacherArt = (() => {
         method.choice ? 'This reply selects “' + method.choice + '”. Check it before pressing Ask.' :
         turn.tts && id('teacher-decisions').querySelector('[data-spoken-choice][data-discuss]') ?
         'No single choice matched. Hear each option below. Choose its words to edit your draft.' :
-        'No single choice matched. You can edit your words, pick a replacement or ask for a hint.';
+        'No single choice matched. You can edit your words, pick a replacement or ask for a hint.');
     }
     if (method && !method.asking && !method.choice && /^\d-\d-\d[.!?]?$/.test(draft.value.trim()) &&
         id('tutor-answer').hasAttribute('data-number-practice') &&

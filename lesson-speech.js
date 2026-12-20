@@ -110,7 +110,7 @@
     const note = id('spoken-match');
     const tutorDraft = turn?.scope === 'tutor' && !id('tutor-question').value ?
       window.studioReplyDraft(draft.value.trim()) : undefined;
-    const method = turn?.reply || tutorDraft?.request ? tutorDraft : undefined;
+    const method = turn?.reply || tutorDraft?.request || tutorDraft?.practiceDraft ? tutorDraft : undefined;
     const suggestion = currentQuestionSuggestion();
     showQuestionSuggestion(id('spoken-question-edit'),suggestion);
     note.hidden = !recall && method === undefined;
@@ -123,7 +123,7 @@
       'No clear match. Check the number and unit, or choose a replacement below the draft.' :
       'No clear match. Edit the words to say “option two”, for example, or cancel and choose on screen.';
     if (method !== undefined) {
-      note.textContent = method.evidence ? 'Check your explanation before pressing Ask.' :
+      note.textContent = method.practiceDraft ?? (method.evidence ? 'Check your explanation before pressing Ask.' :
         method.equation ? 'Check the numbers and signs in your calculation before pressing Ask.' :
         method.asking && suggestion ?
         'Check the suggested wording or edit your question before pressing Ask.' :
@@ -137,7 +137,7 @@
         method.choice ? 'This reply selects “' + method.choice + '”. Check it before pressing Ask.' :
         turn.tts && id('teacher-decisions').querySelector('[data-spoken-choice][data-discuss]') ?
         'No single choice matched. Hear each option below. Choose its words to edit your draft.' :
-        'No single choice matched. You can edit your words, pick a replacement or ask for a hint.';
+        'No single choice matched. You can edit your words, pick a replacement or ask for a hint.');
     }
     if (method && !method.asking && !method.choice && /^\d-\d-\d[.!?]?$/.test(draft.value.trim()) &&
         id('tutor-answer').hasAttribute('data-number-practice') &&

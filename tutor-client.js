@@ -1318,6 +1318,7 @@
     const inquiryAction = lessonInquiryAction(input);
     if (inquiryAction) return {choice:'',request:inquiryAction[0]};
     const lessonHelp = currentLessonInquiry(input);
+    if (lessonHelp?.practiceDraft) return {practiceDraft:lessonHelp.practiceDraft};
     if (lessonHelp) return {choice:'',request:lessonHelp.example ? 'Try a smaller algebra example' :
       lessonHelp.algebra ? 'Check this algebra step' : 'Explore this idea'};
     if (transferPredictionRequest(input)) return {choice:'',request:'Test a prediction'};

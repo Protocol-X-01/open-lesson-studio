@@ -294,7 +294,7 @@ function inquiryPractice(steps,input,last) {
   const index = steps.findIndex(step => last.endsWith(step.prompt));
   if (index < 0) return;
   const step = steps[index];
-  const retry = clue => ({text:clue+' '+step.prompt});
+  const retry = (clue,practiceDraft) => ({text:clue+' '+step.prompt,practiceDraft});
   const text = input.trim().toLowerCase().replaceAll('’',"'");
   if (nextHintRequest.test(text) || bareHintRequest.test(text)) return retry(step.clue);
   const value = numericForm(text.replace(/[.!]+$/,'').replace(/^(?:i got |i think (?:it is |it's )?)/,''))
@@ -311,14 +311,22 @@ function inquiryPractice(steps,input,last) {
   if (division) return retry(step.retry?.[division[1]+'/'+numericForm(division[2])] ?? step.clue);
   const match = value.match(/^(\d{1,4}(?:\.\d{1,3})?)(?: *([a-z]+(?:[ /][a-z]+)*))?$/);
   if (!match) {
+    if (/^\d{1,4}\.\d{1,3}(?:[;,]?\s+|[;,])\d/.test(value)) {
+      const clue = 'The decimal has separated digits. If you meant one number, check the digits and enter it together.';
+      return retry(clue,clue);
+    }
     if (/^\d|^(?:is it|could it be|maybe)\b/.test(value)) return retry('Share one value when you are ready to check it.');
     return;
   }
-  if (match[2] && !step.units?.includes(match[2])) return retry(step.clue);
+  const practiceDraft = 'Check the number and unit in your draft before pressing Ask.';
+  if (match[2] && !step.units?.includes(match[2])) {
+    const clue = 'Check that the unit matches the question.';
+    return retry(clue,clue);
+  }
   const answer = Number(match[1]);
-  if (answer !== step.answer) return retry(step.retry?.[answer] ?? step.clue);
+  if (answer !== step.answer) return retry(step.retry?.[answer] ?? step.clue,practiceDraft);
   const next = steps[index+1];
-  return {text:step.worked+(next ? ' '+next.prompt : '')};
+  return {text:step.worked+(next ? ' '+next.prompt : ''),practiceDraft};
 }
 // A full equation or expression in the active lesson is a request to check
 // the work. Neither a rough transcript nor a correct result is a review grade.

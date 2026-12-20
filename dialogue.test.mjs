@@ -1867,7 +1867,14 @@ test('both physics investigations coach uncertainty without revealing an unfinis
       for (const [index,step] of practice.entries()) {
         assert.equal(ask('Is it '+correct[index]+'?',previous),
           'Share one value when you are ready to check it. '+step.prompt);
-        assert.equal(ask(step.answer+' liters',previous),step.clue+' '+step.prompt);
+        assert.equal(ask(step.answer+' liters',previous),'Check that the unit matches the question. '+step.prompt);
+        const preview = text => reply.lessonInquiry(lesson,text,previous,teacher)?.practiceDraft;
+        assert.match(preview('0.2 8 amps'),/^The decimal has separated digits/);
+        assert.match(preview('0.2 8A.'),/^The decimal has separated digits/);
+        assert.match(preview('0.1, 6 kilogram meters per second.'),/^The decimal has separated digits/);
+        assert.equal(preview('0.03 ampers'),'Check that the unit matches the question.');
+        assert.equal(preview(correct[index]),preview(wrong[index]));
+        assert.match(preview(correct[index]),/^Check the number and unit/);
         const hint = ask(wrong[index],previous);
         assert.ok(Object.values(step.retry).some(clue => hint === clue+' '+step.prompt));
         assert.ok(!hint.includes(step.worked));

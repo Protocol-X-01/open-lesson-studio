@@ -40,4 +40,28 @@ The earlier classroom offered a numerical follow-up in neither investigation wit
 
 Both rebuilt archives passed the 48 teacher-and-lesson journeys at 320 CSS pixels. All eight teachers offered these follow-ups in both courses. The checks covered wrong units, mistaken calculations, typed and spoken-form decimals, and a tentative question. Separate browser runs seeded a seven-day review interval and verified that opening and completing the extra practice kept its date, interval and variant intact. An exact arithmetic check verified the authored values. A loopback server fixture received one independent question while all 128 submitted practice cases were answered by the written lesson. This test used supplied transcript wording and a test model endpoint. The Android and human evaluation records apply to the earlier builds they name.
 
-The [download comparison](browser-rights-9660294.json) pins this classroom revision and both archives. Both lessons and three source entries changed. All bundled recordings matched the earlier rehearsal.
+The [download comparison](browser-rights-9660294.json) pins the baseline classroom and both archives. Both lessons and three source entries changed in that build. All bundled recordings matched the earlier rehearsal.
+
+### Correcting a spoken number
+
+Four synthetic microphone recordings used the pinned Kokoro voices and Whisper Tiny English transcription in Chromium at 320 CSS pixels. The baseline accepted none of the four recognised drafts. All four attempts held the calculation open. Three drafts split digits and one misspelled the unit.
+
+| Calculation | Baseline draft | Learner's edit |
+| --- | --- | --- |
+| Circuit current | `0.2 8 amps` | `0.28 A` |
+| Circuit comparison bound | `0.03 ampers` | `0.03 A` |
+| Size of the momentum decrease | `0.3, 0 kilograms meters per second.` | `0.30 kg m/s` |
+| Momentum comparison bound | `0.1, 6 kilogram meters per second.` | `0.16 kg m/s` |
+
+The draft now identifies separated decimal digits or a unit mismatch. Its format prompt gives no feedback about whether the value is correct. Learners can edit the draft and choose **Use these words**, then **Ask**. Only Ask checks the value. The ordinary lesson clue still applies to a well-formed but incorrect result.
+
+With the rebuilt spoken download, all four recognised drafts remained editable. All four corrected replies reached the worked explanation after Ask. The teacher read-aloud entered playback when requested. Returning to the original method retained the choice order and seeded review date, interval and variant. The browser sent only the loopback speech transcription and narration requests for each conversation.
+
+From the rebuilt standalone download, all eight teachers in both courses kept a split decimal on the same question and accepted a corrected typed value at both steps. Chromium ran these 32 checks offline without an HTTP request. All 214 Node tests passed. These checks used synthetic speech. Human speech, pronunciation quality and the Android build require separate evaluation.
+
+| Verified download | SHA-256 |
+| --- | --- |
+| `Spoken-Classroom.zip` | `a533f61371ea4baf85394f62068b5283263764de9c4a14a98f6e19add79716af` |
+| `Open-Lesson-Studio-offline.zip` | `328efc4b8cbff3d8e1d368a75483d459a22b870b65757be64dd7ed0c67b675be` |
+
+Compared with the baseline downloads, the standalone HTML and the spoken HTML and dialogue source changed. All 1,286 bundled MP3s match byte for byte.
