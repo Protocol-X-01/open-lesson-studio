@@ -45,6 +45,11 @@ with tempfile.TemporaryDirectory() as directory, sync_playwright() as pw:
     browser = pw.chromium.launch(executable_path=shutil.which('chromium'),args=flags)
     page = browser.new_page(viewport={'width':320,'height':740},offline=not args.port,reduced_motion='reduce')
     page.add_init_script("""window.rhythmStarts = [];
+        const resume = AudioContext.prototype.resume;
+        AudioContext.prototype.resume = function () {
+          if (window.blockRhythmAudio) return new Promise(() => {});
+          return resume.call(this);
+        };
         const createOscillator = AudioContext.prototype.createOscillator;
         AudioContext.prototype.createOscillator = function () {
           const tone = createOscillator.call(this);
@@ -108,24 +113,32 @@ with tempfile.TemporaryDirectory() as directory, sync_playwright() as pw:
                 assert page.get_by_role('group', name=spoken, exact=True).count() == 1
                 page.evaluate("""() => {
                   window.beatsSeen = [];
+                  window.sketchBeats = [];
                   new MutationObserver(records => {
                     for (const {target} of records) {
-                      if (target.hasAttribute('aria-current')) beatsSeen.push(target.textContent);
+                      if (!target.hasAttribute('aria-current')) continue;
+                      beatsSeen.push(target.textContent);
+                      const cells = [...document.querySelectorAll('#puzzle-sketch rect')];
+                      sketchBeats.push(cells.findIndex(cell => cell.getAttribute('fill') === '#ffcc68') + 1);
                     }
                   }).observe(document.querySelector('#beat-pattern'), {
                     attributes: true, subtree: true, attributeFilter: ['aria-current']
                   });
                 }""")
+                board_play = page.locator('#puzzle-play-rhythm')
                 page.evaluate('rhythmStarts.length = 0')
-                page.locator('#play-rhythm').press('Enter')
+                board_play.click()
+                assert page.inner_text('#play-rhythm') == board_play.inner_text() == 'Stop rhythm'
                 page.wait_for_function('rhythmStarts.length === 3')
                 times = page.evaluate('rhythmStarts')
                 assert [round(t - times[0],2) for t in times] == [0,.96,2.4], times
                 page.wait_for_function("document.querySelector('#play-rhythm').textContent === 'Play rhythm'")
                 assert page.evaluate('beatsSeen') == [
                     '1 Tap', '2 Rest', '3 Tap', '4 Rest', '5 Rest', '6 Tap']
+                assert page.evaluate('sketchBeats') == [1,2,3,4,5,6]
                 assert not page.locator('#beat-pattern [aria-current]').count()
                 assert initial == observation.inner_text()
+                assert before == page.inner_html('#puzzle-sketch')
                 assert page.get_by_role('group', name=spoken, exact=True).count() == 1
                 page.locator('#play-rhythm').press('Enter')
                 page.wait_for_selector('#beat-pattern [aria-current]')
@@ -139,6 +152,20 @@ with tempfile.TemporaryDirectory() as directory, sync_playwright() as pw:
                 assert page.evaluate('rhythmStarts.length') == 1
                 act('a')
                 page.wait_for_function('rhythmStarts.length === 2')
+                manual_drawing = page.inner_html('#puzzle-sketch')
+                manual_observation = observation.inner_text()
+                page.evaluate("""() => {
+                  blockRhythmAudio = true;
+                  rhythmStarts.length = beatsSeen.length = sketchBeats.length = 0;
+                }""")
+                board_play.press('Enter')
+                page.wait_for_function("window.beatsSeen.length === 6")
+                page.wait_for_function("document.querySelector('#puzzle-play-rhythm').textContent === 'Play rhythm'")
+                assert page.evaluate('rhythmStarts') == []
+                assert page.evaluate('sketchBeats') == [1,2,3,4,5,6]
+                assert page.inner_html('#puzzle-sketch') == manual_drawing
+                assert observation.inner_text() == manual_observation
+                page.evaluate('window.blockRhythmAudio = false')
                 act('reset')
             if args.port and name=='Daniel' and index==0:
                 page.click('[data-speak-answer=tutor]')

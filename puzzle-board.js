@@ -18,7 +18,7 @@ const studioBoard = (() => {
     const word = bit => bit === '1' ? 'tap' : 'rest';
     return {
       title: countTaps ? 'Mark each tap' : 'Trace the beat',
-      guide: 'Move one beat at a time. A dot marks a tap and a dash marks a rest. Keep time through the rests.',
+      guide: 'Follow the whole rhythm or move one beat at a time. Tap on a dot and keep time silently on a dash.',
       beats,
       actions: ['Next beat','Previous beat'],
       ask: n => n===beats.length ? (countTaps ? 'Which marks belong in your total?' : 'Where did you keep time without tapping?') :
@@ -183,10 +183,16 @@ const studioBoard = (() => {
   }
 
   let tool, state, key, explored;
+  function drawSketch(drawing) {
+    el('sketch').innerHTML = '<svg viewBox="0 0 320 140" focusable="false">' + drawing + '</svg>';
+  }
   function render(ask) {
     const [drawing,description] = tool.draw(...state);
-    el('sketch').innerHTML = '<svg viewBox="0 0 320 140" focusable="false">' + drawing + '</svg>';
+    drawSketch(drawing);
     el('observation').textContent = description + (ask ? ' ' + tool.ask(...state) : '');
+  }
+  function previewBeat(beat) {
+    if (tool?.beats) drawSketch(tool.draw(beat ?? state[0])[0]);
   }
   function change(action) {
     document.dispatchEvent(new Event('studio:drawing-change'));
@@ -223,6 +229,7 @@ const studioBoard = (() => {
     el('guide').textContent = tool.guide;
     el('a').textContent = tool.actions[0];
     el('b').textContent = tool.actions[1];
+    el('play-rhythm').hidden = !tool.beats;
     explored = restore && previous.explored;
     render(explored);
     board.hidden = false;
@@ -251,5 +258,5 @@ const studioBoard = (() => {
     if (!board.open) document.dispatchEvent(new Event('studio:drawing-change'));
     else if (!board.hidden) document.dispatchEvent(new Event('studio:drawing-open'));
   };
-  return {start,clear,command,snapshot:() => tool && {key,state,explored,open:board.open}};
+  return {start,clear,command,previewBeat,snapshot:() => tool && {key,state,explored,open:board.open}};
 })();
