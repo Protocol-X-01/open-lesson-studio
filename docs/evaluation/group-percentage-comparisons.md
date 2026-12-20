@@ -35,3 +35,7 @@ Both downloads passed Robin’s route on a physical Android 15 handset with 4 KB
 | --- | --- |
 | Open-Lesson-Studio-offline.zip | `02e1d9d008394d914fbfc96b19949673ab27790d453cf63248aa1da022f93948` |
 | Spoken-Classroom.zip | `16c62c7a807fd40e4c999d6af040841bc02fd533296665a3f2b1830b57f13e8c` |
+
+### Spoken positions and editable replies
+
+At `5ee31fd`, Read aloud gives each option its own position. The three rates are read as “First. 80%”, “Second. 70%”, and “Third. 90%”. The microphone dialog opens as **Speak a reply** at this point and puts the transcript in the editable question field. A browser rehearsal supplied a synthetic “Third” transcript and checked that both recording and **Add to reply** preserved the exercise. **Ask** then elicited the clue about using only one group. The [voice regression](../../tools/check-device-voice.py) checks the requested utterances and confirmation flow. It uses a controlled transcript and device voice stub.

@@ -35,6 +35,12 @@ def puzzle(url):
     page.click('#teacher-game')
 
 
+def combined_rate():
+    page.fill('#tutor-question', 'Group A got 8 correct out of 10. Group B got 18 correct out of 30. What percentage were correct overall?')
+    page.locator('#ask-tutor').click()
+    page.get_by_role('button', name='Try a new combined rate', exact=True).click()
+
+
 with sync_playwright() as pw:
     browser = pw.chromium.launch(executable_path=shutil.which('chromium'),
                                  args=['--use-fake-device-for-media-stream','--use-fake-ui-for-media-stream'])
@@ -94,15 +100,15 @@ with sync_playwright() as pw:
         assert js(f'calls.length===1 && calls[0].voice==={voice}')
         button.click()
     print('England and California used their own installed accents and skipped the other accent.')
-    page.fill('#tutor-question', 'Group A got 8 correct out of 10. Group B got 18 correct out of 30. What percentage were correct overall?')
-    page.locator('#ask-tutor').click()
-    page.get_by_role('button', name='Try a new combined rate', exact=True).click()
+    combined_rate()
     js('change([offline]); calls.length = 0')
     button.click()
     js('for (let i = 0; i < calls.length; i++) calls[i].onend()')
     assert status.inner_text() == 'Finished reading.'
     assert js('calls.slice(1, 4).map(c => c.text)') == ['First. 80%', 'Second. 70%', 'Third. 90%']
-    page.click('[data-speak-answer=tutor]')
+    # A file download hides microphone entry. Invoke the dialog to check how
+    # it describes these choices when a local speech service exposes it.
+    page.locator('[data-speak-answer=tutor]').evaluate('button => button.click()')
     assert page.locator('#spoken-answer-title').inner_text() == 'Speak a reply'
     assert page.locator('#spoken-accept-label').inner_text() == 'Add to reply'
     page.keyboard.press('Escape')
@@ -139,6 +145,26 @@ with sync_playwright() as pw:
         page.wait_for_function("document.querySelector('#spoken-status').innerText.includes('unavailable')",timeout=5000)
         assert not js('calls.length')
         print('Synthetic transcript stayed out of device speech when replay failed.')
+        page.keyboard.press('Escape')
+        combined_rate()
+        original_prompt = page.inner_text('#tutor-answer')
+        page.unroute('**/api/speech/transcribe')
+        page.route('**/api/speech/transcribe', lambda route: route.fulfill(json={'text':'Third'}))
+        page.click('[data-speak-answer=tutor]')
+        page.locator('#mic-start').click()
+        page.wait_for_selector('#mic-finish')
+        page.wait_for_timeout(1200)
+        page.locator('#mic-finish').click()
+        page.wait_for_selector('#spoken-use')
+        assert page.input_value('#spoken-draft') == 'Third'
+        assert '90%' in page.inner_text('#spoken-match')
+        assert page.inner_text('#tutor-answer') == original_prompt
+        page.locator('#spoken-use').click()
+        assert page.input_value('#tutor-question') == 'Third'
+        assert page.inner_text('#tutor-answer') == original_prompt
+        page.locator('#ask-tutor').click()
+        assert 'Which answers come from the other group' in page.inner_text('#tutor-answer')
+        print('A synthetic third-choice transcript stayed editable until Ask and received its own clue.')
     assert not errors, errors
     browser.close()
 
