@@ -1,5 +1,7 @@
 # Android rehearsals
 
+The `4fd935f` rehearsal covers reproducible unsigned packages and both regional uncertainty calculations on an offline 16 KB Android emulator. [Uncertainty calculations rehearsal](uncertainty-4fd935f.md)
+
 The `1424bb7` rehearsal covers reproducible unsigned packages, offline circuits and momentum lessons, and both regional physics workbooks. [Upper-secondary physics rehearsal](physics-1424bb7.md)
 
 The `81cb62d` rehearsal covers reproducible unsigned packages and the England and California maths claim checks on offline 16 KB Android emulators. [Maths predictions and workbook printing](maths-81cb62d.md)
