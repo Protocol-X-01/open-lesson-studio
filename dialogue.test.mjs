@@ -79,7 +79,7 @@ test('explained answers get a method check without endorsement or a leaked solut
 
 test('targeted transfer clues require a whole attempt and keep the next question open', () => {
   const numeric = lessons.filter(l => l.coach.transferAnswers);
-  assert.equal(numeric.length,21);
+  assert.equal(numeric.length,27);
   for (const lesson of numeric) {
     const {coach} = lesson;
     const previous = {answer:coach.transfer};
@@ -628,7 +628,7 @@ test('each guided decision has a distinct follow-up without the answer label or 
       prompts.add(text);
     }
   }
-  assert.equal(prompts.size,344);
+  assert.equal(prompts.size,356);
 });
 
 async function scienceCases(stage) {
@@ -1134,7 +1134,7 @@ test('a wrong choice with a reason keeps the specific clue without endorsing the
       }
     }
   }
-  assert.deepEqual([originals,variations],[288,93]);
+  assert.deepEqual([originals,variations],[288,128]);
   assert.match(reply(box,'12 cubic inches because 5 + 4 = 12','auto'),/unequal/);
   assert.equal(reply(box,'Twelve cubic inches because I measured the base','auto'),
     'Try again. '+box.coach.retry['12 cubic inches']);
@@ -1160,7 +1160,7 @@ test('transfer challenges keep the misconception and accept revisions without le
         assert.ok(!retry.rethink.toLowerCase().includes(answer.toLowerCase()),lesson.title);
     }
   }
-  assert.equal(probes,126);
+  assert.equal(probes,162);
 });
 
 test('computing inquiries use a second analogy only in context and return to reasoning', () => {

@@ -36,6 +36,56 @@
           },
           "transfer": "A second fair spinner has ten equal sectors. Four say rain, one says sun and five say cloud. Find the chance of sun or cloud and explain.",
           "transferHint": "Count both named labels among the ten equal sectors.",
+          "transferAnswers": [
+            "6/10",
+            "3/5",
+            "0.6",
+            "60%",
+            "60 percent",
+            "six tenths",
+            "three fifths",
+            "6 out of 10",
+            "six out of ten",
+            "3 out of 5",
+            "three out of five"
+          ],
+          "transferRetry": [
+            {
+              "values": [
+                "4/10",
+                "2/5",
+                "40%",
+                "four tenths",
+                "two fifths"
+              ],
+              "feedback": "Which label did the question leave out? Compare that group with the group you were asked to count.",
+              "rethink": "Cover every sector labelled rain. Which labels are still visible?"
+            },
+            {
+              "values": [
+                "2/3",
+                "two thirds"
+              ],
+              "feedback": "Does every label cover the same number of equal sectors?",
+              "rethink": "Compare the area of the sun label with the area of the cloud label. Should the label names get equal weight?"
+            }
+          ],
+          "reasoningStep": {
+            "prompt": "What should each chance count give equal weight to?",
+            "answer": "Each equal sector",
+            "alternative": "Each different label",
+            "clue": "Imagine the same label printed on two sectors.",
+            "reason": "Each equal sector has the same chance when the spinner is fair. A repeated label is counted once for each sector that carries it.",
+            "countercheck": "What would happen to the count if a label were printed on another equal sector?"
+          },
+          "transferMethod": {
+            "prompt": "Keep the sectors equal. If a rain sector is relabelled sun, how does the chance of sun or cloud change?",
+            "answer": "It increases",
+            "alternative": "It stays the same",
+            "clue": "Compare the selected group before and after changing the label.",
+            "reason": "The total number of sectors stays fixed and the selected group gains a sector.",
+            "countercheck": "Does relabelling move a sector into or out of the group you are counting?"
+          },
           "worked": "Sun or cloud occupies one plus five sectors, so the chance is six tenths, or three fifths. The rain sectors are the four remaining sectors.",
           "method": {
             "prompt": "What should go below the fraction bar when counting equal spinner sectors?",
@@ -230,6 +280,53 @@
           },
           "transfer": "In a class of thirty, fourteen pupils cycle, eleven walk and four do both in a typical week. A pupil is selected at random from the class. Find the chance that they do at least one of those things.",
           "transferHint": "Count the distinct pupils who do at least one, then compare with the full class.",
+          "transferAnswers": [
+            "21/30",
+            "7/10",
+            "0.7",
+            "70%",
+            "70 percent",
+            "seven tenths",
+            "twenty-one out of thirty",
+            "21 out of 30",
+            "7 out of 10",
+            "seven out of ten"
+          ],
+          "transferRetry": [
+            {
+              "values": [
+                "25/30",
+                "5/6",
+                "five sixths"
+              ],
+              "feedback": "Look at the pupils who do both. How many times does adding the two group counts include each of them?",
+              "rethink": "Sketch two overlapping circles. Point to the part you count when you name each group in turn."
+            },
+            {
+              "values": [
+                "17/30",
+                "seventeen thirtieths"
+              ],
+              "feedback": "Does the question exclude pupils who do both, or include them?",
+              "rethink": "Imagine a pupil cycles on Monday and walks on Tuesday. Should that pupil be in the group you count?"
+            }
+          ],
+          "reasoningStep": {
+            "prompt": "When you combine the two group counts, how should you adjust for pupils who do both?",
+            "answer": "Remove one extra count for each pupil who does both",
+            "alternative": "Remove both counts for each pupil who does both",
+            "clue": "Each pupil in the combined group needs one place in the count.",
+            "reason": "The two separate totals count each overlapping pupil twice. Removing one extra count leaves that pupil included once.",
+            "countercheck": "If one pupil is recorded twice, how many entries must go to leave one?"
+          },
+          "transferMethod": {
+            "prompt": "With class size and both group totals fixed, what happens if more pupils belong to both groups?",
+            "answer": "Fewer distinct pupils belong to the combined group",
+            "alternative": "More distinct pupils belong to the combined group",
+            "clue": "Compare the number of repeated entries.",
+            "reason": "A larger overlap means more entries are repeats. The same two totals cover fewer distinct pupils.",
+            "countercheck": "Imagine the smaller circle moves entirely inside the bigger circle. How many unique pupils can the smaller circle add?"
+          },
           "worked": "Fourteen plus eleven minus four gives twenty-one distinct pupils. The chance is twenty-one out of thirty, or seven tenths.",
           "method": {
             "prompt": "Why subtract the overlap once when adding the two group sizes?",
@@ -414,6 +511,50 @@
           },
           "transfer": "A coin lands heads 9 times in 10 tosses, then 18 times in the next 40. What is the combined relative frequency, and does it alone prove the coin is biased?",
           "transferHint": "Use every toss in the denominator and consider what variation can do.",
+          "transferAnswers": [
+            "27/50",
+            "0.54",
+            "54%",
+            "54 percent",
+            "twenty-seven fiftieths",
+            "twenty-seven out of fifty",
+            "27 out of 50"
+          ],
+          "transferRetry": [
+            {
+              "values": [
+                "27/40",
+                "twenty-seven fortieths"
+              ],
+              "feedback": "Does your count of heads use the same batches as your total toss count?",
+              "rethink": "Write each batch as a head count beside its toss count. Which totals come from those same two rows?"
+            },
+            {
+              "values": [
+                "0.675",
+                "67.5%",
+                "67.5 percent"
+              ],
+              "feedback": "An average of two batch rates gives each batch equal influence. Did both batches contain equally many tosses?",
+              "rethink": "Imagine every toss gets a mark. Would the shorter row get as many marks as the longer one?"
+            }
+          ],
+          "reasoningStep": {
+            "prompt": "How can you combine batches of different sizes?",
+            "answer": "Combine the head counts and the toss counts separately",
+            "alternative": "Give the two batch percentages the same weight",
+            "clue": "Give each toss the same influence on the pooled frequency.",
+            "reason": "Adding the counts and totals separately gives one head count for all tosses. An equal average of batch rates would give the shorter batch too much weight.",
+            "countercheck": "If one batch had one toss and the other had twenty, should their rates count equally?"
+          },
+          "transferMethod": {
+            "prompt": "Does this combined relative frequency on its own prove the coin is biased?",
+            "answer": "It could be ordinary variation in a finite run",
+            "alternative": "It proves the coin is biased because it differs from one half",
+            "clue": "Think about how many different runs could occur with a fair coin.",
+            "reason": "Even a fair coin can produce a frequency above or below one half in a finite run. Evidence about bias needs a comparison with what the fair model can plausibly produce.",
+            "countercheck": "Could a fair coin give more heads than tails in ten tosses?"
+          },
           "worked": "Twenty-seven heads occurred in fifty tosses, giving twenty-seven fiftieths. These observations alone do not prove bias.",
           "method": {
             "prompt": "How do you combine batches of different sizes?",
@@ -609,6 +750,53 @@
           },
           "transfer": "A different cup lands open end down 9 times in 30 drops. Use that sample to estimate the chance and predict about how many in 60 drops.",
           "transferHint": "Keep the recorded count separate from the total, then scale the trial count.",
+          "transferAnswers": [
+            "18",
+            "18 landings",
+            "18 drops",
+            "18 times",
+            "about 18",
+            "about 18 landings",
+            "about eighteen"
+          ],
+          "transferRetry": [
+            {
+              "values": [
+                "9",
+                "9 landings",
+                "9 drops",
+                "9 times"
+              ],
+              "feedback": "That is the observed count from the earlier sample. Does the new batch have the same number of drops?",
+              "rethink": "Imagine putting two groups of thirty side by side. How many groups does the prediction cover?"
+            },
+            {
+              "values": [
+                "30",
+                "30 landings",
+                "30 drops",
+                "30 times"
+              ],
+              "feedback": "Separate the total drop count from the count that landed open end down.",
+              "rethink": "Label two boxes “every drop” and “open-end-down drops”. Where does the earlier tally put thirty?"
+            }
+          ],
+          "reasoningStep": {
+            "prompt": "How should the sample estimate enter the prediction for sixty drops?",
+            "answer": "Apply the fraction of open-end-down drops to the new total",
+            "alternative": "Use the recorded count again without changing it",
+            "clue": "Compare the size of the sample with the size of the proposed batch.",
+            "reason": "The observed fraction estimates a rate per drop. Applying that rate to a new total gives an expected count.",
+            "countercheck": "If the rate stays the same and you double the number of drops, what happens to the predicted count?"
+          },
+          "transferMethod": {
+            "prompt": "If we run sixty comparable drops, what does the prediction tell us?",
+            "answer": "It is an estimate and the actual count can vary",
+            "alternative": "It is the exact count the batch must produce",
+            "clue": "Picture two short batches using the same cup and procedure.",
+            "reason": "A sample-based rate gives an approximate expectation. A new run can differ through chance, and the estimate itself can change with more data.",
+            "countercheck": "Could two batches with the same setup have different open-end-down counts?"
+          },
           "worked": "Nine thirtieths is three tenths. In sixty comparable drops, that estimate predicts about eighteen open-end-down landings, with variation expected.",
           "method": {
             "prompt": "Which information determines an estimate from this cup experiment?",
@@ -791,9 +979,51 @@
             ],
             "meaning": "A sample space lists the possible outcomes. An ordered pair identifies both results and which spinner gave each one."
           },
-          "transfer": "A fair spinner has A and B on equal halves. Another fair spinner has 1, 2 and 3 on equal thirds. The spins are independent. What is the chance of A with an odd number?",
+          "transfer": "A fair spinner has A and B on equal halves. Another fair spinner has 1 through 5 on equal sectors. The spins are independent. What is the chance of A with an odd number?",
           "transferHint": "List outcomes with the letter first. Count the ones that include A and an odd number.",
-          "worked": "A1 and A3 match. There are six equally likely letter-number pairs, so two sixths is one third.",
+          "transferAnswers": [
+            "3/10",
+            "0.3",
+            "30%",
+            "30 percent",
+            "three tenths",
+            "three out of ten"
+          ],
+          "transferRetry": [
+            {
+              "values": [
+                "3/5",
+                "three fifths"
+              ],
+              "feedback": "Does your counting include both possible letters on the first spinner?",
+              "rethink": "Draw a row for A and a row for B. Which rows belong in the complete outcome table?"
+            },
+            {
+              "values": [
+                "1/10",
+                "one tenth"
+              ],
+              "feedback": "How many odd labels could appear alongside A?",
+              "rethink": "Read each number in order. Which ones leave a remainder after grouping by twos?"
+            }
+          ],
+          "reasoningStep": {
+            "prompt": "What belongs in the full set of equally likely outcomes?",
+            "answer": "Every letter paired with every number",
+            "alternative": "The letters and numbers in one list without pairing",
+            "clue": "One trial gives a letter and a number together.",
+            "reason": "The spins are independent and each spinner has equal sectors, so every ordered letter-number pair has the same probability.",
+            "countercheck": "Would the single entry B tell you what the number spinner did?"
+          },
+          "transferMethod": {
+            "prompt": "If the first spinner gains an equally sized C section and the number spinner stays the same, what changes?",
+            "answer": "The same qualifying pairs are a smaller fraction of the outcomes",
+            "alternative": "The same qualifying pairs are a larger fraction of the outcomes",
+            "clue": "Imagine adding a row to the grid. Check whether any outcome in that row starts with A.",
+            "reason": "The new C row adds outcomes to the denominator. The qualifying A pairs stay the same.",
+            "countercheck": "Which part of the fraction would change when you add the C row?"
+          },
+          "worked": "A1, A3 and A5 match. There are ten equally likely letter-number pairs, so the chance is three tenths.",
           "method": {
             "prompt": "When making a complete list, what do you write for each possible first spin?",
             "answer": "Every possible second spin",
@@ -977,6 +1207,51 @@
           },
           "transfer": "A different simulation rolls an independent fair pair of number cubes and counts a success only when their sum is twelve. Predict about how many successes to expect in thirty-six trials. Explain.",
           "transferHint": "List the ordered pairs whose sum reaches twelve, then consider all possible pairs.",
+          "transferAnswers": [
+            "1",
+            "1 success",
+            "1 time",
+            "about 1",
+            "about 1 success",
+            "about one",
+            "about one success"
+          ],
+          "transferRetry": [
+            {
+              "values": [
+                "3",
+                "3 successes",
+                "3 times"
+              ],
+              "feedback": "Do all totals between two and twelve occur in the same number of ordered pairs?",
+              "rethink": "List ordered pairs at a middle total and at the highest total. Compare the list lengths."
+            },
+            {
+              "values": [
+                "6",
+                "6 successes",
+                "6 times"
+              ],
+              "feedback": "Check how many outcomes there are when both cubes are rolled.",
+              "rethink": "Draw one row for each first-cube face. How many second-cube faces belong in each row?"
+            }
+          ],
+          "reasoningStep": {
+            "prompt": "How should one simulated trial be generated?",
+            "answer": "Draw both faces independently and add them",
+            "alternative": "Draw a total uniformly from two through twelve",
+            "clue": "Think about which outcomes are equally likely before adding.",
+            "reason": "Ordered pairs of fair independent faces are equally likely. Totals can have different numbers of pairs, so equal chances for the totals would change the model.",
+            "countercheck": "Could you list more face pairs for a middle total than for the largest total?"
+          },
+          "transferMethod": {
+            "prompt": "If the model is unchanged and we plan twice as many trials, what happens?",
+            "answer": "The expected count doubles and the actual count can vary",
+            "alternative": "The exact observed count has to double",
+            "clue": "Keep the chance per trial fixed and consider what an expectation measures.",
+            "reason": "The expected count is proportional to the trial count. Random variation means the observed success count need not double.",
+            "countercheck": "If the first batch had no successes, must the second batch have none too?"
+          },
           "worked": "Only 6 and 6 makes twelve. The probability is one thirty-sixth, so expect about one success in thirty-six trials. The actual number can vary.",
           "method": {
             "prompt": "What has to be generated in each trial of the simulation?",

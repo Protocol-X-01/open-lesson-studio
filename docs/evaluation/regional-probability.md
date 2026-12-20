@@ -17,3 +17,11 @@ Every lesson has a separate transfer task, a worked explanation, three variants 
 | Bundled audio | Six lesson recordings and 16 teacher-approach recordings decoded successfully. The existing 1,380 media-index records matched the previous revision. |
 
 The simulation test used controlled random inputs to check counting and state. Human listening for these recordings, use on a physical Android device, and independent educator and learner evaluation remain open for this revision.
+
+## Transfer feedback rehearsal
+
+A correct probability can come from a faulty explanation. In each new lesson, a result with a reason now opens an authored method question before an additional application. Two common wrong results lead to distinct clues and second explanations. A guess can still get a clue. Learners can choose the fictional AI claim separately, and can open the full working when they want it.
+
+Before those paths were authored, examples such as counting the spinner labels to reach the right fraction, or averaging batches of different sizes, received the generic transfer hint. The same categories of attempt now prompt a decision about the relevant method. A separate browser reproduction showed that an available AI claim could take over a calculation round. The studio now opens that exercise on request and keeps its own choices during retries.
+
+The packaged spoken server passed 240 scripted turns across the six lessons and eight teachers, covering a result with a flawed reason, a wrong result, a second clue, a revision and a guess. The requests used written feedback and made zero calls to the configured model endpoint. Each extracted download passed the teacher-review checks for 132 lessons with method exercises and 27 with transfer feedback. That included claim retries, support-dependent review timing, and learner notebook isolation. All six probability lessons passed keyboard checks at 320 CSS pixels with text at 200% in each archive. The spoken archive also passed 12 separate prediction and evidence rounds.

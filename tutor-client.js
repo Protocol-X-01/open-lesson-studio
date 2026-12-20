@@ -1085,8 +1085,8 @@
     }
     // A separate, fictional claim tests evidence. No topic, hesitation or
     // free-text discussion is used to score the learner's original idea.
-    const claim = transfer?.discussion?.test;
     const continuing = resume || (['retry','hint','clarify','word','challenge','tentative'].includes(action) && methodRound);
+    const claim = action === 'claim' ? transfer?.discussion?.test : continuing?.claim;
     // Only a solved example changes the next retry. Keep this on the
     // current step so a skipped example or a new question starts fresh.
     const practised = Boolean(continuing?.practised);
@@ -1119,7 +1119,8 @@
     const reasoning = transfer && (action === 'reasoning' || continuing?.reasoning);
     const method = evidence ? prediction.evidence : prediction || claim || (reasoning ? transfer.reasoningStep : transfer ? transfer.transferMethod :
       figure ? material().coach.figureStep : material().coach.method);
-    const back = claim ? ['Back to our discussion',resumeDiscussion] : transfer ? ['Back to the new problem',practice] : ['Back to the problem',originalProblem];
+    const back = claim || prediction ? ['Back to our discussion',resumeDiscussion] :
+      transfer ? ['Back to the new problem',practice] : ['Back to the problem',originalProblem];
     const misses = (resume ? 0 : continuing?.misses || 0) + Number(action === 'retry');
     previous = undefined;
     followup.checked = false;

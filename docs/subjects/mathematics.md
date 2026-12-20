@@ -4765,6 +4765,34 @@ The eight-sector spinner has unequal numbers of sectors per label, so the label 
 
 </details>
 
+What should each chance count give equal weight to?
+
+- Each different label
+- Each equal sector
+
+<details>
+<summary>Check this step</summary>
+
+Each equal sector
+
+Each equal sector has the same chance when the spinner is fair. A repeated label is counted once for each sector that carries it.
+
+</details>
+
+Keep the sectors equal. If a rain sector is relabelled sun, how does the chance of sun or cloud change?
+
+- It increases
+- It stays the same
+
+<details>
+<summary>Check this step</summary>
+
+It increases
+
+The total number of sectors stays fixed and the selected group gains a sector.
+
+</details>
+
 <a name="course-ks3-test-a-school-fair-spinner-lesson-2"></a>
 ### 2. Count an overlap once
 
@@ -4841,6 +4869,34 @@ The inclusive wording keeps pupils who picked both. An art-only pupil fits eithe
 
 </details>
 
+When you combine the two group counts, how should you adjust for pupils who do both?
+
+- Remove both counts for each pupil who does both
+- Remove one extra count for each pupil who does both
+
+<details>
+<summary>Check this step</summary>
+
+Remove one extra count for each pupil who does both
+
+The two separate totals count each overlapping pupil twice. Removing one extra count leaves that pupil included once.
+
+</details>
+
+With class size and both group totals fixed, what happens if more pupils belong to both groups?
+
+- Fewer distinct pupils belong to the combined group
+- More distinct pupils belong to the combined group
+
+<details>
+<summary>Check this step</summary>
+
+Fewer distinct pupils belong to the combined group
+
+A larger overlap means more entries are repeats. The same two totals cover fewer distinct pupils.
+
+</details>
+
 <a name="course-ks3-test-a-school-fair-spinner-lesson-3"></a>
 ### 3. Judge a spinner from repeated trials
 
@@ -4914,6 +4970,34 @@ Think about ten independent spins, and distinguish an expectation from a guarant
 Six stars in ten spins
 
 Six stars can occur in a short batch even when the probability is one half.
+
+</details>
+
+How can you combine batches of different sizes?
+
+- Combine the head counts and the toss counts separately
+- Give the two batch percentages the same weight
+
+<details>
+<summary>Check this step</summary>
+
+Combine the head counts and the toss counts separately
+
+Adding the counts and totals separately gives one head count for all tosses. An equal average of batch rates would give the shorter batch too much weight.
+
+</details>
+
+Does this combined relative frequency on its own prove the coin is biased?
+
+- It could be ordinary variation in a finite run
+- It proves the coin is biased because it differs from one half
+
+<details>
+<summary>Check this step</summary>
+
+It could be ordinary variation in a finite run
+
+Even a fair coin can produce a frequency above or below one half in a finite run. Evidence about bias needs a comparison with what the fair model can plausibly produce.
 
 </details>
 
@@ -4998,6 +5082,34 @@ Repeated tallies can show whether an equal model fits the observed setup.
 
 </details>
 
+How should the sample estimate enter the prediction for sixty drops?
+
+- Apply the fraction of open-end-down drops to the new total
+- Use the recorded count again without changing it
+
+<details>
+<summary>Check this step</summary>
+
+Apply the fraction of open-end-down drops to the new total
+
+The observed fraction estimates a rate per drop. Applying that rate to a new total gives an expected count.
+
+</details>
+
+If we run sixty comparable drops, what does the prediction tell us?
+
+- It is an estimate and the actual count can vary
+- It is the exact count the batch must produce
+
+<details>
+<summary>Check this step</summary>
+
+It is an estimate and the actual count can vary
+
+A sample-based rate gives an approximate expectation. A new run can differ through chance, and the estimate itself can change with more data.
+
+</details>
+
 <a name="course-ks3-model-a-chance-experiment-lesson-2"></a>
 ### 2. List ordered spinner outcomes
 
@@ -5040,12 +5152,12 @@ Write down every ordered pair that gives an odd sum.
 
 **Try it in a new situation**
 
-A fair spinner has A and B on equal halves. Another fair spinner has 1, 2 and 3 on equal thirds. The spins are independent. What is the chance of A with an odd number?
+A fair spinner has A and B on equal halves. Another fair spinner has 1 through 5 on equal sectors. The spins are independent. What is the chance of A with an odd number?
 
 <details>
 <summary>Compare with a worked example</summary>
 
-A1 and A3 match. There are six equally likely letter-number pairs, so two sixths is one third.
+A1, A3 and A5 match. There are ten equally likely letter-number pairs, so the chance is three tenths.
 
 </details>
 
@@ -5071,6 +5183,34 @@ Change only which spinner shows the 1.
 Put each pair in a different first-spin row
 
 The first spinner has a different result in the two pairs, so they occupy different rows.
+
+</details>
+
+What belongs in the full set of equally likely outcomes?
+
+- Every letter paired with every number
+- The letters and numbers in one list without pairing
+
+<details>
+<summary>Check this step</summary>
+
+Every letter paired with every number
+
+The spins are independent and each spinner has equal sectors, so every ordered letter-number pair has the same probability.
+
+</details>
+
+If the first spinner gains an equally sized C section and the number spinner stays the same, what changes?
+
+- The same qualifying pairs are a larger fraction of the outcomes
+- The same qualifying pairs are a smaller fraction of the outcomes
+
+<details>
+<summary>Check this step</summary>
+
+The same qualifying pairs are a smaller fraction of the outcomes
+
+The new C row adds outcomes to the denominator. The qualifying A pairs stay the same.
 
 </details>
 
@@ -5147,6 +5287,34 @@ List the pairs giving one middle sum and one end sum.
 There are more pairs that make seven than make two
 
 Seven has six ordered pairs and two has one, so equal chances for each total would be a different model.
+
+</details>
+
+How should one simulated trial be generated?
+
+- Draw a total uniformly from two through twelve
+- Draw both faces independently and add them
+
+<details>
+<summary>Check this step</summary>
+
+Draw both faces independently and add them
+
+Ordered pairs of fair independent faces are equally likely. Totals can have different numbers of pairs, so equal chances for the totals would change the model.
+
+</details>
+
+If the model is unchanged and we plan twice as many trials, what happens?
+
+- The exact observed count has to double
+- The expected count doubles and the actual count can vary
+
+<details>
+<summary>Check this step</summary>
+
+The expected count doubles and the actual count can vary
+
+The expected count is proportional to the trial count. Random variation means the observed success count need not double.
 
 </details>
 

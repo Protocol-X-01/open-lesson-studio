@@ -10,7 +10,8 @@ root = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--page', type=Path, default=root/'index.html')
 args = parser.parse_args()
-courses = [course for name in ('pathways.json','energy.json','primary-physical.json','primary-foundations.json')
+courses = [course for name in ('pathways.json','energy.json','primary-physical.json','primary-foundations.json',
+                               'regional-probability.json')
            for course in json.loads((root/'courses'/name).read_text())]
 today = datetime(2026,12,15,12,tzinfo=timezone.utc)
 day = int(today.timestamp()//86400)
@@ -84,6 +85,8 @@ with sync_playwright() as pw:
         if (coach.transferMethod) {
           await enter(coach.transferAnswers[0]);
           assert(!record(),key+' a result alone is not reasoning');
+          assert([...get('teacher-decisions').children].some(b=>b.textContent===coach.transferMethod.answer),
+            key+' result did not open the transfer method: '+get('tutor-answer').textContent);
           pick(coach.transferMethod.answer);
           check(3);
           close();
@@ -154,7 +157,13 @@ with sync_playwright() as pw:
             check(revised ? 1 : 3);
           }
           transfers++;
-        } else {
+          close();
+          open();
+          pick('Check my method');
+          pick(coach.method.answer);
+          pick('New problem');
+        }
+        if (coach.discussion) {
           await enter(coach.discussion.ideas[0].terms[0]);
           assert(!record(),key+' topic recognition cannot grade');
           const test = coach.discussion.test;
@@ -193,7 +202,7 @@ with sync_playwright() as pw:
       }
       return {methods,transfers};
     }""",dict(courses=courses,day=day))
-    assert result == dict(methods=120,transfers=21),result
+    assert result == dict(methods=132,transfers=27),result
     print(result)
     # Exercise the visible flow in a clean browser, including opt-in, a pending
     # oral correction, saving, notebook switching and erasure across reloads.
