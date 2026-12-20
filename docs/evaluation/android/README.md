@@ -1,5 +1,7 @@
 # Android rehearsals
 
+The `49ff628` rehearsal reproduces the current unsigned packages and tests both regional voices and Robin’s six-beat puzzle on offline Android 16. [Regional voices rehearsal](regional-49ff628.md)
+
 The `99d7c7a` build checks bundled playback, Android’s offline device voice and the replacement for the dead spoken classroom link. [Android audio change](audio-99d7c7a.md)
 
 The `4fd935f` rehearsal covers reproducible unsigned packages and both regional uncertainty calculations on an offline 16 KB Android emulator. [Uncertainty calculations rehearsal](uncertainty-4fd935f.md)
