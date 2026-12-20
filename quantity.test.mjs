@@ -4,6 +4,22 @@ import quantity from './quantity.js';
 
 const {solve,reply,practice,assess} = quantity;
 
+test('correct-answer rates compare exact fractions and give hints without the winner', () => {
+  const question = (a,b) => 'Group A had '+a+' and Group B had '+b+'. Which group had the higher percentage correct?';
+  const original = question('four correct out of five','12 correct out of 20');
+  assert.match(reply(original,'auto'),/^Group A has the higher.*80%.*60%/);
+  for (const mode of ['hint','check']) {
+    assert.match(reply(original,mode),/its own total/);
+    assert.doesNotMatch(reply(original,mode),/Group A|80%|60%/);
+  }
+  assert.match(reply(question('5 correct out of 10','6 correct out of 12'),'auto'),/^The percentages are equal/);
+  assert.match(reply(question('1 correct out of 3','333333333 correct out of 999999998'),'auto'),/^Group B has the higher.*\(100\/3\)%/);
+  assert.match(reply(question('0 correct out of 0','2 correct out of 5'),'auto'),/total must be positive/);
+  assert.match(reply(question('6 correct out of 5','2 correct out of 5'),'auto'),/correct count must fit/);
+  assert.equal(solve(original.replace('Group B','Group A')),undefined);
+  assert.equal(solve(original.replace('higher percentage correct','greater number of correct answers')),undefined);
+});
+
 test('short mean lists are calculated exactly and a proposed mean is checked without grading the prose', () => {
   assert.equal(solve('What is the mean of 3, 7 and 8?')?.expected,'6');
   assert.equal(solve('Find the arithmetic mean of -1, 0 and 2.5')?.expected,'0.5');

@@ -145,6 +145,36 @@
   const howMany = new RegExp('^how many '+label+' (?:are |is |are there )?in '+amount+'$');
   const equality = new RegExp('^(?:is )?'+amount+'(?: *= *| (?:equal to|equals|the same as|is) )'+amount+'$');
   const percentage = new RegExp('^('+number+') *(?:%|percent|per cent) of ('+number+')$');
+  const correctCount = '(?:had|has|got) ([0-9]{1,9}) correct out of ([0-9]{1,9})';
+  const groupPercentage = new RegExp(
+    '^group ([a-z]) '+correctCount+'[,]? (?:and )?group ([a-z]) '+correctCount+
+    '(?:[.!] |, )which group (?:had|has) (?:the )?(?:higher|greater) '+
+    '(?:percent(?:age)?|proportion)(?: correct| of correct answers)(?:,? or are they equal)?$');
+  function groupPercentages(input) {
+    return compareGroups(normalize(input));
+  }
+  function compareGroups(text) {
+    const match = text.match(groupPercentage);
+    if (!match) return;
+    const [,first,correctA,totalA,second,correctB,totalB] = match;
+    if (first === second) return;
+    const hint = 'For each group, divide its correct answers by its own total. How could you compare those two fractions on the same scale?';
+    const groups = [[first.toUpperCase(),correctA,totalA],[second.toUpperCase(),correctB,totalB]];
+    if (groups.some(([,correct,total])=>BigInt(total) === 0n || BigInt(correct) > BigInt(total))) {
+      const check = 'Each total must be positive and each correct count must fit inside its group total.';
+      return {sum:'Check the counts before comparing the percentages.',check,hint:check,feedback:check};
+    }
+    const [a,b] = groups.map(([,correct,total])=>ratio(BigInt(correct),BigInt(total)));
+    const difference = a.n*b.d - b.n*a.d;
+    const winner = difference > 0n ? groups[0][0] : groups[1][0];
+    const sum = difference === 0n ? 'The percentages are equal.' : 'Group '+winner+' has the higher percentage correct.';
+    const rates = groups.map(([name,correct,total]) => {
+      const exact = format(ratio(100n*BigInt(correct),BigInt(total)));
+      const percent = exact.includes('/') ? '('+exact+')%' : exact+'%';
+      return 'Group '+name+' has '+correct+' out of '+total+', which is '+percent+'.';
+    });
+    return {sum,check:rates.join(' '),hint,groups};
+  }
   const changeRequest = new RegExp('^(?:(?:find|give me a hint for|how do i find) )?(?:the )?(?:percent|percentage) (?:change|increase|decrease) from ('+number+') to ('+number+')$');
   const seatCounts = new RegExp('^(?:there were|(?:a|the) room had) ('+number+') seats and now (?:there are|(?:it )?has) ('+number+')[.!](?: |$)');
   const seatClaim = new RegExp('^(?:i (?:said|think)(?: that)? )?(?:the number|it) (increased|decreased) by ('+number+') *(?:%|percent|per cent)(?= because |[.!?]|$)');
@@ -241,6 +271,8 @@
     if (converted) return converted;
     const change = percentageChange(text);
     if (change) return change;
+    const compared = compareGroups(text);
+    if (compared) return compared;
     const percent = text.match(percentage);
     if (percent) {
       const [,rate,total] = percent;
@@ -310,6 +342,6 @@
       if (prior) return mode === 'auto' && previous.answer === prior.sum+' · '+prior.check ? prior.check : prior.hint;
     }
   }
-  if (typeof module !== 'undefined') module.exports = {solve,reply,practice,assess};
-  else window.studioQuantity = {solve,reply,practice,assess};
+  if (typeof module !== 'undefined') module.exports = {solve,reply,practice,assess,groupPercentages};
+  else window.studioQuantity = {solve,reply,practice,assess,groupPercentages};
 })();

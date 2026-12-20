@@ -1,6 +1,8 @@
 (() => {
   'use strict';
 
+  const quantity = () => typeof module !== 'undefined' ? require('./quantity.js') : window.studioQuantity;
+
   const examples = [
     {
       phrases: ['the room swallowed the sound', 'the room had swallowed the sound'],
@@ -67,6 +69,7 @@
     const normalized = text.replace(/^(?:i think |i choose |my answer is )/,'');
     if (/^(?:first|one|option (?:one|1))$/.test(normalized)) return 0;
     if (/^(?:second|two|option (?:two|2))$/.test(normalized)) return 1;
+    if (choices.length > 2 && /^(?:third|three|option (?:three|3))$/.test(normalized)) return 2;
     return choices.findIndex((choice,i) => normalize(choice) === normalized || variants?.[i].includes(normalized));
   }
 
@@ -204,6 +207,67 @@
     }
   }
 
+  const ratesOpening = 'Compare the percentage correct in each group.';
+  const ratesActions = ['Another way','Try a new comparison'];
+  const ratesApproaches = {
+    Maya:'Predict which group does better if both groups are scaled to the same number of answers.',
+    Daniel:'Explain what the two denominators count before you compare the fractions.',
+    Anika:'Imagine a group twice as large with twice as many correct answers. Would its percentage change?',
+    Robin:'Read the correct count. Read the total. Pause and divide. Repeat for the other group.',
+    Samira:'Imagine each group filling a tray of squares that represents its own total. Compare the parts filled.',
+    Rafael:'Look for the group total beside each correct count. What goes below the fraction bar?',
+    Alex:'Sketch one bar for each whole group. Label the correct part and compare the fractions.',
+    Elena:'Explain what “out of” tells you. Which two numbers belong in each fraction?'
+  };
+  const ratePracticeQuestion = 'Group C had 6 correct out of 8 and Group D had 8 correct out of 16. Which group had the higher percentage correct?';
+  const ratesFigure = {
+    kind:'table',rowHeaders:true,caption:'Correct answers and group totals',columns:['Group','Correct answers','Total answers'],
+    rows:[['C','6','8'],['D','8','16']],
+  };
+  const rateChoices = ['Group C had the higher percentage','Group D had the higher percentage','Both percentages were equal'];
+  const ratesClue = 'Compare 6 out of 8 with 8 out of 16. What fraction of all answers in each group was correct?';
+  const ratesReason = 'Which comparison explains your choice?';
+  const rateReasons = ['Compare each correct count with its own group total','Compare just the two correct counts'];
+  const ratesReasonClue = 'Think about what would happen if a group answered twice as many questions and got twice as many correct.';
+  const rateWorked = 'Group C got three quarters correct and Group D got one half correct. Converting both to the same scale lets you compare the percentage correct even when the totals differ.';
+
+  function unsureRateChoice(text,choices) {
+    const option = text.replace(/^(?:maybe |not |is it )/,'').replace(/^(?:the )/,'').replace(/ one$/,'');
+    return choiceIndex('',option,choices)>=0;
+  }
+
+  function groupRates(input,text,last,teacher) {
+    const result = quantity().groupPercentages(input);
+    if (result) {
+      if (!result.groups) return guide(result.sum+' '+result.check);
+      const figure = {...ratesFigure,rows:result.groups};
+      return guide(ratesOpening+' '+result.sum+' '+result.check,ratesActions,undefined,figure);
+    }
+    const open = last?.startsWith(ratesOpening+' ') || Object.values(ratesApproaches).includes(last);
+    if (open && coachRequests.test(text)) {
+      return guide(Object.hasOwn(ratesApproaches,teacher) ? ratesApproaches[teacher] : ratesApproaches.Maya,ratesActions);
+    }
+    if ((open && text === 'try a new comparison') || (last === rateWorked && text === 'try the comparison again')) {
+      return guide(ratePracticeQuestion,['Give me a clue'],rateChoices,ratesFigure);
+    }
+    if (last === ratePracticeQuestion || last === ratesClue) {
+      const selected = choiceIndex(input,text,rateChoices);
+      if (selected === 0) return {...guide(ratesReason,['Give me a clue'],rateReasons,ratesFigure),selected:rateChoices[0]};
+      if (selected > 0 || coachRequests.test(text)) {
+        return {...guide(ratesClue,['Give me a clue'],rateChoices,ratesFigure),selected:rateChoices[selected]};
+      }
+      if (unsureRateChoice(text,rateChoices)) return guide(last,['Give me a clue'],rateChoices,ratesFigure);
+    }
+    if (last === ratesReason || last === ratesReasonClue) {
+      const selected = choiceIndex(input,text,rateReasons);
+      if (selected === 0) return {...guide(rateWorked,['Try the comparison again'],undefined,ratesFigure),selected:rateReasons[0]};
+      if (selected === 1 || coachRequests.test(text)) {
+        return {...guide(ratesReasonClue,['Give me a clue'],rateReasons,ratesFigure),selected:rateReasons[selected]};
+      }
+      if (unsureRateChoice(text,rateReasons)) return guide(last,['Give me a clue'],rateReasons,ratesFigure);
+    }
+  }
+
   const associationOpening = 'The measurements tend to rise together. The pattern alone cannot tell you whether one caused the other. What else could change both measurements at the same time?';
   const associationApproaches = {
     Maya:'Predict what might happen to both counts on a warmer day. Does that prediction need a direct link between the two counts?',
@@ -261,6 +325,8 @@
 
   function respond(input,last,teacher) {
     const text = normalize(input);
+    const rates = groupRates(input,text,last,teacher);
+    if (rates) return rates;
     const poll = survey(input,text,last,teacher);
     if (poll) return poll;
     const chart = barChart(input,text,last,teacher);

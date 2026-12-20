@@ -4,6 +4,30 @@ import reading from './reading-guide.js';
 
 const {respond} = reading;
 
+test('group rate guide teaches denominator reasoning and keeps fresh answers off the clue', () => {
+  const opening = respond('Group A had 4 correct out of 5, and Group B had 12 correct out of 20. Which group had the higher percentage correct?');
+  assert.match(opening.text,/Group A has the higher.*80%.*60%/);
+  assert.deepEqual(opening.figure.rows,[['A','4','5'],['B','12','20']]);
+  const teachers = ['Maya','Daniel','Anika','Robin','Samira','Rafael','Alex','Elena'];
+  assert.equal(new Set(teachers.map(name=>respond('Another way',opening.text,name).text)).size,8);
+  const fresh = respond('Try a new comparison',opening.text);
+  const hint = respond('I choose third',fresh.text);
+  assert.equal(hint.selected,'Both percentages were equal');
+  assert.doesNotMatch(hint.text,/75%|50%|three quarters/);
+  assert.deepEqual(hint.figure.rows,[['C','6','8'],['D','8','16']]);
+  for (const uncertain of ['First?', 'Not first', 'Maybe the first one']) {
+    const pending = respond(uncertain,hint.text);
+    assert.equal(pending.text,hint.text);
+    assert.deepEqual(pending.choices,hint.choices);
+    assert.equal(pending.selected,undefined);
+  }
+  const reason = respond('first',hint.text);
+  const retry = respond('second',reason.text);
+  assert.match(retry.text,/twice as many/);
+  assert.match(respond('first',retry.text).text,/Group C got three quarters.*Group D got one half/);
+  assert.equal(respond('Try a new comparison','An unrelated reply'),undefined);
+});
+
 test('figurative reading offers differing coaching and asks for evidence before giving the worked reading', () => {
   const teachers = ['Maya','Daniel','Anika','Robin','Samira','Rafael','Alex','Elena'];
   for (const [prompt,correct,incorrect,quote,link] of [

@@ -2,6 +2,8 @@
 
 The [probability rehearsal](chance-and-changed-outcomes.md) covers the difference between a future streak, the next independent toss and a draw after an item is removed.
 
+The [group-percentage rehearsal](group-percentage-comparisons.md) follows up on that run’s inconsistent percentage comparison with exact offline feedback and practice using different denominators.
+
 Ten synthetic questions outside the previous physics sample covered shadows, boats, area, melting, poetry, figurative language, interpreting data and incomplete references. Qwen 2.5 1.5B ran locally in Ollama with cloud access disabled. The baseline at `099655a` shortened the shadow when the torch moved closer, repeated the premise that all metal sinks, and inferred a cause for an unspecified object stopping. One request for a tiny poem returned a long, repeating draft that ended mid-line. [Baseline](independent-questions-before.jsonl)
 
 A trial changed the independent-question instructions to emphasise checking the premise, asking for missing information and answering the specific kind of request. The model still gave wrong shadow and area explanations, asserted that big ships sink, and substituted several guesses for a clarifying question about motion. The trial prompt was removed. Each phase is one unseeded pass through the sample, so the transcripts do not establish an overall accuracy rate or a reliable improvement from changes to wording. [Trial prompt replies](independent-questions-candidate.jsonl)
