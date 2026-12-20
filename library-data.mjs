@@ -224,8 +224,9 @@ export async function readLibrary() {
       if (practical.analysis !== undefined && !['cups','mixing'].includes(practical.analysis)) {
         throw Error('Unknown practical measurement model: '+id);
       }
-      for (const field of ['materials','steps','questions']) {
+      for (const field of ['materials','steps','questions','worked']) {
         const values = practical[field];
+        if (field === 'worked' && values === undefined) continue;
         if (!Array.isArray(values) || !values.length) throw Error('Missing practical '+field+': '+id);
         for (const text of values) requireText(text,id);
       }

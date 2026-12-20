@@ -50,6 +50,12 @@ def check(course, pdf, *, personal=False):
         for phrase in explanations:
             assert compact(phrase) in answers, (course['id'],index+1,'Missing feedback',phrase)
             assert compact(phrase) not in work, (course['id'],index+1,'Early solution',phrase)
+        if practical := lesson.get('practical'):
+            for phrase in (practical['title'],practical['table']['caption'],*practical['questions']):
+                assert compact(phrase) in work, (course['id'],index+1,'Missing investigation prompt',phrase)
+            for phrase in practical.get('worked',[]):
+                assert compact(phrase) in answers, (course['id'],index+1,'Missing investigation feedback',phrase)
+                assert compact(phrase) not in work, (course['id'],index+1,'Early investigation solution',phrase)
         assert block.count(compact(NOTE)) == int(personal and index == 0), (course['id'],index+1,'Wrong working in print')
     assert compact(NOTE) not in answers, (course['id'],'Working leaked into answer pages')
     return len(pages)

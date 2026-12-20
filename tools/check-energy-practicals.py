@@ -41,7 +41,7 @@ with tempfile.TemporaryDirectory() as temp, sync_playwright() as pw:
         }""",[key,step])
         details = page.locator('#course-practical')
         assert details.is_visible() and not details.evaluate('item=>item.open'),(key,details.evaluate('el=>[el.hidden,el.open]'),errors)
-        details.locator('summary').press('Enter')
+        details.locator(':scope > summary').press('Enter')
         body = details.locator('#course-practical-body')
         count = len(practical['table']['rows'])
         assert body.get_by_role('rowheader').count()==count
@@ -124,7 +124,7 @@ with tempfile.TemporaryDirectory() as temp, sync_playwright() as pw:
         assert not any(form.locator('input').evaluate_all('inputs=>inputs.map(input=>input.value)'))
         form.locator('input[name="resolution"]').fill('1')
         page.evaluate('saved=>studioLibrary.restore(saved)',saved)
-        details.locator('summary').press('Enter')
+        details.locator(':scope > summary').press('Enter')
         assert not any(form.locator('input').evaluate_all('inputs=>inputs.map(input=>input.value)'))
         page.locator('#course-steps button').nth(2).press('Enter')
         assert not details.is_visible()

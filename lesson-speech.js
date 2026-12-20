@@ -170,8 +170,15 @@
       case 'course-description': return [words('picture-start')];
       case 'course-picture': return [words('picture-reply') || words('picture-question')];
       case 'course-transfer': return [words('transfer-task')];
-      case 'course-practical': return Array.from(
-        id('course-practical-body').querySelectorAll('h4,h5,p,li,caption'), node=>node.textContent.trim());
+      case 'course-practical':
+      case 'course-practical-check': {
+        const passages = kind === 'course-practical-check' ? id('course-practical-working').children :
+          id('course-practical-body').querySelectorAll('h4,h5,p,li,caption');
+        return Array.from(passages, node => node.textContent.trim()
+          .replace(/([+−±])(?=\d)/g, sign => ({'+':'plus ','−':'minus ','±':'plus or minus '})[sign])
+          .replace(/\bkg m\/s\b/g,'kilogram meters per second')
+          .replace(/(\d) A\b/g,'$1 amperes').replace(/(\d) V\b/g,'$1 volts'));
+      }
       case 'course-frame': return [words('frame-prompt'), words('frame-count')];
       case 'course-measurement': return [words('measurement-observation')];
       case 'course-coach': return [words('coach-line'), ...Array.from(
@@ -468,6 +475,13 @@
     if (scope === 'guided') readFeedback = local && playing?.button !== button;
     read(scope, button, scriptFor(kind), clip);
   }));
+  for (const name of ['course-practical','course-practical-check']) {
+    const disclosure = id(name);
+    disclosure.addEventListener('toggle', () => {
+      const button = playing?.button;
+      if (!disclosure.open && button && disclosure.contains(button)) stopReading();
+    });
+  }
   const slugKey = value => value.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
   function bundledClip(kind, path) {
     if ((kind === 'course' || kind === 'course-measurement') && path) {

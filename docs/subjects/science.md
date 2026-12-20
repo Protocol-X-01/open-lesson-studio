@@ -4138,6 +4138,17 @@ Reference resistor and lamp trials
 2. How could you compare two lamp readings at the same voltage to test whether warming matters? What would you keep fixed?
 
 <details>
+<summary>Check your investigation</summary>
+
+Tripling the voltage predicts 0.45 A. The initial current bound triples to 0.03 A. The final measurement can differ by another 0.01 A, so the comparison bound is 0.04 A.
+
+The reference gaps are 0.01 A and 0.00 A, within the bound. The lamp gaps are 0.11 A and 0.13 A, outside it. Agreement in both reference trials supports the measurement setup as a comparison, but a lamp-specific measurement problem is still possible.
+
+One next test is to repeat at the same voltage, log current and temperature over time, and keep the lamp, meter and connections fixed. A consistent change as the lamp warms would support the heating explanation.
+
+</details>
+
+<details>
 <summary>Check your thinking</summary>
 
 No, the resistance increases. The first ratio is 10 Ω and the second is about 13.3 Ω.
@@ -4392,6 +4403,17 @@ Repeated runs with the track brake off and on
 
 1. Could a measurement bias vary when the brake is on? Describe one independent check that would help you tell.
 2. What outcome in a new repeat would make you reconsider your interpretation?
+
+<details>
+<summary>Check your investigation</summary>
+
+Subtract the before total from the after total. The brake-off changes are −0.05 and −0.10 kg m/s. The brake-on changes are −0.50 and −0.45 kg m/s.
+
+Each total could differ by 0.10 kg m/s in opposite directions, giving a combined bound of 0.20 kg m/s. Both brake-off runs agree with zero change within that bound. The brake-on runs are outside it.
+
+The brake might cause a net impulse, or it might affect the measurements. Compare velocities from a separate recording. If repeated brake-off runs also show a clear loss, investigate the track or the measurement method before attributing the loss to the brake.
+
+</details>
 
 <details>
 <summary>Check your thinking</summary>

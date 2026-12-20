@@ -1056,6 +1056,15 @@
     practical.open = false;
     renderPractical(lesson.practical,id('course-practical-body'));
     renderMeasurements(lesson.practical?.analysis);
+    const practicalCheck = id('course-practical-check');
+    practicalCheck.open = false;
+    const working = lesson.practical?.worked || [];
+    practicalCheck.hidden = !working.length;
+    id('course-practical-working').replaceChildren(...working.map(text => {
+      const paragraph = document.createElement('p');
+      paragraph.textContent = localize(text);
+      return paragraph;
+    }));
     renderFrame(lesson.frame);
     renderFigure(lesson.figure);
     renderMeasurement(lesson.measurementModel);

@@ -425,7 +425,7 @@ with sync_playwright() as pw:
             page.select_option("#course-stage",label=year)
             page.select_option("#course-subject","Science")
             page.locator("#course-steps button").nth(1).click()
-            page.focus("#course-practical summary")
+            page.focus("#course-practical > summary")
             key("Return")
             assert page.locator("#course-practical").evaluate("item=>item.open")
             assert page.locator("#course-practical tbody td").all_text_contents()==[""]*4
@@ -857,7 +857,7 @@ with sync_playwright() as pw:
         page.click("#welcome-skip")
         page.click("a[href=\"#school-courses\"]:not([data-stage])")
         page.evaluate("studioLibrary.openCourse(schoolLibrary.courses.find(c=>c.id===\"england-ks4-science\"),1)")
-        page.locator("#course-practical summary").click()
+        page.locator("#course-practical > summary").click()
         page.focus("#practical-measurements input[name=resolution]")
         start = len(announcements())
         key("Tab")

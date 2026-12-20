@@ -133,7 +133,7 @@ function courseSection(course) {
       }
     }
     if (lesson.practical) {
-      const {title,intro,materials,steps,table,questions} = lesson.practical;
+      const {title,intro,materials,steps,table,questions,worked} = lesson.practical;
       const row = cells => '| ' + cells.map(prose).join(' | ') + ' |';
       const ordered = values => values.map((text,i)=>(i+1)+'. '+prose(text)).join('\n');
       content.push('**'+prose(title)+'**',prose(intro),
@@ -141,6 +141,7 @@ function courseSection(course) {
         '**Plan and measure**',ordered(steps),prose(table.caption),
         [row(table.columns),row(table.columns.map(()=> '---')),...table.rows.map(row)].join('\n'),
         '**Explain your evidence**',ordered(questions));
+      if (worked) content.push(feedback('Check your investigation',worked.map(prose)));
     }
     content.push(feedback('Check your thinking', [prose(lesson.check)]));
     if (lesson.coach) content.push('**Explain your thinking**', prose(lesson.coach.extend),

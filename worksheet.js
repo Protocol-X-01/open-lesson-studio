@@ -90,6 +90,10 @@
         const section = add(guide,'section','');
         add(section,'h2',unit.title);
         add(section,'p',unit.check);
+        if (unit.practical?.worked) {
+          add(section,'h3','Check your investigation');
+          for (const paragraph of unit.practical.worked) add(section,'p',paragraph);
+        }
         if (unit.coach) {
           add(section,'p',unit.coach.worked);
           const check = unit.coach.discussion?.test || unit.coach.reasoningStep;

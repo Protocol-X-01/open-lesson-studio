@@ -132,7 +132,7 @@ with sync_playwright() as pw:
             page.locator('#course-steps button').nth(step).press('Enter')
             expect(page.locator('#course-lesson-title')).to_have_text(lesson['title'])
             if practical := lesson.get('practical'):
-                page.locator('#course-practical summary').press('Enter')
+                page.locator('#course-practical > summary').press('Enter')
                 panel = page.locator('#course-practical')
                 expect(panel.get_by_role('heading',name=practical['title'])).to_be_visible()
                 results = panel.get_by_role('table',name=practical['table']['caption'])
@@ -143,7 +143,7 @@ with sync_playwright() as pw:
                 if args.matter:
                     expect(panel.get_by_text(practical['questions'][-1],exact=True)).to_be_visible()
                     scan()
-                page.locator('#course-practical summary').press('Enter')
+                page.locator('#course-practical > summary').press('Enter')
             listen = page.locator('[data-read-lesson="course"]')
             listen.press('Enter')
             expect(page.locator('#course-speech-status')).to_contain_text('Playing the lesson recording')

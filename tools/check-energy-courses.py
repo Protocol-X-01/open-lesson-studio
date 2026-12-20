@@ -24,6 +24,15 @@ with sync_playwright() as pw:
             ['england-ks4-science','us-ks4-science'])
     if args.upper_physical:
         keys = ['england-ks4-circuits','us-hs-momentum']
+        page.evaluate("""() => {
+          window.practicalSpeech = [];
+          Object.defineProperty(window,'speechSynthesis',{value:{
+            getVoices:()=>[{localService:true,lang:'en-GB'}],
+            addEventListener(){},removeEventListener(){},cancel(){},
+            speak(part){practicalSpeech.push(part.text);part.onend();}
+          }});
+          window.SpeechSynthesisUtterance = class {constructor(text){this.text=text;}};
+        }""")
         for region,year,key in zip(('england','us'),('Key Stage 4','High school'),keys,strict=True):
             page.select_option('#course-path',region)
             page.select_option('#course-stage',label=year)
@@ -33,12 +42,28 @@ with sync_playwright() as pw:
             assert page.locator('#course-steps button').count()==3
             page.locator('#course-steps button').nth(2).press('Enter')
             practical = page.locator('#course-practical')
-            practical.locator('summary').press('Enter')
+            practical.locator(':scope > summary').press('Enter')
             table = practical.locator('.practical-table')
             assert table.get_by_role('rowheader').count()==4
             columns = 3 if region=='england' else 4
             assert table.locator('tbody td').all_text_contents()==['']*(columns*4)
             assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+            check = page.locator('#course-practical-check')
+            worked = check.locator('p').all_text_contents()
+            assert len(worked)==3 and not check.locator('p').first.is_visible()
+            comparison = 'comparison bound is 0.04 amperes' if region=='england' else 'minus 0.50 and minus 0.45'
+            practical.get_by_role('button',name='Hear the investigation').press('Enter')
+            spoken = page.evaluate("practicalSpeech.splice(0).join(' ')")
+            assert spoken and comparison not in spoken
+            check.locator('summary').press('Enter')
+            assert check.locator('p').first.is_visible()
+            check.get_by_role('button',name='Hear the worked comparison').press('Enter')
+            assert comparison in page.evaluate("practicalSpeech.splice(0).join(' ')")
+            page.locator('#course-steps button').first.press('Enter')
+            assert not practical.is_visible()
+            page.locator('#course-steps button').nth(2).press('Enter')
+            practical.locator(':scope > summary').press('Enter')
+            assert not check.locator('p').first.is_visible()
             page.evaluate('window.print=()=>{}')
             page.locator('#print-course').press('Enter')
             print_table = page.locator('#print-sheet .worksheet .practical-table')
@@ -62,7 +87,7 @@ with sync_playwright() as pw:
             assert page.input_value('#course-picker')==key
             page.locator('#course-steps button').nth(step).press('Enter')
             practical = page.locator('#course-practical')
-            practical.locator('summary').press('Enter')
+            practical.locator(':scope > summary').press('Enter')
             assert practical.get_by_role('rowheader').count()==rows
             assert practical.locator('tbody td').all_text_contents()==['']*(2*rows)
             assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')

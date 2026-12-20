@@ -158,7 +158,7 @@ with sync_playwright() as pw:
         assert page.inner_text('#course-lesson-title') == 'Stand the cups side by side'
         activate('#course-steps button:nth-child(3)')
         expect_focus('#course-lesson-title')
-        activate('#course-practical summary')
+        activate('#course-practical > summary')
         assert 'Scoop record' in page.inner_text('#course-practical')
         scan('Year 1 maths practical')
         tab_to('#course-subject', backwards=True)
