@@ -52,6 +52,16 @@ def early_alternates(courses):
                     yield stem + part + teacher.lower() + "-" + locale.lower(), teacher, locale, text
 
 
+def science_approaches():
+    approaches = json.loads(subprocess.check_output([
+        "node", "--input-type=module", "-e",
+        "import science from './science.js'; console.log(JSON.stringify(science.approachRecordings()));",
+    ], cwd=ROOT))
+    for entry in approaches:
+        for locale in ("en-GB", "en-US"):
+            yield entry["key"] + "__" + locale.lower(), entry["teacher"], locale, entry["text"]
+
+
 def open_voice(output):
     global engine, directory
     engine = Speech(threads=1)
@@ -62,8 +72,9 @@ def record(task):
     key, teacher, locale, text = task
     target = directory / (key + ".mp3")
     wav = engine.speak(teacher, text, locale)["audio"]
+    bitrate = "16k" if key.startswith("science__") else "24k"
     subprocess.run([
-        "ffmpeg", "-v", "error", "-nostdin", "-i", "pipe:0", "-b:a", "24k",
+        "ffmpeg", "-v", "error", "-nostdin", "-i", "pipe:0", "-b:a", bitrate,
         "-metadata", "artist=" + teacher, "-metadata", "comment=" + locale,
         str(target),
     ], input=base64.b64decode(wav), check=True)
@@ -77,18 +88,24 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path, help="New staging directory for MP3s and the manifest patch")
     parser.add_argument("--workers", type=int, default=3)
-    parser.add_argument("--early-alternates", action="store_true",
+    voices = parser.add_mutually_exclusive_group()
+    voices.add_argument("--early-alternates", action="store_true",
                         help="Render the alternate accent of each early science and physics recording")
+    voices.add_argument("--science-approaches", action="store_true",
+                        help="Render the primary science teacher approaches in both accents")
     args = parser.parse_args()
     if not 1 <= args.workers <= 8:
         parser.error("Use one to eight workers.")
     args.output.mkdir(parents=True)
-    sources = json.loads(subprocess.check_output([
-        "node", "--input-type=module", "-e",
-        "import {readLibrary} from './library-data.mjs'; import {readCurriculum} from './build.mjs';"
-        "console.log(JSON.stringify([(await readLibrary()).courses,await readCurriculum()]));",
-    ], cwd=ROOT))
-    tasks = list(early_alternates(sources[0]) if args.early_alternates else scripts(*sources))
+    if args.science_approaches:
+        tasks = list(science_approaches())
+    else:
+        sources = json.loads(subprocess.check_output([
+            "node", "--input-type=module", "-e",
+            "import {readLibrary} from './library-data.mjs'; import {readCurriculum} from './build.mjs';"
+            "console.log(JSON.stringify([(await readLibrary()).courses,await readCurriculum()]));",
+        ], cwd=ROOT))
+        tasks = list(early_alternates(sources[0]) if args.early_alternates else scripts(*sources))
     entries = {}
     with ProcessPoolExecutor(max_workers=args.workers, initializer=open_voice, initargs=(args.output.resolve(),)) as pool:
         for key, track in pool.map(record, tasks):

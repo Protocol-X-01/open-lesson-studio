@@ -101,9 +101,17 @@ test('primary life science questions use evidence, retries and fresh examples', 
     const [right,wrong] = trial.choices;
     const retry = scienceReply.lookup(wrong,trial.text);
     assert.equal(scienceReply.lookup(wrong,retry.text).text,retry.text);
-    const methods = teachers.map(teacher=>scienceReply.lookup('Another way',retry.text,teacher)?.text);
-    assert.ok(methods.every(Boolean));
-    assert.equal(new Set(methods).size,teachers.length);
+    const methods = teachers.map(teacher=>scienceReply.lookup('Another way',retry.text,teacher));
+    assert.equal(new Set(methods.map(method=>method.text)).size,teachers.length);
+    for (const [index,method] of methods.entries()) {
+      assert.ok(method.asking && method.canReason);
+      const script = [method.text, 'First. '+right, 'Second. '+wrong,
+        'You can also say, “Check my reasoning”.', 'You can also say, “Show me why”.'];
+      const recording = scienceReply.approachRecording(teachers[index],script);
+      assert.ok(recording?.endsWith('__'+teachers[index].toLowerCase()));
+      assert.equal(scienceReply.approachRecording(teachers[index],script.slice(0,-1)),undefined);
+      assert.equal(scienceReply.approachRecording(teachers.at(index-1),script),undefined);
+    }
     const worked = scienceReply.lookup(right,retry.text);
     const reasoning = scienceReply.lookup('Check my reasoning',worked.text);
     const reasonRetry = scienceReply.lookup(reasoning.choices[1],reasoning.text);

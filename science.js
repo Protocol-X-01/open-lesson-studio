@@ -849,6 +849,7 @@
     },
     {
       title:'Height and healthy seedling growth',
+      recordedMethod:'seedling-height',
       paraphrase:text=>/\bseedlings?\b/.test(text) &&
         /\b(?:taller|longer|height)\b/.test(text) && /\b(?:pale|paler|yellow)\b/.test(text) &&
         /\b(?:dark|dim|shade|low light|less light)\b/.test(text) &&
@@ -894,6 +895,7 @@
     },
     {
       title:'Two changes in a plant test',
+      recordedMethod:'fair-plant-test',
       paraphrase:text=>/\b(?:seedlings?|plants?|pots?)\b/.test(text) &&
         /\b(?:grew|growth|more leaves)\b/.test(text) &&
         /\b(?:did|does|can|could|which|what)\b[^.!?]*\b(?:caus(?:e|ed)|made the difference|made it grow)\b[^.!?]*$/.test(text) &&
@@ -943,6 +945,7 @@
     },
     {
       title:'One look for woodlice',
+      recordedMethod:'woodlice',
       paraphrase:text=>/\b(?:woodlice|woodlouse)\b/.test(text) &&
         /\b(?:once|one (?:visit|(?:quick )?look|search)|a quick look)\b/.test(text) &&
         /\b(?:(?:saw|found|counted) (?:no|zero|none)|didn['’]t (?:see|find)|did not (?:see|find))\b/.test(text) &&
@@ -986,6 +989,7 @@
     },
     {
       title:'Movement alone does not show life',
+      recordedMethod:'movement-and-life',
       paraphrase:text=>/\b(?:paper windmill|paper pinwheel|toy windmill|toy pinwheel)\b/.test(text) &&
         /\b(?:spin\w*|mov\w*|turn\w*)\b/.test(text) &&
         /\b(?:does|is|do|can|could)\b[^.!?]*\b(?:it|the (?:windmill|pinwheel)|that)\b[^.!?]*\b(?:alive|living)\b[^.!?]*$/.test(text),
@@ -1029,6 +1033,7 @@
     },
     {
       title:'Which way does a food-chain arrow point?',
+      recordedMethod:'food-chain',
       paraphrase:text=>/\bfood chain\b/.test(text) && /\barrows?\b/.test(text) &&
         /\b(?:eats?|eater|eaten|food source)\b/.test(text) &&
         /\b(?:which way|what direction|does the arrow|do the arrows|should the arrow|why does the arrow)\b[^.!?]*$/.test(text),
@@ -1634,6 +1639,7 @@
     }]
   ]);
   const turns = new Map();
+  const approachRecordings = new Map();
   for (const item of everyday) {
     const [label] = item.steps[0];
     checks.set(label,item.check);
@@ -1658,6 +1664,15 @@
     const endings = new Set([check.explain,test.why,worked]);
     const turn = {entry,label,check,retry,test,challenge,clue,methods,trials,reason,reasonHint,reasoning,worked,endings};
     for (const line of [text,retry,...trials,...reasoning,...endings]) turns.set(line,turn);
+    if (entry.recordedMethod) {
+      for (const [teacher,method] of methods) {
+        const parts = [method, 'First. '+test.choices[0], 'Second. '+test.choices[1],
+          'You can also say, “Check my reasoning”.', 'You can also say, “Show me why”.'];
+        const key = 'science__'+entry.recordedMethod+'__'+teacher.toLowerCase();
+        const spoken = parts.map(part=>/[.!?]$/.test(part) ? part : part+'.').join(' ');
+        approachRecordings.set(teacher+'\n'+parts.join('\n'),{key,teacher,title:entry.title,text:spoken});
+      }
+    }
   }
   // Rephrase only an explanation already visible. A live prediction gets
   // a hint instead. No transcript or learner identifier is kept here.
@@ -2032,6 +2047,8 @@
   scienceReply.measurementFields = measurementFields;
   scienceReply.thermalMeasurements = thermalMeasurements;
   scienceReply.lookup = lookup;
+  scienceReply.approachRecording = (teacher, script) => approachRecordings.get(teacher+'\n'+script.filter(Boolean).join('\n'))?.key;
+  scienceReply.approachRecordings = () => [...approachRecordings.values()];
   if (typeof module !== 'undefined') module.exports = scienceReply;
   else window.scienceReply = scienceReply;
 })();

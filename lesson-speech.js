@@ -531,10 +531,15 @@
     const teacher = words('teacher-name');
     const region = window.studioLocale.englishVoice();
     const earlyVoice = region && region !== studioTeacherIntroductions[teacher]?.speech.default ? region+'/'+teacher : teacher;
+    const script = scriptFor(kind);
+    const scienceKey = kind === 'tutor' && window.scienceReply.approachRecording(teacher,script);
+    const scienceLocale = scienceKey && (window.studioLocale.englishVoice(id('tutor-answer').dataset.course) ||
+      studioTeacherIntroductions[teacher]?.speech.default);
+    const scienceClip = scienceLocale && studioLessonVoiceFiles[scienceKey+'__'+scienceLocale.toLowerCase()];
     const clip = approaches.length && approaches.every(passage => passage.url) ? approaches :
-      (early ? early[earlyVoice] : bundledClip(kind, path));
+      (scienceClip || (early ? early[earlyVoice] : bundledClip(kind, path)));
     if (scope === 'guided') readFeedback = local && playing?.button !== button;
-    read(scope, button, scriptFor(kind), clip);
+    read(scope, button, script, clip);
   }));
   for (const name of ['course-practical','course-practical-check']) {
     const disclosure = id(name);

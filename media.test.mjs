@@ -16,7 +16,15 @@ test('All lesson recordings match the media inventory, including all 27 large-nu
   assert.equal(scripts.get('c__england-ks4-theatre-cues__1__approach_0_robin').region,'england');
   assert.match(scripts.get('c__england-ks4-theatre-cues__1__approach_0_robin').text,/^Robin here\. /);
   assert.equal(scripts.get('c__us-ks4-library-pickup__0').region,'us');
-  assert.equal(keys.length,1451);
+  assert.equal(keys.length,1531);
+  const science = keys.filter(key => key.startsWith('science__'));
+  assert.equal(science.length,80);
+  const british = 'science__seedling-height__robin__en-gb';
+  const american = 'science__seedling-height__robin__en-us';
+  assert.equal(scripts.get(british).region,'england');
+  assert.equal(scripts.get(american).region,'us');
+  assert.equal(scripts.get(british).text,scripts.get(american).text);
+  assert.match(scripts.get(british).text,/Point to one plant\..*First\. The shorter plant\..*Second\. The taller plant\./);
   assert.equal(keys.filter(key => key.startsWith('u__') && key.endsWith('__en-gb')).length,72);
   assert.equal(keys.filter(key => key.includes('__approach_')).length,448);
   assert.equal(keys.filter(key => key.startsWith('c__england-year2-habitats__')).length,11);

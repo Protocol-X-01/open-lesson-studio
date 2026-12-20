@@ -5,6 +5,7 @@ import {resolve} from 'node:path';
 import {pathToFileURL} from 'node:url';
 import {courseKey,readLibrary} from '../library-data.mjs';
 import decks from '../flashcards.js';
+import science from '../science.js';
 
 const root = new URL('../',import.meta.url);
 const ledger = new URL('docs/evaluation/media-index.json',root);
@@ -49,6 +50,13 @@ export function expectedTracks(library,curriculum, onTrack) {
       add(track,unit,'Maya','en-US',{...context,region:'us'});
       add(track+'__en-gb',lines,'Maya','en-GB',{...context,region:'england'});
     });
+  }
+  for (const {key,teacher,title,text} of science.approachRecordings()) {
+    for (const [region,locale] of [['england','en-GB'],['us','en-US']]) {
+      const track = key+'__'+locale.toLowerCase();
+      add(track,text,teacher,locale,{course:'Primary science questions',courseId:'science/questions',
+        title,region,kind:'Teacher approach',text});
+    }
   }
   return tracks;
 }
