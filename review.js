@@ -326,6 +326,7 @@
     active = plan.due()[0];
     if (!active) { refresh(); return; }
     const {course, lesson} = cards.get(active);
+    window.studioLocale.markLanguage(get('review-card'), window.studioLocale.courseLanguage(course.path));
     const picture = lesson.picture;
     // A guided retry can already have rotated the stored schedule. Keep the
     // topic request bound to the card the learner is still looking at.

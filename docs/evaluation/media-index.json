@@ -9022,7 +9022,7 @@
   "artwork": {
     "assets/teachers.webp": "7a16c4244b11178946afb37c0ff10a07de4168a0a4565410d5e5151526664f90",
     "teacher-stage-art.js": "fe8afb068f3e2f2dcd458ca02163bf6083c75c818866ae52da095ba25ce9590f",
-    "flashcards.js": "360704cc91a952369aa18618fba9bab8ee1a29fe3fe3a208d4f13fb3c99ffbd4",
+    "flashcards.js": "802c8d5ef71c593176ca907f7243ce83654132177d8e0d53a578700f0491b965",
     "app/src-tauri/icons/icon.png": "ef81665bbfb2596cee4671ece8e7f380e9d023775badbf7f263756623d0e699b"
   }
 }

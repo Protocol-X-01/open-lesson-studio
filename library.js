@@ -1033,6 +1033,14 @@
     document.dispatchEvent(new Event('studio:course-change'));
     contextChanged();
     const course = currentCourse();
+    const language = window.studioLocale.courseLanguage(course.path);
+    for (const name of ['course-title', 'course-overview', 'course-steps', 'course-lesson']) {
+      window.studioLocale.markLanguage(id(name), language);
+    }
+    const guidedLanguage = window.studioLocale.englishVoice();
+    for (const section of [document.querySelector('.hero'), id('study-intro'), id('guided-check')]) {
+      window.studioLocale.markLanguage(section, guidedLanguage);
+    }
     const courseKey = key(course);
     currentStep = steps[courseKey] || 0;
     const lesson = course.lessons[currentStep];

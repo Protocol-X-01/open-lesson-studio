@@ -41,6 +41,9 @@ def check_regional_clips(page, requested):
     page.locator('#first-cards > summary').press('Enter')
     for path, teacher_clip, card_language in [('england','Robin','en'), ('us','en-US/Robin','en-US')]:
         page.select_option('#course-path', path)
+        locale = 'en-GB' if path == 'england' else 'en-US'
+        for section in ['#course-lesson','.hero','#guided-check','#first-card-word','#teacher-stage']:
+            expect(page.locator(section)).to_have_attribute('lang', locale)
         page.locator('#open-teacher-stage').press('Enter')
         page.locator('#stage-voice').press('Enter')
         assert page.evaluate('(key) => playedClips.at(-1) === studioTeacherVoices[key]', teacher_clip)
@@ -55,6 +58,12 @@ def check_regional_clips(page, requested):
         assert requested[-1].endswith('__en-gb.mp3') == (path == 'england')
         read.press('Enter')
         expect(page.locator('#teacher-name')).to_have_text('Robin')
+    page.select_option('#first-card-language','es')
+    page.select_option('#course-path','england')
+    expect(page.locator('#first-card-word')).to_have_attribute('lang','es')
+    page.select_option('#course-path','')
+    for section in ['#course-lesson','.hero','#guided-check','#teacher-stage']:
+        assert page.locator(section).get_attribute('lang') is None
 
 
 with sync_playwright() as pw:

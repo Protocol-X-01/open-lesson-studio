@@ -2191,6 +2191,7 @@
     updateShortcut();
     originalHelp = transferHelp = claimHelp = false;
     delete answer.dataset.course;
+    window.studioLocale.markLanguage(stage, window.studioLocale.englishVoice());
     delete stage.dataset.returnTo;
     id('stage-lesson').hidden = id('stage-greeting').hidden = false;
     followup.checked = false;
@@ -2207,6 +2208,7 @@
     send('open-class');
     context = source;
     answer.dataset.course = source?.subject?.split('/')[1] || '';
+    window.studioLocale.markLanguage(stage, window.studioLocale.englishVoice(answer.dataset.course));
     if (source && source.subject === window.studioLibrary.tutorContext().subject) {
       originalHelp = window.studioLibrary.usedHelp();
     }
@@ -2645,7 +2647,10 @@
   document.addEventListener('studio:class-close',reset);
   document.addEventListener('studio:gesture',() => { if (!stage.hidden) interrupt(); });
   document.addEventListener('studio:teacher', () => { reset(); identify(); });
-  document.addEventListener('studio:course-change', () => { if (context) reset(); });
+  document.addEventListener('studio:course-change', () => {
+    if (context) reset();
+    else window.studioLocale.markLanguage(stage, window.studioLocale.englishVoice());
+  });
   window.addEventListener('studio:notebook-change',reset);
   id('subject-picker').addEventListener('change',reset);
   id('topics').addEventListener('click',reset);

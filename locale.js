@@ -19,15 +19,18 @@
   }
   function setUS(value, silent) {
     us = Boolean(value);
+    document.documentElement.lang = us ? 'en-US' : 'en-GB';
     if (!silent) document.dispatchEvent(new Event('studio:locale-change'));
   }
-  function englishVoice(course = '') {
-    if (course.startsWith('england-')) return 'en-GB';
-    if (course.startsWith('us-')) return 'en-US';
-    const curriculum = document.getElementById('course-path')?.value;
-    if (curriculum === 'england') return 'en-GB';
-    if (curriculum === 'us') return 'en-US';
-    return '';
+  function courseLanguage(path) {
+    return path === 'england' ? 'en-GB' : path === 'us' ? 'en-US' : '';
   }
-  window.studioLocale = { localize, setUS, spelling, englishVoice, get us() { return us; } };
+  function englishVoice(course = '') {
+    return courseLanguage(course.split('-',1)[0]) || courseLanguage(document.getElementById('course-path')?.value);
+  }
+  function markLanguage(element, language) {
+    if (language) element.lang = language;
+    else element.removeAttribute('lang');
+  }
+  window.studioLocale = { localize, setUS, spelling, englishVoice, courseLanguage, markLanguage, get us() { return us; } };
 })();

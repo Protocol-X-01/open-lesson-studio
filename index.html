@@ -2921,17 +2921,20 @@ the inventory, evidence and outstanding checks.
   }
   function setUS(value, silent) {
     us = Boolean(value);
+    document.documentElement.lang = us ? 'en-US' : 'en-GB';
     if (!silent) document.dispatchEvent(new Event('studio:locale-change'));
   }
-  function englishVoice(course = '') {
-    if (course.startsWith('england-')) return 'en-GB';
-    if (course.startsWith('us-')) return 'en-US';
-    const curriculum = document.getElementById('course-path')?.value;
-    if (curriculum === 'england') return 'en-GB';
-    if (curriculum === 'us') return 'en-US';
-    return '';
+  function courseLanguage(path) {
+    return path === 'england' ? 'en-GB' : path === 'us' ? 'en-US' : '';
   }
-  window.studioLocale = { localize, setUS, spelling, englishVoice, get us() { return us; } };
+  function englishVoice(course = '') {
+    return courseLanguage(course.split('-',1)[0]) || courseLanguage(document.getElementById('course-path')?.value);
+  }
+  function markLanguage(element, language) {
+    if (language) element.lang = language;
+    else element.removeAttribute('lang');
+  }
+  window.studioLocale = { localize, setUS, spelling, englishVoice, courseLanguage, markLanguage, get us() { return us; } };
 })();
 
 ;
@@ -3651,7 +3654,7 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
 
   function syncLabel() {
     const lang = language.value;
-    word.lang = lang;
+    word.lang = lang === 'en' ? window.studioLocale.englishVoice() || 'en-GB' : lang;
     word.dir = lang === 'ar' ? 'rtl' : 'ltr';
     word.textContent = showWord ? getCard().words[lang] : '';
     reveal.textContent = showWord ? 'Hide word' : 'Show word';
@@ -3743,7 +3746,7 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
   }
   hear.addEventListener('click',speakWord);
   window.speechSynthesis?.addEventListener('voiceschanged',syncVoice);
-  document.addEventListener('studio:course-change', () => { stopSound(); syncVoice(); });
+  document.addEventListener('studio:course-change', () => { stopSound(); syncLabel(); syncVoice(); });
 
   function makePattern(context, kind) {
     const rate = 22050;
@@ -4161,6 +4164,7 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
     active = plan.due()[0];
     if (!active) { refresh(); return; }
     const {course, lesson} = cards.get(active);
+    window.studioLocale.markLanguage(get('review-card'), window.studioLocale.courseLanguage(course.path));
     const picture = lesson.picture;
     // A guided retry can already have rotated the stored schedule. Keep the
     // topic request bound to the card the learner is still looking at.
@@ -7402,6 +7406,14 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
     document.dispatchEvent(new Event('studio:course-change'));
     contextChanged();
     const course = currentCourse();
+    const language = window.studioLocale.courseLanguage(course.path);
+    for (const name of ['course-title', 'course-overview', 'course-steps', 'course-lesson']) {
+      window.studioLocale.markLanguage(id(name), language);
+    }
+    const guidedLanguage = window.studioLocale.englishVoice();
+    for (const section of [document.querySelector('.hero'), id('study-intro'), id('guided-check')]) {
+      window.studioLocale.markLanguage(section, guidedLanguage);
+    }
     const courseKey = key(course);
     currentStep = steps[courseKey] || 0;
     const lesson = course.lessons[currentStep];
@@ -13869,6 +13881,7 @@ const studioBoard = (() => {
     updateShortcut();
     originalHelp = transferHelp = claimHelp = false;
     delete answer.dataset.course;
+    window.studioLocale.markLanguage(stage, window.studioLocale.englishVoice());
     delete stage.dataset.returnTo;
     id('stage-lesson').hidden = id('stage-greeting').hidden = false;
     followup.checked = false;
@@ -13885,6 +13898,7 @@ const studioBoard = (() => {
     send('open-class');
     context = source;
     answer.dataset.course = source?.subject?.split('/')[1] || '';
+    window.studioLocale.markLanguage(stage, window.studioLocale.englishVoice(answer.dataset.course));
     if (source && source.subject === window.studioLibrary.tutorContext().subject) {
       originalHelp = window.studioLibrary.usedHelp();
     }
@@ -14323,7 +14337,10 @@ const studioBoard = (() => {
   document.addEventListener('studio:class-close',reset);
   document.addEventListener('studio:gesture',() => { if (!stage.hidden) interrupt(); });
   document.addEventListener('studio:teacher', () => { reset(); identify(); });
-  document.addEventListener('studio:course-change', () => { if (context) reset(); });
+  document.addEventListener('studio:course-change', () => {
+    if (context) reset();
+    else window.studioLocale.markLanguage(stage, window.studioLocale.englishVoice());
+  });
   window.addEventListener('studio:notebook-change',reset);
   id('subject-picker').addEventListener('change',reset);
   id('topics').addEventListener('click',reset);

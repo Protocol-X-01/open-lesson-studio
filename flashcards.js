@@ -276,7 +276,7 @@
 
   function syncLabel() {
     const lang = language.value;
-    word.lang = lang;
+    word.lang = lang === 'en' ? window.studioLocale.englishVoice() || 'en-GB' : lang;
     word.dir = lang === 'ar' ? 'rtl' : 'ltr';
     word.textContent = showWord ? getCard().words[lang] : '';
     reveal.textContent = showWord ? 'Hide word' : 'Show word';
@@ -368,7 +368,7 @@
   }
   hear.addEventListener('click',speakWord);
   window.speechSynthesis?.addEventListener('voiceschanged',syncVoice);
-  document.addEventListener('studio:course-change', () => { stopSound(); syncVoice(); });
+  document.addEventListener('studio:course-change', () => { stopSound(); syncLabel(); syncVoice(); });
 
   function makePattern(context, kind) {
     const rate = 22050;

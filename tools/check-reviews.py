@@ -28,11 +28,13 @@ with sync_playwright() as pw:
     # depending on an installed OS voice. Synthesis itself is outside this test.
     page.evaluate('''() => {
       window.spoken = [];
-      const offline = {localService:true, lang:'en-GB'};
+      const british = {localService:true, lang:'en-GB'};
+      const american = {localService:true, lang:'en-US'};
       window.SpeechSynthesisUtterance = class { constructor(text) { this.text = text; } };
-      window.speechSynthesis.getVoices = () => [{default:true,localService:false,lang:'en-GB'}, offline];
+      window.speechSynthesis.getVoices = () => [{default:true,localService:false,lang:'en-GB'}, british, american];
       window.speechSynthesis.speak = part => {
-        if (part.voice !== offline) throw Error('Expected the offline voice');
+        const offline = document.getElementById('review-options').dataset.course.startsWith('us-') ? american : british;
+        if (part.voice !== offline) throw Error('Expected the matching offline voice');
         spoken.push(part.text);
         part.onend();
       };
@@ -63,6 +65,8 @@ with sync_playwright() as pw:
                 const card = [first,first.alternate,first.extension][variant];
                 check(!start.hidden, key + ' skipped');
                 start.click();
+                const locale = key.startsWith('us-') ? 'en-US' : key.startsWith('england-') ? 'en-GB' : null;
+                check(get('review-card').getAttribute('lang') === locale, key + ' review language');
                 check(get('review-prompt').textContent === card.prompt, key + ' prompt');
                 check(!feedback.textContent && !clue.textContent, key + ' stale response');
                 check(JSON.stringify(read()) === narration([card.prompt,...visible()]), key + ' opening speech');
