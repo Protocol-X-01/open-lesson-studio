@@ -15,7 +15,7 @@ The disposable emulator ran Android 16 API 36 with ARM64 translation, a 16,384-b
 
 The first lesson in each new computing course played its bundled narration and stopped on request. An incorrect choice produced a specific clue. After the corrected choice, the method question had to be answered before the separate transfer problem appeared. The WebView’s select menus appeared in screenshots while their options were absent from UI automation dumps. The rehearsal used rendered menu labels for those selections and the accessibility tree for the lesson controls. Browser rehearsal covered all six lessons and next-day review. [Computing browser checks](../upper-secondary-computing.md)
 
-Robin’s six-beat extension showed a tap on beats one, three and six. Android reported playback from start until the automatic stop. The drawing advanced through every beat and identified both adjacent rests. The automation tree exposed the heading “Beats in order” but omitted the six labels beneath it. The follow-up classroom source puts the full numbered sequence in the group’s accessible name. Android testing of that follow-up and human listening remain open. Installed split checks matched before and after the walkthrough.
+Robin’s six-beat extension showed a tap on beats one, three and six. Android reported playback from start until the automatic stop. The drawing advanced through every beat and identified both adjacent rests. The automation tree exposed the heading “Beats in order” but omitted the six labels beneath it. The follow-up classroom source puts the full numbered sequence in the group’s accessible name. Installed split checks matched before and after the walkthrough. [Follow-up TalkBack evidence](rhythm-c0fedfd.md)
 
 ## Rights and release review
 

@@ -1,5 +1,7 @@
 # Android rehearsals
 
+The `c0fedfd` build verifies all three rhythm labels in Android and the complete six-beat TalkBack synthesis request. [Robin’s rhythm accessibility check](rhythm-c0fedfd.md)
+
 The `67374ab` rehearsal reproduces the unsigned packages for the upper-secondary computing courses and Robin’s timed rhythm update. [Current package and emulator evidence](computing-67374ab.md)
 
 The `49ff628` rehearsal tests both regional voices and the earlier six-beat puzzle on offline Android 16. [Regional voices rehearsal](regional-49ff628.md)
