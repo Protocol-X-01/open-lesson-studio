@@ -113,6 +113,37 @@ with sync_playwright() as pw:
     assert page.locator('#spoken-accept-label').inner_text() == 'Add to reply'
     page.keyboard.press('Escape')
     print('All three rates were read with distinct ordinals and offered as a reply.')
+    page.locator('#stage-close').press('Enter')
+    js("document.getElementById('school-courses').open = true")
+    for course, voice in [('england-year2-habitats', 'uk'), ('us-grade2-plant-tests', 'offline')]:
+        js('id => studioLibrary.openCourse(schoolLibrary.courses.find(course => course.id === id), 0)', course)
+        material = js('studioLibrary.currentCourse().lessons[0].coach')
+        choices = page.locator('#coach-choices button:enabled')
+        read_step = page.locator('[data-read-lesson=course-coach]')
+
+        def hear_step(include_question):
+            question = [page.inner_text('#course-task')] if include_question else []
+            feedback = page.inner_text('#coach-line')
+            expected = question + ([feedback] if feedback else []) + choices.all_inner_texts()
+            js(f'change([remote,uk,offline]); calls.length = 0')
+            read_step.press('Enter')
+            js('for (let i = 0; i < calls.length; i++) calls[i].onend()')
+            assert js('calls.map(c=>c.text)') == expected
+            assert js(f'calls.every(c=>c.voice==={voice})')
+            assert read_step.inner_text().strip().endswith('Read this step aloud')
+
+        hear_step(include_question=True)
+        page.locator('#coach-hint').press('Enter')
+        hear_step(include_question=True)
+        choices.get_by_text(next(iter(material['retry'])), exact=True).press('Enter')
+        hear_step(include_question=True)
+        choices.get_by_text(material['answer'], exact=True).press('Enter')
+        hear_step(include_question=False)
+        choices.get_by_text(material['method']['alternative'], exact=True).press('Enter')
+        hear_step(include_question=False)
+        choices.get_by_text(material['method']['answer'], exact=True).press('Enter')
+        hear_step(include_question=False)
+    print('Course audio follows the question, available choices, reason check and final feedback in both accents.')
     if args.port:
         origin = f'http://127.0.0.1:{args.port}'
         page.route('**/api/speech/status', lambda route: route.fulfill(json={'stt':True, 'tts':True}))

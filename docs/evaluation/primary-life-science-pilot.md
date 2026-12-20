@@ -32,3 +32,12 @@ The review rehearsal also completed a card, left it open until its next due date
 | --- | --- |
 | Open-Lesson-Studio-offline.zip | `c134cfdc2afa21fccca5a83fa8be6cada6c0695f5356137f20092c1e647d45ce` |
 | Spoken-Classroom.zip | `2687d48be6cae352a383abafe43d999450211e8246e8d903ef5124f7ad5147fb` |
+
+## Accessibility update
+
+The refreshed downloads passed both course journeys again after the [guided feedback and read-aloud fixes](accessibility.md#guided-feedback-in-the-primary-science-courses).
+
+| Browser download | SHA-256 |
+| --- | --- |
+| Open-Lesson-Studio-offline.zip | `bbb8b3c33e6466cf98913623054c372abcd5a569184e976874d24c6fd4e3e6ca` |
+| Spoken-Classroom.zip | `b89c59ce2e77ecf219f1a3f204b276452f57018e6b5943438676699c9554d834` |

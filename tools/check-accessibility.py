@@ -178,7 +178,25 @@ with sync_playwright() as pw:
         press('m')
         assert page.input_value('#course-subject') == 'Mathematics'
         assert page.inner_text('#course-lesson-title') == 'Stand the cups side by side'
-        activate('#course-steps button:nth-child(3)')
+        coach = page.evaluate('studioLibrary.currentCourse().lessons[0].coach')
+        activate('#coach-hint')
+        expect_focus('#coach-line')
+        assert coach['hint'] in page.inner_text('#coach-line')
+        wrong = next(iter(coach['retry']))
+        tab_to('#coach-choices button')
+        for _ in range(page.locator('#coach-choices button').count()):
+            if page.locator(':focus').inner_text() == wrong:
+                break
+            press('Tab')
+        assert page.locator(':focus').inner_text() == wrong
+        press('Enter')
+        expect_focus('#coach-line')
+        assert coach['retry'][wrong] in page.inner_text('#coach-line')
+        activate('#coach-why')
+        expect_focus('#coach-line')
+        assert coach['rethink'][wrong] in page.inner_text('#coach-line')
+        tab_to('#course-steps button:nth-child(3)', backwards=True)
+        press('Enter')
         expect_focus('#course-lesson-title')
         activate('#course-practical > summary')
         assert 'Scoop record' in page.inner_text('#course-practical')

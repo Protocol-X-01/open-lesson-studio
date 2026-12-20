@@ -183,8 +183,12 @@
       }
       case 'course-frame': return [words('frame-prompt'), words('frame-count')];
       case 'course-measurement': return [words('measurement-observation')];
-      case 'course-coach': return [words('coach-line'), ...Array.from(
-        id('coach-choices').querySelectorAll('button:enabled'), button => button.textContent)];
+      case 'course-coach': {
+        const choices = id('coach-choices');
+        const original = choices.getAttribute('aria-labelledby') === 'course-task';
+        return [original ? words('course-task') : '', words('coach-line'), ...Array.from(
+          choices.querySelectorAll('button:enabled'), button => button.textContent)];
+      }
       case 'puzzle': return [words('puzzle-guide'),words('puzzle-observation')];
       case 'tutor': return [id('model-reply-note').hidden ? '' : words('model-reply-note'), words('tutor-answer'),
         ...(id('setup-guidance')?.textContent ? [words('setup-guidance')] : []), ...Array.from(

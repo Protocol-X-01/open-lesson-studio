@@ -915,7 +915,6 @@
     const m = coach.method;
     choices.replaceChildren();
     choices.setAttribute('aria-labelledby','coach-line');
-    coachLine.tabIndex = -1;
     coachLine.textContent = localize('That choice fits. ' + m.prompt);
     const options = [m.answer, m.alternative];
     if (Math.random() < .5) options.reverse();
@@ -992,19 +991,15 @@
         button.dataset.result = correct ? 'correct' : 'retry';
         button.disabled = true;
         why.hidden = correct;
-        if (correct) {
-          return askReason();
-        } else {
-          why.onclick = () => {
-            document.dispatchEvent(new Event('studio:coach-change'));
-            coachLine.textContent = localize(coach.rethink[option]);
-            choices.querySelector('button:enabled')?.focus();
-            coachLine.scrollIntoView({block:'nearest'});
-          };
-          coachLine.textContent = localize(coach.retry[option] + ' ' + (attempts === 1
-            ? 'Try another choice.' : 'Explain the remaining choice before you select it.'));
-        }
-        choices.querySelector('button:enabled').focus();
+        if (correct) return askReason();
+        why.onclick = () => {
+          document.dispatchEvent(new Event('studio:coach-change'));
+          coachLine.textContent = localize(coach.rethink[option]);
+          coachLine.focus();
+        };
+        coachLine.textContent = localize(coach.retry[option] + ' ' + (attempts === 1
+          ? 'Try another choice.' : 'Explain the remaining choice before you select it.'));
+        coachLine.focus();
       });
       choices.append(button);
     }
@@ -1017,6 +1012,7 @@
     supported = true;
     document.dispatchEvent(new Event('studio:coach-change'));
     coachLine.textContent = localize(choosingReason ? coach.method.clue + ' ' + coach.method.prompt : coach.hint);
+    coachLine.focus();
   });
   again.addEventListener('click', () => {
     document.dispatchEvent(new Event('studio:coach-change'));

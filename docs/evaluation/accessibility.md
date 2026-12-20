@@ -161,3 +161,11 @@ This checks keyboard focus, Orca output logs and browser playback with synthetic
 ## Grade 8 function tables · 16 December 2026
 
 The [secondary maths check](secondary-algebra.md#screen-reader-and-narrow-layout) covers reading inputs, outputs and units in three California Grade 8 tables, then correcting a method choice with Orca. It also documents the narrow-layout scan of both offline packages.
+
+## Guided feedback in the primary science courses
+
+In the earlier classroom, a wrong choice moved focus straight to another button. Orca announced that button and missed the clue. Focus now moves to the feedback after a wrong choice, a hint request, or **Why doesn’t that work?**. Tab reaches the remaining choices. **Read this step aloud** reads the original question, any clue, and the available choices. During the reason check it reads the current prompt and choices, then reads the final feedback after the learner answers.
+
+In an isolated offline Chromium session, Orca logged the first misconception clue, the reason check and its correction, the new problem, the teacher’s targeted clue, and the review explanation in both primary science courses. The keyboard route returned from the teacher to the transfer button and advanced from a completed review to the alternate question on the next due day in the same tab. The test captured requested speech with host sound isolated.
+
+The [keyboard regression](../../tools/check-accessibility.py) checked visible feedback focus at widths of 320 and 1280 CSS pixels. The [device voice regression](../../tools/check-device-voice.py) checked the read-aloud text and locale, including hints, wrong choices, and method feedback. Both exact [browser downloads](primary-life-science-pilot.md#accessibility-update) passed the offline curriculum and voice regressions. Human listening and Android TalkBack checks remain open for this revision.
