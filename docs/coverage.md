@@ -107,7 +107,7 @@ In the offline classroom, open the teacher and try one of these questions. While
 | --- | --- | --- | --- |
 | [Find a unit rate](subjects/mathematics.md#course-ks3-grade-7-investigate-a-school-fundraiser-lesson-1) | [7.RP.1](https://www2.cde.ca.gov/cacs/id/web/476) | Express a fractional-hour flow rate per hour. | Compare two rates given in different units, including fractional quantities. |
 | [Test a donation rule](subjects/mathematics.md#course-ks3-grade-7-investigate-a-school-fundraiser-lesson-2) | [7.RP.2.a](https://www2.cde.ca.gov/cacs/id/web/477) | Decide whether a fee schedule is proportional and explain why. | Plot a table on axes and explain how the graph supports or rules out proportionality. |
-| [Estimate a tip](subjects/mathematics.md#course-ks3-grade-7-investigate-a-school-fundraiser-lesson-3) | [7.RP.3](https://www2.cde.ca.gov/cacs/id/web/481) | Calculate the final price after a discount. | Reverse a sequence of percentage changes to recover an unknown original price. |
+| [Estimate a tip](subjects/mathematics.md#course-ks3-grade-7-investigate-a-school-fundraiser-lesson-3) | [7.RP.3](https://www2.cde.ca.gov/cacs/id/web/481) | Calculate a discounted price and work back from a known final price through two successive markdowns. | Work back when a fixed coupon and sales tax follow a markdown, and explain how rounding affects the starting price. |
 
 In the offline classroom, open the teacher and try one of these questions. While the example is open, ask “What about 6?” or choose another whole number from 2 to 20. The teacher keeps the other quantities fixed. This practice counts as help and does not schedule a review by itself.
 

@@ -212,6 +212,55 @@
     };
   }
 
+  const priceChange = '(increased|raised|reduced|decreased) by ('+number+') *(?:%|percent|per cent)';
+  const originalPrice = new RegExp(
+    '^(?:a|the) price was '+priceChange+
+    '(?:,? then '+priceChange+' on the (?:new|resulting) price)?'+
+    '[.!] (?:the final price is|it now costs) ([$£])('+number+')[.!] '+
+    '(?:what (?:was|is) the original price|find the original price)$');
+
+  function reversePrice(text) {
+    const match = text.match(originalPrice);
+    if (!match) return;
+    const [,first,firstRate,second,secondRate,currency,finalPrice] = match;
+    const hundred = ratio(100n), one = ratio(1n);
+    const changes = [[first,firstRate]];
+    if (second) changes.push([second,secondRate]);
+    const multipliers = changes.map(([direction,value])=>{
+      const rate = calculate(decimal(value),'÷',hundred);
+      return calculate(one, /^(?:increased|raised)$/.test(direction) ? '+' : '-', rate);
+    });
+    const hint = second ?
+      'Start with the final price. What fraction of the earlier price does the final price represent? Divide by that fraction before undoing the first change.' :
+      'What fraction of the original price does the final price represent? Divide the final price by that fraction to recover the whole.';
+    const final = decimal(finalPrice);
+    if (multipliers.some(multiplier=>multiplier.n < 0n)) {
+      return {sum:'Check the reduction.',check:'A reduction greater than 100% cannot describe a non-negative price.',hint};
+    }
+    if (multipliers.some(multiplier=>multiplier.n === 0n)) {
+      return {
+        sum: final.n === 0n ? 'The original price cannot be recovered.' : 'The stated changes cannot produce that final price.',
+        check:'A 100% reduction produces a zero price regardless of the starting amount. A later percentage change still leaves it at zero.',
+        hint
+      };
+    }
+    const money = value=>100n%value.d === 0n ? currency+format(value) :
+      format(value)+(currency === '£' ? ' pounds' : ' dollars');
+    let value = final;
+    const steps = multipliers.slice().reverse().map(multiplier=>{
+      const before = calculate(value,'÷',multiplier);
+      const fraction = format(multiplier);
+      const step = 'Divide '+money(value)+' by '+fraction+' to get '+money(before)+'.';
+      value = before;
+      return step;
+    });
+    return {
+      sum:'The original price is '+money(value)+' before any rounding.',
+      check:steps.join(' ')+' To check, multiply by each factor in the original order.',
+      hint
+    };
+  }
+
   function comparison(correct,hint) {
     return {comparison:true,sum:correct ? 'Those quantities are equal.' : 'Those quantities are unequal.',check:hint,hint};
   }
@@ -271,6 +320,8 @@
     if (converted) return converted;
     const change = percentageChange(text);
     if (change) return change;
+    const reversed = reversePrice(text);
+    if (reversed) return reversed;
     const compared = compareGroups(text);
     if (compared) return compared;
     const percent = text.match(percentage);

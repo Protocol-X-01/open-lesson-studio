@@ -22,7 +22,8 @@ with sync_playwright() as pw:
       const choose=text=>options().find(b=>b.textContent===text).click();
       const audio=[];
       Object.defineProperty(window,'speechSynthesis',{value:{
-        getVoices:()=>[{localService:true,lang:'en-GB'}],cancel(){},addEventListener(){},removeEventListener(){},
+        getVoices:()=>['en-GB','en-US'].map(lang=>({localService:true,lang})),
+        cancel(){},addEventListener(){},removeEventListener(){},
         speak(utterance){audio.push(utterance.text);utterance.onend();}
       }});
       Object.defineProperty(window,'SpeechSynthesisUtterance',{value:class {constructor(text){this.text=text;}}});
@@ -216,7 +217,7 @@ with sync_playwright() as pw:
       return {cards,paths,examples,choiceExamples};
     }""")
     print(counts)
-    assert counts==dict(cards=414,paths=5382,examples=1350,choiceExamples=540) and not errors,(counts,errors)
+    assert counts==dict(cards=540,paths=7020,examples=1350,choiceExamples=540) and not errors,(counts,errors)
     page.evaluate("studioReview.restore({version:1,records:{'england-ks2-mathematics/0':{due:1,gap:3}}})")
     page.click('#review-list summary')
     page.click('#review-start')

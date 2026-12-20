@@ -583,6 +583,14 @@ test('framed calculation and observation clues use the written tutor without sen
   const science = await ask('Without telling me the answer, why does a pinwheel turn in a breeze?');
   assert.equal(science.source,'lesson');
   assert.doesNotMatch(science.answer,/slanted blade/);
+  const price = 'A price was reduced by 10%, then increased by 25% on the new price. The final price is £135. What was the original price?';
+  const reverse = await ask(price);
+  assert.equal(reverse.source,'calculation');
+  assert.match(reverse.answer,/original price is £120\b/);
+  const reverseHint = await ask('Give me a hint: '+price);
+  assert.equal(reverseHint.source,'calculation');
+  assert.match(reverseHint.answer,/before undoing the first change/);
+  assert.doesNotMatch(reverseHint.answer,/£120|£108/);
   assert.equal(calls.length,0);
 });
 

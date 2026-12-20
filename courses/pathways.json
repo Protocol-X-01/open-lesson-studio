@@ -5059,67 +5059,70 @@
             }
           },
           "extension": {
-            "prompt": "A $60 jacket is marked down 25%. A coupon then takes another $5 off. What is the final price before tax?",
-            "answer": "$40",
+            "prompt": "A helmet's price was reduced by 10%, then by another 20% of the new price. The final price before tax was $108. What was the original price?",
+            "answer": "$150",
             "alternatives": [
-              "$45",
-              "$30"
+              "$140.40",
+              "$135"
             ],
-            "hint": "Find a quarter of the original price before using the coupon.",
-            "explanation": "A quarter of $60 is $15. Take off $15 to get $45, then use the $5 coupon to pay $40.",
+            "hint": "The final price is a fraction of the price just before the second sale. Work out which fraction it is, then undo that sale first.",
+            "explanation": "Divide $108 by 0.8 to recover $135, the price after the first sale. Divide $135 by 0.9 to recover $150. Check forward. Ninety percent of $150 is $135, and eighty percent of $135 is $108.",
             "reasoning": {
-              "prompt": "Why calculate the percentage first?",
-              "answer": "The discount applies to the original price",
-              "alternative": "The coupon changes the original percentage",
-              "probe": "Cover the coupon with your hand. Which price does the store use when it first marks down the jacket?",
+              "prompt": "What should you do to undo the second markdown?",
+              "answer": "Divide the final price by 0.8",
+              "alternative": "Add 20% of the final price",
+              "probe": "The final price is the part that stayed after the last sale. Which operation would recover the whole if you know the part and its fraction?",
               "wording": {
                 "answer": [
-                  "The store marks down the starting price before using the coupon"
+                  "Divide the final price by eight tenths"
                 ],
                 "alternative": [
-                  "The coupon changes the discount rate"
+                  "Increase the sale price by twenty percent"
                 ]
               }
             },
             "choiceHints": {
-              "$45": "What discount is still available after taking off a quarter of the price?",
-              "$30": "Is the second discount a fixed number of dollars or another percentage?"
+              "$140.40": "Adding the two rates to the final price uses the same base twice. Which price did the shop use for the second markdown?",
+              "$135": "That takes you back to the tag after the first markdown. Which earlier sale do you still need to undo?"
             },
             "example": {
-              "prompt": "A store reduces a $100 helmet by 10%, then takes 20% off the reduced price. What is the final price before tax?",
-              "answer": "$72",
-              "alternative": "$70",
-              "confirm": "You used the new price for the second reduction.",
-              "retry": "What price is on the tag when the second sale starts?",
-              "explain": "The first reduction leaves $90. One fifth of $90 is $18. Subtracting that gives $72. Adding the two rates would wrongly apply both discounts to the first price."
+              "prompt": "A $64 jacket is marked down 25%. A coupon then takes another $5 off. What is the final price before tax?",
+              "answer": "$43",
+              "alternative": "$48",
+              "confirm": "You included the fixed coupon after the markdown.",
+              "retry": "One change is a fraction of the tag price. The other takes off a fixed amount in dollars.",
+              "explain": "A quarter of $64 is $16. Take off $16 to get $48, then use the $5 coupon to pay $43."
             },
             "clarify": [
               {
-                "topic": "The price used to calculate the first markdown",
-                "label": "First markdown",
+                "topic": "Undoing the second markdown by dividing by the part paid",
+                "label": "Undo the last sale",
                 "terms": [
-                  "original",
-                  "first",
-                  "starting price",
-                  "quarter",
-                  "one fourth",
-                  "percentage"
+                  "divide",
+                  "fraction",
+                  "last sale",
+                  "second markdown",
+                  "twenty percent",
+                  "part paid",
+                  "eight tenths"
                 ],
-                "ask": "Which price was on the tag before either discount?",
-                "follow": "Where would you write the amount saved by the first reduction?"
+                "ask": "If the last markdown removed one fifth of the tag price, what part of the tag price did you pay?",
+                "follow": "Which quantity would you divide by that part to recover the earlier tag price?"
               },
               {
-                "topic": "Applying a fixed dollar coupon after a markdown",
-                "label": "Coupon",
+                "topic": "Recovering the price before the first markdown",
+                "label": "Undo the first sale",
                 "terms": [
-                  "coupon",
-                  "fixed",
-                  "dollars off",
-                  "voucher",
-                  "second discount"
+                  "first sale",
+                  "first markdown",
+                  "starting price",
+                  "original price",
+                  "ten percent",
+                  "nine tenths",
+                  "next step"
                 ],
-                "ask": "Which instruction gives a dollar amount without asking you to calculate a rate?",
-                "follow": "Would that saving change if the jacket cost twice as much?"
+                "ask": "Once you know the price before the last sale, which earlier change is still in that price?",
+                "follow": "How could you run both changes forward to check your starting price?"
               }
             ]
           },
@@ -5167,8 +5170,8 @@
         },
         "alignment": {
           "standard": "7.RP.3",
-          "evidence": "Calculate the final price after a discount.",
-          "gap": "Reverse a sequence of percentage changes to recover an unknown original price.",
+          "evidence": "Calculate a discounted price and work back from a known final price through two successive markdowns.",
+          "gap": "Work back when a fixed coupon and sales tax follow a markdown, and explain how rounding affects the starting price.",
           "source": "https://www2.cde.ca.gov/cacs/id/web/481"
         }
       }

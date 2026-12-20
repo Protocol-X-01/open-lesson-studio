@@ -741,7 +741,7 @@ test('regional maths guided keys agree with the independent calculations for eac
     'Compare areas': [3*5*2**2+' square metres',4*3*3**2/2+' square metres',(4*3-2*1)*3**2+' square metres'],
     'Find a unit rate': [(3/4)/(1/2)+' gallons',18/(45/60)+' gallons',28/(2/5)+' tickets'],
     'Test a donation rule': [[2,4,6].map(n=>'$'+3*n).join(', '),'$'+14/4*10,'No, the line misses the origin'],
-    'Estimate a tip': ['$'+(25+25*16/100),(90-80)/80*100+'%','$'+(100*(1-0.1)*(1-0.2))],
+    'Estimate a tip': ['$'+(25+25*16/100),(90-80)/80*100+'%','$'+(64*(1-0.25)-5)],
     'Coin twins': [7-(2*2+1)+'p','5p and 2p','10p, 2p and 2p'],
     'Change from a pound': [100-70+'p',100-26+'p','Get '+(100-81-14)+'p more'],
     'Can we afford it?': [40-12-13+'p',28+26-50+'p','No, I need '+(35+30-60)+'p more'],

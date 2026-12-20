@@ -64,6 +64,25 @@ test('percentage change uses the original count and its check keeps the result f
   assert.equal(solve('There were 50 seats and now there are 60. What color should they be?'),undefined);
 });
 
+test('original prices undo each explicit percentage in reverse order', () => {
+  const pounds = 'A price was reduced by 20%, then increased by 10% on the new price. The final price is £88. What was the original price?';
+  assert.match(reply(pounds,'auto'), /^The original price is £100\b.*Divide £88 by 1\.1 to get £80.*Divide £80 by 0\.8 to get £100/);
+  const dollars = 'A price was reduced by 10%, then reduced by 20% on the new price. The final price is $108. What was the original price?';
+  assert.match(reply(dollars,'auto'), /^The original price is \$150\b.*Divide \$108 by 0\.8 to get \$135.*Divide \$135 by 0\.9 to get \$150/);
+  for (const mode of ['hint','check']) {
+    assert.match(reply(dollars,mode), /before undoing the first change/);
+    assert.doesNotMatch(reply(dollars,mode), /\$135|\$150|0\.8|0\.9/);
+  }
+  const ask = (change,final) => 'The price was '+change+'. It now costs £'+final+'. Find the original price.';
+  assert.match(reply(ask('reduced by 12.5 per cent','70'),'auto'), /original price is £80\b/);
+  assert.match(reply(ask('raised by 200%','100'),'auto'), /100\/3 pounds/);
+  assert.match(reply(ask('decreased by 100%','0'),'auto'), /cannot be recovered/);
+  assert.match(reply(ask('decreased by 100%','1'),'auto'), /cannot produce/);
+  assert.match(reply(ask('decreased by 110%','1'),'auto'), /reduction greater than 100%/);
+  assert.equal(solve(dollars.replace('on the new price','on the original price')),undefined);
+  assert.equal(solve(dollars.replace('What was the original price?', 'How much tax was paid?')),undefined);
+});
+
 test('dimension checks and conversions use the right power and compatible units', () => {
   for (const [question,answer] of [
     ['How many square centimetres are in 0.25 square metres?', '2500'],
