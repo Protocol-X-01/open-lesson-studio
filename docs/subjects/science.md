@@ -4100,6 +4100,44 @@ Calculate the two ratios separately before comparing them.
 </details>
 
 <details>
+<summary>Why repeat the readings with a reference resistor?</summary>
+
+Suppose the meter made the same error with both components. What would you look for in the two sets of readings before blaming the lamp?
+
+Use the reference trials to check whether the pattern appears with the same meter and voltage steps. A discrepancy seen only with the lamp gives you a reason to investigate the lamp. Repeat readings alone cannot rule out an error that affects only one component.
+
+</details>
+
+**Compare a lamp with a reference resistor**
+
+Use these invented readings to ask whether a discrepancy follows the component or the measurement setup.
+
+**What you need**
+
+- This example log
+- Pencil and paper or a spreadsheet
+
+**Plan and measure**
+
+1. Each trial reads the current at 2 V and then 6 V. Every 2 V reading is 0.15 A. The 6 V readings, in the order shown in the table, are 0.44 A, 0.45 A, 0.34 A and 0.32 A.
+2. Predict the 6 V current for each trial if the resistance stays fixed. Treat the voltage values as exact. Each current reading has a bound of ±0.01 A. Work out how that bound changes when you multiply the 2 V current to predict the current at 6 V.
+3. Compare the measured and predicted currents, including uncertainty in both values. Keep the two repeats visible when describing what the data support.
+
+Reference resistor and lamp trials
+
+| Trial | Predicted at 6 V (A) | Measured at 6 V (A) | Consistent within the bounds? |
+| --- | --- | --- | --- |
+| Reference resistor 1 |  |  |  |
+| Reference resistor 2 |  |  |  |
+| Lamp 1 |  |  |  |
+| Lamp 2 |  |  |  |
+
+**Explain your evidence**
+
+1. How do the repeated reference readings change your confidence in the lamp comparison?
+2. How could you compare two lamp readings at the same voltage to test whether warming matters? What would you keep fixed?
+
+<details>
 <summary>Check your thinking</summary>
 
 No, the resistance increases. The first ratio is 10 Ω and the second is about 13.3 Ω.
@@ -4316,6 +4354,44 @@ What should you investigate before using a no-outside-impulse model?
 Check whether something outside the two carts can act during the measured interval.
 
 </details>
+
+<details>
+<summary>Why repeat the collision with the track brake off?</summary>
+
+Imagine turning the brake off but changing the cart masses as well. What would make it hard to tell which change mattered?
+
+Use the same carts, starting velocities, measurement interval and measurement method. Compare repeats with the brake off and on. If the change follows the brake, investigate an outside impulse and check whether the measurements also change with the setup.
+
+</details>
+
+**Repeat the collision with the track brake off and on**
+
+Use an invented motion log to test whether a change in the carts' total momentum follows a change in the track.
+
+**What you need**
+
+- This example log
+- Pencil and paper or a spreadsheet
+
+**Plan and measure**
+
+1. The masses, starting velocities, direction convention and observation interval are the same in all four runs. Each before total is +5.00 kg m/s. The after totals in table order are +4.95, +4.90, +4.50 and +4.55 kg m/s.
+2. Find the signed change in total momentum for each run. Each total has an uncertainty bound of ±0.10 kg m/s. Decide how far the before and after totals could differ through measurement uncertainty alone.
+3. Compare which runs agree with zero change within that bound. Describe what the comparison suggests about outside impulse during the measured interval.
+
+Repeated runs with the track brake off and on
+
+| Run | Before (kg m/s) | After (kg m/s) | Signed change (kg m/s) | Consistent with zero change? |
+| --- | --- | --- | --- | --- |
+| Brake off 1 |  |  |  |  |
+| Brake off 2 |  |  |  |  |
+| Brake on 1 |  |  |  |  |
+| Brake on 2 |  |  |  |  |
+
+**Explain your evidence**
+
+1. Could a measurement bias vary when the brake is on? Describe one independent check that would help you tell.
+2. What outcome in a new repeat would make you reconsider your interpretation?
 
 <details>
 <summary>Check your thinking</summary>

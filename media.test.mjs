@@ -8,8 +8,8 @@ import {compareIndex,expectedTracks,verifyMedia} from './tools/media-index.mjs';
 test('All lesson recordings match the media inventory, including all 27 large-number scripts', async () => {
   const library = await readLibrary();
   const keys = await verifyMedia(library, await readCurriculum());
-  assert.equal(keys.length,1270);
-  assert.equal(keys.filter(key => key.includes('__approach_')).length,360);
+  assert.equal(keys.length,1286);
+  assert.equal(keys.filter(key => key.includes('__approach_')).length,376);
   assert.ok(!keys.some(key => key.includes('maths-ks1-thousand')));
   const numbers = JSON.parse(await readFile(new URL('./courses/large-numbers.json',import.meta.url),'utf8'));
   assert.equal(numbers.length,9);

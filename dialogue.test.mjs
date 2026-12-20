@@ -441,7 +441,7 @@ test('teacher approaches stay with their inquiry and return to the shared explan
       assert.equal(reply.lessonInquiry(lesson,'Why?',item.first,'constructor')?.text,item.again);
     }
   }
-  assert.equal(combinations,360);
+  assert.equal(combinations,376);
 });
 
 test('new primary maths inquiries recognise unfamiliar questions without taking over submitted answers', () => {

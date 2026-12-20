@@ -5285,6 +5285,46 @@
       "source": "b124cc718e6141d59f4ecfbf538c8aca33835d1a5d85eac8fa1c924f75dd355a",
       "sha256": "77221b20c6c3a126b097f996ee1c9daf241ae08faba07ee402bb72bf8a6f9dea"
     },
+    "c__england-ks4-circuits__2__approach_0_maya": {
+      "teacher": "Maya",
+      "source": "3e8b60a8bdfa0b52e4449d0b6eccfefbd3bd7f5c092dd2475f5d9d3c30521740",
+      "sha256": "f4e87fb3c32a65035ddf0f01ca0d9ebe5470359ce270116bf0e931ebb92f1376"
+    },
+    "c__england-ks4-circuits__2__approach_0_daniel": {
+      "teacher": "Daniel",
+      "source": "d332d6886d33ed4e7a7501bd553d8d24976dc3f2300d39ec3a0f14fda407b154",
+      "sha256": "617f067a6d851caf238c5439ef76bdabfe7a05ab1537dd3b6ba24609d93074e2"
+    },
+    "c__england-ks4-circuits__2__approach_0_anika": {
+      "teacher": "Anika",
+      "source": "9e3e9c324cec94187b3c712e04b81332284219b440d194a24d2aec379db3a666",
+      "sha256": "40c066a4e767d4498169e0e9fb44ad458363d9d8ff750db861fb2ea9e4025cb8"
+    },
+    "c__england-ks4-circuits__2__approach_0_robin": {
+      "teacher": "Robin",
+      "source": "72cae51f09cda49eb1ca5e9f4f5ec2630de1395f7258c6d779556b152e4d767d",
+      "sha256": "f8b05530cc0b498f00cf83b0557fed272ec4c418698aed31e52727c8cbcff8e6"
+    },
+    "c__england-ks4-circuits__2__approach_0_samira": {
+      "teacher": "Samira",
+      "source": "285154e3abb53a6f591698af80f70c1287e134e8a543193063b69e04dc0f14ea",
+      "sha256": "268b18d395bc481a0ed757451861c67fc9a277537cc45df5c15078ab16dd5cf3"
+    },
+    "c__england-ks4-circuits__2__approach_0_rafael": {
+      "teacher": "Rafael",
+      "source": "30ecbc044166afbe0064522407c23f0a9d41fed98d07c505989b0cfbee49329d",
+      "sha256": "adb1cea07be70329a8fbaf6373a2cf7fba37a2f78de3966268d7cfc6e0bdac1e"
+    },
+    "c__england-ks4-circuits__2__approach_0_alex": {
+      "teacher": "Alex",
+      "source": "f11354b3e3af60d69ae5f2a4f7604ccff516199ba3ad47f815a4d3a790e031a9",
+      "sha256": "7155f59f6cd340dfcb57ac6f3df6a820e7fee0383b37fb0f1fcc1b4bafffd0e7"
+    },
+    "c__england-ks4-circuits__2__approach_0_elena": {
+      "teacher": "Elena",
+      "source": "5bd34704ec0af36798cc89ff36919b3f548510075bd7531a040eb65d71660e6a",
+      "sha256": "26a3bd2e4ae626d62d8a25881be0224be0c7215d69ca10b1a3eca36ca6728688"
+    },
     "c__us-hs-momentum__0": {
       "teacher": "Maya",
       "source": "0c9a818feb01231abb264f067d3015065105778f708f9ac1016182665360761c",
@@ -5299,6 +5339,46 @@
       "teacher": "Maya",
       "source": "f4c918076227ba8682f384dd8be13f5991b75698e831699b65048de253b4008c",
       "sha256": "5fc702353f2ac5199d924f03919b4931dee9f6acdb83315ab467d39fe7cb333c"
+    },
+    "c__us-hs-momentum__2__approach_0_maya": {
+      "teacher": "Maya",
+      "source": "586e0573e308cf467f1edf97021b6ca0b8871816499c496b31bceacc48173d59",
+      "sha256": "900395481fd1179e708771164eecbf2a847f93c2026d695d7e319d76c273f814"
+    },
+    "c__us-hs-momentum__2__approach_0_daniel": {
+      "teacher": "Daniel",
+      "source": "88556525e6a94c512523d4a36c9c3b4118f71769b8fa75d75cb742f2171ee3ce",
+      "sha256": "51fc4cfdff9a8f875e659ada08415cc01eeae162ac072fdef2292a79b4d9fe7c"
+    },
+    "c__us-hs-momentum__2__approach_0_anika": {
+      "teacher": "Anika",
+      "source": "7cd1dea2167d5f6b6cb1a25e44b26ebe8b2907d67c284ef41605cfa71a39dcc4",
+      "sha256": "5dc739e2a8ccdd7b887f2644d6066bc3479a10f192ff40a95e5107b05b0eab71"
+    },
+    "c__us-hs-momentum__2__approach_0_robin": {
+      "teacher": "Robin",
+      "source": "04cf4eee1631c32dc1ed94bd48f6d23925d00e6449a5b02890c6c9342e406193",
+      "sha256": "8756036d533ef4a8097798e0dc4c00a1d8615c2374a47bcd1e2e0575d2caf260"
+    },
+    "c__us-hs-momentum__2__approach_0_samira": {
+      "teacher": "Samira",
+      "source": "6a041a2dbf7b86911aa358b7a5a9a928d455535c44d6d3048e97844b4071e38b",
+      "sha256": "8935b166bbf14d219bb9848e66b8c03fb836c6d3ba9bbd02252c6c8dc2637a7d"
+    },
+    "c__us-hs-momentum__2__approach_0_rafael": {
+      "teacher": "Rafael",
+      "source": "4110ed302fbe065e9af60a7fd7cc6fabb21cf50934f7c8c9f0f6fbb12a934011",
+      "sha256": "680b53910225178b0caa09594c76ad1f36bfc8e934134b566f15b10fa15554d0"
+    },
+    "c__us-hs-momentum__2__approach_0_alex": {
+      "teacher": "Alex",
+      "source": "c618634ff15e223850ce4352a194700db97059807d0ae09ce9ff3541006b82f8",
+      "sha256": "3fbe6bc3554e65a075b668eb32c38869743964cc4c2a62ecf203e5b26b357ae8"
+    },
+    "c__us-hs-momentum__2__approach_0_elena": {
+      "teacher": "Elena",
+      "source": "dd545ba155caa87a43ab434861531a7d9b8f42ae05de583a12caeaa32cddf705",
+      "sha256": "78f46cce040cb5b64daf29052eecce85cbc42a792ea31612e2952aff5d9761c4"
     },
     "c__pe-early-fun__0": {
       "teacher": "Maya",

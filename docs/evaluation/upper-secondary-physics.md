@@ -15,3 +15,13 @@ The two tested downloads match classroom source `b4273ad`. Compared with the fro
 ## Independent transfer session
 
 The private pilot pack gives learners two readings to compare on every card. It separates four reasoning skills and tracks before, immediate and delayed attempts by build, form and route. The results so far come from automated rehearsals. [Pilot instructions and observer key](upper-secondary-physics-pilot.md) · [Learner cards](upper-secondary-physics-cards.md)
+
+## Repeat a comparison
+
+The final lesson in each course now has an offline investigation with four example trials and a blank table in the printable workbook. In England, ask why the reference resistor helps. In California, ask why the collision is repeated with the brake off. Each teacher offers a different question about evidence or controls. Learners can hear two of those questions in sequence and return to their original method choice.
+
+For the **reference resistor and lamp**, tripling the voltage gives a fixed-resistance prediction of 0.45 A. Its uncertainty is ±0.03 A because the starting reading is multiplied by three, so the maximum combined discrepancy is 0.04 A when the new reading also has a ±0.01 A bound. The two reference readings differ from the prediction by 0.01 A and 0.00 A. The lamp readings differ by 0.11 A and 0.13 A. A repeat at the same voltage with temperature tracked can help test whether warming explains the pattern.
+
+For the **collision**, the two brake-off changes are −0.05 and −0.10 kg m/s. The brake-on changes are −0.50 and −0.45 kg m/s. Both totals contribute to the ±0.20 kg m/s comparison bound. The two brake-off runs agree with zero change within that bound. The two brake-on runs warrant investigation. An independently measured velocity or an alternating trial order can help distinguish a brake effect from measurement bias or drift.
+
+Both browser downloads passed the 48 offline teacher-and-lesson journeys at 320 pixels, including approach comparisons, return to the original method choices and blank print tables. The England duet played in the offline ZIP and the California duet played in the spoken ZIP. These checks verify the activity and playback state. The datasets are invented and the separate participant protocol remains pinned to its named build.

@@ -31,6 +31,19 @@ with sync_playwright() as pw:
             assert page.locator('#course-picker').is_visible()
             page.select_option('#course-picker',key)
             assert page.locator('#course-steps button').count()==3
+            page.locator('#course-steps button').nth(2).press('Enter')
+            practical = page.locator('#course-practical')
+            practical.locator('summary').press('Enter')
+            table = practical.locator('.practical-table')
+            assert table.get_by_role('rowheader').count()==4
+            columns = 3 if region=='england' else 4
+            assert table.locator('tbody td').all_text_contents()==['']*(columns*4)
+            assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+            page.evaluate('window.print=()=>{}')
+            page.locator('#print-course').press('Enter')
+            print_table = page.locator('#print-sheet .worksheet .practical-table')
+            assert print_table.locator('tbody td').all_text_contents()==['']*(columns*4)
+            page.evaluate("dispatchEvent(new Event('afterprint'))")
     if args.primary or args.first_science:
         units = [
             ('england','Year 4',1,2), ('us','Grade 4',1,2)
@@ -96,6 +109,22 @@ with sync_playwright() as pw:
               await ask(question);
               check(board()===inquiry.first&&!record(),'grounded question');
               await ask('Can you show me another way?');
+              if(inquiry.approaches){
+                const active=teacher.dataset.teacher;
+                check(board()===inquiry.approaches[active]&&!record(),'teacher approach');
+                const compare=[...get('teacher-decisions').children].find(b=>b.textContent.startsWith('Compare with '));
+                compare.click();
+                const speakers=[...get('tutor-answer').querySelectorAll('[data-approach-speaker]')];
+                check(speakers.length===2 && speakers[0].dataset.approachSpeaker===active,'comparison order');
+                for(const speaker of speakers){
+                  const name=speaker.dataset.approachSpeaker;
+                  check(speaker.textContent.includes(inquiry.approaches[name]) &&
+                    speaker.dataset.recording===('c__'+course.id+'__'+i+'__approach_'+j+'_'+name.toLowerCase()),
+                    'recorded approach');
+                }
+                choose('Back to the explanation');
+                await ask('Can you show me another way?');
+              }
               check(board()===inquiry.again&&!record(),'grounded follow-up');
             }
             if(j===0){
