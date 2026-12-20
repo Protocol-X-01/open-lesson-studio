@@ -16,6 +16,16 @@ with sync_playwright() as pw:
     browser = pw.chromium.launch(executable_path=shutil.which('chromium'))
     page = browser.new_page(viewport={'width':320,'height':640}, reduced_motion='reduce')
     posts,errors = [],[]
+    page.add_init_script("""{
+        const fetchLocal = window.fetch;
+        window.readingRedirects = [];
+        window.fetch = (url, options) => {
+            if (url === '/api/reading-focus') {
+                readingRedirects.push(new Request(new URL(url, location.href), options).redirect);
+            }
+            return fetchLocal(url, options);
+        };
+    }""")
     page.on('pageerror',lambda error:errors.append(str(error)))
     page.on('request',lambda r:posts.append(r.post_data_json) if r.url.endswith('/api/reading-focus') else None)
     page.goto(origin)
@@ -65,5 +75,7 @@ with sync_playwright() as pw:
     submit(task['answer'])
     assert page.inner_text('#tutor-answer')==hunt['explain']
     assert before==page.evaluate('studioReview.snapshot()') and not errors,errors
+    redirects = page.evaluate('readingRedirects')
+    assert redirects and all(value=='error' for value in redirects), redirects
     browser.close()
     print('Opt-in, minimal payload, both prompts, uncertain topic, service error, cancellation, completion and unchanged review passed.')

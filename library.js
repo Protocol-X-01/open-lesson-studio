@@ -1304,7 +1304,10 @@
       : {kind,language,stage:stageCode(),subject:subject.value,course:key(currentCourse()),step:currentStep,includeAnswer:id('course-check').open};
     output.textContent = 'Translating on this computer…';
     try {
-      const response = await fetch('/api/translation',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),signal:request.signal});
+      const response = await fetch('/api/translation',{
+        method:'POST',headers:{'Content-Type':'application/json'},signal:request.signal,redirect:'error',
+        body:JSON.stringify(payload)
+      });
       if (!response.ok) throw new Error();
       const result = await response.json();
       if (typeof result.answer !== 'string' || !result.answer.trim()) throw new Error();

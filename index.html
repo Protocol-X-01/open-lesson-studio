@@ -7853,7 +7853,10 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
       : {kind,language,stage:stageCode(),subject:subject.value,course:key(currentCourse()),step:currentStep,includeAnswer:id('course-check').open};
     output.textContent = 'Translating on this computer…';
     try {
-      const response = await fetch('/api/translation',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),signal:request.signal});
+      const response = await fetch('/api/translation',{
+        method:'POST',headers:{'Content-Type':'application/json'},signal:request.signal,redirect:'error',
+        body:JSON.stringify(payload)
+      });
       if (!response.ok) throw new Error();
       const result = await response.json();
       if (typeof result.answer !== 'string' || !result.answer.trim()) throw new Error();
@@ -11957,7 +11960,7 @@ const studioBoard = (() => {
     let cue = 'I couldn’t get a local suggestion. Let’s try a clue. ' + task.clue;
     try {
       const response = await fetch('/api/reading-focus',{
-        method:'POST', headers:{'Content-Type':'application/json'}, signal:current.signal,
+        method:'POST', headers:{'Content-Type':'application/json'}, signal:current.signal, redirect:'error',
         body:JSON.stringify({subject:context.subject,reason})
       });
       if (response.ok) {
@@ -12051,7 +12054,7 @@ const studioBoard = (() => {
     if (!speechOnly) status.textContent = 'Checking local AI and classroom voices…';
     const check = async path => {
       try {
-        const response = await fetch(path,{cache:'no-store', signal:AbortSignal.timeout(6000)});
+        const response = await fetch(path,{cache:'no-store', redirect:'error', signal:AbortSignal.timeout(6000)});
         return response.ok ? await response.json() : {};
       } catch { return {}; }
     };
@@ -14737,7 +14740,7 @@ const studioBoard = (() => {
     const timer = setTimeout(() => current.abort(),120000);
     try {
       const response = await fetch('/api/tutor', {
-        method:'POST', headers:{'Content-Type':'application/json'}, signal:current.signal,
+        method:'POST', headers:{'Content-Type':'application/json'}, signal:current.signal, redirect:'error',
         body:JSON.stringify(request)
       });
       if (controller !== current) return;

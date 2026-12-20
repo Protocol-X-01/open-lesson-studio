@@ -73,7 +73,7 @@
     let cue = 'I couldn’t get a local suggestion. Let’s try a clue. ' + task.clue;
     try {
       const response = await fetch('/api/reading-focus',{
-        method:'POST', headers:{'Content-Type':'application/json'}, signal:current.signal,
+        method:'POST', headers:{'Content-Type':'application/json'}, signal:current.signal, redirect:'error',
         body:JSON.stringify({subject:context.subject,reason})
       });
       if (response.ok) {
@@ -167,7 +167,7 @@
     if (!speechOnly) status.textContent = 'Checking local AI and classroom voices…';
     const check = async path => {
       try {
-        const response = await fetch(path,{cache:'no-store', signal:AbortSignal.timeout(6000)});
+        const response = await fetch(path,{cache:'no-store', redirect:'error', signal:AbortSignal.timeout(6000)});
         return response.ok ? await response.json() : {};
       } catch { return {}; }
     };
@@ -2853,7 +2853,7 @@
     const timer = setTimeout(() => current.abort(),120000);
     try {
       const response = await fetch('/api/tutor', {
-        method:'POST', headers:{'Content-Type':'application/json'}, signal:current.signal,
+        method:'POST', headers:{'Content-Type':'application/json'}, signal:current.signal, redirect:'error',
         body:JSON.stringify(request)
       });
       if (controller !== current) return;

@@ -712,10 +712,14 @@ test('each virtual teacher follows the same inquiry with their own written quest
 test('classroom serves only the intended local voice assets', async t => {
   const {origin} = await setup(t);
   const url = origin + '/assets/lesson-voices/';
-  const clip = await fetch(url + 'u__science__1.mp3');
-  assert.equal(clip.status, 200);
-  assert.equal(clip.headers.get('content-type'), 'audio/mpeg');
-  assert.ok((await clip.arrayBuffer()).byteLength > 100);
+  for (const name of ['u__science__1.mp3','u__science__1__en-gb.mp3',
+    'c__england-year5-mixtures__0__approach_0_alex.mp3','c__us-grade5-matter__0__approach_0_rafael.mp3']) {
+    const clip = await fetch(url + name);
+    assert.equal(clip.status,200,name);
+    assert.equal(clip.headers.get('content-type'),'audio/mpeg');
+    assert.deepEqual(Buffer.from(await clip.arrayBuffer()),
+      await readFile(new URL('./assets/lesson-voices/' + name,import.meta.url)));
+  }
   for (const track of ['c__england-year1-measure__0','c__us-grade1-length__2']) {
     for (const state of [0,1]) {
       const response = await fetch(url + track + '__measure_' + state + '.mp3');
@@ -726,6 +730,7 @@ test('classroom serves only the intended local voice assets', async t => {
   }
   assert.equal((await fetch(url + 'manifest.json')).status, 404);
   assert.equal((await fetch(url + 'u__missing__1.mp3')).status, 404);
+  assert.equal((await fetch(url + 'u__science__1__en-us.mp3')).status, 404);
   assert.equal((await fetch(url + 'u__science__1.mp3', {headers: {Origin:'https://example.org'}})).status, 403);
 });
 

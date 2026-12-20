@@ -18,11 +18,18 @@ with sync_playwright() as pw:
     page.add_init_script("""{
         const network = window.fetch;
         window.turns = [];
-        window.fetch = (url, options) => url !== '/api/tutor' ? network(url, options) : new Promise(resolve => {
-            const turn = {payload: JSON.parse(options.body), signal: options.signal,
-                reply: (status, answer) => resolve({status, ok:status===200, json:async()=>({answer})})};
-            turns.push(turn);
-        });
+        window.localRequests = [];
+        window.fetch = (url, options) => {
+            const request = new Request(new URL(url, location.href), options);
+            if (request.url.startsWith(location.origin + '/api/')) {
+                localRequests.push([new URL(request.url).pathname, request.redirect]);
+            }
+            return url !== '/api/tutor' ? network(url, options) : new Promise(resolve => {
+                const turn = {payload: JSON.parse(options.body), signal: options.signal,
+                    reply: (status, answer) => resolve({status, ok:status===200, json:async()=>({answer})})};
+                turns.push(turn);
+            });
+        };
     }""")
 
     def simulate(route):
@@ -34,6 +41,8 @@ with sync_playwright() as pw:
             route.fulfill(json={'available':True})
         elif url == origin+'api/speech/status':
             route.fulfill(json={})
+        elif url == origin+'api/translation':
+            route.fulfill(json={'answer':'Synthetic local translation.'})
         else:
             errors.append(url)
             route.abort()
@@ -154,4 +163,13 @@ with sync_playwright() as pw:
     assert choices.locator('button').all_inner_texts() == order
     assert not errors, errors
     print('An experiment kept settings changed during the wait and restored its original choices.')
+    page.click('#stage-close')
+    page.fill('#study-language','Français')
+    page.click('#course-translate')
+    expect(page.locator('#course-translation')).to_contain_text('Synthetic local translation.')
+    network = page.evaluate('localRequests')
+    assert {path for path,_ in network} >= {'/api/tutor','/api/tutor/status','/api/speech/status','/api/translation'}
+    assert all(redirect=='error' for _,redirect in network), network
+    assert not errors, errors
+    print('Tutoring, translation and local status checks rejected redirects.')
     browser.close()

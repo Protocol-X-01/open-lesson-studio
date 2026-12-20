@@ -17,6 +17,7 @@ const paceInstructions = {
   practice: 'Give a concise answer to the learner’s question. Set one new challenge to apply the idea, then wait for the learner to try it.',
 };
 const indexFile = new URL('index.html', import.meta.url);
+const lessonAudio = /^\/assets\/lesson-voices\/(?:u__[a-z0-9-]+__[0-5](?:__en-gb)?|c__[a-z0-9-]+__[0-2](?:__measure_[01]|__approach_\d+_[a-z]+)?)\.mp3$/;
 async function classroomPage() {
   try {
     return await readFile(indexFile);
@@ -392,7 +393,7 @@ export async function startTutorServer({
         res.end(html);
         return;
       }
-      if (req.method === 'GET' && /^\/assets\/lesson-voices\/(?:[cu]__[a-z0-9-]+__[0-5]|c__[a-z0-9-]+__[0-5]__measure_[01])\.mp3$/.test(req.url)) {
+      if (req.method === 'GET' && lessonAudio.test(req.url)) {
         const clip = await readFile(new URL('.' + req.url, import.meta.url)).catch(error => {
           if (error.code === 'ENOENT') throw failure(404, 'Lesson audio not found.');
           throw error;

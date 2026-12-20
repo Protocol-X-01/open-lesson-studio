@@ -6,6 +6,8 @@ The written lessons work immediately. For extra questions, a local Ollama instal
 2. From this folder, substitute that name for MODEL_NAME and run `OLLAMA_MODEL=MODEL_NAME node serve.mjs`.
 3. Open the loopback address reported by the server (by default `http://127.0.0.1:4173`), choose **Talk to Maya** or the name of your selected teacher, and send a question. Use Ctrl+C to stop the classroom server.
 
+For a local-only Ollama installation, disable its cloud features and restart Ollama before using the classroom. The setting belongs to the Ollama server. [Ollama local-only configuration](https://docs.ollama.com/faq#how-do-i-disable-ollamas-cloud-features)
+
 Try **How does photosynthesis work?** in **Look in lessons**. Select **Ask my teacher** and check the lesson title. Choose a hint, a reasoning check (include your attempt), a new problem or your usual learning pace. These choices guide the model and cannot guarantee a correct answer. Compare its response with the written lesson. Changing the search text before transfer drops the old match.
 
 For the England and California pathways, the classroom server first checks for a recognised task or answer choice. These replies are labelled **Written lesson**. Use **Give me a hint** directly in the lesson without a model. After answering correctly, try the new problem before opening its worked example. See the [teaching quality review](evaluation/README.md).
