@@ -21,6 +21,8 @@ The [England science programme](https://www.gov.uk/government/publications/natio
 
 ## Read-aloud voice test
 
+The [Android rehearsal](android/science-dialogue-61f0a38.md) checks the same authored dialogue, its regional lessons and requests to the installed offline speech service.
+
 An offline Chromium fixture offered two local voices for each accent. Maya and Robin gave different clues for the seedling transfer. Within each curriculum, both teachers’ replies went to the same device voice. The England replies used British English and the California replies used American English in the fixture.
 
 A separate offline render used the existing Kokoro profiles to record the same coaching step and its two choices for all eight teachers in both accents. The 16 distinct MP3s total 777,298 bytes. The renders are private evaluation samples. They establish that the existing profiles can produce audio for this step. Classroom playback, pronunciation, listening quality and distribution rights for these recordings still need their own checks.

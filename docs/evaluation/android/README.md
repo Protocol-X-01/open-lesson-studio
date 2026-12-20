@@ -1,5 +1,7 @@
 # Android rehearsals
 
+The `61f0a38` rehearsal reproduces the unsigned packages and exercises the primary science dialogue, hint, retries and read-aloud requests on offline Android 16. [Primary science dialogue on Android](science-dialogue-61f0a38.md)
+
 The `3fbcea3` rehearsal reproduces the unsigned packages and checks both new primary science courses on offline Android 16, including the course read-aloud requests and a new dated review after foregrounding the same app process. [Primary science on Android](primary-science-3fbcea3.md)
 
 The `5ee31fd` rehearsal reproduces the unsigned packages and checks combined rates and distinct spoken positions on offline Android 16. [Combined rates on Android](combined-rates-5ee31fd.md)
