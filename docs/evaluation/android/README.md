@@ -1,6 +1,8 @@
 # Android rehearsals
 
-The `bb79ef9` rehearsal reproduces the current unsigned packages and checks Robin’s drawing playback and the school poll activity on offline Android 16. [Rhythm and poll rehearsal](rhythm-and-poll-bb79ef9.md)
+The `2d19889` rehearsal reproduces the unsigned packages and checks Robin’s drawing, the association lesson and local backup exclusion on offline Android 16. [Rhythm, association and backup rehearsal](rhythm-association-2d19889.md)
+
+The `bb79ef9` rehearsal checks Robin’s earlier drawing playback and the school poll activity on offline Android 16. [Rhythm and poll rehearsal](rhythm-and-poll-bb79ef9.md)
 
 The `c0fedfd` build verifies all three rhythm labels in Android and the complete six-beat TalkBack synthesis request. [Robin’s rhythm accessibility check](rhythm-c0fedfd.md)
 
