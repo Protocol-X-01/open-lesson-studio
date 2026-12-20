@@ -13,6 +13,8 @@ The two new thermal discussions include a prediction, a clue after an incorrect 
 
 In both fully extracted browser downloads, Chromium verified all four openings and both new thermal practice paths with the network off. The wrong choice received a clue before the corrected choice opened the worked explanation. The review snapshot stayed unchanged. All 216 Node tests and the exact archive checks passed. Android evidence remains tied to the earlier classroom revision. [Android rehearsal](android/regional-49ff628.md)
 
+The archived browser inventory kept 3,413 entries byte-identical and recorded two updated classroom source entries, `quantity.js` and `science.js`. The comparison records no rights decisions. [Browser inventory delta](browser-rights-e6911cc.json)
+
 Four additional phrasings reached the authored or arithmetic routes through the server in the extracted spoken download. The negative-mean example initially reached the model, which added the signed values incorrectly. The parser now recognises an explicit question about whether a proposed mean equals a given value, and the revised check passed.
 
 The real model still gave an unsupported prediction for a cool cup of water placed under a fan, and it guessed a definite shadow outcome without the directions of movement. These cases remain open. This sample shows which responses changed under the tested phrasing. Independent learner outcomes and general model accuracy remain unmeasured.
