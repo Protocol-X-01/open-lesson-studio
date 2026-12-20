@@ -40,3 +40,14 @@ The other turns remain model-dependent. This sample still found unsupported clai
 | --- | --- |
 | Open-Lesson-Studio-offline.zip | `d0a4bef32d94fee53edef26a014152b8f44caf75e329997c4447d2c2c6379654` |
 | Spoken-Classroom.zip | `4f5e44671d3f0e70cf8d0eb82c2d5d443abaa3c06012a5b5454e1686cdf6d4bc` |
+
+## Reporting what a school poll measured
+
+The earlier local-model replay invented a school enrolment, then rewrote eight out of ten respondents as 80 percent of the class. A written reading activity now keeps the numerator, denominator and group together. Each teacher asks a different question about whose answers were collected or whose views might be missing. The learner can ask for a newsletter sentence, then try a new poll and choose a stronger way to sample the school. Each incorrect choice receives a clue before the worked explanation.
+
+The extracted spoken server used the written route for the original example and a different poll expressed with number words, under all eight teachers. A model endpoint configured to fail recorded zero requests from these turns. In both extracted archives, offline Chromium verified keyboard navigation, both retries, the original count in the report, an unchanged review schedule and no reuse of that count in a fresh classroom. All 223 Node tests and both archive inventories passed. This rehearsal used typed input and synthetic prompts.
+
+| Download from this rehearsal | SHA-256 |
+| --- | --- |
+| Open-Lesson-Studio-offline.zip | `26ae520f83b5bf3f900137165fb9345a2bbc01cf40e43b1c2b81a15b87946b44` |
+| Spoken-Classroom.zip | `2a27a6c8d2593f098141b089a3508cad2c144fd5d14661759ea4579304ea1afb` |

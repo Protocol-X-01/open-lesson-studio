@@ -42,3 +42,43 @@ test('unfamiliar figurative language receives a reading method without inventing
     assert.equal(respond(other),undefined);
   }
 });
+
+test('poll reporting keeps its respondent counts and checks the scope of a fresh claim', () => {
+  const prompt = 'My class poll says 8 of 10 students who answered prefer a later start. Can I write that 80 percent of the whole school prefers one?';
+  const first = respond(prompt);
+  assert.match(first.text,/8 of 10 respondents chose a later start/);
+  const report = 'What exact short sentence could I put beneath that poll in the school newsletter?';
+  assert.equal(respond(report,first.text).text,'In this poll, 8 of 10 respondents chose a later start.');
+  const teachers = ['Maya','Daniel','Anika','Robin','Samira','Rafael','Alex','Elena'];
+  const prompts = teachers.map(teacher => respond('Another way',first.text,teacher).text);
+  assert.equal(new Set(prompts).size,8);
+  assert.equal(respond('Write a report sentence',prompts[2]).text,respond(report,first.text).text);
+
+  const task = respond('Try a new poll',respond(report,first.text).text);
+  const clue = respond('option two',task.text);
+  assert.deepEqual(clue.choices,task.choices);
+  assert.match(clue.text,/who replied/);
+  assert.equal(respond('first?',clue.text),undefined);
+  assert.equal(respond('not first',clue.text),undefined);
+  const reason = respond('first',clue.text);
+  assert.match(reason.text,/stronger evidence/);
+  const rethink = respond('Ask only the lunch club again',reason.text);
+  assert.deepEqual(rethink.choices,reason.choices);
+  assert.doesNotMatch(rethink.text,/sample across year groups/);
+  const worked = respond('option 1',rethink.text);
+  assert.match(worked.text,/12 club members who responded.*sample across year groups/);
+  assert.equal(respond('Try a new poll',worked.text).text,task.text);
+});
+
+test('poll wording accepts spoken counts while keeping unrelated or invalid prompts outside the activity', () => {
+  const spoken = 'Our survey says seven out of twelve pupils who replied want more library time. Does that mean the whole school wants it?';
+  assert.match(respond(spoken).text,/7 of 12 respondents chose more library time/);
+  for (const input of [
+    spoken.replace('seven','thirteen'),
+    spoken.replace('twelve','zero'),
+    spoken.replace('seven','-7'),
+    spoken.replace('seven','1.5'),
+    spoken.replace('Does that mean the whole school wants it?', 'Can you calculate the percentage of respondents?'),
+    'What exact short sentence could I put beneath that poll in the school newsletter?'
+  ]) assert.equal(respond(input),undefined,input);
+});

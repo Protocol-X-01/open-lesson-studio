@@ -62,8 +62,83 @@
   const guide = (text,actions=[],choices) => ({text,actions,choices});
   const discussionActions = ['Compare with a worked reading','Read the new line again'];
 
+  function choiceIndex(input,text,choices,variants) {
+    if (input.trim().endsWith('?')) return -1;
+    const normalized = text.replace(/^(?:i think |i choose |my answer is )/,'');
+    if (/^(?:first|one|option (?:one|1))$/.test(normalized)) return 0;
+    if (/^(?:second|two|option (?:two|2))$/.test(normalized)) return 1;
+    return choices.findIndex((choice,i) => normalize(choice) === normalized || variants?.[i].includes(normalized));
+  }
+
+  const pollOptions = new Set(['a later start','more library time','a quiet reading area']);
+  const pollReport = /^In this poll, (\d{1,6}) of (\d{1,6}) respondents chose (a later start|more library time|a quiet reading area|that option)\.(?: |$)/;
+  const pollNumberWords = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty'.split(' ');
+  const pollCount = '(\\d{1,6}|'+pollNumberWords.join('|')+')';
+  const pollCounts = new RegExp('(?:^| )'+pollCount+' (?:of|out of) '+pollCount+
+    ' (?:students|pupils|learners) who (?:answered|responded|replied) (?:prefer|want|chose|support) ([a-z][a-z -]{0,59})(?=[.!;?]|$)');
+  const pollInference = /\b(?:can|could|should) (?:i|we) (?:say|write|report|claim|conclude)\b[^.!?]*\b(?:whole school|entire school|all (?:the )?students|every student|school-wide)\b|\b(?:does that (?:show|mean|prove)|what (?:can|could) (?:i|we) say)\b[^.!?]*\b(?:whole school|entire school|all (?:the )?students|every student|school-wide)\b/;
+  const pollReportRequest = /^(?:write a report sentence|what (?:exact )?(?:short )?sentence (?:could|can|should) i (?:write|use|put) (?:about|for|beneath|under) (?:this|that|the) (?:poll|survey)(?: in (?:the|our|my) (?:school )?newsletter)?)$/;
+  const pollStartActions = ['Another way','Write a report sentence','Try a new poll'];
+  const pollApproaches = {
+    Maya:'Predict what could change if another year group replies. What would you need to check before reporting the same preference for everyone?',
+    Daniel:'Tell a partner who was invited and who replied. Which group can you describe using the count you have?',
+    Anika:'Imagine every student who did not reply would pick the other option. Could the reported count still be true?',
+    Robin:'Count the replies. Find the group. Pause before you say “everyone”. Whose answers are still missing?',
+    Samira:'Picture one box holding the completed poll slips and another holding the invitations. Which box can you count today?',
+    Rafael:'Look closely at “who answered”. Whose views would we be adding without evidence if we changed that to “the whole school”?',
+    Alex:'Draw a large circle for the school and a smaller one for the respondents. Where do your counts belong?',
+    Elena:'Underline the words that name the group. How would you keep that detail in a sentence beneath the poll?'
+  };
+  const pollTask = 'At a lunch club, 9 of 12 members who replied asked for more outdoor seats. Which sentence can the school newsletter print from these replies?';
+  const pollChoices = ['Nine of the twelve respondents asked for more outdoor seats','Three quarters of the whole school asked for more outdoor seats'];
+  const pollClue = 'Look at who replied. Did the poll count answers from the whole school or only replies from the lunch club?';
+  const pollReason = 'A second group asks how to estimate the preference across the school. Which approach would give them stronger evidence?';
+  const pollReasonChoices = ['Invite a sample from every year group and check who replies','Ask only the lunch club again'];
+  const pollReasonClue = 'Who would get another chance to reply if you asked the club again? Think about who was left out of the first poll.';
+  const pollWorked = 'The count applies to the 12 club members who responded. To estimate school-wide preference, sample across year groups and check which groups replied. Even a broader survey can miss people whose views differ from those of the respondents.';
+
+  function survey(input,text,last,teacher) {
+    const counts = text.match(pollCounts);
+    if (counts && /\b(?:poll|survey)\b/.test(text) && pollInference.test(text)) {
+      const [,count,base,label] = counts;
+      const chosen = Number.isNaN(Number(count)) ? pollNumberWords.indexOf(count) : Number(count);
+      const total = Number.isNaN(Number(base)) ? pollNumberWords.indexOf(base) : Number(base);
+      if (total > 0 && chosen <= total) {
+        const option = pollOptions.has(label) ? label : 'that option';
+        const report = 'In this poll, '+chosen+' of '+total+' respondents chose '+option+'.';
+        return guide(report+' Does that count describe everyone at the school? Check who was invited and who actually replied.',pollStartActions);
+      }
+    }
+    const report = last?.match(pollReport)?.[0].trim();
+    if (report) {
+      if (coachRequests.test(text)) {
+        const approach = Object.hasOwn(pollApproaches,teacher) ? pollApproaches[teacher] : pollApproaches.Maya;
+        return guide(report+' '+approach,pollStartActions.slice(1));
+      }
+      if (pollReportRequest.test(text)) return guide(report,['Try a new poll']);
+      if (text === 'try a new poll') return guide(pollTask,['Give me a clue'],pollChoices);
+    }
+    if (last === pollTask || last === pollClue) {
+      const selected = choiceIndex(input,text,pollChoices);
+      if (selected === 0) return {...guide(pollReason,['Give me a clue'],pollReasonChoices),selected:pollChoices[0]};
+      if (selected === 1 || coachRequests.test(text)) {
+        return {...guide(pollClue,['Give me a clue'],pollChoices),selected:pollChoices[selected]};
+      }
+    }
+    if (last === pollReason || last === pollReasonClue) {
+      const selected = choiceIndex(input,text,pollReasonChoices);
+      if (selected === 0) return {...guide(pollWorked,['Try a new poll']),selected:pollReasonChoices[0]};
+      if (selected === 1 || coachRequests.test(text)) {
+        return {...guide(pollReasonClue,['Give me a clue'],pollReasonChoices),selected:pollReasonChoices[selected]};
+      }
+    }
+    if (last === pollWorked && text === 'try a new poll') return guide(pollTask,['Give me a clue'],pollChoices);
+  }
+
   function respond(input,last,teacher) {
     const text = normalize(input);
+    const poll = survey(input,text,last,teacher);
+    if (poll) return poll;
     const match = text.match(opening);
     const found = match && examples.find(item => item.phrases.includes(match[1] || match[2]));
     const startActions = ['Another way','Read one interpretation','Try a new line'];
@@ -79,11 +154,7 @@
         if (text === 'try a new line') return guide(item.practice,['Give me a clue','Compare with a worked reading'],item.choices);
       }
       if ([item.practice,item.clue].includes(last)) {
-        const normalized = text.replace(/^(?:i think |i choose |my answer is )/,'');
-        const chosen = input.trim().endsWith('?') ? -1 :
-          /^(?:first|one|option one)$/.test(normalized) ? 0 :
-          /^(?:second|two|option two)$/.test(normalized) ? 1 :
-          item.choices.findIndex((choice,i) => normalize(choice) === normalized || item.variants[i].includes(normalized));
+        const chosen = choiceIndex(input,text,item.choices,item.variants);
         if (chosen === item.answer) return {...guide(item.reason,discussionActions),selected:item.choices[chosen]};
         const retry = ['Read the new line again','Compare with a worked reading'];
         if (chosen >= 0) return {...guide(item.clue,retry,item.choices),selected:item.choices[chosen]};
