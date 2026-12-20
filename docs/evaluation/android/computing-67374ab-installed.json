@@ -1,0 +1,29 @@
+{
+  "bundle_sha256": "01f6734fc6262fec06475e6bcfe56b4e42792b38cafd4bc792deea01491b1c9c",
+  "splits": [
+    "base.apk",
+    "split_config.arm64_v8a.apk",
+    "split_config.en.apk",
+    "split_config.hdpi.apk"
+  ],
+  "library_sha256": "720b90b3e04c658986d7cadda206279010afc1732dbad867d4935e66d9171de3",
+  "dex": {
+    "classes.dex": "6c1f16f81e5bfbb67a92a93305e7f7cc42cc2a30ac9b120acd7c810689192d5a"
+  },
+  "assets": 31,
+  "credits": 30,
+  "package_manager": {
+    "versionCode": "1000000",
+    "minSdk": 24,
+    "targetSdk": 37,
+    "primaryCpuAbi": "arm64-v8a",
+    "flags": [
+      "HAS_CODE",
+      "ALLOW_CLEAR_USER_DATA"
+    ],
+    "requested": [
+      "org.openlessonstudio.classroom.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+    ],
+    "receiverProtection": "signature"
+  }
+}
