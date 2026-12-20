@@ -1,0 +1,84 @@
+{
+  "scope": "Browser downloads only. This comparison records no rights decisions.",
+  "baseline": {
+    "revision": "daebcf60db46e8cbfb58cac295232a0c9adedce8",
+    "inventory_sha256": "12fd54fee3a884f81c5d459759ea8b0c5591f23ce392b691e44fac5ed770b067"
+  },
+  "current": {
+    "revision": "966029499f29ef481e942f3ba32c9b282c0a1c6e",
+    "html_sha256": "42319fe9f753b4638bfd77151535aed975c653deee207a9f61347c1cf74dc43e",
+    "sha256": {
+      "Open-Lesson-Studio-offline.zip": "1aef9affd2d0590042cc70d7036fa8891718d3411f50e35eeae9e569cbdd2cc6",
+      "Spoken-Classroom.zip": "18c1525c596401c9dfe14fecb942dde1f2e4ff49fe23fbdec087fe43cce11447"
+    }
+  },
+  "totals": {
+    "same": 3239,
+    "changed": 5
+  },
+  "groups": {
+    "art": {
+      "same": 4
+    },
+    "card": {
+      "same": 612
+    },
+    "classroom source": {
+      "same": 28,
+      "changed": 1
+    },
+    "course": {
+      "same": 832,
+      "changed": 2
+    },
+    "download notice": {
+      "same": 3
+    },
+    "embedded": {
+      "same": 296
+    },
+    "guided": {
+      "same": 72
+    },
+    "reading": {
+      "same": 54
+    },
+    "spoken download": {
+      "same": 44,
+      "changed": 2
+    },
+    "teacher introduction": {
+      "same": 8
+    },
+    "tracks": {
+      "same": 1286
+    }
+  },
+  "changes": [
+    {
+      "group": "classroom source",
+      "source": "lesson-dialogue.js",
+      "status": "changed"
+    },
+    {
+      "group": "course",
+      "source": "courses/upper-physical.json#0/lessons/2",
+      "status": "changed"
+    },
+    {
+      "group": "course",
+      "source": "courses/upper-physical.json#1/lessons/2",
+      "status": "changed"
+    },
+    {
+      "group": "spoken download",
+      "source": "courses/upper-physical.json",
+      "status": "changed"
+    },
+    {
+      "group": "spoken download",
+      "source": "library-data.mjs",
+      "status": "changed"
+    }
+  ]
+}
