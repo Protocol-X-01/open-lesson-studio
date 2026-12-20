@@ -64,3 +64,16 @@ The extracted spoken server passed two initial phrasings, the follow-up about th
 | --- | --- |
 | Open-Lesson-Studio-offline.zip | `1720a3c85040a5dec0109604abc86a2d0320bc59ef818f32f8931b270057826e` |
 | Spoken-Classroom.zip | `8ad11909d37a4353051c54d537ebcd8ca77bcb121ad3043311671a411aee15c6` |
+
+## Use a water measurement to test a prediction
+
+In the model replay, the tutor treated 22 °C as the mean of 10 °C and 30 °C. Another run gave a misleading explanation about temperature differences and energy transfer. For two equal masses of liquid water under the ideal model, the midpoint is 20 °C. The measured 22 °C is two degrees higher. The written reply distinguishes that gap from evidence about what caused it. The simpler explanation keeps the stated temperatures and the gap.
+
+The learner plans a comparable repeat, then tests a different prediction using 100 grams at 14 °C and 300 grams at 22 °C. Each teacher supplies a different way to reason about the weighted mean. Repeating a wrong answer keeps the active clue and choices available. After a correct prediction the learner sees the working and checks which further observations could help distinguish a cause.
+
+Both extracted downloads passed keyboard checks for all eight teachers, including simpler wording, spoken-choice draft matching with synthetic text, repeated wrong answers, worked transfer and unchanged review state. The extracted server checked the original and a fresh decimal example under every teacher. It handled the authored turns and hint requests without contacting its configured model endpoint. The 225 Node tests include a regression check for the California course’s own temperature hint. Both archive inventories and the media inventory passed.
+
+| Download from this rehearsal | SHA-256 |
+| --- | --- |
+| Open-Lesson-Studio-offline.zip | `c7f77bc32eeab570de8ecc8357ec95fde8908b56de7fe9efd046bccf04f2c5f7` |
+| Spoken-Classroom.zip | `6a28a5374d9cef5c81d6078fb225aadc1884329c8eb7f9b7f7afabb40cbab28a` |

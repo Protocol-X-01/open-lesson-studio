@@ -31,6 +31,49 @@ test('warming and phase-change prompts use authored investigation and transfer f
 const { schedule, today } = createRequire(import.meta.url)('./review.js');
 const writtenReviews = lessons => lessons.flatMap(l => [l.review,l.coach?.reading?.review]).filter(Boolean);
 
+test('a mixed water reading checks a prediction without assigning an unexplained cause', () => {
+  const prompt = 'I mixed equal masses of water at 10 and 30 degrees Celsius. The thermometer read 22. Does that prove the warmer water released more energy than the colder water gained?';
+  const follow = 'If I weigh the samples again and repeat, what should I try to keep the same?';
+  const entry = scienceReply.lookup(prompt);
+  assert.match(entry.text,/One unexpected reading cannot identify.*prediction is 20 °C.*22 °C is 2 °C above/);
+  assert.doesNotMatch(scienceReply.starter(prompt,true).text,/20 °C/);
+  const simple = scienceReply.lookup('Say it simply',entry.text);
+  assert.match(simple.text,/halfway.*22 °C is 2 °C above/);
+  assert.equal(scienceReply.lookup('More detail',simple.text).text,entry.text);
+  assert.equal(scienceReply.lookup(follow),undefined);
+  const repeat = scienceReply.lookup(follow,simple.text);
+  const wrong = 'Change the water quantities and use a different cup';
+  const right = 'Match both masses and starting temperatures, and read at the same time after mixing';
+  const retry = scienceReply.lookup(wrong,repeat.text);
+  assert.deepEqual(retry.choices,[right,wrong]);
+  assert.doesNotMatch(retry.text,/repeatability/);
+  assert.equal(scienceReply.lookup(wrong,retry.text).text,retry.text);
+  assert.match(scienceReply.lookup(right,retry.text).text,/thermometer position.*changing just that condition/);
+  const transfer = scienceReply.lookup('Test my idea',repeat.text);
+  const clue = scienceReply.lookup('18 degrees Celsius',transfer.text);
+  assert.doesNotMatch(clue.text,/20 °C/);
+  assert.equal(scienceReply.lookup('18 degrees Celsius',clue.text).text,clue.text);
+  const approaches = ['Maya','Daniel','Anika','Robin','Samira','Rafael','Alex','Elena']
+    .map(teacher=>scienceReply.lookup('Another way',transfer.text,teacher).text);
+  assert.equal(new Set(approaches).size,8);
+  const correct = scienceReply.lookup('20 degrees Celsius',clue.text);
+  assert.match(correct.text,/14, 22, 22 and 22.*20 °C/);
+  const reasoning = scienceReply.lookup('Check my reasoning',correct.text);
+  const mistake = scienceReply.lookup('Conclude that the cup supplied the extra energy',reasoning.text);
+  assert.doesNotMatch(mistake.text,/Test possible causes/);
+  assert.equal(scienceReply.lookup('Conclude that the cup supplied the extra energy',mistake.text).text,mistake.text);
+  assert.match(scienceReply.lookup('Repeat with the same conditions and check thermometer placement and timing',mistake.text).text,
+    /cannot distinguish.*measurement problem/);
+  for (const [example,expected] of [
+    [prompt.replace('at 10 and 30','at 13.5 and 22.6').replace('read 22','read 18'),/18.05 °C.*18 °C is 0.05 °C below/],
+    [prompt.replace('read 22','read 31'),/outside the two starting temperatures/],
+    [prompt.replace('read 22','read 20'),/20 °C matches that prediction/]
+  ]) assert.match(scienceReply(example),expected,example);
+  assert.equal(scienceReply(prompt.replace('equal masses','unequal masses')),undefined);
+  assert.equal(scienceReply(prompt.replace('celsius','fahrenheit').replace('Celsius','Fahrenheit')),undefined);
+  assert.equal(scienceReply.starter('In this model, equal masses of water starting at 20 °C and 40 °C mix. What temperature do you predict?',true),undefined);
+});
+
 test('underdetermined evaporation and shadow predictions lead to a testable comparison', () => {
   const cases = [
     ['Two cups started with equal amounts of water. One is cooler but underneath a fan. Which will evaporate first?',

@@ -517,6 +517,54 @@
       shorter:['The quicker part can make up for a pause.','Car B took four seconds for the first half and two for the next.','Matching averages can hide changes between marks.']
     },
     {
+      title:'Compare a water mix with its prediction',
+      question:/^(?=.*\b(?:equal masses|same mass|equally heavy samples)\b)(?=.*\b(?:mix|mixed|mixing)\b)(?=.*\bwater\b)(?=.*\b(?:thermometer reads?|thermometer read|reading (?:was|is|of)|mixture measured)\b)(?=.*\b(?:energy|prediction|predict|model|halfway|midpoint)\b)(?!.*\b(?:salt|oil|sugar|ice|steam|boil\w*|freez\w*|evapora\w*|fahrenheit)\b).+$/,
+      text:'In the ideal model, equal masses of liquid water settle halfway between their starting temperatures. Energy lost by the warmer water balances energy gained by the cooler water when the cup stores negligible energy and the room exchanges none. One unexpected reading cannot identify where the extra energy or measurement difference came from.',
+      opening: describeMix,
+      repeatClues: true,
+      simple:'With equal amounts of the same water, the ideal result is halfway. A thermometer reading that differs means there is something to check. Try the same setup again and compare.',
+      starter:'Mark both starting temperatures on a line. Where would you predict the mixed water will settle if the masses are equal and the cup and room exchange negligible energy?',
+      steps:[
+        ['What should I keep the same?', /^(?:(?:if|when) (?:i|we|you) (?:weigh (?:both|the) samples again and )?repeat,? )?(?:what (?:should|could|do) (?:i|we|you) (?:try to )?keep the same|which conditions should (?:i|we) match)$/,
+          'You want to repeat the mix and see whether the unusual reading recurs. Which plan would let you compare the two runs?']
+      ],
+      check:{
+        choices:['Match both masses and starting temperatures, and read at the same time after mixing','Change the water quantities and use a different cup'],
+        fits:['match both masses and starting temperatures and read at the same time after mixing',
+          'match both masses and starting temperatures, and read at the same time after mixing'],
+        rethink:['change the water quantities and use a different cup'],
+        probe:'Think about what goes into the prediction and what affects the reading. Which of those would a changed cup or water quantity alter?',
+        explain:'Match each sample’s mass and starting temperature across repeat trials. Use the same cup, surroundings, mixing and thermometer position, and read after the same delay. That helps check repeatability. Test a suspected cause separately by changing just that condition.'
+      },
+      evidence:{
+        task:'For a new ideal mix, combine 100 grams of water at 14 °C with 300 grams at 22 °C. The cup and room exchange negligible energy. Which prediction fits?',
+        choices:['20 degrees Celsius','18 degrees Celsius'],
+        wording:[['20','20 degrees','twenty','twenty degrees','twenty degrees celsius'],
+          ['18','18 degrees','eighteen','eighteen degrees','eighteen degrees celsius']],
+        answer:0,
+        hint:'Imagine four equal portions of 100 grams. How many portions start at each temperature? Mark which starting temperature has more weight in the average.',
+        why:'Use one portion at 14 degrees and three at 22. Add 14, 22, 22 and 22, then share the total between four portions. The ideal temperature is 20 °C. The prediction is closer to the temperature of the larger mass.'
+      },
+      coaching:{
+        Maya:'Predict which way the result moves if you add one more equal portion at 22 °C before mixing.',
+        Daniel:'Tell a partner why you would draw four marks for the four portions. Which value will you write at each mark?',
+        Anika:'Test the midpoint shortcut by imagining ten times as much water at 22 °C. Would the midpoint still make sense?',
+        Robin:'Count four portions. One cooler. Three warmer. Which starting mark pulls the average nearer?',
+        Samira:'Picture four identical cups holding the same amount. How many would you fill from each sample?',
+        Rafael:'Look at the units on the masses. Split the larger mass into pieces the same size as the smaller mass.',
+        Alex:'Sketch four equal boxes. Label one with the cooler reading and the rest with the warmer reading before averaging.',
+        Elena:'Read the words “100 grams” and “300 grams” aloud. What does that difference change about an average?'
+      },
+      reason:{
+        question:'The new mixture reads 21 °C. What would help you investigate the difference from the prediction?',
+        choices:['Repeat with the same conditions and check thermometer placement and timing','Conclude that the cup supplied the extra energy'],
+        answer:0,
+        hint:'Could a changed reading time, sensor position or temperature of the cup give a similar result?',
+        explain:'Repeat the measurement before explaining the difference. The reading alone cannot distinguish energy exchanged with the cup or room from a measurement problem. Test possible causes one at a time.'
+      },
+      shorter:['Use the same masses, starting temperatures, cup and timing in both runs.','Three portions start warmer and one starts cooler. The model predicts 20 °C.','Check the reading before choosing a cause.']
+    },
+    {
       title:'Which move takes a shadow off a wall?',
       question:/^(?=.*\bshadow\b)(?=.*\b(?:torch|flashlight|lamp|light source)\b)(?=.*\b(?:wall|screen)\b)(?=.*\b(?:disappear|vanish|go away|off (?:the )?(?:wall|screen))\b)(?=.*\b(?:move|moving|shift|shifting|step|stepping)\b)(?=.*\b(?:or|which|what direction|does it matter)\b)(?!.*\b(?:left|right|upwards|downwards|sideways|closer|farther|further|turn off|switch off|away from|out of)\b).+$/,
       text:'It depends on what moves and where it ends up. A shadow falls on a surface where a person or object blocks some of the light that would have reached it. Moving a little might shift the shadow. Where would the light, the blocker and the surface end up after the move?',
@@ -1262,6 +1310,20 @@
   function explainedEverydayEvidence(turn,text) {
     return turn?.entry.evidence && (text===turn.test.why || versions.get(text)?.text===turn.test.why);
   }
+  const openingsWithDetails = everyday.filter(entry=>entry.opening);
+  function versionFor(text) {
+    const known = versions.get(text);
+    if (known) return known;
+    if (!text) return;
+    for (const entry of openingsWithDetails) {
+      if (text.startsWith(entry.text+' ')) {
+        return {entry,action:'Say it simply',text:entry.simple+text.slice(entry.text.length)};
+      }
+      if (text.startsWith(entry.simple+' ')) {
+        return {entry,action:'More detail',text:entry.text+text.slice(entry.simple.length)};
+      }
+    }
+  }
   function result(entry,label,text,kind='example') {
     const turn = turns.get(text);
     const choices = choicesFor(turn,text);
@@ -1279,7 +1341,7 @@
       else if (turn.endings.has(full)) towers = 'level';
     }
     return {title:entry.title,text,kind,asking,choices,testable,canCoach,canReason,towers,
-      rephrase:versions.get(text)?.action,
+      rephrase:versionFor(text)?.action,
       questions:entry.steps.filter(([name])=>name!==label).map(([name])=>name)};
   }
   function choicesFor(turn,last) {
@@ -1325,7 +1387,7 @@
   function request(question,last,teacher) {
     const turn = turns.get(last);
     const text = normal(question).replaceAll('’',"'").replace(/^please,? /,'').replace(/,? please$/,'');
-    const version = versions.get(last);
+    const version = versionFor(last);
     // Accept a whole request about this turn. In particular, “not sure
     // about the weather” and “not sure, maybe east” are not commands.
     const unsure = /^(?:i (?:still )?(?:don't|do not) (?:know(?: what to do)?|understand|get it)|(?:i(?:'m| am) )?(?:still )?(?:stuck|confused|not sure|unsure)(?: (?:about|on) (?:this|that|it))?)$/.test(text);
@@ -1357,7 +1419,7 @@
   scienceReply.request = request;
   function respond(question,last,teacher) {
     const action = request(question,last,teacher);
-    const version = versions.get(last);
+    const version = versionFor(last);
     if (version && action===version.action) return result(version.entry,version.label,version.text);
     const turn = turns.get(last);
     if (!turn) return;
@@ -1380,7 +1442,7 @@
       if (action==='Give me a clue') return result(entry,label,hint,'hint');
       if (action==='Another way') return result(entry,label,turn.methods.get(teacher),'hint');
       if (selected===pair.choices[pair.answer]) return result(entry,label,explanation,'correct');
-      if (selected) return last===prompt ? result(entry,label,hint,'retry') : result(entry,label,explanation);
+      if (selected) return last===prompt || entry.repeatClues ? result(entry,label,hint,'retry') : result(entry,label,explanation);
       if (trial && pair.wording && /^\d+(?:\.\d+)?(?: [a-z]+)?$/.test(reply)) {
         return result(entry,label,hint,'hint');
       }
@@ -1410,7 +1472,7 @@
       return result(entry,label,check.explain,reply==='no'?'correct':'example');
     }
     if (check.partial && matches(check.partial)) return result(entry,label,retry,'hint');
-    if (matches(check.rethink)) return last===retry ? result(entry,label,check.explain) :
+    if (matches(check.rethink)) return last===retry && !entry.repeatClues ? result(entry,label,check.explain) :
       result(entry,label,retry,'retry');
     if (matches(check.fits)) return result(entry,label,check.explain,'correct');
   }
@@ -1431,9 +1493,13 @@
     if (observation) return observation;
     const text = normal(question);
     const topic = text.replace(/[?.!] (?:please )?(?:use|answer in) one sentence$/, '');
+    const previousTopic = versionFor(last)?.entry || turns.get(last)?.entry;
     for (const entry of topics) {
-      if (matchesTopic(entry,topic)) return result(entry,undefined,entry.text);
-      if (versions.get(last)?.entry!==entry && turns.get(last)?.entry!==entry &&
+      if (matchesTopic(entry,topic)) {
+        const detail = entry.opening?.(topic);
+        return result(entry,undefined,detail ? entry.text + ' ' + detail : entry.text);
+      }
+      if (previousTopic!==entry &&
           (!entry.starter || last!==entry.starter) && !entry.steps.some(step=>step[2]===last)) continue;
       const step = entry.steps.find(([label,pattern])=>normal(label)===text || pattern.test(text));
       if (step) return result(entry,step[0],step[2]);
@@ -1459,6 +1525,20 @@
     if (typeof text !== 'string' || !measurementFormat.test(text.trim())) return;
     const value = Math.round(Number(text.trim().replace(',','.'))*100);
     if (value<=max*100) return value;
+  }
+
+  function describeMix(text) {
+    const statement = text.match(/\bequal masses of (?:liquid )?water at (\d{1,3}(?:[.,]\d{1,2})?)(?:\s*(?:°c|degrees celsius))? and (\d{1,3}(?:[.,]\d{1,2})?)\s*(?:°c|degrees celsius)\. (?:the )?(?:thermometer read|mixed reading was|mixture measured) (\d{1,3}(?:[.,]\d{1,2})?)(?:\s*(?:°c|degrees celsius))?(?=[.!?]|$)/);
+    if (!statement) return;
+    const [first, second, observed] = statement.slice(1).map(value=>measurementValue(value,100));
+    if ([first,second,observed].some(value=>value===undefined)) return;
+    const ideal = (first+second)/2;
+    const gap = observed-ideal;
+    const difference = gap ? ' is '+Math.abs(gap)/100+' °C '+(gap > 0 ? 'above' : 'below')+' that prediction.' :
+      ' matches that prediction.';
+    const outside = observed<Math.min(first,second) || observed>Math.max(first,second);
+    return 'For those starts the ideal prediction is '+ideal/100+' °C. The reading of '+observed/100+' °C'+difference+
+      (outside ? ' The reading is outside the two starting temperatures. Check for an extra energy transfer or a measurement problem.' : '');
   }
 
   function thermalMeasurements(kind,step,entries) {
