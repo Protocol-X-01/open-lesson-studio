@@ -1,5 +1,6 @@
 Open Lesson Studio uses synthetic voices for its recorded teachers.
-The recordings use Kokoro voices. Flashcard words use eSpeak.
+The teacher recordings and English flashcard words use Kokoro voices.
+The other recorded flashcard languages use eSpeak.
 The classroom includes illustrated characters, cards and teaching materials.
 These materials are outside the software licence. Keep their provenance and
 permissions under review before redistribution.
