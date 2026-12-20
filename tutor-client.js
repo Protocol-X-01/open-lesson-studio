@@ -186,18 +186,31 @@
     id('stage-actor').dataset.thinking = on ? 'yes' : 'no';
   }
   let rhythmAudio;
+  let playingPattern = false;
+  const rhythmButton = id('play-rhythm');
+  const RhythmContext = window.AudioContext || window.webkitAudioContext;
   function silenceRhythm() {
     rhythmAudio?.close().catch(() => {});
     rhythmAudio = undefined;
+    playingPattern = false;
+    rhythmButton.textContent = 'Hear the rhythm';
   }
-  const pattern = round => name() === 'Maya' ? (round ? '111011' : '11011') : (round ? '1001' : '1011');
-  id('play-rhythm').onclick = async () => {
+  const pattern = (round, variation) => name() === 'Maya'
+    ? (variation ? '10111' : round ? '111011' : '11011')
+    : (variation ? '101001' : round ? '1001' : '1011');
+  async function playRhythm(beats, wholePattern) {
     silenceRhythm();
-    const audio = rhythmAudio = new AudioContext();
+    if (!RhythmContext) return;
+    send('audio-start','rhythm');
+    let audio;
     try {
+      audio = rhythmAudio = new RhythmContext();
+      if (wholePattern) {
+        playingPattern = true;
+        rhythmButton.textContent = 'Stop rhythm';
+      }
       await audio.resume();
       if (audio !== rhythmAudio) return;
-      const beats = pattern(gameRound);
       const start = audio.currentTime + .08;
       [...beats].forEach((beat, index) => {
         if (beat === '0') return;
@@ -218,7 +231,16 @@
     } catch {
       if (audio === rhythmAudio) silenceRhythm();
     }
+  }
+  rhythmButton.onclick = () => {
+    if (playingPattern) silenceRhythm();
+    else playRhythm(pattern(gameRound,puzzleStep?.step === 'idea'),true);
   };
+  document.addEventListener('studio:drawing-change',silenceRhythm);
+  document.addEventListener('studio:drawing-tap',() => playRhythm('1',false));
+  document.addEventListener('studio:audio-start',event => {
+    if (event.detail !== 'rhythm') silenceRhythm();
+  });
   let checkpointTurn, lessonInquiryState;
   function closeClaimCheck(clear = false) {
     claimCheck.hidden = true;
@@ -603,7 +625,8 @@
       goal.textContent = prompt;
       answer.replaceChildren(goal,text.slice(prompt.length));
     }
-    studioBoard.start(name(),round,variation,pattern(round),drawing);
+    const beats = pattern(round,variation);
+    studioBoard.start(name(),round,variation,beats,drawing);
     gameRound = round;
     puzzleStep = {step, retried, cue, explanation, first:options[0][0]};
     id('puzzle-why').hidden = false;
@@ -611,10 +634,10 @@
     mode.hidden = true;
     id('leave-puzzle').hidden = false;
     id('teacher-question-label').textContent = 'Tell ' + name() + ' your choice or how you worked it out.';
-    if (!variation && ['Maya','Robin'].includes(name())) {
+    if (['Maya','Robin'].includes(name())) {
       id('teacher-rhythm').hidden = false;
-      id('play-rhythm').hidden = !window.AudioContext;
-      id('beat-pattern').textContent = [...pattern(round)].map(b => b === '1' ? 'Tap' : 'Rest').join(' · ');
+      rhythmButton.hidden = !RhythmContext;
+      id('beat-pattern').textContent = [...beats].map(b => b === '1' ? 'Tap' : 'Rest').join(' · ');
     }
     id('teacher-example').textContent = 'Show the solution';
   }

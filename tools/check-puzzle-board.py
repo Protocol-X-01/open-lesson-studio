@@ -44,6 +44,17 @@ with tempfile.TemporaryDirectory() as directory, sync_playwright() as pw:
                  '--use-file-for-fake-audio-capture='+synthetic(url.rstrip('/'),directory,'Walk back.','Maya')]
     browser = pw.chromium.launch(executable_path=shutil.which('chromium'),args=flags)
     page = browser.new_page(viewport={'width':320,'height':740},offline=not args.port,reduced_motion='reduce')
+    page.add_init_script("""window.rhythmStarts = [];
+        const createOscillator = AudioContext.prototype.createOscillator;
+        AudioContext.prototype.createOscillator = function () {
+          const tone = createOscillator.call(this);
+          const start = tone.start.bind(tone);
+          tone.start = time => {
+            window.rhythmStarts.push(time);
+            start(time);
+          };
+          return tone;
+        };""")
     errors, posts, speech = [], [], []
     page.on('dialog',lambda d:d.accept())
     page.on('pageerror',lambda e:errors.append(str(e)))
@@ -89,6 +100,23 @@ with tempfile.TemporaryDirectory() as directory, sync_playwright() as pw:
             initial = observation.inner_text()
             assert expected not in initial, (name,index,initial)
             before = page.inner_html('#puzzle-sketch')
+            if name == 'Robin' and index == 2:
+                assert page.inner_text('#beat-pattern') == 'Tap · Rest · Tap · Rest · Rest · Tap'
+                page.evaluate('rhythmStarts.length = 0')
+                page.locator('#play-rhythm').press('Enter')
+                page.wait_for_function('rhythmStarts.length === 3')
+                times = page.evaluate('rhythmStarts')
+                assert [round(t - times[0],2) for t in times] == [0,.96,2.4], times
+                page.locator('#play-rhythm').press('Enter')
+                page.evaluate('rhythmStarts.length = 0')
+                act('a')
+                page.wait_for_function('rhythmStarts.length === 1')
+                act('a')
+                assert 'Beat 2 of 6. So far, tap, rest.' in observation.inner_text()
+                assert page.evaluate('rhythmStarts.length') == 1
+                act('a')
+                page.wait_for_function('rhythmStarts.length === 2')
+                act('reset')
             if args.port and name=='Daniel' and index==0:
                 page.click('[data-speak-answer=tutor]')
                 page.click('#mic-start')

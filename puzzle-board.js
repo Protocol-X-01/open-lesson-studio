@@ -18,7 +18,8 @@ const studioBoard = (() => {
     const word = bit => bit === '1' ? 'tap' : 'rest';
     return {
       title: countTaps ? 'Mark each tap' : 'Trace the beat',
-      guide: 'Move one beat at a time. A dot marks a tap and a dash marks a rest.',
+      guide: 'Move one beat at a time. A dot marks a tap and a dash marks a rest. Keep time through the rests.',
+      beats,
       actions: ['Next beat','Previous beat'],
       ask: n => n===beats.length ? (countTaps ? 'Which marks belong in your total?' : 'Where did you keep time without tapping?') :
         beats[n-1]==='0' ? 'What did your hands do during that space?' : 'What sound do you expect next?',
@@ -189,9 +190,13 @@ const studioBoard = (() => {
   }
   function change(action) {
     document.dispatchEvent(new Event('studio:drawing-change'));
+    const previous = state[0];
     state = action === 'reset' ? tool.initial || [0,0] : tool.update(...state,action);
     explored = action !== 'reset';
     render(explored);
+    if (explored && state[0] !== previous && tool.beats?.[state[0] - 1] === '1') {
+      document.dispatchEvent(new Event('studio:drawing-tap'));
+    }
   }
   function clear() {
     board.open = false;
@@ -201,8 +206,8 @@ const studioBoard = (() => {
   }
   function start(name, round, variation, beats, previous) {
     const tools = {
-      Maya: () => rhythm(variation ? '10111' : beats,true),
-      Robin: () => rhythm(variation ? '101001' : beats,false),
+      Maya: () => rhythm(beats,true),
+      Robin: () => rhythm(beats,false),
       Alex: () => strips(round,variation),
       Daniel: () => route(round,variation),
       Anika: () => cups(round,variation),

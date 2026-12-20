@@ -290,7 +290,8 @@ with tempfile.TemporaryDirectory() as directory, sync_playwright() as pw:
                 ask(idea)
             assert prediction in choices.all_inner_texts()
             task = board.inner_text()
-            assert task!=prompt and page.locator('#teacher-rhythm').is_hidden()
+            assert task!=prompt
+            assert page.locator('#teacher-rhythm').is_visible() == (name in ('Maya','Robin'))
             ask(next(text for text in choices.all_inner_texts() if text!=prediction))
             assert board.inner_text().startswith(task) and board.inner_text()!=task
             ask(prediction)
