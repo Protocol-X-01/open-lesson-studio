@@ -98,6 +98,8 @@ parser.add_argument('--upper-physical', choices=['england','us'],
                     help='Try England circuits or California momentum on a fresh offline emulator')
 parser.add_argument('--physics-workbook', action='store_true',
                     help='With --upper-physical, open the regional workbook after the lesson')
+parser.add_argument('--physics-investigation', action='store_true',
+                    help='With --upper-physical, check the final lesson investigation and its worked comparison')
 parser.add_argument('--stage-circuit-reader',action='store_true',
                     help='With --upper-physical england, save the first circuit lesson for TalkBack')
 parser.add_argument('--fractions', action='store_true',
@@ -202,12 +204,15 @@ if args.science_coaching and any(value for key,value in vars(args).items() if ke
 if args.energy and any(value for key,value in vars(args).items() if key not in ('device','energy')):
     parser.error('Run energy activities on their own')
 if args.upper_physical and any(value for key,value in vars(args).items()
-                               if key not in ('device','upper_physical','physics_workbook','workbook_with_answers','stage_circuit_reader')):
+                               if key not in ('device','upper_physical','physics_workbook','physics_investigation',
+                                              'workbook_with_answers','stage_circuit_reader')):
     parser.error('Run upper-secondary physics on its own')
 if args.physics_workbook and not args.upper_physical:
     parser.error('--physics-workbook requires --upper-physical')
-if args.stage_circuit_reader and (args.upper_physical != 'england' or args.physics_workbook):
-    parser.error('--stage-circuit-reader requires --upper-physical england without --physics-workbook')
+if args.physics_investigation and not args.upper_physical:
+    parser.error('--physics-investigation requires --upper-physical')
+if args.stage_circuit_reader and (args.upper_physical != 'england' or args.physics_workbook or args.physics_investigation):
+    parser.error('--stage-circuit-reader requires only --upper-physical england')
 if args.fractions and any(value for key,value in vars(args).items() if key not in ('device','fractions')):
     parser.error('Run fractions on its own')
 if args.number_reasoning and any(value for key,value in vars(args).items() if key not in ('device','number_reasoning')):
@@ -624,6 +629,23 @@ def secondary_classroom():
             press('My notebook & printing',up=True)
             press('save-progress')
             expect('Saved your place')
+            return
+        if args.physics_investigation:
+            last = course['lessons'][2]
+            press(f"3. {last['title']}")
+            press('Try a practical investigation')
+            nodes = reveal(nodes,'Check your investigation')
+            line = last['practical']['worked'][0]
+            require(not heard(nodes,line),'Worked comparison was visible before the learner opened it')
+            press('Check your investigation')
+            nodes = reveal(nodes,line)
+            expect(line)
+            press('Check your investigation',up=True)
+            require(not heard(nodes,line),'Closing the worked comparison left it visible')
+            print(last['title'],'revealed its worked comparison on request and hid it on close.',flush=True)
+            if args.physics_workbook:
+                press(f"1. {course['lessons'][0]['title']}",up=True)
+                print_workbook()
             return
         press(f"2. {lesson['title']}")
         pid = shell('pidof',APP)

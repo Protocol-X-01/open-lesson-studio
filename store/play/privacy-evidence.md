@@ -18,7 +18,7 @@ At `4f06bf2`, the extracted browser downloads repeated those notebook checks. In
 
 ## What the rehearsal proves
 
-Use the [latest Android package and device rehearsal](../../docs/evaluation/android/physics-1424bb7.md) and the revision-specific checks named below. The public site, desktop classroom, Android package and Android system voice service each have their own evidence.
+Use the [latest Android package and device rehearsal](../../docs/evaluation/android/investigations-daebcf6.md) and the revision-specific checks named below. The public site, desktop classroom, Android package and Android system voice service each have their own evidence.
 
 | Behavior | Evidence for the Android rehearsal | What still needs checking |
 | --- | --- | --- |
