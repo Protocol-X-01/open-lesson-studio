@@ -13,4 +13,12 @@ Chromium checked bundled playback, recording errors, the setup link, and the And
 
 The emulator’s installed ARM64 library, DEX and 31 assets matched the inspected AAB. Both native packages contain the same classroom HTML as the browser downloads. The new APK passed the 16 KB ZIP and both ARM ELF alignment checks. The stock Android voice entered playback offline. Audible quality was outside the emulator check.
 
-The physical Android 15 phone installed the updated test-signed APK. Its installed digest matched the local signed test file and the classroom launched. It was left installed for the owner’s audio test. A repeat clean build for this revision, human listening, a signed release and Google Play delivery remain open.
+The physical Android 15 phone installed the updated test-signed APK. Its installed digest matched the local signed test file and the classroom launched. It was left installed for the owner’s audio test. Human listening, a signed release and Google Play delivery remain open.
+
+## Clean-export reproduction
+
+A clean Git export reproduced the ordered unsigned AAB and universal unsigned APK byte for byte with Rust 1.95.0, Android NDK 27.1.12297006, Gradle 9.9.2 and Java 21. Both Android packages passed the embedded classroom, DEX, 16 KB alignment and compiled backup checks. The private freeze of the packages, both browser archives and evidence passed all ten checksums. The raw Gradle AAB had a different digest before ordering. [Package comparison](audio-99d7c7a-comparison.json)
+
+The first export used a different Cargo cache path. Only the two native libraries changed inside each archive. Both libraries contained their build’s Cargo cache path. Recreating the original path produced the matching artifacts. The reproduction applies to this revision on the same host and toolchain.
+
+The inventory for `99d7c7a` has 3,523 pending rights decisions. Compared with `4fd935f`, two classroom source rows changed, and 3,521 rows and all 221 dependency source texts matched. [Rights summary](audio-99d7c7a-rights-summary.json) · [Rights comparison](audio-99d7c7a-rights-delta.json)

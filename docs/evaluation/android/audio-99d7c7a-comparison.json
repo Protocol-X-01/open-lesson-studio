@@ -1,0 +1,12 @@
+{
+  "rehearsal/classroom-unsigned.aab": {
+    "reference": "cb46d772247e1723953b99538e0bd9cce78177b62b689c2798037176347cbaed",
+    "rebuild": "cb46d772247e1723953b99538e0bd9cce78177b62b689c2798037176347cbaed",
+    "identical": true
+  },
+  "apk/universal/release/app-universal-release-unsigned.apk": {
+    "reference": "6beabb6d0d850291680318668b987476a947854c7978737c0ce6e1aca499caa3",
+    "rebuild": "6beabb6d0d850291680318668b987476a947854c7978737c0ce6e1aca499caa3",
+    "identical": true
+  }
+}
