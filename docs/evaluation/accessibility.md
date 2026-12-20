@@ -24,6 +24,10 @@ The initial run repeated the beginning of Maya’s question. Giving focus to a f
 
 The [Android rehearsal](android/README.md) exposed a second issue. Naming that group from the board heading hid the actual reply in the Android accessibility tree. Leaving the group unnamed exposed the full text and preserved the Orca result.
 
+### Curriculum language
+
+In the `49ff628` offline archive, Orca requested the first England circuit heading and the California thermal science heading. Chromium exposed `en-GB` and `en-US` respectively as AT-SPI text attributes. The browser checks also exercised language changes in guided work, teacher discussion, flashcards and all 174 review questions across three variants and seven response paths. Switching curricula preserved a selected Spanish card language. The Orca check captured speech requests with audio disabled. Physical Android speech and accent quality remain open for this revision.
+
 ### Follow-up questions and delayed review
 
 At `30f3d9e`, Orca repeated the entire delayed clue and method prompt within their respective utterances. It also restarted the worked explanation after reading it through. The [selected speech output](orca-review.json) shows those three earlier utterances and 27 checkpoints from each updated archive. The feedback now receives focus as an unnamed group with the message as its content. The answer group still uses the question as its label, so tabbing into that group can repeat the question for context.

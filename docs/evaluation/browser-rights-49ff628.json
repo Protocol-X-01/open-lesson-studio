@@ -1,0 +1,2429 @@
+{
+  "scope": "Browser downloads only. This comparison records no rights decisions.",
+  "baseline": {
+    "revision": "99d7c7ab176b9dd2b8402bbbd00b0100c45fdba0",
+    "inventory_sha256": "84e6baa27b0d79e3b753c4e384e978409c48b27be4da3ebb03a33c2f3e62e350"
+  },
+  "current": {
+    "revision": "49ff628cc1ab8fec3d8cae260879974a690c8bcb",
+    "html_sha256": "bfc0bbe181dfbf8a65e096052f2f8a3bf5abb166a9a253391184f88ace9dcd8a",
+    "sha256": {
+      "Open-Lesson-Studio-offline.zip": "dde9cda19560d88be1868aec79992fb7f44b2c103479c9aa1c978526265f8b32",
+      "Spoken-Classroom.zip": "9831808c01919c4963cf8164ba01037f90175a98fd58e4397205748d8c9c53a5"
+    }
+  },
+  "totals": {
+    "same": 2942,
+    "changed": 302,
+    "added": 171
+  },
+  "groups": {
+    "art": {
+      "same": 3,
+      "changed": 1
+    },
+    "card": {
+      "added": 91,
+      "same": 612
+    },
+    "classroom source": {
+      "same": 19,
+      "changed": 10
+    },
+    "course": {
+      "same": 834
+    },
+    "download notice": {
+      "same": 3
+    },
+    "embedded": {
+      "same": 296,
+      "added": 8
+    },
+    "guided": {
+      "same": 72
+    },
+    "reading": {
+      "same": 54
+    },
+    "spoken download": {
+      "same": 40,
+      "changed": 6
+    },
+    "teacher introduction": {
+      "changed": 8
+    },
+    "tracks": {
+      "same": 1009,
+      "changed": 277,
+      "added": 72
+    }
+  },
+  "changes": [
+    {
+      "group": "art",
+      "source": "flashcards.js",
+      "status": "changed"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/apple",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/apple and banana",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/banana",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/bee",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/bell",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/bird",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/black",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/blue",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/bowl",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/bread",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/brush",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/butterfly",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/carrot",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/cat",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/chair",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/circle",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/circle and triangle",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/clap",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/clap, clap, drum",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/clock",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/cloud",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/cow",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/dog",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/down",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/drum",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/duck",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/ear",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/eight",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/elephant",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/fish",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/five",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/foot",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/four",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/green",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/hand",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/happy",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/hat",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/heart",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/hello",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/help",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/ice",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/jump",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/leaf",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/moon",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/more",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/nest",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/nine",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/nose",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/one",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/open",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/orange",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/purple",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/rabbit",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/rain",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/read",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/rectangle",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/red",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/rest",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/rock",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/sad",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/seedling",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/seven",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/shaker",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/sheep",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/six",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/sleepy",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/snail",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/sock",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/spoon",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/square",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/star",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/stop",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/sun",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/sunlight",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/surprised",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/ten",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/three",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/tidy",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/triangle",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/turtle",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/two",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/two stars and a circle",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/up",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/wash",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/water",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/wave",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/white",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/wind",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/wood",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/yellow",
+      "status": "added"
+    },
+    {
+      "group": "card",
+      "source": "first-card-audio.js#en-US/zero",
+      "status": "added"
+    },
+    {
+      "group": "classroom source",
+      "source": "first-card-audio.js",
+      "status": "changed"
+    },
+    {
+      "group": "classroom source",
+      "source": "flashcards.js",
+      "status": "changed"
+    },
+    {
+      "group": "classroom source",
+      "source": "lesson-speech.js",
+      "status": "changed"
+    },
+    {
+      "group": "classroom source",
+      "source": "library.js",
+      "status": "changed"
+    },
+    {
+      "group": "classroom source",
+      "source": "locale.js",
+      "status": "changed"
+    },
+    {
+      "group": "classroom source",
+      "source": "puzzle-board.js",
+      "status": "changed"
+    },
+    {
+      "group": "classroom source",
+      "source": "review.js",
+      "status": "changed"
+    },
+    {
+      "group": "classroom source",
+      "source": "teacher-voice.js",
+      "status": "changed"
+    },
+    {
+      "group": "classroom source",
+      "source": "template.html",
+      "status": "changed"
+    },
+    {
+      "group": "classroom source",
+      "source": "tutor-client.js",
+      "status": "changed"
+    },
+    {
+      "group": "embedded",
+      "source": "assets/voices/alex-en-us.mp3",
+      "status": "added"
+    },
+    {
+      "group": "embedded",
+      "source": "assets/voices/anika-en-us.mp3",
+      "status": "added"
+    },
+    {
+      "group": "embedded",
+      "source": "assets/voices/daniel-en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "embedded",
+      "source": "assets/voices/elena-en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "embedded",
+      "source": "assets/voices/maya-en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "embedded",
+      "source": "assets/voices/rafael-en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "embedded",
+      "source": "assets/voices/robin-en-us.mp3",
+      "status": "added"
+    },
+    {
+      "group": "embedded",
+      "source": "assets/voices/samira-en-us.mp3",
+      "status": "added"
+    },
+    {
+      "group": "spoken download",
+      "source": "build.mjs",
+      "status": "changed"
+    },
+    {
+      "group": "spoken download",
+      "source": "library-data.mjs",
+      "status": "changed"
+    },
+    {
+      "group": "spoken download",
+      "source": "serve.mjs",
+      "status": "changed"
+    },
+    {
+      "group": "spoken download",
+      "source": "teacher-introductions.json",
+      "status": "changed"
+    },
+    {
+      "group": "spoken download",
+      "source": "tools/lesson_speech.py",
+      "status": "changed"
+    },
+    {
+      "group": "spoken download",
+      "source": "tools/speech_models.py",
+      "status": "changed"
+    },
+    {
+      "group": "teacher introduction",
+      "source": "teacher-introductions.json#Alex",
+      "status": "changed"
+    },
+    {
+      "group": "teacher introduction",
+      "source": "teacher-introductions.json#Anika",
+      "status": "changed"
+    },
+    {
+      "group": "teacher introduction",
+      "source": "teacher-introductions.json#Daniel",
+      "status": "changed"
+    },
+    {
+      "group": "teacher introduction",
+      "source": "teacher-introductions.json#Elena",
+      "status": "changed"
+    },
+    {
+      "group": "teacher introduction",
+      "source": "teacher-introductions.json#Maya",
+      "status": "changed"
+    },
+    {
+      "group": "teacher introduction",
+      "source": "teacher-introductions.json#Rafael",
+      "status": "changed"
+    },
+    {
+      "group": "teacher introduction",
+      "source": "teacher-introductions.json#Robin",
+      "status": "changed"
+    },
+    {
+      "group": "teacher introduction",
+      "source": "teacher-introductions.json#Samira",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks1-english__0.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks1-english__1.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks1-english__2.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks1-mathematics__0.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks1-mathematics__1.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks1-mathematics__2.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks2-computing__0.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks2-computing__1.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks2-computing__2.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks2-english__0.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks2-english__1.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks2-english__2.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks2-mathematics__0.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks2-mathematics__1.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks2-mathematics__2.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks3-computing__0.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks3-computing__1.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks3-computing__2.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks3-english__0.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks3-english__1.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks3-english__2.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks3-equations__0.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks3-equations__0__approach_0_daniel.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks3-equations__0__approach_0_elena.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks3-equations__0__approach_0_maya.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks3-equations__0__approach_0_rafael.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks3-equations__1.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks3-equations__1__approach_0_daniel.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks3-equations__1__approach_0_elena.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks3-equations__1__approach_0_maya.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks3-equations__1__approach_0_rafael.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks3-equations__2.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks3-equations__2__approach_0_daniel.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks3-equations__2__approach_0_elena.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks3-equations__2__approach_0_maya.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks3-equations__2__approach_0_rafael.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks3-equations__2__approach_1_daniel.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks3-equations__2__approach_1_elena.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks3-equations__2__approach_1_maya.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks3-equations__2__approach_1_rafael.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks3-mathematics__0.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks3-mathematics__1.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks3-mathematics__2.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-circuits__2__approach_0_daniel.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-circuits__2__approach_0_elena.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-circuits__2__approach_0_maya.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-circuits__2__approach_0_rafael.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-english__0.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-english__1.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-english__2.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-mathematics__0.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-mathematics__1.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-mathematics__2.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-quadratics__0.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-quadratics__0__approach_0_daniel.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-quadratics__0__approach_0_elena.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-quadratics__0__approach_0_maya.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-quadratics__0__approach_0_rafael.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-quadratics__1.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-quadratics__1__approach_0_daniel.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-quadratics__1__approach_0_elena.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-quadratics__1__approach_0_maya.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-quadratics__1__approach_0_rafael.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-quadratics__2.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-quadratics__2__approach_0_daniel.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-quadratics__2__approach_0_elena.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-quadratics__2__approach_0_maya.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-ks4-quadratics__2__approach_0_rafael.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year1-measure__0.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year1-measure__0__approach_0_daniel.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year1-measure__0__approach_0_elena.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year1-measure__0__approach_0_maya.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year1-measure__0__approach_0_rafael.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year1-measure__0__measure_0.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year1-measure__0__measure_1.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year1-measure__1.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year1-measure__1__approach_0_daniel.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year1-measure__1__approach_0_elena.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year1-measure__1__approach_0_maya.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year1-measure__1__approach_0_rafael.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year1-measure__1__approach_1_daniel.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year1-measure__1__approach_1_elena.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year1-measure__1__approach_1_maya.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year1-measure__1__approach_1_rafael.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year1-measure__2.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year1-measure__2__approach_0_daniel.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year1-measure__2__approach_0_elena.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year1-measure__2__approach_0_maya.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year1-measure__2__approach_0_rafael.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year1-measure__2__approach_1_daniel.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year1-measure__2__approach_1_elena.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year1-measure__2__approach_1_maya.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year1-measure__2__approach_1_rafael.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year3-fractions__0.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year3-fractions__0__approach_0_daniel.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year3-fractions__0__approach_0_elena.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year3-fractions__0__approach_0_maya.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year3-fractions__0__approach_0_rafael.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year3-fractions__1.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year3-fractions__1__approach_0_daniel.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year3-fractions__1__approach_0_elena.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year3-fractions__1__approach_0_maya.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year3-fractions__1__approach_0_rafael.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year3-fractions__2.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year3-fractions__2__approach_0_daniel.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year3-fractions__2__approach_0_elena.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year3-fractions__2__approach_0_maya.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year3-fractions__2__approach_0_rafael.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year5-mixtures__0__approach_0_daniel.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year5-mixtures__0__approach_0_elena.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year5-mixtures__0__approach_0_maya.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year5-mixtures__0__approach_0_rafael.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year5-mixtures__1__approach_0_daniel.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year5-mixtures__1__approach_0_elena.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year5-mixtures__1__approach_0_maya.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year5-mixtures__1__approach_0_rafael.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year5-mixtures__1__approach_1_daniel.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year5-mixtures__1__approach_1_elena.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year5-mixtures__1__approach_1_maya.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year5-mixtures__1__approach_1_rafael.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year5-mixtures__2__approach_0_daniel.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year5-mixtures__2__approach_0_elena.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year5-mixtures__2__approach_0_maya.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year5-mixtures__2__approach_0_rafael.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year6-evidence__0.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year6-evidence__0__approach_0_daniel.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year6-evidence__0__approach_0_elena.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year6-evidence__0__approach_0_maya.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year6-evidence__0__approach_0_rafael.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year6-evidence__1.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year6-evidence__1__approach_0_daniel.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year6-evidence__1__approach_0_elena.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year6-evidence__1__approach_0_maya.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year6-evidence__1__approach_0_rafael.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year6-evidence__2.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year6-evidence__2__approach_0_daniel.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year6-evidence__2__approach_0_elena.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year6-evidence__2__approach_0_maya.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__england-year6-evidence__2__approach_0_rafael.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-algebra1-growth__0__approach_0_alex.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-algebra1-growth__0__approach_0_anika.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-algebra1-growth__0__approach_0_robin.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-algebra1-growth__0__approach_0_samira.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-algebra1-growth__1__approach_0_alex.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-algebra1-growth__1__approach_0_anika.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-algebra1-growth__1__approach_0_robin.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-algebra1-growth__1__approach_0_samira.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-algebra1-growth__2__approach_0_alex.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-algebra1-growth__2__approach_0_anika.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-algebra1-growth__2__approach_0_robin.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-algebra1-growth__2__approach_0_samira.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade1-length__0__approach_0_alex.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade1-length__0__approach_0_anika.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade1-length__0__approach_0_robin.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade1-length__0__approach_0_samira.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade1-length__1__approach_0_alex.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade1-length__1__approach_0_anika.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade1-length__1__approach_0_robin.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade1-length__1__approach_0_samira.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade1-length__1__approach_1_alex.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade1-length__1__approach_1_anika.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade1-length__1__approach_1_robin.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade1-length__1__approach_1_samira.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade1-length__2__approach_0_alex.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade1-length__2__approach_0_anika.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade1-length__2__approach_0_robin.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade1-length__2__approach_0_samira.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade1-length__2__approach_1_alex.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade1-length__2__approach_1_anika.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade1-length__2__approach_1_robin.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade1-length__2__approach_1_samira.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade1-length__2__approach_2_alex.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade1-length__2__approach_2_anika.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade1-length__2__approach_2_robin.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade1-length__2__approach_2_samira.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade3-area__0__approach_0_alex.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade3-area__0__approach_0_anika.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade3-area__0__approach_0_robin.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade3-area__0__approach_0_samira.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade3-area__1__approach_0_alex.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade3-area__1__approach_0_anika.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade3-area__1__approach_0_robin.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade3-area__1__approach_0_samira.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade3-area__2__approach_0_alex.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade3-area__2__approach_0_anika.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade3-area__2__approach_0_robin.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade3-area__2__approach_0_samira.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade4-accounts__0.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade4-accounts__0__approach_0_alex.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade4-accounts__0__approach_0_anika.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade4-accounts__0__approach_0_robin.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade4-accounts__0__approach_0_samira.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade4-accounts__1.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade4-accounts__1__approach_0_alex.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade4-accounts__1__approach_0_anika.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade4-accounts__1__approach_0_robin.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade4-accounts__1__approach_0_samira.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade4-accounts__2.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade4-accounts__2__approach_0_alex.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade4-accounts__2__approach_0_anika.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade4-accounts__2__approach_0_robin.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade4-accounts__2__approach_0_samira.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade4-energy__0.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade4-energy__1.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade4-energy__2.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade5-matter__0.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade5-matter__0__approach_0_alex.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade5-matter__0__approach_0_anika.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade5-matter__0__approach_0_robin.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade5-matter__0__approach_0_samira.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade5-matter__0__approach_1_alex.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade5-matter__0__approach_1_anika.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade5-matter__0__approach_1_robin.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade5-matter__0__approach_1_samira.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade5-matter__1.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade5-matter__1__approach_0_alex.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade5-matter__1__approach_0_anika.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade5-matter__1__approach_0_robin.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade5-matter__1__approach_0_samira.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade5-matter__2.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade5-matter__2__approach_0_alex.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade5-matter__2__approach_0_anika.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade5-matter__2__approach_0_robin.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade5-matter__2__approach_0_samira.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade8-functions__0__approach_0_alex.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade8-functions__0__approach_0_anika.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade8-functions__0__approach_0_robin.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade8-functions__0__approach_0_samira.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade8-functions__1__approach_0_alex.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade8-functions__1__approach_0_anika.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade8-functions__1__approach_0_robin.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade8-functions__1__approach_0_samira.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade8-functions__2__approach_0_alex.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade8-functions__2__approach_0_anika.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade8-functions__2__approach_0_robin.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-grade8-functions__2__approach_0_samira.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-hs-momentum__0.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-hs-momentum__1.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-hs-momentum__2.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-hs-momentum__2__approach_0_alex.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-hs-momentum__2__approach_0_anika.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-hs-momentum__2__approach_0_robin.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-hs-momentum__2__approach_0_samira.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks1-english__0.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks1-english__1.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks1-english__2.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks1-science__0.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks1-science__1.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks1-science__2.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks2-computing__0.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks2-computing__1.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks2-computing__2.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks2-english__0.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks2-english__1.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks2-english__2.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks2-science__0.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks2-science__1.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks2-science__2.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks3-computing__0.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks3-computing__1.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks3-computing__2.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks3-english__0.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks3-english__1.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks3-english__1__approach_0_alex.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks3-english__1__approach_0_anika.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks3-english__1__approach_0_robin.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks3-english__1__approach_0_samira.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks3-english__2.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks3-science__0.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks3-science__1.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks3-science__2.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks4-english__0.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks4-english__1.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks4-english__2.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks4-science__0.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks4-science__1.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/c__us-ks4-science__2.mp3",
+      "status": "changed"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__arts__0__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__arts__1__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__arts__2__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__arts__3__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__arts__4__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__arts__5__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__computing__0__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__computing__1__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__computing__2__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__computing__3__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__computing__4__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__computing__5__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__english__0__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__english__1__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__english__2__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__english__3__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__english__4__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__english__5__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__evidence__0__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__evidence__1__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__evidence__2__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__evidence__3__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__evidence__4__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__evidence__5__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__geography__0__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__geography__1__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__geography__2__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__geography__3__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__geography__4__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__geography__5__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__history__0__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__history__1__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__history__2__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__history__3__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__history__4__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__history__5__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__languages__0__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__languages__1__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__languages__2__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__languages__3__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__languages__4__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__languages__5__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__life__0__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__life__1__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__life__2__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__life__3__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__life__4__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__life__5__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__maths__0__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__maths__1__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__maths__2__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__maths__3__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__maths__4__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__maths__5__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__numbers__0__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__numbers__1__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__numbers__2__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__numbers__3__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__numbers__4__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__numbers__5__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__reasoning__0__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__reasoning__1__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__reasoning__2__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__reasoning__3__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__reasoning__4__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__reasoning__5__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__science__0__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__science__1__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__science__2__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__science__3__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__science__4__en-gb.mp3",
+      "status": "added"
+    },
+    {
+      "group": "tracks",
+      "source": "assets/lesson-voices/u__science__5__en-gb.mp3",
+      "status": "added"
+    }
+  ]
+}

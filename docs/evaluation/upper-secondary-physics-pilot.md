@@ -6,7 +6,7 @@ The protocol is ready for a private adult rehearsal. Obtain the project owner's 
 
 ## Fix the build and route
 
-Use the [offline HTML download](../../examples/Open-Lesson-Studio-offline.zip) from revision `99d7c7ab176b9dd2b8402bbbd00b0100c45fdba0`. Its ZIP SHA-256 is `d6e0b0a81ce5319f21f5092e74c173fbf725589ac67869c3c28b86b571f0e914`. Extract all files for the narration. Work in a fresh offline browser profile and keep the build and platform fixed throughout each session. The earlier `1424bb7` pilot only offered the method and vocabulary activity. Keep those observations under their own revision. [Current package evidence](android/audio-99d7c7a.md) · [Earlier pilot build](android/physics-1424bb7-rights-summary.json)
+Use the offline HTML download from revision `49ff628cc1ab8fec3d8cae260879974a690c8bcb`. Its ZIP SHA-256 is `dde9cda19560d88be1868aec79992fb7f44b2c103479c9aa1c978526265f8b32`. Extract all files for the narration. England’s recording is narrated by Anika and California’s by Daniel. Keep Maya selected for the discussion. Work in a fresh offline browser profile and keep the build and platform fixed throughout each session. Keep observations from earlier revisions under their original build. The `1424bb7` pilot only offered the method and vocabulary activity. [Verified browser package hashes](browser-rights-49ff628.json) · [Earlier pilot build](android/physics-1424bb7-rights-summary.json)
 
 | Route | School courses | Open this lesson | Investigation question |
 | --- | --- | --- | --- |
