@@ -3,6 +3,38 @@ import { test } from 'node:test';
 import { createRequire } from 'node:module';
 import scienceReply from './science.js';
 
+test('independent tosses and changed bags give scoped chances, clues and fresh practice', () => {
+  const fair = 'I am tossing a fair coin independently each time. Is the chance of six heads in a row the same as the chance that the next toss is heads after I have already seen five heads?';
+  const bag = 'A bag has two blue beads and one red bead. I picked a blue bead and kept it out. Is the next draw still twice as likely to be blue as red?';
+  const initial = scienceReply.lookup(fair);
+  assert.match(initial.text,/one-in-sixty-four.*only the sixth toss is still unknown.*one-in-two chance/);
+  assert.match(scienceReply('A fair coin landed heads on five tosses in a row. Is tails more likely on the next toss?'),/one-in-two chance/);
+  assert.match(scienceReply('I tossed a coin six times and got heads every time. Does that prove the coin is unfair?'),/single run does not prove bias/);
+  assert.match(scienceReply(bag),/1 blue and 1 red/);
+  assert.match(scienceReply(bag.replace('kept it out','put it back')),/2 blue and 1 red.*Yes/);
+  assert.match(scienceReply(bag.replace('a blue bead','a red bead')),/2 blue and 0 red.*red is 0 out of 2.*No/);
+  for (const control of [bag.replace('a blue bead','a white bead'), bag.replace('one red','one blue'),
+    bag.replace('kept it out','lost two beads'), 'A biased coin came up heads five times in a row. Is tails due on the next flip?']) {
+    assert.equal(scienceReply(control),undefined,control);
+  }
+  assert.equal(scienceReply.lookup('Compare the next try'),undefined);
+  assert.doesNotMatch(scienceReply.starter(fair,true).text,/one-in-two|one-in-sixty-four/);
+  assert.doesNotMatch(scienceReply.starter(bag,true).text,/out of 2|equally likely/);
+  const question = scienceReply.lookup('Compare the next try',initial.text);
+  const trial = scienceReply.lookup('Test my idea',question.text);
+  const mistake = 'Green is more likely';
+  const clue = scienceReply.lookup(mistake,trial.text);
+  assert.equal(scienceReply.lookup(mistake,clue.text).text,clue.text);
+  assert.doesNotMatch(clue.text,/two green and two red/);
+  const teachers = ['Maya','Daniel','Anika','Robin','Samira','Rafael','Alex','Elena'];
+  assert.equal(new Set(teachers.map(teacher=>scienceReply.lookup('Another way',clue.text,teacher).text)).size,8);
+  const worked = scienceReply.lookup('The chances are equal',clue.text);
+  assert.match(worked.text,/two green and two red/);
+  const reason = scienceReply.lookup('Check my reasoning',worked.text);
+  const why = scienceReply.lookup('Removing a counter changes the contents of the bag',reason.text);
+  assert.match(why.text,/same fair coin keeps the same chances/);
+});
+
 test('warming and phase-change prompts use authored investigation and transfer feedback', () => {
   const cases = [
     ['At 0 degrees Celsius, can water and ice be present together? Would adding more heat mean the mixture must start getting warmer straight away?',

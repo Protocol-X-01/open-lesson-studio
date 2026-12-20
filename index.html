@@ -4996,7 +4996,87 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
 ;
 (() => {
   'use strict';
+  const coinStreakQuestions = {
+    next:/^a fair coin (?:landed|came up|showed) (?:heads|tails) (?:(?:\d+|[a-z]+) times|on (?:\d+|[a-z]+) (?:tosses|flips)) in a row[.!] (?:is (?:heads|tails) (?:more likely|due) on the next (?:toss|flip)|what is the chance of (?:heads|tails) on the next (?:toss|flip))$/,
+    bias:/^i (?:tossed|flipped) a coin (?:\d+|[a-z]+) times and got (?:heads|tails) every time[.!] does that prove the coin is (?:unfair|biased)$/,
+    sequence:/^i am tossing a fair coin independently each time[.!] is the chance of (?:six|6) heads in a row the same as the chance that the next toss is heads after i have already seen (?:five|5) heads$/
+  };
+  const beadNumber = ['zero','one','two','three','four','five','six','seven','eight','nine'];
+  function beadDraw(question) {
+    const parts = question.match(/^a bag (?:has|contains) (\w+) (blue|red|green) beads? and (\w+) (blue|red|green) beads?[.!] i (?:picked|drew|took) (?:a|one) (blue|red|green) bead and (kept it out|put it back)[.!] (?:is the next draw still twice as likely to be (blue|red|green) as (blue|red|green)|what is the chance of drawing (?:a )?(blue|red|green)(?: bead)? next|what are the chances on the next draw)$/);
+    if (!parts) return;
+    const [,first,firstColour,second,secondColour,drawn,action,comparedTo,other,requested] = parts;
+    const count = token => /^\d$/.test(token) ? Number(token) : beadNumber.indexOf(token);
+    const colours = [firstColour,secondColour];
+    const counts = [count(first),count(second)];
+    if (firstColour===secondColour || counts.some(n=>n<1) ||
+        [drawn,comparedTo,other,requested].some(colour=>colour && !colours.includes(colour)) ||
+        (comparedTo && comparedTo===other)) return;
+    if (action==='kept it out') counts[colours.indexOf(drawn)]--;
+    const total = counts[0]+counts[1];
+    const setup = action==='kept it out' ? 'With the '+drawn+' bead kept out, ' : 'After you put the '+drawn+' bead back, ';
+    return setup+'the bag has '+counts[0]+' '+firstColour+' and '+counts[1]+' '+secondColour+
+      '. In a random draw, '+firstColour+' is '+counts[0]+' out of '+total+' and '+secondColour+' is '+
+      counts[1]+' out of '+total+'.'+(comparedTo ?
+        (counts[colours.indexOf(comparedTo)]===2*counts[colours.indexOf(other)] ?
+          ' Yes, the '+comparedTo+' chance is twice the '+other+' chance.' :
+          ' No, the '+comparedTo+' chance is not twice the '+other+' chance.') : '');
+  }
   const everyday = [
+    {
+      title:'What changes the next chance?',
+      paraphrase: text=>Object.values(coinStreakQuestions).some(pattern=>pattern.test(text)) || Boolean(beadDraw(text)),
+      text:'For a new draw or toss, check which outcomes are possible now and whether the previous result changed the setup.',
+      simple:'Check what is different before the next try.',
+      opening: text=>{
+        if (coinStreakQuestions.sequence.test(text)) {
+          return 'Before any tosses, multiply six factors of one half to get a one-in-sixty-four chance of six heads in a row. After five heads have happened, only the sixth toss is still unknown. That independent toss has a one-in-two chance of heads.';
+        }
+        if (coinStreakQuestions.bias.test(text)) {
+          return 'A fair coin can produce a run of the same result. A single run does not prove bias. Toss the coin more times under the same conditions and record both outcomes before comparing their frequencies.';
+        }
+        return beadDraw(text) ||
+          'If the tosses are independent, the next toss of the fair coin has a one-in-two chance of heads and a one-in-two chance of tails. The earlier tosses do not change those chances.';
+      },
+      starter:'Have any choices been removed, or can the next try still give the same outcomes as the first one?',
+      steps:[
+        ['Compare the next try', /^(?:compare the next try|how (?:can|could) i test (?:this|that))$/,
+          'Imagine that a fair coin has just landed heads three times. You toss it again in the same independent way. Compared with the first toss, what is the chance of heads on this next toss?']
+      ],
+      check:{
+        choices:['It stays the same','It goes down'],
+        fits:['it stays the same','the same','one half','1/2'],
+        rethink:['it goes down','lower','heads is less likely'],
+        probe:'Think about just the next toss. Which side of the coin has changed since the first toss?',
+        explain:'On an independent toss of the same fair coin, heads still has a one-in-two chance. The three heads are already in the past.'
+      },
+      evidence:{
+        task:'A bag contains three green counters and two red counters. You randomly draw one green counter and keep it out. For the next draw, are the chances of green and red equal, or is green more likely?',
+        choices:['The chances are equal','Green is more likely'],answer:0,
+        hint:'Make a fresh list of the counters still in the bag before you compare the colours.',
+        why:'Keeping the green counter out leaves two green and two red counters. Each colour has a chance of two out of four, so they are equally likely.'
+      },
+      coaching:{
+        Maya:'Predict the next draw before you count again.',
+        Daniel:'List what was there first, then list what can be drawn now.',
+        Anika:'Compare keeping the counter out with putting it back.',
+        Robin:'Pause after the first draw. Look only at what is left.',
+        Samira:'Picture the removed counter on the table beside the bag.',
+        Rafael:'Look for the one thing that changed between draws.',
+        Alex:'Cross one green counter out of a sketch of the original bag.',
+        Elena:'Read “keep it out” again. What does that tell you about the next draw?'
+      },
+      reason:{
+        question:'Why can the next draw change here, even though a previous toss did not change the fair coin?',
+        choices:['Removing a counter changes the contents of the bag','The next try always balances the earlier result'],answer:0,
+        hint:'Look for a physical change to the set of possible outcomes.',
+        explain:'Taking a counter out changes which outcomes are available. An independent toss of the same fair coin keeps the same chances.'
+      },
+      repeatClues:true,
+      shorter:['Each new fair toss gives heads the same chance.',
+        'There are two counters of each colour left, so both colours have the same chance.',
+        'The bag changed when a counter came out.']
+    },
     {
       title:'How a paper bag stands',
       question:/^(?:why (?:can|does|will)|how (?:can|does)) (?:a |the |my )?paper (?:shopping )?bag (?:stand(?: up)?|stay upright)(?: (?:by itself|on its own))?(?: (?:after|when|once) (?:its |the )?bottom (?:has been |is )?(?:unfolded|opened)| (?:when|once) (?:i |you )(?:unfold|open) (?:the |its )?bottom)?$|^how does (?:opening|unfolding) (?:the |its )?bottom of (?:a |the )?paper (?:shopping )?bag help it stand(?: upright| up)?$/,
@@ -6479,7 +6559,7 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
   }
 
   function matchesTopic(entry, text) {
-    return entry.question.test(text) || entry.paraphrase?.(text);
+    return entry.question?.test(text) || entry.paraphrase?.(text);
   }
 
   function lookup(question,last,teacher) {
