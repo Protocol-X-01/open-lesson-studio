@@ -16,7 +16,7 @@ Every lesson has a separate transfer task, a worked explanation, three variants 
 | Delayed review | Each archive passed the existing matrix of 186 review sets, three variants and seven outcomes, plus checks for interrupted work and read-aloud requests with simulated device speech. |
 | Bundled audio | Six lesson recordings and 16 teacher-approach recordings decoded successfully. The existing 1,380 media-index records matched the previous revision. |
 
-The simulation test used controlled random inputs to check counting and state. Human listening for these recordings, use on a physical Android device, and independent educator and learner evaluation remain open for this revision.
+The simulation test used controlled random inputs to check counting and state. The [Android rehearsal](android/probability-0973919.md) includes the physical handset checks. Human listening for these recordings and independent educator and learner evaluation remain open for this revision.
 
 The [private probability evaluation](regional-probability-pilot.md) includes rotating baseline, immediate and delayed transfer cards and a separate scoring key.
 

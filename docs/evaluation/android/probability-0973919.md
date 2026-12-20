@@ -18,6 +18,14 @@ The API 36 Google APIs emulator reported 16,384-byte pages, WebView 133.0.6943.1
 
 The native walkthroughs used Android’s input and accessibility APIs to drive the installed release build. After declining the initial notification prompt, a separate TalkBack run exposed the California reasoning prompt and both labelled choices in the Android accessibility tree. The silent speech fixture recorded welcome-screen announcements during setup. It captured no match for the probability prompt or choices, so their TalkBack announcements remain unverified. The fixture and its settings were removed. Learner outcomes require independent evaluation.
 
+## Physical Android handset
+
+Chrome 159.0.8154.109 on a physical ARM64 Android 15 phone opened the exact offline classroom over USB loopback. The test tab blocked other hosts. At a 406 CSS-pixel viewport with text at 200%, all six probability lessons passed the interaction checks for the narration action, targeted feedback, transfer method and return to the lesson. With controlled rolls, the California simulator displayed the correct batch and pooled counts and preserved the learner’s working on reset.
+
+The separate **Open Lesson Studio Test** app was updated in place with the existing local test certificate. The installed APK matched the verified signed file, SHA-256 `15b40faa14310fd8af22b99fa60462f7734a13fe107b2b3fb62bc590609760ad`. The original app’s APK hash stayed the same. The test APK contains 1,404 embedded classroom paths, and its native library matches the ARM64 library in the unsigned bundle. ZIP alignment, ELF alignment and compiled backup exclusions passed. Android WebView 159.0.8154.107 launched the updated test app on the handset’s 4 KB runtime.
+
+The first native automation pass looked for the course selector before the welcome dialog appeared. After waiting for the classroom, the check opened **Simulate a high total**, submitted a correct count with a faulty reason, selected the uniform-total misconception and revised it to two independent draws. The teacher gave the expected clue and explained how doubling the trial count changes the expected number of successes. Closing the teacher view left the California lesson open in the updated test app.
+
 ## Release review
 
-The private rights inventory has 4,040 items pending review. Compared with the prior rehearsal it adds 29 entries, including 22 recordings and six lessons. All 221 retained dependency source texts match the previous inventory. Production signing, Play testing, child privacy and rights decisions, independent family and educator evaluation, and hardware testing for this revision remain open.
+The private rights inventory has 4,040 items pending review. Compared with the prior rehearsal it adds 29 entries, including 22 recordings and six lessons. All 221 retained dependency source texts match the previous inventory. Production signing, Play testing, child privacy and rights decisions, independent family and educator evaluation, and physical TalkBack and speech checks remain open.
