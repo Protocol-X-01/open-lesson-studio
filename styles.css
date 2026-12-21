@@ -1040,6 +1040,7 @@ dialog button { min-width:0; max-width:100%; overflow-wrap:anywhere }
 #computing-lab [aria-invalid="true"] { outline:2px solid currentColor; outline-offset:2px }
 
 .lesson-figure svg{display:block;width:100%;max-width:32rem;margin:auto;fill:currentColor;font:13px sans-serif;text-anchor:middle}
+.geometry-diagram{display:block;width:100%;max-width:25rem;height:auto;margin:.5rem auto;border-radius:.5rem}
 .lesson-figure table{width:100%;max-width:32rem;margin:1em auto;border-collapse:collapse;table-layout:fixed;overflow-wrap:anywhere}
 .lesson-figure caption{padding-bottom:.5em;font-weight:600}
 .lesson-figure .chart-bar{display:block;width:100%;height:.8rem}
@@ -1073,8 +1074,8 @@ dialog button { min-width:0; max-width:100%; overflow-wrap:anywhere }
 .measurement-ends{display:flex;justify-content:space-between;gap:1rem;font-size:.9em}
 
 @media print {
-  #print-sheet .lesson-figure:has(svg){display:flex;align-items:center;gap:4mm}
-  #print-sheet .lesson-figure svg{width:52%;flex:none}
+  #print-sheet .lesson-figure:has(svg,.geometry-diagram){display:flex;align-items:center;gap:4mm}
+  #print-sheet .lesson-figure :is(svg,.geometry-diagram){width:52%;flex:none}
   #print-sheet .lesson-figure table{font-size:10pt;margin:1mm auto}
   #print-sheet .lesson-figure :is(th,td){padding:.6mm}
 }

@@ -19,6 +19,7 @@ mode.add_argument('--upper-physical',action='store_true',help='Exercise England 
 mode.add_argument('--first-science',action='store_true',help='Exercise England Year 1 plants and California Grade 1 design')
 mode.add_argument('--first-maths',action='store_true',help='Exercise England Year 1 measures and California Grade 1 lengths')
 mode.add_argument('--year3-maths',action='store_true',help='Exercise England Year 3 fractions and California Grade 3 area')
+mode.add_argument('--primary-geometry',action='store_true',help='Exercise England Year 4 geometry and California Grade 4 angle measure')
 mode.add_argument('--fraction-lines',action='store_true',help='Exercise California Grade 3 fraction number lines')
 mode.add_argument('--primary-evidence',action='store_true',help='Exercise England Year 6 and California Grade 4 English evidence review')
 mode.add_argument('--algebra',action='store_true',help='Exercise KS3 equations and Grade 8 functions')
@@ -50,6 +51,9 @@ if args.first_maths:
 if args.year3_maths:
     selected = ('england-year3-fractions','us-grade3-area')
     course_file = 'primary-foundations.json'
+if args.primary_geometry:
+    selected = ('england-year4-shape-properties','us-grade4-angle-measure')
+    course_file = 'primary-geometry.json'
 if args.fraction_lines:
     selected = ('us-grade3-fraction-lines',)
     course_file = 'primary-foundations.json'
@@ -97,7 +101,8 @@ with sync_playwright() as pw:
     assert page.is_hidden('#review-start')
     save()
     schedule = [(1,0,3),(3,None,None),(4,1,7),(11,2,14)] if any((
-        args.primary_evidence,args.matter,args.algebra,args.upper_maths,args.upper_physical,args.fraction_lines)) else [
+        args.primary_evidence,args.matter,args.algebra,args.upper_maths,args.upper_physical,args.fraction_lines,
+        args.primary_geometry)) else [
         (1,0,1),(2,1,3),(4,None,None),(5,2,7)]
     for offset,variant,gap in schedule:
         page.clock.set_fixed_time(today+timedelta(days=offset))

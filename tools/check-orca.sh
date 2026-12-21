@@ -136,10 +136,11 @@ with sync_playwright() as pw:
     worked_review = os.environ.get("WORKED_REVIEW_ORCA") == "1"
     clarify_question = os.environ.get("CLARIFY_QUESTION_ORCA") == "1"
     fraction_lines = os.environ.get("FRACTION_LINES_ORCA") == "1"
+    primary_geometry = os.environ.get("PRIMARY_GEOMETRY_ORCA") == "1"
     if (clarify_question or worked_review or reflection or computing_questions or computing_examples or science_examples or
             primary_examples or energy_examples or choice_examples or first_science or measurement_models or
             teacher_approaches or cart_runs or sound_path or evidence_reviews or delayed_quantities or upper_predictions or
-            probability or tutor_recovery or fraction_lines) and not port:
+            probability or tutor_recovery or fraction_lines or primary_geometry) and not port:
         page.context.set_offline(True)
     if tutor_recovery:
         origin = "http://127.0.0.1:4178/"
@@ -193,6 +194,40 @@ with sync_playwright() as pw:
                 key("Return")
                 return label
         raise AssertionError(text)
+
+    if primary_geometry:
+        page.bring_to_front()
+        page.click("#welcome-skip")
+        page.locator("#school-courses summary").first.click()
+        for region, grade, course, phrase in [
+            ("england", "Year 4", "england-year4-shape-properties", "Tile Q is tilted"),
+            ("us", "Grade 4", "us-grade4-angle-measure", "The two-scale protractor is centered"),
+        ]:
+            page.select_option("#course-path",region)
+            sleep(1.2)
+            for field, label in [("course-stage",grade),("course-subject","Mathematics")]:
+                page.select_option("#"+field,label=label)
+                sleep(1.2)
+            picker = page.locator("#course-picker")
+            if picker.is_visible():
+                picker.select_option(course)
+                sleep(1.2)
+            page.locator("#course-steps button").nth(1).click()
+            image = page.locator("#course-figure").get_by_role("img")
+            start = len(announcements())
+            # Direct focus probes the image description without adding a tab stop to the classroom.
+            image.evaluate("node=>{node.tabIndex=-1;node.focus()}")
+            for _ in range(30):
+                requests = announcements()[start:]
+                description = next((line for line in requests if phrase in line), None)
+                if description:
+                    print(grade + ": " + description,flush=True)
+                    break
+                sleep(.25)
+            else:
+                raise AssertionError((grade,phrase,requests))
+        browser.close()
+        raise SystemExit(0)
 
     if fraction_lines:
         from playwright.sync_api import expect

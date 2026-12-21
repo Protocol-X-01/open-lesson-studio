@@ -19,6 +19,8 @@
 - [England · Plan a paper gallery](#course-ks2-plan-a-paper-gallery)
 - [US · California · Tile a community art room](#course-ks2-tile-a-community-art-room)
 - [US · California · Mark a park trail](#course-ks2-mark-a-park-trail)
+- [England · Design a puppet theatre](#course-ks2-design-a-puppet-theatre)
+- [US · California · Plan a robot’s turns](#course-ks2-plan-a-robot-s-turns)
 - [Key Stage 3 · Billions, trillions and beyond](#course-ks3)
 - [Key Stage 3 · From a pattern to a rule](#course-ks3-from-a-pattern-to-a-rule)
 - [England · Key Stage 3 · Plan a scale map](#course-ks3-key-stage-3-plan-a-scale-map)
@@ -3677,6 +3679,514 @@ How can your partner check that one third can be replaced by two sixths?
 Place the shorter steps against one third
 
 The endpoints of one third line up with two adjacent sixths.
+
+</details>
+
+<a name="course-ks2-design-a-puppet-theatre"></a>
+## England · Design a puppet theatre
+
+Year 4 · properties of shapes and line symmetry
+
+<a name="course-ks2-design-a-puppet-theatre-lesson-1"></a>
+### 1. Compare the puppet hinges
+
+An angle measures the opening between two directions. Compare the opening with a square corner. An acute angle has a smaller opening than a right angle. An obtuse angle has a larger opening than a right angle and a smaller one than a straight angle.
+
+Two hinges with different arm lengths
+
+| Mark | What you can observe |
+| --- | --- |
+| A | Long arms. The opening starts east and ends between east and north. |
+| B | Short arms. The opening starts east and passes north towards the north west. |
+
+Two hinges. A opens from east towards the north east. B opens from east past north towards north west. A has longer arms.
+
+**Try it**
+
+Which hinge is acute even though its arms are longer?
+
+- Both hinges
+- Hinge A
+- Hinge B
+
+<details>
+<summary>Give me a hint</summary>
+
+Place the corner of a square at each hinge. Which opening stays inside it?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Hinge A. Its opening is smaller than a right angle even though its arms reach farther.
+
+</details>
+
+**Explain your thinking**
+
+Make an acute and an obtuse angle with two strips and ask someone to order them.
+
+**Try it in a new situation**
+
+A gate starts pointing north. It opens clockwise beyond east but stops before south. Classify its opening.
+
+<details>
+<summary>Compare with a worked example</summary>
+
+North to east is one right angle. The gate opens farther than that and less than a straight angle. Its opening is obtuse.
+
+</details>
+
+What makes the gate’s angle larger than the benchmark?
+
+- It passes the first right-angle direction
+- The gate is long
+
+<details>
+<summary>Check this step</summary>
+
+It passes the first right-angle direction
+
+East marks the first right-angle direction from north in this turn.
+
+</details>
+
+Which comparison works when the gate is drawn on a tilted plan?
+
+- Align a square corner with the closed direction
+- Keep the square corner pointing north on the page
+
+<details>
+<summary>Check this step</summary>
+
+Align a square corner with the closed direction
+
+The angle classification stays the same when the drawing turns.
+
+</details>
+
+<a name="course-ks2-design-a-puppet-theatre-lesson-2"></a>
+### 2. Sort the stage tiles
+
+Classify a quadrilateral by properties you can check, such as equal side lengths and right angles. A square has four equal sides and four right angles. A rectangle has four right angles, so a square also fits the rectangle group. Turning a tile does not change its properties.
+
+Three tiles for the stage
+
+| Mark | What you can observe |
+| --- | --- |
+| P | Long pair and short pair. Four square corners. |
+| Q | Equal sides. Four square corners. |
+| R | Equal sides. Its corners do not match a square corner. |
+
+Tile P is an oblong with square corners. Tile Q is tilted with four equal sides and square corners. Tile R has four equal sides but no square corners.
+
+**Try it**
+
+Which tile can be sorted into both the four-equal-sides group and the four-right-angles group?
+
+- Tile P
+- Tile Q
+- Tile R
+
+<details>
+<summary>Give me a hint</summary>
+
+Check whether the long and short sides match in length.
+
+</details>
+
+<details>
+<summary>Can a tilted square still be a rectangle?</summary>
+
+Turn a paper square on its corner. How could you test whether its openings changed?
+
+Place the same right-angle guide at each corner of the tilted tile. What would show that the rectangle rule still holds?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Tile Q. It passes the side-length test and the right-angle test.
+
+</details>
+
+**Explain your thinking**
+
+Sort a set of four-sided cutouts and find one that belongs to two groups.
+
+**Try it in a new situation**
+
+A costume maker cuts a four-sided patch with four right angles. The sides are 2 cm, 5 cm, 2 cm and 5 cm. Which exact description fits, square, non-square rectangle or non-square rhombus?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The patch has four right angles and two different side lengths. It is a rectangle with unequal adjacent sides.
+
+</details>
+
+Which observations pin down the patch’s category?
+
+- Four right angles and unequal adjacent sides
+- It is shown on paper
+
+<details>
+<summary>Check this step</summary>
+
+Four right angles and unequal adjacent sides
+
+The right angles establish the rectangle and the unequal adjacent sides exclude the square.
+
+</details>
+
+How should you check the result after the patch is turned?
+
+- Measure how far one corner is above the table
+- Repeat the same corner and side tests
+
+<details>
+<summary>Check this step</summary>
+
+Repeat the same corner and side tests
+
+Rotation preserves the openings and all side lengths.
+
+</details>
+
+<a name="course-ks2-design-a-puppet-theatre-lesson-3"></a>
+### 3. Mirror a costume pattern
+
+A reflection matches each point to the other side of a mirror line. The two points are the same perpendicular distance from the line. On a grid with a vertical mirror, count squares straight across and keep the row the same.
+
+One bead and three possible reflected positions
+
+| Mark | What you can observe |
+| --- | --- |
+| Bead | Two squares left of the mirror. |
+| P | Two squares right, same row. |
+| Q | One square right, same row. |
+| R | Two squares right, lower row. |
+
+A vertical mirror line divides a grid. The bead is two spaces left. P is two spaces right on its row, Q is one space right on its row, and R is two spaces right on a lower row.
+
+**Try it**
+
+The bead is two squares left of the vertical mirror. Which labelled square completes the pattern?
+
+- Square P
+- Square Q
+- Square R
+
+<details>
+<summary>Give me a hint</summary>
+
+Count the spaces between the bead and the mirror. Does the position on the right match?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Square P. It keeps the row and puts the bead the same distance across the mirror.
+
+</details>
+
+**Explain your thinking**
+
+Design a five-bead motif and let someone else reflect all five positions.
+
+**Try it in a new situation**
+
+A horizontal mirror runs through a new costume grid. A bead is three squares below it. Where should its partner go in the same column?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The matching point stays in the column and lies three squares above the horizontal mirror.
+
+</details>
+
+How could you check the result with paper?
+
+- Fold on the mirror and check whether the marks meet
+- Measure the width of the whole page
+
+<details>
+<summary>Check this step</summary>
+
+Fold on the mirror and check whether the marks meet
+
+Folding the paper brings matching points into contact.
+
+</details>
+
+What is the perpendicular direction for a horizontal mirror?
+
+- Left or right in one row
+- Up or down in one column
+
+<details>
+<summary>Check this step</summary>
+
+Up or down in one column
+
+A vertical path crosses the horizontal mirror perpendicularly.
+
+</details>
+
+<a name="course-ks2-plan-a-robot-s-turns"></a>
+## US · California · Plan a robot’s turns
+
+4.MD.5–7 · degree measure, protractors, and adjacent angles
+
+<a name="course-ks2-plan-a-robot-s-turns-lesson-1"></a>
+### 1. Measure a turn in degrees
+
+One full turn measures 360 degrees. One degree is one of 360 equal parts of a full turn. The angle between two rays measures how far one direction turns toward the other. Equal sectors of the same circle represent equal turns.
+
+Robot dial with 12 equal sectors
+
+| Mark | What you can observe |
+| --- | --- |
+| P | Start. |
+| Q | One sector counterclockwise from P. |
+| R | One sector counterclockwise from Q. |
+
+A twelve-sector dial. Start at P and move one sector to Q, then one more to R. Each sector covers the same opening.
+
+**Try it**
+
+The robot starts at P and turns through Q to R. How many degrees does it turn?
+
+- 30 degrees
+- 60 degrees
+- 90 degrees
+
+<details>
+<summary>Give me a hint</summary>
+
+How many complete gaps did the robot travel after leaving P?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+60 degrees. Two of the thirty-degree sectors give a sixty-degree turn.
+
+</details>
+
+**Explain your thinking**
+
+Change the number of equal sectors on a paper dial and explain how each step changes.
+
+**Try it in a new situation**
+
+An eight-sector dial divides a full turn into eight equal parts. The pointer moves through three whole sectors. What is the turn in degrees?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+A full turn divided by eight gives 45 degrees. Three copies of 45 degrees total 135 degrees.
+
+</details>
+
+What gives three sectors the same size wherever they are on the dial?
+
+- All pointers are the same length
+- All sectors share the full turn equally
+
+<details>
+<summary>Check this step</summary>
+
+All sectors share the full turn equally
+
+The openings are equal even when the sections lie on different sides of the circle.
+
+</details>
+
+How can you check the size you chose for one sector?
+
+- Multiply it by the length of the pointer
+- Multiply it by the total number of sectors
+
+<details>
+<summary>Check this step</summary>
+
+Multiply it by the total number of sectors
+
+The product must be 360 degrees if every sector has the same size.
+
+</details>
+
+<a name="course-ks2-plan-a-robot-s-turns-lesson-2"></a>
+### 2. Read the correct protractor scale
+
+Put the center mark of a protractor over the vertex. Align a zero line with one ray. Follow the other ray to the tick, then use the scale that begins with zero on your starting side. The two scales run in opposite directions.
+
+Aligned two-scale protractor
+
+| Mark | What you can observe |
+| --- | --- |
+| Vertex | The center mark sits on the vertex. |
+| Starting ray | Points left along the baseline. |
+| Second ray | Points up and left. Its tick shares the labels 60 and 120. |
+
+The two-scale protractor is centered at the vertex. One ray points left along the baseline. The other points up and left. Its tick has two labels, sixty and one hundred twenty.
+
+**Try it**
+
+The starting ray points left. The other ray crosses the tick shared by 60 and 120. Which reading matches the opening?
+
+- 120 degrees
+- 60 degrees
+- 90 degrees
+
+<details>
+<summary>Give me a hint</summary>
+
+Estimate the opening first. Does it pass a square corner?
+
+</details>
+
+<details>
+<summary>How do I know which protractor scale to read?</summary>
+
+Point to the ray you are starting from. Which row has its zero next to that ray?
+
+Keep the center on the vertex. Trace from your starting zero until you reach the other ray. Where would you look for the number?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+60 degrees. Start at zero on the left and follow that scale to the second ray. The smaller-than-right opening supports the reading.
+
+</details>
+
+**Explain your thinking**
+
+Sketch an opening, estimate it first, and use a protractor to check the estimate.
+
+**Try it in a new situation**
+
+A new angle has its baseline starting on the right and its other ray pointing up and left. At that ray the right-zero scale shows 150 degrees and the left-zero scale shows 30 degrees. Which angle is measured?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The right-pointing baseline puts zero on the right. The other ray follows 150 degrees of that scale.
+
+</details>
+
+Why did the smaller reading fail in this case?
+
+- It uses zero on the side away from the baseline
+- The protractor can only show small openings
+
+<details>
+<summary>Check this step</summary>
+
+It uses zero on the side away from the baseline
+
+The smaller number belongs to the scale that measures a turn from the opposite direction.
+
+</details>
+
+What must line up before you read a tick?
+
+- The center with the vertex and zero with one ray
+- The end of a ray with the center
+
+<details>
+<summary>Check this step</summary>
+
+The center with the vertex and zero with one ray
+
+The center belongs on the vertex so the rays point to the correct readings.
+
+</details>
+
+<a name="course-ks2-plan-a-robot-s-turns-lesson-3"></a>
+### 3. Find the missing part of a turn
+
+Adjacent angle measures add when the parts share a vertex, sit next to each other and do not overlap. If you know the whole angle and one part, subtract the known part to find the missing angle. Check by adding the two parts back together.
+
+Two adjacent angles and their total
+
+| Mark | What you can observe |
+| --- | --- |
+| A to C | 115 degrees in total. |
+| A to B | 40 degrees. |
+| B to C | The missing part. |
+
+Rays A, B and C have a shared vertex. B is in between. A to C is 115 degrees in total. A to B is 40 degrees. B to C is unknown.
+
+**Try it**
+
+The full turn from ray A to ray C shown here is 115 degrees. Ray B splits off 40 degrees next to ray A. How many degrees are left between B and C?
+
+- 115 degrees
+- 155 degrees
+- 75 degrees
+
+<details>
+<summary>Give me a hint</summary>
+
+Which labelled number covers both parts of the diagram?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+75 degrees. Subtracting the known 40 degrees from the whole 115 degrees gives 75 degrees.
+
+</details>
+
+**Explain your thinking**
+
+Draw a different two-part turn and ask someone to find the unknown opening.
+
+**Try it in a new situation**
+
+A robot turns 150 degrees across two adjacent steps. The first step is 65 degrees. How many degrees is the second step?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The second step is 150 minus 65, or 85 degrees. Check that 65 plus 85 equals 150.
+
+</details>
+
+How can you verify your missing step?
+
+- Add the first and second steps to recover the whole
+- Add the whole and the second step
+
+<details>
+<summary>Check this step</summary>
+
+Add the first and second steps to recover the whole
+
+A correct part combines with the known part to reach the original 150 degrees.
+
+</details>
+
+What tells you where to start a subtraction?
+
+- Find the first number printed in the problem
+- Find the number covering both steps
+
+<details>
+<summary>Check this step</summary>
+
+Find the number covering both steps
+
+The whole is the minuend because it contains both parts.
 
 </details>
 

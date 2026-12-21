@@ -1,0 +1,2639 @@
+[
+  {
+    "id": "england-year4-shape-properties",
+    "path": "england",
+    "year": "Year 4",
+    "subject": "Mathematics",
+    "stage": "ks2",
+    "title": "Design a puppet theatre",
+    "reference": "Year 4 · properties of shapes and line symmetry",
+    "lessons": [
+      {
+        "title": "Compare the puppet hinges",
+        "teach": "An angle measures the opening between two directions. Compare the opening with a square corner. An acute angle has a smaller opening than a right angle. An obtuse angle has a larger opening than a right angle and a smaller one than a straight angle.",
+        "try": "Which hinge is acute even though its arms are longer?",
+        "spoken": "Compare the puppet hinges. An angle measures an opening between two directions. Use a square corner as a right angle. A smaller opening is acute. An opening wider than a right angle and narrower than a straight line is obtuse. In the diagram, hinge A opens from east towards north east. Hinge B opens from east past north towards north west. Which hinge is acute even though its arms are longer?",
+        "check": "Hinge A. Its opening is smaller than a right angle even though its arms reach farther.",
+        "alignment": {
+          "standard": "Year 4 · compare and classify angles",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "evidence": "Classify two rotated openings and explain why shorter arms can enclose a greater angle.",
+          "gap": "Make and order several angles in other orientations, including angles close to a right or straight angle."
+        },
+        "figure": {
+          "kind": "table",
+          "caption": "Two hinges with different arm lengths",
+          "columns": [
+            "Mark",
+            "What you can observe"
+          ],
+          "rows": [
+            [
+              "A",
+              "Long arms. The opening starts east and ends between east and north."
+            ],
+            [
+              "B",
+              "Short arms. The opening starts east and passes north towards the north west."
+            ]
+          ],
+          "rowHeaders": true,
+          "diagram": {
+            "description": "Two hinges. A opens from east towards the north east. B opens from east past north towards north west. A has longer arms.",
+            "paths": [
+              {
+                "points": [
+                  [
+                    40,
+                    139
+                  ],
+                  [
+                    142,
+                    139
+                  ]
+                ]
+              },
+              {
+                "points": [
+                  [
+                    40,
+                    139
+                  ],
+                  [
+                    103,
+                    59
+                  ]
+                ]
+              },
+              {
+                "points": [
+                  [
+                    64,
+                    139
+                  ],
+                  [
+                    64,
+                    138
+                  ],
+                  [
+                    64,
+                    137
+                  ],
+                  [
+                    64,
+                    136
+                  ],
+                  [
+                    64,
+                    135
+                  ],
+                  [
+                    63,
+                    134
+                  ],
+                  [
+                    63,
+                    133
+                  ],
+                  [
+                    63,
+                    132
+                  ],
+                  [
+                    62,
+                    130
+                  ],
+                  [
+                    62,
+                    129
+                  ],
+                  [
+                    62,
+                    128
+                  ],
+                  [
+                    61,
+                    128
+                  ],
+                  [
+                    61,
+                    127
+                  ],
+                  [
+                    60,
+                    126
+                  ],
+                  [
+                    59,
+                    125
+                  ],
+                  [
+                    59,
+                    124
+                  ],
+                  [
+                    58,
+                    123
+                  ],
+                  [
+                    57,
+                    122
+                  ],
+                  [
+                    56,
+                    122
+                  ],
+                  [
+                    56,
+                    121
+                  ],
+                  [
+                    55,
+                    120
+                  ]
+                ]
+              },
+              {
+                "points": [
+                  [
+                    230,
+                    139
+                  ],
+                  [
+                    293,
+                    139
+                  ]
+                ]
+              },
+              {
+                "points": [
+                  [
+                    230,
+                    139
+                  ],
+                  [
+                    204,
+                    81
+                  ]
+                ]
+              },
+              {
+                "points": [
+                  [
+                    252,
+                    139
+                  ],
+                  [
+                    252,
+                    137
+                  ],
+                  [
+                    252,
+                    135
+                  ],
+                  [
+                    251,
+                    133
+                  ],
+                  [
+                    250,
+                    130
+                  ],
+                  [
+                    249,
+                    129
+                  ],
+                  [
+                    248,
+                    127
+                  ],
+                  [
+                    247,
+                    125
+                  ],
+                  [
+                    245,
+                    123
+                  ],
+                  [
+                    244,
+                    122
+                  ],
+                  [
+                    242,
+                    121
+                  ],
+                  [
+                    240,
+                    119
+                  ],
+                  [
+                    238,
+                    119
+                  ],
+                  [
+                    236,
+                    118
+                  ],
+                  [
+                    234,
+                    117
+                  ],
+                  [
+                    232,
+                    117
+                  ],
+                  [
+                    230,
+                    117
+                  ],
+                  [
+                    227,
+                    117
+                  ],
+                  [
+                    225,
+                    118
+                  ],
+                  [
+                    223,
+                    118
+                  ],
+                  [
+                    221,
+                    119
+                  ]
+                ]
+              }
+            ],
+            "labels": [
+              [
+                36,
+                158,
+                "A"
+              ],
+              [
+                230,
+                158,
+                "B"
+              ]
+            ]
+          }
+        },
+        "coach": {
+          "answer": "Hinge A",
+          "reason": "Its opening is smaller than a right angle even though its arms reach farther.",
+          "hint": "Place the corner of a square at each hinge. Which opening stays inside it?",
+          "extend": "Make an acute and an obtuse angle with two strips and ask someone to order them.",
+          "selfCheck": "Mark each hinge vertex. Compare the two openings with the same square corner.",
+          "retry": {
+            "Hinge B": "Place the corner of a square at each hinge. Which opening stays inside it?",
+            "Both hinges": "If both are acute, should either opening pass a right angle?"
+          },
+          "rethink": {
+            "Hinge B": "Try turning each drawing so its first arm points right. Compare its second arm with vertical.",
+            "Both hinges": "Ignore the ends of the arms. Trace the turn from the first arm to the second."
+          },
+          "concept": {
+            "terms": [
+              "angle",
+              "acute",
+              "obtuse",
+              "arms"
+            ],
+            "meaning": "An angle measures the opening between two directions. Compare the opening with a square corner. An acute angle has a smaller opening than a right angle. An obtuse angle has a larger opening than a right angle and a smaller one than a straight angle."
+          },
+          "method": {
+            "prompt": "What can you change without changing the opening?",
+            "answer": "Shorten both arms",
+            "alternative": "Turn one arm towards the other",
+            "clue": "Keep both directions fixed while making a change.",
+            "reason": "Arm length does not alter the direction of either arm.",
+            "countercheck": "Would rotating the whole drawing change the opening?",
+            "practice": {
+              "prompt": "A small paper corner and a large book corner both come from rectangles. Which opening is larger?",
+              "answer": "Neither opening",
+              "alternative": "The book corner",
+              "clue": "Put the vertices and two edges together.",
+              "rethink": "Imagine shrinking the book without changing its shape.",
+              "reason": "Both openings are right angles.",
+              "aliases": {
+                "answer": [
+                  "neither opening"
+                ],
+                "alternative": [
+                  "the book corner"
+                ]
+              }
+            }
+          },
+          "figureStep": {
+            "label": "Read the drawing",
+            "prompt": "Which drawing clue tells you the first hinge opens less than a right angle?",
+            "answer": "The second arm stops before north",
+            "alternative": "The arms reach farther",
+            "clue": "Start with the arm pointing east. Where would a right turn end?",
+            "reason": "From east to north is a right angle, so stopping before north gives a smaller opening.",
+            "countercheck": "What would you look for if a drawing were turned upside down?",
+            "practice": {
+              "prompt": "One pointer turns from west through south to south east. Is the opening acute or obtuse?",
+              "answer": "Obtuse",
+              "alternative": "Acute",
+              "clue": "Mark the first right-angle position from west.",
+              "rethink": "Check whether the pointer has already passed south.",
+              "reason": "The turn passes one right angle but stops before a straight angle.",
+              "aliases": {
+                "answer": [
+                  "obtuse"
+                ],
+                "alternative": [
+                  "acute"
+                ]
+              }
+            }
+          },
+          "transfer": "A gate starts pointing north. It opens clockwise beyond east but stops before south. Classify its opening.",
+          "transferHint": "Compare the opening with one quarter turn and with half a turn.",
+          "worked": "North to east is one right angle. The gate opens farther than that and less than a straight angle. Its opening is obtuse.",
+          "transferAnswers": [
+            "Obtuse"
+          ],
+          "reasoningStep": {
+            "prompt": "What makes the gate’s angle larger than the benchmark?",
+            "answer": "It passes the first right-angle direction",
+            "alternative": "The gate is long",
+            "clue": "Use the opening rather than the length of the gate.",
+            "reason": "East marks the first right-angle direction from north in this turn.",
+            "countercheck": "Would a shorter gate pointing the same way have a different opening?"
+          },
+          "transferMethod": {
+            "prompt": "Which comparison works when the gate is drawn on a tilted plan?",
+            "answer": "Align a square corner with the closed direction",
+            "alternative": "Keep the square corner pointing north on the page",
+            "clue": "Start both openings at the same direction.",
+            "reason": "The angle classification stays the same when the drawing turns.",
+            "countercheck": "What if the opening exactly fills the square corner?"
+          },
+          "transferRetry": [
+            {
+              "values": [
+                "Acute"
+              ],
+              "feedback": "Has the gate passed its first square corner?",
+              "rethink": "Point one pencil north. Turn the other first to east, then a little farther."
+            },
+            {
+              "values": [
+                "Right angle"
+              ],
+              "feedback": "Does stopping beyond east mean stopping exactly at east?",
+              "rethink": "Mark where a right angle ends before checking the gate."
+            }
+          ]
+        },
+        "review": {
+          "prompt": "A weathervane points north, then turns clockwise only as far as north east. What kind of opening does it make?",
+          "answer": "Acute",
+          "alternatives": [
+            "Right angle",
+            "Obtuse"
+          ],
+          "hint": "Has the turn reached the east direction?",
+          "choiceHints": {
+            "Right angle": "Has the turn reached the east direction?",
+            "Obtuse": "Does it go past the first square corner?"
+          },
+          "explanation": "The turn stops before east, so it is smaller than one right angle.",
+          "reasoning": {
+            "prompt": "Which comparison supports the label?",
+            "answer": "It stops before a quarter turn",
+            "alternative": "Its pointer is short",
+            "probe": "What if the whole diagram were rotated?",
+            "wording": {
+              "answer": [
+                "it stops before a quarter turn"
+              ],
+              "alternative": [
+                "its pointer is short"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A book opens past one square corner but remains partly folded. Which angle does the opening show?",
+            "answer": "Obtuse",
+            "alternatives": [
+              "Acute",
+              "Straight angle"
+            ],
+            "hint": "Has the opening gone past the corner of a square?",
+            "choiceHints": {
+              "Acute": "Has the opening gone past the corner of a square?",
+              "Straight angle": "Do the covers lie on one flat line?"
+            },
+            "explanation": "The opening is wider than a right angle but less than a straight angle.",
+            "reasoning": {
+              "prompt": "What stays fixed if you swap in a smaller book opened the same amount?",
+              "answer": "The directions of both covers",
+              "alternative": "The length of each cover",
+              "probe": "How would you use a postcard to check?",
+              "wording": {
+                "answer": [
+                  "the directions of both covers"
+                ],
+                "alternative": [
+                  "the length of each cover"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "A long pointer turns from west to south. A short pointer turns from west through south to south east. Which opening is larger?",
+            "answer": "The short pointer’s opening",
+            "alternatives": [
+              "The long pointer’s opening",
+              "They are equal"
+            ],
+            "hint": "Compare marks at the starting directions, then check the endpoints?",
+            "choiceHints": {
+              "The long pointer’s opening": "Compare marks at the starting directions, then check the endpoints?",
+              "They are equal": "Does the short pointer stop at south?"
+            },
+            "explanation": "The short pointer passes the right-angle direction at south.",
+            "reasoning": {
+              "prompt": "Why can the shorter pointer make the larger opening?",
+              "answer": "The opening depends on the change in direction",
+              "alternative": "The ends of longer arms must travel farther",
+              "probe": "Can you make a drawing with each pointer starting east instead?",
+              "wording": {
+                "answer": [
+                  "the opening depends on the change in direction"
+                ],
+                "alternative": [
+                  "the ends of longer arms must travel farther"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "title": "Sort the stage tiles",
+        "teach": "Classify a quadrilateral by properties you can check, such as equal side lengths and right angles. A square has four equal sides and four right angles. A rectangle has four right angles, so a square also fits the rectangle group. Turning a tile does not change its properties.",
+        "try": "Which tile can be sorted into both the four-equal-sides group and the four-right-angles group?",
+        "spoken": "Sort the stage tiles. A square has four equal sides and four right angles. It also fits the rectangle group because every corner is a right angle. Turning a tile does not change its properties. Tile P has a long pair of sides and a short pair, with four square corners. Tile Q is tilted, with equal sides and square corners. Tile R has equal sides, but its corners do not match a square corner. Which tile fits both groups?",
+        "check": "Tile Q. It passes the side-length test and the right-angle test.",
+        "alignment": {
+          "standard": "Year 4 · classify quadrilaterals by their properties",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "evidence": "Classify a rotated square and distinguish it from a non-square rectangle and a non-square rhombus.",
+          "gap": "Sort a wider range of quadrilaterals and compare triangles using equal sides and angle properties."
+        },
+        "figure": {
+          "kind": "table",
+          "caption": "Three tiles for the stage",
+          "columns": [
+            "Mark",
+            "What you can observe"
+          ],
+          "rows": [
+            [
+              "P",
+              "Long pair and short pair. Four square corners."
+            ],
+            [
+              "Q",
+              "Equal sides. Four square corners."
+            ],
+            [
+              "R",
+              "Equal sides. Its corners do not match a square corner."
+            ]
+          ],
+          "rowHeaders": true,
+          "diagram": {
+            "description": "Tile P is an oblong with square corners. Tile Q is tilted with four equal sides and square corners. Tile R has four equal sides but no square corners.",
+            "paths": [
+              {
+                "points": [
+                  [
+                    21,
+                    60
+                  ],
+                  [
+                    91,
+                    60
+                  ],
+                  [
+                    91,
+                    103
+                  ],
+                  [
+                    21,
+                    103
+                  ],
+                  [
+                    21,
+                    60
+                  ]
+                ]
+              },
+              {
+                "points": [
+                  [
+                    156,
+                    44
+                  ],
+                  [
+                    193,
+                    81
+                  ],
+                  [
+                    156,
+                    118
+                  ],
+                  [
+                    119,
+                    81
+                  ],
+                  [
+                    156,
+                    44
+                  ]
+                ]
+              },
+              {
+                "points": [
+                  [
+                    246,
+                    48
+                  ],
+                  [
+                    296,
+                    81
+                  ],
+                  [
+                    246,
+                    114
+                  ],
+                  [
+                    196,
+                    81
+                  ],
+                  [
+                    246,
+                    48
+                  ]
+                ]
+              }
+            ],
+            "labels": [
+              [
+                57,
+                146,
+                "P"
+              ],
+              [
+                156,
+                146,
+                "Q"
+              ],
+              [
+                246,
+                146,
+                "R"
+              ]
+            ]
+          }
+        },
+        "coach": {
+          "answer": "Tile Q",
+          "reason": "It passes the side-length test and the right-angle test.",
+          "hint": "Check whether the long and short sides match in length.",
+          "extend": "Sort a set of four-sided cutouts and find one that belongs to two groups.",
+          "selfCheck": "Check side lengths and openings separately before deciding.",
+          "retry": {
+            "Tile P": "Check whether the long and short sides match in length.",
+            "Tile R": "Lay a square corner against an upper corner and look for a gap."
+          },
+          "rethink": {
+            "Tile P": "Use a strip of paper to record the length of one long side. Compare it with a short one.",
+            "Tile R": "Turning a corner guide can help you see whether it fits the entire opening."
+          },
+          "concept": {
+            "terms": [
+              "square",
+              "rectangle",
+              "quadrilateral",
+              "equal sides"
+            ],
+            "meaning": "Classify a quadrilateral by properties you can check, such as equal side lengths and right angles. A square has four equal sides and four right angles. A rectangle has four right angles, so a square also fits the rectangle group. Turning a tile does not change its properties."
+          },
+          "method": {
+            "prompt": "How can you decide whether a tilted tile has a square corner?",
+            "answer": "Rotate a corner guide to fit its edges",
+            "alternative": "Look for a side that is horizontal",
+            "clue": "Can the checker turn with the tile?",
+            "reason": "A right angle has the same opening at every orientation.",
+            "countercheck": "Would turning the tile change the number of right angles?",
+            "practice": {
+              "prompt": "A four-sided card has all sides equal. Two opposite corners are acute. Is it a square or a non-square rhombus?",
+              "answer": "Non-square rhombus",
+              "alternative": "Square",
+              "clue": "Does an acute corner let a square corner fit?",
+              "rethink": "Check the opening and the side length as separate facts.",
+              "reason": "The equal sides make it a rhombus. Acute corners rule out a square.",
+              "aliases": {
+                "answer": [
+                  "non-square rhombus"
+                ],
+                "alternative": [
+                  "square"
+                ]
+              }
+            }
+          },
+          "figureStep": {
+            "label": "Read the drawing",
+            "prompt": "Which pair of tests lets you sort tiles even when they are different sizes?",
+            "answer": "Compare sides and test corners",
+            "alternative": "Compare their height on the page",
+            "clue": "Imagine the same tile turned on one corner.",
+            "reason": "Side properties and angle properties do not depend on the drawing direction.",
+            "countercheck": "What label could you give to every tile before sorting?",
+            "practice": {
+              "prompt": "Two tiles have four right angles. Only one has four equal sides. Which statement applies to both?",
+              "answer": "Both are rectangles",
+              "alternative": "Both are squares",
+              "clue": "Use the shape rule about angle properties.",
+              "rethink": "Try describing the shared corners before comparing the side lengths.",
+              "reason": "Four right angles are enough for both to be rectangles.",
+              "aliases": {
+                "answer": [
+                  "both are rectangles"
+                ],
+                "alternative": [
+                  "both are squares"
+                ]
+              }
+            }
+          },
+          "transfer": "A costume maker cuts a four-sided patch with four right angles. The sides are 2 cm, 5 cm, 2 cm and 5 cm. Which exact description fits, square, non-square rectangle or non-square rhombus?",
+          "transferHint": "Run the side-length and corner tests separately.",
+          "worked": "The patch has four right angles and two different side lengths. It is a rectangle with unequal adjacent sides.",
+          "transferAnswers": [
+            "Non-square rectangle"
+          ],
+          "reasoningStep": {
+            "prompt": "Which observations pin down the patch’s category?",
+            "answer": "Four right angles and unequal adjacent sides",
+            "alternative": "It is shown on paper",
+            "clue": "Look for one property that includes the patch and one that excludes a narrower category.",
+            "reason": "The right angles establish the rectangle and the unequal adjacent sides exclude the square.",
+            "countercheck": "Could another patch with the same area belong to a different group?"
+          },
+          "transferMethod": {
+            "prompt": "How should you check the result after the patch is turned?",
+            "answer": "Repeat the same corner and side tests",
+            "alternative": "Measure how far one corner is above the table",
+            "clue": "Check features of the patch instead of its orientation.",
+            "reason": "Rotation preserves the openings and all side lengths.",
+            "countercheck": "What changes if the patch is stretched along only one side direction?"
+          },
+          "transferRetry": [
+            {
+              "values": [
+                "Square"
+              ],
+              "feedback": "What property must be added to four right angles for the patch to be square?",
+              "rethink": "Compare one 2 cm edge with the neighbouring 5 cm edge."
+            },
+            {
+              "values": [
+                "Non-square rhombus"
+              ],
+              "feedback": "Do all four sides have one length?",
+              "rethink": "Make a list of sides and check whether every entry matches."
+            }
+          ]
+        },
+        "review": {
+          "prompt": "A rotated four-sided sign has four equal sides and four right angles. Which most specific label fits?",
+          "answer": "Square",
+          "alternatives": [
+            "Non-square rhombus",
+            "Triangle"
+          ],
+          "hint": "Does the sign have any corner that fails the right-angle test?",
+          "choiceHints": {
+            "Non-square rhombus": "Does the sign have any corner that fails the right-angle test?",
+            "Triangle": "How many straight sides do you count?"
+          },
+          "explanation": "A square has four equal sides and four right angles in any orientation.",
+          "reasoning": {
+            "prompt": "What makes this label reliable when the sign tilts?",
+            "answer": "The side lengths and angles remain the same",
+            "alternative": "The tallest corner stays put",
+            "probe": "Could its width on the page change after turning it?",
+            "wording": {
+              "answer": [
+                "the side lengths and angles remain the same"
+              ],
+              "alternative": [
+                "the tallest corner stays put"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A four-sided tile has four equal sides and no right angles. Which description fits?",
+            "answer": "Non-square rhombus",
+            "alternatives": [
+              "Square",
+              "Non-square rectangle"
+            ],
+            "hint": "What would a square corner show at any vertex?",
+            "choiceHints": {
+              "Square": "What would a square corner show at any vertex?",
+              "Non-square rectangle": "Which group depends on four right angles?"
+            },
+            "explanation": "A rhombus has four equal sides. Without right angles it cannot be a square or a rectangle.",
+            "reasoning": {
+              "prompt": "Which information excludes a square?",
+              "answer": "Its corners fail a right-angle test",
+              "alternative": "Its sides are all equal",
+              "probe": "What if one of the corners were exactly a right angle?",
+              "wording": {
+                "answer": [
+                  "its corners fail a right-angle test"
+                ],
+                "alternative": [
+                  "its sides are all equal"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "A square and an oblong both have four right angles. Which statement is true?",
+            "answer": "Both are rectangles",
+            "alternatives": [
+              "Both have four equal sides",
+              "Only the square is a quadrilateral"
+            ],
+            "hint": "Compare a long side with a short side on the oblong?",
+            "choiceHints": {
+              "Both have four equal sides": "Compare a long side with a short side on the oblong?",
+              "Only the square is a quadrilateral": "Count the straight sides on both figures?"
+            },
+            "explanation": "Both shapes are rectangles because each is a quadrilateral with four right angles.",
+            "reasoning": {
+              "prompt": "Which property is enough here?",
+              "answer": "Four sides and four right angles",
+              "alternative": "Having one pair of parallel edges",
+              "probe": "Can you draw a four-sided shape with just two right angles?",
+              "wording": {
+                "answer": [
+                  "four sides and four right angles"
+                ],
+                "alternative": [
+                  "having one pair of parallel edges"
+                ]
+              }
+            }
+          }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Can a tilted square still be a rectangle?",
+              "Does turning a square change its corners?"
+            ],
+            "first": "Turn a paper square on its corner. How could you test whether its openings changed?",
+            "again": "Place the same right-angle guide at each corner of the tilted tile. What would show that the rectangle rule still holds?",
+            "approaches": {
+              "Alex": "Imagine tracing a tilted square and cutting out the tracing. What would you check when you lay its corners against the original?",
+              "Anika": "A paper square turns with its corners still attached. Which property could you test after the turn?",
+              "Daniel": "Compare a tilted square with an upright one. Which measurement decides whether either belongs in the rectangle group?",
+              "Elena": "Write the rule for a rectangle in a sentence, then read it while looking at a tilted square. Which part of the rule could you check first?",
+              "Maya": "Keep the same square corner as your guide. How could you turn it to check the tilted tile?",
+              "Rafael": "Keep the tile itself fixed and rotate the page. Which observations would count as evidence that its corners stayed the same?",
+              "Robin": "Imagine four actors standing at the corners of a paper tile. When the tile turns, what opening should each actor still see?",
+              "Samira": "Trace around a square with a finger, then turn the page. Which feature should you compare before naming the shape again?"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Mirror a costume pattern",
+        "teach": "A reflection matches each point to the other side of a mirror line. The two points are the same perpendicular distance from the line. On a grid with a vertical mirror, count squares straight across and keep the row the same.",
+        "try": "The bead is two squares left of the vertical mirror. Which labelled square completes the pattern?",
+        "spoken": "Mirror a costume pattern. A point and its reflection are the same distance from a mirror line, measured straight across. Here the mirror is vertical. The bead is two squares left of it. P is two squares right on the same row. Q is on the correct row but only one square from the mirror. R is two squares right on a lower row. Which square completes the pattern?",
+        "check": "Square P. It keeps the row and puts the bead the same distance across the mirror.",
+        "alignment": {
+          "standard": "Year 4 · complete a symmetric figure for a given mirror line",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "evidence": "Complete a vertical reflection and explain why both perpendicular distance and row matter.",
+          "gap": "Complete multi-point figures across horizontal and sloping lines and identify all symmetry lines in other shapes."
+        },
+        "figure": {
+          "kind": "table",
+          "caption": "One bead and three possible reflected positions",
+          "columns": [
+            "Mark",
+            "What you can observe"
+          ],
+          "rows": [
+            [
+              "Bead",
+              "Two squares left of the mirror."
+            ],
+            [
+              "P",
+              "Two squares right, same row."
+            ],
+            [
+              "Q",
+              "One square right, same row."
+            ],
+            [
+              "R",
+              "Two squares right, lower row."
+            ]
+          ],
+          "rowHeaders": true,
+          "diagram": {
+            "description": "A vertical mirror line divides a grid. The bead is two spaces left. P is two spaces right on its row, Q is one space right on its row, and R is two spaces right on a lower row.",
+            "paths": [
+              {
+                "points": [
+                  [
+                    48,
+                    33
+                  ],
+                  [
+                    48,
+                    145
+                  ]
+                ],
+                "guide": true
+              },
+              {
+                "points": [
+                  [
+                    76,
+                    33
+                  ],
+                  [
+                    76,
+                    145
+                  ]
+                ],
+                "guide": true
+              },
+              {
+                "points": [
+                  [
+                    104,
+                    33
+                  ],
+                  [
+                    104,
+                    145
+                  ]
+                ],
+                "guide": true
+              },
+              {
+                "points": [
+                  [
+                    132,
+                    33
+                  ],
+                  [
+                    132,
+                    145
+                  ]
+                ],
+                "guide": true
+              },
+              {
+                "points": [
+                  [
+                    160,
+                    33
+                  ],
+                  [
+                    160,
+                    145
+                  ]
+                ]
+              },
+              {
+                "points": [
+                  [
+                    188,
+                    33
+                  ],
+                  [
+                    188,
+                    145
+                  ]
+                ],
+                "guide": true
+              },
+              {
+                "points": [
+                  [
+                    216,
+                    33
+                  ],
+                  [
+                    216,
+                    145
+                  ]
+                ],
+                "guide": true
+              },
+              {
+                "points": [
+                  [
+                    244,
+                    33
+                  ],
+                  [
+                    244,
+                    145
+                  ]
+                ],
+                "guide": true
+              },
+              {
+                "points": [
+                  [
+                    272,
+                    33
+                  ],
+                  [
+                    272,
+                    145
+                  ]
+                ],
+                "guide": true
+              },
+              {
+                "points": [
+                  [
+                    48,
+                    33
+                  ],
+                  [
+                    272,
+                    33
+                  ]
+                ],
+                "guide": true
+              },
+              {
+                "points": [
+                  [
+                    48,
+                    61
+                  ],
+                  [
+                    272,
+                    61
+                  ]
+                ],
+                "guide": true
+              },
+              {
+                "points": [
+                  [
+                    48,
+                    89
+                  ],
+                  [
+                    272,
+                    89
+                  ]
+                ],
+                "guide": true
+              },
+              {
+                "points": [
+                  [
+                    48,
+                    117
+                  ],
+                  [
+                    272,
+                    117
+                  ]
+                ],
+                "guide": true
+              },
+              {
+                "points": [
+                  [
+                    48,
+                    145
+                  ],
+                  [
+                    272,
+                    145
+                  ]
+                ],
+                "guide": true
+              },
+              {
+                "points": [
+                  [
+                    102,
+                    61
+                  ],
+                  [
+                    106,
+                    61
+                  ]
+                ]
+              },
+              {
+                "points": [
+                  [
+                    186,
+                    61
+                  ],
+                  [
+                    190,
+                    61
+                  ]
+                ]
+              },
+              {
+                "points": [
+                  [
+                    214,
+                    61
+                  ],
+                  [
+                    218,
+                    61
+                  ]
+                ]
+              },
+              {
+                "points": [
+                  [
+                    214,
+                    117
+                  ],
+                  [
+                    218,
+                    117
+                  ]
+                ]
+              }
+            ],
+            "labels": [
+              [
+                160,
+                24,
+                "Mirror"
+              ],
+              [
+                104,
+                79,
+                "Bead"
+              ],
+              [
+                188,
+                79,
+                "Q"
+              ],
+              [
+                216,
+                79,
+                "P"
+              ],
+              [
+                216,
+                136,
+                "R"
+              ]
+            ]
+          }
+        },
+        "coach": {
+          "answer": "Square P",
+          "reason": "It keeps the row and puts the bead the same distance across the mirror.",
+          "hint": "Count the spaces between the bead and the mirror. Does the position on the right match?",
+          "extend": "Design a five-bead motif and let someone else reflect all five positions.",
+          "selfCheck": "Trace from each point to the mirror and out by the same distance.",
+          "retry": {
+            "Square Q": "Count the spaces between the bead and the mirror. Does the position on the right match?",
+            "Square R": "Would you need to move down at any point to cross a vertical mirror at a right angle?"
+          },
+          "rethink": {
+            "Square Q": "Trace one step at a time to the mirror and back out on the opposite side.",
+            "Square R": "Place a ruler horizontally through the original bead. Which candidate does it meet?"
+          },
+          "concept": {
+            "terms": [
+              "reflection",
+              "mirror",
+              "symmetry",
+              "perpendicular"
+            ],
+            "meaning": "A reflection matches each point to the other side of a mirror line. The two points are the same perpendicular distance from the line. On a grid with a vertical mirror, count squares straight across and keep the row the same."
+          },
+          "method": {
+            "prompt": "Which movement takes you from a point towards a vertical mirror at a right angle?",
+            "answer": "Move horizontally along its row",
+            "alternative": "Move diagonally down a square",
+            "clue": "Compare your path with a square corner placed on the mirror.",
+            "reason": "The perpendicular direction for a vertical line is horizontal.",
+            "countercheck": "Which direction would you use for a horizontal mirror?",
+            "practice": {
+              "prompt": "A point is three squares left of a vertical mirror. Should its reflection stay on its row or move three rows down?",
+              "answer": "Stay on its row",
+              "alternative": "Move three rows down",
+              "clue": "Fold the paper along the vertical line.",
+              "rethink": "Imagine a horizontal line drawn between the matching points.",
+              "reason": "A vertical fold puts the points on the same row.",
+              "aliases": {
+                "answer": [
+                  "stay on its row"
+                ],
+                "alternative": [
+                  "move three rows down"
+                ]
+              }
+            }
+          },
+          "figureStep": {
+            "label": "Read the drawing",
+            "prompt": "What rules out R even though its distance to the mirror matches?",
+            "answer": "It is on a different row",
+            "alternative": "It is two spaces from the line",
+            "clue": "Follow a horizontal path from the bead.",
+            "reason": "Matching perpendicular distance only works when the two points lie on the same perpendicular.",
+            "countercheck": "What is the smallest move that would put R on the bead’s row?",
+            "practice": {
+              "prompt": "A mirror runs horizontally through a grid. A bead is directly below one mark on the mirror. Is its partner in the same column or the same row as the bead?",
+              "answer": "Same column",
+              "alternative": "Same row",
+              "clue": "A reflection crosses to the opposite side.",
+              "rethink": "Trace a line up through the bead.",
+              "reason": "A vertical trace crosses a horizontal mirror at a right angle.",
+              "aliases": {
+                "answer": [
+                  "same column"
+                ],
+                "alternative": [
+                  "same row"
+                ]
+              }
+            }
+          },
+          "transfer": "A horizontal mirror runs through a new costume grid. A bead is three squares below it. Where should its partner go in the same column?",
+          "transferHint": "Fold upward and check the distance from the fold.",
+          "worked": "The matching point stays in the column and lies three squares above the horizontal mirror.",
+          "transferAnswers": [
+            "Three squares above"
+          ],
+          "reasoningStep": {
+            "prompt": "How could you check the result with paper?",
+            "answer": "Fold on the mirror and check whether the marks meet",
+            "alternative": "Measure the width of the whole page",
+            "clue": "Think about what the fold lets you compare directly.",
+            "reason": "Folding the paper brings matching points into contact.",
+            "countercheck": "What would you observe if the second point were one space too near the fold?"
+          },
+          "transferMethod": {
+            "prompt": "What is the perpendicular direction for a horizontal mirror?",
+            "answer": "Up or down in one column",
+            "alternative": "Left or right in one row",
+            "clue": "Use a right angle where the path meets the mirror.",
+            "reason": "A vertical path crosses the horizontal mirror perpendicularly.",
+            "countercheck": "What if one original bead sits on the mirror itself?"
+          },
+          "transferRetry": [
+            {
+              "values": [
+                "One square above"
+              ],
+              "feedback": "Does the destination have the same distance as the starting point?",
+              "rethink": "Count the spaces from the bead to the fold before moving past it."
+            },
+            {
+              "values": [
+                "Three squares below"
+              ],
+              "feedback": "Which half of the paper must receive the reflected bead?",
+              "rethink": "Trace a vertical path from the starting point across the fold."
+            }
+          ]
+        },
+        "review": {
+          "prompt": "A bead is four squares left of a vertical mirror. Where is its reflection on that row?",
+          "answer": "Four squares right",
+          "alternatives": [
+            "Two squares right",
+            "Four squares left"
+          ],
+          "hint": "Which candidate is equally far from the line?",
+          "choiceHints": {
+            "Two squares right": "Which candidate is equally far from the line?",
+            "Four squares left": "Which candidate crosses the mirror?"
+          },
+          "explanation": "The partner sits four squares to the right because it must match the original distance on the opposite side.",
+          "reasoning": {
+            "prompt": "What else must be kept when reflecting across this vertical line?",
+            "answer": "The original row",
+            "alternative": "The original column",
+            "probe": "How does a fold help check the pair?",
+            "wording": {
+              "answer": [
+                "the original row"
+              ],
+              "alternative": [
+                "the original column"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A switch is two spaces above a horizontal mirror. Where is its partner in the same column?",
+            "answer": "Two spaces below",
+            "alternatives": [
+              "One space below",
+              "Two spaces above"
+            ],
+            "hint": "Compare both distances away from the line?",
+            "choiceHints": {
+              "One space below": "Compare both distances away from the line?",
+              "Two spaces above": "Does that position cross to the other side?"
+            },
+            "explanation": "The horizontal fold matches the same distance below with the same distance above.",
+            "reasoning": {
+              "prompt": "Which path connects the points?",
+              "answer": "A vertical path through the mirror",
+              "alternative": "A horizontal path parallel to the mirror",
+              "probe": "Where would a point on the mirror move?",
+              "wording": {
+                "answer": [
+                  "a vertical path through the mirror"
+                ],
+                "alternative": [
+                  "a horizontal path parallel to the mirror"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "A button is drawn exactly on a mirror line. Where is its reflected position?",
+            "answer": "On the original button",
+            "alternatives": [
+              "One square to the left",
+              "One square to the right"
+            ],
+            "hint": "What is the starting distance from the line?",
+            "choiceHints": {
+              "One square to the left": "What is the starting distance from the line?",
+              "One square to the right": "How much space lies between the original and the mirror?"
+            },
+            "explanation": "A point on the mirror is zero spaces away and stays in place.",
+            "reasoning": {
+              "prompt": "How does folding confirm this?",
+              "answer": "The fold passes through the original point",
+              "alternative": "The fold shifts every point sideways",
+              "probe": "Can a whole edge of a design stay in place when reflected?",
+              "wording": {
+                "answer": [
+                  "the fold passes through the original point"
+                ],
+                "alternative": [
+                  "the fold shifts every point sideways"
+                ]
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "us-grade4-angle-measure",
+    "path": "us",
+    "year": "Grade 4",
+    "subject": "Mathematics",
+    "stage": "ks2",
+    "title": "Plan a robot’s turns",
+    "reference": "4.MD.5–7 · degree measure, protractors, and adjacent angles",
+    "lessons": [
+      {
+        "title": "Measure a turn in degrees",
+        "teach": "One full turn measures 360 degrees. One degree is one of 360 equal parts of a full turn. The angle between two rays measures how far one direction turns toward the other. Equal sectors of the same circle represent equal turns.",
+        "try": "The robot starts at P and turns through Q to R. How many degrees does it turn?",
+        "spoken": "Measure a turn in degrees. One full turn measures three hundred sixty degrees. This dial has twelve equal sectors. Each sector is thirty degrees. The robot starts at P. It turns through Q and stops at R. How many degrees does the robot turn?",
+        "check": "60 degrees. Two of the thirty-degree sectors give a sixty-degree turn.",
+        "alignment": {
+          "standard": "4.MD.5.a · define a degree as part of a full turn",
+          "source": "https://www2.cde.ca.gov/cacs/id/web/392",
+          "evidence": "Interpret a full turn and count equal sectors to determine a partial turn.",
+          "gap": "Compare different radii and explain why the same opening cuts the same fraction of any circle centered at the vertex."
+        },
+        "figure": {
+          "kind": "table",
+          "caption": "Robot dial with 12 equal sectors",
+          "columns": [
+            "Mark",
+            "What you can observe"
+          ],
+          "rows": [
+            [
+              "P",
+              "Start."
+            ],
+            [
+              "Q",
+              "One sector counterclockwise from P."
+            ],
+            [
+              "R",
+              "One sector counterclockwise from Q."
+            ]
+          ],
+          "rowHeaders": true,
+          "diagram": {
+            "description": "A twelve-sector dial. Start at P and move one sector to Q, then one more to R. Each sector covers the same opening.",
+            "paths": [
+              {
+                "points": [
+                  [
+                    221,
+                    91
+                  ],
+                  [
+                    218,
+                    70
+                  ],
+                  [
+                    208,
+                    51
+                  ],
+                  [
+                    193,
+                    36
+                  ],
+                  [
+                    174,
+                    26
+                  ],
+                  [
+                    153,
+                    23
+                  ],
+                  [
+                    132,
+                    26
+                  ],
+                  [
+                    113,
+                    36
+                  ],
+                  [
+                    98,
+                    51
+                  ],
+                  [
+                    88,
+                    70
+                  ],
+                  [
+                    85,
+                    91
+                  ],
+                  [
+                    88,
+                    112
+                  ],
+                  [
+                    98,
+                    131
+                  ],
+                  [
+                    113,
+                    146
+                  ],
+                  [
+                    132,
+                    156
+                  ],
+                  [
+                    153,
+                    159
+                  ],
+                  [
+                    174,
+                    156
+                  ],
+                  [
+                    193,
+                    146
+                  ],
+                  [
+                    208,
+                    131
+                  ],
+                  [
+                    218,
+                    112
+                  ],
+                  [
+                    221,
+                    91
+                  ]
+                ]
+              },
+              {
+                "points": [
+                  [
+                    153,
+                    91
+                  ],
+                  [
+                    221,
+                    91
+                  ]
+                ]
+              },
+              {
+                "points": [
+                  [
+                    153,
+                    91
+                  ],
+                  [
+                    212,
+                    57
+                  ]
+                ]
+              },
+              {
+                "points": [
+                  [
+                    153,
+                    91
+                  ],
+                  [
+                    187,
+                    32
+                  ]
+                ]
+              },
+              {
+                "points": [
+                  [
+                    153,
+                    91
+                  ],
+                  [
+                    153,
+                    23
+                  ]
+                ]
+              },
+              {
+                "points": [
+                  [
+                    153,
+                    91
+                  ],
+                  [
+                    119,
+                    32
+                  ]
+                ]
+              },
+              {
+                "points": [
+                  [
+                    153,
+                    91
+                  ],
+                  [
+                    94,
+                    57
+                  ]
+                ]
+              },
+              {
+                "points": [
+                  [
+                    153,
+                    91
+                  ],
+                  [
+                    85,
+                    91
+                  ]
+                ]
+              },
+              {
+                "points": [
+                  [
+                    153,
+                    91
+                  ],
+                  [
+                    94,
+                    125
+                  ]
+                ]
+              },
+              {
+                "points": [
+                  [
+                    153,
+                    91
+                  ],
+                  [
+                    119,
+                    150
+                  ]
+                ]
+              },
+              {
+                "points": [
+                  [
+                    153,
+                    91
+                  ],
+                  [
+                    153,
+                    159
+                  ]
+                ]
+              },
+              {
+                "points": [
+                  [
+                    153,
+                    91
+                  ],
+                  [
+                    187,
+                    150
+                  ]
+                ]
+              },
+              {
+                "points": [
+                  [
+                    153,
+                    91
+                  ],
+                  [
+                    212,
+                    125
+                  ]
+                ]
+              },
+              {
+                "points": [
+                  [
+                    186,
+                    91
+                  ],
+                  [
+                    186,
+                    89
+                  ],
+                  [
+                    186,
+                    88
+                  ],
+                  [
+                    186,
+                    86
+                  ],
+                  [
+                    185,
+                    84
+                  ],
+                  [
+                    185,
+                    82
+                  ],
+                  [
+                    184,
+                    81
+                  ],
+                  [
+                    184,
+                    79
+                  ],
+                  [
+                    183,
+                    78
+                  ],
+                  [
+                    182,
+                    76
+                  ],
+                  [
+                    182,
+                    75
+                  ],
+                  [
+                    181,
+                    73
+                  ],
+                  [
+                    180,
+                    72
+                  ],
+                  [
+                    179,
+                    70
+                  ],
+                  [
+                    178,
+                    69
+                  ],
+                  [
+                    176,
+                    68
+                  ],
+                  [
+                    175,
+                    66
+                  ],
+                  [
+                    174,
+                    65
+                  ],
+                  [
+                    172,
+                    64
+                  ],
+                  [
+                    171,
+                    63
+                  ],
+                  [
+                    170,
+                    62
+                  ]
+                ]
+              }
+            ],
+            "labels": [
+              [
+                233,
+                97,
+                "P"
+              ],
+              [
+                222,
+                51,
+                "Q"
+              ],
+              [
+                191,
+                24,
+                "R"
+              ]
+            ]
+          }
+        },
+        "coach": {
+          "answer": "60 degrees",
+          "reason": "Two of the thirty-degree sectors give a sixty-degree turn.",
+          "hint": "How many complete gaps did the robot travel after leaving P?",
+          "extend": "Change the number of equal sectors on a paper dial and explain how each step changes.",
+          "selfCheck": "Count the gaps and check the size of each gap against a full turn.",
+          "retry": {
+            "30 degrees": "How many complete gaps did the robot travel after leaving P?",
+            "90 degrees": "Does the starting mark count as a sector?"
+          },
+          "rethink": {
+            "30 degrees": "Move one sector from P and see if you have reached R yet.",
+            "90 degrees": "Count the gaps between the marks instead of counting the marks."
+          },
+          "concept": {
+            "terms": [
+              "degree",
+              "turn",
+              "sector",
+              "circle"
+            ],
+            "meaning": "One full turn measures 360 degrees. One degree is one of 360 equal parts of a full turn. The angle between two rays measures how far one direction turns toward the other. Equal sectors of the same circle represent equal turns."
+          },
+          "method": {
+            "prompt": "How could you work out the size of one sector on an equally divided dial?",
+            "answer": "Divide the full turn by the number of sectors",
+            "alternative": "Subtract the number of sectors from the full turn",
+            "clue": "Imagine sharing a full turn equally.",
+            "reason": "Every sector gets the same share of the 360-degree turn.",
+            "countercheck": "What happens to each share if the number of sectors doubles?",
+            "practice": {
+              "prompt": "A dial has six equal sectors. Is one sector 60 degrees or 90 degrees?",
+              "answer": "60 degrees",
+              "alternative": "90 degrees",
+              "clue": "What would six copies of each proposed sector total?",
+              "rethink": "Think about how many right angles fit in a full turn.",
+              "reason": "Six turns of 60 degrees make a full 360-degree turn.",
+              "aliases": {
+                "answer": [
+                  "60 degrees"
+                ],
+                "alternative": [
+                  "90 degrees"
+                ]
+              }
+            }
+          },
+          "figureStep": {
+            "label": "Read the drawing",
+            "prompt": "What should you count on the dial to find how far the robot moved?",
+            "answer": "The gaps between its starting and ending marks",
+            "alternative": "Every mark including the start",
+            "clue": "Use each gap as one step of the turn.",
+            "reason": "A mark identifies a direction. The gap to the next mark shows the change in direction.",
+            "countercheck": "How could an arrow show the difference between clockwise and counterclockwise?",
+            "practice": {
+              "prompt": "On another dial, a light points at A, passes B and C, and stops at D. Did it move through three gaps or four gaps?",
+              "answer": "Three gaps",
+              "alternative": "Four gaps",
+              "clue": "Count moves between consecutive letters.",
+              "rethink": "Does the light move when it is still pointing at A?",
+              "reason": "The moves are A to B, B to C, and C to D.",
+              "aliases": {
+                "answer": [
+                  "three gaps"
+                ],
+                "alternative": [
+                  "four gaps"
+                ]
+              }
+            }
+          },
+          "transfer": "An eight-sector dial divides a full turn into eight equal parts. The pointer moves through three whole sectors. What is the turn in degrees?",
+          "transferHint": "Find the size of one sector, then repeat it three times.",
+          "worked": "A full turn divided by eight gives 45 degrees. Three copies of 45 degrees total 135 degrees.",
+          "transferAnswers": [
+            "135 degrees"
+          ],
+          "reasoningStep": {
+            "prompt": "What gives three sectors the same size wherever they are on the dial?",
+            "answer": "All sectors share the full turn equally",
+            "alternative": "All pointers are the same length",
+            "clue": "Look at the openings from the center.",
+            "reason": "The openings are equal even when the sections lie on different sides of the circle.",
+            "countercheck": "What if two of the sectors were wider than the rest?"
+          },
+          "transferMethod": {
+            "prompt": "How can you check the size you chose for one sector?",
+            "answer": "Multiply it by the total number of sectors",
+            "alternative": "Multiply it by the length of the pointer",
+            "clue": "Ask whether all sectors together cover the full turn.",
+            "reason": "The product must be 360 degrees if every sector has the same size.",
+            "countercheck": "Could two dials have different diameters and the same sector angles?"
+          },
+          "transferRetry": [
+            {
+              "values": [
+                "45 degrees"
+              ],
+              "feedback": "Have you counted all three sectors?",
+              "rethink": "Add one equal sector at a time until the third has been counted."
+            },
+            {
+              "values": [
+                "180 degrees"
+              ],
+              "feedback": "How many sectors would cover exactly half the dial?",
+              "rethink": "Compare three of the eight sectors with half of the total sectors."
+            }
+          ]
+        },
+        "review": {
+          "prompt": "A game dial has four equal sectors. How much is one sector?",
+          "answer": "90 degrees",
+          "alternatives": [
+            "45 degrees",
+            "180 degrees"
+          ],
+          "hint": "Would four small turns at that angle make one full turn?",
+          "choiceHints": {
+            "45 degrees": "Would four small turns at that angle make one full turn?",
+            "180 degrees": "Would that make each sector as large as half the dial?"
+          },
+          "explanation": "Four turns of 90 degrees make 360 degrees.",
+          "reasoning": {
+            "prompt": "Why divide the full turn by the number of sectors?",
+            "answer": "The sectors share the turn equally",
+            "alternative": "All sectors have the same color",
+            "probe": "What if the dial had eight equal sectors?",
+            "wording": {
+              "answer": [
+                "the sectors share the turn equally"
+              ],
+              "alternative": [
+                "all sectors have the same color"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A beacon points east and then turns through exactly half a full turn. How many degrees does it turn?",
+            "answer": "180 degrees",
+            "alternatives": [
+              "90 degrees",
+              "360 degrees"
+            ],
+            "hint": "Is the turn one quarter of the circle or half of it?",
+            "choiceHints": {
+              "90 degrees": "Is the turn one quarter of the circle or half of it?",
+              "360 degrees": "Would a whole turn finish facing the original way?"
+            },
+            "explanation": "Two equal half turns make 360 degrees, so one half turn is 180 degrees.",
+            "reasoning": {
+              "prompt": "Where should you end after a half turn?",
+              "answer": "Facing the opposite direction",
+              "alternative": "Facing the original direction",
+              "probe": "What if the turn were measured from west instead?",
+              "wording": {
+                "answer": [
+                  "facing the opposite direction"
+                ],
+                "alternative": [
+                  "facing the original direction"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "A mural wheel has six equal sectors. A pointer moves through two of them. What is the turn?",
+            "answer": "120 degrees",
+            "alternatives": [
+              "60 degrees",
+              "180 degrees"
+            ],
+            "hint": "Did you count both gaps?",
+            "choiceHints": {
+              "60 degrees": "Did you count both gaps?",
+              "180 degrees": "Would that cover three equal sectors instead of two?"
+            },
+            "explanation": "One sector is 60 degrees and two of them total 120 degrees.",
+            "reasoning": {
+              "prompt": "What is the quantity to count between marked directions?",
+              "answer": "The gaps travelled",
+              "alternative": "The marks including the start",
+              "probe": "What would change if the pointer crossed one more sector?",
+              "wording": {
+                "answer": [
+                  "the gaps travelled"
+                ],
+                "alternative": [
+                  "the marks including the start"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "title": "Read the correct protractor scale",
+        "teach": "Put the center mark of a protractor over the vertex. Align a zero line with one ray. Follow the other ray to the tick, then use the scale that begins with zero on your starting side. The two scales run in opposite directions.",
+        "try": "The starting ray points left. The other ray crosses the tick shared by 60 and 120. Which reading matches the opening?",
+        "spoken": "Read the correct protractor scale. Put the center over the vertex and put zero on the starting ray. This angle starts along the left baseline. The other ray points up and left, crossing the tick printed with sixty on one scale and one hundred twenty on the other. Use the scale that starts at zero on the left. Which reading matches the opening?",
+        "check": "60 degrees. Start at zero on the left and follow that scale to the second ray. The smaller-than-right opening supports the reading.",
+        "alignment": {
+          "standard": "4.MD.6 · measure angles to whole-number degrees",
+          "source": "https://www2.cde.ca.gov/cacs/id/web/394",
+          "evidence": "Select the correct scale for a left-pointing baseline and use an estimate to check the reading.",
+          "gap": "Measure and sketch further whole-degree angles with a physical or independently positioned digital protractor."
+        },
+        "figure": {
+          "kind": "table",
+          "caption": "Aligned two-scale protractor",
+          "columns": [
+            "Mark",
+            "What you can observe"
+          ],
+          "rows": [
+            [
+              "Vertex",
+              "The center mark sits on the vertex."
+            ],
+            [
+              "Starting ray",
+              "Points left along the baseline."
+            ],
+            [
+              "Second ray",
+              "Points up and left. Its tick shares the labels 60 and 120."
+            ]
+          ],
+          "rowHeaders": true,
+          "diagram": {
+            "description": "The two-scale protractor is centered at the vertex. One ray points left along the baseline. The other points up and left. Its tick has two labels, sixty and one hundred twenty.",
+            "protractor": {
+              "opening": 60,
+              "start": "left"
+            }
+          }
+        },
+        "coach": {
+          "answer": "60 degrees",
+          "reason": "Start at zero on the left and follow that scale to the second ray. The smaller-than-right opening supports the reading.",
+          "hint": "Estimate the opening first. Does it pass a square corner?",
+          "extend": "Sketch an opening, estimate it first, and use a protractor to check the estimate.",
+          "selfCheck": "Check the center, the zero at the starting ray, and the scale you follow.",
+          "retry": {
+            "120 degrees": "Estimate the opening first. Does it pass a square corner?",
+            "90 degrees": "Does the second ray point straight up from the baseline?"
+          },
+          "rethink": {
+            "120 degrees": "Trace the numbered marks starting at zero beside the left ray instead of beginning at the right.",
+            "90 degrees": "Set a square corner against the baseline. Look at which side of its upright edge the ray meets."
+          },
+          "concept": {
+            "terms": [
+              "protractor",
+              "scale",
+              "vertex",
+              "baseline"
+            ],
+            "meaning": "Put the center mark of a protractor over the vertex. Align a zero line with one ray. Follow the other ray to the tick, then use the scale that begins with zero on your starting side. The two scales run in opposite directions."
+          },
+          "method": {
+            "prompt": "What tells you which of two scales to use?",
+            "answer": "The zero on the starting ray",
+            "alternative": "The scale with larger numbers",
+            "clue": "Find the mark for no turn before reading the final mark.",
+            "reason": "A turn is measured from the starting direction, which is zero on the chosen scale.",
+            "countercheck": "How does the starting scale change if the baseline points the other way?",
+            "practice": {
+              "prompt": "The baseline points right and the ray is exactly vertical. Which angle do both scales show at the vertical tick?",
+              "answer": "90 degrees",
+              "alternative": "0 degrees",
+              "clue": "Think about the size of a square corner.",
+              "rethink": "Find the point halfway along the semicircle.",
+              "reason": "Both scales meet at 90 degrees because the rays form a right angle.",
+              "aliases": {
+                "answer": [
+                  "90 degrees"
+                ],
+                "alternative": [
+                  "0 degrees"
+                ]
+              }
+            }
+          },
+          "figureStep": {
+            "label": "Read the drawing",
+            "prompt": "How can an estimate help choose between the two printed readings?",
+            "answer": "Compare the opening with a right angle",
+            "alternative": "Count how many numbers are printed",
+            "clue": "Check whether a square corner would fit inside the opening.",
+            "reason": "An opening smaller than a right angle must measure less than 90 degrees.",
+            "countercheck": "When can you tell a reading is wrong without finding the exact value?",
+            "practice": {
+              "prompt": "A ray and its baseline make an opening wider than a right angle. The tick shows 45 and 135. Which reading is possible?",
+              "answer": "135 degrees",
+              "alternative": "45 degrees",
+              "clue": "Which number is larger than a right angle in degrees?",
+              "rethink": "Compare both readings with 90 degrees.",
+              "reason": "Only 135 degrees is wider than a right angle.",
+              "aliases": {
+                "answer": [
+                  "135 degrees"
+                ],
+                "alternative": [
+                  "45 degrees"
+                ]
+              }
+            }
+          },
+          "transfer": "A new angle has its baseline starting on the right and its other ray pointing up and left. At that ray the right-zero scale shows 150 degrees and the left-zero scale shows 30 degrees. Which angle is measured?",
+          "transferHint": "Follow the reading from the zero that sits on the baseline.",
+          "worked": "The right-pointing baseline puts zero on the right. The other ray follows 150 degrees of that scale.",
+          "transferAnswers": [
+            "150 degrees"
+          ],
+          "reasoningStep": {
+            "prompt": "Why did the smaller reading fail in this case?",
+            "answer": "It uses zero on the side away from the baseline",
+            "alternative": "The protractor can only show small openings",
+            "clue": "Check the rule for the direction where the turn begins.",
+            "reason": "The smaller number belongs to the scale that measures a turn from the opposite direction.",
+            "countercheck": "What would the reading be if both rays were rotated without changing their opening?"
+          },
+          "transferMethod": {
+            "prompt": "What must line up before you read a tick?",
+            "answer": "The center with the vertex and zero with one ray",
+            "alternative": "The end of a ray with the center",
+            "clue": "Start by locating the point shared by both rays.",
+            "reason": "The center belongs on the vertex so the rays point to the correct readings.",
+            "countercheck": "What happens if the center is moved along the baseline away from the vertex?"
+          },
+          "transferRetry": [
+            {
+              "values": [
+                "30 degrees"
+              ],
+              "feedback": "Which side contains the starting ray in this new problem?",
+              "rethink": "Start at zero on the right. Follow that number sequence toward the sloped ray."
+            },
+            {
+              "values": [
+                "90 degrees"
+              ],
+              "feedback": "Does the sloped ray stop directly above the vertex?",
+              "rethink": "Compare the opening with a vertical ray drawn at the same vertex."
+            }
+          ]
+        },
+        "review": {
+          "prompt": "A baseline points left and a ray makes an obtuse opening. The shared tick says 50 and 130. Which reading is consistent?",
+          "answer": "130 degrees",
+          "alternatives": [
+            "50 degrees",
+            "90 degrees"
+          ],
+          "hint": "Is the stated opening larger than a right angle?",
+          "choiceHints": {
+            "50 degrees": "Is the stated opening larger than a right angle?",
+            "90 degrees": "Does the word obtuse describe a right angle?"
+          },
+          "explanation": "Of the two tick labels, only 130 degrees exceeds 90 degrees.",
+          "reasoning": {
+            "prompt": "Which check helps avoid the wrong scale?",
+            "answer": "Compare the opening with a square corner",
+            "alternative": "Use whatever scale begins on the right",
+            "probe": "What if the observed opening were smaller than the corner?",
+            "wording": {
+              "answer": [
+                "compare the opening with a square corner"
+              ],
+              "alternative": [
+                "use whatever scale begins on the right"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "You place a protractor over an angle. Where does its center mark belong?",
+            "answer": "On the vertex",
+            "alternatives": [
+              "On the end of the longer ray",
+              "Where the sloped ray crosses the edge of the tool"
+            ],
+            "hint": "Where do both rays begin?",
+            "choiceHints": {
+              "On the end of the longer ray": "Where do both rays begin?",
+              "Where the sloped ray crosses the edge of the tool": "Which point stays the same when the sloped arm turns?"
+            },
+            "explanation": "The vertex is the fixed meeting point and must align with the center mark.",
+            "reasoning": {
+              "prompt": "Which second alignment lets you read from zero?",
+              "answer": "One ray lines up with the baseline",
+              "alternative": "A ray crosses both numbered scales",
+              "probe": "What might change if the tool shifts without turning?",
+              "wording": {
+                "answer": [
+                  "one ray lines up with the baseline"
+                ],
+                "alternative": [
+                  "a ray crosses both numbered scales"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "A ray rises to the right from a left-to-right baseline. The right-zero scale reads 35 and the opposite scale reads 145. What should you record?",
+            "answer": "35 degrees",
+            "alternatives": [
+              "145 degrees",
+              "180 degrees"
+            ],
+            "hint": "Which scale starts beside the baseline ray?",
+            "choiceHints": {
+              "145 degrees": "Which scale starts beside the baseline ray?",
+              "180 degrees": "Do the rays form a straight line?"
+            },
+            "explanation": "From the aligned zero on the right, the ray stops at 35 degrees.",
+            "reasoning": {
+              "prompt": "What also agrees with this reading?",
+              "answer": "The opening is smaller than a right angle",
+              "alternative": "The opening is larger than a straight angle",
+              "probe": "How could a corner guide confirm that quickly?",
+              "wording": {
+                "answer": [
+                  "the opening is smaller than a right angle"
+                ],
+                "alternative": [
+                  "the opening is larger than a straight angle"
+                ]
+              }
+            }
+          }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "How do I know which protractor scale to read?",
+              "Why are there two numbers at the same tick?"
+            ],
+            "first": "Point to the ray you are starting from. Which row has its zero next to that ray?",
+            "again": "Keep the center on the vertex. Trace from your starting zero until you reach the other ray. Where would you look for the number?",
+            "approaches": {
+              "Alex": "Picture two arrows painted on the protractor to show the directions of counting. Which arrow should start at your baseline?",
+              "Anika": "Cover one row of numbers with a strip of paper. How would you decide which row to leave visible?",
+              "Daniel": "Choose the starting ray before looking at the other ray. Which numbered sequence begins at the direction you chose?",
+              "Elena": "Read the two printed numbers as two possible journeys. Which zero marks the beginning of the journey described by the problem?",
+              "Maya": "Put a finger at the zero mark beside the first ray. How can you follow only its row of numbers to the second ray?",
+              "Rafael": "Compare the opening with a right angle first. How could that estimate help you rule out one of the readings?",
+              "Robin": "Imagine counting along the tick marks as the ray turns. On which side would you begin your count?",
+              "Samira": "Trace the starting ray all the way to the edge of the protractor. What number should you see on the row you use?"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Find the missing part of a turn",
+        "teach": "Adjacent angle measures add when the parts share a vertex, sit next to each other and do not overlap. If you know the whole angle and one part, subtract the known part to find the missing angle. Check by adding the two parts back together.",
+        "try": "The full turn from ray A to ray C shown here is 115 degrees. Ray B splits off 40 degrees next to ray A. How many degrees are left between B and C?",
+        "spoken": "Find the missing part of a turn. The diagram shows rays A, B and C at the same vertex. The opening from A to C is one hundred fifteen degrees. Ray B is inside it and the opening from A to B is forty degrees. How many degrees are left between B and C? Check that the two smaller turns add back to the whole.",
+        "check": "75 degrees. Subtracting the known 40 degrees from the whole 115 degrees gives 75 degrees.",
+        "alignment": {
+          "standard": "4.MD.7 · use angle addition to find a missing measure",
+          "source": "https://www2.cde.ca.gov/cacs/id/web/395",
+          "evidence": "Use a diagram to differentiate a whole angle from its parts and verify an unknown by recombining them.",
+          "gap": "Solve other angle equations from measurements and explain why overlapped angles cannot be added as disjoint parts."
+        },
+        "figure": {
+          "kind": "table",
+          "caption": "Two adjacent angles and their total",
+          "columns": [
+            "Mark",
+            "What you can observe"
+          ],
+          "rows": [
+            [
+              "A to C",
+              "115 degrees in total."
+            ],
+            [
+              "A to B",
+              "40 degrees."
+            ],
+            [
+              "B to C",
+              "The missing part."
+            ]
+          ],
+          "rowHeaders": true,
+          "diagram": {
+            "description": "Rays A, B and C have a shared vertex. B is in between. A to C is 115 degrees in total. A to B is 40 degrees. B to C is unknown.",
+            "paths": [
+              {
+                "points": [
+                  [
+                    145,
+                    140
+                  ],
+                  [
+                    248,
+                    140
+                  ]
+                ]
+              },
+              {
+                "points": [
+                  [
+                    145,
+                    140
+                  ],
+                  [
+                    224,
+                    74
+                  ]
+                ]
+              },
+              {
+                "points": [
+                  [
+                    145,
+                    140
+                  ],
+                  [
+                    101,
+                    47
+                  ]
+                ]
+              },
+              {
+                "points": [
+                  [
+                    177,
+                    140
+                  ],
+                  [
+                    177,
+                    139
+                  ],
+                  [
+                    177,
+                    138
+                  ],
+                  [
+                    177,
+                    137
+                  ],
+                  [
+                    177,
+                    136
+                  ],
+                  [
+                    177,
+                    134
+                  ],
+                  [
+                    176,
+                    133
+                  ],
+                  [
+                    176,
+                    132
+                  ],
+                  [
+                    176,
+                    131
+                  ],
+                  [
+                    175,
+                    130
+                  ],
+                  [
+                    175,
+                    129
+                  ],
+                  [
+                    175,
+                    128
+                  ],
+                  [
+                    174,
+                    127
+                  ],
+                  [
+                    174,
+                    126
+                  ],
+                  [
+                    173,
+                    125
+                  ],
+                  [
+                    173,
+                    124
+                  ],
+                  [
+                    172,
+                    123
+                  ],
+                  [
+                    172,
+                    122
+                  ],
+                  [
+                    171,
+                    121
+                  ],
+                  [
+                    170,
+                    120
+                  ],
+                  [
+                    170,
+                    119
+                  ]
+                ]
+              },
+              {
+                "points": [
+                  [
+                    197,
+                    140
+                  ],
+                  [
+                    197,
+                    135
+                  ],
+                  [
+                    196,
+                    130
+                  ],
+                  [
+                    195,
+                    125
+                  ],
+                  [
+                    193,
+                    120
+                  ],
+                  [
+                    191,
+                    115
+                  ],
+                  [
+                    188,
+                    111
+                  ],
+                  [
+                    185,
+                    106
+                  ],
+                  [
+                    181,
+                    103
+                  ],
+                  [
+                    177,
+                    99
+                  ],
+                  [
+                    173,
+                    96
+                  ],
+                  [
+                    168,
+                    94
+                  ],
+                  [
+                    164,
+                    91
+                  ],
+                  [
+                    159,
+                    90
+                  ],
+                  [
+                    154,
+                    89
+                  ],
+                  [
+                    148,
+                    88
+                  ],
+                  [
+                    143,
+                    88
+                  ],
+                  [
+                    138,
+                    88
+                  ],
+                  [
+                    133,
+                    89
+                  ],
+                  [
+                    128,
+                    91
+                  ],
+                  [
+                    123,
+                    93
+                  ]
+                ]
+              }
+            ],
+            "labels": [
+              [
+                263,
+                143,
+                "A"
+              ],
+              [
+                230,
+                67,
+                "B"
+              ],
+              [
+                95,
+                33,
+                "C"
+              ],
+              [
+                192,
+                129,
+                "40°"
+              ],
+              [
+                178,
+                87,
+                "115°"
+              ]
+            ]
+          }
+        },
+        "coach": {
+          "answer": "75 degrees",
+          "reason": "Subtracting the known 40 degrees from the whole 115 degrees gives 75 degrees.",
+          "hint": "Which labelled number covers both parts of the diagram?",
+          "extend": "Draw a different two-part turn and ask someone to find the unknown opening.",
+          "selfCheck": "Label the total before combining or separating the parts.",
+          "retry": {
+            "115 degrees": "Which labelled number covers both parts of the diagram?",
+            "155 degrees": "Would a single part extend farther than the whole opening?"
+          },
+          "rethink": {
+            "115 degrees": "Use your finger to trace only the opening from B to C.",
+            "155 degrees": "Write a number sentence with the two parts on one side and the total on the other."
+          },
+          "concept": {
+            "terms": [
+              "adjacent",
+              "angle",
+              "whole",
+              "part"
+            ],
+            "meaning": "Adjacent angle measures add when the parts share a vertex, sit next to each other and do not overlap. If you know the whole angle and one part, subtract the known part to find the missing angle. Check by adding the two parts back together."
+          },
+          "method": {
+            "prompt": "What do you do when you know the total and one angle inside it?",
+            "answer": "Subtract the known part from the total",
+            "alternative": "Add the known part to the total",
+            "clue": "Which number already includes both parts?",
+            "reason": "The unknown is the part left after taking the known part out of the total.",
+            "countercheck": "How can you verify the result using the opposite operation?",
+            "practice": {
+              "prompt": "A 90 degree corner is split into 35 degrees and an unknown angle. Do you subtract 35 from 90 or add 35 to 90?",
+              "answer": "Subtract 35 from 90",
+              "alternative": "Add 35 to 90",
+              "clue": "Which number represents the two parts together?",
+              "rethink": "A single part should be smaller than the original corner.",
+              "reason": "Subtract the known portion to leave the other portion.",
+              "aliases": {
+                "answer": [
+                  "subtract 35 from 90"
+                ],
+                "alternative": [
+                  "add 35 to 90"
+                ]
+              }
+            }
+          },
+          "figureStep": {
+            "label": "Read the drawing",
+            "prompt": "Which two openings join to make the entire 115 degree turn?",
+            "answer": "A to B and B to C",
+            "alternative": "A to B and A to C",
+            "clue": "Follow the turn from A without going over any opening twice.",
+            "reason": "The first opening reaches B and the second continues from B to C.",
+            "countercheck": "What would go wrong if the two openings overlapped?",
+            "practice": {
+              "prompt": "Two adjacent turns are 25 degrees and 30 degrees. Is the complete turn 55 degrees or 5 degrees?",
+              "answer": "55 degrees",
+              "alternative": "5 degrees",
+              "clue": "Does the second turn extend the opening or cancel part of it?",
+              "rethink": "Follow the first opening and continue through the second.",
+              "reason": "Two adjacent non-overlapping turns add to the full 55 degree opening.",
+              "aliases": {
+                "answer": [
+                  "55 degrees"
+                ],
+                "alternative": [
+                  "5 degrees"
+                ]
+              }
+            }
+          },
+          "transfer": "A robot turns 150 degrees across two adjacent steps. The first step is 65 degrees. How many degrees is the second step?",
+          "transferHint": "Write a part plus an unknown part equals the whole.",
+          "worked": "The second step is 150 minus 65, or 85 degrees. Check that 65 plus 85 equals 150.",
+          "transferAnswers": [
+            "85 degrees"
+          ],
+          "reasoningStep": {
+            "prompt": "How can you verify your missing step?",
+            "answer": "Add the first and second steps to recover the whole",
+            "alternative": "Add the whole and the second step",
+            "clue": "Check against the number the task says was the total.",
+            "reason": "A correct part combines with the known part to reach the original 150 degrees.",
+            "countercheck": "How would the check expose a result that was too small?"
+          },
+          "transferMethod": {
+            "prompt": "What tells you where to start a subtraction?",
+            "answer": "Find the number covering both steps",
+            "alternative": "Find the first number printed in the problem",
+            "clue": "Look for the full opening rather than the first phrase.",
+            "reason": "The whole is the minuend because it contains both parts.",
+            "countercheck": "What must change if a question gives both parts instead?"
+          },
+          "transferRetry": [
+            {
+              "values": [
+                "150 degrees"
+              ],
+              "feedback": "Does the larger given number describe one move or both moves?",
+              "rethink": "Trace the two steps separately and label the total over both."
+            },
+            {
+              "values": [
+                "215 degrees"
+              ],
+              "feedback": "Could the second step be larger than both steps together?",
+              "rethink": "Use addition to check whether the two parts reach the given total instead."
+            }
+          ]
+        },
+        "review": {
+          "prompt": "A 130 degree angle is split into 50 degrees and an unknown part. Find the unknown.",
+          "answer": "80 degrees",
+          "alternatives": [
+            "130 degrees",
+            "180 degrees"
+          ],
+          "hint": "Does the 130 degree label describe both parts?",
+          "choiceHints": {
+            "130 degrees": "Does the 130 degree label describe both parts?",
+            "180 degrees": "Could the missing part exceed the whole?"
+          },
+          "explanation": "Subtract 50 from 130 to get 80 degrees.",
+          "reasoning": {
+            "prompt": "Which relationship checks your answer?",
+            "answer": "The two parts together equal the original angle",
+            "alternative": "The difference between the two parts is the original angle",
+            "probe": "How could you use an open number line to show the check?",
+            "wording": {
+              "answer": [
+                "the two parts together equal the original angle"
+              ],
+              "alternative": [
+                "the difference between the two parts is the original angle"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "Two angle pieces that share an edge and do not overlap are 20 degrees and 45 degrees. What is the combined opening?",
+            "answer": "65 degrees",
+            "alternatives": [
+              "25 degrees",
+              "90 degrees"
+            ],
+            "hint": "Are the pieces joined or is one removed?",
+            "choiceHints": {
+              "25 degrees": "Are the pieces joined or is one removed?",
+              "90 degrees": "Does the task say they fill a right angle?"
+            },
+            "explanation": "Adding the adjacent parts gives 65 degrees.",
+            "reasoning": {
+              "prompt": "Why can the two measures be added?",
+              "answer": "They cover separate parts of one opening",
+              "alternative": "They overlap in the middle",
+              "probe": "How would the calculation change if the pieces overlapped?",
+              "wording": {
+                "answer": [
+                  "they cover separate parts of one opening"
+                ],
+                "alternative": [
+                  "they overlap in the middle"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "A 100 degree opening is split into 75 degrees and an unknown. What is the unknown angle?",
+            "answer": "25 degrees",
+            "alternatives": [
+              "100 degrees",
+              "175 degrees"
+            ],
+            "hint": "Which number gives the combined turn rather than a part?",
+            "choiceHints": {
+              "100 degrees": "Which number gives the combined turn rather than a part?",
+              "175 degrees": "Would a part be larger than the combined opening?"
+            },
+            "explanation": "The other part is 100 minus 75, or 25 degrees.",
+            "reasoning": {
+              "prompt": "What calculation confirms the unknown?",
+              "answer": "Add the unknown to the known part",
+              "alternative": "Subtract the whole from the known part",
+              "probe": "What value would a square corner help you estimate?",
+              "wording": {
+                "answer": [
+                  "add the unknown to the known part"
+                ],
+                "alternative": [
+                  "subtract the whole from the known part"
+                ]
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+]

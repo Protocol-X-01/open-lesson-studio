@@ -16,14 +16,14 @@ These counts cover the full school and further study course library. A transfer 
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Early years | 30 | 0 | 0 | 0 | 0 | 6 | 24 |
 | Key Stage 1 | 81 | 30 | 33 | 33 | 18 | 0 | 48 |
-| Key Stage 2 | 114 | 51 | 66 | 66 | 30 | 0 | 48 |
+| Key Stage 2 | 120 | 57 | 72 | 72 | 30 | 0 | 48 |
 | Key Stage 3 | 108 | 39 | 42 | 42 | 27 | 0 | 66 |
 | GCSE / Key Stage 4 | 186 | 36 | 42 | 42 | 18 | 0 | 144 |
 | Post-16 | 69 | 0 | 9 | 9 | 0 | 0 | 60 |
 | Adult & community | 108 | 0 | 0 | 0 | 0 | 0 | 108 |
 | Undergraduate | 81 | 0 | 0 | 0 | 0 | 0 | 81 |
 | Master’s | 81 | 0 | 0 | 0 | 0 | 0 | 81 |
-| Total | 858 | 156 | 192 | 192 | 93 | 6 | 660 |
+| Total | 864 | 162 | 198 | 198 | 93 | 6 | 660 |
 
 For shared practice, try [Count to a thousand](subjects/mathematics.md#course-ks2), [Millions, read and compared](subjects/mathematics.md#course-ks2-millions-read-and-compared), [How big is a million?](subjects/mathematics.md#course-ks2-how-big-is-a-million), [Billions, trillions and beyond](subjects/mathematics.md#course-ks3), [Standard form in calculations](subjects/mathematics.md#course-ks4), [Orders of magnitude and estimates](subjects/mathematics.md#course-ks4-orders-of-magnitude-and-estimates), [Astronomical and atomic numbers](subjects/science.md#course-post16), [Bytes to petabytes](subjects/computing.md#course-post16), [Named giants and combinatorial explosion](subjects/mathematics.md#course-post16), [Make ten and use it](subjects/mathematics.md#course-ks1), [Share one whole](subjects/mathematics.md#course-ks2-share-one-whole), [Follow water as it changes](subjects/science.md#course-ks2). These activities carry no regional standards claim.
 
@@ -418,6 +418,22 @@ Choose **Check an AI claim** in **Recover a missing weekly multiplier** to make 
 | [Make equal steps](subjects/mathematics.md#course-ks2-mark-a-park-trail-lesson-1) | [3.NF.2.a](https://www2.cde.ca.gov/cacs/id/web/345) | Choose the partition and locate the unit fraction on a fresh digital line. | Draw equally spaced marks by hand and justify the spacing without the digital construction. |
 | [Locate a trail marker](subjects/mathematics.md#course-ks2-mark-a-park-trail-lesson-2) | [3.NF.2.b](https://www2.cde.ca.gov/cacs/id/web/346) | Start at zero and count a specified number of unit-fraction steps to an endpoint. | Locate a fraction on a hand-drawn line and justify the spacing as well as the landing. |
 | [Give one spot two names](subjects/mathematics.md#course-ks2-mark-a-park-trail-lesson-3) | [3.NF.3.a](https://www2.cde.ca.gov/cacs/id/web/347) | Construct names for the same midpoint using different partitions, then use a new line to explain a match at three fourths. | Hand-draw equal marks and generalise equivalence across other positions and beyond 1. |
+
+## England · Mathematics · Design a puppet theatre
+
+| Lesson | Standard or topic | What to look for | Further practice |
+| --- | --- | --- | --- |
+| [Compare the puppet hinges](subjects/mathematics.md#course-ks2-design-a-puppet-theatre-lesson-1) | [Year 4 · compare and classify angles](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study) | Classify two rotated openings and explain why shorter arms can enclose a greater angle. | Make and order several angles in other orientations, including angles close to a right or straight angle. |
+| [Sort the stage tiles](subjects/mathematics.md#course-ks2-design-a-puppet-theatre-lesson-2) | [Year 4 · classify quadrilaterals by their properties](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study) | Classify a rotated square and distinguish it from a non-square rectangle and a non-square rhombus. | Sort a wider range of quadrilaterals and compare triangles using equal sides and angle properties. |
+| [Mirror a costume pattern](subjects/mathematics.md#course-ks2-design-a-puppet-theatre-lesson-3) | [Year 4 · complete a symmetric figure for a given mirror line](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study) | Complete a vertical reflection and explain why both perpendicular distance and row matter. | Complete multi-point figures across horizontal and sloping lines and identify all symmetry lines in other shapes. |
+
+## US · California · Mathematics · Plan a robot’s turns
+
+| Lesson | Standard or topic | What to look for | Further practice |
+| --- | --- | --- | --- |
+| [Measure a turn in degrees](subjects/mathematics.md#course-ks2-plan-a-robot-s-turns-lesson-1) | [4.MD.5.a · define a degree as part of a full turn](https://www2.cde.ca.gov/cacs/id/web/392) | Interpret a full turn and count equal sectors to determine a partial turn. | Compare different radii and explain why the same opening cuts the same fraction of any circle centered at the vertex. |
+| [Read the correct protractor scale](subjects/mathematics.md#course-ks2-plan-a-robot-s-turns-lesson-2) | [4.MD.6 · measure angles to whole-number degrees](https://www2.cde.ca.gov/cacs/id/web/394) | Select the correct scale for a left-pointing baseline and use an estimate to check the reading. | Measure and sketch further whole-degree angles with a physical or independently positioned digital protractor. |
+| [Find the missing part of a turn](subjects/mathematics.md#course-ks2-plan-a-robot-s-turns-lesson-3) | [4.MD.7 · use angle addition to find a missing measure](https://www2.cde.ca.gov/cacs/id/web/395) | Use a diagram to differentiate a whole angle from its parts and verify an unknown by recombining them. | Solve other angle equations from measurements and explain why overlapped angles cannot be added as disjoint parts. |
 
 ## England · Science · Explore life under a hedge
 

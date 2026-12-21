@@ -426,6 +426,22 @@ export async function readLibrary() {
             }
           }
           if (figure.plot !== undefined && typeof figure.plot !== 'boolean') throw Error('Invalid figure plot: ' + id);
+          if (figure.diagram !== undefined) {
+            const {description,paths = [],labels = [],protractor} = figure.diagram || {};
+            requireText(description,id);
+            const point = (x,y) => Number.isFinite(x) && Number.isFinite(y) && x >= 0 && x <= 320 && y >= 0 && y <= 180;
+            if (figure.kind !== 'table' || figure.plot || !Array.isArray(paths) || !Array.isArray(labels) ||
+                (!paths.length && !protractor) ||
+                paths.some(({points,guide}) => !Array.isArray(points) || points.length < 2 ||
+                  points.some(p => !Array.isArray(p) || p.length !== 2 || !point(...p)) ||
+                  (guide !== undefined && typeof guide !== 'boolean')) ||
+                labels.some(label => !Array.isArray(label) || label.length !== 3 || !point(...label) ||
+                  typeof label[2] !== 'string' || !label[2].trim()) ||
+                (protractor && (!Number.isInteger(protractor.opening) || protractor.opening <= 0 ||
+                  protractor.opening >= 180 || !['left','right'].includes(protractor.start)))) {
+              throw Error('Invalid geometry diagram: ' + id);
+            }
+          }
           if (figure.plot && (figure.kind !== 'table' || !figure.rowHeaders ||
               !figure.rows.flat().every(value => Number.isInteger(value) && value >= 0) ||
               !figure.columns.every((_,index) => figure.rows.some(row => row[index] > 0)))) {

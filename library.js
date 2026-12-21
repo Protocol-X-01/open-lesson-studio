@@ -1323,6 +1323,72 @@
     check();
   }
 
+  function renderGeometry(diagram, panel) {
+    const canvas = document.createElement('canvas');
+    canvas.width = 640;
+    canvas.height = 360;
+    canvas.className = 'geometry-diagram';
+    canvas.setAttribute('role','img');
+    canvas.setAttribute('aria-label',diagram.description);
+    const ctx = canvas.getContext('2d');
+    ctx.scale(2,2);
+    ctx.fillStyle = '#fff';
+    ctx.fillRect(0,0,320,180);
+    ctx.fillStyle = ctx.strokeStyle = '#18352c';
+    ctx.lineWidth = 2.5;
+    ctx.lineCap = ctx.lineJoin = 'round';
+    function stroke(points, guide = false) {
+      ctx.setLineDash(guide ? [4,4] : []);
+      ctx.beginPath();
+      points.forEach(([x,y],index) => index ? ctx.lineTo(x,y) : ctx.moveTo(x,y));
+      ctx.stroke();
+    }
+    function label(text,x,y) {
+      ctx.save();
+      ctx.strokeStyle = '#fff';
+      ctx.lineWidth = 3;
+      ctx.strokeText(text,x,y);
+      ctx.fillText(text,x,y);
+      ctx.restore();
+    }
+    for (const {points,guide} of diagram.paths || []) stroke(points,guide);
+    ctx.font = 'bold 13px system-ui';
+    ctx.textAlign = 'center';
+    for (const [x,y,text] of diagram.labels || []) label(text,x,y);
+
+    if (diagram.protractor) {
+      const origin = [160,153];
+      const polar = (angle,radius) => {
+        const radians = angle * Math.PI / 180;
+        return [origin[0]+radius*Math.cos(radians),origin[1]-radius*Math.sin(radians)];
+      };
+      ctx.setLineDash([]);
+      ctx.strokeStyle = '#466268';
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.arc(...origin,110,Math.PI,2*Math.PI);
+      ctx.stroke();
+      const {opening,start} = diagram.protractor;
+      ctx.strokeStyle = '#29598c';
+      ctx.lineWidth = 3;
+      stroke([polar(start === 'right' ? 0 : 180,108),origin,polar(start === 'right' ? opening : 180-opening,108)]);
+      ctx.strokeStyle = '#466268';
+      ctx.lineWidth = 1;
+      ctx.font = '11px system-ui';
+      for (let degrees = 0; degrees <= 180; degrees += 5) {
+        const major = degrees % 30 === 0;
+        stroke([polar(degrees,110),polar(degrees,major ? 102 : 107)]);
+        if (major) {
+          for (const [radius,text] of [[125,degrees],[89,180-degrees]]) {
+            const [x,y] = polar(degrees,radius);
+            label(String(text),x,y+(degrees === 0 || degrees === 180 ? 13 : 3));
+          }
+        }
+      }
+    }
+    panel.append(canvas);
+  }
+
   function renderFigure(figure, panel = id('course-figure'), {interactive = true} = {}) {
     panel.replaceChildren();
     if (figurePlots.get(panel)?.figure !== figure) figurePlots.delete(panel);
@@ -1360,6 +1426,7 @@
         }
       }
     }
+    if (figure.diagram) renderGeometry(figure.diagram,panel);
     if (figure.kind === 'number-line') renderNumberLine(figure,panel,interactive);
     if (figure.kind === 'number-line' || figure.kind === 'bars' || figure.kind === 'timetable' || (figure.kind === 'table' && !figure.plot)) {
       panel.append(table);

@@ -156,12 +156,46 @@ def check_fraction_lines(page):
         'How could you mark both fractions from zero on two lines with the same whole?')
 
 
+def check_geometry(page):
+    for region,year,course,title,choice in (
+        ('england','Year 4','england-year4-shape-properties','Design a puppet theatre','Tile R'),
+        ('us','Grade 4','us-grade4-angle-measure','Plan a robot’s turns','120 degrees'),
+    ):
+        set_region(page,region)
+        page.locator('#course-stage').select_option(label=year)
+        page.locator('#course-subject').select_option('Mathematics')
+        picker = page.locator('#course-picker')
+        if picker.is_visible():
+            picker.select_option(course)
+        expect(page.locator('#course-title')).to_have_text(title)
+        page.locator('#course-steps button').nth(1).tap()
+        figure = page.locator('#course-figure')
+        canvas = figure.get_by_role('img')
+        expect(canvas).to_be_visible()
+        assert canvas.bounding_box()['width'] <= page.viewport_size['width']
+        expect(figure.get_by_role('rowheader')).to_have_count(3)
+        audio_start = page.evaluate('mediaStarts.length')
+        read = page.locator('[data-read-lesson=course]')
+        read.tap()
+        page.wait_for_function("([offset,suffix])=>mediaStarts.slice(offset).some(src=>src.endsWith(suffix))",
+            arg=[audio_start,f'c__{course}__1.mp3'])
+        read.tap()
+        page.locator('#course-discuss').tap()
+        question = page.locator('#tutor-question')
+        question.fill(choice)
+        page.locator('#ask-tutor').tap()
+        expect(page.locator('#tutor-answer')).to_contain_text(
+            'square corner' if region == 'england' else 'Estimate the opening first')
+        page.locator('#stage-close').tap()
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('page',help='An extracted classroom HTML file or an HTTP preview URL')
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument('--stories',action='store_true',help='Also check the recorded English stories')
     mode.add_argument('--fraction-lines',action='store_true',help='Check the California fraction course instead')
+    mode.add_argument('--primary-geometry',action='store_true',help='Check both primary geometry courses instead')
     args = parser.parse_args()
     offline = not args.page.startswith(('http://','https://'))
     url = Path(args.page).resolve().as_uri() if offline else args.page
@@ -188,6 +222,9 @@ def main():
             if args.fraction_lines:
                 check_fraction_lines(page)
                 features = 'fraction tracing, equivalence, playback and teacher hint'
+            elif args.primary_geometry:
+                check_geometry(page)
+                features = 'regional geometry diagrams, narration and misconception feedback'
             else:
                 if args.stories:
                     page.locator('#choose-teacher').tap()

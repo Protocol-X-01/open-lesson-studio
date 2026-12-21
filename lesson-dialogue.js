@@ -489,6 +489,9 @@ function equivalent(value, attempt) {
     const spoken = numberWords(Number(hour))+' '+(Number(minute) < 10 ? 'oh ' : '')+numberWords(Number(minute));
     return attempt.replace(/-/g,' ').replace(/ ([ap])\.m$/,' $1m') === spoken+period;
   }
+  if (/^\d+ degrees$/.test(value) && /^\d+ *°$/.test(attempt)) {
+    return value === attempt.replace(/ *°$/,' degrees');
+  }
   // Keep word matching out of open-ended interpretations and algebra.
   return (value.startsWith('£') && writtenReply.scaleRateChoiceMatches(value,attempt)) ||
     (/^[$£]?\d+(?:[. ]|p\b|$)/.test(value) && numericForm(value) === numericForm(attempt));

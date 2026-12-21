@@ -5403,6 +5403,138 @@
       "locale": "en-US",
       "sha256": "4380ae8c958ee5d756934af3516a7450b0ae34bc4719a466fb55bbdb9f351de7"
     },
+    "c__england-year4-shape-properties__0": {
+      "teacher": "Alex",
+      "source": "94aa967e6ee9f9e18533d0381a91c31c46faabb43ad9b7c7aa80c33ad4a33530",
+      "locale": "en-GB",
+      "sha256": "46a9129ba8a9cab36244cf55a12bfde81b3723f2283b5be3651f54e6669c91f9"
+    },
+    "c__england-year4-shape-properties__1": {
+      "teacher": "Alex",
+      "source": "661debbc9a7d1c93f3cce8c11f1ba1abb2a597f856d230ef4f049461a6ddbb67",
+      "locale": "en-GB",
+      "sha256": "f7fed96ed9545e8b6087aaba9f8ca156a5c606413516482a575ac349be98085b"
+    },
+    "c__england-year4-shape-properties__1__approach_0_alex": {
+      "teacher": "Alex",
+      "source": "cbe826d96c5a4a689c7b711059468da66108902b511164d4deb0f940e4263b7d",
+      "locale": "en-GB",
+      "sha256": "02fb572f12750a3ad64fee2e8b1d1856fb2c95b7c74a5174d58a7e88d9cd3256"
+    },
+    "c__england-year4-shape-properties__1__approach_0_anika": {
+      "teacher": "Anika",
+      "source": "bb9863b8657af4171218f0a2d77e431f6ce7312fe2fbc0a649187371ecc6c65a",
+      "locale": "en-GB",
+      "sha256": "9add109843f50ecee01feee6200ce4b74c896525665407c9d63e67a2b0b4f800"
+    },
+    "c__england-year4-shape-properties__1__approach_0_daniel": {
+      "teacher": "Daniel",
+      "source": "3928cee1aa83319d05626a14aacc612c8f3e59ad5dd55d08c7d9997429c4d215",
+      "locale": "en-GB",
+      "sha256": "8b60da63b103a7dab7df4b56dde68132518aa999ccca8ca5326055a5548b17d5"
+    },
+    "c__england-year4-shape-properties__1__approach_0_elena": {
+      "teacher": "Elena",
+      "source": "3e29c404e0c74e62dd497be60bd1df6a2c86be1c3ce0d59fb2f71b3152e4b7fc",
+      "locale": "en-GB",
+      "sha256": "25f24776906068bc8f74fc412ff53cd4d67772bcea16dda293dae4d0b04a7895"
+    },
+    "c__england-year4-shape-properties__1__approach_0_maya": {
+      "teacher": "Maya",
+      "source": "393e76b55d84c2bd77bff21bf5b033f3046390eac952e3ccad34c15cf9129e2c",
+      "locale": "en-GB",
+      "sha256": "25f9232ffc592957f15611d0589fe8d5e5575ee9fe4ff00382607d6741951534"
+    },
+    "c__england-year4-shape-properties__1__approach_0_rafael": {
+      "teacher": "Rafael",
+      "source": "7527c4ba71af163d30898947a7fb132b264f5676b168d862522f846d0ad38219",
+      "locale": "en-GB",
+      "sha256": "764270a56c889635643a436d2396028f42cdc1afb2d62dcddcd5ca6edf395c48"
+    },
+    "c__england-year4-shape-properties__1__approach_0_robin": {
+      "teacher": "Robin",
+      "source": "bfa7b2b37bee21db0094f39f7837fc8b00ee9b649292cb8736855bc6a7407ff6",
+      "locale": "en-GB",
+      "sha256": "bd4928dfe8fe43e2859ccc2eb0d9783b6ea6aab8a5d7c5d6eb7aa4455a887210"
+    },
+    "c__england-year4-shape-properties__1__approach_0_samira": {
+      "teacher": "Samira",
+      "source": "4720ff1631eacd3f8bd9a97182f6dd9eef72cb0116e3c44ce48d2e0e7ecb53a7",
+      "locale": "en-GB",
+      "sha256": "ca68acf4d68a81b2d8defa578cd60058f074feb2bba8d5b29fa8bde8cbb5a0e1"
+    },
+    "c__england-year4-shape-properties__2": {
+      "teacher": "Alex",
+      "source": "f1e0cd64a7bfdb9af264e7c002ffbcd0d2d093fd800ad177589446377bdbc0cc",
+      "locale": "en-GB",
+      "sha256": "2c4dc2b19937e118266bd469c0d3dfdebed04f1a906d370ba338fc708c065c3c"
+    },
+    "c__us-grade4-angle-measure__0": {
+      "teacher": "Maya",
+      "source": "db02222bbcac421615331623716948c28fbcec62f809c3d34e10a6ecb5bc3aa4",
+      "locale": "en-US",
+      "sha256": "07023f7a43426260c76f6a16a8db12b0e99333b7e807d1d673eda33c09dcac90"
+    },
+    "c__us-grade4-angle-measure__1": {
+      "teacher": "Maya",
+      "source": "20bfcaa0dea3b7127942f639bdf6a8c94376286f59973dc420253f8f4d2a658a",
+      "locale": "en-US",
+      "sha256": "e16a1e92ee7361a6add7c400e96299fd70528c38dd1605b6a043c80023109ffa"
+    },
+    "c__us-grade4-angle-measure__1__approach_0_alex": {
+      "teacher": "Alex",
+      "source": "8da1bb0eb1fd0029a19e178d1b5ee76cf0584d3d9a5d478af85d1f9a65974450",
+      "locale": "en-US",
+      "sha256": "71c7ebd1449833f76aac7808cea95f94a1d5660e8c9713362069557fc9d1d5c4"
+    },
+    "c__us-grade4-angle-measure__1__approach_0_anika": {
+      "teacher": "Anika",
+      "source": "b41511be948e27423ebf31fe577a44b7cdd4262d4f96df0ea0df4b2a40bb1df7",
+      "locale": "en-US",
+      "sha256": "aefc6aa9285ccdb7290b05175b683f77861b77a8bbe35267e119de8c2090e0e7"
+    },
+    "c__us-grade4-angle-measure__1__approach_0_daniel": {
+      "teacher": "Daniel",
+      "source": "7a36cb48faf59d55eef71e55890adaf18b94ad0dc4b14a7979335f923ee3e356",
+      "locale": "en-US",
+      "sha256": "f5c29fa9f4b8ab5d563d67a69f19e6aed076fe189d79cc5aefa44f88a6f32c58"
+    },
+    "c__us-grade4-angle-measure__1__approach_0_elena": {
+      "teacher": "Elena",
+      "source": "8f6118b7f253616e96be4581c10c5d670f2b1e556682bd92a08a231677610b61",
+      "locale": "en-US",
+      "sha256": "85ef3b46d85e90b2576fd95c7b7baebc217e3ac78069cc0aa055f7f1f693b9af"
+    },
+    "c__us-grade4-angle-measure__1__approach_0_maya": {
+      "teacher": "Maya",
+      "source": "eda17c7265c5af807469ac8378a0ca7889abeeebb5d705ebf99183d53e2f8163",
+      "locale": "en-US",
+      "sha256": "b57b43968a010b108924325cfddd7e98dec8992789f99c99aa778f7d1bec44f1"
+    },
+    "c__us-grade4-angle-measure__1__approach_0_rafael": {
+      "teacher": "Rafael",
+      "source": "a6eee6f11e1007940658b980c76e4854a739488cd8a76adfe9cda823a9941a0e",
+      "locale": "en-US",
+      "sha256": "41653d6c9f00b5c163d4eec0576524d7971d9d5151b3d21cb1fea775b797461f"
+    },
+    "c__us-grade4-angle-measure__1__approach_0_robin": {
+      "teacher": "Robin",
+      "source": "5e34cfd75b2ead64ffef6e4dce69ea6142a26cec733697a4c3be59dbccebc0c7",
+      "locale": "en-US",
+      "sha256": "831546cbf66a4bdf914657f3a8f35bcd28b78995f30811fd78da41d3448838bb"
+    },
+    "c__us-grade4-angle-measure__1__approach_0_samira": {
+      "teacher": "Samira",
+      "source": "a9d656cc26d4af446de95f03983f1fc68252aecdfb65099ee680976a62103f67",
+      "locale": "en-US",
+      "sha256": "38bef41d8d31e83fc641f9cb4cfcceaaf7cb8e97608d8149b42b6a3753b02905"
+    },
+    "c__us-grade4-angle-measure__2": {
+      "teacher": "Maya",
+      "source": "4e23e276fa293b557f17d8b43862e5e9ceb2309881d38794ed0ef21dd6dfb69d",
+      "locale": "en-US",
+      "sha256": "b85b7248243ef0c6801bb62f1c62a245a56527fbe83b5d1179bbbc671c8f4fd6"
+    },
     "c__england-year2-habitats__0": {
       "teacher": "Anika",
       "source": "0bdf0550dbadfeb46b77556894c2ecb628432c03ec505c9481587b3c29aa9ba7",
