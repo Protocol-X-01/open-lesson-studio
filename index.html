@@ -15933,12 +15933,16 @@ const studioBoard = (() => {
     if (task) return 'Check row A (' + task.a + ') and row B (' + task.b + ') before asking. '+task.prompt;
     if (window.studioWrittenReply.checkPanelWords(input)) return window.studioWrittenReply.panelRepair;
   };
+  const tentativeDraft = 'Your draft sounds tentative. You can ask for a clue or edit it before pressing Ask.';
+  function decidingTransfer(input) {
+    return transfer && !methodRound && !topicChoices && window.studioWrittenReply.transferAnswerDraft(transfer,input);
+  }
   window.studioReplyDraft = input => {
     if (quantityTask) {
       const request = quantityRequest(input);
       if (request) return {request:request === 'hint' ? 'Give me a clue' : 'Show the working'};
       return {practiceDraft:quantityDeciding(input) ?
-        'Your draft sounds tentative. You can ask for a clue or edit it before pressing Ask.' :
+        tentativeDraft :
         'Check the number and any unit before pressing Ask.'};
     }
     if (computingTalk) {
@@ -15975,6 +15979,7 @@ const studioBoard = (() => {
     }
     const inquiryAction = lessonInquiryAction(input);
     if (inquiryAction) return {choice:'',request:inquiryAction[0]};
+    if (decidingTransfer(input)) return {practiceDraft:tentativeDraft};
     const lessonHelp = currentLessonInquiry(input);
     if (lessonHelp?.practiceDraft) return {practiceDraft:lessonHelp.practiceDraft};
     if (lessonHelp) return {choice:'',request:lessonHelp.example ? 'Try a smaller algebra example' :
@@ -17445,7 +17450,7 @@ const studioBoard = (() => {
       question.value = '';
       return inquiryAction[1]();
     }
-    if (transfer && !methodRound && !topicChoices && window.studioWrittenReply.transferAnswerDraft(transfer,input)) {
+    if (decidingTransfer(input)) {
       question.focus();
       clearTimeout(teacherAnnouncementTimer);
       // Let the screen reader announce the editable field before updating its status.

@@ -285,6 +285,12 @@ The check in `tools/check-number-dialogue.py` passed in both rebuilt offline dow
 
 Orca 51.2 with Chromium 156 announced the England money guidance after focus returned to the existing draft. All 252 Node tests passed.
 
+### Previewing a spoken proposal
+
+The microphone preview now flags a tentative result before **Add to question**. The draft remains editable. Adding it copies the words to the answer field and **Ask** is still a separate action.
+
+In Chromium, the packaged local speech server synthesised two inputs with Kokoro and transcribed them with Whisper Tiny. Robin’s England input returned “I think it is 33 pens.” Maya’s California input returned “I got 12 inches. Is that right?” The earlier `b6abbc2` archive showed neither preview. The updated archive showed both, allowed edits, and retained the question and review schedule through Add and Ask. A definite answer and correct method then earned the three-day review interval. The browser’s only POST requests went to local transcription. Repeat with `python3 tools/check-transfer-speech.py --port PORT`. This run used synthetic microphone audio. Physical listening and natural learner speech remain open.
+
 ## Teacher conversations and optional review · 15 December 2026
 
 On 5aa231a, a correct typed answer to the first England money question created no record with review enabled. The teacher now updates the same local plan as the lesson buttons. Recognised wrong answers and failed method choices shorten the gap to one day. A new numerical transfer result needs a matching method choice to start an independent three-day gap. Only delayed recall can extend an existing interval. A card already due stays due, with its current question variant.

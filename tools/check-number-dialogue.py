@@ -79,6 +79,8 @@ with sync_playwright() as pw:
             if title=='Change from a pound':
                 drafts.append('I think it is 33 pens')
             for draft in drafts:
+                preview = page.evaluate('value=>studioReplyDraft(value)',draft)
+                assert 'Your draft sounds tentative' in preview['practiceDraft'] and not preview.get('choice')
                 submit(draft)
                 assert answer.inner_text()==coach['transfer'],(title,teacher,draft,answer.inner_text())
                 assert field.input_value()==draft and field.evaluate('el=>el===document.activeElement')
