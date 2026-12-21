@@ -1,5 +1,7 @@
 # Android rehearsals
 
+The `d8385a8` rehearsal reproduces the unsigned packages, tests story pause and resume, and exercises the updated England hinge and California protractor follow-ups in the installed offline classroom. [Updated story and geometry rehearsal](story-practice-d8385a8.md)
+
 The `59d75f2` rehearsal reproduces the unsigned packages and checks Robin’s two regional story recordings from a chosen passage, both primary geometry activities and the California workbook exported through Android’s print service. [Story, geometry and release evidence](story-geometry-59d75f2.md)
 
 The `bfbd5f2` rehearsal reproduces the unsigned packages and runs the fraction transfer exercise and workbook export inside the offline Android app. [Fraction transfer and release evidence](fraction-transfer-bfbd5f2.md)
