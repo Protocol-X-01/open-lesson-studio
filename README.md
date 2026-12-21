@@ -76,7 +76,7 @@ Choose **Talk to my teacher about this lesson** and **Check my method** to test 
 
 ## Licence
 
-The original Open Lesson Studio software is licensed under the [Apache License, Version 2.0](LICENSE). This covers the original application logic, styles, interface templates, build tools and tests.
+The original Open Lesson Studio software is covered by the [license terms in LICENSE](LICENSE). This covers the original application logic, styles, interface templates, build tools and tests.
 
 The licence excludes the educational material, including lessons, exercises, books and translations, and the artwork, recordings, voices, teacher characters and branding. No additional rights to those materials are granted here. Third-party components retain their own terms. The HTML classroom, archives and native apps combine software with other materials, so this licence covers only the original software within them.
 

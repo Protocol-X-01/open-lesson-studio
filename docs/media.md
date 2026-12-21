@@ -1,6 +1,6 @@
 # Media and distribution review · 16 December 2026
 
-The [software licence](../LICENSE), [scope notice](../NOTICE) and [media credits](../MEDIA-NOTICES.txt) appear in the offline classroom footer and both ZIPs. Only the original software is offered under Apache-2.0. Free access to learning materials does not establish permission to redistribute them.
+The [software licence](../LICENSE), [scope notice](../NOTICE) and [media credits](../MEDIA-NOTICES.txt) appear in the offline classroom footer and both ZIPs. Only the original software is covered by the licence terms in LICENSE. Free access to learning materials does not establish permission to redistribute them.
 
 ## Browser rights review for the primary data courses
 
