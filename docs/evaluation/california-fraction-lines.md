@@ -8,6 +8,12 @@ The two browser ZIPs passed a Chromium check at 320 CSS pixels with networking d
 
 In both ZIPs, the automated review check saved a fixture notebook and reloaded the classroom on several simulated local dates. The three lessons each offered a fresh question on days 1, 4 and 11, withheld review on day 3, and moved to a 14-day interval after the third reasoned response. The fixture seeded practice history to exercise scheduling, persistence and review feedback. Independent learner outcomes and physical-device behavior on this revision remain open. [Learner cards and observer key](california-fraction-lines-pilot.md)
 
+## Screen reader and reflow checks
+
+Orca 51.2 with Chromium 156 requested speech for all three trace buttons and their updated distances after Enter. In the same classroom visit it requested the comparison for 3/6 and 4/8, then the open-ended hint after a second question. Both downloads passed offline. The browser also exposed the number-line table and marker cells. Run `FRACTION_LINES_ORCA=1 bash tools/check-orca.sh PATH_TO_EXTRACTED_HTML` with the screen reader test dependencies. This test uses a private display and checks Orca’s speech requests with audio muted. [Screen reader test dependencies](accessibility.md#screen-reader)
+
+In both downloads from classroom revision `be4963e`, the labelled ticks fit without overlapping at 320 CSS pixels and at 200% CSS zoom in a 640-pixel viewport. An axe-core 4.14.1 scan of the three diagrams and the teacher’s hint found zero violations in the applicable WCAG 2.x A and AA rules it ran in those states. TalkBack, VoiceOver and physical touch behavior for this lesson sequence still need device checks.
+
 ## Local tutor replay
 
 Sixteen synthetic questions were replayed through the spoken classroom API using local Qwen 2.5 1.5B Q4_K_M. The `ac56370` run returned three generic fallback hints and five generic self-check prompts in place of direct fraction comparisons. On a question about halves of 8-inch and 12-inch strips, the model gave the correct measurements and then incorrectly said one strip was half the length of the other. [Ollama runtime](https://github.com/ollama/ollama/releases/tag/v0.34.0) · [llama.cpp CPU runner](https://github.com/ggml-org/llama.cpp/releases/tag/b13304)

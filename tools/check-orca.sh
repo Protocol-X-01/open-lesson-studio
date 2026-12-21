@@ -135,10 +135,11 @@ with sync_playwright() as pw:
     tutor_recovery = os.environ.get("TUTOR_RECOVERY_ORCA") == "1"
     worked_review = os.environ.get("WORKED_REVIEW_ORCA") == "1"
     clarify_question = os.environ.get("CLARIFY_QUESTION_ORCA") == "1"
+    fraction_lines = os.environ.get("FRACTION_LINES_ORCA") == "1"
     if (clarify_question or worked_review or reflection or computing_questions or computing_examples or science_examples or
             primary_examples or energy_examples or choice_examples or first_science or measurement_models or
             teacher_approaches or cart_runs or sound_path or evidence_reviews or delayed_quantities or upper_predictions or
-            probability or tutor_recovery) and not port:
+            probability or tutor_recovery or fraction_lines) and not port:
         page.context.set_offline(True)
     if tutor_recovery:
         origin = "http://127.0.0.1:4178/"
@@ -192,6 +193,61 @@ with sync_playwright() as pw:
                 key("Return")
                 return label
         raise AssertionError(text)
+
+    if fraction_lines:
+        from playwright.sync_api import expect
+
+        page.bring_to_front()
+        page.click("#welcome-skip")
+        page.locator("#school-courses summary").first.click()
+        for field, label in [
+            ("course-path", "US · California standards"),
+            ("course-stage", "Grade 3"),
+            ("course-subject", "Mathematics"),
+            ("course-picker", "Mark a park trail"),
+        ]:
+            page.select_option("#" + field, label=label)
+            # Let Orca process the native selection before opening the next menu.
+            sleep(1.4)
+
+        figure = page.locator("#course-figure")
+        for index, (marker, distance, whole) in enumerate([
+            ("A", "1 step", 4), ("T", "4 equal steps", 6), ("Q", "4 equal steps", 8),
+        ]):
+            page.locator("#course-steps button").nth(index).click()
+            sleep(1)
+            table = figure.get_by_role("table")
+            expect(table.get_by_role("columnheader", name="Equal steps from 0")).to_have_count(1)
+            expect(table.get_by_role("cell", name=marker, exact=True)).to_have_count(1)
+            trace = figure.get_by_role("button", name="Trace to " + marker, exact=True)
+            start = len(announcements())
+            trace.focus()
+            wait_for_speech("Trace to " + marker, start)
+            start = len(announcements())
+            key("Return")
+            expect(trace).to_be_focused()
+            status = f"Marker {marker} is {distance} from 0. The whole line has {whole} equal steps."
+            wait_for_speech(status, start)
+            print(status, flush=True)
+
+        page.click("#course-discuss")
+        for question, answer in [
+            ("Are 3/6 and 4/8 equal on this number line?",
+             "They land at the same point. Each fraction reaches halfway along the same whole."),
+            ("Give me a clue: Are 3/6 and 4/8 equal?",
+             "How could you mark both fractions from zero on two lines with the same whole?"),
+        ]:
+            page.fill("#tutor-question", question)
+            start = len(announcements())
+            page.locator("#ask-tutor").focus()
+            wait_for_speech("Ask Maya", start)
+            start = len(announcements())
+            key("Return")
+            expect(page.locator("#tutor-answer")).to_have_text(answer)
+            wait_for_speech(answer, start)
+            print(answer, flush=True)
+        browser.close()
+        raise SystemExit(0)
 
     if tutor_recovery:
         page.click("#welcome-skip")
