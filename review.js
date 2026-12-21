@@ -346,6 +346,7 @@
     const {reasoning} = card;
     function offer(options, choose, extra, fixedOrder = false) {
       choices.replaceChildren();
+      const physicalPractice = choices.dataset.example && /^(?:england-ks4-circuits|us-hs-momentum)$/.test(course.id);
       for (let i = options.length - 1; !fixedOrder && i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
         [options[i], options[j]] = [options[j], options[i]];
@@ -358,8 +359,11 @@
         button.textContent = option;
         button.dataset.number = String(choices.childElementCount + 1);
         const readQuantity = card.readQuantities && /^\d/.test(option);
-        const reading = lesson.checkpoint || readQuantity ?
-          window.studioWrittenReply.readReviewChoice(option,card.readDigits && !extra) : option;
+        let reading = option;
+        if (physicalPractice) reading = window.studioWrittenReply.readPhysicalPracticeChoice(option,course.path !== 'us');
+        else if (lesson.checkpoint || readQuantity) {
+          reading = window.studioWrittenReply.readReviewChoice(option,card.readDigits && !extra);
+        }
         button.setAttribute('aria-label', 'Option ' + button.dataset.number + '. ' + reading);
         button.addEventListener('click', () => {
           if (button.disabled || button.parentNode !== choices) return;

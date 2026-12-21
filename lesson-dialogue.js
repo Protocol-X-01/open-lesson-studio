@@ -2325,6 +2325,26 @@ writtenReply.energyChoiceMatches = (label, transcript) => {
   return [true,false].some(british =>
     writtenReply.scienceChoiceMatches(reading(label,british),reading(transcript,british)));
 };
+function physicalPracticeReading(text, british = true) {
+  const metres = british ? 'metres' : 'meters';
+  return text
+    .replace(/[+＋](?=\d)/g,'positive ').replace(/[−-](?=\d)/g,'negative ')
+    .replace(/(\d)(?=(?:a|v|Ω|amps?|amperes?|volts?|ohms?)\s*[.!]?\s*$)/gi,'$1 ')
+    .replace(/\b(?:kg m\/s|kilograms? met(?:re|er)s? per second)\b/gi,'kilogram '+metres+' per second')
+    .replace(/\b(?:m\/s|met(?:re|er)s? per second)\b/gi,metres+' per second')
+    .replace(/\b(?:a|amps?|amperes?)\b(?=[.!]?\s*$)/gi,'amperes')
+    .replace(/\b(?:v|volts?)\b(?=[.!]?\s*$)/gi,'volts')
+    .replace(/(?:Ω|\bohms?\b)(?=[.!]?\s*$)/gi,'ohms')
+    .replace(/\b\d{1,3}(?:\.\d+)?\b/g, value=>decimalWords(value,british));
+}
+writtenReply.readPhysicalPracticeChoice = physicalPracticeReading;
+writtenReply.physicalPracticeChoiceMatches = (label, transcript) => {
+  const normalize = text => text.replace(/\boverlapped\b/gi,'overlap')
+    .replace(/\bplus\b/gi,'positive').replace(/\bminus\b/gi,'negative');
+  return [true,false].some(british=>writtenReply.scienceChoiceMatches(
+    physicalPracticeReading(label,british),
+    normalize(physicalPracticeReading(transcript,british))));
+};
 writtenReply.reviewChoiceMatches = (label,words) => {
   const key = text => text.trim().replace(/[.!?]+$/,'').replace(/\s+/g,' ')
     .replace(/(^| )([A-Za-z]+)$/g, (_,space,unit) => space + (reviewUnits.get(unit) || unit))

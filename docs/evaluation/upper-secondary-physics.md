@@ -16,6 +16,16 @@ The two tested downloads match classroom source `b4273ad`. Compared with the fro
 
 The private pilot pack gives learners two readings to compare on every card. It separates four reasoning skills and tracks before, immediate and delayed attempts by build, form and route. The results so far come from automated rehearsals. [Pilot instructions and observer key](upper-secondary-physics-pilot.md) · [Learner cards](upper-secondary-physics-cards.md)
 
+## Guided examples during delayed review
+
+All 18 review questions across the two courses now give learners a different example while they work on their reason. England’s examples cover series and parallel circuits, fixed-resistance predictions and measurement bounds. California’s examples cover signed momentum, joined carts and comparisons with uncertainty or an outside impulse. Each uses new quantities or evidence. The worked explanation appears after a learner chooses an option or asks to see why.
+
+Choose **Try a different example · review again tomorrow** to get help. The classroom retains the original written reason and schedules one review for the next day. Finishing the example returns to the original question. A review completed independently still follows its existing rotation and interval.
+
+Both extracted downloads passed 18 independent review checks on simulated days 1, 4 and 11, and all 18 guided examples across the eight teachers at 320 CSS pixels. The guided checks covered correct, mistaken and uncertain choices, keyboard focus, return to the original draft and one saved rotation for tomorrow. The two downloads reproduced byte for byte on the same host. All 2,232 standalone recordings match the previous candidate.
+
+Three synthetic microphone inputs in the packaged local classroom passed through Kokoro and Whisper Tiny. The British-English recording of “They overlap” returned “They overlapped,” and “One point one amps” returned “1.1A.” Both previews matched the intended choice. The American-English input “The ranges can agree” also matched. Each choice required confirmation, preserved the original draft and kept the saved interval. Physical microphones, pronunciation quality and independent learner outcomes remain open.
+
 ## Repeat a comparison
 
 The final lesson in each course now has an offline investigation with four example trials and a blank table in the printable workbook. In England, ask why the reference resistor helps. In California, ask why the collision is repeated with the brake off. Each teacher offers a different question about evidence or controls. Learners can hear two of those questions in sequence and return to their original method choice.

@@ -761,7 +761,54 @@ test('guided examples use distinct problems and withhold all three review keys',
       }
     }
   }
-  assert.equal(prompts.size,279);
+  assert.equal(prompts.size,297);
+});
+
+test('upper-secondary physics guided examples respect circuit models and signed momentum', async () => {
+  const {readLibrary} = await import('./library-data.mjs');
+  const {physicalPracticeChoiceMatches,readPhysicalPracticeChoice} = createRequire(import.meta.url)('./lesson-dialogue.js');
+  const series = (voltage, ...resistors) => voltage / resistors.reduce((total, value) => total + value, 0);
+  const total = (...momenta) => momenta.reduce((sum, value) => sum + value, 0);
+  const overlap = (first, second, firstBound, secondBound) =>
+    Math.abs(first - second) <= firstBound + secondBound;
+  const expected = {
+    'england-ks4-circuits': [
+      series(18,2,7)+' amps', (2+3)+' volts', (15/3-2)+' ohms',
+      (0.4+0.7)+' A', (1.8-0.6).toFixed(1)+' A', '12 volts',
+      4/0.4>2/0.25 ? 'It rises' : 'It falls',
+      (0.15*9/3).toFixed(2)+' A',
+      overlap(0.6,0.65,0.04,0.02) ? 'They overlap' : 'They are separate'
+    ],
+    'us-hs-momentum': [
+      '+'+total(9,-4)+' kg m/s', 4*3===6*2 ? 'Neither direction' : 'East has more',
+      'Negative five becomes positive five', (18/6)+' m/s',
+      Math.abs(total(5,-9)/2)+' m/s in the negative direction',
+      'Momentum only',
+      overlap(7.5,7.2,0.2,0.2) ? 'The ranges can agree' : 'The ranges cannot agree',
+      'Friction from the track', 'Use the same starting speeds'
+    ]
+  };
+  for (const course of (await readLibrary()).courses.filter(item=>Object.hasOwn(expected,item.id))) {
+    const examples = course.lessons.flatMap(({review})=>[review,review.alternate,review.extension].map(card=>card.example));
+    assert.deepEqual(examples.map(example=>example.answer), expected[course.id]);
+    for (const {answer,alternative} of examples) {
+      const options = [answer,alternative];
+      for (const option of options) {
+        const words = readPhysicalPracticeChoice(option,course.path !== 'us');
+        assert.deepEqual(options.filter(label=>physicalPracticeChoiceMatches(label,words)),[option]);
+        assert.ok(!options.some(label=>physicalPracticeChoiceMatches(label,'not '+words)));
+        assert.ok(!options.some(label=>physicalPracticeChoiceMatches(label,words+' or '+readPhysicalPracticeChoice(answer))));
+      }
+    }
+  }
+  assert.ok(physicalPracticeChoiceMatches('They overlap','They overlapped.'));
+  assert.ok(physicalPracticeChoiceMatches('1.1 A','One point one amps.'));
+  assert.ok(physicalPracticeChoiceMatches('1.1 A','1.1A'));
+  assert.ok(physicalPracticeChoiceMatches('+5 kg m/s','Plus five kilogram meters per second.'));
+  assert.ok(!physicalPracticeChoiceMatches('+5 kg m/s','Five kilogram meters per second.'));
+  assert.ok(!physicalPracticeChoiceMatches('+5 kg m/s','Minus five kilogram meters per second.'));
+  assert.ok(!physicalPracticeChoiceMatches('1.1 A','One point one volts.'));
+  assert.ok(!physicalPracticeChoiceMatches('1.1 A','1.1V'));
 });
 
 test('regional maths guided keys agree with the independent calculations for each review', async () => {

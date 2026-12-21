@@ -74,6 +74,8 @@
     const quantities = id('review-options').hasAttribute('data-review-quantities');
     const science = /^(england|us)-ks[23]-science$/.test(id('review-options').dataset.course);
     const energy = /^(england|us)-ks4-science$/.test(id('review-options').dataset.course);
+    const physicalPractice = id('review-options').dataset.example &&
+      /^(?:england-ks4-circuits|us-hs-momentum)$/.test(id('review-options').dataset.course);
     const scaleRate = /^(england|us)-ks[34]-mathematics$/.test(id('review-options').dataset.course);
     const computingExample = id('review-options').dataset.example &&
       /^(england|us)-ks2-computing$/.test(id('review-options').dataset.course);
@@ -86,6 +88,7 @@
         return window.studioWrittenReply.scaleRateChoiceMatches(button.textContent,value);
       if (science) return window.studioWrittenReply.scienceChoiceMatches(button.textContent,value);
       if (energy) return window.studioWrittenReply.energyChoiceMatches(button.textContent,value);
+      if (physicalPractice) return window.studioWrittenReply.physicalPracticeChoiceMatches(button.textContent,value);
       if (id('review-options').dataset.course==='us-ks3-computing' &&
           window.studioWrittenReply.chartChoiceMatches(button.textContent,value)) return true;
       // Keep binary codes as fixed-width patterns. Only whole decimal counts

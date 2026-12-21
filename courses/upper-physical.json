@@ -152,6 +152,14 @@
                   "The larger resistor always carries more current"
                 ]
               }
+            },
+            "example": {
+              "prompt": "A simulator sends 0.5 A through two resistors in one loop. Their voltage drops are 2 V and 3 V. What is the supply voltage?",
+              "answer": "5 volts",
+              "alternative": "3 volts",
+              "confirm": "You counted both drops around the loop.",
+              "retry": "Taking only the larger drop leaves part of the loop unaccounted for.",
+              "explain": "The supply provides the energy per unit charge lost across both resistors. Add 2 V and 3 V."
             }
           },
           "extension": {
@@ -180,7 +188,23 @@
                   "Divide the supply voltage by the unknown alone"
                 ]
               }
+            },
+            "example": {
+              "prompt": "An ideal 15 V supply pushes 3 A round a loop with a 2 Ω resistor and one unknown resistor. What is the unknown resistance?",
+              "answer": "3 ohms",
+              "alternative": "5 ohms",
+              "confirm": "You found the whole loop’s resistance first.",
+              "retry": "The first division gives the total resistance, which includes the known resistor.",
+              "explain": "Divide 15 V by 3 A to get 5 Ω for the loop. Remove the known 2 Ω from that total."
             }
+          },
+          "example": {
+            "prompt": "In a model pump circuit, 2 Ω and 7 Ω are in series across an ideal 18 V supply. What current does the supply deliver?",
+            "answer": "2 amps",
+            "alternative": "9 amps",
+            "confirm": "You used the resistance of both components.",
+            "retry": "Using only the smaller resistance leaves out a component the same current passes through.",
+            "explain": "The series resistance is 2 + 7 = 9 Ω. Divide 18 V by 9 Ω."
           }
         },
         "alignment": {
@@ -330,6 +354,14 @@
                   "Current must have the same value in each branch"
                 ]
               }
+            },
+            "example": {
+              "prompt": "A junction receives 1.8 A. One of two outgoing paths carries 0.6 A. How much leaves along the other path?",
+              "answer": "1.2 A",
+              "alternative": "0.6 A",
+              "confirm": "You allowed for different amounts taking each path.",
+              "retry": "Equal branch currents would account for only part of the incoming flow.",
+              "explain": "In steady operation, the two outgoing currents must add to 1.8 A. Subtract the known 0.6 A."
             }
           },
           "extension": {
@@ -358,7 +390,23 @@
                   "The open branch redirects all of its old current into it"
                 ]
               }
+            },
+            "example": {
+              "prompt": "An ideal supply holds two parallel branches at 12 V. One branch opens. The intact branch has a 6 Ω resistor. What voltage is across that resistor now?",
+              "answer": "12 volts",
+              "alternative": "6 volts",
+              "confirm": "You kept the ideal supply’s voltage across the intact path.",
+              "retry": "The branch did not have half the supply voltage before it opened, and the remaining resistor still connects to both supply terminals.",
+              "explain": "The intact branch spans the same terminals as before. The ideal supply holds the difference at 12 V."
             }
+          },
+          "example": {
+            "prompt": "Two parallel loads draw 0.4 A and 0.7 A from an ideal supply. What does an ammeter before the split read?",
+            "answer": "1.1 A",
+            "alternative": "0.3 A",
+            "confirm": "You counted both outgoing currents.",
+            "retry": "The difference compares the branches. The supply must feed both of them.",
+            "explain": "Both branch currents leave the junction. Add 0.4 A and 0.7 A to get what enters."
           }
         },
         "alignment": {
@@ -569,6 +617,14 @@
                   "The current through the component"
                 ]
               }
+            },
+            "example": {
+              "prompt": "A sensor model assumes fixed resistance. The current is 0.15 A at 3 V. What does that model predict at 9 V?",
+              "answer": "0.45 A",
+              "alternative": "0.15 A",
+              "confirm": "You scaled current with voltage.",
+              "retry": "Fixed resistance does not keep the current fixed when the voltage changes.",
+              "explain": "The new voltage is three times as large. For the same resistance, the current is three times 0.15 A."
             }
           },
           "extension": {
@@ -597,7 +653,23 @@
                   "A fixed model predicts any nearby current exactly"
                 ]
               }
+            },
+            "example": {
+              "prompt": "A simulator predicts 0.60 A with a bound of ±0.04 A. The meter shows 0.65 A with a bound of ±0.02 A. Do the possible current ranges overlap?",
+              "answer": "They overlap",
+              "alternative": "They are separate",
+              "confirm": "You allowed for both bounds.",
+              "retry": "The displayed values are apart, but the uncertainty ranges extend on both sides of those values.",
+              "explain": "The first range goes from 0.56 to 0.64 A. The second goes from 0.63 to 0.67 A. Both include 0.63 to 0.64 A."
             }
+          },
+          "example": {
+            "prompt": "A lamp draws 0.25 A at 2 V and 0.40 A at 4 V. What happens to its resistance between the readings?",
+            "answer": "It rises",
+            "alternative": "It falls",
+            "confirm": "You compared the two voltage-to-current ratios.",
+            "retry": "A larger current alone does not show how resistance changed because the voltage also changed.",
+            "explain": "The first ratio is 2 ÷ 0.25 = 8 Ω. The second is 4 ÷ 0.40 = 10 Ω."
           }
         },
         "alignment": {
@@ -761,6 +833,14 @@
                   "Both carts have zero speed in the chosen frame"
                 ]
               }
+            },
+            "example": {
+              "prompt": "A 4 kg cart moves east at 3 m/s. A 6 kg cart moves west at 2 m/s. Which direction has the larger momentum magnitude?",
+              "answer": "Neither direction",
+              "alternative": "East has more",
+              "confirm": "You compared mass times speed for each cart.",
+              "retry": "The faster cart also has less mass. Speed alone does not settle the comparison.",
+              "explain": "Both products equal 12 kg m/s. The directions oppose one another, so the signed terms cancel."
             }
           },
           "extension": {
@@ -789,7 +869,23 @@
                   "The numerical sign of the total"
                 ]
               }
+            },
+            "example": {
+              "prompt": "Take north as positive. A cart has momentum 5 kg m/s south. How does its number change if you now take south as positive?",
+              "answer": "Negative five becomes positive five",
+              "alternative": "Positive five becomes negative five",
+              "confirm": "You changed the sign convention and kept the same motion.",
+              "retry": "Check which way counts as positive before and after changing the convention.",
+              "explain": "South starts opposite the positive direction and ends in it. The magnitude remains 5."
             }
+          },
+          "example": {
+            "prompt": "Two skaters have momenta of +9 and −4 kg m/s along one line. What is their total in that sign convention?",
+            "answer": "+5 kg m/s",
+            "alternative": "+13 kg m/s",
+            "confirm": "You accounted for the motion in opposite directions.",
+            "retry": "Adding magnitudes counts both skaters as moving in the same direction.",
+            "explain": "Add +9 to −4. The first term has greater magnitude, so the sum is +5 kg m/s."
           }
         },
         "alignment": {
@@ -939,6 +1035,14 @@
                   "Its mass is negative"
                 ]
               }
+            },
+            "example": {
+              "prompt": "Two carts stick together. They have momenta of +5 and −9 kg m/s before contact, and their combined mass is 2 kg. With negligible outside impulse, what is their joined velocity?",
+              "answer": "2 m/s in the negative direction",
+              "alternative": "2 m/s in the positive direction",
+              "confirm": "You kept the sign when dividing by the joined mass.",
+              "retry": "Check the direction of the net momentum before using the total mass.",
+              "explain": "The total is +5 − 9 = −4 kg m/s. Divide by 2 kg, a positive number, so the velocity stays negative."
             }
           },
           "extension": {
@@ -967,7 +1071,23 @@
                   "Yes, any conserved momentum conserves kinetic energy"
                 ]
               }
+            },
+            "example": {
+              "prompt": "Two carts join. An audit gives 8 kg m/s of total momentum before and after. The kinetic energies are 16 J before and 8 J after. Which quantity is unchanged?",
+              "answer": "Momentum only",
+              "alternative": "Both quantities",
+              "confirm": "You checked the two totals separately.",
+              "retry": "Agreement of momentum totals does not guarantee agreement of kinetic energy totals.",
+              "explain": "The momentum values match. The kinetic energies differ by 8 J. Energy can move into heating and deformation when the carts stick."
             }
+          },
+          "example": {
+            "prompt": "A moving trolley has momentum 18 kg m/s and sticks to a trolley at rest. Together they have mass 6 kg. With negligible outside impulse, what speed do they share?",
+            "answer": "3 m/s",
+            "alternative": "18 m/s",
+            "confirm": "You divided the total momentum by the joined mass.",
+            "retry": "The momentum number is the product of mass and speed. It cannot be used as the speed.",
+            "explain": "The system has 18 kg m/s after contact. Divide by the joined 6 kg."
           }
         },
         "alignment": {
@@ -1177,6 +1297,14 @@
                   "One cart pushing on the other inside the system"
                 ]
               }
+            },
+            "example": {
+              "prompt": "A two-cart system loses 6 kg m/s along a track. In the model, each cart’s push on the other is internal. What could provide the system’s net impulse?",
+              "answer": "Friction from the track",
+              "alternative": "Contact between the carts",
+              "confirm": "You identified an interaction that crosses the system boundary.",
+              "retry": "The carts can exchange momentum, but their pushes on each other balance in the system total.",
+              "explain": "The track lies outside the chosen system. A force from it over time can change the total momentum of both carts."
             }
           },
           "extension": {
@@ -1205,7 +1333,23 @@
                   "To make both carts have the same velocity at all times"
                 ]
               }
+            },
+            "example": {
+              "prompt": "A detector reports less momentum on rough track than on smooth track. The rough-track tests always use a different starting speed. What change would make the comparison fairer?",
+              "answer": "Use the same starting speeds",
+              "alternative": "Keep the speeds different",
+              "confirm": "You chose to vary the surface while holding the starting conditions steady.",
+              "retry": "Changing both the surface and the launch speed makes it harder to tell which mattered.",
+              "explain": "Compare repeated rough and smooth trials with the same carts and matched launches. A difference can then be tested against measurement uncertainty."
             }
+          },
+          "example": {
+            "prompt": "Before a collision, a system has +7.5 kg m/s with a bound of ±0.2. Afterwards it has +7.2 kg m/s with a bound of ±0.2. Can these readings fit an unchanged total?",
+            "answer": "The ranges can agree",
+            "alternative": "The ranges cannot agree",
+            "confirm": "You compared the possible totals on both readings.",
+            "retry": "The displayed gap is bigger than one bound, but each reading has its own bound.",
+            "explain": "The first interval is 7.3 to 7.7. The second is 7.0 to 7.4. The interval from 7.3 to 7.4 fits both."
           }
         },
         "alignment": {

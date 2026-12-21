@@ -131,13 +131,14 @@ with sync_playwright() as pw:
             if written:
                 page.check('#review-first')
             choose(card['answer'])
-            if variant==0 and 'example' in card:
+            try_example = variant==0 and 'example' in card and not args.upper_physical
+            if try_example:
                 if written:
                     page.fill('#review-writing','private observation')
                 page.click('#review-example')
                 choose(card['example']['answer'])
             if written:
-                if 'example' in card:
+                if try_example:
                     assert page.input_value('#review-writing')=='private observation'
                 reason = card['reasoning']
                 page.fill('#review-writing',reason['wording']['answer'][0] if card.get('readQuantities') else reason['answer'])
@@ -150,6 +151,59 @@ with sync_playwright() as pw:
         assert page.is_hidden('#review-start')
         save()
         print('Day',offset,'verified',count,'questions and a gap of',gap,flush=True)
+    if args.upper_physical:
+        page.clock.set_fixed_time(today+timedelta(days=30))
+        page.reload()
+        draft = page.locator('#review-writing')
+        clue = page.locator('#review-clue')
+        example_button = page.locator('#review-example')
+        teachers = page.locator('#teachers [data-teacher]').evaluate_all('buttons=>buttons.map(button=>button.dataset.teacher)')
+        assert len(teachers) == 8
+        tested = 0
+        for key,group in cards.items():
+            for variant,card in enumerate(group):
+                teacher = teachers[tested % len(teachers)]
+                page.locator('#choose-teacher').press('Enter')
+                page.locator(f'#teachers [data-teacher={teacher}]').press('Enter')
+                page.evaluate('records=>studioReview.restore({version:1,records})',
+                              {key:{'due':day+30,'gap':7,'variant':variant}})
+                if not page.locator('#review-list').evaluate('list=>list.open'):
+                    open_reviews()
+                page.locator('#review-start').press('Enter')
+                page.check('#review-first')
+                choose(card['answer'])
+                draft.fill('private observation')
+                example = card['example']
+                example_button.press('Enter')
+                assert clue.evaluate('element=>element===document.activeElement')
+                assert clue.inner_text() == teacher+' · Different example. '+example['prompt']
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+                assert card['explanation'] not in clue.inner_text()
+                supported = page.evaluate('studioReview.snapshot()')
+                row = supported['records'][key]
+                assert row == {'due':day+31,'gap':1,**({'variant':variant+1} if variant<2 else {})}
+                selected = [example['answer'],example['alternative'],"I’m not sure. Show me why."][variant]
+                choose(selected)
+                branch = [example['confirm'],example['retry'],'Let’s work it out.'][variant]
+                assert branch in clue.inner_text() and example['explain'] in clue.inner_text()
+                assert card['explanation'] not in clue.inner_text() and not page.inner_text('#review-feedback')
+                assert draft.input_value() == 'private observation' and draft.is_visible()
+                assert example_button.is_hidden() and page.evaluate('studioReview.snapshot()') == supported
+                draft.fill(card['reasoning']['answer'])
+                page.locator('#review-explain button[type=submit]').press('Enter')
+                feedback = page.inner_text('#review-feedback')
+                assert card['explanation'] in feedback and 'tomorrow' in feedback
+                assert draft.input_value() == '' and page.evaluate('studioReview.snapshot()') == supported
+                tested += 1
+        assert tested == 18
+        save()
+        page.clock.set_fixed_time(today+timedelta(days=31))
+        page.reload()
+        open_reviews()
+        page.locator('#review-start').press('Enter')
+        assert page.inner_text('#review-prompt') == cards[key][0]['prompt']
+        assert draft.input_value() == ''
+        print(tested,'guided examples across all eight teachers restored the draft and recorded support once.',flush=True)
     if args.primary_geometry or args.primary_data:
         page.clock.set_fixed_time(today+timedelta(days=30))
         page.reload()
