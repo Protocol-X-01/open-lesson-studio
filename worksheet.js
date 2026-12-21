@@ -53,6 +53,12 @@
         const response = notes?.[(course.id || course.stage + '/' + course.subject) + '/' + i];
         if (response) add(block,'p','','printed-response').textContent = response;
         add(block,'div','','writing-space');
+        if (unit.linePractice) {
+          add(block,'h2','Build a number line');
+          add(block,'p',unit.linePractice.prompt);
+          add(block,'p','Draw a blank line with 0 and 1 at its ends. Add your own marks.');
+          add(block,'div','','writing-space');
+        }
         if (unit.coach) {
           const {transfer,discussion,reasoningStep} = unit.coach;
           add(block,'h2','Try a new problem');
@@ -90,6 +96,7 @@
         const section = add(guide,'section','');
         add(section,'h2',unit.title);
         add(section,'p',unit.check);
+        if (unit.linePractice) add(section,'p',unit.linePractice.worked);
         if (unit.practical?.worked) {
           add(section,'h3','Check your investigation');
           for (const paragraph of unit.practical.worked) add(section,'p',paragraph);

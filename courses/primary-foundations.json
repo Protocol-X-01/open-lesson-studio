@@ -3668,6 +3668,15 @@
       },
       {
         "title": "Keep the tenths the same size",
+        "linePractice": {
+          "prompt": "On a blank line, show where you land when you start at seven tenths and move back four tenths. How could you check the direction of your jumps?",
+          "spaces": 10,
+          "start": 7,
+          "landing": 3,
+          "partitionHint": "The whole distance from 0 to 1 is still the same. Which part of the word tenths tells you how many equal spaces to make?",
+          "landingHint": "Start at the seventh tick after 0. Move one gap towards 0 for each jump. Count the spaces from 0 to the tick where you stop.",
+          "worked": "Split the line into ten equal spaces. From seven tenths, go back four equal steps: six, five, four, three tenths. Moving forwards four tenths from your landing takes you back to seven tenths."
+        },
         "teach": "A story board is divided into ten equal spaces. Shade two spaces, then shade three more that were empty. Five spaces are now shaded. The size of a space has not changed, so the amount shaded is five tenths.",
         "check": "Five tenths. You shaded five of the same ten equal spaces altogether.",
         "coach": {
@@ -3886,8 +3895,8 @@
         },
         "alignment": {
           "standard": "Year 3 fractions · calculate with the same denominator",
-          "evidence": "Track tenths of the same whole while adding or removing marked parts.",
-          "gap": "Locate tenths on a number line and move forward and back in equal jumps.",
+          "evidence": "Track tenths on a strip, then build a tenths line and take equal steps back from a start marker.",
+          "gap": "Work with tenths beyond 1 and connect them to decimal measures.",
           "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study"
         },
         "inquiries": [
@@ -4783,6 +4792,14 @@
     "lessons": [
       {
         "title": "Make equal steps",
+        "linePractice": {
+          "prompt": "Build a fresh line to show one third of the trail. How will you make sure every part is the same size?",
+          "spaces": 3,
+          "landing": 1,
+          "partitionHint": "Look at the denominator. It tells you how many equal spaces are in the entire trail, including the space before the first inside tick.",
+          "landingHint": "Begin at 0 and count the spaces you cross. Do not count the tick for 0 as a step.",
+          "worked": "Make three equal spaces. Two ticks go between the endpoints. Cross one space from 0 and mark its right endpoint. That is one third."
+        },
         "teach": "For a map of the riverside trail, let 0 be the entrance and 1 be the end of one whole trail. On a practice strip with two equal jumps, the first jump ends at one half. On the trail map with four equal jumps, each jump is one fourth. Count the spaces you cross from 0 to find a landing.",
         "try": "Use the line to find the first quarter of the trail. Which marker names the end of one equal step from 0?",
         "spoken": "Make equal steps. Let zero be the entrance and one be the end of one whole trail. Divide that space into four equal steps. One step has length one fourth. On the practice line, which marker is one step from zero?",
@@ -4790,8 +4807,8 @@
         "alignment": {
           "standard": "3.NF.2.a",
           "source": "https://www2.cde.ca.gov/cacs/id/web/345",
-          "evidence": "Partition one interval into equal steps and locate the first endpoint.",
-          "gap": "Construct equally spaced marks on a blank line and justify the spacing."
+          "evidence": "Choose the partition and locate the unit fraction on a fresh digital line.",
+          "gap": "Draw equally spaced marks by hand and justify the spacing without the digital construction."
         },
         "figure": {
           "kind": "number-line",
@@ -5081,6 +5098,14 @@
       },
       {
         "title": "Locate a trail marker",
+        "linePractice": {
+          "prompt": "A lookout is five eighths of the way along another trail. Build the line and mark the lookout. Why would counting ticks give a different result from counting spaces?",
+          "spaces": 8,
+          "landing": 5,
+          "partitionHint": "The bottom number names the size of every step. Choose the number of equal spaces in the whole line, not the number of inside marks.",
+          "landingHint": "Put your finger on 0 before you count. Say one only when you have crossed the first space and reached the next tick.",
+          "worked": "Partition the new trail into eight equal spaces. Each one is one eighth. Cross five spaces from 0. The endpoint of the fifth space locates five eighths."
+        },
         "teach": "A different trail uses six equal jumps from 0 to 1. Every jump is one sixth. To locate 5/6, take five jumps of 1/6, starting at 0. The fraction is the spot where the fifth jump ends.",
         "try": "Use the trail line to locate 4/6. Which marker is four equal jumps from 0?",
         "spoken": "Locate a trail marker. This trail has six equal jumps from zero to one. Every jump is one sixth. To locate five sixths, start at zero and take five jumps. For the practice question take four jumps. Which letter is at that landing?",
@@ -5089,7 +5114,7 @@
           "standard": "3.NF.2.b",
           "source": "https://www2.cde.ca.gov/cacs/id/web/346",
           "evidence": "Start at zero and count a specified number of unit-fraction steps to an endpoint.",
-          "gap": "Draw a fresh line with only its endpoints and locate a fraction without provided ticks."
+          "gap": "Locate a fraction on a hand-drawn line and justify the spacing as well as the landing."
         },
         "figure": {
           "kind": "number-line",

@@ -1051,6 +1051,8 @@ dialog button { min-width:0; max-width:100%; overflow-wrap:anywhere }
 .fraction-number-line span{display:block;width:1.8rem;transform:translateX(-50%);text-align:center;font-weight:650}
 .fraction-number-line [data-traced] span{color:var(--forest);text-decoration:underline;text-underline-offset:.2em}
 .fraction-number-line [data-traced]::before{width:4px;left:-2px;height:.65rem}
+#line-practice-form :is(input,button){min-height:44px;max-width:100%}
+#line-practice-form button{margin:.25rem .25rem .25rem 0}
 .figure-plot-guide{stroke:currentColor;stroke-width:1.5;stroke-dasharray:4 3}
 .figure-plot-controls{display:flex;flex-wrap:wrap;gap:.5rem;margin-block:.5rem}
 .figure-plot-controls button,.lesson-figure button[aria-expanded]{min-height:44px;color:var(--ink)}

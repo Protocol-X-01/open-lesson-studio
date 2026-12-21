@@ -24,6 +24,12 @@ The classroom’s **Choose teacher** button keeps the learner in the same lesson
 
 In both browser downloads, Orca announced Robin and the same fraction lesson after the keyboard handoff. The draft stayed in the question box.
 
+## Build a fresh line
+
+**Mark a park trail** adds a fresh line for one third and another for five eighths. England’s **Plan a paper gallery** uses the same format for a different task. Learners start at seven tenths and move back four tenths, then check the direction by reversing the move. Each line begins with just 0 and 1. The learner chooses the partition and landing, sees their own marks, and gets a clue for the part that needs another look. A correct check explains both the spacing and endpoint. [California Grade 3 standard](https://www2.cde.ca.gov/cacs/id/web/346) · [England Year 3 mathematics programme](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study#year-3-programme-of-study)
+
+The figures use automatically spaced divisions after learners choose their number of parts. Hand-drawing equal marks, extending the line beyond 1, and constructing equivalence examples remain further work. The digital checks leave the notebook review schedule intact. The printed A4 and Letter workbooks place each new problem in the working pages and its worked explanation in the answer section.
+
 ## Local tutor replay
 
 Sixteen synthetic questions were replayed through the spoken classroom API using local Qwen 2.5 1.5B Q4_K_M. The `ac56370` run returned three generic fallback hints and five generic self-check prompts in place of direct fraction comparisons. On a question about halves of 8-inch and 12-inch strips, the model gave the correct measurements and then incorrectly said one strip was half the length of the other. [Ollama runtime](https://github.com/ollama/ollama/releases/tag/v0.34.0) · [llama.cpp CPU runner](https://github.com/ggml-org/llama.cpp/releases/tag/b13304)

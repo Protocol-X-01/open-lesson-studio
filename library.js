@@ -23,7 +23,7 @@
   const usToggle = id('us-locale');
   const localize = window.studioLocale.localize;
   const stageLabel = code => ({ks1:'Key Stage 1 / US elementary',ks2:'Key Stage 2 / US elementary',ks3:'Key Stage 3 / US middle school',ks4:'Key Stage 4 / US high school'})[code] || stageNames[code];
-  let steps, notes, done, currentStep, paragraph, swapped, guideIndex;
+  let steps, notes, done, currentStep, paragraph, swapped, guideIndex, lineWork;
   let activeRequest;
   const dirty = () => window.studioNotebooks.markDirty();
   function buildStageOptions() {
@@ -1183,7 +1183,7 @@
       return tick;
     });
     panel.append(line);
-    if (!interactive) return;
+    if (!interactive) return line;
     const choices = document.createElement('div');
     choices.className = 'figure-plot-controls';
     choices.setAttribute('role','group');
@@ -1207,6 +1207,75 @@
       choices.append(button);
     }
     panel.append(choices,reading);
+    return line;
+  }
+
+  function renderLinePractice(task) {
+    const panel = id('course-line-practice');
+    const form = id('line-practice-form');
+    const feedback = id('line-practice-feedback');
+    const drawing = id('line-practice-drawing');
+    panel.hidden = !task;
+    panel.open = false;
+    form.oninput = form.onsubmit = form.onreset = null;
+    feedback.textContent = '';
+    drawing.replaceChildren();
+    if (!task) return;
+    id('line-practice-prompt').textContent = localize(task.prompt);
+    const spaces = id('line-practice-spaces'), landing = id('line-practice-landing');
+    const draft = lineWork.get(task) || {spaces:'',landing:'',checked:false};
+    lineWork.set(task,draft);
+    spaces.value = draft.spaces;
+    landing.value = draft.landing;
+
+    function draw() {
+      drawing.replaceChildren();
+      const whole = draft.checked ? spaces.valueAsNumber : 1;
+      const point = draft.checked ? landing.valueAsNumber : -1;
+      const start = draft.checked && whole === task.spaces ? task.start : undefined;
+      const rows = Array.from({length:whole + 1}, (_,i) => [
+        i, i === 0 ? '0' : i === whole ? '1' : i === start && i === point ? 'S/L' :
+          i === start ? 'S' : i === point ? 'L' : '—'
+      ]);
+      const line = renderNumberLine({rows},drawing,false);
+      line.children[point]?.setAttribute('data-traced','');
+      line.children[start]?.setAttribute('data-traced','');
+      const positions = [];
+      if (start !== undefined) positions.push('Start at '+start+' spaces from 0.');
+      if (point >= 0 && point <= whole) positions.push('Landing at '+point+' spaces from 0.');
+      drawing.setAttribute('role','img');
+      drawing.setAttribute('aria-label',draft.checked ?
+        ['Number line with '+whole+(whole === 1 ? ' equal space.' : ' equal spaces.'),...positions].join(' ') :
+        'Blank number line from 0 to 1.');
+    }
+
+    function check() {
+      draw();
+      if (!draft.checked) { feedback.textContent = ''; return; }
+      const parts = spaces.valueAsNumber, point = landing.valueAsNumber;
+      const result = parts !== task.spaces ? task.partitionHint :
+        point > parts ? 'Your landing is beyond 1. Count only the spaces on this line.' :
+          point !== task.landing ? task.landingHint : task.worked;
+      const markers = [parts === task.spaces && task.start !== undefined ? 'S marks your start.' : '',
+        point > 0 && point < parts ? 'L marks your landing.' : ''];
+      feedback.textContent = localize([result,...markers].filter(Boolean).join(' '));
+    }
+    form.oninput = () => {
+      Object.assign(draft,{spaces:spaces.value,landing:landing.value,checked:false});
+      check();
+    };
+    form.onsubmit = event => {
+      event.preventDefault();
+      draft.checked = true;
+      check();
+    };
+    form.onreset = event => {
+      event.preventDefault();
+      spaces.value = landing.value = '';
+      form.oninput();
+      spaces.focus();
+    };
+    check();
   }
 
   function renderFigure(figure, panel = id('course-figure'), {interactive = true} = {}) {
@@ -1443,6 +1512,7 @@
     }));
     renderFrame(lesson.frame);
     renderFigure(lesson.figure);
+    renderLinePractice(lesson.linePractice);
     renderMeasurement(lesson.measurementModel);
     id('course-task').textContent = localize(lesson.try);
     id('course-answer').textContent = localize(lesson.check);
@@ -1563,6 +1633,7 @@
     const data = saved && typeof saved === 'object' ? saved : {};
     window.studioReview.restore(data.reviews);
     steps = Object.create(null); done = Object.create(null); notes = Object.create(null);
+    lineWork = new WeakMap();
     // Older notebooks stored this course under its former stage.
     const oldId = 'maths-ks1-thousand', newId = 'maths-ks2-thousand';
     for (const course of courses) {

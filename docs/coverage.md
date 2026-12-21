@@ -401,7 +401,7 @@ Choose **Check an AI claim** in **Recover a missing weekly multiplier** to make 
 | --- | --- | --- | --- |
 | [Compare one piece](subjects/mathematics.md#course-ks2-plan-a-paper-gallery-lesson-1) | [Year 3 fractions · compare unit fractions](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study) | Compare one equal part from each of two equal lengths and justify a fair comparison. | Compare unit fractions on number lines and explain when differently sized wholes change an everyday comparison. |
 | [Share a collection](subjects/mathematics.md#course-ks2-plan-a-paper-gallery-lesson-2) | [Year 3 fractions · fractions of a set](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study) | Create equal groups and explain which groups are selected. | Find fractions of other amounts with counters and justify how unequal groups would change the result. |
-| [Keep the tenths the same size](subjects/mathematics.md#course-ks2-plan-a-paper-gallery-lesson-3) | [Year 3 fractions · calculate with the same denominator](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study) | Track tenths of the same whole while adding or removing marked parts. | Locate tenths on a number line and move forward and back in equal jumps. |
+| [Keep the tenths the same size](subjects/mathematics.md#course-ks2-plan-a-paper-gallery-lesson-3) | [Year 3 fractions · calculate with the same denominator](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study) | Track tenths on a strip, then build a tenths line and take equal steps back from a start marker. | Work with tenths beyond 1 and connect them to decimal measures. |
 
 ## US · California · Mathematics · Tile a community art room
 
@@ -415,8 +415,8 @@ Choose **Check an AI claim** in **Recover a missing weekly multiplier** to make 
 
 | Lesson | Standard or topic | What to look for | Further practice |
 | --- | --- | --- | --- |
-| [Make equal steps](subjects/mathematics.md#course-ks2-mark-a-park-trail-lesson-1) | [3.NF.2.a](https://www2.cde.ca.gov/cacs/id/web/345) | Partition one interval into equal steps and locate the first endpoint. | Construct equally spaced marks on a blank line and justify the spacing. |
-| [Locate a trail marker](subjects/mathematics.md#course-ks2-mark-a-park-trail-lesson-2) | [3.NF.2.b](https://www2.cde.ca.gov/cacs/id/web/346) | Start at zero and count a specified number of unit-fraction steps to an endpoint. | Draw a fresh line with only its endpoints and locate a fraction without provided ticks. |
+| [Make equal steps](subjects/mathematics.md#course-ks2-mark-a-park-trail-lesson-1) | [3.NF.2.a](https://www2.cde.ca.gov/cacs/id/web/345) | Choose the partition and locate the unit fraction on a fresh digital line. | Draw equally spaced marks by hand and justify the spacing without the digital construction. |
+| [Locate a trail marker](subjects/mathematics.md#course-ks2-mark-a-park-trail-lesson-2) | [3.NF.2.b](https://www2.cde.ca.gov/cacs/id/web/346) | Start at zero and count a specified number of unit-fraction steps to an endpoint. | Locate a fraction on a hand-drawn line and justify the spacing as well as the landing. |
 | [Give one spot two names](subjects/mathematics.md#course-ks2-mark-a-park-trail-lesson-3) | [3.NF.3.a](https://www2.cde.ca.gov/cacs/id/web/347) | Explain two names for the same position on one 0-to-1 interval. | Generate additional equivalent pairs and place them together on a blank line. |
 
 ## England · Science · Explore life under a hedge

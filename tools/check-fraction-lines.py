@@ -130,6 +130,62 @@ with sync_playwright() as pw:
     expect(page.locator('.hero + #teacher-stage')).to_be_visible()
     expect(page.locator('#stage-lesson #guided-check')).to_be_visible()
     expect(page.locator('#tutor-source')).to_be_hidden()
+    page.locator('#stage-close').press('Enter')
+    courses_summary.press('Enter')
+
+    practice = page.locator('#course-line-practice')
+    spaces = practice.get_by_role('spinbutton',name='Equal spaces from 0 to 1')
+    landing = practice.get_by_role('spinbutton',name='Spaces from 0 to your landing')
+    result = practice.get_by_role('status')
+
+    def build_line(wrong_parts, parts, wrong_landing, point, parts_hint, landing_hint, working, start=None):
+        practice.locator('summary').press('Enter')
+        expect(practice.get_by_role('img',name='Blank number line from 0 to 1.')).to_be_visible()
+        expect(spaces).to_have_value('')
+        expect(landing).to_have_value('')
+        spaces.fill(str(wrong_parts))
+        landing.fill(str(wrong_landing))
+        check = practice.get_by_role('button',name='Check my line')
+        check.press('Enter')
+        expect(result).to_contain_text(parts_hint)
+        expect(result).not_to_contain_text(working)
+        spaces.fill(str(parts))
+        expect(result).to_be_empty()
+        check.press('Enter')
+        expect(result).to_contain_text(landing_hint)
+        expect(result).not_to_contain_text(working)
+        landing.fill(str(point))
+        check.press('Enter')
+        expect(result).to_contain_text(working)
+        label = f'Number line with {parts} equal spaces.'
+        if start is not None:
+            label += f' Start at {start} spaces from 0.'
+        expect(practice.get_by_role('img',name=label+f' Landing at {point} spaces from 0.')).to_be_visible()
+        expect(practice.locator('.fraction-number-line > div')).to_have_count(parts+1)
+        assert page.evaluate('studioReview.snapshot().records') == schedule
+
+    choices.nth(0).press('Enter')
+    build_line(4,3,0,1,'Look at the denominator','Begin at 0','Two ticks go between the endpoints')
+    choices.nth(1).press('Enter')
+    build_line(6,8,4,5,'The bottom number','Put your finger on 0','The endpoint of the fifth space')
+    choices.nth(0).press('Enter')
+    practice.locator('summary').press('Enter')
+    expect(spaces).to_have_value('3')
+    expect(landing).to_have_value('1')
+    practice.get_by_role('button',name='Clear my line').press('Enter')
+    expect(spaces).to_be_focused()
+    expect(spaces).to_have_value('')
+    expect(practice.get_by_role('img',name='Blank number line from 0 to 1.')).to_be_visible()
+
+    page.select_option('#course-path','england')
+    page.select_option('#course-stage',label='Year 3')
+    page.select_option('#course-subject','Mathematics')
+    if page.locator('#course-picker').is_visible():
+        page.select_option('#course-picker',label='Plan a paper gallery')
+    expect(page.locator('#course-title')).to_have_text('Plan a paper gallery')
+    choices.nth(2).press('Enter')
+    build_line(8,10,4,3,'The whole distance','Start at the seventh tick','go back four equal steps',start=7)
+    assert page.evaluate('document.documentElement.scrollWidth') <= 320
     assert not errors, errors
-    print('Tracing, recording, review and separate placements for the course and guided teacher passed.')
+    print('Tracing, regional recordings, review, and fresh number-line construction in both curricula passed.')
     browser.close()

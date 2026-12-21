@@ -264,6 +264,21 @@ with sync_playwright() as pw:
         expect(page.locator("#tutor-question")).to_have_value(draft)
         wait_for_speech(context.replace("Maya", "Robin"), start)
         print(context.replace("Maya", "Robin"), flush=True)
+        page.click("#stage-close")
+        page.get_by_role("button", name="2. Locate a trail marker").click()
+        page.locator("#course-line-practice summary").click()
+        page.locator("#line-practice-spaces").fill("8")
+        page.locator("#line-practice-landing").fill("5")
+        start = len(announcements())
+        page.get_by_role("button", name="Check my line", exact=True).focus()
+        wait_for_speech("Check my line", start)
+        start = len(announcements())
+        key("Return")
+        worked = ("Partition the new trail into eight equal spaces. Each one is one eighth. "
+                  "Cross five spaces from 0. The endpoint of the fifth space locates five eighths. "
+                  "L marks your landing.")
+        wait_for_speech(worked, start)
+        print(worked, flush=True)
         browser.close()
         raise SystemExit(0)
 

@@ -326,6 +326,20 @@
                 <p id="shadow-result" role="status">The light makes a bright patch on the wall.</p>
               </section>
               <h4>Try it</h4><div id="course-figure" class="lesson-figure"></div><p id="course-task"></p>
+              <details id="course-line-practice" class="family-note" hidden>
+                <summary>Build a number line</summary>
+                <p id="line-practice-prompt"></p>
+                <div id="line-practice-drawing"></div>
+                <form id="line-practice-form" aria-describedby="line-practice-prompt">
+                  <div class="library-choices">
+                    <div><label for="line-practice-spaces">Equal spaces from 0 to 1</label><input id="line-practice-spaces" type="number" min="1" max="12" step="1" required></div>
+                    <div><label for="line-practice-landing">Spaces from 0 to your landing</label><input id="line-practice-landing" type="number" min="0" max="12" step="1" required></div>
+                  </div>
+                  <button type="submit">Check my line</button>
+                  <button id="line-practice-reset" type="reset">Clear my line</button>
+                </form>
+                <p id="line-practice-feedback" role="status"></p>
+              </details>
               <section id="measurement-model" aria-labelledby="measurement-title" hidden>
                 <h4 id="measurement-title"></h4>
                 <div id="measurement-diagram" aria-hidden="true"></div>

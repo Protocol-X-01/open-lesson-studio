@@ -2951,6 +2951,28 @@ Did shading more spaces change the cuts in the original strip?
 
 </details>
 
+**Build a number line**
+
+On a blank line, show where you land when you start at seven tenths and move back four tenths. How could you check the direction of your jumps?
+
+Draw a blank line with 0 and 1 at its ends. Add your own marks.
+
+<details>
+<summary>Give me a clue</summary>
+
+The whole distance from 0 to 1 is still the same. Which part of the word tenths tells you how many equal spaces to make?
+
+Start at the seventh tick after 0. Move one gap towards 0 for each jump. Count the spaces from 0 to the tick where you stop.
+
+</details>
+
+<details>
+<summary>Compare with a worked line</summary>
+
+Split the line into ten equal spaces. From seven tenths, go back four equal steps: six, five, four, three tenths. Moving forwards four tenths from your landing takes you back to seven tenths.
+
+</details>
+
 <details>
 <summary>Why do the bottom numbers stay the same?</summary>
 
@@ -3319,6 +3341,28 @@ Point to 0 first. Where does the first gap end?
 
 </details>
 
+**Build a number line**
+
+Build a fresh line to show one third of the trail. How will you make sure every part is the same size?
+
+Draw a blank line with 0 and 1 at its ends. Add your own marks.
+
+<details>
+<summary>Give me a clue</summary>
+
+Look at the denominator. It tells you how many equal spaces are in the entire trail, including the space before the first inside tick.
+
+Begin at 0 and count the spaces you cross. Do not count the tick for 0 as a step.
+
+</details>
+
+<details>
+<summary>Compare with a worked line</summary>
+
+Make three equal spaces. Two ticks go between the endpoints. Cross one space from 0 and mark its right endpoint. That is one third.
+
+</details>
+
 <details>
 <summary>Why do I count the spaces instead of the marks?</summary>
 
@@ -3409,6 +3453,28 @@ Use the trail line to locate 4/6. Which marker is four equal jumps from 0?
 <summary>Give me a hint</summary>
 
 How many jumps does the top number tell you to make?
+
+</details>
+
+**Build a number line**
+
+A lookout is five eighths of the way along another trail. Build the line and mark the lookout. Why would counting ticks give a different result from counting spaces?
+
+Draw a blank line with 0 and 1 at its ends. Add your own marks.
+
+<details>
+<summary>Give me a clue</summary>
+
+The bottom number names the size of every step. Choose the number of equal spaces in the whole line, not the number of inside marks.
+
+Put your finger on 0 before you count. Say one only when you have crossed the first space and reached the next tick.
+
+</details>
+
+<details>
+<summary>Compare with a worked line</summary>
+
+Partition the new trail into eight equal spaces. Each one is one eighth. Cross five spaces from 0. The endpoint of the fifth space locates five eighths.
 
 </details>
 

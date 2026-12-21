@@ -370,11 +370,20 @@ export async function readLibrary() {
     if (course.path !== undefined) {
       if (!['us','england'].includes(course.path)) throw new Error('Unknown pathway: ' + id);
       for (const field of ['reference','year']) requireText(course[field], id);
-      for (const {coach, check, review, try: task, alignment, figure, algebra} of course.lessons) {
+      for (const {coach, check, review, try: task, alignment, figure, algebra, linePractice} of course.lessons) {
         for (const field of ['standard','evidence','gap','source']) requireText(alignment?.[field], id);
         const source = course.path === 'us' ? /^https:\/\/www2\.cde\.ca\.gov\/cacs\/(?:id\/web\/\d+|science\?page=\d+)$/ :
           /^https:\/\/www\.gov\.uk\/government\/publications\/[a-z0-9/-]+$/;
         if (!source.test(alignment.source)) throw Error('Invalid curriculum source: ' + id);
+        if (linePractice !== undefined) {
+          for (const field of ['prompt','partitionHint','landingHint','worked']) requireText(linePractice?.[field],id);
+          const {spaces,landing,start} = linePractice;
+          if (!Number.isInteger(spaces) || spaces < 2 || spaces > 12 ||
+              !Number.isInteger(landing) || landing < 0 || landing > spaces ||
+              (start !== undefined && (!Number.isInteger(start) || start <= 0 || start >= spaces))) {
+            throw Error('Invalid blank number-line practice: '+id);
+          }
+        }
         if (figure) {
           requireText(figure.caption, id);
           if (figure.rowHeaders !== undefined && typeof figure.rowHeaders !== 'boolean') throw Error('Invalid figure row headers: ' + id);

@@ -121,6 +121,13 @@ function courseSection(course) {
     content.push('**Try it**', prose(lesson.try));
     if (lesson.coach) content.push([lesson.coach.answer, ...Object.keys(lesson.coach.retry)].sort().map(text => '- ' + prose(text)).join('\n'));
     if (lesson.coach) content.push(feedback('Give me a hint', [prose(lesson.coach.hint)]));
+    if (lesson.linePractice) {
+      const {prompt,partitionHint,landingHint,worked} = lesson.linePractice;
+      content.push('**Build a number line**',prose(prompt),
+        'Draw a blank line with 0 and 1 at its ends. Add your own marks.',
+        feedback('Give me a clue',[prose(partitionHint),prose(landingHint)]),
+        feedback('Compare with a worked line',[prose(worked)]));
+    }
     for (const {questions,first,again} of lesson.inquiries || []) {
       content.push(feedback(prose(questions[0]),[prose(first),prose(again)]));
     }
