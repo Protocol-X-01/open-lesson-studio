@@ -12,6 +12,7 @@ CARDS = ('ABC', 'BCA', 'CAB')
 FLAGS = ('answer_exposed', 'false_correction', 'access_barrier', 'intervening_practice')
 TEMPLATE = (Path(__file__).resolve().parents[1] / 'docs/evaluation/teacher-comparison-observations.csv')
 PHYSICS_TEMPLATE = TEMPLATE.with_name('upper-secondary-physics-observations.csv')
+DATA_TEMPLATE = TEMPLATE.with_name('primary-data-observations.csv')
 PHYSICS_SKILLS = ('calculation', 'model_check', 'uncertainty', 'next_test')
 UNCERTAINTY_PRACTICE = 'uncertainty_practice'
 PRACTICE_STAGES = {'not_started', 'started', 'completed', 'unknown'}
@@ -30,23 +31,27 @@ PROTOCOLS = {
     'probability': ({'sectors', 'overlap', 'batches', 'tally', 'ordered', 'simulation'}, 1),
     'geometry': ({'hinges', 'tiles', 'reflection', 'sectors', 'protractor', 'adjacent'}, 1),
     'ecosystems': ({'food-arrows', 'feeding-roles', 'habitat-watches', 'plant-materials', 'matter-paths', 'returned-materials'}, 1),
+    'primary-data': ({'read-time', 'compare-changes', 'estimate-reading', 'picture-key', 'bar-scale', 'combine-categories'}, 1),
 }
-ACCESS_EVERY_PHASE = {'geometry', 'ecosystems'}
+ACCESS_EVERY_PHASE = {'geometry', 'ecosystems', 'primary-data'}
 SCORES = {
     'claim': {'correct', 'incorrect', 'unclear'},
     'reason': {'justified', 'partial', 'absent'},
     'support': {'independent', 'prompted', 'worked'},
 }
 PHYSICS_SCORES = {key: {'0','1'} for key in PHYSICS_SKILLS} | {'support': SCORES['support']}
+DATA_SCORES = SCORES | {'representation': {'correct','partial','incorrect','unclear'}}
 
 
 def read_sessions(path, protocol='teacher-comparison'):
     routes, activities = PROTOCOLS[protocol]
     options = {**OPTIONS, 'route': routes, 'slot': set(map(str, range(1,len(CARDS)*activities+1)))}
     physics = protocol == 'physics'
-    template = PHYSICS_TEMPLATE if physics else TEMPLATE
+    template, scores = {
+        'physics': (PHYSICS_TEMPLATE, PHYSICS_SCORES),
+        'primary-data': (DATA_TEMPLATE, DATA_SCORES),
+    }.get(protocol, (TEMPLATE,SCORES))
     fields = template.read_text(encoding='utf-8').strip().split(',')
-    scores = PHYSICS_SCORES if physics else SCORES
     sessions = defaultdict(dict)
     with path.open(newline='', encoding='utf-8-sig') as source:
         rows = csv.DictReader(source)
@@ -108,21 +113,23 @@ def independent(row):
     return row['status'] == 'done' and row['support'] == 'independent'
 
 
-def criterion(row, physics=False):
+def criterion(row, physics=False, data=False):
     if not independent(row):
         return 'excluded'
     if physics:
         return 'met' if all(row[key] == '1' for key in PHYSICS_SKILLS) else 'not_met'
-    return 'met' if row['claim'] == 'correct' and row['reason'] == 'justified' else 'not_met'
+    met = row['claim'] == 'correct' and row['reason'] == 'justified'
+    return 'met' if met and (not data or row['representation'] == 'correct') else 'not_met'
 
 
-def paired(group, earlier, later, *, include_practice=False, physics=False):
+def paired(group, earlier, later, *, include_practice=False, physics=False, data=False):
     changes, exposure, practice = Counter(), Counter(), Counter()
     uncertainty_practice = Counter()
-    skills = {key: Counter() for key in PHYSICS_SKILLS} if physics else {}
+    skills = {key: Counter() for key in PHYSICS_SKILLS} if physics else (
+        {key: Counter() for key in ('representation','claim','reason')} if data else {})
     for session in group:
         first, last = session[earlier], session[later]
-        prior, following = criterion(first,physics), criterion(last,physics)
+        prior, following = criterion(first,physics,data), criterion(last,physics,data)
         if 'excluded' in (prior, following):
             changes['excluded'] += 1
             continue
@@ -135,8 +142,9 @@ def paired(group, earlier, later, *, include_practice=False, physics=False):
         if include_practice:
             practice[session['delayed']['intervening_practice']] += 1
     result = {'transitions': dict(changes), 'lesson_answer_exposure_in_pairs': dict(exposure)}
-    if physics:
+    if skills:
         result['skill_transitions_in_independent_pairs'] = {key: dict(counts) for key, counts in skills.items()}
+    if physics:
         result['uncertainty_practice_in_independent_pairs'] = dict(uncertainty_practice)
     if include_practice:
         result['intervening_practice_in_pairs'] = dict(practice)
@@ -145,6 +153,7 @@ def paired(group, earlier, later, *, include_practice=False, physics=False):
 
 def summarize(sessions, protocol='teacher-comparison'):
     physics = protocol == 'physics'
+    data = protocol == 'primary-data'
     groups = defaultdict(list)
     for session in sessions:
         before = session['before']
@@ -174,18 +183,19 @@ def summarize(sessions, protocol='teacher-comparison'):
             else:
                 summary['claim'] = dict(Counter(row['claim'] for row in rows if row['status'] == 'done'))
                 summary['reason'] = dict(Counter(row['reason'] for row in rows if row['status'] == 'done'))
-                correct = Counter(row['card'] for row in rows if criterion(row) == 'met')
-                summary['independent_correct_and_justified'] = correct.total()
-                summary['independent_correct_and_justified_by_card'] = {
-                    card: correct[card] for card in summary['independent_by_card']
-                }
+                if data:
+                    summary['representation'] = dict(Counter(row['representation'] for row in rows if row['status'] == 'done'))
+                correct = Counter(row['card'] for row in rows if criterion(row,data=data) == 'met')
+                measure = 'independent_complete' if data else 'independent_correct_and_justified'
+                summary[measure] = correct.total()
+                summary[measure+'_by_card'] = {card: correct[card] for card in summary['independent_by_card']}
             if protocol in ACCESS_EVERY_PHASE:
                 summary['access_barrier'] = dict(Counter(row['access_barrier'] for row in rows))
             phases[phase] = summary
             if phase != 'before':
                 pairs[phase] = paired(group,'before',phase,
                                       include_practice=phase == 'delayed',
-                                      physics=physics)
+                                      physics=physics,data=data)
 
         delays = Counter(int(session['delayed']['days']) for session in group
                          if session['delayed']['status'] == 'done')
@@ -204,7 +214,7 @@ def summarize(sessions, protocol='teacher-comparison'):
         })
         if protocol != 'teacher-comparison':
             result[-1]['paired_with_immediate'] = {
-                'delayed': paired(group,'immediate','delayed',include_practice=True,physics=physics),
+                'delayed': paired(group,'immediate','delayed',include_practice=True,physics=physics,data=data),
             }
     return result
 

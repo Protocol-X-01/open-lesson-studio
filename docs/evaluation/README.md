@@ -2,7 +2,7 @@
 
 The [upper-primary ecosystems rehearsal](primary-ecosystems.md) covers England woodland feeding links and California garden matter. The [independent pilot](primary-ecosystems-pilot.md) uses three fresh cards for each of the six lessons before teaching, immediately after and on a later visit.
 
-The [primary data courses and observation cards](primary-data.md) cover England Year 4 time graphs and California Grade 3 scaled picture and bar graphs.
+The [primary data rehearsal](primary-data.md) covers England Year 4 time graphs and California Grade 3 scaled picture and bar graphs. The [independent pilot](primary-data-pilot.md) separates representation, conclusion and reasoning with three fresh cards per lesson.
 
 The [California fraction number-line rehearsal](california-fraction-lines.md) covers equal intervals, position and equivalence. Its [learner cards](california-fraction-lines-pilot.md) give fresh examples before, immediately after and on a later visit.
 

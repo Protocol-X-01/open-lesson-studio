@@ -6,7 +6,9 @@
 
 Both courses provide three distinct scheduled review questions per lesson, with separate clues for the two incorrect choices. Each lesson has its own narration and eight authored teacher approaches in the selected curriculum’s accent.
 
-## Independent observation cards
+## Course-wide observation cards
+
+Use the [independent pilot](primary-data-pilot.md) to evaluate one lesson with three forms that keep the task structure consistent. These earlier cards cover the skills of the whole course.
 
 Give the learner a single card before the course, a different card immediately afterwards and the remaining card about seven days later. Rotate the sequences A–B–C, B–C–A and C–A–B across learners. Use only the assigned curriculum. Give the learner squared paper, a pencil and a ruler, or let them describe the locations and lengths aloud. Use the same access arrangements each time. Keep the classroom closed during the card and set the observer key aside. Obtain the responsible adult’s permission and the learner’s agreement. The learner can stop at any time.
 

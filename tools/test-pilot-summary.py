@@ -11,6 +11,7 @@ pilot = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(pilot)
 FIELDS = pilot.TEMPLATE.read_text(encoding='utf-8').strip().split(',')
 PHYSICS_FIELDS = pilot.PHYSICS_TEMPLATE.read_text(encoding='utf-8').strip().split(',')
+DATA_FIELDS = pilot.DATA_TEMPLATE.read_text(encoding='utf-8').strip().split(',')
 
 
 def session(code,route,slot,cards):
@@ -69,10 +70,18 @@ def ecosystems_session(code, route, slot, cards):
     return rows
 
 
+def data_session(code, route, slot, cards):
+    rows = session(code,route,slot,cards)
+    for row in rows:
+        row.update(build='2901e0b715b6e5e0eb1e0e7cee44dbe6fd329cac',
+                   representation='correct',access_barrier='no')
+    return rows
+
+
 class PilotSummaryTest(unittest.TestCase):
     def parse(self,rows,protocol='matter',*,fields=None):
         if fields is None:
-            fields = PHYSICS_FIELDS if protocol == 'physics' else FIELDS
+            fields = {'physics': PHYSICS_FIELDS, 'primary-data': DATA_FIELDS}.get(protocol,FIELDS)
         with TemporaryDirectory() as scratch:
             path = Path(scratch)/'observations.csv'
             with path.open('w',newline='',encoding='utf-8') as handle:
@@ -130,13 +139,13 @@ class PilotSummaryTest(unittest.TestCase):
         self.assertNotIn('T001',str(groups))
 
     def test_each_route_covers_three_card_rotations(self):
-        for protocol in ('matter','maths','physics','computing','probability','geometry','ecosystems'):
+        for protocol in ('matter','maths','physics','computing','probability','geometry','ecosystems','primary-data'):
             with self.subTest(protocol=protocol):
                 rows = []
                 routes = sorted(pilot.PROTOCOLS[protocol][0])
                 make_session = {'physics': physics_session, 'computing': computing_session,
                                 'probability': probability_session, 'geometry': geometry_session,
-                                'ecosystems': ecosystems_session}.get(protocol,session)
+                                'ecosystems': ecosystems_session, 'primary-data': data_session}.get(protocol,session)
                 for route_number, route in enumerate(routes):
                     for slot, cards in enumerate(pilot.CARDS,1):
                         rows.extend(make_session(f'T{3*route_number+slot:03d}',route,slot,cards))
@@ -147,6 +156,31 @@ class PilotSummaryTest(unittest.TestCase):
                     for phase in pilot.PHASES:
                         self.assertEqual(group['phases'][phase]['assigned'],3)
                         self.assertEqual(group['phases'][phase]['completed_by_card'],{'A':1,'B':1,'C':1})
+
+    def test_primary_data_scores_representation_separately_and_excludes_prompted_or_missing_cards(self):
+        first = data_session('T001','picture-key',1,'ABC')
+        first[0]['representation'] = 'partial'
+        first[2].update(days='9',intervening_practice='yes')
+        second = data_session('T002','picture-key',2,'BCA')
+        second[1].update(support='prompted',access_barrier='yes')
+        second[2].update(days='', status='missed', representation='', claim='', reason='', support='',
+                         intervening_practice='unknown')
+        group, = pilot.summarize(self.parse(first+second,'primary-data'),'primary-data')
+        self.assertEqual(group['phases']['before']['representation'],{'partial':1,'correct':1})
+        self.assertEqual(group['phases']['before']['independent_complete'],1)
+        self.assertEqual(group['phases']['immediate']['access_barrier'],{'no':1,'yes':1})
+        self.assertEqual(group['phases']['immediate']['independent_complete_by_card'],{'B':1})
+        comparison = group['paired_with_before']['delayed']
+        self.assertEqual(comparison['transitions'],{'not_met_to_met':1,'excluded':1})
+        self.assertEqual(comparison['skill_transitions_in_independent_pairs'],{
+            'representation':{'partial_to_correct':1},
+            'claim':{'correct_to_correct':1},
+            'reason':{'justified_to_justified':1},
+        })
+        self.assertEqual(comparison['intervening_practice_in_pairs'],{'yes':1})
+        self.assertEqual(group['completed_delayed_by_days'],{9:1})
+        with self.assertRaisesRegex(ValueError,'completed card only'):
+            self.parse([*second[:2],second[2] | {'representation':'partial'}],'primary-data')
 
     def test_computing_keeps_results_and_reasons_separate(self):
         recorded = computing_session('T001','trace',1,'ABC')
