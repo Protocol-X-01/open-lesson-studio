@@ -28,10 +28,14 @@ activity.add_argument('--evidence-comparison',choices=['england','us'],
                       help='Check a saved first evidence lesson on OLSPrimary018')
 activity.add_argument('--matter-comparison',choices=['england','us'],
                       help='Check a saved matter practical lesson on OLSMatter3febbcf')
+activity.add_argument('--chemistry-comparison',choices=['england','us'],
+                      help='Check the saved chemistry lesson on OLSChemistryReader')
 activity.add_argument('--reading',choices=[f'{region}-{i}' for region in ('england','us') for i in range(3)],
                     help='Check the evidence activity for a region and zero-based lesson on OLSHunt')
 args = parser.parse_args()
-if args.circuits:
+if args.chemistry_comparison:
+    emulator = 'OLSChemistryReader'
+elif args.circuits:
     emulator = 'OLSPhysicsEngland'
 elif args.arch_plot:
     emulator = 'OLSUpperMaths'
@@ -103,7 +107,7 @@ def press(key,*expected,exclude=(),one_of=()):
     while True:
         slow_tab = (args.function_table or args.sensor_plot or args.arch_plot or args.circuits or args.chart or args.volume or args.discard or args.working_step or
                     args.primary_investigation or args.measurement_model or args.teacher_comparison or
-                    args.evidence_comparison or args.matter_comparison)
+                    args.evidence_comparison or args.matter_comparison or args.chemistry_comparison)
         sleep(1.35 if slow_tab and key in ('TAB','SHIFT_TAB') else .4)
         log = events()
         require(log[:len(before)]==before, 'Speech log changed during test')
@@ -205,8 +209,14 @@ def primary_investigation(region):
     print('TalkBack requested the model observation, setup question and original lesson prompt.')
 
 
-if args.teacher_comparison or args.evidence_comparison or args.matter_comparison:
-    if args.matter_comparison:
+if args.teacher_comparison or args.evidence_comparison or args.matter_comparison or args.chemistry_comparison:
+    if args.chemistry_comparison:
+        region = args.chemistry_comparison
+        course = next(c for c in json.loads((Path(__file__).resolve().parents[2]/'courses/upper-chemistry.json').read_text())
+                      if c['path'] == region)
+        lesson = course['lessons'][1 if region == 'england' else 2]
+        prefix = 'chemistry-'+region
+    elif args.matter_comparison:
         region = args.matter_comparison
         course_id = 'england-year5-mixtures' if region == 'england' else 'us-grade5-matter'
         courses = json.loads((Path(__file__).resolve().parents[2]/'courses/pathways.json').read_text())
@@ -239,6 +249,20 @@ if args.teacher_comparison or args.evidence_comparison or args.matter_comparison
     activate('tile-compare',*comparison_tags('maya','Maya asks. '+inquiry['approaches']['Maya']),
              *comparison_tags('daniel','Daniel asks. '+inquiry['approaches']['Daniel']))
     activate('tile-return',*comparison_tags('original',lesson['try']))
+    if args.chemistry_comparison:
+        reason = prefix+'-method-reason'
+        activate('check-my-method',prefix+'-method-prompt',exclude=[reason])
+        options = [prefix+'-method-'+side for side in ('answer','alternative')]
+        first = press('TAB','button',one_of=options,exclude=[reason])
+        spoken = set(first).intersection(options)
+        require(len(spoken) == 1,'Expected one chemistry choice')
+        other = next(option for option in options if option not in spoken)
+        press('TAB','button',one_of=[other],exclude=[reason])
+        wanted = prefix+'-method-answer'
+        if other != wanted:
+            press('SHIFT_TAB','button',one_of=[wanted],exclude=[reason])
+        press('ENTER',reason)
+        print('TalkBack requested both choices and the explanation after an explicit method choice.',flush=True)
     foreground()
     print('TalkBack requested both named teacher prompts and the original problem.')
     raise SystemExit(0)

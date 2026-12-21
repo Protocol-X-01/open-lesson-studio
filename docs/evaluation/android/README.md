@@ -1,6 +1,6 @@
 # Android rehearsals
 
-The `d47ecda` rehearsal reproduces both unsigned packages and checks the regional chemistry dialogue, two teacher recordings and a scheduled transfer on offline 16 KB Android. [Chemistry dialogue on Android](chemistry-d47ecda.md)
+The `d47ecda` rehearsal reproduces both unsigned packages and checks the regional chemistry dialogue, two teacher recordings, a scheduled transfer and TalkBack speech requests on offline 16 KB Android. [Chemistry dialogue on Android](chemistry-d47ecda.md)
 
 The `010cdf3` rehearsal reproduces the unsigned Android packages and checks that tentative answers stay editable in the England money and California ribbon exercises. [Tentative transfer answers on Android](transfer-drafts-010cdf3.md)
 

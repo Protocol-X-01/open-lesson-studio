@@ -2,7 +2,7 @@
 
 Use a fresh, disposable Pixel 6 emulator named **OLSPictures**, API 36 with 16 KB pages and the English Google APIs image. Keep airplane mode on, Wi-Fi off and all accounts and personal data off the device. Start with no enabled accessibility services or preferred speech engine. Use the [Android rehearsal instructions](../../docs/evaluation/android/README.md) to install the classroom splits. The commands below require Android SDK platform 36, build tools 37.0.0, JDK 21, zip, OpenSSL and Python 3.
 
-The test APK is separate from the classroom and signed with a temporary key. Android marks it test-only. It requests no permissions. It returns silence for English synthesis requests and writes matching sentence identifiers to the emulator log. The phrase list comes from the authored early science and reading activities. It never logs arbitrary utterances. Shared sentences can produce several identifiers. For example, the first sentence in both tray scenes is identical, so a single request matches both. The check requires the two distinct position sentences for the current scene and excludes the other scene's positions. No speech waveform or microphone input is analysed.
+The test APK is separate from the classroom and signed with a temporary key. Android marks it test-only. It requests no permissions. It returns silence for English synthesis requests and writes matching sentence identifiers to the emulator log. The phrase list comes from authored classroom activities. It never logs arbitrary utterances. Shared sentences can produce several identifiers. For example, the first sentence in both tray scenes is identical, so a single request matches both. The check requires the two distinct position sentences for the current scene and excludes the other scene's positions. No speech waveform or microphone input is analysed.
 
 From the repository root, set SERIAL to the emulator serial and run the following commands.
 
@@ -61,6 +61,22 @@ bash tools/talkback-test/reader.sh "$SERIAL" remove
 ```
 
 The check uses Tab and Enter to open the comparison, then verifies that TalkBack requests both named prompts and reads the original activity after return. It logs only fixed phrase identifiers.
+
+## Check upper-secondary chemistry with TalkBack
+
+Use an offline API 36 Pixel 6 emulator named **OLSChemistryReader** with 16 KB pages. Install the [chemistry rehearsal splits](../../docs/evaluation/android/chemistry-d47ecda.md) and then install the silent test voice. Both installation scripts support `BUILD_TOOLS_VERSION=36.0.0`.
+
+With TalkBack off, stage the lesson and save the shared notebook. Cold-launch the classroom after the reader starts. Decline optional TalkBack notifications if prompted.
+
+```sh
+python3 tools/check-emulator.py --device "$SERIAL" --upper-chemistry england --stage-chemistry-reader
+adb -s "$SERIAL" shell am force-stop org.openlessonstudio.classroom
+bash tools/talkback-test/reader.sh "$SERIAL" start
+adb -s "$SERIAL" shell am start -W -n org.openlessonstudio.classroom/.MainActivity
+python3 tools/talkback-test/check-stream.py "$SERIAL" --chemistry-comparison england
+```
+
+The keyboard check verifies requests for the inquiry, both teachers’ named prompts, the original lesson question and both method choices. It explicitly chooses a method and checks for the explanation. Use `us` for California after stopping TalkBack and clearing the classroom’s synthetic data on this emulator. Remove the fixture with `bash tools/talkback-test/reader.sh "$SERIAL" remove`.
 
 ## Check the primary investigations with TalkBack
 

@@ -5,13 +5,13 @@ cd "$(dirname "$0")"
 serial=${1:?Pass a fresh emulator reserved for the TalkBack test}
 [[ $serial =~ ^emulator-[0-9]+$ ]]
 device() { adb -s "$serial" "$@"; }
-[[ $(device emu avd name | head -1 | tr -d '\r') =~ ^(OLSPictures|OLSHelp|OLSExplain6|OLSPanels80|OLSDiscard5|OLSHunt|OLSPrimaryA11y|OLSMeasure1FBF|OLSTeacherVoices|OLSPrimary018|OLSMatter3febbcf|OLSAlgebra0bb44a5|OLSMathsNative|OLSUpperMaths|OLSCurrentEngland|OLSPhysicsEngland)$ ]]
+[[ $(device emu avd name | head -1 | tr -d '\r') =~ ^(OLSPictures|OLSHelp|OLSExplain6|OLSPanels80|OLSDiscard5|OLSHunt|OLSPrimaryA11y|OLSMeasure1FBF|OLSTeacherVoices|OLSPrimary018|OLSMatter3febbcf|OLSAlgebra0bb44a5|OLSMathsNative|OLSUpperMaths|OLSCurrentEngland|OLSPhysicsEngland|OLSChemistryReader)$ ]]
 [[ $(device shell getprop ro.kernel.qemu) == 1 ]]
 [[ $(device shell cmd connectivity airplane-mode) == enabled ]]
 [[ $(device shell settings get global wifi_on) == 0 ]]
 [[ $(device shell settings get secure enabled_accessibility_services) == null ]]
 [[ $(device shell settings get secure tts_default_synth) == null ]]
-export PATH="$ANDROID_HOME/build-tools/37.0.0:$PATH"
+export PATH="$ANDROID_HOME/build-tools/${BUILD_TOOLS_VERSION:-37.0.0}:$PATH"
 sdk="$ANDROID_HOME/platforms/android-36/android.jar"
 umask 077
 work=$(mktemp -d)
@@ -77,6 +77,14 @@ for course in json.loads(Path("../../courses/pathways.json").read_text()):
     if course["id"] in ("england-year5-mixtures", "us-grade5-matter"):
         lesson = next(lesson for lesson in course["lessons"] if "practical" in lesson)
         comparison_lessons.append(("matter-"+course["path"],lesson))
+for course in json.loads(Path("../../courses/upper-chemistry.json").read_text()):
+    region = course["path"]
+    lesson = course["lessons"][1 if region == "england" else 2]
+    comparison_lessons.append(("chemistry-"+region,lesson))
+    for kind in ("prompt","answer","alternative","reason"):
+        line = lesson["coach"]["method"][kind]
+        text = re.sub("[^a-z]+", " ", line.lower()).strip()
+        print('{"chemistry-%s-method-%s","%s"},' % (region,kind,text))
 for prefix,lesson in comparison_lessons:
     inquiry = lesson["inquiries"][0]
     parts = {

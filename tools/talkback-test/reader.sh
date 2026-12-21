@@ -4,7 +4,7 @@ set -euo pipefail
 serial=${1:?Pass an emulator reserved for the TalkBack test}
 [[ $serial =~ ^emulator-[0-9]+$ ]]
 device() { adb -s "$serial" "$@"; }
-[[ $(device emu avd name | head -1 | tr -d '\r') =~ ^(OLSPictures|OLSHelp|OLSExplain6|OLSPanels80|OLSDiscard5|OLSHunt|OLSPrimaryA11y|OLSMeasure1FBF|OLSTeacherVoices|OLSPrimary018|OLSMatter3febbcf|OLSAlgebra0bb44a5|OLSMathsNative|OLSUpperMaths|OLSCurrentEngland|OLSPhysicsEngland)$ ]]
+[[ $(device emu avd name | head -1 | tr -d '\r') =~ ^(OLSPictures|OLSHelp|OLSExplain6|OLSPanels80|OLSDiscard5|OLSHunt|OLSPrimaryA11y|OLSMeasure1FBF|OLSTeacherVoices|OLSPrimary018|OLSMatter3febbcf|OLSAlgebra0bb44a5|OLSMathsNative|OLSUpperMaths|OLSCurrentEngland|OLSPhysicsEngland|OLSChemistryReader)$ ]]
 [[ $(device shell getprop ro.kernel.qemu) == 1 ]]
 fixture=org.openlessonstudio.speechtest
 reader=com.google.android.marvin.talkback/.TalkBackService

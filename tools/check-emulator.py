@@ -106,6 +106,8 @@ parser.add_argument('--upper-physical', choices=['england','us'],
                     help='Try England circuits or California momentum on a fresh offline emulator')
 parser.add_argument('--upper-chemistry', choices=['england','us'],
                     help='Try the regional chemistry inquiry, paired teachers and fresh practice offline')
+parser.add_argument('--stage-chemistry-reader', action='store_true',
+                    help='Save the selected chemistry lesson for a cold TalkBack launch')
 parser.add_argument('--physics-workbook', action='store_true',
                     help='With --upper-physical, open the regional workbook after the lesson')
 parser.add_argument('--physics-investigation', action='store_true',
@@ -224,8 +226,10 @@ if args.upper_physical and any(value for key,value in vars(args).items()
                                if key not in ('device','upper_physical','physics_workbook','physics_investigation',
                                               'workbook_with_answers','stage_circuit_reader')):
     parser.error('Run upper-secondary physics on its own')
+if args.stage_chemistry_reader and not args.upper_chemistry:
+    parser.error('--stage-chemistry-reader requires --upper-chemistry')
 if args.upper_chemistry and any(value for key,value in vars(args).items()
-                               if key not in ('device','upper_chemistry')):
+                               if key not in ('device','upper_chemistry','stage_chemistry_reader')):
     parser.error('Run upper-secondary chemistry on its own')
 if args.physics_workbook and not args.upper_physical:
     parser.error('--physics-workbook requires --upper-physical')
@@ -707,6 +711,11 @@ def secondary_classroom():
         press('course-picker')
         press(course['title'])
         press(f"{index+1}. {lesson['title']}")
+        if args.stage_chemistry_reader:
+            press('My notebook & printing',up=True)
+            press('save-progress')
+            expect('Saved your place')
+            return
         press('course-discuss')
         press('Check my method')
         choices = method_choices(method,method['answer'])

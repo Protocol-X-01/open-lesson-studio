@@ -10,7 +10,15 @@ A tentative answer stayed editable while the new problem remained open. A wrong 
 
 Run `python3 tools/check-emulator.py --device "$SERIAL" --upper-chemistry england` on a fresh, offline test installation. Use `us` after resetting the same disposable emulator’s synthetic classroom data. The first probe tried to locate a teacher’s line by exact text when the accessibility node included the speaker’s name. The revised probe reads both speaker lines. The first complete boot attempt stayed offline on a high emulator port. A fresh boot on port 5584 passed.
 
-The app exercised typed answers and bundled audio. The separate desktop spoken download was used for microphone interactions. Physical playback, current TalkBack speech and independent learner and educator evaluation remain pending. [Browser, speech and pilot evidence](../upper-secondary-chemistry.md)
+The app exercised typed answers and bundled audio. The separate desktop spoken download was used for microphone interactions. Physical playback and independent learner and educator evaluation remain pending. [Browser, speech and pilot evidence](../upper-secondary-chemistry.md)
+
+## Keyboard and TalkBack
+
+A separate cold-start run installed the same bundle on an offline 16 KB Android 16 emulator with TalkBack 16.0.0.738667889. The keyboard sequence opened the saved chemistry lesson, asked an authored question and compared Maya and Daniel. The test voice recorded requests for the inquiry, both named prompts in order and the original problem after returning.
+
+The keyboard then opened **Check my method**. TalkBack requested the method question and each choice with its button role. The worked explanation was requested after pressing Enter on the correct method. This passed in both regional lessons. The first England run exposed a test assertion that expected the role before the label. The revised check accepts either order for the same focus action.
+
+The silent test voice records fixed phrase identifiers. Physical listening, spoken numerals and gesture navigation remain open. The installed library, DEX and assets matched before and after. The fixture and classroom test install were removed and the disposable emulator was shut down. [Repeat the keyboard check](../../../tools/talkback-test/README.md#check-upper-secondary-chemistry-with-talkback)
 
 ## Reproducible unsigned packages
 
