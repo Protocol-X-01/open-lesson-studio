@@ -1,5 +1,7 @@
 # Android rehearsals
 
+The `71b8196` rehearsal reproduces the unsigned packages and checks Robin’s two regional story voices, the Stop control and a single **Learn together** turn on offline Android 16. [English story recordings on Android](stories-71b8196.md)
+
 The `c117224` rehearsal checks Maya’s British and American science coaching recordings on offline Android 16. It captures the emulator audio and matches it against the bundled recordings. [Recorded science coaching on Android](science-voices-c117224.md)
 
 The `61f0a38` rehearsal reproduces the unsigned packages and exercises the primary science dialogue, hint, retries and read-aloud requests on offline Android 16. [Primary science dialogue on Android](science-dialogue-61f0a38.md)
