@@ -7,6 +7,9 @@
     status.textContent = 'Offline saving is unavailable in this browser. Try the classroom ZIP.';
     return;
   }
+  const scope = new URL('.',document.baseURI).href;
+  const workerUrl = new URL('classroom-worker.js',scope).href;
+  let peerState;
 
   function showSaved(saved) {
     save.textContent = saved ? 'Refresh offline copy' : 'Save offline classroom';
@@ -14,6 +17,13 @@
     status.textContent = saved ? 'The classroom and recordings are saved on this device.'
       : 'Save the classroom and recordings for when you are offline.';
   }
+
+  service.addEventListener('message',({source,data})=>{
+    if (source?.scriptURL !== workerUrl || data?.kind !== 'classroom-offline-copy' ||
+        typeof data.saved !== 'boolean') return;
+    peerState = data.saved;
+    if (!save.disabled) showSaved(peerState);
+  });
 
   function send(worker,action) {
     return new Promise((resolve,reject)=>{
@@ -41,10 +51,12 @@
   }
 
   async function getActiveWorker() {
-    const registration = await service.register('./classroom-worker.js');
-    if (registration.active) return registration.active;
+    const active = await findActiveWorker();
+    if (active) return active;
+    const registration = await service.register(workerUrl);
+    if (registration.active?.scriptURL === workerUrl) return registration.active;
     const installing = registration.installing || registration.waiting;
-    if (!installing) throw new Error('Offline saving could not start.');
+    if (installing?.scriptURL !== workerUrl) throw new Error('Offline saving could not start.');
     return new Promise((resolve,reject)=>{
       function cleanup() {
         clearTimeout(deadline);
@@ -68,8 +80,17 @@
     });
   }
 
+  async function findActiveWorker() {
+    const registration = await service.getRegistration(scope);
+    if (registration?.scope === scope && registration.active?.scriptURL === workerUrl) {
+      return registration.active;
+    }
+    return null;
+  }
+
   async function changeCopy(action) {
     save.disabled = remove.disabled = true;
+    peerState = undefined;
     status.textContent = action === 'save' ? 'Preparing the offline classroom…' : 'Removing the offline copy…';
     try {
       const worker = await getActiveWorker();
@@ -78,14 +99,16 @@
       status.textContent = error.message || 'Offline storage is unavailable.';
     } finally {
       save.disabled = remove.disabled = false;
+      if (peerState !== undefined) showSaved(peerState);
       if (action === 'remove' && remove.hidden) save.focus();
     }
   }
 
   save.addEventListener('click',()=>changeCopy('save'));
   remove.addEventListener('click',()=>changeCopy('remove'));
-  service.getRegistration().then(async registration=>{
-    showSaved(registration?.active ? await send(registration.active,'status') : false);
+  findActiveWorker().then(async worker=>{
+    const saved = worker ? await send(worker,'status') : false;
+    showSaved(peerState ?? saved);
     save.hidden = false;
   }).catch(()=>{
     status.textContent = 'Offline storage could not be opened. You can still download the classroom ZIP.';

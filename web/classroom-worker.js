@@ -22,6 +22,15 @@ async function cleanPacks(keep) {
     .map(name=>caches.delete(name)));
 }
 
+async function tellOtherTabs(saved, senderId) {
+  const tabs = await self.clients.matchAll({type:'window',includeUncontrolled:true});
+  for (const tab of tabs) {
+    if (tab.id !== senderId && tab.url.startsWith(scope)) {
+      tab.postMessage({kind:'classroom-offline-copy',saved});
+    }
+  }
+}
+
 async function savePack(previous,notify) {
   const index = await fetch(pointer,{cache:'no-store',redirect:'error'});
   if (!index.ok) throw new Error('Offline file list is unavailable.');
@@ -79,7 +88,7 @@ async function savePack(previous,notify) {
 self.addEventListener('message',event=>{
   const port = event.ports[0];
   const action = event.data?.action;
-  if (!port || !event.source?.url.startsWith(scope) || !['status','save','remove'].includes(action)) return;
+  if (!port || !event.source?.url?.startsWith(scope) || !['status','save','remove'].includes(action)) return;
   const notify = message=>port.postMessage(message);
   if (operation && action !== 'status') {
     notify({error:'The offline copy is being changed in another tab.'});
@@ -93,7 +102,9 @@ self.addEventListener('message',event=>{
         await caches.delete(prefix+'state');
         await cleanPacks();
       }
-      notify({saved:Boolean(await savedPack())});
+      const saved = Boolean(await savedPack());
+      if (action !== 'status') await tellOtherTabs(saved,event.source.id).catch(()=>{});
+      notify({saved});
     } catch {
       notify({error:'The offline copy could not be changed. Check your connection and available storage, then try again.'});
     }

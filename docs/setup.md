@@ -36,7 +36,7 @@ Open the HTTPS classroom and choose **Use this classroom offline** at the bottom
 
 For an iPhone or iPad Home Screen app, open the website in Safari, choose **Add to Home Screen** and **Open as Web App**, then open the new icon before saving the classroom. [Apple’s iPhone guide](https://support.apple.com/guide/iphone/open-as-web-app-iphea86e5236/ios) · [Apple’s iPad guide](https://support.apple.com/en-gb/guide/ipad/ipad8f1f7a29/ipados)
 
-Reopen the same site or Home Screen app while offline. **Refresh offline copy** checks for a new version when connected. Reopen the classroom to use it after the refresh completes. **Remove offline copy** releases the classroom files. Manage personal notebooks and other learner information through the notebook controls. The offline copy uses browser storage, which the device can clear under storage pressure. [WebKit storage policy](https://webkit.org/blog/14403/updates-to-storage-policy/)
+Reopen the same site or Home Screen app while offline. **Refresh offline copy** checks for a new version when connected. Reopen the classroom to use it after the refresh completes. **Remove offline copy** releases the classroom files. Other open classroom tabs update their offline status when either action finishes. Manage personal notebooks and other learner information through the notebook controls. The offline copy uses browser storage, which the device can clear under storage pressure. [WebKit storage policy](https://webkit.org/blog/14403/updates-to-storage-policy/)
 
 ## Build and verify
 

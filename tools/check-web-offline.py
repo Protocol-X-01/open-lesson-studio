@@ -9,7 +9,7 @@ import json
 from pathlib import Path
 import shutil
 import socket
-from threading import Thread
+from threading import Event, Thread
 
 from playwright.sync_api import expect, sync_playwright
 
@@ -24,6 +24,11 @@ class ClassroomHandler(SimpleHTTPRequestHandler):
             self.send_error(404)
             return
         self.path = self.path.removeprefix('/classroom')
+        if self.path == self.server.held_path:
+            self.server.request_held.set()
+            if not self.server.resume_request.wait(15):
+                self.send_error(504)
+                return
         if self.server.blocked == self.path:
             self.send_error(503)
         elif self.server.update and self.path in self.server.update:
@@ -58,6 +63,29 @@ def check(browser, device, server, folder):
     page = context.new_page()
     page.goto(location)
     page.locator('#welcome-skip').tap()
+    panel = page.locator('details.notebook')
+    if panel.get_attribute('open') is None:
+        panel.locator('summary').tap()
+    page.locator('#new-notebook').tap()
+    page.locator('#notebook-nickname').fill('Offline rehearsal')
+    page.locator('#new-notebook-form button').tap()
+    notebook = page.locator('#learner-notebook').input_value()
+    page.locator('#welcome-skip').tap()
+    if page.locator('#school-courses').get_attribute('open') is None:
+        page.locator('#school-courses > summary').tap()
+    page.locator('#course-path').select_option('england')
+    page.locator('#course-response').fill('Keep this saved classroom answer.')
+    page.locator('#save-progress').tap()
+    saved_notebook = page.evaluate('key=>localStorage.getItem(key)',notebook)
+    assert 'Keep this saved classroom answer.' in saved_notebook
+    draft = 'Keep this unfinished answer too.'
+    page.locator('#course-response').fill(draft)
+
+    peer = context.new_page()
+    peer.goto(location)
+    peer.locator('#welcome-skip').tap()
+    peer.locator('#offline-classroom > summary').tap()
+    expect(peer.locator('#save-offline')).to_have_text('Save offline classroom')
     page.locator('#offline-classroom > summary').tap()
     save = page.locator('#save-offline')
     expect(save).to_be_visible()
@@ -68,8 +96,19 @@ def check(browser, device, server, folder):
     expect(page.locator('#offline-status')).to_contain_text('could not be changed',timeout=90000)
     assert page.evaluate('(async () => (await caches.keys()).length)()') == 0
     server.blocked = None
-    save.tap()
+    server.held_path = '/offline-files.json'
+    server.request_held.clear()
+    server.resume_request.clear()
+    try:
+        save.tap()
+        assert server.request_held.wait(10), 'The initial save did not request the file list.'
+        peer.locator('#save-offline').tap()
+        expect(peer.locator('#offline-status')).to_contain_text('being changed in another tab')
+    finally:
+        server.held_path = None
+        server.resume_request.set()
     expect_saved(page)
+    expect_saved(peer)
 
     pack = json.loads((folder/'offline-files.json').read_text())
     counts = page.evaluate('''async () => {
@@ -143,12 +182,17 @@ def check(browser, device, server, folder):
     fresh.reload()
     assert fresh.title() == 'Updated Open Lesson Studio · Classroom'
     assert fresh.evaluate('(async () => (await caches.keys()).length)()') == 2
+    fresh.evaluate("async () => { await caches.open('another-site-feature') }")
     if fresh.locator('#welcome-skip').is_visible():
         fresh.locator('#welcome-skip').tap()
     fresh.locator('#offline-classroom > summary').tap()
     fresh.locator('#remove-offline').tap()
     expect(fresh.locator('#offline-status')).to_contain_text('Save the classroom')
-    assert fresh.evaluate('(async () => (await caches.keys()).length)()') == 0
+    assert fresh.evaluate('caches.keys()') == ['another-site-feature']
+    expect(page.locator('#remove-offline')).to_be_hidden()
+    expect(peer.locator('#save-offline')).to_have_text('Save offline classroom')
+    expect(page.locator('#course-response')).to_have_value(draft)
+    assert fresh.evaluate('key=>localStorage.getItem(key)',notebook) == saved_notebook
     context.close()
     server.update = None
     server.offline = False
@@ -163,6 +207,9 @@ def main():
         server.blocked = None
         server.update = None
         server.offline = False
+        server.held_path = None
+        server.request_held = Event()
+        server.resume_request = Event()
         thread = Thread(target=server.serve_forever,daemon=True)
         thread.start()
         try:
