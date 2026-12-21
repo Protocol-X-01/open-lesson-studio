@@ -62,6 +62,13 @@ def geometry_session(code, route, slot, cards):
     return rows
 
 
+def ecosystems_session(code, route, slot, cards):
+    rows = session(code,route,slot,cards)
+    for row in rows:
+        row.update(build='fc273e12794debe024dff1f7b6123b323e62bfb1',access_barrier='no')
+    return rows
+
+
 class PilotSummaryTest(unittest.TestCase):
     def parse(self,rows,protocol='matter',*,fields=None):
         if fields is None:
@@ -73,6 +80,28 @@ class PilotSummaryTest(unittest.TestCase):
                 writer.writeheader()
                 writer.writerows(rows)
             return pilot.read_sessions(path,protocol)
+
+    def test_ecosystems_preserves_access_barriers_and_excludes_prompted_transfer(self):
+        first = ecosystems_session('T001','habitat-watches',1,'ABC')
+        first[0].update(claim='incorrect',reason='partial')
+        first[2].update(days='8',intervening_practice='yes')
+        second = ecosystems_session('T002','habitat-watches',2,'BCA')
+        second[1].update(support='prompted',access_barrier='yes',false_correction='yes')
+        second[2].update(status='missed',days='',claim='',reason='',support='',intervening_practice='unknown')
+        third = ecosystems_session('T003','habitat-watches',3,'CAB')
+        third[0].update(status='interrupted',claim='',reason='',support='',access_barrier='yes')
+        third[2].update(access_barrier='yes')
+        group, = pilot.summarize(self.parse(first+second+third,'ecosystems'),'ecosystems')
+        self.assertEqual(group['phases']['before']['access_barrier'],{'no':2,'yes':1})
+        self.assertEqual(group['phases']['immediate']['independent_correct_and_justified_by_card'],{'B':1,'A':1})
+        self.assertEqual(group['phases']['delayed']['status'],{'done':2,'missed':1})
+        self.assertEqual(group['paired_with_before']['delayed']['transitions'],{'not_met_to_met':1,'excluded':2})
+        self.assertEqual(group['paired_with_immediate']['delayed']['intervening_practice_in_pairs'],{'yes':1,'no':1})
+        self.assertEqual(group['completed_delayed_by_days'],{7:1,8:1})
+        for key, value, reason in [('access_barrier','','specified phase'),('build','fc273e1','revision hash'),
+                                   ('route','hinges','Invalid route'),('card','B','assigned slot')]:
+            with self.subTest(field=key), self.assertRaisesRegex(ValueError,reason):
+                self.parse([first[0] | {key:value},*first[1:]],'ecosystems')
 
     def test_matter_tracks_independent_pairs_after_lesson_and_retains_missing_visits(self):
         gained = session('T001','mixing',1,'ABC')
@@ -101,12 +130,13 @@ class PilotSummaryTest(unittest.TestCase):
         self.assertNotIn('T001',str(groups))
 
     def test_each_route_covers_three_card_rotations(self):
-        for protocol in ('matter','maths','physics','computing','probability','geometry'):
+        for protocol in ('matter','maths','physics','computing','probability','geometry','ecosystems'):
             with self.subTest(protocol=protocol):
                 rows = []
                 routes = sorted(pilot.PROTOCOLS[protocol][0])
                 make_session = {'physics': physics_session, 'computing': computing_session,
-                                'probability': probability_session, 'geometry': geometry_session}.get(protocol,session)
+                                'probability': probability_session, 'geometry': geometry_session,
+                                'ecosystems': ecosystems_session}.get(protocol,session)
                 for route_number, route in enumerate(routes):
                     for slot, cards in enumerate(pilot.CARDS,1):
                         rows.extend(make_session(f'T{3*route_number+slot:03d}',route,slot,cards))

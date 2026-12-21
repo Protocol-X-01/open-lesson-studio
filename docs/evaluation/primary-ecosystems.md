@@ -13,6 +13,8 @@
 
 ## Fresh questions for an observer
 
+For a structured before, immediate and delayed assessment of any one lesson, use the [independent ecosystems pilot](primary-ecosystems-pilot.md) and [learner cards](primary-ecosystems-learner-cards.md).
+
 Give the learner one prompt at a time. Ask them to describe how they decided. Record any prompt they needed and ask for a fresh explanation on a later visit.
 
 1. **England.** A blackbird eats a slug, and the slug eats a lettuce leaf. Draw the two feeding arrows and explain how the slug can appear on both sides of a link. You saw fewer slugs after some leaves fell, but the second visit was much drier. What could you change about your next observations?

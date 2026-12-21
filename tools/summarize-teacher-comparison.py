@@ -29,7 +29,9 @@ PROTOCOLS = {
     'computing': ({'rule', 'fault', 'priority', 'trace', 'capacity', 'missing'}, 1),
     'probability': ({'sectors', 'overlap', 'batches', 'tally', 'ordered', 'simulation'}, 1),
     'geometry': ({'hinges', 'tiles', 'reflection', 'sectors', 'protractor', 'adjacent'}, 1),
+    'ecosystems': ({'food-arrows', 'feeding-roles', 'habitat-watches', 'plant-materials', 'matter-paths', 'returned-materials'}, 1),
 }
+ACCESS_EVERY_PHASE = {'geometry', 'ecosystems'}
 SCORES = {
     'claim': {'correct', 'incorrect', 'unclear'},
     'reason': {'justified', 'partial', 'absent'},
@@ -58,7 +60,7 @@ def read_sessions(path, protocol='teacher-comparison'):
 
             require(set(row) == set(rows.fieldnames) and None not in row.values(), 'Wrong number of fields.')
             require(re.fullmatch(r'T[0-9]{3,}', row['session']), 'Use a local code such as T001.')
-            revision = r'[0-9a-f]{40}' if protocol in {'physics', 'computing', 'probability', 'geometry'} else r'[0-9a-f]{7,40}'
+            revision = r'[0-9a-f]{40}' if protocol in {'physics', 'computing', 'probability'} | ACCESS_EVERY_PHASE else r'[0-9a-f]{7,40}'
             require(re.fullmatch(revision, row['build']), 'Use the classroom revision hash.')
             for key, values in options.items():
                 require(row[key] in values, f'Invalid {key}.')
@@ -77,7 +79,7 @@ def read_sessions(path, protocol='teacher-comparison'):
                 require(row[key] in values if completed else not row[key],
                         f'Use a valid {key} for a completed card only.')
             relevant = FLAGS[:3] if phase == 'immediate' else FLAGS[3:] if phase == 'delayed' else ()
-            if protocol == 'geometry' and phase != 'immediate':
+            if protocol in ACCESS_EVERY_PHASE and phase != 'immediate':
                 relevant += ('access_barrier',)
             for key in FLAGS:
                 require(row[key] in {'yes', 'no', 'unknown'} if key in relevant else not row[key],
@@ -177,7 +179,7 @@ def summarize(sessions, protocol='teacher-comparison'):
                 summary['independent_correct_and_justified_by_card'] = {
                     card: correct[card] for card in summary['independent_by_card']
                 }
-            if protocol == 'geometry':
+            if protocol in ACCESS_EVERY_PHASE:
                 summary['access_barrier'] = dict(Counter(row['access_barrier'] for row in rows))
             phases[phase] = summary
             if phase != 'before':

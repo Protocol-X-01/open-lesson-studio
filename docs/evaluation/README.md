@@ -1,6 +1,6 @@
 # Teaching quality review · 15 December 2026
 
-The [upper-primary ecosystems rehearsal](primary-ecosystems.md) covers England woodland feeding links, California garden matter, and fresh questions for an observer.
+The [upper-primary ecosystems rehearsal](primary-ecosystems.md) covers England woodland feeding links and California garden matter. The [independent pilot](primary-ecosystems-pilot.md) uses three fresh cards for each of the six lessons before teaching, immediately after and on a later visit.
 
 The [California fraction number-line rehearsal](california-fraction-lines.md) covers equal intervals, position and equivalence. Its [learner cards](california-fraction-lines-pilot.md) give fresh examples before, immediately after and on a later visit.
 
