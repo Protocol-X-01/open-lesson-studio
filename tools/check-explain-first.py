@@ -1,5 +1,6 @@
 """Offline typed reasoning, including speech scripts and draft isolation."""
 import argparse
+import json
 import shutil
 from pathlib import Path
 from playwright.sync_api import sync_playwright
@@ -7,6 +8,12 @@ from playwright.sync_api import sync_playwright
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--page',type=Path,default=Path(__file__).resolve().parents[1]/'index.html')
 args = parser.parse_args()
+source = Path(__file__).resolve().parents[1] / 'courses'
+authored = [card for path in source.glob('*.json')
+            for course in json.loads(path.read_text())
+            for lesson in course['lessons'] if (review := lesson.get('review'))
+            for card in (review, review['alternate'], review['extension'])]
+with_examples = sum('example' in card for card in authored)
 with sync_playwright() as pw:
     browser = pw.chromium.launch(executable_path=shutil.which('chromium'))
     page = browser.new_page(offline=True,reduced_motion='reduce',viewport={'width':320,'height':640})
@@ -195,8 +202,8 @@ with sync_playwright() as pw:
                 }
                 assert(supported===JSON.stringify(plan.snapshot()),'second rotation');
               }
-              assert(!field.value&&get('review-explain').hidden,'retained draft');
               if(['mixed','help','misconception'].includes(path)){
+                assert(field.value&&get('review-explain').hidden,'draft missing during comparison');
                 assert(options().length===3&&!get('review-feedback').textContent,'early feedback');
                 if(path==='misconception'){
                   assert(record().gap===1,'lost supported interval');
@@ -206,6 +213,7 @@ with sync_playwright() as pw:
                 }
                 choose(why.answer);
               }
+              assert(!field.value&&get('review-explain').hidden,'retained draft after the review');
               assert(get('review-feedback').textContent.includes(card.explanation),'worked explanation');
               assert(record().gap===(guided||wrong||path==='clue'?1:7),'interval');
               assert((record().variant||0)===(variant+1)%3,'rotation');
@@ -217,7 +225,8 @@ with sync_playwright() as pw:
       return {cards,paths,examples,choiceExamples};
     }""")
     print(counts)
-    assert counts==dict(cards=549,paths=7137,examples=1395,choiceExamples=558) and not errors,(counts,errors)
+    assert counts == dict(cards=len(authored),paths=13*len(authored),
+                          examples=5*with_examples,choiceExamples=2*with_examples) and not errors,(counts,errors)
     page.evaluate("studioReview.restore({version:1,records:{'england-ks2-mathematics/0':{due:1,gap:3}}})")
     page.click('#review-list summary')
     page.click('#review-start')

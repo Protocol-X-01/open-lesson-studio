@@ -142,6 +142,67 @@ with sync_playwright() as pw:
         assert page.is_hidden('#review-start')
         save()
         print('Day',offset,'verified',count,'questions and a gap of',gap,flush=True)
+    if args.primary_geometry:
+        page.clock.set_fixed_time(today+timedelta(days=30))
+        page.reload()
+        open_reviews()
+        draft = page.locator('#review-writing')
+        check_reason = page.locator('#review-explain button[type=submit]')
+        compare = page.locator('#review-compare')
+        edit_reason = page.locator('#review-edit-reason')
+        options = page.locator('#review-options button')
+        tested = 0
+        for key,group in cards.items():
+            for variant,card in enumerate(group):
+                page.evaluate('records=>studioReview.restore({version:1,records})',
+                              {key:{'due':day+30,'gap':7,'variant':variant}})
+                open_reviews()
+                page.locator('#review-start').press('Enter')
+                page.check('#review-first')
+                choose(card['answer'])
+                initial = page.evaluate('studioReview.snapshot()')
+                reason = card['reasoning']
+                wrong_reason = reason['wording']['alternative'][1]
+                draft.fill(wrong_reason+'?')
+                check_reason.press('Enter')
+                assert 'That sounds like a question.' in page.inner_text('#review-clue')
+                assert page.evaluate('studioReview.snapshot()') == initial
+                assert not page.inner_text('#review-feedback')
+                compare.press('Enter')
+                sequence = options.evaluate_all("items => items.map(item => item.getAttribute('aria-label'))")
+                assert len(sequence) == 3
+                edit_reason.press('Enter')
+                assert draft.input_value() == wrong_reason+'?' and draft.evaluate('el => el === document.activeElement')
+                compare.press('Enter')
+                assert options.evaluate_all("items => items.map(item => item.getAttribute('aria-label'))") == sequence
+                edit_reason.press('Enter')
+                draft.fill(wrong_reason)
+                check_reason.press('Enter')
+                assert reason['probe'] in page.inner_text('#review-clue')
+                assert draft.input_value() == wrong_reason
+                assert not page.inner_text('#review-feedback')
+                supported = page.evaluate('studioReview.snapshot()')
+                row = supported['records'][key]
+                assert row['due'] == day+31 and row['gap'] == 1 and row.get('variant',0) == (variant+1)%3
+                compare.press('Enter')
+                edit_reason.press('Enter')
+                assert draft.input_value() == wrong_reason and reason['probe'] in page.inner_text('#review-clue')
+                assert page.evaluate('studioReview.snapshot()') == supported
+                draft.fill(reason['wording']['answer'][2])
+                check_reason.press('Enter')
+                assert card['explanation'] in page.inner_text('#review-feedback')
+                assert 'tomorrow' in page.inner_text('#review-feedback')
+                assert page.evaluate('studioReview.snapshot()') == supported and draft.input_value() == ''
+                tested += 1
+        print(tested,'supported geometry reviews preserved their drafts and choice order and rotated once.',flush=True)
+        save()
+        assert wrong_reason not in page.evaluate('JSON.stringify(localStorage)')
+        page.clock.set_fixed_time(today+timedelta(days=31))
+        page.reload()
+        open_reviews()
+        page.locator('#review-start').press('Enter')
+        assert page.inner_text('#review-prompt') == group[0]['prompt']
+        assert draft.input_value() == ''
     if args.upper_maths:
         keys = ['england-ks4-quadratics/2','us-algebra1-growth/1']
         page.clock.set_fixed_time(today+timedelta(days=30))

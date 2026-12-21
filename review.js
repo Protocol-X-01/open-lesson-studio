@@ -165,6 +165,7 @@
   const defaultReasonGuide = get('review-guide').textContent;
   const first = get('review-first'), form = get('review-explain'), writing = get('review-writing');
   const coach = get('review-coach'), exampleButton = get('review-example');
+  const editReason = get('review-edit-reason');
   const voice = get('review-voice'), speak = voice.querySelector('button');
   const inquiry = get('review-inquiry'), dialogue = get('review-dialogue');
   const reply = get('review-reply'), replyNote = get('review-reply-note');
@@ -236,6 +237,8 @@
     form.onsubmit = null;
     askScience.onclick = work.onclick = null;
     work.hidden = true;
+    editReason.hidden = true;
+    editReason.onclick = null;
     exampleButton.hidden = true;
     exampleButton.onclick = null;
     delete choices.dataset.example;
@@ -473,6 +476,7 @@
       let prompted = false;
       let askedForHelp = false;
       let usedExample = false;
+      let reasonChoices;
       const example = card.example;
       get('review-first-label').hidden = true;
       function checkReason(reason) {
@@ -497,8 +501,13 @@
         finish(result + ' ' + check + ' ' + reasoning.prompt + ' ' + reasoning.answer + '.', gap);
       }
       function showReasons() {
-        clearDraft();
-        offer([reasoning.answer, reasoning.alternative],checkReason,unsure);
+        form.hidden = true;
+        speak.textContent = 'Speak my choice';
+        if (reasonChoices) choices.replaceChildren(...reasonChoices);
+        else {
+          offer([reasoning.answer, reasoning.alternative],checkReason,unsure);
+          reasonChoices = [...choices.children];
+        }
         offerExample();
       }
       function offerExample() {
@@ -509,10 +518,11 @@
           const explaining = !form.hidden;
           if (!prompted && !recordSupport(true, !explaining)) return;
           usedExample = askedForHelp = true;
-          exampleButton.hidden = true;
+          const editingWasAvailable = !editReason.hidden;
+          exampleButton.hidden = editReason.hidden = true;
           document.dispatchEvent(new Event('studio:recall-change'));
           closeDiscussion();
-          const reasonChoices = Array.from(choices.children);
+          const originalChoices = [...choices.children];
           form.hidden = true;
           speak.textContent = 'Speak my choice';
           const teacher = get('teacher-name').textContent.trim() + ' · ';
@@ -523,10 +533,11 @@
           choices.setAttribute('aria-labelledby','review-clue');
           offer([example.answer,example.alternative], option => {
             delete choices.dataset.example;
-            choices.replaceChildren(...reasonChoices);
+            choices.replaceChildren(...originalChoices);
             choices.setAttribute('aria-labelledby','review-step');
             step.hidden = false;
             form.hidden = !explaining;
+            editReason.hidden = !editingWasAvailable;
             if (explaining) speak.textContent = 'Speak my reason';
             const reply = option === example.answer ? example.confirm : option === unsure ?
               'Let’s work it out.' : example.retry;
@@ -883,9 +894,27 @@
         if (reason === null) return guideDraft(true);
         if (reason === reasoning.alternative && !prompted) return supportDraft(false);
         if (reason === reasoning.alternative) return checkReason(reason);
+        const draftClue = clue.hidden ? '' : clue.textContent;
         clue.hidden = true;
         clue.textContent = '';
         showReasons();
+        editReason.hidden = false;
+        editReason.onclick = () => {
+          document.dispatchEvent(new Event('studio:recall-change'));
+          editReason.hidden = true;
+          choices.replaceChildren();
+          form.hidden = false;
+          speak.textContent = 'Speak my reason';
+          if (prompted) {
+            coach.hidden = true;
+            work.hidden = !reasoning.calculation?.step;
+          }
+          if (clue.hidden && draftClue) {
+            clue.textContent = draftClue;
+            clue.hidden = false;
+          }
+          writing.focus();
+        };
         step.focus();
       }
       form.onsubmit = event => {

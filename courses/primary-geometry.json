@@ -408,13 +408,17 @@
             "prompt": "Which comparison supports the label?",
             "answer": "It stops before a quarter turn",
             "alternative": "Its pointer is short",
-            "probe": "What if the whole diagram were rotated?",
+            "probe": "If you draw the same two directions with longer lines, will either line point somewhere different?",
             "wording": {
               "answer": [
-                "it stops before a quarter turn"
+                "it stops before a quarter turn",
+                "it does not turn far enough to reach east",
+                "north east is less than a right angle from north"
               ],
               "alternative": [
-                "its pointer is short"
+                "its pointer is short",
+                "the angle is small because the pointer is short",
+                "a shorter pointer makes a smaller angle"
               ]
             }
           },
@@ -435,13 +439,17 @@
               "prompt": "What stays fixed if you swap in a smaller book opened the same amount?",
               "answer": "The directions of both covers",
               "alternative": "The length of each cover",
-              "probe": "How would you use a postcard to check?",
+              "probe": "Trace the two covers as lines, then shorten the lines without turning them. Does the gap between their directions change?",
               "wording": {
                 "answer": [
-                  "the directions of both covers"
+                  "the directions of both covers",
+                  "both covers still point the same way",
+                  "the opening stays the same when i shorten the covers"
                 ],
                 "alternative": [
-                  "the length of each cover"
+                  "the length of each cover",
+                  "the lengths of the covers have to stay the same",
+                  "a smaller book cannot open as wide"
                 ]
               }
             }
@@ -463,13 +471,17 @@
               "prompt": "Why can the shorter pointer make the larger opening?",
               "answer": "The opening depends on the change in direction",
               "alternative": "The ends of longer arms must travel farther",
-              "probe": "Can you make a drawing with each pointer starting east instead?",
+              "probe": "Line the starting directions up and follow each turn past the same square corner. Which pointer stops at that corner?",
               "wording": {
                 "answer": [
-                  "the opening depends on the change in direction"
+                  "the opening depends on the change in direction",
+                  "the short pointer turns farther even though its arm is shorter",
+                  "the short pointer goes past south and the long one stops there"
                 ],
                 "alternative": [
-                  "the ends of longer arms must travel farther"
+                  "the ends of longer arms must travel farther",
+                  "the longer pointer has to make a bigger angle",
+                  "the longest pointer must turn more"
                 ]
               }
             }
@@ -794,13 +806,17 @@
             "prompt": "What makes this label reliable when the sign tilts?",
             "answer": "The side lengths and angles remain the same",
             "alternative": "The tallest corner stays put",
-            "probe": "Could its width on the page change after turning it?",
+            "probe": "Trace one corner before turning the sign. Would the tracing still fit if you turned it to match?",
             "wording": {
               "answer": [
-                "the side lengths and angles remain the same"
+                "the side lengths and angles remain the same",
+                "turning the sign does not change its corners or sides",
+                "the four sides stay equal and the corners stay square"
               ],
               "alternative": [
-                "the tallest corner stays put"
+                "the tallest corner stays put",
+                "it matters which corner is at the top",
+                "the highest corner has to stay where it is"
               ]
             }
           },
@@ -821,13 +837,17 @@
               "prompt": "Which information excludes a square?",
               "answer": "Its corners fail a right-angle test",
               "alternative": "Its sides are all equal",
-              "probe": "What if one of the corners were exactly a right angle?",
+              "probe": "Can you sketch two shapes with equal sides, then use the same square corner to tell them apart?",
               "wording": {
                 "answer": [
-                  "its corners fail a right-angle test"
+                  "its corners fail a right-angle test",
+                  "none of the corners are square corners",
+                  "it is not a square because it has no right angles"
                 ],
                 "alternative": [
-                  "its sides are all equal"
+                  "its sides are all equal",
+                  "four equal sides rule out a square",
+                  "equal sides are what keep it from being a square"
                 ]
               }
             }
@@ -849,13 +869,17 @@
               "prompt": "Which property is enough here?",
               "answer": "Four sides and four right angles",
               "alternative": "Having one pair of parallel edges",
-              "probe": "Can you draw a four-sided shape with just two right angles?",
+              "probe": "Draw a trapezium with a parallel top and bottom. Would a square corner fit every vertex?",
               "wording": {
                 "answer": [
-                  "four sides and four right angles"
+                  "four sides and four right angles",
+                  "they both have four square corners",
+                  "a square is a rectangle because all its corners are right angles"
                 ],
                 "alternative": [
-                  "having one pair of parallel edges"
+                  "having one pair of parallel edges",
+                  "one pair of sides that never meet makes a rectangle",
+                  "one pair of parallel sides is enough"
                 ]
               }
             }
@@ -1352,13 +1376,17 @@
             "prompt": "What else must be kept when reflecting across this vertical line?",
             "answer": "The original row",
             "alternative": "The original column",
-            "probe": "How does a fold help check the pair?",
+            "probe": "Draw a short line between the two beads. Should it meet the upright mirror at a square corner or run beside it?",
             "wording": {
               "answer": [
-                "the original row"
+                "the original row",
+                "the bead stays in the same row",
+                "it moves across but does not go up or down"
               ],
               "alternative": [
-                "the original column"
+                "the original column",
+                "it stays in the same column",
+                "the column number stays the same"
               ]
             }
           },
@@ -1379,13 +1407,17 @@
               "prompt": "Which path connects the points?",
               "answer": "A vertical path through the mirror",
               "alternative": "A horizontal path parallel to the mirror",
-              "probe": "Where would a point on the mirror move?",
+              "probe": "Trace the mirror with a ruler. In which direction would a pencil have to cross that ruler at a square corner?",
               "wording": {
                 "answer": [
-                  "a vertical path through the mirror"
+                  "a vertical path through the mirror",
+                  "it goes straight down across the mirror",
+                  "the line between them goes up and down"
                 ],
                 "alternative": [
-                  "a horizontal path parallel to the mirror"
+                  "a horizontal path parallel to the mirror",
+                  "the two dots are joined by a line from left to right",
+                  "their connecting line runs along the mirror"
                 ]
               }
             }
@@ -1407,13 +1439,17 @@
               "prompt": "How does folding confirm this?",
               "answer": "The fold passes through the original point",
               "alternative": "The fold shifts every point sideways",
-              "probe": "Can a whole edge of a design stay in place when reflected?",
+              "probe": "Mark a dot on the crease and fold the paper. Can you find any distance between the dot and the crease?",
               "wording": {
                 "answer": [
-                  "the fold passes through the original point"
+                  "the fold passes through the original point",
+                  "the button is on the fold itself",
+                  "the point has zero distance from the mirror so it stays put"
                 ],
                 "alternative": [
-                  "the fold shifts every point sideways"
+                  "the fold shifts every point sideways",
+                  "folding moves points that are already on the line",
+                  "every point moves to one side of the fold"
                 ]
               }
             }
@@ -1991,13 +2027,17 @@
             "prompt": "Why divide the full turn by the number of sectors?",
             "answer": "The sectors share the turn equally",
             "alternative": "All sectors have the same color",
-            "probe": "What if the dial had eight equal sectors?",
+            "probe": "Imagine repainting every sector a different colour without moving its edges. Would any turn between the lines change?",
             "wording": {
               "answer": [
-                "the sectors share the turn equally"
+                "the sectors share the turn equally",
+                "each sector is an equal part of the whole circle",
+                "the four parts take up equal amounts of the full turn"
               ],
               "alternative": [
-                "all sectors have the same color"
+                "all sectors have the same color",
+                "matching colors mean you have to divide",
+                "the color tells you how big each section is"
               ]
             }
           },
@@ -2018,13 +2058,17 @@
               "prompt": "Where should you end after a half turn?",
               "answer": "Facing the opposite direction",
               "alternative": "Facing the original direction",
-              "probe": "What if the turn were measured from west instead?",
+              "probe": "Point one hand east and make a full turn with the other. Which way does that hand point halfway through its turn?",
               "wording": {
                 "answer": [
-                  "facing the opposite direction"
+                  "facing the opposite direction",
+                  "after turning halfway it points the other way",
+                  "it turns from east to west"
                 ],
                 "alternative": [
-                  "facing the original direction"
+                  "facing the original direction",
+                  "it still points east",
+                  "a half turn brings it back to the start"
                 ]
               }
             }
@@ -2046,13 +2090,17 @@
               "prompt": "What is the quantity to count between marked directions?",
               "answer": "The gaps travelled",
               "alternative": "The marks including the start",
-              "probe": "What would change if the pointer crossed one more sector?",
+              "probe": "Move your finger from one marked line to the next. How many moves did you make, and how many marked lines did you touch?",
               "wording": {
                 "answer": [
-                  "the gaps travelled"
+                  "the gaps travelled",
+                  "count the spaces between adjacent marks",
+                  "i counted the spaces the pointer actually crossed"
                 ],
                 "alternative": [
-                  "the marks including the start"
+                  "the marks including the start",
+                  "include the mark it starts on when you count",
+                  "count every line including the first line"
                 ]
               }
             }
@@ -2294,13 +2342,17 @@
             "prompt": "Which check helps avoid the wrong scale?",
             "answer": "Compare the opening with a square corner",
             "alternative": "Use whatever scale begins on the right",
-            "probe": "What if the observed opening were smaller than the corner?",
+            "probe": "Keep your finger on the ray where the turn starts. Which row of numbers begins with zero beside that ray?",
             "wording": {
               "answer": [
-                "compare the opening with a square corner"
+                "compare the opening with a square corner",
+                "check whether the opening is wider than a right angle",
+                "a right angle helps me choose the number that is bigger than ninety"
               ],
               "alternative": [
-                "use whatever scale begins on the right"
+                "use whatever scale begins on the right",
+                "always use the zero on the right",
+                "you should start on the right even when the starting ray points left"
               ]
             }
           },
@@ -2321,13 +2373,17 @@
               "prompt": "Which second alignment lets you read from zero?",
               "answer": "One ray lines up with the baseline",
               "alternative": "A ray crosses both numbered scales",
-              "probe": "What might change if the tool shifts without turning?",
+              "probe": "Keep the center in place. Where should the zero line point when the tool is ready?",
               "wording": {
                 "answer": [
-                  "one ray lines up with the baseline"
+                  "one ray lines up with the baseline",
+                  "put the straight edge along the starting ray",
+                  "the starting ray has to line up with the zero line"
                 ],
                 "alternative": [
-                  "a ray crosses both numbered scales"
+                  "a ray crosses both numbered scales",
+                  "any ray crossing two numbers is enough",
+                  "both rows need to cross the sloping ray"
                 ]
               }
             }
@@ -2349,13 +2405,17 @@
               "prompt": "What also agrees with this reading?",
               "answer": "The opening is smaller than a right angle",
               "alternative": "The opening is larger than a straight angle",
-              "probe": "How could a corner guide confirm that quickly?",
+              "probe": "Put a square corner inside the opening. Would its second edge fall inside the marked turn or beyond it?",
               "wording": {
                 "answer": [
-                  "the opening is smaller than a right angle"
+                  "the opening is smaller than a right angle",
+                  "the angle is acute so it must be under ninety degrees",
+                  "it is less than ninety degrees"
                 ],
                 "alternative": [
-                  "the opening is larger than a straight angle"
+                  "the opening is larger than a straight angle",
+                  "the opening is more than one hundred eighty degrees",
+                  "the rays make more than a straight line"
                 ]
               }
             }
@@ -2837,13 +2897,17 @@
             "prompt": "Which relationship checks your answer?",
             "answer": "The two parts together equal the original angle",
             "alternative": "The difference between the two parts is the original angle",
-            "probe": "How could you use an open number line to show the check?",
+            "probe": "Trace the two pieces of the opening in order. Do they sit end to end or does one remove some of the other?",
             "wording": {
               "answer": [
-                "the two parts together equal the original angle"
+                "the two parts together equal the original angle",
+                "add the known part and the missing part to get the whole",
+                "the answer and fifty degrees have to make one hundred thirty degrees"
               ],
               "alternative": [
-                "the difference between the two parts is the original angle"
+                "the difference between the two parts is the original angle",
+                "subtract one part from the other to get the whole",
+                "the gap between the two parts is the total"
               ]
             }
           },
@@ -2864,13 +2928,17 @@
               "prompt": "Why can the two measures be added?",
               "answer": "They cover separate parts of one opening",
               "alternative": "They overlap in the middle",
-              "probe": "How would the calculation change if the pieces overlapped?",
+              "probe": "Draw the common edge and shade the two openings in different colours. Is there any coloured area you would count twice?",
               "wording": {
                 "answer": [
-                  "they cover separate parts of one opening"
+                  "they cover separate parts of one opening",
+                  "the angles meet at one edge without covering the same space",
+                  "the two pieces do not overlap"
                 ],
                 "alternative": [
-                  "they overlap in the middle"
+                  "they overlap in the middle",
+                  "the pieces cover the same part of the opening",
+                  "the two pieces both count the middle"
                 ]
               }
             }
@@ -2892,13 +2960,17 @@
               "prompt": "What calculation confirms the unknown?",
               "answer": "Add the unknown to the known part",
               "alternative": "Subtract the whole from the known part",
-              "probe": "What value would a square corner help you estimate?",
+              "probe": "If you start at the known part and move through the missing part, which reading should you reach?",
               "wording": {
                 "answer": [
-                  "add the unknown to the known part"
+                  "add the unknown to the known part",
+                  "put the missing angle and seventy five degrees together to make one hundred degrees",
+                  "seventy five plus twenty five makes one hundred degrees"
                 ],
                 "alternative": [
-                  "subtract the whole from the known part"
+                  "subtract the whole from the known part",
+                  "take the total away from the known angle",
+                  "subtract one hundred from seventy five"
                 ]
               }
             }
