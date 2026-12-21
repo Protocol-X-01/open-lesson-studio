@@ -300,8 +300,13 @@ function inquiryPractice(steps,input,last) {
   if (index < 0) return;
   const step = steps[index];
   const retry = (clue,practiceDraft) => ({text:clue+' '+step.prompt,practiceDraft});
+  const hold = () => {
+    const guidance = 'Share one value when you are ready to check it.';
+    return {...retry(guidance,'Check the number and unit in your draft before pressing Ask.'),guidance};
+  };
   const text = input.trim().toLowerCase().replaceAll('’',"'");
-  if (nextHintRequest.test(text) || bareHintRequest.test(text) || directAnswerRequest.test(text)) return retry(step.clue);
+  if (nextHintRequest.test(text) || bareHintRequest.test(text) || directAnswerRequest.test(text) ||
+      asksForHint(text)) return retry(step.clue);
   let attempt = text.replace(/[.!]+$/,'').replace(/^(?:i got |i think (?:it is |it's )?|my answer is |the answer is )/,'');
   if (step.units?.includes('column')) attempt = attempt.replace(/^column (\d{1,4}|[a-z]+(?:[ -][a-z]+)?)$/,'$1 column');
   const value = numericForm(attempt)
@@ -322,7 +327,7 @@ function inquiryPractice(steps,input,last) {
   const alternative = attempt.match(/^(?:would it be|what about|how about|perhaps) (?:column )?(.+?)\??$/);
   if (/^\d.*\bor\b/.test(value) || /^(?:is it|could it be|maybe)\b/.test(value) ||
       (alternative && /^(?:\.?\d|point )/.test(numericForm(alternative[1])))) {
-    return retry('Share one value when you are ready to check it.');
+    return hold();
   }
   const match = value.match(/^(\d{1,4}(?:\.\d{1,3})?)(?: *([a-z]+(?:[ /][a-z]+)*))?$/);
   if (!match) {
@@ -330,9 +335,10 @@ function inquiryPractice(steps,input,last) {
       const clue = 'The decimal has separated digits. If you meant one number, check the digits and enter it together.';
       return retry(clue,clue);
     }
-    if (/^\d/.test(value)) return retry('Share one value when you are ready to check it.');
+    if (/^\d/.test(value)) return hold();
     return;
   }
+  if (tentativeReply(input,true)) return hold();
   const practiceDraft = 'Check the number and unit in your draft before pressing Ask.';
   if (match[2] && !step.units?.includes(match[2])) {
     const clue = 'Check that the unit matches the question.';

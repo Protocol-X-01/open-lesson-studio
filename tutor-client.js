@@ -396,7 +396,7 @@
   }
   function interrupt() {
     clearTeacherAnnouncement();
-    if (quantityTask) connection();
+    if (quantityTask || lessonInquiryState?.editing) connection();
     closeClaimCheck(true);
     lessonInquiryState = undefined;
     computingTalk = undefined;
@@ -2314,6 +2314,8 @@
     if (answerScience('Give me a clue')) return;
     if (checkpointTurn?.hint) return checkpointTurn.hint();
     if (quantityTask) return quantityPractice(quantityTask,'hint');
+    const scoped = lessonInquiryState && currentLessonInquiry('Give me a clue');
+    if (scoped) return showLessonInquiry(scoped);
     if (methodRound) return checkMethod('hint');
     if (transfer) return showTransfer('hint');
     if (gameRound !== undefined) return play(gameRound,true,puzzleStep.step);
@@ -2935,11 +2937,19 @@
     if (checkpointTurn) return checkpointInput(input);
     const inquiryAction = lessonInquiryAction(input);
     if (inquiryAction) {
+      connection();
       question.value = '';
       return inquiryAction[1]();
     }
     const lessonInquiry = currentLessonInquiry(input);
     if (lessonInquiry) {
+      if (lessonInquiry.guidance) {
+        if (lessonInquiryState) lessonInquiryState.editing = true;
+        connection(lessonInquiry.guidance,true);
+        question.focus();
+        return;
+      }
+      connection();
       question.value = '';
       return showLessonInquiry(lessonInquiry);
     }

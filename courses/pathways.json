@@ -25411,8 +25411,8 @@
         "alignment": {
           "standard": "KS4 · interpret roots and intercepts graphically",
           "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
-          "evidence": "Read the two roots and distinguish a horizontal coordinate from a height.",
-          "gap": "Use a graph with a nonzero vertical intercept and estimate a root between plotted readings."
+          "evidence": "Read roots, distinguish a vertical intercept from a floor contact and estimate a root between two plotted readings.",
+          "gap": "Compare a straight-segment estimate with a denser sample near the same crossing and explain the difference."
         },
         "coach": {
           "answer": "Eight centimetres",
@@ -25539,6 +25539,41 @@
             ],
             "first": "At the top and at a foot, which quantity changes between the two coordinates?",
             "again": "A root is where the output is zero. The top is where the height stops increasing and begins decreasing in this model.",
+            "practice": [
+              {
+                "prompt": "A new model arch follows h = (x + 2)(6 − x)/2, with both axes in centimetres. What height does the graph cross the vertical axis at?",
+                "answer": 6,
+                "units": ["cm", "centimetres", "centimeters"],
+                "clue": "On the vertical axis the horizontal coordinate is zero. Substitute that input and calculate the height.",
+                "retry": {
+                  "0": "Zero is the horizontal coordinate here. Find the height at that coordinate.",
+                  "12": "Check the division after multiplying the two brackets."
+                },
+                "worked": "The vertical intercept has height 6 centimetres. At x = 0 the rule gives (2 × 6) ÷ 2. The floor contacts occur where the height is zero."
+              },
+              {
+                "prompt": "A plotted profile is 1.2 centimetres above the floor line at x = 4 and 0.8 below it at x = 5. Approximate that stretch by a straight segment. At what horizontal coordinate does the segment cross the floor line?",
+                "answer": 4.6,
+                "units": ["cm", "centimetres", "centimeters"],
+                "clue": "Find the total fall between the readings. What fraction of that fall is needed to reach zero from the first reading?",
+                "retry": {
+                  "4.5": "The first point is farther from zero vertically. The straight segment needs to go more than halfway across.",
+                  "0.6": "That is the horizontal distance along the segment. Add it to the left coordinate."
+                },
+                "worked": "The estimate is x = 4.6 centimetres. The total fall is 2 centimetres, so reaching zero takes 1.2 ÷ 2 of the one-centimetre horizontal span. The real curve can cross at a slightly different point."
+              },
+              {
+                "prompt": "Try a new profile. At x = 11 its height relative to the baseline is 3 centimetres. At x = 13 it is −1 centimetre. Using a straight segment between the readings, what is your estimate of the horizontal coordinate at height zero?",
+                "answer": 12.5,
+                "units": ["cm", "centimetres", "centimeters"],
+                "clue": "Compare the fall from the first reading to zero with the total fall. Apply that fraction to the full horizontal distance.",
+                "retry": {
+                  "12": "That is the midpoint. Look at the unequal distances above and below zero.",
+                  "11.75": "The fraction of the interval is three quarters. The horizontal interval spans two centimetres."
+                },
+                "worked": "The estimate is x = 12.5 centimetres. Reaching zero uses 3 of the 4 centimetres of fall, so move three quarters of 2 centimetres from x = 11. A closer pair of readings could refine the estimate."
+              }
+            ],
             "approaches": {
               "Maya": "If you coloured every point of zero height, would you colour the top?",
               "Daniel": "How would you explain a foot and a peak to someone who had only the table?",
@@ -26791,8 +26826,8 @@
         "alignment": {
           "standard": "F-LE.5 · interpret the parameters of a linear function in context",
           "source": "https://www2.cde.ca.gov/cacs/id/web/595",
-          "evidence": "Interpret the starting count, factor and difference in context, then qualify a forecast at capacity.",
-          "gap": "Compare the models with new data, including after capacity changes, and explain what each model estimates."
+          "evidence": "Interpret the model parameters and use completed bookings and turned-away requests to check a forecast before and after a capacity change.",
+          "gap": "Compare forecasts over several weeks and consider people whose requests were missed by both records."
         },
         "coach": {
           "answer": "Demand could exceed capacity in that model",
@@ -26893,6 +26928,41 @@
             ],
             "first": "If all slots fill, what happens to someone who still wants a reservation? Which quantity would miss that person?",
             "again": "Capacity caps how many can be served. A demand forecast refers to requests or potential requests, which may exceed that limit.",
+            "practice": [
+              {
+                "prompt": "A library forecasts D(t) = 48 + 12t requests, where t counts weeks since launch. In week 2 it can serve 60 requests. How many requests does this model predict will exceed capacity in week 2?",
+                "answer": 12,
+                "units": ["request", "requests"],
+                "clue": "Use the starting count and the weekly increase to find the week 2 forecast. Then compare it with the number that can be served.",
+                "retry": {
+                  "72": "That is the whole forecast. The question asks how much is above capacity.",
+                  "24": "That is the growth since launch. Compare the forecast with the service limit."
+                },
+                "worked": "The model predicts 12 requests beyond capacity. It starts at 48, adds 12 twice for a forecast of 72, and capacity is 60."
+              },
+              {
+                "prompt": "Week 2 is over. The library served 60 requests and recorded 18 additional requests that it turned away. How many distinct requests do these two records show altogether?",
+                "answer": 78,
+                "units": ["request", "requests"],
+                "clue": "A request can be recorded even when the library cannot serve it. Combine the two disjoint groups.",
+                "retry": {
+                  "60": "That is the number served. Include the distinct requests that were turned away.",
+                  "72": "That is the prediction from the model. Use the two observed counts this time."
+                },
+                "worked": "The records show 78 requests, because 60 were served and 18 more were turned away. That is 6 more than the forecast. People who did not submit a request are outside both records."
+              },
+              {
+                "prompt": "Later the library raises capacity to 80 and serves 80 requests. It records 9 more requests turned away. A new forecast predicted 96 requests. By how many is that forecast above the recorded total?",
+                "answer": 7,
+                "units": ["request", "requests"],
+                "clue": "Build the total from the two observed counts. Compare the forecast with that total, rather than with capacity.",
+                "retry": {
+                  "16": "That compares the forecast with capacity. First include the 9 turned-away requests in the observed total.",
+                  "9": "Nine is the count turned away, which is one part of the recorded total."
+                },
+                "worked": "The forecast is 7 requests above the recorded total. The records show 80 + 9 = 89, and 96 − 89 = 7. A single difference cannot tell us what will happen next week."
+              }
+            ],
             "approaches": {
               "Maya": "Would a full day of appointments tell you how many more people wanted them?",
               "Daniel": "What would you tell a teammate who used completed bookings as the demand total?",

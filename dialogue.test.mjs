@@ -2002,8 +2002,12 @@ test('plotted-point practice keeps the current pair open and offers a fresh row 
 
 test('upper maths inquiries give scoped feedback before moving to new numerical work', () => {
   for (const [title, tries, correct] of [
+    ['Find where a model arch meets the floor',['0 cm','4.5 cm','11.75 cm'],
+      ['Six centimetres','Four point six cm','Twelve point five centimetres']],
     ['Check whether a rectangular display will fit',['18.5','17.5','21.5'],['Seventeen point five centimetres','16 cm','21']],
     ['Recover a missing weekly multiplier',['5 weeks','Eight divided by three','39 readers'],['Three weeks','2 times','Thirty-six readers']],
+    ['Explain a forecast and its limits',['72 requests','60 requests','16 requests'],
+      ['Twelve requests','Seventy-eight requests','Seven requests']],
   ]) {
     const lesson = lessons.find(item => item.title === title);
     const inquiry = lesson.inquiries[0];
@@ -2019,6 +2023,10 @@ test('upper maths inquiries give scoped feedback before moving to new numerical 
       const ask = input => reply.lessonInquiry(lesson,input,previous,'Anika')?.text;
       assert.equal(ask('Why?'),step.clue+' '+step.prompt);
       assert.match(ask('Is it '+correct[index]+'?'),/^Share one value/);
+      const draft = reply.lessonInquiry(lesson,'I think it is '+correct[index],previous,'Anika');
+      assert.match(draft.guidance,/Share one value/);
+      assert.ok(draft.text.endsWith(step.prompt));
+      assert.ok(!draft.text.includes(step.worked));
       const feedback = ask(tries[index]);
       assert.ok(feedback.endsWith(step.prompt));
       assert.ok(Object.values(step.retry).some(clue => feedback.startsWith(clue)));

@@ -68,8 +68,18 @@ For the fourth item, award one point for comparing the observation with the exac
 | B | Observed 40 against a prediction of 40 | The reading supports the model for these weeks. Week five would test the prediction of 20 and a later week would test extrapolation. |
 | C | Observed 35 against a prediction of 30 | Matching the endpoints does not make the model fit the middle reading. |
 
+## Score the model check separately
+
+Award one point for the calculated estimate or forecast comparison. Award a second point for distinguishing the two quantities. In England, accept a valid graph or equivalent calculation. The vertical intercept gives height at horizontal position zero. The crossing estimate is the horizontal position where the segment reaches height zero. In California, the recorded total combines fulfilled and turned-away requests. Counting completed bookings alone misses observed unmet demand.
+
+| Card | England estimate | California recorded requests and comparison |
+| --- | --- | --- |
+| A | 7.9 cm | 55 requests. The forecast is 5 below the recorded total. |
+| B | 2.8 cm | 69 requests. The forecast is 7 above the recorded total. |
+| C | 6.4 cm | 98 requests. The forecast is 8 above the recorded total. |
+
 ## Run the three occasions
 
 Choose the route by the learner's current class or skill, then counterbalance the cards before the lesson using **A → B → C**, **B → C → A**, or **C → A → B**. Use the first card before the activities, the second immediately after and the third 7 to 11 days later. Ask the learner to explain a decision and note any assistance. Keep this scoring key out of sight throughout. Ask an independent educator to check the worked key and review a sample of anonymous scores before interpreting any pattern.
 
-Use the [secondary maths pilot protocol](secondary-maths-pilot.md) for consent, withdrawal, access arrangements and private capture. Retain the exact archive hash, route, card order, core, third-item and fourth-item scores for each visit, any assistance used and the reason for a missing visit. Avoid identifying details and keep household observations private. Use the observations descriptively while the pilot is small. This is an evaluation plan with no participant results.
+Use the [secondary maths pilot protocol](secondary-maths-pilot.md) for consent, withdrawal, access arrangements and private capture. Retain the exact archive hash, route, card order, core, third-item, fourth-item and model-check scores for each visit, any assistance used and the reason for a missing visit. Avoid identifying details and keep household observations private. Use the observations descriptively while the pilot is small. This is an evaluation plan with no participant results.

@@ -71,6 +71,15 @@ if args.upper_maths:
             'Can demand go above the capacity?'],
     }
 
+upper_practice = {
+    ('england-ks4-quadratics',0): (['0 cm','4.5 cm','11.75 cm'],
+                                  ['six centimetres','four point six cm','twelve point five centimetres']),
+    ('england-ks4-quadratics',2): (['18.5','17.5','21.5'], ['seventeen point five centimetres','16 cm','21']),
+    ('us-algebra1-growth',1): (['5 weeks','eight divided by three','39 readers'], ['three weeks','2 times','36']),
+    ('us-algebra1-growth',2): (['72 requests','60 requests','16 requests'],
+                              ['twelve requests','seventy-eight requests','seven requests']),
+}
+
 with sync_playwright() as pw:
     browser = pw.chromium.launch(executable_path=shutil.which('chromium'))
     page = browser.new_page(offline=True, viewport={'width':320,'height':720}, reduced_motion='reduce')
@@ -393,14 +402,20 @@ with sync_playwright() as pw:
                     choose('Show me another way')
                     expect(answer).to_have_text(topic['again'])
                     ask('Try it with numbers')
-                    wrong, right = (
-                        (['18.5', '17.5', '21.5'], ['seventeen point five centimetres', '16 cm', '21'])
-                        if course['path'] == 'england' else
-                        (['5 weeks', 'eight divided by three', '39 readers'], ['three weeks', '2 times', '36'])
-                    )
+                    wrong, right = upper_practice[(course_id,step)]
                     for mini, incorrect, correct in zip(topic['practice'], wrong, right, strict=True):
                         expect(answer).to_contain_text(mini['prompt'])
                         expect(answer).not_to_contain_text(mini['worked'])
+                        prior = answer.inner_text()
+                        draft = 'I think it is ' + correct
+                        ask(draft)
+                        expect(field).to_have_value(draft)
+                        expect(field).to_be_focused()
+                        expect(page.locator('#tutor-status')).to_contain_text('Share one value')
+                        expect(answer).to_have_text(prior)
+                        page.locator('#teacher-clue').press('Enter')
+                        expect(answer).to_have_text(mini['clue']+' '+mini['prompt'])
+                        expect(field).to_have_value(draft)
                         ask(incorrect)
                         expect(answer).to_contain_text(mini['prompt'])
                         expect(answer).not_to_contain_text(mini['worked'])
