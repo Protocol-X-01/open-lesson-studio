@@ -10879,9 +10879,12 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
   const meanQuestion = new RegExp('^(?:(?:i (?:worked out|think) that|find|is) )?(?:the )?(?:arithmetic )?mean of '+
     '(-?'+number+'(?:(?: *, *(?:and )?| and )-?'+number+'){1,11})'+
     '(?: (?:is|equals|equal to) (-?'+number+')(?:\\. is my reasoning (?:right|correct)(?: because [^?!.]+)?)?)?$');
-  function normalize(input) {
-    return input.trim().toLowerCase().replace(/\s+/g,' ').replace(/[?!.]$/,'').trim()
-      .replace(/^(?:please )?(?:what is|what’s|what's|calculate|solve|how much is) /,'')
+  function normalize(input, question = true) {
+    const text = input.trim().toLowerCase().replace(/\s+/g,' ');
+    const phrase = question ? text.replace(/[?!.]$/,'').trim()
+      .replace(/^(?:please )?(?:what is|what’s|what's|calculate|solve|how much is) /,'') :
+      text.replace(/[!.]$/,'').trim();
+    return phrase
       .replace(/\b[a-z]+\b/g, w => small.includes(w) ? String(small.indexOf(w)) : w)
       .replace(/\b(\d{1,3}(?:,\d{3})+)\b/g, group => group.replaceAll(',',''))
       .replace(/\b([a-z]+) (squared|cubed)\b/g, (_,name,power) => (power === 'squared' ? 'square ' : 'cubic ')+name)
@@ -11277,7 +11280,7 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
     }
   }
   function assess(task,input) {
-    const text = normalize(input).replace(/^(?:i got|i think it is|my answer is|it is) /,'').replace(/^minus /,'-');
+    const text = normalize(input,false).replace(/^(?:i got|my answer is|it is) /,'').replace(/^minus /,'-');
     const match = text.match(/^(-?(?:\d{1,60}(?:\.\d{1,12})?|\.\d{1,12})(?:\/\d{1,60})?) *(.*)$/);
     if (!match) return 'Enter a number, with the requested unit if there is one.';
     const [top,bottom] = match[1].split('/');
@@ -14866,6 +14869,7 @@ const studioBoard = (() => {
     delete decisions.dataset.rephrase;
     delete decisions.dataset.evidence;
     delete decisions.dataset.readingGuide;
+    delete decisions.dataset.calculation;
     delete stage.dataset.puzzle;
     id('leave-puzzle').hidden = true;
     id('puzzle-why').hidden = true;
@@ -15879,6 +15883,13 @@ const studioBoard = (() => {
     if (window.studioWrittenReply.checkPanelWords(input)) return window.studioWrittenReply.panelRepair;
   };
   window.studioReplyDraft = input => {
+    if (quantityTask) {
+      const request = quantityRequest(input);
+      if (request) return {request:request === 'hint' ? 'Give me a clue' : 'Show the working'};
+      return {practiceDraft:quantityDeciding(input) ?
+        'Your draft sounds tentative. You can ask for a clue or edit it before pressing Ask.' :
+        'Check the number and any unit before pressing Ask.'};
+    }
     if (computingTalk) {
       const choice = computingChoice(input);
       if (choice) return {choice:choice[0],request:''};
@@ -15950,6 +15961,14 @@ const studioBoard = (() => {
     else checkMethod('clarify');
     return true;
   }
+  function quantityRequest(input) {
+    if (/^(?:show (?:me )?(?:the )?working|explain the working)[.!?]*$/i.test(input)) return 'worked';
+    if (/^(?:help|hint|clue|give me a (?:hint|clue)|explain|why)[.!?]*$/i.test(input)) return 'hint';
+  }
+  function quantityDeciding(input) {
+    return tentativeReply(input,true) || /\bor\b/i.test(input) ||
+      /^(?:please )?(?:what is|what['’]s|how much is|calculate|solve)\b/i.test(input);
+  }
   function quantityPractice(task, action = 'start', input = '') {
     previous = undefined;
     followup.checked = false;
@@ -15959,8 +15978,12 @@ const studioBoard = (() => {
       else say('What would you like to try next?', 'question', 'Your turn');
       question.focus();
     }];
-    const feedback = action === 'attempt' && window.studioQuantity.assess(task,input);
+    const deciding = action === 'attempt' && quantityDeciding(input);
+    if (action === 'attempt' && !deciding) question.value = '';
+    const feedback = action === 'attempt' && (deciding ?
+      'Share one result when you’re ready. '+task.hint : window.studioQuantity.assess(task,input));
     if (action === 'worked' || feedback === null) {
+      question.value = '';
       const next = window.studioQuantity.practice(task.prompt);
       const options = next ? [['Try another',() => quantityPractice(next)],back] : [back];
       say(task.sum+' · '+task.check,action === 'worked' ? 'example' : 'correct',
@@ -15968,9 +15991,10 @@ const studioBoard = (() => {
       return;
     }
     const lead = action === 'hint' ? task.hint : feedback || 'Try this one.';
-    say(lead+' '+task.prompt,feedback ? 'retry' : action === 'hint' ? 'hint' : 'question','Calculation practice',
+    say(lead+' '+task.prompt,deciding || action === 'hint' ? 'hint' : feedback ? 'retry' : 'question','Calculation practice',
       [['Give me a clue',clue],['Show the working',explain],back]);
     quantityTask = task;
+    decisions.dataset.calculation = 'true';
     mode.value = 'auto';
     mode.hidden = true;
     id('teacher-question-label').textContent = 'Your result'+(task.target ? ' in '+task.target : '');
@@ -17389,11 +17413,9 @@ const studioBoard = (() => {
       }
     }
     if (quantityTask) {
-      question.value = '';
-      if (/^(?:help|hint|clue|give me a clue)[.!?]*$/i.test(input)) clue();
-      else if (/^(?:show the working|explain|why)[.!?]*$/i.test(input)) explain();
-      else quantityPractice(quantityTask,'attempt',input);
-      return;
+      const request = quantityRequest(input);
+      if (request) question.value = '';
+      return quantityPractice(quantityTask,request || 'attempt',input);
     }
     if (confirmNumber && /^(yes|no)[.!?]*$/i.test(input)) {
       question.value = '';
@@ -18827,7 +18849,9 @@ const studioTeacherArt = (() => {
     const counts = practice ? reviewButtons().slice(0,2) : asking ? labels : [];
     id('count-mode').hidden = !(counts.length === 2 &&
       counts.every(b => /^(zero|one|two|three|four|five|six|seven|eight|nine)$/i.test(b.textContent.trim())));
-    session.reply = asking && (labels.length >= 2 || id('teacher-decisions').dataset.prediction === 'true') && Boolean(words('tutor-answer'));
+    const options = id('teacher-decisions').dataset;
+    session.reply = asking && (labels.length >= 2 || options.prediction === 'true' || options.calculation === 'true') &&
+      Boolean(words('tutor-answer'));
     id('spoken-answer-title').textContent = session.reply ? 'Speak a reply' : asking ? 'Speak a question' : 'Speak an answer';
     const recall = scope === 'recall';
     session.inquiry = recall && !id('review-dialogue').hidden;

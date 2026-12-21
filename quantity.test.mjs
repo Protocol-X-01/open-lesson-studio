@@ -182,6 +182,11 @@ test('whole claims and modes avoid endorsing nearby numbers and exposing answers
 test('practice checks both the submitted quantity and unit, including equivalent representations', () => {
   const length = practice('3.5 feet to inches');
   assert.equal(assess(length,'66 in'),null);
+  assert.equal(assess(length,'I got 66 inches.'),null);
+  for (const draft of ['66 in?','I think it is 66 inches','What is 66 inches?','what is 66 inches',
+    '66 inches or 42 inches','not 66 inches']) {
+    assert.notEqual(assess(length,draft),null,draft);
+  }
   assert.match(assess(length,'66 cm'),/inches/);
   assert.match(assess(length,'66'),/inches/);
   assert.match(assess(length,'42 inches'),/Try again/);
@@ -190,6 +195,7 @@ test('practice checks both the submitted quantity and unit, including equivalent
   assert.equal(assess(practice('2 - 10'),'minus six'),null);
   const fraction = practice('2 ÷ 6');
   assert.equal(assess(fraction,'8/12'),null);
+  assert.notEqual(assess(fraction,'8/12?'),null);
   assert.match(assess(fraction,'4/0'),/zero/);
   assert.ok(assess(fraction,'4/6 apples'));
   assert.ok(assess(fraction,'not 4/6'));

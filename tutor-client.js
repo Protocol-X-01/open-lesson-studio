@@ -416,6 +416,7 @@
     delete decisions.dataset.rephrase;
     delete decisions.dataset.evidence;
     delete decisions.dataset.readingGuide;
+    delete decisions.dataset.calculation;
     delete stage.dataset.puzzle;
     id('leave-puzzle').hidden = true;
     id('puzzle-why').hidden = true;
@@ -1429,6 +1430,13 @@
     if (window.studioWrittenReply.checkPanelWords(input)) return window.studioWrittenReply.panelRepair;
   };
   window.studioReplyDraft = input => {
+    if (quantityTask) {
+      const request = quantityRequest(input);
+      if (request) return {request:request === 'hint' ? 'Give me a clue' : 'Show the working'};
+      return {practiceDraft:quantityDeciding(input) ?
+        'Your draft sounds tentative. You can ask for a clue or edit it before pressing Ask.' :
+        'Check the number and any unit before pressing Ask.'};
+    }
     if (computingTalk) {
       const choice = computingChoice(input);
       if (choice) return {choice:choice[0],request:''};
@@ -1500,6 +1508,14 @@
     else checkMethod('clarify');
     return true;
   }
+  function quantityRequest(input) {
+    if (/^(?:show (?:me )?(?:the )?working|explain the working)[.!?]*$/i.test(input)) return 'worked';
+    if (/^(?:help|hint|clue|give me a (?:hint|clue)|explain|why)[.!?]*$/i.test(input)) return 'hint';
+  }
+  function quantityDeciding(input) {
+    return tentativeReply(input,true) || /\bor\b/i.test(input) ||
+      /^(?:please )?(?:what is|what['’]s|how much is|calculate|solve)\b/i.test(input);
+  }
   function quantityPractice(task, action = 'start', input = '') {
     previous = undefined;
     followup.checked = false;
@@ -1509,8 +1525,12 @@
       else say('What would you like to try next?', 'question', 'Your turn');
       question.focus();
     }];
-    const feedback = action === 'attempt' && window.studioQuantity.assess(task,input);
+    const deciding = action === 'attempt' && quantityDeciding(input);
+    if (action === 'attempt' && !deciding) question.value = '';
+    const feedback = action === 'attempt' && (deciding ?
+      'Share one result when you’re ready. '+task.hint : window.studioQuantity.assess(task,input));
     if (action === 'worked' || feedback === null) {
+      question.value = '';
       const next = window.studioQuantity.practice(task.prompt);
       const options = next ? [['Try another',() => quantityPractice(next)],back] : [back];
       say(task.sum+' · '+task.check,action === 'worked' ? 'example' : 'correct',
@@ -1518,9 +1538,10 @@
       return;
     }
     const lead = action === 'hint' ? task.hint : feedback || 'Try this one.';
-    say(lead+' '+task.prompt,feedback ? 'retry' : action === 'hint' ? 'hint' : 'question','Calculation practice',
+    say(lead+' '+task.prompt,deciding || action === 'hint' ? 'hint' : feedback ? 'retry' : 'question','Calculation practice',
       [['Give me a clue',clue],['Show the working',explain],back]);
     quantityTask = task;
+    decisions.dataset.calculation = 'true';
     mode.value = 'auto';
     mode.hidden = true;
     id('teacher-question-label').textContent = 'Your result'+(task.target ? ' in '+task.target : '');
@@ -2939,11 +2960,9 @@
       }
     }
     if (quantityTask) {
-      question.value = '';
-      if (/^(?:help|hint|clue|give me a clue)[.!?]*$/i.test(input)) clue();
-      else if (/^(?:show the working|explain|why)[.!?]*$/i.test(input)) explain();
-      else quantityPractice(quantityTask,'attempt',input);
-      return;
+      const request = quantityRequest(input);
+      if (request) question.value = '';
+      return quantityPractice(quantityTask,request || 'attempt',input);
     }
     if (confirmNumber && /^(yes|no)[.!?]*$/i.test(input)) {
       question.value = '';

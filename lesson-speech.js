@@ -862,7 +862,9 @@
     const counts = practice ? reviewButtons().slice(0,2) : asking ? labels : [];
     id('count-mode').hidden = !(counts.length === 2 &&
       counts.every(b => /^(zero|one|two|three|four|five|six|seven|eight|nine)$/i.test(b.textContent.trim())));
-    session.reply = asking && (labels.length >= 2 || id('teacher-decisions').dataset.prediction === 'true') && Boolean(words('tutor-answer'));
+    const options = id('teacher-decisions').dataset;
+    session.reply = asking && (labels.length >= 2 || options.prediction === 'true' || options.calculation === 'true') &&
+      Boolean(words('tutor-answer'));
     id('spoken-answer-title').textContent = session.reply ? 'Speak a reply' : asking ? 'Speak a question' : 'Speak an answer';
     const recall = scope === 'recall';
     session.inquiry = recall && !id('review-dialogue').hidden;

@@ -33,6 +33,8 @@ with sync_playwright() as pw:
             expect(page.locator('#tutor-status')).to_contain_text('Local model detected')
         board = page.locator('#tutor-answer')
         decisions = page.locator('#teacher-decisions')
+        composer = page.locator('#tutor-question')
+        review = page.evaluate('JSON.stringify(studioReview.snapshot())')
         def ask(question, expected):
             page.fill('#tutor-question',question)
             page.press('#ask-tutor','Enter')
@@ -42,6 +44,19 @@ with sync_playwright() as pw:
         ask('0.25 m² in cm²','2500 cm²')
         decisions.get_by_text('Try a similar calculation').click()
         expect(board).to_contain_text('2.25 m² in cm²')
+        options = decisions.get_by_role('button').all_inner_texts()
+        for draft in ['22500 cm²?', 'I think it is 22500 cm²', 'What is 22500 cm²?',
+                      'What is 22500 cm²',
+                      '22500 cm² or 2500 cm²']:
+            ask(draft,'Share one result when you’re ready.')
+            preview = page.evaluate('draft=>studioReplyDraft(draft)',draft)
+            assert 'tentative' in preview['practiceDraft']
+            expect(composer).to_have_value(draft)
+            expect(board).to_contain_text('2.25 m² in cm²')
+            assert '22500' not in board.inner_text()
+            assert decisions.get_by_role('button').all_inner_texts() == options
+        ask('Why?', 'both edges')
+        assert '22500' not in board.inner_text()
         ask('22500 cm','Give your answer in cm²')
         ask('225 cm²','both edges')
         assert '22500' not in board.inner_text()
@@ -55,14 +70,17 @@ with sync_playwright() as pw:
         assert '12' not in board.inner_text()
         page.select_option('#tutor-mode','challenge')
         ask('2 ÷ 6','4 ÷ 6')
+        ask('8/12?','Share one result when you’re ready.')
+        expect(composer).to_have_value('8/12?')
+        assert '2/3' not in board.inner_text()
         ask('8/12','2/3')
         decisions.get_by_text('Try another').click()
         page.click('#teacher-clue')
         assert '=' not in board.inner_text()
-        page.click('#teacher-example')
-        expect(board).to_contain_text('6 ÷ 6 = 1')
+        ask('Show the working','6 ÷ 6 = 1')
         page.keyboard.press('Escape')
+        assert page.evaluate('JSON.stringify(studioReview.snapshot())') == review
         assert not page.inner_text('#tutor-answer') and not errors, errors
-        print(url.split(':')[0], 'search, inverse, unit retry, equivalent fraction, hint and reset passed')
+        print(url.split(':')[0], 'search, inverse, tentative drafts, unit retry, equivalent fraction, hint and reset passed')
         page.close()
     browser.close()

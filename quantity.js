@@ -37,9 +37,12 @@
   const meanQuestion = new RegExp('^(?:(?:i (?:worked out|think) that|find|is) )?(?:the )?(?:arithmetic )?mean of '+
     '(-?'+number+'(?:(?: *, *(?:and )?| and )-?'+number+'){1,11})'+
     '(?: (?:is|equals|equal to) (-?'+number+')(?:\\. is my reasoning (?:right|correct)(?: because [^?!.]+)?)?)?$');
-  function normalize(input) {
-    return input.trim().toLowerCase().replace(/\s+/g,' ').replace(/[?!.]$/,'').trim()
-      .replace(/^(?:please )?(?:what is|what’s|what's|calculate|solve|how much is) /,'')
+  function normalize(input, question = true) {
+    const text = input.trim().toLowerCase().replace(/\s+/g,' ');
+    const phrase = question ? text.replace(/[?!.]$/,'').trim()
+      .replace(/^(?:please )?(?:what is|what’s|what's|calculate|solve|how much is) /,'') :
+      text.replace(/[!.]$/,'').trim();
+    return phrase
       .replace(/\b[a-z]+\b/g, w => small.includes(w) ? String(small.indexOf(w)) : w)
       .replace(/\b(\d{1,3}(?:,\d{3})+)\b/g, group => group.replaceAll(',',''))
       .replace(/\b([a-z]+) (squared|cubed)\b/g, (_,name,power) => (power === 'squared' ? 'square ' : 'cubic ')+name)
@@ -435,7 +438,7 @@
     }
   }
   function assess(task,input) {
-    const text = normalize(input).replace(/^(?:i got|i think it is|my answer is|it is) /,'').replace(/^minus /,'-');
+    const text = normalize(input,false).replace(/^(?:i got|my answer is|it is) /,'').replace(/^minus /,'-');
     const match = text.match(/^(-?(?:\d{1,60}(?:\.\d{1,12})?|\.\d{1,12})(?:\/\d{1,60})?) *(.*)$/);
     if (!match) return 'Enter a number, with the requested unit if there is one.';
     const [top,bottom] = match[1].split('/');
