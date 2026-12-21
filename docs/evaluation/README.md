@@ -291,6 +291,8 @@ The microphone preview now flags a tentative result before **Add to question**. 
 
 In Chromium, the packaged local speech server synthesised two inputs with Kokoro and transcribed them with Whisper Tiny. Robin’s England input returned “I think it is 33 pens.” Maya’s California input returned “I got 12 inches. Is that right?” The earlier `b6abbc2` archive showed neither preview. The updated archive showed both, allowed edits, and retained the question and review schedule through Add and Ask. A definite answer and correct method then earned the three-day review interval. The browser’s only POST requests went to local transcription. Repeat with `python3 tools/check-transfer-speech.py --port PORT`. This run used synthetic microphone audio. Physical listening and natural learner speech remain open.
 
+The `010cdf3` browser inventory matches 4,624 entries from the earlier `a359717` rehearsal. Only `lesson-dialogue.js` and `tutor-client.js` changed. The private audio index links 3,527 audio entries to 964 written sources. All 4,626 browser rights decisions are still pending. [Exact download hashes and inventory comparison](browser-rights-010cdf3.json)
+
 ## Teacher conversations and optional review · 15 December 2026
 
 On 5aa231a, a correct typed answer to the first England money question created no record with review enabled. The teacher now updates the same local plan as the lesson buttons. Recognised wrong answers and failed method choices shorten the gap to one day. A new numerical transfer result needs a matching method choice to start an independent three-day gap. Only delayed recall can extend an existing interval. A card already due stays due, with its current question variant.
