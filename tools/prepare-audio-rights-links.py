@@ -58,11 +58,11 @@ def write_csv(path, fields, rows):
         writer.writerows(tuple(cell(str(value)) for value in row) for row in rows)
 
 
-def prepare(review, expected_summary, rehearsal, output):
+def prepare(review, expected_summary, rehearsal, output, *, browser=False):
     if output.exists() or output.is_symlink() or output.resolve().is_relative_to(ROOT):
         raise ValueError('Choose a new private evidence directory outside the repository.')
     pinned = json.loads(expected_summary.read_bytes())
-    audit_result = audit(review,expected_summary,rehearsal)
+    audit_result = audit(review,expected_summary,rehearsal,browser=browser)
     if (pinned['distribution']['revision'] != audit_result['revision'] or
             pinned['inventory_sha256'] != audit_result['inventory_sha256']):
         raise ValueError('Retained review evidence changed during verification.')
@@ -118,9 +118,10 @@ def main():
     parser.add_argument('expected_summary',type=Path)
     parser.add_argument('rehearsal',type=Path)
     parser.add_argument('output',type=Path)
+    parser.add_argument('--browser',action='store_true',help='Use the exact two browser ZIPs')
     args = parser.parse_args()
     try:
-        result = prepare(args.review,args.expected_summary,args.rehearsal,args.output)
+        result = prepare(args.review,args.expected_summary,args.rehearsal,args.output,browser=args.browser)
     except (OSError,ValueError,KeyError,TypeError,csv.Error,tarfile.TarError,subprocess.CalledProcessError) as error:
         parser.error(str(error))
     print(json.dumps(result,indent=2))

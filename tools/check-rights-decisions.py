@@ -1,4 +1,4 @@
-"""Check whether an exact frozen rehearsal has complete recorded rights decisions."""
+"""Check whether an exact classroom distribution has complete recorded rights decisions."""
 import argparse
 from collections import Counter, defaultdict
 import csv
@@ -13,12 +13,12 @@ import re
 from review_fingerprint import IDENTITY_COLUMNS, REVIEW_COLUMNS
 
 read_inventory = import_module('compare-rights-review').read_inventory
-ARTIFACTS = ('classroom-unsigned.aab', 'app-universal-release-unsigned.apk',
-             'Open-Lesson-Studio-offline.zip', 'Spoken-Classroom.zip')
+BROWSER_ARTIFACTS = ('Open-Lesson-Studio-offline.zip', 'Spoken-Classroom.zip')
+ARTIFACTS = ('classroom-unsigned.aab', 'app-universal-release-unsigned.apk', *BROWSER_ARTIFACTS)
 STATUSES = ('Unreviewed', 'In review', 'Blocked', 'Approved')
 
 
-def audit(folder, expected, rehearsal):
+def audit(folder, expected, rehearsal, *, browser=False):
     if expected.samefile(folder/'summary.json'):
         raise ValueError('Use a separately retained review summary.')
     csv_text = (folder/'review.csv').read_bytes().decode('utf-8-sig')
@@ -27,13 +27,15 @@ def audit(folder, expected, rehearsal):
     if not items:
         raise ValueError('The retained inventory contains no review items.')
     distribution = pinned.get('distribution')
+    artifacts = BROWSER_ARTIFACTS if browser else ARTIFACTS
     if (not isinstance(distribution, dict) or
             not re.fullmatch(r'[0-9a-f]{40}', distribution.get('revision') or '') or
-            set(distribution.get('sha256') or {}) != set(ARTIFACTS)):
-        raise ValueError('The retained summary must identify all four frozen files and the source revision.')
-    if distribution['sha256'][ARTIFACTS[0]] != identity['bundle']:
+            set(distribution.get('sha256') or {}) != set(artifacts) or
+            distribution.get('scope') != ('browser' if browser else None)):
+        raise ValueError('The retained summary must identify the selected distribution scope, its files and source revision.')
+    if not browser and distribution['sha256'][ARTIFACTS[0]] != identity['bundle']:
         raise ValueError('The retained bundle hashes disagree.')
-    for name in ARTIFACTS:
+    for name in artifacts:
         with (rehearsal/name).open('rb') as stream:
             if file_digest(stream, 'sha256').hexdigest() != distribution['sha256'][name]:
                 raise ValueError(f'Frozen file differs from the retained summary: {name}')
@@ -67,6 +69,7 @@ def audit(folder, expected, rehearsal):
     totals = sum(groups.values(), Counter())
     pending = sum(totals.values()) - totals['Approved']
     return {
+        'scope': 'browser' if browser else 'android rehearsal',
         'revision': distribution['revision'],
         'bundle_sha256': identity['bundle'],
         'inventory_sha256': identity['inventory_sha256'],
@@ -82,10 +85,11 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('review', type=Path, help='Private reviewed inventory directory')
     parser.add_argument('expected_summary', type=Path, help='Separately retained inventory summary')
-    parser.add_argument('rehearsal', type=Path, help='Directory containing the four frozen downloads')
+    parser.add_argument('rehearsal', type=Path, help='Directory containing the frozen distribution files')
+    parser.add_argument('--browser',action='store_true',help='Check decisions for the two browser ZIPs')
     args = parser.parse_args()
     try:
-        result = audit(args.review, args.expected_summary, args.rehearsal)
+        result = audit(args.review, args.expected_summary, args.rehearsal, browser=args.browser)
     except (OSError, ValueError, KeyError, TypeError, csv.Error) as error:
         parser.error(str(error))
     print(json.dumps(result, indent=2))

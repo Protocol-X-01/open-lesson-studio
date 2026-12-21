@@ -156,6 +156,21 @@ Use `Unreviewed`, `In review`, `Blocked` or `Approved` in the status column. Rec
 
 The 2,673 rows cover selected teaching content, media, visual assets and native dependencies. Generated worksheets, contributor history, optional speech and chat installations, third-party model terms and independent educational review require separate work. The inventory does not modify the packaged notices.
 
+### Review the browser downloads
+
+From a clean checkout of the browser candidate, use a private folder containing the exact two browser ZIPs. Keep a separate copy of the generated summary before editing the worksheet. The summary binds the source revision, the built classroom and both ZIPs to the worksheet’s immutable columns.
+
+```sh
+python3 tools/prepare-rights-review.py --browser "$BROWSER_DOWNLOADS" "$PRIVATE_BROWSER_REVIEW"
+cp "$PRIVATE_BROWSER_REVIEW/summary.json" "$RETAINED_BROWSER_SUMMARY"
+python3 tools/check-rights-decisions.py --browser "$PRIVATE_BROWSER_REVIEW" \
+  "$RETAINED_BROWSER_SUMMARY" "$BROWSER_DOWNLOADS"
+python3 tools/prepare-audio-rights-links.py --browser "$PRIVATE_BROWSER_REVIEW" \
+  "$RETAINED_BROWSER_SUMMARY" "$BROWSER_DOWNLOADS" "$NEW_PRIVATE_AUDIO_PACKET"
+```
+
+The browser check reports recorded decisions for those two ZIPs. The Android rehearsal has its own worksheet and requires the two native packages as well. The browser audio lookup lists the related current writing and keeps the original reviewer fields private.
+
 ### Connect recordings to written rights entries
 
 Generate a private lookup using the frozen inventory, the separately retained summary and the four frozen files. The repository must contain the recorded source revision. The tool exports that revision, so local changes to lesson text do not affect these links.

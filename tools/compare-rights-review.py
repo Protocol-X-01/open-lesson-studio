@@ -19,7 +19,12 @@ def fingerprint(value):
 def read_inventory(folder, expected=None, *, csv_text=None):
     summary = json.loads((folder/'summary.json').read_bytes())
     components = json.loads((folder/'components.json').read_bytes())
-    if fingerprint(components['bundle_sha256']) != summary['bundle_sha256']:
+    distribution = components.get('distribution')
+    browser = isinstance(distribution,dict) and distribution.get('scope') == 'browser'
+    bundle = components['bundle_sha256']
+    if browser and bundle is not None:
+        raise ValueError('Component inventory and summary refer to different builds')
+    if summary['bundle_sha256'] != (None if browser else fingerprint(bundle)):
         raise ValueError('Component inventory and summary refer to different builds')
     if components.get('distribution') != summary.get('distribution'):
         raise ValueError('Download evidence differs from the summary')
@@ -46,7 +51,7 @@ def read_inventory(folder, expected=None, *, csv_text=None):
         texts.add(path.name)
     if len(texts)!=summary['source_files']:
         raise ValueError('Source text count changed')
-    identity = dict(bundle=summary['bundle_sha256'],html=fingerprint(summary['html_sha256']))
+    identity = dict(bundle=bundle,html=fingerprint(summary['html_sha256']))
     if 'inventory_sha256' in summary:
         rows = [(*key,*value) for key,value in items.items()]
         actual = inventory_digest(identity['html'],components,rows,texts)
@@ -59,8 +64,10 @@ def read_inventory(folder, expected=None, *, csv_text=None):
         pinned = json.loads(expected.read_bytes()) if isinstance(expected,Path) else expected
         if pinned.get('distribution') != summary.get('distribution'):
             raise ValueError('Download evidence differs from the expected summary')
-        if any(identity[name]!=fingerprint(pinned.get(field)) for name,field in (
-                ('bundle','bundle_sha256'),('html','html_sha256'),('inventory_sha256','inventory_sha256'))):
+        expected_bundle = pinned['bundle_sha256'] if browser else fingerprint(pinned['bundle_sha256'])
+        if (bundle != expected_bundle or
+                any(identity[name]!=fingerprint(pinned.get(field)) for name,field in (
+                    ('html','html_sha256'),('inventory_sha256','inventory_sha256')))):
             raise ValueError('Review inventory does not match the expected summary')
     return identity,items,texts
 

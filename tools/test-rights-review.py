@@ -422,6 +422,44 @@ class Review(unittest.TestCase):
             with self.assertRaisesRegex(ValueError,'Frozen file differs'):
                 decisions.audit(folder,pinned,root)
 
+    def test_browser_review_requires_two_pinned_downloads_and_keeps_approvals_private(self):
+        decisions = import_module('check-rights-decisions')
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            key = native.digest(b'original')
+            row = ('course','course.json#0','Example lesson',key)
+            for name in decisions.BROWSER_ARTIFACTS:
+                (root/name).write_bytes(b'original')
+            review_folder = root/'review'
+            with (patch.object(review.subprocess,'check_output',return_value='a'*40),
+                  patch.object(review.subprocess,'run',return_value=Mock(returncode=0)),
+                  patch.object(review,'verified_page',return_value=b'original'),
+                  patch.object(review.rehearsal,'archived',return_value=b'original'),
+                  patch.object(review,'classroom_items',return_value=[row]) as items,
+                  patch.object(review,'browser_distribution',return_value=dict.fromkeys(decisions.BROWSER_ARTIFACTS,key))):
+                summary = review.prepare_browser(root,review_folder)
+                items.assert_called_once_with(include_android=False)
+            self.assertIsNone(summary['bundle_sha256'])
+            self.assertEqual(summary['distribution']['scope'],'browser')
+            pin = root/'pin.json'
+            pin.write_text(json.dumps(summary))
+            pending = decisions.audit(review_folder,pin,root,browser=True)
+            self.assertFalse(pending['all_decisions_recorded'])
+            self.assertEqual(pending['pending_rows'],1)
+            with self.assertRaisesRegex(ValueError,'selected distribution scope'):
+                decisions.audit(review_folder,pin,root)
+            approved = ['Approved',*['private notes']*6,'2026-12-21']
+            with (review_folder/'review.csv').open('w',newline='') as stream:
+                writer = csv.writer(stream)
+                writer.writerow(IDENTITY_COLUMNS + REVIEW_COLUMNS)
+                writer.writerow([*row,*approved])
+            result = decisions.audit(review_folder,pin,root,browser=True)
+            self.assertTrue(result['all_decisions_recorded'])
+            self.assertNotIn('private notes',json.dumps(result))
+            (root/'Open-Lesson-Studio-offline.zip').write_bytes(b'new')
+            with self.assertRaisesRegex(ValueError,'Frozen file differs'):
+                decisions.audit(review_folder,pin,root,browser=True)
+
     def test_inventory_digest_separates_source_identity_from_review_notes(self):
         read = import_module('compare-rights-review').read_inventory
         with TemporaryDirectory() as tmp:

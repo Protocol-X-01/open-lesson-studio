@@ -1,4 +1,4 @@
-"""Build a private, unapproved work list for one reviewed Android rehearsal."""
+"""Build a private rights worksheet for an exact classroom distribution."""
 import argparse
 from base64 import b64decode
 from collections import Counter
@@ -151,6 +151,22 @@ def prepare(bundle, folder):
                 'Rehearsal does not contain this classroom')
     items = list(classroom_items())
     report['distribution'] = distribution(bundle.parent, packages, page, items)
+    return write_review(folder, page, report, [*items, *components(report)], files)
+
+
+def prepare_browser(downloads, folder):
+    revision = subprocess.check_output(['git','rev-parse','HEAD'], cwd=ROOT, text=True).strip()
+    require(subprocess.run(['git','diff','--quiet',revision,'--'], cwd=ROOT).returncode == 0,
+            'Use a clean checkout of the browser revision being reviewed')
+    page = verified_page()
+    require(rehearsal.archived(revision,'index.html') == page, 'Different source classroom')
+    items = list(classroom_items(include_android=False))
+    hashes = browser_distribution(downloads,revision,page,items)
+    report = dict(bundle_sha256=None, distribution=dict(scope='browser',revision=revision,sha256=hashes))
+    return write_review(folder, page, report, items, {})
+
+
+def write_review(folder, page, report, items, files):
     folder.mkdir(mode=0o700)
     texts = folder/'source-texts'
     texts.mkdir(mode=0o700)
@@ -163,7 +179,7 @@ def prepare(bundle, folder):
     with (folder/'review.csv').open('w',newline='',encoding='utf-8') as out:
         writer = csv.writer(out)
         writer.writerow(IDENTITY_COLUMNS + REVIEW_COLUMNS)
-        for group,name,label,key in [*items, *components(report)]:
+        for group,name,label,key in items:
             require((group,name) not in seen, 'Duplicate review row '+name)
             seen.add((group,name))
             counts[group] += 1
@@ -178,14 +194,19 @@ def prepare(bundle, folder):
 
 if __name__=='__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('bundle',type=Path)
+    parser.add_argument('source',type=Path,help='Android bundle, or directory with both browser ZIPs when using --browser')
+    parser.add_argument('--browser',action='store_true',help='Prepare a worksheet for the two browser ZIPs')
     parser.add_argument('destination',type=Path)
     args = parser.parse_args()
     os.umask(0o077)
     if args.destination.exists():
         parser.error('Use a new private directory to preserve existing decisions')
-    with TemporaryDirectory(dir=args.destination.parent) as scratch:
-        output = Path(scratch)/'review'
-        summary = prepare(args.bundle,output)
-        output.rename(args.destination)
+    try:
+        with TemporaryDirectory(dir=args.destination.parent) as scratch:
+            output = Path(scratch)/'review'
+            prepare_review = prepare_browser if args.browser else prepare
+            summary = prepare_review(args.source,output)
+            output.rename(args.destination)
+    except (OSError, ValueError, KeyError, subprocess.CalledProcessError) as error:
+        parser.error(str(error))
     print(json.dumps(summary,indent=2))
