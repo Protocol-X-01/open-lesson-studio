@@ -1,5 +1,7 @@
 # Android rehearsals
 
+The `54660b1` rehearsal reproduces the unsigned packages and verifies the higher-contrast number line in the installed Android classroom. [Readability and release evidence](fraction-contrast-54660b1.md)
+
 The `30a11ce` rehearsal checks California Grade 3 fraction narration, marker tracing and written coaching on offline Android 16. It also identified the low contrast on the teacher’s number line, corrected in later classroom source. [Fraction number-line rehearsal](fraction-lines-30a11ce.md)
 
 The `71b8196` rehearsal reproduces the unsigned packages and checks Robin’s two regional story voices, the Stop control and a single **Learn together** turn on offline Android 16. [English story recordings on Android](stories-71b8196.md)
