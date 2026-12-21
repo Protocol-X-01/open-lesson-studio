@@ -85,6 +85,28 @@ with sync_playwright() as pw:
     assert set(schedule) == {'us-grade3-fraction-lines/2'}, schedule
     ask('Are 3/6 and 4/8 equal on this number line?')
     expect(response).to_have_text('They land at the same point. Each fraction reaches halfway along the same whole.')
+    board = page.locator('.stage-board')
+    teacher_line = board.locator('.fraction-number-line')
+    expect(teacher_line).to_be_visible()
+    board.get_by_role('button',name='Trace to Q',exact=True).press('Enter')
+    expect(board.locator('#teacher-figure').get_by_role('status')).to_have_text(
+        'Marker Q is 4 equal steps from 0. The whole line has 8 equal steps.')
+    contrast = teacher_line.evaluate(r"""line => {
+      const luminance = color => {
+        const [r,g,b] = color.match(/\d+/g).map(n => {
+          const channel = Number(n)/255;
+          return channel <= .04045 ? channel/12.92 : ((channel+.055)/1.055)**2.4;
+        });
+        return .2126*r + .7152*g + .0722*b;
+      };
+      const bg = luminance(getComputedStyle(line.closest('.stage-board')).backgroundColor);
+      return [line, ...line.querySelectorAll('span')].map(node => {
+        const fg = luminance(getComputedStyle(node).color);
+        return (Math.max(fg,bg)+.05)/(Math.min(fg,bg)+.05);
+      });
+    }""")
+    assert min(contrast) >= 4.5, contrast
+    print(f'Teacher-board number line minimum contrast: {min(contrast):.2f}:1.')
     ask('Give me a clue: Are 3/6 and 4/8 equal?')
     expect(response).to_have_text('How could you mark both fractions from zero on two lines with the same whole?')
     assert page.evaluate('studioReview.snapshot().records') == schedule
