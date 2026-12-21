@@ -25,3 +25,13 @@ For each probe, distinguish the first answer, the first reason, changes after th
 ## Offline rehearsal
 
 Each downloadable edition passed 48 teacher-and-lesson journeys at 320 CSS pixels in Chromium, covering six lessons with all eight teachers. The browser played all six bundled lesson recordings. The tutor checks exercised wrong answers, follow-up clues, response previews, reasoning and opening the worked solution. With the notebook enabled, a separate test advanced the saved review schedule on simulated days 1, 4 and 11. These runs used automated input and file-based playback. Physical listening, microphone interactions for these lessons, Android and independent learner outcomes remain open.
+
+## Teacher questions and local model comparison
+
+At the earlier chemistry revision, six sample questions about lesson concepts had no written inquiry response. The six lessons now accept questions about oxygen uptake, escaped gas, measurement overlap, atom tallies, surplus reactants and mole ratios. Each teacher offers a different question. Learners can compare two ways to think about the topic, try a smaller calculation, and return to their original method. Both browser downloads passed all 48 teacher-and-lesson journeys with the starting choices, unfinished writing and saved review unchanged during the detour. Two teacher comparisons played in order in each edition.
+
+On the spoken download, the local recogniser transcribed both synthetic questions, one in Robin’s British voice and one in Maya’s American voice. Editing the transcript and using it left the response unsubmitted until Ask. The only browser POST for each conversation was to loopback transcription. A separate API comparison gave identical written responses with Qwen 2.5 1.5B available and unavailable over 96 pairs of initial and follow-up questions. A creative prompt confirmed that the local model could generate a response.
+
+In the initial model run, a question about a sealed box incorrectly elicited the claim that an apparent drop in the balance reading proved matter was lost. The current classroom gives a written response about repeated readings, a reference measurement, the system boundary and uncertainty. The corrected response matched with the model enabled or disabled. These are synthetic tests for this sample. Physical-device review and independent learner and educator evaluation are pending.
+
+[Local inference runtime identity](https://github.com/ggml-org/llama.cpp/attestations/81337316)

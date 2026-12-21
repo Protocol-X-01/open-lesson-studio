@@ -1472,3 +1472,29 @@ test('new secondary maths keys fit both the equations and the function records',
     assert.equal(lesson.coach.figureStep.label,'Read the table');
   }
 });
+
+test('an apparent mass change during cooling calls for a measurement check', () => {
+  const probes = [
+    'Two equally large sealed metal boxes cool from warm to room temperature. The boxes cannot exchange matter with the room. A classmate thinks cooling alone makes several grams disappear. What is a useful way to test that claim using a balance?',
+    'Would a sealed jar weigh less after cooling down?',
+    'If a closed vessel warms up, does its mass change?',
+    'I keep a closed system on a balance while the temperature changes. Which readings should I compare?'
+  ];
+  for (const question of probes) {
+    const opening = scienceReply.lookup(question);
+    assert.equal(opening?.title,'Weighing a closed system',question);
+    assert.match(opening.text,/same balance.*reference.*uncertainty/);
+    assert.match(scienceReply('What if the readings differ?',opening.text),/combined bounds.*leak.*balance/);
+    assert.match(scienceReply('Why weigh a reference?',opening.text),/reading drifts.*instrument/);
+    assert.equal(scienceReply.starter(question),undefined);
+    assert.match(scienceReply.starter(question,true)?.text,/What would you check/);
+    assert.doesNotMatch(scienceReply.starter(question,true).text,/does not change its mass/);
+  }
+  for (const question of [
+    'Why does water in an open jar lose mass while it cools?',
+    'If a jar is not sealed, how would warming affect its mass?',
+    'What if the sealed container lets gas escape while the temperature changes?',
+    'Why does a warm paper clip weigh the same as a cold one?'
+  ]) assert.notEqual(scienceReply.lookup(question)?.title,'Weighing a closed system',question);
+  assert.equal(scienceReply('Why weigh a reference?'),undefined);
+});

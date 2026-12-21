@@ -502,7 +502,7 @@ test('teacher approaches stay with their inquiry and return to the shared explan
       assert.equal(reply.lessonInquiry(lesson,'Why?',item.first,'constructor')?.text,item.again);
     }
   }
-  assert.equal(combinations,584);
+  assert.equal(combinations,632);
 });
 
 test('primary geometry coaches uncertain choices and checks new angles before explaining them', () => {
@@ -2220,4 +2220,48 @@ test('tentative and conflicting workshop comparisons preserve both plans and the
   }
   assert.match(step('No solution for Plan B and every value for A',fresh),/Plan A leaves −5 = −5/);
   assert.equal(step('Why do some equations use y?'),undefined);
+});
+
+test('chemistry inquiries give all eight teachers a scoped question and check fresh practice without grading a draft', () => {
+  const probes = [
+    ['Explain a mass gain in air','Why does the iron get heavier from oxygen?','zero grams','0.6 grams','0 ounces'],
+    ['Account for gas that escapes','What happens to the mass of gas that leaves the container?','point six grams','2 grams','0.6 ounces'],
+    ['Judge what a balance can establish','Can the same mass fit both uncertainty intervals?','eighteen point five grams','18.2 grams','18.5 ounces'],
+    ['Count atoms on both sides','How do both products contribute to the oxygen tally?','six oxygen atoms','3 oxygen atoms','6 molecules'],
+    ['Include reactant that remains','Should surplus oxygen be included in the mass account?','twenty three grams','18.3 grams','23 ounces'],
+    ['Connect moles to grams','Why use the balanced equation before converting to grams?','sixty six grams','88 grams','66 moles'],
+  ];
+  for (const [title, paraphrase, right, wrong, wrongUnit] of probes) {
+    const lesson = lessons.find(l => l.title === title);
+    const [topic] = lesson.inquiries;
+    const [step] = topic.practice;
+    const teachers = Object.keys(topic.approaches);
+    assert.equal(teachers.length,8);
+    assert.equal(new Set(Object.values(topic.approaches)).size,8);
+    for (const teacher of teachers) {
+      const ask = (input,last) => reply.lessonInquiry(lesson,input,last,teacher);
+      for (const input of [...topic.questions,paraphrase]) {
+        const turn = ask(input);
+        assert.equal(turn?.text,topic.first,input);
+        assert.equal(turn.followup.text,topic.approaches[teacher],teacher);
+      }
+      assert.equal(ask('Show me another way',topic.first)?.text,topic.approaches[teacher]);
+      assert.equal(ask('Why?',topic.approaches[teacher])?.text,topic.again);
+      assert.equal(ask('Why?',lesson.coach.method.prompt),undefined);
+      assert.equal(ask('What is the capital of Peru?'),undefined);
+      assert.equal(ask(lesson.try),undefined);
+      assert.equal(ask(lesson.coach.transfer),undefined);
+      assert.equal(ask(wrongUnit,step.prompt).text,'Check that the unit matches the question. '+step.prompt);
+      assert.match(ask('Could it be '+right+'?',step.prompt).text,/^Share one value/);
+      const retry = ask(wrong,step.prompt);
+      assert.ok(Object.values(step.retry).some(clue => retry.text===clue+' '+step.prompt),title);
+      assert.equal(ask(right,retry.text).text,step.worked,title);
+      assert.equal(ask(right,lesson.coach.transfer),undefined);
+    }
+    for (const text of [topic.first,topic.again,...Object.values(topic.approaches),step.clue,...Object.values(step.retry)]) {
+      for (const key of [lesson.coach.answer,lesson.coach.reason,lesson.coach.worked,step.worked]) {
+        assert.ok(!text.toLowerCase().includes(key.toLowerCase()),title+' reveals '+key);
+      }
+    }
+  }
 });

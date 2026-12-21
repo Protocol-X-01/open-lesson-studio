@@ -5058,6 +5058,15 @@ Compare the balance reading after the reaction with the reading before it.
 </details>
 
 <details>
+<summary>Why can a piece of iron get heavier in air?</summary>
+
+Imagine drawing a boundary tightly around the solid before and after the reaction. Which atoms could cross it from the surrounding air?
+
+The solid can gain oxygen atoms from the surrounding air. The balance reports what is inside the solid boundary. A larger boundary including the air accounts for both sides of the transfer.
+
+</details>
+
+<details>
 <summary>Check your thinking</summary>
 
 0.8 grams. The 0.8 g increase is oxygen added to the solid. Subtract 12.0 g from 12.8 g.
@@ -5128,6 +5137,15 @@ The reading fell. Compare the starting mass with the material still on the balan
 </details>
 
 <details>
+<summary>Can escaped gas still have mass?</summary>
+
+Imagine that you could weigh the room air and the vessel as one system. Where would you put the gas in your before-and-after account?
+
+A gas carries mass even when it is difficult to see. Gas leaving the vessel reduces the amount supported by that balance. A wider accounting boundary keeps the escaped gas in the total.
+
+</details>
+
+<details>
 <summary>Check your thinking</summary>
 
 1.2 grams. 35.2 − 34.0 = 1.2 g. The missing mass on the balance belongs to gas now in the room.
@@ -5194,6 +5212,15 @@ Is the apparent mass loss resolved by these readings?
 <summary>Give me a hint</summary>
 
 Build a possible interval around each displayed value and look for a shared value.
+
+</details>
+
+<details>
+<summary>Can the masses be equal when the measurement ranges overlap?</summary>
+
+Choose any candidate mass between the two central readings. What must be true about that candidate before you could use it for both observations?
+
+An actual mass consistent with both readings must belong to both allowed ranges. A shared value makes equality possible. Separate ranges tell you to investigate the measurements or the modeled boundary.
 
 </details>
 
@@ -5285,6 +5312,15 @@ Make an oxygen subtotal for each product, then add the subtotals.
 </details>
 
 <details>
+<summary>Why count oxygen in water as well as the oxygen molecule?</summary>
+
+Circle every product formula that contains the symbol O. How could you keep track of oxygen in the different groups before adding the counts?
+
+Oxygen atoms can end up in more than one product. Find each formula containing oxygen, multiply its oxygen subscript by its coefficient, and add those contributions.
+
+</details>
+
+<details>
 <summary>Check your thinking</summary>
 
 4 oxygen atoms. The two water molecules contribute two oxygen atoms and the oxygen molecule contributes two more.
@@ -5355,6 +5391,15 @@ Separate the oxygen present at the start from the oxygen required by the given r
 </details>
 
 <details>
+<summary>Where does the leftover oxygen appear in the mass total?</summary>
+
+Draw separate boxes for the substance that formed and any oxygen still present after the reaction. Which box would appear on the balance if both materials stay inside?
+
+Only the oxygen that reacts becomes part of the product. Extra oxygen stays in the system as oxygen molecules. Count it separately alongside the product in the final mass total.
+
+</details>
+
+<details>
 <summary>Check your thinking</summary>
 
 8 grams. The same amount of carbon uses the same 32 g of oxygen. 40 − 32 = 8 g of oxygen remains.
@@ -5421,6 +5466,15 @@ What mass of magnesium oxide corresponds to 2 moles of product?
 <summary>Give me a hint</summary>
 
 Multiply the amount of the product in moles by its mass per mole.
+
+</details>
+
+<details>
+<summary>Why do we need a coefficient before using the molar mass?</summary>
+
+Suppose you know the amount of one reactant in moles but want grams of product. Which part of the model connects two substances, and which part converts units for just one?
+
+Coefficients connect amounts of different substances in moles. Molar mass converts the amount of one substance from moles to grams. Choose that substance’s own conversion factor.
 
 </details>
 

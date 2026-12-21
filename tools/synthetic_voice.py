@@ -6,9 +6,11 @@ import tempfile
 import urllib.request
 
 
-def synthetic(origin, directory, text='I choose the first one.', teacher='Daniel'):
-    request = urllib.request.Request(origin+'/api/speech/speak', json.dumps(
-        dict(teacher=teacher,text=text)).encode(),
+def synthetic(origin, directory, text='I choose the first one.', teacher='Daniel', locale=None):
+    body = dict(teacher=teacher, text=text)
+    if locale:
+        body['locale'] = locale
+    request = urllib.request.Request(origin+'/api/speech/speak', json.dumps(body).encode(),
         {'Content-Type':'application/json','Origin':origin})
     destination = Path(tempfile.mkdtemp(dir=directory))/'sample.wav'
     with urllib.request.urlopen(request, timeout=90) as audio:

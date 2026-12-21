@@ -1076,9 +1076,26 @@
     },
   ];
 
-  // Match complete questions. In particular, avoid diagnosing a sick plant.
+  const closedMass = {
+    title:'Weighing a closed system',
+    paraphrase:text =>
+      /\b(?:sealed|closed) (?:[a-z]+ ){0,2}(?:box(?:es)?|bottles?|jars?|containers?|vessels?|systems?)\b/.test(text) &&
+      /\b(?:cool(?:s|ed|ing)?|warm(?:s|ed|ing)?|change(?:s|d)? temperature|temperature changes?)\b/.test(text) &&
+      /\b(?:mass|grams|balance|weigh|weighing|weighs|weight)\b/.test(text) &&
+      !/\b(?:(?:not|never) (?:sealed|closed)|unsealed|open (?:box(?:es)?|bottles?|jars?|containers?|vessels?|systems?)|let(?:s|ting)? (?:material|matter|gas) (?:in|out|escape))\b/.test(text),
+    starter:'Imagine weighing the whole container before and after its temperature changes. What would you check about the boundary and the balance before interpreting any difference?',
+    text:'For ordinary classroom measurements, warming or cooling a closed system by itself does not change its mass. Compare repeated readings of the whole system on the same balance with a room-temperature reference. Check the balance, the seal, air movement and any water on the outside before interpreting a difference. What difference would be larger than the uncertainty in your readings?',
+    steps:[
+      ['What if the readings differ?', /^(?:what if (?:the )?(?:readings|weights|measurements) (?:differ|are different)|what if the reading changes)$/,
+        'Check whether the difference exceeds the combined bounds of the readings. If it does, look for a leak, material on the outside, air movement or a balance problem. A changed reading alone cannot establish where matter went.'],
+      ['Why weigh a reference?', /^(?:why (?:weigh|use) (?:a |the )?reference|what does the reference tell me)$/,
+        'A room-temperature reference on the same balance gives you another reading to compare. If the reference reading drifts too, investigate the instrument or surroundings before attributing a change to the sealed object.']
+    ]
+  };
+  // Match known question contexts. In particular, avoid diagnosing a sick plant.
   const topics = [
     ...everyday,
+    closedMass,
     {
       title:'Comparing heights',
       question:/^how (?:can|could|do|would) (?:i|we|you) (?:compare (?:the )?heights? of (?:my |the )?(?:two |2 )?(?:toy |block )?towers|(?:tell|find out|see) which (?:toy |block )?tower is taller)(?: without (?:using )?a ruler)?$/,
@@ -1683,6 +1700,9 @@
     ['Strings and sound', 'The string shakes the wood. The wood makes the air shake. Your ears pick up those little pushes of air as sound.'],
     ['Why use a hollow body?', 'Think of a tiny string and a big wooden box. When the string shakes the box, the box can move much more air. That makes the sound louder.'],
     ['A shrinking puddle', 'Water can leave a puddle a tiny bit at a time. It goes into the air as a gas you cannot see.'],
+    ['Weighing a closed system', 'If the box stays sealed, cooling it alone will leave its mass the same on a classroom balance. Weigh the whole box each time, then check whether the balance and surroundings stayed steady.'],
+    ['What if the readings differ?', 'Check how far apart the readings are. Look for water on the outside or a problem with the balance before deciding that anything left the box.'],
+    ['Why weigh a reference?', 'Weigh something else that stays at room temperature. If its reading changes too, start by checking the balance.'],
     ['A pencil in water', 'Light from the wet part of the pencil turns as it comes out at a slant. Your eyes see that part in a different place.'],
     ['Is the pencil really bent?', 'Lift the pencil out. It looks straight again. The water changed the path of the light. The pencil kept its shape.'],
     ['A magnet and a paper clip', 'A magnet turns a steel clip into a little magnet for a while. The end closest to the magnet gets the strongest pull.'],
@@ -1909,7 +1929,8 @@
   }
   function starter(question,explicit=false) {
     const text = normal(question);
-    const entry = everyday.find(item => item.observation?.test(text) || (explicit && matchesTopic(item,text)));
+    const entry = everyday.find(item => item.observation?.test(text) || (explicit && matchesTopic(item,text))) ||
+      (explicit && matchesTopic(closedMass,text) ? closedMass : undefined);
     if (entry) return result(entry,undefined,entry.starter,'hint');
   }
 

@@ -61,13 +61,57 @@ with sync_playwright() as pw:
         get('choose-teacher').click();
         teacher.click();
         for (const course of courses) for (const [index, lesson] of course.lessons.entries()) {
-          const {coach} = lesson;
+          const {coach, inquiries:[topic]} = lesson;
           const check = (condition, stage) => {
             if (!condition) throw Error([teacher.dataset.teacher, lesson.title, stage, board()].join(' / '));
           };
           studioLibrary.openCourse(course, index);
           get('course-discuss').click();
           check(get('teacher-name').textContent.trim() === teacher.dataset.teacher, 'selected teacher');
+          const order = () => [...get('teacher-decisions').querySelectorAll('[data-spoken-choice]')]
+            .map(button => button.textContent).join('|');
+          const [step] = topic.practice;
+          get('course-response').value = 'private work in progress';
+          choose('Check my method');
+          const choices = order();
+          studioReview.restore({version:1,records:{[course.id+'/'+index]:{gap:7,due:Math.floor(Date.now()/86400000)+5,variant:1}}});
+          const saved = JSON.stringify(studioReview.snapshot());
+          check(studioReview.snapshot().records[course.id+'/'+index]?.gap === 7, 'seeded review');
+          const stillWorking = () => JSON.stringify(studioReview.snapshot()) === saved &&
+            get('course-response').value === 'private work in progress';
+          const exact = topic.questions[1];
+          studioReplyDraft(exact);
+          check(board() === coach.method.prompt && order() === choices && stillWorking(), 'inquiry preview');
+          await submit(exact);
+          check(board() === topic.first && stillWorking(), 'local inquiry');
+          choose('Show me another way');
+          const active = teacher.dataset.teacher;
+          const recording = speaker => 'c__'+course.id+'__'+index+'__approach_0_'+speaker.toLowerCase();
+          check(board().includes(topic.approaches[active]), 'individual approach');
+          let speakers = [...get('tutor-answer').querySelectorAll('[data-approach-speaker]')];
+          check(speakers.length === 1 && speakers[0].dataset.recording === recording(active), 'individual recording');
+          const other = Object.keys(topic.approaches).find(name => name !== active);
+          choose('Compare with '+other);
+          speakers = [...get('tutor-answer').querySelectorAll('[data-approach-speaker]')];
+          check(speakers.length === 2 && speakers.every((node, position) => {
+            const expected = position ? other : active;
+            return node.dataset.recording === recording(expected) && node.textContent.includes(topic.approaches[expected]);
+          }) && stillWorking(), 'comparison');
+          choose('Back to the explanation');
+          choose('Show me another way');
+          choose('Try it with numbers');
+          check(board() === step.prompt && stillWorking(), 'optional new practice');
+          await submit('Could it be '+step.answer+' '+step.units.at(-1)+'?');
+          check(board() === step.prompt && get('tutor-status').textContent.includes('Share one value') &&
+            get('tutor-question').value.startsWith('Could it be ') && stillWorking(), 'tentative practice');
+          const [mistake, hint] = Object.entries(step.retry)[0];
+          await submit(mistake+' '+step.units.at(-1));
+          check(board().includes(hint) && !board().includes(step.worked) && stillWorking(), 'practice misconception');
+          await submit(step.answer+' '+step.units.at(-1));
+          check(board() === step.worked && stillWorking(), 'practice explanation');
+          choose('Back to my question');
+          check(board() === coach.method.prompt && order() === choices && stillWorking(), 'return to assigned method');
+          choose('Back to the problem');
           const [wrong] = Object.keys(coach.retry);
           await submit(wrong);
           check(board().includes(coach.retry[wrong]) && !board().includes(coach.reason), 'original misconception');
@@ -98,4 +142,19 @@ with sync_playwright() as pw:
       return journeys;
     }""", keys)
     assert journeys == 48 and not errors, (journeys, errors)
-    print('Six regional recordings played and 48 offline teacher journeys passed.')
+    for key in keys:
+        page.evaluate('key => studioLibrary.openCourse(schoolLibrary.courses.find(c => c.id === key), 0)', key)
+        page.locator('#course-discuss').press('Enter')
+        choices = page.locator('#teacher-decisions')
+        choices.get_by_role('button', name='Why can a piece of iron get heavier in air?' if key == keys[0]
+                            else 'Why count oxygen in water as well as the oxygen molecule?', exact=True).press('Enter')
+        choices.get_by_role('button', name='Compare with Maya', exact=True).press('Enter')
+        page.evaluate('playedRecordings.length = 0')
+        page.locator('[data-read-lesson=tutor]').press('Enter')
+        expected = [f'/assets/lesson-voices/c__{key}__0__approach_0_{name}.mp3' for name in ['elena', 'maya']]
+        page.wait_for_function('suffixes => playedRecordings.length === 2 && '
+                               'suffixes.every((suffix, index) => playedRecordings[index].endsWith(suffix))',
+                               arg=expected, timeout=20000)
+        page.locator('#stage-close').press('Enter')
+    assert not errors, errors
+    print('Six lesson recordings and two regional duets played. All 48 offline inquiry and transfer journeys passed.')

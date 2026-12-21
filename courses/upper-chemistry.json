@@ -194,7 +194,63 @@
           "gap": "Practise measuring an appropriate reaction with a teacher and account for uncertainty in real readings.",
           "standard": "GCSE combined science · conservation of mass and interpretation of measurements",
           "source": "https://www.gov.uk/government/publications/gcse-combined-science"
-        }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Why can a piece of iron get heavier in air?",
+              "How does oxygen make the solid heavier?"
+            ],
+            "cues": [
+              [
+                "iron",
+                "solid",
+                "sample",
+                "metal"
+              ],
+              [
+                "oxygen",
+                "air",
+                "oxidation"
+              ],
+              [
+                "heavier",
+                "mass gain",
+                "gains mass",
+                "mass increase",
+                "weigh more"
+              ]
+            ],
+            "first": "Imagine drawing a boundary tightly around the solid before and after the reaction. Which atoms could cross it from the surrounding air?",
+            "again": "The solid can gain oxygen atoms from the surrounding air. The balance reports what is inside the solid boundary. A larger boundary including the air accounts for both sides of the transfer.",
+            "approaches": {
+              "Maya": "If you compared the air before and after, what change would you predict while the solid gained mass?",
+              "Daniel": "Talk through the journey of one oxygen atom. Where would you place it at the start and at the end?",
+              "Anika": "What would you keep the same to compare a model with oxygen available and a model with none available?",
+              "Robin": "First picture the solid. Then picture the air. Which way does oxygen travel?",
+              "Samira": "A parcel arrives in a room and the room gains the parcel’s mass. What plays the part of that parcel in this model?",
+              "Rafael": "Which assumption lets the balance change tell you how much oxygen alone entered?",
+              "Alex": "Sketch a line around the solid, then a larger line around the solid and the air. Where would a transfer arrow cross a line?",
+              "Elena": "How could you complete the sentence, “The mass on the balance changed because matter moved from somewhere to somewhere”?"
+            },
+            "practice": [
+              {
+                "prompt": "In a different model, the air loses 0.6 grams and the solid gains that oxygen. In grams, what total mass change is measured when the balance includes both regions?",
+                "answer": 0,
+                "units": [
+                  "g",
+                  "gram",
+                  "grams"
+                ],
+                "clue": "Use a gain for the solid and a loss for the air, then combine the signed changes.",
+                "retry": {
+                  "0.6": "That tracks one side of the transfer. How does the other region change?"
+                },
+                "worked": "The solid gains 0.6 grams and the included air loses 0.6 grams. The combined change is zero grams."
+              }
+            ]
+          }
+        ]
       },
       {
         "title": "Account for gas that escapes",
@@ -379,7 +435,65 @@
           "gap": "Use teacher-supervised observations to distinguish a gas transfer from other causes of a changing reading.",
           "standard": "GCSE combined science · conservation of mass and interpretation of measurements",
           "source": "https://www.gov.uk/government/publications/gcse-combined-science"
-        }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Can escaped gas still have mass?",
+              "Why did the reading fall once the gas escaped?"
+            ],
+            "cues": [
+              [
+                "gas",
+                "carbon dioxide"
+              ],
+              [
+                "escaped",
+                "escapes",
+                "escaping",
+                "left",
+                "leaves",
+                "vented"
+              ],
+              [
+                "mass",
+                "weight",
+                "balance",
+                "reading",
+                "lighter"
+              ]
+            ],
+            "first": "Imagine that you could weigh the room air and the vessel as one system. Where would you put the gas in your before-and-after account?",
+            "again": "A gas carries mass even when it is difficult to see. Gas leaving the vessel reduces the amount supported by that balance. A wider accounting boundary keeps the escaped gas in the total.",
+            "approaches": {
+              "Maya": "What would a second balance covering the vessel and the surrounding air show if gas moved between those parts only?",
+              "Daniel": "Can you follow one gas particle across the boundary and describe how its place in the mass account changes?",
+              "Anika": "How could a model separate the effect of gas escape from a faulty reading?",
+              "Robin": "The balance weighs the vessel. The gas moves out. Where could you find the gas now?",
+              "Samira": "If grains spill from a weighing pan onto a table, where would you look for the mass missing from the pan?",
+              "Rafael": "Which piece of the measured setup stopped supporting the gas once it entered the room?",
+              "Alex": "Can you sketch arrows from the vessel to a region that the balance ignores?",
+              "Elena": "How would you rewrite “the gas vanished” to say where it went and what the balance measures?"
+            },
+            "practice": [
+              {
+                "prompt": "A model weighs a vessel and a separate gas store together. The vessel loses 2.6 grams and 2.0 grams arrive in the store. In grams, how much gas remains outside those two weighed parts?",
+                "answer": 0.6,
+                "units": [
+                  "g",
+                  "gram",
+                  "grams"
+                ],
+                "clue": "Find the part of the vessel’s loss that the store’s gain leaves unaccounted for.",
+                "retry": {
+                  "2.6": "That is everything leaving the vessel. Some of it was weighed in the store.",
+                  "2": "That is the part that reached the store. What amount would complete the account?"
+                },
+                "worked": "2.6 − 2.0 = 0.6 grams. The two weighed parts together are missing that much material."
+              }
+            ]
+          }
+        ]
       },
       {
         "title": "Judge what a balance can establish",
@@ -563,7 +677,68 @@
           "gap": "Evaluate actual instrument resolution, repeats and experimental methods with a teacher.",
           "standard": "GCSE combined science · conservation of mass and interpretation of measurements",
           "source": "https://www.gov.uk/government/publications/gcse-combined-science"
-        }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Can the masses be equal when the measurement ranges overlap?",
+              "Why does overlap matter for deciding whether mass stayed the same?"
+            ],
+            "cues": [
+              [
+                "range",
+                "ranges",
+                "interval",
+                "intervals",
+                "uncertainty",
+                "bounds"
+              ],
+              [
+                "overlap",
+                "overlapping",
+                "same",
+                "equal",
+                "equality",
+                "shared"
+              ],
+              [
+                "mass",
+                "masses",
+                "readings",
+                "measurement"
+              ]
+            ],
+            "first": "Choose any candidate mass between the two central readings. What must be true about that candidate before you could use it for both observations?",
+            "again": "An actual mass consistent with both readings must belong to both allowed ranges. A shared value makes equality possible. Separate ranges tell you to investigate the measurements or the modeled boundary.",
+            "approaches": {
+              "Maya": "If you narrow one range while leaving both central readings fixed, how might that change your conclusion?",
+              "Daniel": "What test would you apply to a suggested actual mass for each reading, one at a time?",
+              "Anika": "Which repeat observations could help you tell an instrument problem from a boundary problem?",
+              "Robin": "Mark the low and high values on each side. Where could the same mass fit?",
+              "Samira": "Imagine two people each give a range for when they can meet. How could one meeting time satisfy both ranges?",
+              "Rafael": "Which two ends of the ranges would you compare first to see whether there is a gap?",
+              "Alex": "How would you put the two ranges on one number line and mark every place that belongs to both?",
+              "Elena": "How would you word your conclusion to distinguish “possible” from “certain”?"
+            },
+            "practice": [
+              {
+                "prompt": "The first allowed interval is 18.2 to 18.5 grams. The next is 18.5 to 18.7 grams. What single mass in grams belongs to both intervals?",
+                "answer": 18.5,
+                "units": [
+                  "g",
+                  "gram",
+                  "grams"
+                ],
+                "clue": "Look for an endpoint that each interval includes.",
+                "retry": {
+                  "18.2": "The first interval allows that value. Check whether it reaches the second interval.",
+                  "18.7": "The second interval allows that value. Where does the first interval end?"
+                },
+                "worked": "18.5 grams is the upper endpoint of the first interval and the lower endpoint of the second. Both include it."
+              }
+            ]
+          }
+        ]
       }
     ]
   },
@@ -761,7 +936,65 @@
           "gap": "Practise constructing balanced equations from additional simple formulas and representing them with particle diagrams.",
           "standard": "California HS-PS1-7 · mathematical representations of conservation of atoms and mass",
           "source": "https://www2.cde.ca.gov/cacs/id/web/29145"
-        }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Why count oxygen in water as well as the oxygen molecule?",
+              "How can water contain part of the product oxygen?"
+            ],
+            "cues": [
+              [
+                "oxygen",
+                "oxygen atoms"
+              ],
+              [
+                "water",
+                "h2o",
+                "product",
+                "products"
+              ],
+              [
+                "count",
+                "contain",
+                "contains",
+                "tally",
+                "contributes",
+                "contribute",
+                "look"
+              ]
+            ],
+            "first": "Circle every product formula that contains the symbol O. How could you keep track of oxygen in the different groups before adding the counts?",
+            "again": "Oxygen atoms can end up in more than one product. Find each formula containing oxygen, multiply its oxygen subscript by its coefficient, and add those contributions.",
+            "approaches": {
+              "Maya": "If one product also contained oxygen in a different formula, what change would you predict in a tally that omitted it?",
+              "Daniel": "What would one water molecule add to each element’s tally?",
+              "Anika": "How could you check a proposed list of product oxygen atoms against the reactant-side tally?",
+              "Robin": "Find oxygen in each product. Where would you write the total from your two counts?",
+              "Samira": "If the same color of bead appears in two bowls, how would you count that color across both bowls?",
+              "Rafael": "What does the small number after O tell you, and what does a number in front of a whole formula tell you?",
+              "Alex": "Can you draw a tally column for each product, with a row for oxygen in both columns?",
+              "Elena": "How could you explain why the words “oxygen atoms” cover more than the molecules named oxygen?"
+            },
+            "practice": [
+              {
+                "prompt": "Look only at the products of 2 SO₂ + O₂ forming 2 SO₃. How many oxygen atoms are shown on the product side of this balanced model?",
+                "answer": 6,
+                "units": [
+                  "atom",
+                  "atoms",
+                  "oxygen atoms"
+                ],
+                "clue": "Multiply the number of product molecules by the oxygen atoms in each one.",
+                "retry": {
+                  "3": "That counts oxygen for one product molecule. How many copies of the formula are shown?",
+                  "2": "That counts the copies. How many oxygen atoms does each copy contain?"
+                },
+                "worked": "There are two sulfur trioxide molecules. Each has three oxygen atoms, so the product side shows six oxygen atoms."
+              }
+            ]
+          }
+        ]
       },
       {
         "title": "Include reactant that remains",
@@ -946,7 +1179,67 @@
           "gap": "Compare other limiting-reactant models and use measurements to test when their assumptions hold.",
           "standard": "California HS-PS1-7 · mathematical representations of conservation of atoms and mass",
           "source": "https://www2.cde.ca.gov/cacs/id/web/29145"
-        }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Where does the leftover oxygen appear in the mass total?",
+              "How do you account for the reactant that was not used?"
+            ],
+            "cues": [
+              [
+                "leftover",
+                "unused",
+                "unreacted",
+                "surplus",
+                "excess",
+                "not used"
+              ],
+              [
+                "oxygen",
+                "reactant",
+                "reactants"
+              ],
+              [
+                "mass",
+                "total",
+                "account",
+                "where",
+                "included",
+                "include"
+              ]
+            ],
+            "first": "Draw separate boxes for the substance that formed and any oxygen still present after the reaction. Which box would appear on the balance if both materials stay inside?",
+            "again": "Only the oxygen that reacts becomes part of the product. Extra oxygen stays in the system as oxygen molecules. Count it separately alongside the product in the final mass total.",
+            "approaches": {
+              "Maya": "What would you predict for the leftover amount if the initial oxygen increased and the starting carbon stayed fixed?",
+              "Daniel": "How would you talk someone through the difference between oxygen supplied, oxygen used, and oxygen remaining?",
+              "Anika": "If the model assumed all the carbon reacted, what extra information would you want to check that assumption?",
+              "Robin": "Name what reacts. Name what stays behind. How would you weigh both at the end?",
+              "Samira": "After pairing one lid with each container, where would you put spare lids in an inventory of everything?",
+              "Rafael": "Which amount belongs in the product calculation, and which amount belongs in the final total outside the product?",
+              "Alex": "Draw two arrows from the starting oxygen supply. What would you label their destinations?",
+              "Elena": "How could you edit “all the reactants became product” so the statement accounts for the excess oxygen?"
+            },
+            "practice": [
+              {
+                "prompt": "In a closed model, 5 grams of carbon reacts completely with 13.3 grams of oxygen to form the only product. There were 18 grams of oxygen at the start. What total mass in grams remains in the model?",
+                "answer": 23,
+                "units": [
+                  "g",
+                  "gram",
+                  "grams"
+                ],
+                "clue": "For the whole model, account for the two initial supplies. The leftovers are still inside.",
+                "retry": {
+                  "18.3": "That is the product mass. What else is still inside the model?",
+                  "4.7": "That is leftover oxygen. What about the material that reacted?"
+                },
+                "worked": "The full system starts with 5 + 18 = 23 grams. It ends with 18.3 grams of product and 4.7 grams of unreacted oxygen in this rounded model."
+              }
+            ]
+          }
+        ]
       },
       {
         "title": "Connect moles to grams",
@@ -1131,7 +1424,59 @@
           "gap": "Interpret a mole with a particle count as well as molar mass, and derive molar masses from a periodic table.",
           "standard": "California HS-PS1-7 · mathematical representations of conservation of atoms and mass",
           "source": "https://www2.cde.ca.gov/cacs/id/web/29145"
-        }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Why do we need a coefficient before using the molar mass?",
+              "How does the mole ratio relate to converting to grams?"
+            ],
+            "cues": [
+              [
+                "coefficient",
+                "coefficients",
+                "mole ratio",
+                "mole ratios",
+                "balanced equation"
+              ],
+              [
+                "molar mass",
+                "grams",
+                "grams per mole",
+                "mass conversion"
+              ]
+            ],
+            "first": "Suppose you know the amount of one reactant in moles but want grams of product. Which part of the model connects two substances, and which part converts units for just one?",
+            "again": "Coefficients connect amounts of different substances in moles. Molar mass converts the amount of one substance from moles to grams. Choose that substance’s own conversion factor.",
+            "approaches": {
+              "Maya": "What would you predict happens to the product mass when the reactant amount doubles with the same proportions?",
+              "Daniel": "Can you narrate the path from moles of reactant to moles of product and then to grams of product?",
+              "Anika": "How would you use the reactant masses as an independent check on the product calculation?",
+              "Robin": "Read the ratio first. Then choose grams per mole. What substance do you use for that second step?",
+              "Samira": "If a recipe gives the number of rolls per tray, then the mass of each roll, which fact would you use first to estimate how much the rolls weigh?",
+              "Rafael": "If you skip the step between the two substances, under what coefficient ratio might the numerical answer happen to look right?",
+              "Alex": "Can you label arrows on a diagram for the ratio between substances and the unit conversion within one substance?",
+              "Elena": "How could you label the units in your work so it is clear when you are counting amounts and when you are measuring mass?"
+            },
+            "practice": [
+              {
+                "prompt": "Use the paper model 2 CO + O₂ → 2 CO₂. The CO₂ has a molar mass of 44 grams per mole. With exactly enough carbon monoxide, 0.75 mole of oxygen reacts. How many grams of CO₂ form?",
+                "answer": 66,
+                "units": [
+                  "g",
+                  "gram",
+                  "grams"
+                ],
+                "clue": "Use the coefficient ratio to find the amount of carbon dioxide before converting it to grams.",
+                "retry": {
+                  "33": "That uses the oxygen amount as if it were the amount of carbon dioxide. Compare their coefficients.",
+                  "88": "That scales the model to one mole of oxygen. How much oxygen was supplied here?"
+                },
+                "worked": "The equation gives two moles of carbon dioxide for every mole of oxygen molecules. 0.75 × 2 = 1.5 moles of carbon dioxide, then 1.5 × 44 = 66 grams."
+              }
+            ]
+          }
+        ]
       }
     ]
   }
