@@ -293,6 +293,12 @@ In Chromium, the packaged local speech server synthesised two inputs with Kokoro
 
 The `010cdf3` browser inventory matches 4,624 entries from the earlier `a359717` rehearsal. Only `lesson-dialogue.js` and `tutor-client.js` changed. The private audio index links 3,527 audio entries to 964 written sources. All 4,626 browser rights decisions are still pending. [Exact download hashes and inventory comparison](browser-rights-010cdf3.json)
 
+### Keeping guidance visible while editing
+
+The Android rehearsal showed the on-screen keyboard covering tentative-answer guidance below **Ask**. Draft guidance now appears above the answer field and follows it into view when focus returns. The field keeps the learner’s answer and the guidance remains its accessible description. [Earlier Android rehearsal](android/transfer-drafts-010cdf3.md)
+
+In Chromium, the two regional exercises were tested across six layouts with a 360 CSS pixel editing viewport. The earlier layout hid the guidance in eight of twelve runs. The updated layout kept the guidance and draft visible in all twelve, including at 200% text size. At 200% text size, Tab brought **Ask** into view. Linux WebKit passed the touch and draft checks in simulated iPhone 15, iPad Mini and landscape iPad Pro layouts. Orca read the guidance in both exercises. Physical-device keyboard and TalkBack checks are still open for this revision.
+
 ## Teacher conversations and optional review · 15 December 2026
 
 On 5aa231a, a correct typed answer to the first England money question created no record with review enabled. The teacher now updates the same local plan as the lesson buttons. Recognised wrong answers and failed method choices shorten the gap to one day. A new numerical transfer result needs a matching method choice to start an independent three-day gap. Only delayed recall can extend an existing interval. A card already due stays due, with its current question variant.

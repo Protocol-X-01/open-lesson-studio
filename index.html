@@ -1661,7 +1661,9 @@ dialog button { min-width:0; max-width:100%; overflow-wrap:anywhere }
 #reply-claim-source summary { min-height:44px; padding:.45rem 0; cursor:pointer; font-weight:600 }
 #reply-claim-source small { display:block; margin:.2rem 0 0 1rem; font-weight:400 }
 .teacher-toolbar button,.teacher-toolbar select { min-height:44px; font-size:.92rem; max-width:100% }
-#teacher-question-label { display:block; margin-top:.8rem; font-weight:650 }
+#tutor-form { display:flex; flex-direction:column }
+#tutor-status[data-draft-status] { order:-1 }
+#teacher-question-label { order:-2; display:block; margin-top:.8rem; font-weight:650 }
 #tutor-form textarea { min-height:4em; margin:.35rem 0 }
 #tutor-mode { width:auto; flex:1 1 10rem; min-width:0 }
 #ask-tutor { flex:1 0 auto }
@@ -2123,8 +2125,9 @@ dialog button { min-width:0; max-width:100%; overflow-wrap:anywhere }
                 <button type="button" id="cancel-tutor" hidden>Stop</button>
               </div>
               <label id="followup-option" hidden><input id="use-previous" type="checkbox" autocomplete="off"> Include my last question and its answer</label>
+              <p id="tutor-status" role="status"></p>
             </form>
-            <label class="read-replies"><input id="speak-replies" type="checkbox" autocomplete="off"> Read replies aloud</label><p id="tutor-status" role="status"></p><button type="button" id="retry-tutor" hidden>Reconnect local AI</button>
+            <label class="read-replies"><input id="speak-replies" type="checkbox" autocomplete="off"> Read replies aloud</label><button type="button" id="retry-tutor" hidden>Reconnect local AI</button>
           </section>
           <div class="stage-controls">
             <button type="button" id="stage-choose-teacher">Choose teacher</button>
@@ -14663,11 +14666,14 @@ const studioBoard = (() => {
     id('talk-teacher').textContent = 'Talk to ' + name();
   }
   function connection(message, describeDraft = false) {
+    status.toggleAttribute('data-draft-status',describeDraft);
     status.textContent = message || (available
       ? 'Local model detected · Check generated answers against the lesson.'
       : 'Offline lesson guide · Ask about a topic, try a calculation or choose an activity.');
-    if (describeDraft) question.setAttribute('aria-describedby','tutor-status');
-    else question.removeAttribute('aria-describedby');
+    if (describeDraft) {
+      question.setAttribute('aria-describedby','tutor-status');
+      keepAnswerVisible();
+    } else question.removeAttribute('aria-describedby');
     id('retry-tutor').hidden = !local || available;
   }
   async function refresh(speechOnly = false) {
@@ -14953,7 +14959,11 @@ const studioBoard = (() => {
   function keepAnswerVisible() {
     if (document.activeElement !== question) return;
     requestAnimationFrame(() => {
-      if (document.activeElement === question) revealAnswer(question);
+      if (document.activeElement !== question) return;
+      const height = window.visualViewport?.height ?? window.innerHeight;
+      const fits = status.hasAttribute('data-draft-status') &&
+        question.getBoundingClientRect().bottom - status.getBoundingClientRect().top <= height - 8;
+      revealAnswer(fits ? status : question);
     });
   }
   question.addEventListener('focus',keepAnswerVisible);
@@ -17456,7 +17466,7 @@ const studioBoard = (() => {
       // Let the screen reader announce the editable field before updating its status.
       teacherAnnouncementTimer = setTimeout(() => {
         if (transfer && !stage.hidden && question.value.trim() === input) {
-          connection('Your draft sounds tentative. Share one answer when you’re ready, or ask for a clue.',true);
+          connection('Your draft sounds tentative. Edit it or ask for a clue.',true);
         }
       },300);
       return;

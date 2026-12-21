@@ -12,6 +12,8 @@ parser.add_argument('--measure', action='store_true')
 args = parser.parse_args()
 courses = json.loads((root/'courses/pathways.json').read_text())
 scan = next(c for c in courses if c['id'] == 'us-ks3-computing')
+transfer_courses = [next(c for c in courses if c['id'] == key)
+                    for key in ('england-ks1-mathematics','us-ks1-mathematics')]
 bounds = """() => {
     const box = selector => document.querySelector(selector).getBoundingClientRect();
     const top = box('.stage-board').top, input = box('#tutor-question');
@@ -86,11 +88,46 @@ with sync_playwright() as pw:
             }""",courses)
             print('Second clues',len(results),'fit',sum(r['fits'] for r in results),
                   'visible',sum(r['visible'] for r in results))
-            assert len(results)==72
+            assert len(results)==sum(len(course['lessons']) for course in courses)
             if not args.measure:
                 for row in results:
                     assert not row['overflow'] and row['focus']=='teacher-reply', row
                     assert (row['visible'] if row['fits'] else 0<=row['top']<50), row
+        for course in transfer_courses:
+            page.set_viewport_size(dict(width=width,height=height))
+            if page.locator('#stage-close').is_visible():
+                page.locator('#stage-close').click()
+            page.evaluate('course=>studioLibrary.openCourse(course,1)',course)
+            page.locator('#course-discuss').click()
+            coach = course['lessons'][1]['coach']
+            for label in ('Check my method',coach['method']['answer'],'New problem'):
+                page.locator('#teacher-decisions').get_by_role('button',name=label,exact=True).click()
+            composer = page.locator('#tutor-question')
+            draft = 'I think it is '+coach['transferAnswers'][0]
+            composer.fill(draft)
+            page.set_viewport_size(dict(width=width,height=360))
+            page.keyboard.press('Tab')
+            assert page.locator('#ask-tutor:focus').count()
+            page.keyboard.press('Enter')
+            page.wait_for_function('document.getElementById("tutor-status").textContent.includes("Your draft sounds tentative")')
+            measure()
+            view = page.evaluate('''() => {
+              const viewport = visualViewport;
+              const box = id => document.getElementById(id).getBoundingClientRect();
+              const note = box('tutor-status'), field = box('tutor-question'), ask = box('ask-tutor');
+              const visible = box => box.top >= viewport.offsetTop-.5 &&
+                box.bottom <= viewport.offsetTop+viewport.height+.5;
+              return {note:visible(note),field:visible(field),ask:visible(ask),
+                      allFit:Math.max(ask.bottom,note.bottom)-Math.min(field.top,note.top)<=viewport.height-1,
+                      focus:document.activeElement.id};
+            }''')
+            print(course['id'],width,scale,view,flush=True)
+            assert composer.input_value()==draft and view['focus']=='tutor-question'
+            if not args.measure:
+                assert view['note'] and view['field'] and (not view['allFit'] or view['ask']),view
+            page.keyboard.press('Tab')
+            assert page.locator('#ask-tutor:focus').count()
+            assert measure()['end'] <= 360.5
         page.close()
     assert not errors, errors
     browser.close()

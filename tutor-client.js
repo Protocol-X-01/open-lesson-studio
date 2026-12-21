@@ -160,11 +160,14 @@
     id('talk-teacher').textContent = 'Talk to ' + name();
   }
   function connection(message, describeDraft = false) {
+    status.toggleAttribute('data-draft-status',describeDraft);
     status.textContent = message || (available
       ? 'Local model detected · Check generated answers against the lesson.'
       : 'Offline lesson guide · Ask about a topic, try a calculation or choose an activity.');
-    if (describeDraft) question.setAttribute('aria-describedby','tutor-status');
-    else question.removeAttribute('aria-describedby');
+    if (describeDraft) {
+      question.setAttribute('aria-describedby','tutor-status');
+      keepAnswerVisible();
+    } else question.removeAttribute('aria-describedby');
     id('retry-tutor').hidden = !local || available;
   }
   async function refresh(speechOnly = false) {
@@ -450,7 +453,11 @@
   function keepAnswerVisible() {
     if (document.activeElement !== question) return;
     requestAnimationFrame(() => {
-      if (document.activeElement === question) revealAnswer(question);
+      if (document.activeElement !== question) return;
+      const height = window.visualViewport?.height ?? window.innerHeight;
+      const fits = status.hasAttribute('data-draft-status') &&
+        question.getBoundingClientRect().bottom - status.getBoundingClientRect().top <= height - 8;
+      revealAnswer(fits ? status : question);
     });
   }
   question.addEventListener('focus',keepAnswerVisible);
@@ -2953,7 +2960,7 @@
       // Let the screen reader announce the editable field before updating its status.
       teacherAnnouncementTimer = setTimeout(() => {
         if (transfer && !stage.hidden && question.value.trim() === input) {
-          connection('Your draft sounds tentative. Share one answer when you’re ready, or ask for a clue.',true);
+          connection('Your draft sounds tentative. Edit it or ask for a clue.',true);
         }
       },300);
       return;

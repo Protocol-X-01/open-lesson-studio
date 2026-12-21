@@ -236,7 +236,9 @@
 #reply-claim-source summary { min-height:44px; padding:.45rem 0; cursor:pointer; font-weight:600 }
 #reply-claim-source small { display:block; margin:.2rem 0 0 1rem; font-weight:400 }
 .teacher-toolbar button,.teacher-toolbar select { min-height:44px; font-size:.92rem; max-width:100% }
-#teacher-question-label { display:block; margin-top:.8rem; font-weight:650 }
+#tutor-form { display:flex; flex-direction:column }
+#tutor-status[data-draft-status] { order:-1 }
+#teacher-question-label { order:-2; display:block; margin-top:.8rem; font-weight:650 }
 #tutor-form textarea { min-height:4em; margin:.35rem 0 }
 #tutor-mode { width:auto; flex:1 1 10rem; min-width:0 }
 #ask-tutor { flex:1 0 auto }
