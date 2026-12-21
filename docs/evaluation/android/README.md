@@ -1,5 +1,7 @@
 # Android rehearsals
 
+The `2901e0b` rehearsal reproduces the unsigned packages and exercises delayed graph reviews in the installed offline classroom. It also records the early flashcard and story playback checks for the frozen browser downloads. [Graph reviews and mobile playback](graph-reviews-2901e0b.md)
+
 The `c9adf6c` rehearsal reproduces the unsigned packages and checks both primary graph courses, including Robin’s British and American follow-ups, on the installed offline classroom. [Primary data rehearsal](primary-data-c9adf6c.md)
 
 The `fc273e1` rehearsal reproduces the unsigned packages, tests story continuation and both primary ecosystem courses, and checks that Android’s local backup transport refuses the classroom package. [Ecosystems, story continuation and backup evidence](ecosystems-and-backup-fc273e1.md)
