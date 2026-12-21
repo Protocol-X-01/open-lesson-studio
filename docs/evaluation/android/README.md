@@ -1,5 +1,7 @@
 # Android rehearsals
 
+The `59d75f2` rehearsal reproduces the unsigned packages and checks Robin’s two regional story recordings from a chosen passage, both primary geometry activities and the California workbook exported through Android’s print service. [Story, geometry and release evidence](story-geometry-59d75f2.md)
+
 The `bfbd5f2` rehearsal reproduces the unsigned packages and runs the fraction transfer exercise and workbook export inside the offline Android app. [Fraction transfer and release evidence](fraction-transfer-bfbd5f2.md)
 
 The `54660b1` rehearsal reproduces the unsigned packages and verifies the higher-contrast number line in the installed Android classroom. [Readability and release evidence](fraction-contrast-54660b1.md)

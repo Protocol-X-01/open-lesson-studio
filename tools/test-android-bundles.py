@@ -1,4 +1,5 @@
 """Local tests for unsigned bundle ordering and byte-for-byte comparison."""
+from contextlib import nullcontext
 from pathlib import Path
 import runpy
 import subprocess
@@ -176,6 +177,7 @@ class Bundles(unittest.TestCase):
             return page if name == "index.html" else name.encode()
 
         freeze.__globals__["archived"] = archived
+        freeze.__globals__["browser_recipe"] = lambda revision: nullcontext(None)
         packages, comparison = {}, {}
         for name in module["ANDROID"]:
             payload = name.encode()
