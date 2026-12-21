@@ -137,11 +137,12 @@ with sync_playwright() as pw:
     clarify_question = os.environ.get("CLARIFY_QUESTION_ORCA") == "1"
     fraction_lines = os.environ.get("FRACTION_LINES_ORCA") == "1"
     primary_geometry = os.environ.get("PRIMARY_GEOMETRY_ORCA") == "1"
+    time_graph = os.environ.get("TIME_GRAPH_ORCA") == "1"
     story = os.environ.get("STORY_ORCA") == "1"
     if (clarify_question or worked_review or reflection or computing_questions or computing_examples or science_examples or
             primary_examples or energy_examples or choice_examples or first_science or measurement_models or
             teacher_approaches or cart_runs or sound_path or evidence_reviews or delayed_quantities or upper_predictions or
-            probability or tutor_recovery or fraction_lines or primary_geometry or story) and not port:
+            probability or tutor_recovery or fraction_lines or primary_geometry or time_graph or story) and not port:
         page.context.set_offline(True)
     if tutor_recovery:
         origin = "http://127.0.0.1:4178/"
@@ -244,6 +245,49 @@ with sync_playwright() as pw:
         wait_for_speech("Maya is reading aloud.",start)
         expect(page.locator(f"[data-story-recording$=part-{parts - 1}]")).to_have_attribute("data-speaking","")
         print("Keyboard and Orca reached the last passage, paused, resumed, and continued after stopping.",flush=True)
+        browser.close()
+        raise SystemExit(0)
+
+    if time_graph:
+        from playwright.sync_api import expect
+
+        page.bring_to_front()
+        page.click("#welcome-skip")
+        page.locator("#school-courses summary").first.click()
+        page.select_option("#course-path", "england")
+        page.select_option("#course-stage", label="Year 4")
+        page.select_option("#course-subject", label="Mathematics")
+        picker = page.locator("#course-picker")
+        if picker.is_visible():
+            picker.select_option("england-year4-time-graphs")
+        expect(page.locator("#course-title")).to_have_text("Track temperatures at a weather shelter")
+        page.locator("#course-steps button").nth(2).click()
+        for panel in ("#course-figure", "#teacher-figure"):
+            figure = page.locator(panel)
+            toggle = figure.locator("button[aria-controls$=-plot]")
+            expect(toggle).to_have_accessible_name("Plot the readings")
+            toggle.focus()
+            key("Return")
+            expect(toggle).to_have_attribute("aria-expanded", "true")
+            for index, (time, temperature) in enumerate([(20, 15), (40, 20)]):
+                name = f"Trace ({time}, {temperature})"
+                trace = figure.get_by_role("button", name=re.compile("^" + re.escape(name)))
+                if index == 0:
+                    trace.focus()
+                else:
+                    key("Tab")
+                expect(trace).to_be_focused()
+                sleep(1)
+                start = len(announcements())
+                key("Return")
+                expect(trace).to_be_focused()
+                expect(trace).to_have_attribute("aria-pressed", "true")
+                phrase = f"Read across to {time} (Time (min)), then up to {temperature} (Temperature (°C))."
+                wait_for_speech(phrase, start)
+                print(panel + " " + phrase, flush=True)
+            if panel == "#course-figure":
+                page.locator("#course-discuss").click()
+                page.get_by_role("button", name="Find a recorded reading", exact=True).click()
         browser.close()
         raise SystemExit(0)
 
