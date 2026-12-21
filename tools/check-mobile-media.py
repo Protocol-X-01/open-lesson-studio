@@ -105,10 +105,44 @@ def check_stories(page, locale):
     expect(page.locator('#story-reader [data-speaking]')).to_have_count(0)
 
 
+def check_fraction_lines(page):
+    set_region(page,'us')
+    page.locator('#course-stage').select_option(label='Grade 3')
+    page.locator('#course-subject').select_option('Mathematics')
+    page.locator('#course-picker').select_option(label='Mark a park trail')
+    figure = page.locator('#course-figure')
+    read = page.locator('[data-read-lesson=course]')
+    for index, (marker, steps, whole) in enumerate([('A',1,4), ('T',4,6), ('Q',4,8)]):
+        page.locator('#course-steps button').nth(index).tap()
+        trace = figure.get_by_role('button',name='Trace to '+marker,exact=True)
+        assert trace.bounding_box()['height'] >= 44
+        trace.tap()
+        expect(trace).to_have_attribute('aria-pressed','true')
+        unit = 'step' if steps == 1 else 'equal steps'
+        expect(figure.get_by_role('status')).to_have_text(
+            f'Marker {marker} is {steps} {unit} from 0. The whole line has {whole} equal steps.')
+        expect(figure.locator('[data-traced]')).to_have_count(steps+1)
+        offset = page.evaluate('mediaStarts.length')
+        read.tap()
+        page.wait_for_function("""([offset, suffix]) =>
+          mediaStarts.slice(offset).some(src => src.endsWith(suffix))
+        """,arg=[offset,f'c__us-grade3-fraction-lines__{index}.mp3'])
+        expect(read).to_have_attribute('aria-pressed','true')
+        read.tap()
+        expect(read).to_have_attribute('aria-pressed','false')
+    page.locator('#course-discuss').tap()
+    page.locator('#tutor-question').fill('Give me a clue: Are 3/6 and 4/8 equal?')
+    page.locator('#ask-tutor').tap()
+    expect(page.locator('#tutor-answer')).to_have_text(
+        'How could you mark both fractions from zero on two lines with the same whole?')
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('page',help='An extracted classroom HTML file or an HTTP preview URL')
-    parser.add_argument('--stories',action='store_true',help='Also check the recorded English stories')
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--stories',action='store_true',help='Also check the recorded English stories')
+    mode.add_argument('--fraction-lines',action='store_true',help='Check the California fraction course instead')
     args = parser.parse_args()
     offline = not args.page.startswith(('http://','https://'))
     url = Path(args.page).resolve().as_uri() if offline else args.page
@@ -132,24 +166,28 @@ def main():
             page.on('request',lambda request:requests.append(request.url))
             page.goto(url)
             page.locator('#welcome-skip').tap()
-            if args.stories:
-                page.locator('#choose-teacher').tap()
-                page.locator('#teachers [data-teacher=Robin]').tap()
-            set_region(page,'england')
-            check_cards(page,'en')
-            if args.stories:
-                check_stories(page,'en-gb')
-            assert page.evaluate('document.documentElement.scrollWidth') <= width, name
-            set_region(page,'us')
-            check_cards(page,'en-US')
-            if args.stories:
-                check_stories(page,'en-us')
+            if args.fraction_lines:
+                check_fraction_lines(page)
+                features = 'fraction tracing, playback and teacher hint'
+            else:
+                if args.stories:
+                    page.locator('#choose-teacher').tap()
+                    page.locator('#teachers [data-teacher=Robin]').tap()
+                set_region(page,'england')
+                check_cards(page,'en')
+                if args.stories:
+                    check_stories(page,'en-gb')
+                assert page.evaluate('document.documentElement.scrollWidth') <= width, name
+                set_region(page,'us')
+                check_cards(page,'en-US')
+                if args.stories:
+                    check_stories(page,'en-us')
+                features = 'flashcards and story in both accents' if args.stories else 'flashcards in both accents'
             assert page.evaluate('document.documentElement.scrollWidth') <= width, name
             assert not errors,errors
             if offline:
                 assert not [request for request in requests if request.startswith(('http:','https:'))],requests
-            features = 'flashcards and story' if args.stories else 'flashcards'
-            print(browser.browser_type.name, name, features, 'passed both accents and touch audio',flush=True)
+            print(browser.browser_type.name, name, features, 'passed',flush=True)
             context.close()
 
 
