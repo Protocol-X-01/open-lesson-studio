@@ -1,5 +1,7 @@
 # Android rehearsals
 
+The `5e23c6b` rehearsal exercises the revised point practice in both curricula, the accessibility action for the fresh row and the Android notebook journal after a simulated stale snapshot. [Android point practice and notebook recovery](point-practice-5e23c6b.md)
+
 The `681073b` rehearsal captures the traced reading as a distinct TalkBack speech request and repeats both curricula’s delayed graph reviews in the installed classroom. [Traced readings with TalkBack](graph-announcement-681073b.md)
 
 The `2901e0b` rehearsal reproduces the unsigned packages and exercises delayed graph reviews in the installed offline classroom. It also records the early flashcard and story playback checks for the frozen browser downloads. [Graph reviews and mobile playback](graph-reviews-2901e0b.md)

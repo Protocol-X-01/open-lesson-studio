@@ -24,6 +24,8 @@ A browser regression check held the simulated Android deletion acknowledgement w
 
 Run `python3 tools/check-notebook-privacy.py --page EXTRACTED_CLASSROOM_HTML` for the delayed acknowledgement, nickname reuse and interrupted-removal checks. The fixture uses synthetic notes and a simulated Android bridge. The older native freeze remains separate device evidence.
 
+The `5e23c6b` installation used the actual Android journal. After acknowledged removal, the harness reinserted the former synthetic record to simulate a stale WebView snapshot. A cold launch removed that record, kept the adjacent notebook and omitted the erased identity from the welcome selector. The local Android backup transport refused the package. [Current Android privacy rehearsal](../../docs/evaluation/android/point-practice-5e23c6b.md)
+
 Fraction and protractor practice now clear their form values when the learner changes lesson or switches notebooks. The active notebook keeps its in-session working for a return to the same exercise. The fraction fields have autocomplete disabled. Run `python3 tools/check-notebook-history.py --page EXTRACTED_CLASSROOM_HTML` to verify draft retention when another tab saves, and clearing on Back after the notebook has been removed.
 
 ## What the rehearsal proves
