@@ -292,6 +292,8 @@ function numericForm(text) {
     .replace(/^(\d+) (?:gallons an hour|gal\/h)$/,'$1 gallons per hour');
 }
 
+const directAnswerRequest = /^(?:please )?(?:can you |could you )?(?:just )?(?:tell|give|show) me (?:the )?(?:answer|solution)(?: please)?[.!?]*$/i;
+
 function inquiryPractice(steps,input,last) {
   if (!steps || !last) return;
   const index = steps.findIndex(step => last.endsWith(step.prompt));
@@ -299,8 +301,10 @@ function inquiryPractice(steps,input,last) {
   const step = steps[index];
   const retry = (clue,practiceDraft) => ({text:clue+' '+step.prompt,practiceDraft});
   const text = input.trim().toLowerCase().replaceAll('’',"'");
-  if (nextHintRequest.test(text) || bareHintRequest.test(text)) return retry(step.clue);
-  const value = numericForm(text.replace(/[.!]+$/,'').replace(/^(?:i got |i think (?:it is |it's )?)/,''))
+  if (nextHintRequest.test(text) || bareHintRequest.test(text) || directAnswerRequest.test(text)) return retry(step.clue);
+  let attempt = text.replace(/[.!]+$/,'').replace(/^(?:i got |i think (?:it is |it's )?|my answer is |the answer is )/,'');
+  if (step.units?.includes('column')) attempt = attempt.replace(/^column (\d{1,4}|[a-z]+(?:[ -][a-z]+)?)$/,'$1 column');
+  const value = numericForm(attempt)
     .replace(/^(?:(\d+) )?point ((?:\w+ ){0,2}\w+)(?= |$)/, (match,whole='0',words) => {
       const parts = words.split(' ');
       const digits = parts.map(word => numbers.get(word) ?? word);
@@ -312,13 +316,21 @@ function inquiryPractice(steps,input,last) {
     }).replace(/^\.(?=\d)/,'0.').replace(/ *°$/,' degrees').replace(/\bkg\s*[⋅·]\s*m\s*\/\s*s\b/g,'kg m/s');
   const division = value.match(/^(\d{1,4})\s*(?:\/|÷| divided by )\s*(.+)$/);
   if (division) return retry(step.retry?.[division[1]+'/'+numericForm(division[2])] ?? step.clue);
+  if (/^\d.*\b(?:because|since)\b/.test(value)) {
+    return retry('Enter the value by itself first. Then use the worked check to compare your reasoning.');
+  }
+  const alternative = attempt.match(/^(?:would it be|what about|how about|perhaps) (?:column )?(.+?)\??$/);
+  if (/^\d.*\bor\b/.test(value) || /^(?:is it|could it be|maybe)\b/.test(value) ||
+      (alternative && /^(?:\.?\d|point )/.test(numericForm(alternative[1])))) {
+    return retry('Share one value when you are ready to check it.');
+  }
   const match = value.match(/^(\d{1,4}(?:\.\d{1,3})?)(?: *([a-z]+(?:[ /][a-z]+)*))?$/);
   if (!match) {
     if (/^\d{1,4}\.\d{1,3}(?:[;,]?\s+|[;,])\d/.test(value)) {
       const clue = 'The decimal has separated digits. If you meant one number, check the digits and enter it together.';
       return retry(clue,clue);
     }
-    if (/^\d|^(?:is it|could it be|maybe)\b/.test(value)) return retry('Share one value when you are ready to check it.');
+    if (/^\d/.test(value)) return retry('Share one value when you are ready to check it.');
     return;
   }
   const practiceDraft = 'Check the number and unit in your draft before pressing Ask.';
@@ -1709,7 +1721,7 @@ function lessonChoiceQuestion(lesson,input,last) {
   const fresh = transferContext(coach,last);
   const clue = fresh ? coach.transferHint : coach.hint;
   const question = input.toLowerCase().trim().replace(/\s+/g,' ').replace(/^(?:please )/,'');
-  if (/^(?:can you |could you )?(?:just )?(?:tell|give|show) me (?:the )?(?:answer|solution)(?: please)?[.!?]*$/.test(question)) {
+  if (directAnswerRequest.test(question)) {
     return {text:clue + ' Tell me what you would check first.'};
   }
   const proposed = question.match(/^(?:is it|could it be|would it be|what about|how about|maybe|perhaps) (.+?)[?.!]*$/);

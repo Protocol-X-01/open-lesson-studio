@@ -487,15 +487,26 @@ test('primary geometry coaches uncertain choices and checks new angles before ex
     assert.equal(reply(lesson,'Please tell me the answer.','auto'),coach.hint+' Tell me what you would check first.');
     assert.match(reply(lesson,'Could it be '+coach.transferAnswers[0]+'?','auto',null,{answer:coach.transfer}),
       /Share one choice/);
-    for (const step of topic.practice || []) {
+    assert.ok(topic.practice?.length,title);
+    for (const step of topic.practice) {
       const wrong = Object.keys(step.retry)[0];
-      const retry = reply.lessonInquiry(lesson,wrong+' degrees',step.prompt);
+      const value = step.units?.includes('degrees') ? step.answer+'°' :
+        step.units?.includes('column') ? 'column '+step.answer : String(step.answer);
+      const retry = reply.lessonInquiry(lesson,wrong,step.prompt);
       assert.equal(retry.text,step.retry[wrong]+' '+step.prompt);
-      assert.equal(reply.lessonInquiry(lesson,'Is it '+step.answer+'°?',step.prompt).text,
-        'Share one value when you are ready to check it. '+step.prompt);
-      assert.ok(reply.lessonInquiry(lesson,step.answer+'°',step.prompt).text.startsWith(step.worked));
+      for (const input of ['Is it '+value+'?', 'What about '+value+'?', step.answer+' or '+wrong]) {
+        assert.equal(reply.lessonInquiry(lesson,input,step.prompt).text,
+          'Share one value when you are ready to check it. '+step.prompt);
+      }
+      assert.equal(reply(lesson,'Please tell me the answer.','auto',null,{answer:step.prompt},'Robin'),step.clue+' '+step.prompt);
+      assert.match(reply.lessonInquiry(lesson,step.answer+' because I guessed',step.prompt).text,/compare your reasoning/);
+      assert.ok(reply.lessonInquiry(lesson,value,step.prompt).text.startsWith(step.worked));
     }
   }
+  const mirror = lessons.find(item => item.title === 'Mirror a costume pattern');
+  const [step] = mirror.inquiries[0].practice;
+  assert.match(reply.lessonInquiry(mirror,'my answer is column nine',step.prompt).text,/lands in column 9/);
+  assert.match(reply.lessonInquiry(mirror,'9 rows',step.prompt).text,/Check that the unit matches/);
 });
 
 test('upper-secondary computing recognises unfamiliar questions and checks new values without revealing them', () => {

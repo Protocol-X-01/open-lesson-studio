@@ -231,18 +231,25 @@ with sync_playwright() as pw:
             expect(board).to_have_text(inquiry['first'])
             if 'practice' in inquiry:
                 choose('Show me another way')
+                if 'approaches' in inquiry:
+                    expect(board).to_have_text(inquiry['approaches']['Maya'])
+                    choose('Show me another way')
                 expect(board).to_have_text(inquiry['again'])
                 choose('Try it with numbers')
                 for step in inquiry['practice']:
                     expect(board).to_contain_text(step['prompt'])
-                    ask(f"Is it {step['answer']} degrees?")
+                    value = f"{step['answer']}°" if 'degrees' in step.get('units', []) else (
+                        f"column {step['answer']}" if 'column' in step.get('units', []) else str(step['answer']))
+                    ask(f"What about {value}?")
                     expect(board).to_contain_text('Share one value when you are ready')
                     expect(board).not_to_contain_text(step['worked'])
+                    ask('Please tell me the answer.')
+                    expect(board).to_have_text(step['clue']+' '+step['prompt'])
                     wrong, clue = next(iter(step['retry'].items()))
-                    ask(wrong+' degrees')
+                    ask(wrong)
                     expect(board).to_contain_text(clue)
                     expect(board).not_to_contain_text(step['worked'])
-                    ask(f"{step['answer']}°")
+                    ask(value)
                     expect(board).to_contain_text(step['worked'])
             choose('Back to my question')
             assert page.evaluate('studioReview.snapshot()') is None

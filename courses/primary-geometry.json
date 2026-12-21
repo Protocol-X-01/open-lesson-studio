@@ -503,7 +503,37 @@
               ]
             ],
             "first": "Trace the directions of the two arms. Extend one arm along the same line. Which direction changed?",
-            "again": "Put a square corner at the hinge before and after extending the arm. Compare how much the arms turn away from each other."
+            "again": "Put a square corner at the hinge before and after extending the arm. Compare how much the arms turn away from each other.",
+            "practice": [
+              {
+                "prompt": "Two sticks make a 35-degree opening. You extend one stick along its original line, without turning either stick. How many degrees is the opening now?",
+                "answer": 35,
+                "units": [
+                  "degree",
+                  "degrees"
+                ],
+                "clue": "Trace each direction before and after the extension. Compare the space between the lines.",
+                "retry": {
+                  "70": "A longer arm does not create another copy of the opening. Check whether either direction turned.",
+                  "90": "Use a right angle to compare the openings. Extending the arm does not turn it towards the square corner."
+                },
+                "worked": "The opening is still 35 degrees. Both arms point in the same directions as before. An angle measures the turn between those directions."
+              },
+              {
+                "prompt": "Now turn one stick 20 degrees farther open while the other stays fixed. How many degrees is the opening now?",
+                "answer": 55,
+                "units": [
+                  "degree",
+                  "degrees"
+                ],
+                "clue": "Start with the original opening. The stick now moves farther from the other arm.",
+                "retry": {
+                  "20": "That is the extra turn. Include the opening the hinge already had.",
+                  "15": "The moving arm opened farther. Think whether subtracting would make the gap wider."
+                },
+                "worked": "This time the direction changes. The hinge opens from 35 degrees to 35 + 20 = 55 degrees."
+              }
+            ]
           }
         ]
       },
@@ -864,6 +894,28 @@
                 "corners",
                 "corner"
               ]
+            ],
+            "practice": [
+              {
+                "prompt": "A paper square spins a quarter turn on the table. How many of its corners are still right angles?",
+                "answer": 4,
+                "clue": "Try rotating the right-angle guide with the shape. Check every opening between neighbouring sides.",
+                "retry": {
+                  "0": "Make a tracing of one corner before the turn. See whether it still fits afterwards.",
+                  "2": "Check all four corners. Test the ones facing different directions as well."
+                },
+                "worked": "All four corners are still right angles. Rotating the tile changes where the sides point together. It preserves each corner opening."
+              },
+              {
+                "prompt": "A second tile has two sloping sides and opposite sides parallel. Its top-left corner is wider than a right angle. How many corners can be right angles?",
+                "answer": 0,
+                "clue": "Adjacent corners of this parallelogram together make a straight angle. Sketch the wide corner and its neighbour, then compare opposite corners.",
+                "retry": {
+                  "2": "Opposite corners have equal openings. A neighbour of the wide corner must be narrower because the two openings sum to a straight angle.",
+                  "4": "One corner is already wider than a right angle. Compare the other corners using the parallel sides."
+                },
+                "worked": "None of the corners are right angles. Opposite corners are equal. The wide and narrow corners beside each other add to a straight angle. A tilted rectangle would still have four right angles."
+              }
             ]
           }
         ]
@@ -1389,7 +1441,37 @@
               ]
             ],
             "first": "Mark a dot on the fold of a piece of paper. When you fold the paper, where does that dot meet the crease?",
-            "again": "Measure from the dot to the mirror. A reflection keeps this distance. What does that tell you when the starting distance is zero?"
+            "again": "Measure from the dot to the mirror. A reflection keeps this distance. What does that tell you when the starting distance is zero?",
+            "practice": [
+              {
+                "prompt": "On a grid, the vertical mirror passes through column 6. A dot is in row 2, column 3. Stay on its row. What column will its reflection land in?",
+                "answer": 9,
+                "units": [
+                  "column",
+                  "columns"
+                ],
+                "clue": "Count from the dot to the mirror. From the mirror, count the same distance on the opposite side.",
+                "retry": {
+                  "3": "That is the original side of the mirror. Use the same distance on the other side.",
+                  "6": "That is the mirror itself. The dot starts away from the line."
+                },
+                "worked": "The reflection lands in column 9. The dot is three columns left of the mirror, so the image is three columns to its right. Both stay in row 2."
+              },
+              {
+                "prompt": "On the same grid, a new dot starts in row 4, column 6. What column does its reflection land in?",
+                "answer": 6,
+                "units": [
+                  "column",
+                  "columns"
+                ],
+                "clue": "A dot on the mirror starts at zero distance from it. The image needs that same distance.",
+                "retry": {
+                  "4": "That is the row number. The question asks for the column.",
+                  "9": "The previous dot was away from the mirror. Check how far this new dot is from the line."
+                },
+                "worked": "It stays in column 6, at the same square in row 4. A point on a mirror has zero distance to move."
+              }
+            ]
           }
         ]
       }
@@ -2316,6 +2398,34 @@
                 "tick",
                 "start"
               ]
+            ],
+            "practice": [
+              {
+                "prompt": "A starting ray points left. At the other ray, the scale starting at the left zero reads 68 and the other scale reads 112. How many degrees does the angle measure?",
+                "answer": 68,
+                "units": [
+                  "degree",
+                  "degrees"
+                ],
+                "clue": "Put your finger on the starting ray. Trace the row of ticks that begins at zero there.",
+                "retry": {
+                  "112": "Trace that row back to zero. Check whether you end at the starting ray or its opposite."
+                },
+                "worked": "The opening is 68 degrees. The left ray marks the start and the scale beginning there gives the count to the other ray."
+              },
+              {
+              "prompt": "Use the same tick and start instead from the right-hand baseline ray. How many degrees does that opening measure?",
+                "answer": 112,
+                "units": [
+                  "degree",
+                  "degrees"
+                ],
+                "clue": "The starting ray has changed. Read from its zero, or check what the two readings add to on a straight line.",
+                "retry": {
+                  "68": "That reading starts at the left zero. This turn begins on the right."
+                },
+                "worked": "The opening is 112 degrees. The turn from either end to the shared tick fills part of the straight angle. The two parts add to 180 degrees."
+              }
             ]
           }
         ]
