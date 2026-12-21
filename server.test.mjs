@@ -994,6 +994,42 @@ test('everyday explanations and observation clues work without calling a model',
   assert.equal(calls.length,0);
 });
 
+test('fraction number-line questions get scoped comparisons and answer-free hints', async t => {
+  const {post,calls} = await setup(t);
+  const ask = async (question, mode = 'check', step = 2, previous) => (await post({...input,
+    subject:'course/us-grade3-fraction-lines/'+step,question,mode,previous})).json();
+  for (const [question,reading] of [
+    ['Are 2/3 and 4/6 at the same location on my number line from zero to one?', /same point/],
+    ['Will 1/3 and 4/8 land together on the same number line from 0 to 1?', /1\/3 lands before halfway, and 4\/8 lands at halfway/],
+    ['On the same number line, which is farther from zero, 3/4 or 3/8?', /^3\/4 lands farther/],
+    ['Which is closer to zero, two thirds or two sixths?', /^Two sixths lands closer/],
+    ['One strip is 8 inches long and a different strip is 12 inches long. Will one half of each strip cover the same distance?', /^No\..*4 inches.*6 inches/],
+    ['One strip is 6 centimeters long and another strip is 6 centimeters long. Does a half of each strip cover the same distance?', /^Yes\..*3 centimeters.*3 centimeters/]
+  ]) {
+    const reply = await ask(question);
+    assert.equal(reply.source,'lesson',question);
+    assert.match(reply.answer,reading,question);
+  }
+  const hint = await ask('Give me a clue for which trail marker shows the first quarter. Please leave the letter for me to find.','auto',0);
+  assert.equal(hint.source,'lesson');
+  assert.match(hint.answer,/finger at 0/);
+  assert.doesNotMatch(hint.answer,/marker A|one fourth/i);
+  const next = await ask('Can you show me another way?','auto',0,{question:'How do I start?',answer:hint.answer});
+  assert.match(next.answer,/Trace one gap only/);
+  for (const [question,mode] of [
+    ['Are 3/6 and 4/8 equal?','hint'],
+    ['Give me a clue: Are 3/6 and 4/8 equal?','auto']
+  ]) {
+    const reply = await ask(question,mode);
+    assert.equal(reply.source,'lesson');
+    assert.match(reply.answer,/mark both fractions from zero/);
+    assert.doesNotMatch(reply.answer,/halfway|same point/);
+  }
+  assert.equal(calls.length,0);
+  await ask('Write a one-line song for a penguin.', 'auto');
+  assert.equal(calls.filter(call=>call.path==='/api/chat').length,1);
+});
+
 test('each course activity and its first request for help stay with the written guide', async t => {
   const {post,calls} = await setup(t);
   const {courses} = await readLibrary();

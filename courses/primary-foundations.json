@@ -4935,6 +4935,25 @@
             "clue": "Would six copies of the jump exactly cover the line?",
             "reason": "Repeating equal lengths checks the partition against the original whole.",
             "countercheck": "What would an uncovered space at 1 tell you about the partition?"
+          },
+          "practiceHelp": {
+            "cues": [
+              [
+                "trail",
+                "marker",
+                "mark",
+                "number line"
+              ],
+              [
+                "fourth",
+                "quarter",
+                "first",
+                "gap",
+                "gaps"
+              ]
+            ],
+            "first": "Put your finger at 0. Which space would you cross before you reach the first landing?",
+            "next": "Trace one gap only. Where does your finger end when you stop after that move?"
           }
         },
         "review": {
@@ -5222,6 +5241,27 @@
             "clue": "Where should both pencils start?",
             "reason": "Tracing three adjacent jumps from the same origin locates the same spot.",
             "countercheck": "If a jump jumped over a marked point, what should your partner check?"
+          },
+          "practiceHelp": {
+            "cues": [
+              [
+                "trail",
+                "marker",
+                "number line",
+                "tick"
+              ],
+              [
+                "sixth",
+                "sixths",
+                "jump",
+                "jumps",
+                "4 6",
+                "four sixths",
+                "count"
+              ]
+            ],
+            "first": "Find 0 first. How many equal jumps does the top number tell you to take?",
+            "next": "Tap once as you finish each jump. Which landing comes after the last tap you planned?"
           }
         },
         "review": {
@@ -5312,7 +5352,8 @@
           {
             "questions": [
               "Why does the top number count jumps?",
-              "What does the numerator tell me on the number line?"
+              "What does the numerator tell me on the number line?",
+              "Should I count all the little jumps starting with the 0 tick?"
             ],
             "cues": [
               [
@@ -5327,8 +5368,8 @@
                 "line"
               ]
             ],
-            "first": "Trace forward in equal jumps. Which mark did you reach on the last jump?",
-            "again": "The numerator counts how many equal lengths you use. The last landing is the point for the fraction.",
+            "first": "Put your finger at zero before you make a move. What should you count when you land on the next mark?",
+            "again": "Start at zero, before you have taken a jump. Count one only when you land on the next mark. The last landing is the point for the fraction.",
             "approaches": {
               "Maya": "Trace three jumps, pause, then add one more. How should the top number change?",
               "Daniel": "Can you explain aloud where each jump starts and where it ends?",
@@ -5512,6 +5553,28 @@
             "clue": "How many small spaces fit exactly inside one third?",
             "reason": "The endpoints of one third line up with two adjacent sixths.",
             "countercheck": "What if the strips had different whole lengths?"
+          },
+          "practiceHelp": {
+            "cues": [
+              [
+                "q",
+                "marker",
+                "halfway",
+                "midpoint",
+                "trail",
+                "same point"
+              ],
+              [
+                "labels",
+                "label",
+                "name",
+                "names",
+                "fractions",
+                "fraction"
+              ]
+            ],
+            "first": "Line up two strips using the same whole. How could you mark the midpoint on both strips?",
+            "next": "Keep the endpoints fixed. Could you use smaller equal steps on one strip and still stop at the same mark?"
           }
         },
         "review": {

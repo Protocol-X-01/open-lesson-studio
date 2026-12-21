@@ -83,6 +83,11 @@ with sync_playwright() as pw:
     expect(response).to_contain_text('Q is halfway')
     schedule = page.evaluate('studioReview.snapshot().records')
     assert set(schedule) == {'us-grade3-fraction-lines/2'}, schedule
+    ask('Are 3/6 and 4/8 equal on this number line?')
+    expect(response).to_have_text('They land at the same point. Each fraction reaches halfway along the same whole.')
+    ask('Give me a clue: Are 3/6 and 4/8 equal?')
+    expect(response).to_have_text('How could you mark both fractions from zero on two lines with the same whole?')
+    assert page.evaluate('studioReview.snapshot().records') == schedule
     assert not errors, errors
     print('Three equal-step layouts, keyboard tracing, regional recordings and the lesson-to-review path passed.')
     browser.close()

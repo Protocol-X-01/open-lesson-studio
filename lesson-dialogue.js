@@ -1012,6 +1012,58 @@ function chartFraction(text) {
   if (whole && (!Number(top) || Number(top)>=Number(bottom))) return;
   return {whole:Number(whole || 0),top:Number(top),numerator:Number(whole || 0)*Number(bottom)+Number(top),denominator:Number(bottom)};
 }
+
+const lineParts = {half:2,halves:2,third:3,thirds:3,fourth:4,fourths:4,quarter:4,quarters:4,
+  sixth:6,sixths:6,eighth:8,eighths:8};
+const lineFraction = '([0-8]\\s*[/⁄]\\s*[23468]|(?:zero|one|two|three|four|five|six|seven|eight) (?:'+
+  Object.keys(lineParts).join('|')+'))';
+const samePoint = new RegExp('^are '+lineFraction+' and '+lineFraction+' (?:equal|equivalent|at the same (?:point|location))$');
+const landTogether = new RegExp('^will '+lineFraction+' and '+lineFraction+' land (?:together|at the same point)$');
+const lineOrder = new RegExp('^which is (farther from (?:zero|0)|closer to (?:zero|0)|greater|larger|smaller),? '+
+  lineFraction+' or '+lineFraction+'$');
+
+function fractionLineReply(selected, input, mode) {
+  if (selected.figure?.kind !== 'number-line' || mode === 'challenge') return;
+  const hinted = mode === 'hint' || asksForHint(input);
+  const text = (hintQuestion(input) || input).toLowerCase().trim().replace(/\s+/g,' ').replace(/[?!.]+$/,'');
+  const strips = text.match(/^one strip is (\d{1,2}) (inches|centimeters) long and (?:a different|another) strip is (\d{1,2}) \2 long[.!] (?:will|does) (?:one|a) half of each strip cover the same distance$/);
+  if (strips) {
+    const left = Number(strips[1]), right = Number(strips[3]);
+    if (!left || !right) return;
+    if (hinted) return 'What length do you get if you split each strip into two equal parts?';
+    const unit = value => value === 1 ? (strips[2] === 'inches' ? 'inch' : 'centimeter') : strips[2];
+    return (left === right ? 'Yes. The two wholes have the same length.' : 'No. The two wholes have different lengths.')+
+      ' Half of the first is '+left/2+' '+unit(left/2)+', and half of the second is '+right/2+' '+unit(right/2)+'.';
+  }
+  const query = text.replace(/^(?:at the same point )?on (?:this|the same|a) (?:zero-to-one )?number line,? /,'')
+    .replace(/ on (?:this|the same|my|a) (?:zero-to-one )?number line(?: from (?:0|zero) to (?:1|one))?$/,'');
+  const ordering = query.match(lineOrder);
+  const pair = ordering ? ordering.slice(2) : (query.match(samePoint) || query.match(landTogether))?.slice(1);
+  if (!pair) return;
+  const [a,b] = pair.map(label => {
+    const numeric = chartFraction(label);
+    const [count,part] = label.split(' ');
+    return {label,n:numeric?.top ?? ones.indexOf(count),d:numeric?.denominator ?? lineParts[part]};
+  });
+  if (a.n > a.d || b.n > b.d) return;
+  if (hinted) return 'How could you mark both fractions from zero on two lines with the same whole?';
+  const order = Math.sign(a.n*b.d - b.n*a.d);
+  const equal = order === 0;
+  const smaller = /^(?:closer|smaller)/.test(ordering?.[1] || '');
+  const label = fraction => fraction.label[0].toUpperCase()+fraction.label.slice(1);
+  const lead = equal ? 'They land at the same point.' : ordering ?
+    label((order < 0) === smaller ? a : b)+' lands '+(smaller ? 'closer to' : 'farther from')+' zero.' :
+    'They land at different points.';
+  const halves = [a,b].map(({n,d})=>Math.sign(2*n-d));
+  const halfPosition = side => side === 0 ? 'at halfway' : side < 0 ? 'before halfway' : 'after halfway';
+  if (halves.every(side=>side === 0)) return lead+' Each fraction reaches halfway along the same whole.';
+  if (a.d === b.d) return lead+' The steps have the same size, so compare the number of steps you take from zero.';
+  if (a.n === b.n && !equal) return lead+' You take the same number of steps, but the line split into more parts has smaller steps.';
+  if (halves[0] !== halves[1]) return lead+' '+label(a)+' lands '+halfPosition(halves[0])+', and '+b.label+' lands '+halfPosition(halves[1])+'.';
+  const steps = Array.from({length:a.d*b.d},(_,i)=>i+1).find(size=>size%a.d===0 && size%b.d===0);
+  return lead+' Redraw the whole with '+steps+' equal steps. For '+a.label+', take '+a.n*steps/a.d+
+    ' of those steps. For '+b.label+', take '+b.n*steps/b.d+'.';
+}
 // Speak quantities explicitly. Some local voices drop decimal points or
 // read slash notation as a sequence of unrelated digits. Never edit the draft.
 function speakChart(line,draft=false) {
@@ -1592,6 +1644,8 @@ function writtenReply(selected, question, mode, language, previous, teacher) {
   }
   const startingHint = mode !== 'challenge' && practiceHint(selected,question,previous?.answer);
   if (startingHint) return startingHint.text;
+  const lineReply = fractionLineReply(selected,question,mode);
+  if (lineReply) return lineReply;
   if (mode === 'auto' || mode === 'check') {
     const inquiry = (coach && algebraTurn(selected,question,transferContext(coach,previous?.answer),previous?.answer)) ||
       tableReading(selected,question,previous?.answer,teacher) ||

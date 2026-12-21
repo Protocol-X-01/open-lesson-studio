@@ -3415,9 +3415,9 @@ How many jumps does the top number tell you to make?
 <details>
 <summary>Why does the top number count jumps?</summary>
 
-Trace forward in equal jumps. Which mark did you reach on the last jump?
+Put your finger at zero before you make a move. What should you count when you land on the next mark?
 
-The numerator counts how many equal lengths you use. The last landing is the point for the fraction.
+Start at zero, before you have taken a jump. Count one only when you land on the next mark. The last landing is the point for the fraction.
 
 </details>
 
