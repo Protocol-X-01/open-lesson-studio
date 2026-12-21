@@ -354,6 +354,37 @@
                   <p id="line-practice-worked"></p>
                 </details>
               </details>
+              <details id="course-protractor" class="family-note" hidden>
+                <summary>Align a protractor</summary>
+                <p>Place the center on the vertex and turn the straight edge until it lines up with the starting ray. Choose the scale that starts at zero on that ray.</p>
+                <form id="protractor-form" novalidate>
+                  <div class="library-choices">
+                    <div><label for="protractor-task">Choose an angle</label><select id="protractor-task" autocomplete="off"></select></div>
+                    <div><label for="protractor-center">Center mark</label><select id="protractor-center" autocomplete="off">
+                      <option value="-1">A</option><option value="0">B</option><option value="1">C</option>
+                    </select></div>
+                    <div><label for="protractor-rotation">Turn the protractor</label><select id="protractor-rotation" autocomplete="off">
+                      <option value="-15">Tilts down towards the right</option><option value="0">Horizontal</option><option value="15">Tilts up towards the right</option>
+                    </select></div>
+                  </div>
+                  <div id="protractor-drawing"></div>
+                  <p id="protractor-position" role="status" aria-atomic="true"></p>
+                  <div class="library-choices">
+                    <div><label for="protractor-scale">Scale to read</label><select id="protractor-scale" autocomplete="off">
+                      <option value="">Choose where zero is</option><option value="left">Zero on the left</option><option value="right">Zero on the right</option>
+                    </select></div>
+                    <div><label for="protractor-reading">Reading in degrees</label><input id="protractor-reading" type="number" inputmode="numeric" min="1" max="179" step="1" autocomplete="off"></div>
+                  </div>
+                  <button type="submit">Check my measurement</button>
+                </form>
+                <p id="protractor-feedback" role="status" aria-atomic="true"></p>
+                <fieldset id="protractor-reason" hidden>
+                  <legend>Why do the two scales give different readings?</legend>
+                  <button type="button" data-protractor-reason="zeros">They start at opposite ends of the line.</button>
+                  <button type="button" data-protractor-reason="steps">One scale uses smaller degrees.</button>
+                  <p id="protractor-reason-feedback" role="status" aria-atomic="true"></p>
+                </fieldset>
+              </details>
               <section id="measurement-model" aria-labelledby="measurement-title" hidden>
                 <h4 id="measurement-title"></h4>
                 <div id="measurement-diagram" aria-hidden="true"></div>

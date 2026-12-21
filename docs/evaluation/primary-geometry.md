@@ -4,15 +4,17 @@
 
 **Plan a robot’s turns** serves California Grade 4. Learners use a full turn to measure equal sectors, select the zero-aligned scale on a protractor and find a missing adjacent angle. Its protractor has two scales and a left-pointing starting ray. Learners can use an estimate to decide which scale is plausible before reading it. [Degree measure](https://www2.cde.ca.gov/cacs/id/web/392) · [Protractor measurements](https://www2.cde.ca.gov/cacs/id/web/394) · [Adding angle measures](https://www2.cde.ca.gov/cacs/id/web/395)
 
+In **Align a protractor**, learners position the center, tilt the tool, select a scale and enter a reading for two fresh openings. Labels describe the baseline and the tool position in words. When the tool is aligned, learners can read the ticks from either zero as text. The feedback addresses the first measurement issue it finds. After a correct reading, a short reason check asks why the same tick can show two different measures. Each angle keeps its own working during the session.
+
 Each lesson includes a new problem, two misconception-specific retries and three delayed review variants. In one lesson per course, all eight teachers offer a different spoken way to test the learner’s idea. The six lesson recordings and 16 teacher replies use the course accent. The workbook puts new problems in the working pages and worked explanations in the answer section.
 
 ## Local checks
 
 Run `python3 tools/check-primary-geometry.py --page PATH_TO_EXTRACTED_HTML` for the two regional routes in offline Chromium at 320 CSS pixels. It checks drawings and their accessible names, lesson recordings, retries, explicit feedback, all eight recorded replies per course, and the A4 and Letter workbooks. Run `python3 tools/check-science-review-cycle.py --primary-geometry --page PATH_TO_EXTRACTED_HTML` for the 18 delayed-review prompts and their reason checks at days 1, 4 and 11.
 
-Both download editions passed the geometry route in four simulated iPhone and iPad profiles in Linux WebKit and an Android tablet Chromium profile. The touch test used the normal course selections, diagram, audio and targeted misconception feedback. Run `python3 tools/check-mobile-media.py PATH_TO_EXTRACTED_HTML --primary-geometry`.
+Both download editions passed the geometry route in four simulated iPhone and iPad profiles in Linux WebKit and an Android tablet Chromium profile. The touch test used the normal course selections, diagram, audio, targeted misconception feedback and the first protractor measurement. The keyboard route also checked the tilted second setup, both reasoning choices, and the draft after switching angles or visiting a different lesson. Run `python3 tools/check-mobile-media.py PATH_TO_EXTRACTED_HTML --primary-geometry`.
 
-In both downloads Orca announced the descriptions of the rotated tiles and of the two-scale protractor after the harness focused each figure. Run `PRIMARY_GEOMETRY_ORCA=1 bash tools/check-orca.sh PATH_TO_EXTRACTED_HTML` in the isolated Chromium and Orca environment.
+In both downloads Orca announced the descriptions of the rotated tiles and of the two-scale protractor after the harness focused each figure. Inside **Align a protractor**, it also announced the misplaced-center clue and the successful 70-degree measurement after keyboard submission. Run `PRIMARY_GEOMETRY_ORCA=1 bash tools/check-orca.sh PATH_TO_EXTRACTED_HTML` in the isolated Chromium and Orca environment.
 
 ## Independent transfer tasks
 

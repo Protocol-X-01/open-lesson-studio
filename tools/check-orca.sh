@@ -196,6 +196,8 @@ with sync_playwright() as pw:
         raise AssertionError(text)
 
     if primary_geometry:
+        from playwright.sync_api import expect
+
         page.bring_to_front()
         page.click("#welcome-skip")
         page.locator("#school-courses summary").first.click()
@@ -226,6 +228,30 @@ with sync_playwright() as pw:
                 sleep(.25)
             else:
                 raise AssertionError((grade,phrase,requests))
+        page.locator("#course-protractor > summary").click()
+        check = page.get_by_role("button",name="Check my measurement",exact=True)
+        start = len(announcements())
+        check.focus()
+        wait_for_speech("Check my measurement",start)
+        start = len(announcements())
+        key("Return")
+        correction = "Move the center mark to the vertex before reading a scale."
+        wait_for_speech(correction,start)
+        print(correction,flush=True)
+        page.locator("#protractor-center").select_option("0")
+        page.locator("#protractor-rotation").select_option("0")
+        page.locator("#protractor-scale").select_option("right")
+        page.locator("#protractor-reading").fill("70")
+        expect(page.locator("#protractor-reading")).to_be_focused()
+        sleep(1)
+        key("Tab")
+        expect(check).to_be_focused()
+        start = len(announcements())
+        key("Return")
+        measurement = "70 degrees. The center and zero line are lined up."
+        wait_for_speech(measurement,start)
+        expect(page.locator("#protractor-reason")).to_be_visible()
+        print(measurement,flush=True)
         browser.close()
         raise SystemExit(0)
 

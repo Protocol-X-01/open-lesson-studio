@@ -23,7 +23,7 @@
   const usToggle = id('us-locale');
   const localize = window.studioLocale.localize;
   const stageLabel = code => ({ks1:'Key Stage 1 / US elementary',ks2:'Key Stage 2 / US elementary',ks3:'Key Stage 3 / US middle school',ks4:'Key Stage 4 / US high school'})[code] || stageNames[code];
-  let steps, notes, done, currentStep, paragraph, swapped, guideIndex, lineWork;
+  let steps, notes, done, currentStep, paragraph, swapped, guideIndex, lineWork, protractorWork;
   let activeRequest;
   const dirty = () => window.studioNotebooks.markDirty();
   function buildStageOptions() {
@@ -1323,17 +1323,17 @@
     check();
   }
 
-  function renderGeometry(diagram, panel) {
+  function renderGeometry(diagram, panel, pose) {
     const canvas = document.createElement('canvas');
     canvas.width = 640;
-    canvas.height = 360;
+    canvas.height = pose ? 420 : 360;
     canvas.className = 'geometry-diagram';
     canvas.setAttribute('role','img');
     canvas.setAttribute('aria-label',diagram.description);
     const ctx = canvas.getContext('2d');
     ctx.scale(2,2);
     ctx.fillStyle = '#fff';
-    ctx.fillRect(0,0,320,180);
+    ctx.fillRect(0,0,320,canvas.height/2);
     ctx.fillStyle = ctx.strokeStyle = '#18352c';
     ctx.lineWidth = 2.5;
     ctx.lineCap = ctx.lineJoin = 'round';
@@ -1358,35 +1358,139 @@
 
     if (diagram.protractor) {
       const origin = [160,153];
-      const polar = (angle,radius) => {
+      const toolCenter = pose ? [160+24*pose.center,153] : origin;
+      const polar = ([x,y],angle,radius) => {
         const radians = angle * Math.PI / 180;
-        return [origin[0]+radius*Math.cos(radians),origin[1]-radius*Math.sin(radians)];
+        return [x+radius*Math.cos(radians),y-radius*Math.sin(radians)];
       };
+      const rotation = pose?.rotation || 0;
+      const radians = rotation*Math.PI/180;
       ctx.setLineDash([]);
       ctx.strokeStyle = '#466268';
       ctx.lineWidth = 1;
       ctx.beginPath();
-      ctx.arc(...origin,110,Math.PI,2*Math.PI);
+      ctx.arc(...toolCenter,110,Math.PI-radians,2*Math.PI-radians);
       ctx.stroke();
       const {opening,start} = diagram.protractor;
+      const rayRotation = diagram.protractor.rotation || 0;
+      const startAngle = start === 'right' ? 0 : 180;
+      if (pose) {
+        stroke([polar(toolCenter,180+rotation,110),polar(toolCenter,rotation,110)],true);
+        for (const [index,letter] of ['A','B','C'].entries()) {
+          const x = 136+24*index;
+          stroke([[x,151],[x,155]]);
+          label(letter,x,180);
+        }
+      }
       ctx.strokeStyle = '#29598c';
       ctx.lineWidth = 3;
-      stroke([polar(start === 'right' ? 0 : 180,108),origin,polar(start === 'right' ? opening : 180-opening,108)]);
+      stroke([polar(origin,startAngle+rayRotation,108),origin,
+        polar(origin,rayRotation+(start === 'right' ? opening : 180-opening),108)]);
       ctx.strokeStyle = '#466268';
       ctx.lineWidth = 1;
       ctx.font = '11px system-ui';
-      for (let degrees = 0; degrees <= 180; degrees += 5) {
+      for (let degrees = 0; degrees <= 180; degrees += pose ? 1 : 5) {
         const major = degrees % 30 === 0;
-        stroke([polar(degrees,110),polar(degrees,major ? 102 : 107)]);
+        const angle = degrees+rotation;
+        stroke([polar(toolCenter,angle,110),polar(toolCenter,angle,major ? 102 : degrees % 5 === 0 ? 105 : 108)]);
         if (major) {
           for (const [radius,text] of [[125,degrees],[89,180-degrees]]) {
-            const [x,y] = polar(degrees,radius);
+            const [x,y] = polar(toolCenter,angle,radius);
             label(String(text),x,y+(degrees === 0 || degrees === 180 ? 13 : 3));
           }
         }
       }
     }
     panel.append(canvas);
+  }
+
+  function renderProtractorPractice(tasks) {
+    const panel = id('course-protractor');
+    const form = id('protractor-form');
+    const picker = id('protractor-task');
+    const center = id('protractor-center'), rotation = id('protractor-rotation');
+    const scale = id('protractor-scale'), reading = id('protractor-reading');
+    const drawing = id('protractor-drawing'), position = id('protractor-position'), feedback = id('protractor-feedback');
+    const reason = id('protractor-reason'), reasonFeedback = id('protractor-reason-feedback');
+    panel.open = false;
+    panel.hidden = !tasks;
+    picker.replaceChildren();
+    drawing.replaceChildren();
+    reason.hidden = true;
+    position.textContent = feedback.textContent = reasonFeedback.textContent = '';
+    form.oninput = form.onsubmit = picker.onchange = reason.onclick = null;
+    if (!tasks) return;
+
+    for (const [index,task] of tasks.entries()) picker.add(new Option(task.title,String(index)));
+    const drafts = protractorWork.get(tasks) || tasks.map((task,index) => ({
+      center:index === 0 ? -1 : 1, rotation:task.rotation === 0 ? -15 : 0, scale:'',reading:'',
+      feedback:'',measured:false,reason:''
+    }));
+    protractorWork.set(tasks,drafts);
+    const current = () => [tasks[Number(picker.value)],drafts[Number(picker.value)]];
+    const slope = angle => angle === 0 ? 'is horizontal' : 'tilts '+(angle < 0 ? 'down' : 'up')+' towards the right';
+    const fromZero = degrees => {
+      const mark = Math.floor(degrees/30)*30;
+      const ticks = degrees-mark;
+      return ticks ? ticks+' one-degree ticks past the printed '+mark+' mark' : 'right on the printed '+mark+' mark';
+    };
+
+    function draw(task,draft) {
+      const description = 'The vertex is at B. The starting ray points '+task.start+' and the baseline '+slope(task.rotation)+'.';
+      const tool = ' The protractor center is on '+['A','B','C'][draft.center+1]+'. Its straight edge '+slope(draft.rotation)+'.';
+      const left = task.start === 'left' ? task.opening : 180-task.opening;
+      const right = 180-left;
+      drawing.replaceChildren();
+      renderGeometry({description,protractor:task},drawing,draft);
+      position.textContent = description+tool+(draft.center === 0 && draft.rotation === task.rotation ?
+        ' From zero on the left, the other ray is '+fromZero(left)+'. From zero on the right, it is '+fromZero(right)+'.' : '');
+    }
+
+    picker.onchange = () => {
+      const [task,draft] = current();
+      center.value = String(draft.center);
+      rotation.value = String(draft.rotation);
+      scale.value = draft.scale;
+      reading.value = draft.reading;
+      feedback.textContent = draft.feedback;
+      reason.hidden = !draft.measured;
+      reasonFeedback.textContent = draft.reason;
+      draw(task,draft);
+    };
+    form.oninput = event => {
+      if (event.target === picker) return;
+      const [task,draft] = current();
+      Object.assign(draft,{center:Number(center.value),rotation:Number(rotation.value),scale:scale.value,reading:reading.value,
+        feedback:'',measured:false,reason:''});
+      feedback.textContent = reasonFeedback.textContent = '';
+      reason.hidden = true;
+      if (event.target === center || event.target === rotation) draw(task,draft);
+    };
+    form.onsubmit = event => {
+      event.preventDefault();
+      const [task,draft] = current();
+      const value = reading.valueAsNumber;
+      draft.measured = draft.center === 0 && draft.rotation === task.rotation && draft.scale === task.start && value === task.opening;
+      draft.feedback = draft.center !== 0 ? 'Move the center mark to the vertex before reading a scale.' :
+        draft.rotation !== task.rotation ? 'Turn the straight edge to follow the starting ray.' :
+        draft.scale !== task.start ? 'Choose the scale that begins with zero on the starting ray.' :
+        !Number.isInteger(value) || value < 1 || value > 179 ? 'Enter a whole-number reading from 1 to 179 degrees.' :
+        value !== task.opening ? 'Start at zero on your chosen scale. Count the ticks to the other ray.' :
+        value+' degrees. The center and zero line are lined up.';
+      feedback.textContent = draft.feedback;
+      reason.hidden = !draft.measured;
+    };
+    reason.onclick = event => {
+      const choice = event.target.dataset.protractorReason;
+      if (!choice) return;
+      const [,draft] = current();
+      if (!draft.measured) return;
+      draft.reason = choice === 'zeros'
+        ? 'The two scales count from opposite ends of a straight angle. Their readings at the same tick add to 180 degrees.'
+        : 'Each small tick is one degree on both scales. Compare where each scale puts zero.';
+      reasonFeedback.textContent = draft.reason;
+    };
+    picker.onchange();
   }
 
   function renderFigure(figure, panel = id('course-figure'), {interactive = true} = {}) {
@@ -1625,6 +1729,7 @@
     renderFrame(lesson.frame);
     renderFigure(lesson.figure);
     renderLinePractice(lesson.linePractice);
+    renderProtractorPractice(lesson.protractorPractice);
     renderMeasurement(lesson.measurementModel);
     id('course-task').textContent = localize(lesson.try);
     id('course-answer').textContent = localize(lesson.check);
@@ -1746,6 +1851,7 @@
     window.studioReview.restore(data.reviews);
     steps = Object.create(null); done = Object.create(null); notes = Object.create(null);
     lineWork = new WeakMap();
+    protractorWork = new WeakMap();
     // Older notebooks stored this course under its former stage.
     const oldId = 'maths-ks1-thousand', newId = 'maths-ks2-thousand';
     for (const course of courses) {

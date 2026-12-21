@@ -1910,9 +1910,13 @@
         "alignment": {
           "standard": "4.MD.6 · measure angles to whole-number degrees",
           "source": "https://www2.cde.ca.gov/cacs/id/web/394",
-          "evidence": "Select the correct scale for a left-pointing baseline and use an estimate to check the reading.",
-          "gap": "Measure and sketch further whole-degree angles with a physical or independently positioned digital protractor."
+          "evidence": "Align the center and straight edge on digital examples, select the scale that starts at the baseline and read the other ray.",
+          "gap": "Sketch and measure a wider range of whole-degree angles with a physical protractor."
         },
+        "protractorPractice": [
+          {"title":"Turn towards the window","start":"right","opening":70,"rotation":0},
+          {"title":"Turn towards the door","start":"left","opening":125,"rotation":15}
+        ],
         "figure": {
           "kind": "table",
           "caption": "Aligned two-scale protractor",

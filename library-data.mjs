@@ -370,7 +370,7 @@ export async function readLibrary() {
     if (course.path !== undefined) {
       if (!['us','england'].includes(course.path)) throw new Error('Unknown pathway: ' + id);
       for (const field of ['reference','year']) requireText(course[field], id);
-      for (const {coach, check, review, try: task, alignment, figure, algebra, linePractice} of course.lessons) {
+      for (const {coach, check, review, try: task, alignment, figure, algebra, linePractice, protractorPractice} of course.lessons) {
         for (const field of ['standard','evidence','gap','source']) requireText(alignment?.[field], id);
         const source = course.path === 'us' ? /^https:\/\/www2\.cde\.ca\.gov\/cacs\/(?:id\/web\/\d+|science\?page=\d+)$/ :
           /^https:\/\/www\.gov\.uk\/government\/publications\/[a-z0-9/-]+$/;
@@ -397,6 +397,16 @@ export async function readLibrary() {
           }
           if (transfer && (transfer.transfer !== undefined || transfer.landing * linePractice.spaces === linePractice.landing * transfer.spaces)) {
             throw Error('Expected one transfer task at a different point on the number line: '+id);
+          }
+        }
+        if (protractorPractice !== undefined) {
+          if (!figure?.diagram?.protractor || !Array.isArray(protractorPractice) || protractorPractice.length !== 2 ||
+              protractorPractice.some(task => typeof task?.title !== 'string' || !task.title.trim() ||
+                !['left','right'].includes(task.start) || ![-15,0,15].includes(task.rotation) ||
+                !Number.isInteger(task.opening) || task.opening < 15 || task.opening > 165 || task.opening % 5 !== 0) ||
+              protractorPractice[0].start === protractorPractice[1].start ||
+              protractorPractice[0].opening === protractorPractice[1].opening) {
+            throw Error('Invalid protractor practice: '+id);
           }
         }
         if (figure) {

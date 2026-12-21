@@ -180,6 +180,18 @@ def check_geometry(page):
         page.wait_for_function("([offset,suffix])=>mediaStarts.slice(offset).some(src=>src.endsWith(suffix))",
             arg=[audio_start,f'c__{course}__1.mp3'])
         read.tap()
+        if region == 'us':
+            practice = page.locator('#course-protractor')
+            practice.locator('summary').tap()
+            check = practice.get_by_role('button',name='Check my measurement')
+            check.tap()
+            expect(practice.locator('#protractor-feedback')).to_contain_text('Move the center mark')
+            practice.locator('#protractor-center').select_option('0')
+            practice.locator('#protractor-rotation').select_option('0')
+            practice.locator('#protractor-scale').select_option('right')
+            practice.locator('#protractor-reading').fill('70')
+            check.tap()
+            expect(practice.locator('#protractor-feedback')).to_contain_text('70 degrees.')
         page.locator('#course-discuss').tap()
         question = page.locator('#tutor-question')
         question.fill(choice)
