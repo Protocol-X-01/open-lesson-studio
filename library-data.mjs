@@ -377,12 +377,18 @@ export async function readLibrary() {
         if (!source.test(alignment.source)) throw Error('Invalid curriculum source: ' + id);
         if (linePractice !== undefined) {
           for (const field of ['prompt','partitionHint','landingHint','worked']) requireText(linePractice?.[field],id);
-          const {spaces,landing,start} = linePractice;
+          const {spaces,landing,start,equivalentSpaces} = linePractice;
           if (!Number.isInteger(spaces) || spaces < 2 || spaces > 12 ||
               !Number.isInteger(landing) || landing < 0 || landing > spaces ||
               (start !== undefined && (!Number.isInteger(start) || start <= 0 || start >= spaces))) {
             throw Error('Invalid blank number-line practice: '+id);
           }
+          if (equivalentSpaces !== undefined && (
+            !Array.isArray(equivalentSpaces) || new Set(equivalentSpaces).size !== equivalentSpaces.length ||
+            !equivalentSpaces.every(value => Number.isInteger(value) && value >= 2 && value <= 12) ||
+            !equivalentSpaces.includes(spaces) || start !== undefined || landing <= 0 || landing >= spaces ||
+            equivalentSpaces.filter(value => value !== spaces && (value * landing) % spaces === 0).length < 2
+          )) throw Error('Expected at least two different partitions for the equivalence practice: '+id);
         }
         if (figure) {
           requireText(figure.caption, id);

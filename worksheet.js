@@ -96,7 +96,15 @@
         const section = add(guide,'section','');
         add(section,'h2',unit.title);
         add(section,'p',unit.check);
-        if (unit.linePractice) add(section,'p',unit.linePractice.worked);
+        if (unit.linePractice) {
+          const {spaces,landing,equivalentSpaces,worked} = unit.linePractice;
+          add(section,'p',worked);
+          if (equivalentSpaces) {
+            const matches = equivalentSpaces.filter(parts => parts !== spaces && (parts * landing) % spaces === 0)
+              .map(parts => (parts * landing / spaces)+'/'+parts);
+            add(section,'p',matches.join(', ')+' all reach the same point as '+landing+'/'+spaces+'.');
+          }
+        }
         if (unit.practical?.worked) {
           add(section,'h3','Check your investigation');
           for (const paragraph of unit.practical.worked) add(section,'p',paragraph);

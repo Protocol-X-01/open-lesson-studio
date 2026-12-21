@@ -5414,11 +5414,20 @@
         "try": "Find the halfway marker Q on the eight-step line. Which two fractions name this same location?",
         "spoken": "Give one spot two names. A trail midpoint can have two fraction names. Divide the whole into halves, then split each half into two equal pieces. One half reaches the same point as two fourths. On the eight-step practice line, which two fractions name point Q?",
         "check": "One half and four eighths. Q is halfway along one whole. Four of the eight unit steps reach Q, so four eighths name the same point.",
+        "linePractice": {
+          "prompt": "The reference line marks two fourths. Make two different fraction names for the same point. Try 2, 3, 4, 6 or 8 equal spaces across a line of the same length. Explain what stays the same when the size of each space changes.",
+          "spaces": 4,
+          "landing": 2,
+          "equivalentSpaces": [2, 3, 4, 6, 8],
+          "partitionHint": "That uses the same partition as the reference. Try a different number of equal spaces and look for the same landing.",
+          "landingHint": "Keep your number of equal spaces and adjust how many you cross from 0.",
+          "worked": "Changing the partition changes the size of each step. Both lines show the same distance from zero, so the fractions are equivalent."
+        },
         "alignment": {
           "standard": "3.NF.3.a",
           "source": "https://www2.cde.ca.gov/cacs/id/web/347",
-          "evidence": "Explain two names for the same position on one 0-to-1 interval.",
-          "gap": "Generate additional equivalent pairs and place them together on a blank line."
+          "evidence": "Explain two names for the same position on one 0-to-1 interval and construct two more names using different partitions.",
+          "gap": "Hand-draw equal marks and construct equivalent pairs at positions other than halfway."
         },
         "figure": {
           "kind": "number-line",

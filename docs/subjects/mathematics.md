@@ -3573,6 +3573,28 @@ Trace from zero to Q. How many of the eight equal spaces did you cross?
 
 </details>
 
+**Build a number line**
+
+The reference line marks two fourths. Make two different fraction names for the same point. Try 2, 3, 4, 6 or 8 equal spaces across a line of the same length. Explain what stays the same when the size of each space changes.
+
+Draw a blank line with 0 and 1 at its ends. Add your own marks.
+
+<details>
+<summary>Give me a clue</summary>
+
+That uses the same partition as the reference. Try a different number of equal spaces and look for the same landing.
+
+Keep your number of equal spaces and adjust how many you cross from 0.
+
+</details>
+
+<details>
+<summary>Compare with a worked line</summary>
+
+Changing the partition changes the size of each step. Both lines show the same distance from zero, so the fractions are equivalent.
+
+</details>
+
 <details>
 <summary>How can one spot have two fraction names?</summary>
 

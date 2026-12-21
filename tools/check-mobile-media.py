@@ -130,6 +130,16 @@ def check_fraction_lines(page):
         expect(read).to_have_attribute('aria-pressed','true')
         read.tap()
         expect(read).to_have_attribute('aria-pressed','false')
+    practice = page.locator('#course-line-practice')
+    practice.locator('summary').tap()
+    reference = practice.locator('#line-practice-reference')
+    expect(reference).to_be_visible()
+    for parts, point in (('6','3'),('8','4')):
+        practice.locator('#line-practice-spaces').fill(parts)
+        practice.locator('#line-practice-landing').fill(point)
+        practice.get_by_role('button',name='Check my line').tap()
+        expect(practice.get_by_role('status')).to_contain_text(f'{point}/{parts} lands at R.')
+    expect(practice.locator('#line-practice-matches')).to_have_text('Matches found: 3/6, 4/8.')
     page.locator('#course-discuss').tap()
     page.locator('#tutor-question').fill('Give me a clue: Are 3/6 and 4/8 equal?')
     page.locator('#ask-tutor').tap()
@@ -168,7 +178,7 @@ def main():
             page.locator('#welcome-skip').tap()
             if args.fraction_lines:
                 check_fraction_lines(page)
-                features = 'fraction tracing, playback and teacher hint'
+                features = 'fraction tracing, equivalence, playback and teacher hint'
             else:
                 if args.stories:
                     page.locator('#choose-teacher').tap()

@@ -1215,50 +1215,78 @@
     const form = id('line-practice-form');
     const feedback = id('line-practice-feedback');
     const drawing = id('line-practice-drawing');
+    const reference = id('line-practice-reference');
+    const matches = id('line-practice-matches');
+    const equivalentSpaces = task?.equivalentSpaces;
     panel.hidden = !task;
     panel.open = false;
     form.oninput = form.onsubmit = form.onreset = null;
     feedback.textContent = '';
     drawing.replaceChildren();
+    reference.replaceChildren();
+    reference.hidden = id('line-practice-drawing-label').hidden = !equivalentSpaces;
+    matches.hidden = true;
+    matches.textContent = '';
     if (!task) return;
     id('line-practice-prompt').textContent = localize(task.prompt);
     const spaces = id('line-practice-spaces'), landing = id('line-practice-landing');
-    const draft = lineWork.get(task) || {spaces:'',landing:'',checked:false};
+    const draft = lineWork.get(task) || {spaces:'',landing:'',checked:false,matches:new Set()};
     lineWork.set(task,draft);
     spaces.value = draft.spaces;
     landing.value = draft.landing;
 
-    function draw() {
-      drawing.replaceChildren();
-      const whole = draft.checked ? spaces.valueAsNumber : 1;
-      const point = draft.checked ? landing.valueAsNumber : -1;
-      const start = draft.checked && whole === task.spaces ? task.start : undefined;
+    function draw(container, whole, point, start, marker = 'L', label = '') {
+      container.replaceChildren();
       const rows = Array.from({length:whole + 1}, (_,i) => [
         i, i === 0 ? '0' : i === whole ? '1' : i === start && i === point ? 'S/L' :
-          i === start ? 'S' : i === point ? 'L' : '—'
+          i === start ? 'S' : i === point ? marker : '—'
       ]);
-      const line = renderNumberLine({rows},drawing,false);
+      const line = renderNumberLine({rows},container,false);
       line.children[point]?.setAttribute('data-traced','');
       line.children[start]?.setAttribute('data-traced','');
       const positions = [];
       if (start !== undefined) positions.push('Start at '+start+' spaces from 0.');
       if (point >= 0 && point <= whole) positions.push('Landing at '+point+' spaces from 0.');
-      drawing.setAttribute('role','img');
-      drawing.setAttribute('aria-label',draft.checked ?
-        ['Number line with '+whole+(whole === 1 ? ' equal space.' : ' equal spaces.'),...positions].join(' ') :
-        'Blank number line from 0 to 1.');
+      container.setAttribute('role','img');
+      container.setAttribute('aria-label',point < 0 ? 'Blank number line from 0 to 1.' :
+        [label, 'Number line with '+whole+(whole === 1 ? ' equal space.' : ' equal spaces.'),...positions].filter(Boolean).join(' '));
+    }
+    if (equivalentSpaces) {
+      const heading = document.createElement('p');
+      heading.textContent = 'Reference line: '+task.landing+'/'+task.spaces+' at R';
+      const figure = document.createElement('div');
+      reference.append(heading,figure);
+      draw(figure,task.spaces,task.landing,undefined,'R','Reference '+task.landing+'/'+task.spaces+'.');
+    }
+
+    function compare(parts, point) {
+      if (point > parts) return 'Your landing is beyond 1. Count only the spaces on this line.';
+      if (!equivalentSpaces.includes(parts)) return 'Choose '+equivalentSpaces.slice(0,-1).join(', ')+
+        ' or '+equivalentSpaces.at(-1)+' equal spaces.';
+      if (parts === task.spaces) return task.partitionHint;
+      const difference = point * task.spaces - task.landing * parts;
+      if (difference) return (difference < 0 ? 'Your landing is before R. ' : 'Your landing is past R. ') + task.landingHint;
+      const fraction = point+'/'+parts;
+      draft.matches.add(fraction);
+      return fraction+' lands at R. '+task.worked+
+        (draft.matches.size < 2 ? ' Try another number of spaces to find a second match.' : ' You found at least two other names.');
     }
 
     function check() {
-      draw();
-      if (!draft.checked) { feedback.textContent = ''; return; }
       const parts = spaces.valueAsNumber, point = landing.valueAsNumber;
-      const result = parts !== task.spaces ? task.partitionHint :
-        point > parts ? 'Your landing is beyond 1. Count only the spaces on this line.' :
-          point !== task.landing ? task.landingHint : task.worked;
-      const markers = [parts === task.spaces && task.start !== undefined ? 'S marks your start.' : '',
-        point > 0 && point < parts ? 'L marks your landing.' : ''];
-      feedback.textContent = localize([result,...markers].filter(Boolean).join(' '));
+      const start = draft.checked && parts === task.spaces ? task.start : undefined;
+      draw(drawing,draft.checked ? parts : 1,draft.checked ? point : -1,start);
+      feedback.textContent = '';
+      if (draft.checked) {
+        const result = equivalentSpaces ? compare(parts,point) : parts !== task.spaces ? task.partitionHint :
+          point > parts ? 'Your landing is beyond 1. Count only the spaces on this line.' :
+            point !== task.landing ? task.landingHint : task.worked;
+        const markers = [start !== undefined ? 'S marks your start.' : '',
+          point > 0 && point < parts ? 'L marks your landing.' : ''];
+        feedback.textContent = localize([result,...markers].filter(Boolean).join(' '));
+      }
+      matches.hidden = !draft.matches.size;
+      matches.textContent = draft.matches.size ? 'Matches found: '+[...draft.matches].join(', ')+'.' : '';
     }
     form.oninput = () => {
       Object.assign(draft,{spaces:spaces.value,landing:landing.value,checked:false});
@@ -1272,6 +1300,7 @@
     form.onreset = event => {
       event.preventDefault();
       spaces.value = landing.value = '';
+      draft.matches.clear();
       form.oninput();
       spaces.focus();
     };
