@@ -433,15 +433,26 @@ export async function readLibrary() {
           if (figure.rowHeaders !== undefined && typeof figure.rowHeaders !== 'boolean') throw Error('Invalid figure row headers: ' + id);
           for (const field of ['label','prompt','answer','alternative','clue','reason']) requireText(coach?.figureStep?.[field],id);
           if (coach.figureStep.answer === coach.figureStep.alternative) throw Error('Repeated figure choice: ' + id);
-          if (!['timetable','scatter','table','number-line'].includes(figure.kind) || !Array.isArray(figure.columns) ||
+          const scaled = ['bars','pictogram'].includes(figure.kind);
+          if (!['timetable','scatter','table','number-line','bars','pictogram'].includes(figure.kind) || !Array.isArray(figure.columns) ||
               figure.columns.length !== 2 || !Array.isArray(figure.rows) || !figure.rows.length ||
               figure.rows.some(row => !Array.isArray(row) || row.length !== 2)) throw Error('Invalid figure: ' + id);
           for (const label of figure.columns) requireText(label, id);
           for (const value of figure.rows.flat()) {
             const valid = figure.kind === 'scatter' ? Number.isFinite(value) && value > 0 :
-              ['table','number-line'].includes(figure.kind) ? Number.isFinite(value) || (typeof value === 'string' && value.trim()) :
+              (scaled || ['table','number-line'].includes(figure.kind)) ? Number.isFinite(value) || (typeof value === 'string' && value.trim()) :
                 typeof value === 'string' && /^([01]\d|2[0-3]):[0-5]\d$/.test(value);
             if (!valid) throw Error('Invalid figure value: ' + id);
+          }
+          if (scaled) {
+            const {rows,scale,maximum,rowHeaders} = figure;
+            if (!rowHeaders || !Number.isSafeInteger(scale) || scale < 1 ||
+                !Number.isSafeInteger(maximum) || maximum < scale || maximum % scale || maximum / scale > 10 ||
+                rows.length < 3 || new Set(rows.map(([label])=>label)).size !== rows.length ||
+                rows.some(([label,value])=>typeof label !== 'string' || !Number.isSafeInteger(value) ||
+                  value < 0 || value > maximum || (figure.kind === 'pictogram' && value % scale))) {
+              throw Error('Invalid scaled category graph: '+id);
+            }
           }
           if (figure.kind === 'number-line') {
             const inside = figure.rows.slice(1,-1).map(([,label])=>label);
@@ -475,6 +486,10 @@ export async function readLibrary() {
               !figure.rows.flat().every(value => Number.isInteger(value) && value >= 0) ||
               !figure.columns.every((_,index) => figure.rows.some(row => row[index] > 0)))) {
             throw Error('A table plot needs whole-number readings on both axes: ' + id);
+          }
+          if (figure.connected !== undefined && (figure.connected !== true || !figure.plot || figure.rows.length < 2 ||
+              figure.rows.some(([time],index)=>index > 0 && time <= figure.rows[index-1][0]))) {
+            throw Error('A time graph needs readings in ascending time order: '+id);
           }
         }
         if (algebra !== undefined && (typeof algebra?.activity !== 'string' ||

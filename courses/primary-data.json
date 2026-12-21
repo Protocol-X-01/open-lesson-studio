@@ -1,0 +1,1803 @@
+[
+  {
+    "id": "england-year4-time-graphs",
+    "path": "england",
+    "year": "Year 4",
+    "subject": "Mathematics",
+    "stage": "ks2",
+    "title": "Track temperatures at a weather shelter",
+    "reference": "Read, draw and interpret time graphs",
+    "lessons": [
+      {
+        "title": "Read the shelter time graph",
+        "teach": "A time graph places time along the bottom and the measured temperature up the side. Find the time, move up to the dot, then read across to the temperature scale. The dots mark readings taken at those times.",
+        "try": "The shelter graph shows five readings. What was the temperature at minute 20?",
+        "check": "20 degrees. At minute 20 the dot is at 20 degrees Celsius.",
+        "alignment": {
+          "standard": "Year 4 · interpret and present data, including time graphs",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "evidence": "Trace a named time to its recorded temperature and read both units.",
+          "gap": "Plot measurements using a scale chosen for a new range of values."
+        },
+        "figure": {
+          "kind": "table",
+          "caption": "Model shelter temperatures measured every ten minutes",
+          "columns": [
+            "Time (min)",
+            "Temperature (°C)"
+          ],
+          "rows": [
+            [
+              0,
+              10
+            ],
+            [
+              10,
+              15
+            ],
+            [
+              20,
+              20
+            ],
+            [
+              30,
+              20
+            ],
+            [
+              40,
+              15
+            ]
+          ],
+          "rowHeaders": true,
+          "plot": true,
+          "connected": true
+        },
+        "coach": {
+          "answer": "20 degrees",
+          "reason": "At minute 20 the dot is at 20 degrees Celsius.",
+          "hint": "Look for minute 20 along the bottom before moving up to its dot.",
+          "extend": "Which two times share the same temperature?",
+          "selfCheck": "Which part of the graph or table supports your answer?",
+          "retry": {
+            "15 degrees": "Which dot is directly above minute 20?",
+            "30 degrees": "Which axis tells you the temperature?"
+          },
+          "rethink": {
+            "15 degrees": "Start at minute 20 along the bottom, and stop when you reach its reading.",
+            "30 degrees": "Follow the dot across to the scale in degrees Celsius."
+          },
+          "concept": {
+            "terms": [
+              "time graph",
+              "horizontal axis",
+              "vertical axis",
+              "reading"
+            ],
+            "meaning": "A time graph places time along the bottom and the measured temperature up the side. Find the time, move up to the dot, then read across to the temperature scale. The dots mark readings taken at those times."
+          },
+          "method": {
+            "prompt": "Which axis do you start with when you are given a time?",
+            "answer": "The time axis along the bottom",
+            "alternative": "The temperature axis up the side",
+            "clue": "Which axis measures minutes?",
+            "reason": "Begin with the horizontal time value and find the dot above it.",
+            "countercheck": "If the question gives a temperature instead, which scale could you start with?",
+            "practice": {
+              "prompt": "A farm time graph shows minutes along the bottom and wind speed up the side. Where do you find minute six?",
+              "answer": "Along the bottom",
+              "alternative": "Up the side",
+              "clue": "Look at how each axis is labelled.",
+              "rethink": "Which axis counts minutes rather than wind speed?",
+              "reason": "The horizontal axis measures time.",
+              "aliases": {
+                "answer": [
+                  "bottom",
+                  "horizontal"
+                ],
+                "alternative": [
+                  "up the side",
+                  "vertical"
+                ]
+              }
+            }
+          },
+          "figureStep": {
+            "prompt": "What does the dot at minute 40 tell us?",
+            "answer": "The reading was 15 degrees",
+            "alternative": "The reading was 40 degrees",
+            "clue": "Which scale beside the graph has the temperature unit?",
+            "reason": "Forty is the time. The measured value at that time was 15 degrees Celsius.",
+            "countercheck": "Could two different times have the same height on this graph?",
+            "label": "Read the graph",
+            "practice": {
+              "prompt": "On a different time graph a dot is at minute 8 and 12 degrees. What temperature does it record?",
+              "answer": "12 degrees",
+              "alternative": "8 degrees",
+              "clue": "Read the number on the temperature scale.",
+              "rethink": "What are the units on the two axes?",
+              "reason": "The value beside the graph is 12 degrees. Eight is the minute.",
+              "aliases": {
+                "answer": [
+                  "twelve degrees",
+                  "12"
+                ],
+                "alternative": [
+                  "eight degrees",
+                  "8"
+                ]
+              }
+            }
+          },
+          "transfer": "A different shelter records 9 degrees at the start, 13 at minute 5 and 17 at minute 10. What is the reading at minute 5?",
+          "transferAnswers": [
+            "13 degrees",
+            "13 degrees Celsius",
+            "13"
+          ],
+          "transferHint": "Locate minute five, then read the value paired with that time.",
+          "transferRetry": [
+            {
+              "values": [
+                "5 degrees",
+                "5"
+              ],
+              "feedback": "Which number is a time in minutes?",
+              "rethink": "Check which value from the pair has the unit degrees."
+            },
+            {
+              "values": [
+                "17 degrees",
+                "17"
+              ],
+              "feedback": "Which time belongs to the last reading?",
+              "rethink": "Trace the middle point before you read across."
+            }
+          ],
+          "reasoningStep": {
+            "prompt": "Which two labels help you locate a reading?",
+            "answer": "A time and a temperature",
+            "alternative": "Two times",
+            "clue": "The two axes show different measurements.",
+            "reason": "One label identifies when, and the other records how warm it was.",
+            "countercheck": "Could one time have two dots if two shelters were shown?"
+          },
+          "transferMethod": {
+            "prompt": "How would you check the reading after tracing a dot?",
+            "answer": "Find the matching row in the table",
+            "alternative": "Use the largest value in the graph",
+            "clue": "Which record refers to the same time?",
+            "reason": "Read the temperature in the row with that minute.",
+            "countercheck": "What could you check if the graph and table disagree?"
+          },
+          "worked": "Minute five pairs with 13 degrees Celsius. The 17 degree reading belongs to minute ten."
+        },
+        "review": {
+          "prompt": "A shelter is at 11 degrees at minute 4 and 16 degrees at minute 8. What is the reading at minute 4?",
+          "answer": "11 degrees",
+          "alternatives": [
+            "4 degrees",
+            "16 degrees"
+          ],
+          "hint": "Which measurement is paired with minute four?",
+          "choiceHints": {
+            "4 degrees": "Which number names the elapsed time?",
+            "16 degrees": "Which time belongs to the higher reading?"
+          },
+          "explanation": "The reading paired with minute four is 11 degrees.",
+          "reasoning": {
+            "prompt": "Why do you start with four?",
+            "answer": "It locates the reading in time",
+            "alternative": "It is the measured temperature",
+            "probe": "Which of the two inputs is measured in minutes?",
+            "wording": {
+              "answer": [
+                "use the time to locate a row"
+              ],
+              "alternative": [
+                "read four as a temperature"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A temperature dot is at minute 6 and 18 degrees. What does the six label record?",
+            "answer": "Elapsed minutes",
+            "alternatives": [
+              "Measured degrees",
+              "Number of readings"
+            ],
+            "hint": "What does the axis along the bottom measure?",
+            "choiceHints": {
+              "Measured degrees": "Which axis has the temperature unit?",
+              "Number of readings": "Does the dot tell you how many observations were made?"
+            },
+            "explanation": "Six records when the reading was taken.",
+            "reasoning": {
+              "prompt": "What does eighteen record?",
+              "answer": "Temperature at that time",
+              "alternative": "Times the reading was repeated",
+              "probe": "Which quantity could you measure with a thermometer?",
+              "wording": {
+                "answer": [
+                  "eighteen is the temperature"
+                ],
+                "alternative": [
+                  "there were eighteen readings"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "At minute 3 the reading is 14 degrees. At minute 9 it is also 14 degrees. Which claim fits?",
+            "answer": "The two readings match",
+            "alternatives": [
+              "The times match",
+              "The graph has one reading"
+            ],
+            "hint": "Compare the temperatures at the two times.",
+            "choiceHints": {
+              "The times match": "Do the minute labels have the same value?",
+              "The graph has one reading": "How many times were measurements taken?"
+            },
+            "explanation": "Two observations can have the same temperature value.",
+            "reasoning": {
+              "prompt": "What would the two dots share?",
+              "answer": "The same height",
+              "alternative": "The same time position",
+              "probe": "Which scale controls vertical position?",
+              "wording": {
+                "answer": [
+                  "share the vertical reading"
+                ],
+                "alternative": [
+                  "share a time on the bottom"
+                ]
+              }
+            }
+          }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Which axis on a time graph shows the minutes?",
+              "Does the time go along the bottom on this graph?"
+            ],
+            "cues": [
+              [
+                "axis",
+                "bottom",
+                "horizontal"
+              ],
+              [
+                "minute",
+                "minutes",
+                "time"
+              ]
+            ],
+            "first": "Look at the unit under the graph. Find a minute on that scale, and trace straight up to its dot. What unit does the other scale use?",
+            "again": "Say the time first and the reading second. Try telling someone what each part of one dot records.",
+            "approaches": {
+              "Maya": "Predict which two dots will be at the same height. Which readings explain that match?",
+              "Daniel": "Where would you tell a partner to put their finger before they read minute ten?",
+              "Anika": "If you begin on the temperature scale, could you find more than one time for the same reading?",
+              "Robin": "Read the bottom label first. Pause. Then read the side label. What do the labels measure?",
+              "Samira": "Imagine placing one finger on the time and one on the temperature. Where do their guides meet?",
+              "Rafael": "Find one dot that is low on the page. Which scale tells you what low means?",
+              "Alex": "In your sketch, where would you write the time label before drawing the dot?",
+              "Elena": "Say the two units out loud. Which one belongs to the question when it says minute twenty?"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Compare changes between readings",
+        "teach": "On a time graph compare the reading at each end of an interval. Subtract the earlier temperature from the later temperature to find the change. A high dot shows a high temperature. The change depends on both ends.",
+        "try": "Which interval shows the biggest rise in temperature, minute 0 to 10, 10 to 20, or 20 to 30?",
+        "check": "10 to 20 minutes. From minute 10 to 20 the temperature rose from 10 to 20 degrees, a rise of 10 degrees.",
+        "alignment": {
+          "standard": "Year 4 · interpret and present data, including time graphs",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "evidence": "Compare two intervals by calculating the size and direction of changes.",
+          "gap": "Compare changes across unequal intervals after discussing what a rate measures."
+        },
+        "figure": {
+          "kind": "table",
+          "caption": "A second set of shelter temperatures",
+          "columns": [
+            "Time (min)",
+            "Temperature (°C)"
+          ],
+          "rows": [
+            [
+              0,
+              5
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              20,
+              20
+            ],
+            [
+              30,
+              15
+            ],
+            [
+              40,
+              15
+            ]
+          ],
+          "rowHeaders": true,
+          "plot": true,
+          "connected": true
+        },
+        "coach": {
+          "answer": "10 to 20 minutes",
+          "reason": "From minute 10 to 20 the temperature rose from 10 to 20 degrees, a rise of 10 degrees.",
+          "hint": "Compare the start and end of each interval before choosing the largest rise.",
+          "extend": "Which interval has no change between its readings?",
+          "selfCheck": "Which part of the graph or table supports your answer?",
+          "retry": {
+            "0 to 10 minutes": "How far apart are the first two readings?",
+            "20 to 30 minutes": "Does the later dot sit higher or lower in that interval?"
+          },
+          "rethink": {
+            "0 to 10 minutes": "Compare that rise with the rise from the next pair.",
+            "20 to 30 minutes": "Trace from the earlier measurement to see whether it rose or fell."
+          },
+          "concept": {
+            "terms": [
+              "interval",
+              "change",
+              "rise",
+              "fall"
+            ],
+            "meaning": "On a time graph compare the reading at each end of an interval. Subtract the earlier temperature from the later temperature to find the change. A high dot shows a high temperature. The change depends on both ends."
+          },
+          "method": {
+            "prompt": "What do you compare to find a rise?",
+            "answer": "The readings at both ends",
+            "alternative": "Only the ending reading",
+            "clue": "Can two intervals end at the same reading after different starts?",
+            "reason": "Subtract the start from the finish to find how far it rose.",
+            "countercheck": "Which two values would you use for minutes thirty to forty?",
+            "practice": {
+              "prompt": "One interval goes from 7 to 11 degrees and another from 13 to 15 degrees. Which interval rose more?",
+              "answer": "The first interval",
+              "alternative": "The second interval",
+              "clue": "What is the difference within each pair?",
+              "rethink": "Compare the size of the changes rather than the last reading.",
+              "reason": "The first rises by four degrees. The second rises by two.",
+              "aliases": {
+                "answer": [
+                  "first",
+                  "from seven to eleven"
+                ],
+                "alternative": [
+                  "second",
+                  "from thirteen to fifteen"
+                ]
+              }
+            }
+          },
+          "figureStep": {
+            "prompt": "What happened to the recorded temperature between minute 30 and 40?",
+            "answer": "It stayed the same at the readings",
+            "alternative": "It grew by ten degrees",
+            "clue": "Look at the height of the two dots.",
+            "reason": "Both measured values are 15 degrees.",
+            "countercheck": "Could the temperature have changed and come back between readings?",
+            "label": "Compare two dots",
+            "practice": {
+              "prompt": "A time graph goes from 18 degrees at minute 6 to 14 at minute 12. Which direction did the reading change?",
+              "answer": "It fell",
+              "alternative": "It rose",
+              "clue": "Compare the second temperature with the first.",
+              "rethink": "Trace the direction of the line between the two dots.",
+              "reason": "The later temperature is lower than the earlier temperature.",
+              "aliases": {
+                "answer": [
+                  "fell",
+                  "went down"
+                ],
+                "alternative": [
+                  "rose",
+                  "went up"
+                ]
+              }
+            }
+          },
+          "transfer": "New readings are 12 degrees at the start, 15 at minute 5 and 21 at minute 10. Which interval shows the bigger rise?",
+          "transferAnswers": [
+            "5 to 10 minutes",
+            "5 to 10",
+            "minute 5 to minute 10"
+          ],
+          "transferHint": "Work out how far the temperature rises in each interval.",
+          "transferRetry": [
+            {
+              "values": [
+                "0 to 5 minutes",
+                "0 to 5"
+              ],
+              "feedback": "How many degrees separate the first pair?",
+              "rethink": "Now compare that difference with the second pair."
+            },
+            {
+              "values": [
+                "21 degrees",
+                "21"
+              ],
+              "feedback": "The question asks for an interval. Which two times bound it?",
+              "rethink": "Use the minute labels when you name the interval."
+            }
+          ],
+          "reasoningStep": {
+            "prompt": "What tells you the amount of rise?",
+            "answer": "The difference between the readings",
+            "alternative": "The time of the higher reading",
+            "clue": "Which two values use degrees?",
+            "reason": "A difference between two temperatures is also measured in degrees.",
+            "countercheck": "If the value decreased, how would you describe the direction?"
+          },
+          "transferMethod": {
+            "prompt": "How can you compare the rises fairly?",
+            "answer": "Find both changes in degrees",
+            "alternative": "Choose the interval ending later",
+            "clue": "The question asks how far the temperature rose.",
+            "reason": "Use the starts and ends to compare the two differences.",
+            "countercheck": "Could an earlier interval have a bigger rise than a later one?"
+          },
+          "worked": "The first rise is 15 minus 12, which is 3 degrees. The second is 21 minus 15, which is 6 degrees. Minute five to ten has the bigger rise."
+        },
+        "review": {
+          "prompt": "The morning reading goes from 5 to 9 degrees, then from 9 to 11. Which part rose more?",
+          "answer": "From 5 to 9",
+          "alternatives": [
+            "From 9 to 11",
+            "They rose equally"
+          ],
+          "hint": "Find the difference inside each pair.",
+          "choiceHints": {
+            "From 9 to 11": "Does the larger finish always mean a bigger jump?",
+            "They rose equally": "What do you get by subtracting in each pair?"
+          },
+          "explanation": "The first part rose by four degrees and the second by two.",
+          "reasoning": {
+            "prompt": "Which values should you compare?",
+            "answer": "The changes in degrees",
+            "alternative": "Only the final readings",
+            "probe": "Can two intervals finish together after rising by different amounts?",
+            "wording": {
+              "answer": [
+                "compare the temperature differences"
+              ],
+              "alternative": [
+                "compare only the ends"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "At minute 2 the temperature is 16 degrees. At minute 7 it is 12 degrees. How did the reading change?",
+            "answer": "It fell by 4 degrees",
+            "alternatives": [
+              "It rose by 4 degrees",
+              "It fell by 5 degrees"
+            ],
+            "hint": "Look at the order of the temperatures and their difference.",
+            "choiceHints": {
+              "It rose by 4 degrees": "Is the second reading higher or lower?",
+              "It fell by 5 degrees": "Does the time difference measure the temperature change?"
+            },
+            "explanation": "The later reading is four degrees lower.",
+            "reasoning": {
+              "prompt": "Which subtraction finds the size of the fall?",
+              "answer": "Higher reading minus lower reading",
+              "alternative": "Later time minus earlier time",
+              "probe": "Which numbers both have the unit degrees?",
+              "wording": {
+                "answer": [
+                  "subtract the two temperatures"
+                ],
+                "alternative": [
+                  "subtract the times"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "A time graph shows 19 degrees at minute 10 and 19 degrees at minute 20. What do the readings show?",
+            "answer": "The same reading at both times",
+            "alternatives": [
+              "A rise of 10 degrees",
+              "A fall between readings"
+            ],
+            "hint": "Look at both temperatures.",
+            "choiceHints": {
+              "A rise of 10 degrees": "Which quantities differ by ten?",
+              "A fall between readings": "Do the two values show a lower finishing temperature?"
+            },
+            "explanation": "The two recorded temperatures match.",
+            "reasoning": {
+              "prompt": "What remains possible?",
+              "answer": "A change between observations",
+              "alternative": "A measured rise of ten degrees",
+              "probe": "Were the middle minutes measured?",
+              "wording": {
+                "answer": [
+                  "it could change between readings"
+                ],
+                "alternative": [
+                  "it must have risen by ten"
+                ]
+              }
+            }
+          }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Does the highest point always show the biggest rise?",
+              "Can the highest temperature tell me where the biggest change was?"
+            ],
+            "cues": [
+              [
+                "highest",
+                "tallest",
+                "high"
+              ],
+              [
+                "rise",
+                "change",
+                "increase"
+              ]
+            ],
+            "first": "A high point shows an ending temperature. To find a rise, compare that value with the reading at the start of its interval. Which pair will you subtract first?",
+            "again": "Write each change beside its interval. Then compare the changes in the same units.",
+            "approaches": {
+              "Maya": "Predict which rise wins before subtracting. Does the calculation support your prediction?",
+              "Daniel": "How would you explain to someone which reading they still need after they know the finish?",
+              "Anika": "Compare a rise from ten to fourteen with a rise from twenty to twenty-one. Which counterexample would you use?",
+              "Robin": "Read the start. Then the end. How far apart are they?",
+              "Samira": "Picture walking up a hill. Which two heights tell you how far you climbed?",
+              "Rafael": "Find the two temperatures on either side of one interval. What is the difference?",
+              "Alex": "Sketch two arrows for the changes. What numbers should you write at each end?",
+              "Elena": "Find the word “rise” in the question. What does it ask you to measure?"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Mark the reading you did not take",
+        "teach": "The dots on a time graph show recorded values. A line between them can help you estimate a value at an unobserved time. Keep an estimate labelled as an estimate because the temperature could have changed unevenly.",
+        "try": "The shelter shows readings at minutes 0, 20 and 40. A classmate uses the line to read a value at minute 10. What can they call it?",
+        "check": "An estimate. There is no recorded dot at minute ten. A reading from the connecting line there is an estimate.",
+        "alignment": {
+          "standard": "Year 4 · interpret and present data, including time graphs",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "evidence": "Explain what a time graph shows at recorded times and label a value between readings as an estimate.",
+          "gap": "Collect additional readings to check when joins give a reasonable picture of change."
+        },
+        "figure": {
+          "kind": "table",
+          "caption": "Three recorded shelter temperatures joined to guide estimates",
+          "columns": [
+            "Time (min)",
+            "Temperature (°C)"
+          ],
+          "rows": [
+            [
+              0,
+              10
+            ],
+            [
+              20,
+              15
+            ],
+            [
+              40,
+              20
+            ]
+          ],
+          "rowHeaders": true,
+          "plot": true,
+          "connected": true
+        },
+        "coach": {
+          "answer": "An estimate",
+          "reason": "There is no recorded dot at minute ten. A reading from the connecting line there is an estimate.",
+          "hint": "Look for a recorded dot at minute ten before you call it a measurement.",
+          "extend": "When could you take an extra measurement to test the estimate?",
+          "selfCheck": "Which part of the graph or table supports your answer?",
+          "retry": {
+            "A measured reading": "Was a reading taken at that minute?",
+            "The exact highest temperature": "Could another temperature have occurred between the dots?"
+          },
+          "rethink": {
+            "A measured reading": "Find the three times at which a dot was actually marked.",
+            "The exact highest temperature": "Separate the recorded times from the whole period."
+          },
+          "concept": {
+            "terms": [
+              "time graph",
+              "estimate",
+              "recorded value"
+            ],
+            "meaning": "The dots on a time graph show recorded values. A line between them can help you estimate a value at an unobserved time. Keep an estimate labelled as an estimate because the temperature could have changed unevenly."
+          },
+          "method": {
+            "prompt": "How should you label a reading taken from the line between two dots?",
+            "answer": "As an estimate",
+            "alternative": "As a measured value",
+            "clue": "Where are the recorded dots?",
+            "reason": "A point on the joining line depends on the assumed change between observations.",
+            "countercheck": "How would taking a reading at that time change its label?",
+            "practice": {
+              "prompt": "A class records levels at minutes 2 and 8. Jo reads the join at minute 5. Should Jo label that value measured or estimated?",
+              "answer": "Estimated",
+              "alternative": "Measured",
+              "clue": "Is minute five one of the recorded times?",
+              "rethink": "Look for a mark made when Jo actually measured.",
+              "reason": "A value taken from the join at an unmeasured time is estimated.",
+              "aliases": {
+                "answer": [
+                  "estimate",
+                  "estimated"
+                ],
+                "alternative": [
+                  "measure",
+                  "measured"
+                ]
+              }
+            }
+          },
+          "figureStep": {
+            "prompt": "Which of these times has a recorded dot?",
+            "answer": "Minute 20",
+            "alternative": "Minute 10",
+            "clue": "Look for a dot rather than only a line.",
+            "reason": "A dot is shown at minute 20. The line passes through unrecorded minutes too.",
+            "countercheck": "Where would you add a dot for a new reading at minute ten?",
+            "label": "Find a recorded reading",
+            "practice": {
+              "prompt": "A graph marks dots at minute 4 and minute 12. Which value is a recorded one, minute 4 or minute 8?",
+              "answer": "Minute 4",
+              "alternative": "Minute 8",
+              "clue": "Check the list of marked times.",
+              "rethink": "The joining line can pass through an unrecorded time.",
+              "reason": "Minute four has a recorded dot.",
+              "aliases": {
+                "answer": [
+                  "four",
+                  "minute four"
+                ],
+                "alternative": [
+                  "eight",
+                  "minute eight"
+                ]
+              }
+            }
+          },
+          "transfer": "A pond thermometer was read at minutes 0 and 12. Mo also reads the joining line at minute 6. Which times should Mo report as measured?",
+          "transferAnswers": [
+            "0 and 12 minutes",
+            "0 and 12",
+            "minutes zero and twelve"
+          ],
+          "transferHint": "Which values came straight from the thermometer?",
+          "transferRetry": [
+            {
+              "values": [
+                "6 minutes",
+                "6"
+              ],
+              "feedback": "Which times have recorded measurements?",
+              "rethink": "Compare the line at minute six with the two marked readings."
+            },
+            {
+              "values": [
+                "all three times",
+                "0, 6 and 12"
+              ],
+              "feedback": "Did Mo use the thermometer for all three values?",
+              "rethink": "Separate the recorded times from the point read on the joining line."
+            }
+          ],
+          "reasoningStep": {
+            "prompt": "How could another reading help?",
+            "answer": "Measure at the unrecorded time",
+            "alternative": "Copy the estimate into the results",
+            "clue": "Which action creates new evidence?",
+            "reason": "A measurement checks the estimate independently.",
+            "countercheck": "What if the added reading is different from the estimate?"
+          },
+          "transferMethod": {
+            "prompt": "Which label makes the minute-six value clear?",
+            "answer": "Estimated from the line",
+            "alternative": "Recorded by the thermometer",
+            "clue": "The value came from the graph between readings.",
+            "reason": "Say where the number came from and how much evidence the graph gives.",
+            "countercheck": "Could you mark a measured value with a different symbol from an estimate?"
+          },
+          "worked": "Minute zero and minute twelve were measured. Mo can report a separate estimate for minute six because that value came from the joining line."
+        },
+        "review": {
+          "prompt": "A graph shows measured values at minutes 0 and 8. A value is read from the line at minute 3. What should you call it?",
+          "answer": "An estimate",
+          "alternatives": [
+            "A measured value",
+            "The highest possible value"
+          ],
+          "hint": "Find the marked observations.",
+          "choiceHints": {
+            "A measured value": "Was that time observed?",
+            "The highest possible value": "Does the line show all possible changes?"
+          },
+          "explanation": "An unmeasured value from the line is an estimate.",
+          "reasoning": {
+            "prompt": "Why label it separately?",
+            "answer": "The exact value may differ",
+            "alternative": "All values on a line were measured",
+            "probe": "Where did the number come from?",
+            "wording": {
+              "answer": [
+                "the actual reading could differ"
+              ],
+              "alternative": [
+                "every point was recorded"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "Two readings are joined at minutes 2 and 7. What would check the estimate at minute 4?",
+            "answer": "Take a reading at minute 4",
+            "alternatives": [
+              "Add a tick label at minute 4",
+              "Copy the ending reading"
+            ],
+            "hint": "What would create a new observation?",
+            "choiceHints": {
+              "Add a tick label at minute 4": "Does a new axis label measure anything?",
+              "Copy the ending reading": "Do different times have to have the same reading?"
+            },
+            "explanation": "Taking a reading at minute four gives evidence to compare with the estimate.",
+            "reasoning": {
+              "prompt": "What is this extra value?",
+              "answer": "An observation at the chosen time",
+              "alternative": "Another value copied from the line",
+              "probe": "Which action used a measuring tool?",
+              "wording": {
+                "answer": [
+                  "a new measured reading"
+                ],
+                "alternative": [
+                  "copied the line again"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "Both ends of a joined line are at 12 degrees. No readings were taken in between. Which statement fits?",
+            "answer": "The two measured readings match",
+            "alternatives": [
+              "The temperature stayed exactly at 12",
+              "The temperature rose to 24"
+            ],
+            "hint": "What did the thermometer actually record?",
+            "choiceHints": {
+              "The temperature stayed exactly at 12": "Does joining the dots record the middle times?",
+              "The temperature rose to 24": "Where is a reading of twenty-four marked?"
+            },
+            "explanation": "The readings at the two observed times match. The middle is unmeasured.",
+            "reasoning": {
+              "prompt": "What would tell you about the middle?",
+              "answer": "Another observation between the times",
+              "alternative": "The same pair of dots copied twice",
+              "probe": "How could you collect evidence about an unobserved time?",
+              "wording": {
+                "answer": [
+                  "measure between the times"
+                ],
+                "alternative": [
+                  "copy the two points again"
+                ]
+              }
+            }
+          }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Is a value on the line between readings exact?",
+              "Can I call a value between the marked times a measurement?"
+            ],
+            "cues": [
+              [
+                "between",
+                "joining",
+                "joined"
+              ],
+              [
+                "exact",
+                "estimate",
+                "measured",
+                "measurement"
+              ]
+            ],
+            "first": "Find a dot where a reading was taken. Then choose a time between two dots. Which number would be marked as an estimate?",
+            "again": "A real reading might land above or below the line. Name a time when taking one more reading would test your estimate.",
+            "approaches": {
+              "Maya": "Predict where a new reading might sit. What would you do if it landed below the line?",
+              "Daniel": "How would you label the two kinds of values so your partner can tell them apart?",
+              "Anika": "Imagine the temperature briefly rose and then fell between two dots. Would both end observations still fit?",
+              "Robin": "Name the recorded time first. Pause. Then name the time you estimated. Which one was measured?",
+              "Samira": "Imagine you held the thermometer only twice. Which moments did the tool actually observe?",
+              "Rafael": "Find the one mark that identifies a measured reading. What does the line add?",
+              "Alex": "Sketch two measured dots. How could you label a value you estimate between them?",
+              "Elena": "Read the words “recorded” and “estimated”. Which one says somebody took a reading?"
+            }
+          }
+        ],
+        "practical": {
+          "title": "Draw a time graph from three readings",
+          "intro": "Use invented readings. Measure time along the bottom and temperature up the side.",
+          "materials": [
+            "Squared paper",
+            "Pencil",
+            "Ruler"
+          ],
+          "steps": [
+            "Use equal time steps. Mark 0, 10 and 20 minutes along the bottom.",
+            "Choose an equal temperature scale that includes 8, 12 and 16 degrees. Plot 8 at the start, 12 at minute 10 and 16 at minute 20.",
+            "Join the dots. Mark an estimated value at minute 15 and label it as an estimate."
+          ],
+          "questions": [
+            "What distinguishes the estimates from the measured values?",
+            "How would a new reading at minute 15 help you check the join?"
+          ],
+          "table": {
+            "caption": "Your graph readings",
+            "columns": [
+              "Time",
+              "Reading in degrees",
+              "Recorded or estimated"
+            ],
+            "rows": [
+              [
+                "0 minutes",
+                "",
+                ""
+              ],
+              [
+                "10 minutes",
+                "",
+                ""
+              ],
+              [
+                "15 minutes",
+                "",
+                ""
+              ],
+              [
+                "20 minutes",
+                "",
+                ""
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "us-grade3-scaled-graphs",
+    "path": "us",
+    "year": "Grade 3",
+    "subject": "Mathematics",
+    "stage": "ks2",
+    "title": "Count and compare a school supply swap",
+    "reference": "Draw and read scaled picture graphs and bar graphs",
+    "lessons": [
+      {
+        "title": "Use the key in a picture graph",
+        "teach": "In a scaled picture graph one symbol stands for an equal group. The key tells you the size of that group. Count the symbols in one row and multiply by the number each symbol represents.",
+        "try": "At the school supply swap, the notebook row has three squares. Each square stands for four notebooks. How many notebooks are in that row?",
+        "check": "12 notebooks. Three groups of four make 12 notebooks.",
+        "alignment": {
+          "standard": "3.MD.3 · represent and interpret data with scaled graphs",
+          "source": "https://www2.cde.ca.gov/cacs/id/web/353",
+          "evidence": "Interpret a picture graph for three categories by converting equal groups to item counts.",
+          "gap": "Draw and compare a new graph with a different key or with counts that use half a symbol."
+        },
+        "figure": {
+          "kind": "pictogram",
+          "caption": "Supply swap picture graph. One square represents four items.",
+          "columns": [
+            "Supply",
+            "Items"
+          ],
+          "rows": [
+            [
+              "Notebooks",
+              12
+            ],
+            [
+              "Folders",
+              8
+            ],
+            [
+              "Pencils",
+              16
+            ]
+          ],
+          "rowHeaders": true,
+          "scale": 4,
+          "maximum": 16
+        },
+        "coach": {
+          "answer": "12 notebooks",
+          "reason": "Three groups of four make 12 notebooks.",
+          "hint": "Read the key and count the equal groups.",
+          "extend": "How many squares would represent eight notebooks at this scale?",
+          "selfCheck": "Which part of the graph or table supports your answer?",
+          "retry": {
+            "3 notebooks": "Does a square stand for just one notebook?",
+            "7 notebooks": "Does each of the three squares stand for a group of four?"
+          },
+          "rethink": {
+            "3 notebooks": "Say the key out loud before counting the notebooks.",
+            "7 notebooks": "Try adding four once for each square."
+          },
+          "concept": {
+            "terms": [
+              "picture graph",
+              "key",
+              "scale"
+            ],
+            "meaning": "In a scaled picture graph one symbol stands for an equal group. The key tells you the size of that group. Count the symbols in one row and multiply by the number each symbol represents."
+          },
+          "method": {
+            "prompt": "What does one square in this graph represent?",
+            "answer": "Four items",
+            "alternative": "One item",
+            "clue": "Read the key next to the data.",
+            "reason": "Use the key to count the same number of items for each square.",
+            "countercheck": "If you changed the key, could the same number of squares still show the same count?",
+            "practice": {
+              "prompt": "A new key says each star stands for five stickers. How many stickers does one star represent?",
+              "answer": "Five stickers",
+              "alternative": "One sticker",
+              "clue": "The key names the number in one group.",
+              "rethink": "Count the items represented by one symbol instead of the marks.",
+              "reason": "One star represents a group of five stickers.",
+              "aliases": {
+                "answer": [
+                  "five",
+                  "5 stickers"
+                ],
+                "alternative": [
+                  "one",
+                  "1 sticker"
+                ]
+              }
+            }
+          },
+          "figureStep": {
+            "prompt": "Which row has two squares?",
+            "answer": "Folders",
+            "alternative": "Pencils",
+            "clue": "Look at one category at a time.",
+            "reason": "The folder count is eight. Two groups of four show that count.",
+            "countercheck": "Which row takes the most squares with this key?",
+            "label": "Read the symbols",
+            "practice": {
+              "prompt": "A toy picture graph uses one circle for three toys. Which count uses four circles, twelve or seven?",
+              "answer": "Twelve toys",
+              "alternative": "Seven toys",
+              "clue": "How many equal groups are marked?",
+              "rethink": "Count by three for each of the four circles.",
+              "reason": "Four groups of three make twelve toys.",
+              "aliases": {
+                "answer": [
+                  "twelve",
+                  "12 toys"
+                ],
+                "alternative": [
+                  "seven",
+                  "7 toys"
+                ]
+              }
+            }
+          },
+          "transfer": "A library picture graph shows four stars for one shelf. Each star stands for three books. How many books does that shelf hold?",
+          "transferAnswers": [
+            "12 books",
+            "12"
+          ],
+          "transferHint": "Use the key for every star in the row.",
+          "transferRetry": [
+            {
+              "values": [
+                "4 books",
+                "4"
+              ],
+              "feedback": "Are you counting symbols or books?",
+              "rethink": "Say how many books each mark stands for before you count the row."
+            },
+            {
+              "values": [
+                "7 books",
+                "7"
+              ],
+              "feedback": "Does the key apply once or to each of the four stars?",
+              "rethink": "Write the same group size four times, then add."
+            }
+          ],
+          "reasoningStep": {
+            "prompt": "What does the three tell you?",
+            "answer": "The number of books in each group",
+            "alternative": "The number of groups on the shelf",
+            "clue": "It is the number written in the key.",
+            "reason": "The key gives group size. The drawn stars give the number of groups.",
+            "countercheck": "If there were five stars, which number in the multiplication would change?"
+          },
+          "transferMethod": {
+            "prompt": "What can you add to check the count?",
+            "answer": "Three books for each star",
+            "alternative": "One book for each star",
+            "clue": "How many books does one star represent?",
+            "reason": "Add the key value once per symbol to count the books.",
+            "countercheck": "How many stars would you need for 15 books with the same key?"
+          },
+          "worked": "Each of the four stars represents three books. Four times three is 12 books."
+        },
+        "review": {
+          "prompt": "One diamond stands for five flower pots. A row has three diamonds. How many pots?",
+          "answer": "15 pots",
+          "alternatives": [
+            "3 pots",
+            "8 pots"
+          ],
+          "hint": "Apply the key to every mark.",
+          "choiceHints": {
+            "3 pots": "Does one diamond stand for only one pot?",
+            "8 pots": "How many times does the group of five appear?"
+          },
+          "explanation": "Each of the three marks represents five pots, so there are fifteen pots.",
+          "reasoning": {
+            "prompt": "Why multiply three by five?",
+            "answer": "There are three equal groups of five",
+            "alternative": "Only the first mark represents five",
+            "probe": "Does the key change in the middle of the row?",
+            "wording": {
+              "answer": [
+                "three marks each stand for five"
+              ],
+              "alternative": [
+                "count the key just once"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "One circle stands for two balls. Four circles are drawn. How many balls?",
+            "answer": "8 balls",
+            "alternatives": [
+              "4 balls",
+              "6 balls"
+            ],
+            "hint": "Use the number of circles and the size of each group.",
+            "choiceHints": {
+              "4 balls": "Is a circle the same as a single ball?",
+              "6 balls": "Does every circle represent the same group size?"
+            },
+            "explanation": "Four equal groups of two give eight balls.",
+            "reasoning": {
+              "prompt": "What does four count?",
+              "answer": "The circles in the row",
+              "alternative": "The balls represented by each circle",
+              "probe": "Which part of the graph lists the number of circles?",
+              "wording": {
+                "answer": [
+                  "the number of circles"
+                ],
+                "alternative": [
+                  "the group size"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "A picture graph uses a star for six tickets. How many tickets are shown by two stars?",
+            "answer": "12 tickets",
+            "alternatives": [
+              "2 tickets",
+              "8 tickets"
+            ],
+            "hint": "How many equal groups of six appear?",
+            "choiceHints": {
+              "2 tickets": "What does the graph key say a star means?",
+              "8 tickets": "Do you use the key again for the second star?"
+            },
+            "explanation": "Two groups of six make twelve tickets.",
+            "reasoning": {
+              "prompt": "How could you verify the total?",
+              "answer": "Add six for each mark",
+              "alternative": "Count one ticket per mark",
+              "probe": "Which number represents the group size?",
+              "wording": {
+                "answer": [
+                  "six plus six"
+                ],
+                "alternative": [
+                  "count each mark as one"
+                ]
+              }
+            }
+          }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Why does one picture stand for more than one item?",
+              "Can I count the pictures instead of using the key?"
+            ],
+            "cues": [
+              [
+                "picture",
+                "pictures",
+                "symbol",
+                "symbols"
+              ],
+              [
+                "key",
+                "stand",
+                "count"
+              ]
+            ],
+            "first": "Count the marks first. Then read their key. How could you say the row as equal groups?",
+            "again": "Tell a partner the number of symbols and the value of one symbol. Ask them how they would combine those two pieces of information.",
+            "approaches": {
+              "Maya": "Before multiplying, do you predict more items or more marks, and what in the key supports you?",
+              "Daniel": "After explaining one symbol to a partner, how would you explain two of the same symbol?",
+              "Anika": "Draw three marks under a key of one and then a key of four. What changes even though the marks look alike?",
+              "Robin": "Say how many marks. Pause. What is the value of one mark?",
+              "Samira": "Imagine putting a stack of four supplies behind each symbol. How would you count the stacks?",
+              "Rafael": "Which short sentence near the graph tells you what one mark is worth?",
+              "Alex": "Sketch four dots under each square. What total do the dots show?",
+              "Elena": "Which word in the key tells you that it applies to every square?"
+            }
+          }
+        ],
+        "practical": {
+          "title": "Draw a picture graph for three supply groups",
+          "intro": "Use an invented swap with 8 folders, 12 notebooks and 4 binders.",
+          "materials": [
+            "Paper",
+            "Pencil"
+          ],
+          "steps": [
+            "Choose one square to represent four items and write that key.",
+            "Write one row label per supply. Draw enough squares to match each count.",
+            "Give your graph to someone and ask them to explain how the key works."
+          ],
+          "questions": [
+            "Which row uses the most symbols?",
+            "How would you draw a row with twice as many folders?"
+          ],
+          "table": {
+            "caption": "Plan the graph",
+            "columns": [
+              "Supply",
+              "Items shown",
+              "Symbols drawn"
+            ],
+            "rows": [
+              [
+                "Folders",
+                "",
+                ""
+              ],
+              [
+                "Notebooks",
+                "",
+                ""
+              ],
+              [
+                "Binders",
+                "",
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "title": "Choose a scale for a bar graph",
+        "teach": "A scaled bar graph starts at zero and adds the same amount between ticks. Each bar ends at the count for its category. Keep one scale for all bars so their lengths can be compared.",
+        "try": "Read the seedling bar graph. How many seedlings are in the blue tray?",
+        "check": "25 seedlings. The blue tray bar ends at the tick for 25 seedlings.",
+        "alignment": {
+          "standard": "3.MD.3 · represent and interpret data with scaled graphs",
+          "source": "https://www2.cde.ca.gov/cacs/id/web/353",
+          "evidence": "Use a common zero and an equal five-unit scale to draw or interpret category bars.",
+          "gap": "Choose different scales for two new datasets and explain which scale makes a count easier to read."
+        },
+        "figure": {
+          "kind": "bars",
+          "caption": "Seedlings in three trays. Each step represents five seedlings.",
+          "columns": [
+            "Tray",
+            "Seedlings"
+          ],
+          "rows": [
+            [
+              "Green",
+              15
+            ],
+            [
+              "Blue",
+              25
+            ],
+            [
+              "Red",
+              10
+            ]
+          ],
+          "rowHeaders": true,
+          "scale": 5,
+          "maximum": 30
+        },
+        "coach": {
+          "answer": "25 seedlings",
+          "reason": "The blue tray bar ends at the tick for 25 seedlings.",
+          "hint": "Start at the blue tray row and read the number at the end of its bar.",
+          "extend": "How many ticks would you count past zero to reach the blue tray count?",
+          "selfCheck": "Which part of the graph or table supports your answer?",
+          "retry": {
+            "5 seedlings": "Are you reading the size of one interval or the whole bar?",
+            "15 seedlings": "Which row label names the blue tray?"
+          },
+          "rethink": {
+            "5 seedlings": "Count all the five-seedling intervals between zero and the end of the blue bar.",
+            "15 seedlings": "Follow the blue row across from its label to its own bar end."
+          },
+          "concept": {
+            "terms": [
+              "bar graph",
+              "tick",
+              "scale"
+            ],
+            "meaning": "A scaled bar graph starts at zero and adds the same amount between ticks. Each bar ends at the count for its category. Keep one scale for all bars so their lengths can be compared."
+          },
+          "method": {
+            "prompt": "Why do all the bars begin at zero?",
+            "answer": "Their lengths show the whole counts",
+            "alternative": "Each bar can start at a different count",
+            "clue": "What makes the lengths comparable?",
+            "reason": "A common zero gives the same starting point for each category.",
+            "countercheck": "Would equal bar lengths still mean equal counts if they used different scales?",
+            "practice": {
+              "prompt": "On a graph of book counts, which starting value lets a bar length show the full count?",
+              "answer": "Zero",
+              "alternative": "Ten",
+              "clue": "What number represents no books?",
+              "rethink": "Check the first mark when there are no books.",
+              "reason": "Starting at zero shows the full count in each bar.",
+              "aliases": {
+                "answer": [
+                  "zero",
+                  "0"
+                ],
+                "alternative": [
+                  "ten",
+                  "10"
+                ]
+              }
+            }
+          },
+          "figureStep": {
+            "prompt": "How much does one interval represent?",
+            "answer": "Five seedlings",
+            "alternative": "One seedling",
+            "clue": "Compare the numbers at two neighboring ticks.",
+            "reason": "The scale goes up by five at each tick.",
+            "countercheck": "How many intervals does a bar for 10 seedlings need?",
+            "label": "Read the bar scale",
+            "practice": {
+              "prompt": "On a different bar graph the marks are 0, 2, 4, 6 and 8. How much does one interval represent?",
+              "answer": "Two items",
+              "alternative": "Four items",
+              "clue": "Compare two neighboring marks.",
+              "rethink": "What changes from zero to the first tick?",
+              "reason": "Each interval adds two items.",
+              "aliases": {
+                "answer": [
+                  "two",
+                  "2 items"
+                ],
+                "alternative": [
+                  "four",
+                  "4 items"
+                ]
+              }
+            }
+          },
+          "transfer": "A graph of game tokens starts at zero and skips by four. A bar reaches the third tick after zero. How many tokens does it show?",
+          "transferAnswers": [
+            "12 tokens",
+            "12"
+          ],
+          "transferHint": "Count three equal steps using the amount for one step.",
+          "transferRetry": [
+            {
+              "values": [
+                "3 tokens",
+                "3"
+              ],
+              "feedback": "Does each space stand for one token?",
+              "rethink": "Read the value of the first tick after zero."
+            },
+            {
+              "values": [
+                "4 tokens",
+                "4"
+              ],
+              "feedback": "Does the bar stop at the first tick or the third?",
+              "rethink": "Include the same group size for every interval."
+            }
+          ],
+          "reasoningStep": {
+            "prompt": "Which value repeats in each interval?",
+            "answer": "Four tokens",
+            "alternative": "Three tokens",
+            "clue": "The scale tells you the size of a step.",
+            "reason": "Each step on this axis means four more tokens.",
+            "countercheck": "How many tokens would a bar ending at the fourth tick show?"
+          },
+          "transferMethod": {
+            "prompt": "How can you check the bar length?",
+            "answer": "Mark the equal steps from zero",
+            "alternative": "Start counting at the largest value",
+            "clue": "Where does the scale begin?",
+            "reason": "Counting from zero keeps all three intervals in the total.",
+            "countercheck": "What would change about the picture if the scale used steps of two?"
+          },
+          "worked": "The ticks after zero are 4, 8 and 12. The third tick shows 12 tokens."
+        },
+        "review": {
+          "prompt": "On a graph with ticks 0, 3, 6, 9 and 12, a bar ends at the third tick after zero. What does it show?",
+          "answer": "9 items",
+          "alternatives": [
+            "3 items",
+            "12 items"
+          ],
+          "hint": "Count from zero in steps of three.",
+          "choiceHints": {
+            "3 items": "Is one step the full length?",
+            "12 items": "How many steps come before twelve?"
+          },
+          "explanation": "Three steps of three reach nine.",
+          "reasoning": {
+            "prompt": "What is the scale interval?",
+            "answer": "Three items between ticks",
+            "alternative": "One item between ticks",
+            "probe": "Compare the first two numbers along the scale. What is added?",
+            "wording": {
+              "answer": [
+                "the marks increase by three"
+              ],
+              "alternative": [
+                "each mark adds one"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A scale reads 0, 5, 10, 15 and 20. Where should the bar for ten donations end?",
+            "answer": "At the second tick after zero",
+            "alternatives": [
+              "At the first tick after zero",
+              "At the fourth tick after zero"
+            ],
+            "hint": "Trace the labels until you reach the count.",
+            "choiceHints": {
+              "At the first tick after zero": "What value is at the first tick?",
+              "At the fourth tick after zero": "Does the last tick show ten?"
+            },
+            "explanation": "Five and ten are the first two ticks after zero.",
+            "reasoning": {
+              "prompt": "Why is the starting mark zero?",
+              "answer": "Lengths represent total counts",
+              "alternative": "Zero stands for five donations",
+              "probe": "What does a bar of length zero show?",
+              "wording": {
+                "answer": [
+                  "use a common zero for the whole count"
+                ],
+                "alternative": [
+                  "zero means five"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "The orange bar reaches 16 on a scale of 0, 4, 8, 12 and 16. What count does it represent?",
+            "answer": "16 items",
+            "alternatives": [
+              "4 items",
+              "12 items"
+            ],
+            "hint": "Read where the bar ends.",
+            "choiceHints": {
+              "4 items": "Does the first step represent the entire bar?",
+              "12 items": "Does the bar stop one mark early?"
+            },
+            "explanation": "The bar ends at 16, so it represents sixteen items.",
+            "reasoning": {
+              "prompt": "How is the whole bar marked off?",
+              "answer": "In equal steps of four",
+              "alternative": "In steps that get larger each time",
+              "probe": "How much is added from four to eight, then eight to twelve?",
+              "wording": {
+                "answer": [
+                  "each interval adds four"
+                ],
+                "alternative": [
+                  "the spaces change size"
+                ]
+              }
+            }
+          }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Why must each step on the bar graph scale have the same size?",
+              "Can I change the scale for just one bar?"
+            ],
+            "cues": [
+              [
+                "scale",
+                "steps",
+                "tick"
+              ],
+              [
+                "same",
+                "change",
+                "equal",
+                "different"
+              ]
+            ],
+            "first": "Pick two neighboring marks and check how much the count increases. Would the same length tell the same story if the intervals changed?",
+            "again": "Imagine drawing two bars for the same count. Keep one zero and one scale. What should you notice about their lengths?",
+            "approaches": {
+              "Maya": "Predict what would happen if just one bar used groups of two. Could you trust the comparison?",
+              "Daniel": "How would you explain to someone what each pair of bars has to share?",
+              "Anika": "Make a counterexample with two equally long bars and two different keys. What goes wrong?",
+              "Robin": "Read zero, then five, then ten. What is the same each time you move one space?",
+              "Samira": "Picture stacking identical five-seedling trays along a ruler. How would you mark the next position?",
+              "Rafael": "Which number on the scale lines up with the right end of that bar?",
+              "Alex": "Sketch a short scale for 0 to 20 with equal gaps. Where would a five-unit bar end?",
+              "Elena": "The word “scale” describes what a distance means. What is the value of one space here?"
+            }
+          }
+        ],
+        "practical": {
+          "title": "Draw a bar graph for three seedling trays",
+          "intro": "Try invented counts of 15, 25 and 10 seedlings for the green, blue and red trays.",
+          "materials": [
+            "Grid paper",
+            "Pencil",
+            "Ruler"
+          ],
+          "steps": [
+            "Write the three tray names down one side.",
+            "Start every bar at zero. Mark five seedlings per grid space and label the scale.",
+            "Draw three bars ending at the three counts. Check each end with the count in your table."
+          ],
+          "questions": [
+            "What must stay the same across the bars?",
+            "How could someone use the graph to check a count?"
+          ],
+          "table": {
+            "caption": "Plan your bars",
+            "columns": [
+              "Tray",
+              "Number of seedlings",
+              "Spaces from zero"
+            ],
+            "rows": [
+              [
+                "Green",
+                "",
+                ""
+              ],
+              [
+                "Blue",
+                "",
+                ""
+              ],
+              [
+                "Red",
+                "",
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "title": "Compare one bar with two groups together",
+        "teach": "To compare one category with two categories combined, first add the two counts that belong together. Then compare the combined count with the other bar by subtracting. The answer is a difference in the same units as the bars.",
+        "try": "The park swap collected 24 mystery books, 12 history books and 8 poetry books. How many more mystery books were collected than history and poetry books together?",
+        "check": "4 books. History and poetry make 20 books together. Twenty-four minus 20 leaves four more mystery books.",
+        "alignment": {
+          "standard": "3.MD.3 · represent and interpret data with scaled graphs",
+          "source": "https://www2.cde.ca.gov/cacs/id/web/353",
+          "evidence": "Solve a two-step how-many-more problem by combining two categories and comparing with one bar.",
+          "gap": "Invent a comparison when the combined group is larger, and explain which total to subtract from which."
+        },
+        "figure": {
+          "kind": "bars",
+          "caption": "Books at the park swap. Each step represents four books.",
+          "columns": [
+            "Category",
+            "Books"
+          ],
+          "rows": [
+            [
+              "Mystery",
+              24
+            ],
+            [
+              "History",
+              12
+            ],
+            [
+              "Poetry",
+              8
+            ]
+          ],
+          "rowHeaders": true,
+          "scale": 4,
+          "maximum": 24
+        },
+        "coach": {
+          "answer": "4 books",
+          "reason": "History and poetry make 20 books together. Twenty-four minus 20 leaves four more mystery books.",
+          "hint": "Combine the two smaller categories before comparing with the mystery bar.",
+          "extend": "How many extra poetry books would make the combined group equal to mystery?",
+          "selfCheck": "Which part of the graph or table supports your answer?",
+          "retry": {
+            "12 books": "Which category is missing from that comparison?",
+            "20 books": "Have you found the combined count or the difference?"
+          },
+          "rethink": {
+            "12 books": "Make one group from history and poetry before comparing with mystery.",
+            "20 books": "Compare the combined count with the mystery bar to see how far apart they are."
+          },
+          "concept": {
+            "terms": [
+              "combined count",
+              "difference",
+              "category"
+            ],
+            "meaning": "To compare one category with two categories combined, first add the two counts that belong together. Then compare the combined count with the other bar by subtracting. The answer is a difference in the same units as the bars."
+          },
+          "method": {
+            "prompt": "What is the first step when comparing one bar with two groups together?",
+            "answer": "Add the two groups",
+            "alternative": "Subtract the two groups from each other",
+            "clue": "Which counts do you want to put in the same group?",
+            "reason": "Build the combined count first. Then find the difference between the two quantities you are comparing.",
+            "countercheck": "If the combined group were larger, which way would you subtract to find the size of the gap?",
+            "practice": {
+              "prompt": "There are 9 footballs, 3 basketballs and 2 tennis balls. Compare footballs with basketballs and tennis balls together. What do you do first?",
+              "answer": "Add 3 and 2",
+              "alternative": "Subtract 2 from 3",
+              "clue": "Which groups are you pooling?",
+              "rethink": "Make a single number for the two groups named together.",
+              "reason": "Three basketballs and two tennis balls make the combined group.",
+              "aliases": {
+                "answer": [
+                  "three plus two",
+                  "add three and two"
+                ],
+                "alternative": [
+                  "three minus two",
+                  "take two from three"
+                ]
+              }
+            }
+          },
+          "figureStep": {
+            "prompt": "How many steps of four show the history bar?",
+            "answer": "Three steps",
+            "alternative": "Four steps",
+            "clue": "Read the history endpoint and count equal jumps from zero.",
+            "reason": "Twelve books use three four-book steps.",
+            "countercheck": "Which two bars together take five of these steps?",
+            "label": "Read the group sizes",
+            "practice": {
+              "prompt": "A different bar graph uses four books per step. How many steps show eight books?",
+              "answer": "Two steps",
+              "alternative": "Four steps",
+              "clue": "Use one group of four for each step.",
+              "rethink": "From zero, which labeled marks do you pass before reaching eight?",
+              "reason": "Two groups of four show eight books.",
+              "aliases": {
+                "answer": [
+                  "two",
+                  "2 steps"
+                ],
+                "alternative": [
+                  "four",
+                  "4 steps"
+                ]
+              }
+            }
+          },
+          "transfer": "The art table has 30 pencils. Another table has 15 markers and 10 crayons. How many more pencils are there than markers and crayons together?",
+          "transferAnswers": [
+            "5 items",
+            "5 more",
+            "5"
+          ],
+          "transferHint": "Find the two-table comparison by combining the markers and crayons, then finding the difference.",
+          "transferRetry": [
+            {
+              "values": [
+                "15 items",
+                "15"
+              ],
+              "feedback": "Did you include the crayons in the other group?",
+              "rethink": "A comparison with only markers is missing one category."
+            },
+            {
+              "values": [
+                "25 items",
+                "25"
+              ],
+              "feedback": "Is that the total for the other table or the difference?",
+              "rethink": "Compare the two table totals after adding the combined group."
+            }
+          ],
+          "reasoningStep": {
+            "prompt": "Which numbers are combined?",
+            "answer": "The markers and crayons",
+            "alternative": "The pencils and the markers",
+            "clue": "Look for the word “together” in the question.",
+            "reason": "It applies to the markers and crayons. The pencil group stays separate.",
+            "countercheck": "If a question compared crayons with both other kinds together, what would you group?"
+          },
+          "transferMethod": {
+            "prompt": "What do you do after you get the other table’s total?",
+            "answer": "Find the difference from 30",
+            "alternative": "Add 30 for the final answer",
+            "clue": "The question asks for “how many more”.",
+            "reason": "A difference compares two counts. Adding them gives a total of both tables instead.",
+            "countercheck": "How would you check that the difference is smaller than the larger group?"
+          },
+          "worked": "Fifteen markers plus ten crayons make 25 items. There are 30 pencils, so there are five more pencils."
+        },
+        "review": {
+          "prompt": "There are 18 red flags, 8 blue flags and 6 green flags. How many more red flags than blue and green flags together?",
+          "answer": "4 flags",
+          "alternatives": [
+            "10 flags",
+            "14 flags"
+          ],
+          "hint": "Add the counts named together. Then compare.",
+          "choiceHints": {
+            "10 flags": "Which group is missing if you subtract only the blue count?",
+            "14 flags": "Is the combined count the amount of the difference?"
+          },
+          "explanation": "Blue and green make fourteen flags. Eighteen minus fourteen leaves four.",
+          "reasoning": {
+            "prompt": "What should you subtract from eighteen?",
+            "answer": "The combined blue and green count",
+            "alternative": "The blue count by itself",
+            "probe": "Which two kinds of flag were named together?",
+            "wording": {
+              "answer": [
+                "pool the blue and green flags"
+              ],
+              "alternative": [
+                "use only the blue flags"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A game table has 24 cubes, 10 cones and 8 rings. How many more cubes are there than cones and rings together?",
+            "answer": "6 objects",
+            "alternatives": [
+              "14 objects",
+              "18 objects"
+            ],
+            "hint": "Combine the two groups named together, then subtract.",
+            "choiceHints": {
+              "14 objects": "Have you accounted for the rings?",
+              "18 objects": "What final step finds the gap rather than the combined total?"
+            },
+            "explanation": "Cones and rings make eighteen. Twenty-four minus eighteen is six.",
+            "reasoning": {
+              "prompt": "Which operation finds the difference once the groups are ready?",
+              "answer": "Subtraction between the two totals",
+              "alternative": "Addition of both totals",
+              "probe": "Which operation answers “how many more”?",
+              "wording": {
+                "answer": [
+                  "take the totals away from each other"
+                ],
+                "alternative": [
+                  "add the two totals"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "A garden chart shows 28 oak leaves, 12 elm leaves and 4 maple leaves. How many more oak leaves than elm and maple leaves together?",
+            "answer": "12 leaves",
+            "alternatives": [
+              "16 leaves",
+              "24 leaves"
+            ],
+            "hint": "Use the total of the elm and maple categories before comparing.",
+            "choiceHints": {
+              "16 leaves": "Is that the other group or the number of extra oak leaves?",
+              "24 leaves": "Which group have you left out if you compare only with maple?"
+            },
+            "explanation": "The combined group has sixteen leaves. Twenty-eight minus sixteen leaves twelve.",
+            "reasoning": {
+              "prompt": "What does the combined number represent?",
+              "answer": "The elm and maple leaves together",
+              "alternative": "All the leaves in the chart",
+              "probe": "Which bar stays separate during the comparison?",
+              "wording": {
+                "answer": [
+                  "group elm and maple"
+                ],
+                "alternative": [
+                  "sum every category"
+                ]
+              }
+            }
+          }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Do I add both small bars before I compare?",
+              "What does together mean when I compare bar graphs?"
+            ],
+            "cues": [
+              [
+                "bar",
+                "bars",
+                "groups",
+                "categories"
+              ],
+              [
+                "compare",
+                "comparison",
+                "together"
+              ]
+            ],
+            "first": "Underline the two categories named together. How would you make one total for just those groups before finding the gap?",
+            "again": "Write two quantities you can compare. One is a single category. The other comes from more than one row.",
+            "approaches": {
+              "Maya": "Predict whether combining the small bars could make a larger group. How would you check that idea?",
+              "Daniel": "Which groups would you tell a partner to combine, and which one stays separate?",
+              "Anika": "Suppose one of the small groups gets bigger. Which of your two comparison totals changes?",
+              "Robin": "Name the pair to join. Pause. Which bar does the total get compared with?",
+              "Samira": "Imagine putting both smaller collections in one basket. What would you compare with the basket?",
+              "Rafael": "Find the word “together” and the two names it applies to. Which label stays out of that group?",
+              "Alex": "Sketch two small bars end to end. Where would you mark the difference from the third bar?",
+              "Elena": "When you say the comparison in your own words, where would you use “combined count” and “difference”?"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -4293,6 +4293,330 @@
       "source": "3b0cd307120e8f6c853e0a42cc6062a8ff979ad3d94593ab34b3891388d031f6",
       "sha256": "da8cdb267e4cfdeb16675d0027689fd96ff3cad28f6fa72c13b9ae6719778305"
     },
+    "c__england-year4-time-graphs__0": {
+      "teacher": "Alex",
+      "source": "8cbaa25002b24b52b3e5a8367115415b6f7aecdf4844b0fef71805590d55b7da",
+      "locale": "en-GB",
+      "sha256": "4dd098ba908119fde1758a02de87fcbccc8ed4d48248577484a7482aea051676"
+    },
+    "c__england-year4-time-graphs__0__approach_0_maya": {
+      "teacher": "Maya",
+      "source": "e0918a21ffae6fc730307d912f8dfab71fcfdf285b6777cf2983dd2324d8c1dd",
+      "locale": "en-GB",
+      "sha256": "0b763bb87264ce3776c297c035dc978e0e4926ad2ce23570fd8486c7bc6c0c2c"
+    },
+    "c__england-year4-time-graphs__0__approach_0_daniel": {
+      "teacher": "Daniel",
+      "source": "d6ee2dd2b090ae8dc766935571ec66231eaeb144fadf9c47040820efd26b5fc3",
+      "locale": "en-GB",
+      "sha256": "1d2600804cd2964afe33f185171d4da60d50fbcbd759e72d6ea2e24a644c9e49"
+    },
+    "c__england-year4-time-graphs__0__approach_0_anika": {
+      "teacher": "Anika",
+      "source": "22eede4322a1bd9d3169df4f7974b79a035212e9b399eb624f7c9a3f2a5c5a34",
+      "locale": "en-GB",
+      "sha256": "1c3c52a04b3cc420a99b628438a6413104efc825f4cf770a1b2b2f793d33a986"
+    },
+    "c__england-year4-time-graphs__0__approach_0_robin": {
+      "teacher": "Robin",
+      "source": "50db6b01cb85bd5a3d939b1339c62451f56d17eba01399546191bc81247da4dc",
+      "locale": "en-GB",
+      "sha256": "c4ef7b2cab1ca9b1359dfb8369ea5568898d5b6175157a190313ebd595cc7416"
+    },
+    "c__england-year4-time-graphs__0__approach_0_samira": {
+      "teacher": "Samira",
+      "source": "85dc18f59dc1607bc91e49a62f914cff1186553ade0bce8a7f5fd83207261922",
+      "locale": "en-GB",
+      "sha256": "9cae78948b05e43dec1c07961ce5648c251ba953c6d26c5aa732abe42093e41e"
+    },
+    "c__england-year4-time-graphs__0__approach_0_rafael": {
+      "teacher": "Rafael",
+      "source": "21a646c3699142a4503388c46f3b165df5924674af5724774373cbd208725b86",
+      "locale": "en-GB",
+      "sha256": "f628760910598b643457cb5b6015e98c347cb1f3fa792ec3ddf32506c49816e9"
+    },
+    "c__england-year4-time-graphs__0__approach_0_alex": {
+      "teacher": "Alex",
+      "source": "bedef0965eb481c39cbf5e706e2a6710f2e6c23b021e31edf7e9e03f69867ce0",
+      "locale": "en-GB",
+      "sha256": "e730443867beb8b4f5ebf984b6ae39ea6715eea994dc1768337302cd94b5a15e"
+    },
+    "c__england-year4-time-graphs__0__approach_0_elena": {
+      "teacher": "Elena",
+      "source": "2a02cc8ee2f682e1379bc43b370039d74622329e07fd01341ca2afe0ebc6946c",
+      "locale": "en-GB",
+      "sha256": "a7bbeae875dc984c0b35d52ea0d02bafd44dc277eebfc48d143112fbaed8ec1a"
+    },
+    "c__england-year4-time-graphs__1": {
+      "teacher": "Alex",
+      "source": "97a4a1f468fb96887191e35eee78c6f55380a8908670481bf1a97ad84062b441",
+      "locale": "en-GB",
+      "sha256": "79ca5fa6ad29f9a6acaa5aebe7430221d81bae07b3b56bc5ea94d7d63d7f6866"
+    },
+    "c__england-year4-time-graphs__1__approach_0_maya": {
+      "teacher": "Maya",
+      "source": "52d50c4668fab79d1e005ff700fa7475afe6d78ab3dd78cb87b8194c0888af10",
+      "locale": "en-GB",
+      "sha256": "eee6d2ae4fdb795c81399dc281a9de3533b424b362841cdda8bd1a476566e329"
+    },
+    "c__england-year4-time-graphs__1__approach_0_daniel": {
+      "teacher": "Daniel",
+      "source": "99ca4fa28f947dcac81dcc522dc0dddce3461b4472af46839ed44223995f956b",
+      "locale": "en-GB",
+      "sha256": "ff04ea7a8b97901c0429d4d5a1b29c77e79bc0b9d0f7cf580535b3d250453b00"
+    },
+    "c__england-year4-time-graphs__1__approach_0_anika": {
+      "teacher": "Anika",
+      "source": "d41d588c68edcc249142659581ed1500902a27908fc5655aace9458cabe4fba5",
+      "locale": "en-GB",
+      "sha256": "e6ca8eaa0a724a9e10e78251a3c3289a5c2f20ed17af9b9aaa7e57eeef3da8ba"
+    },
+    "c__england-year4-time-graphs__1__approach_0_robin": {
+      "teacher": "Robin",
+      "source": "036fea4e6efaaf5f1bd4794196aca847412c054b0d395eb9bef5ba4b3fbd0add",
+      "locale": "en-GB",
+      "sha256": "68bc308badfb255532ba6fabd938e4d90ed25001c6c944ee8bb6b36c91c61832"
+    },
+    "c__england-year4-time-graphs__1__approach_0_samira": {
+      "teacher": "Samira",
+      "source": "d828a1706eedfec9e251da24d75c678d19aaa5d4f253b8765d2393c20cd47967",
+      "locale": "en-GB",
+      "sha256": "d93747bce890de98282fa82a078e4ddbface4b061a67b980604f7445f67175e3"
+    },
+    "c__england-year4-time-graphs__1__approach_0_rafael": {
+      "teacher": "Rafael",
+      "source": "18e1feab4b26318ad618ab642e08610169cc950c59de198e0f75f863cbaccae6",
+      "locale": "en-GB",
+      "sha256": "440dfe9c977830de53b3722204bd6b5e69dcea9b36e7e66885c62777599ae445"
+    },
+    "c__england-year4-time-graphs__1__approach_0_alex": {
+      "teacher": "Alex",
+      "source": "4014d485202fc98120c6e8c8849a877cc533f536d90b2242010239eb6e68f287",
+      "locale": "en-GB",
+      "sha256": "dbe502365a053a12708a19e40e438abf2a755ff46aa850c6ed27df4070bfb694"
+    },
+    "c__england-year4-time-graphs__1__approach_0_elena": {
+      "teacher": "Elena",
+      "source": "2eb380104fa72d00987bcd572ba669ae045ab9deeb64703ab6c1a7e06c0daf41",
+      "locale": "en-GB",
+      "sha256": "c54a8e23fdd95fceb4155ce9b2434712231ca1f5cac8c1451c47aecea3ae4f70"
+    },
+    "c__england-year4-time-graphs__2": {
+      "teacher": "Alex",
+      "source": "03841872ca3369e0e6261ff4722cb94b0be5d4a7a1bb02e2d7ec25ee55b4723d",
+      "locale": "en-GB",
+      "sha256": "f408e574ef901b79a1b8c22cea0e8030040779f0f0a676f26c35b228cf0deb19"
+    },
+    "c__england-year4-time-graphs__2__approach_0_maya": {
+      "teacher": "Maya",
+      "source": "6bf1481feb80995cc7f0b3829950202fef95a581fda93c23d175700f6181384f",
+      "locale": "en-GB",
+      "sha256": "efcd502820694fa012fedd6c49ffea564b57b6a51ef0f1204629b385452c49ec"
+    },
+    "c__england-year4-time-graphs__2__approach_0_daniel": {
+      "teacher": "Daniel",
+      "source": "b13c0ec0c06704a067f64f7afe39b03c102fb07a72869286dbf2757c4cf3830e",
+      "locale": "en-GB",
+      "sha256": "87d014f239ebd9d653ae2c1a227996900d1e07382531be116d89f0077154e6bc"
+    },
+    "c__england-year4-time-graphs__2__approach_0_anika": {
+      "teacher": "Anika",
+      "source": "d215b51f6056f97cfde5d3cbf4f2e126d99c1334c73de8f7540e80251f5e925f",
+      "locale": "en-GB",
+      "sha256": "9edff3158179cd6e405539376eff14aa4cd986662242e9c03354eb0502cc2713"
+    },
+    "c__england-year4-time-graphs__2__approach_0_robin": {
+      "teacher": "Robin",
+      "source": "538553d4cf991130a703ca83392b58ddad30a3b775f7e7bd8bdab7848f6e2ec3",
+      "locale": "en-GB",
+      "sha256": "6306b656ed4a1df5b54e7ea3ad2f5357a7707e14b8ff869f1c49479775ea88eb"
+    },
+    "c__england-year4-time-graphs__2__approach_0_samira": {
+      "teacher": "Samira",
+      "source": "7b135188f8242db95f76d7869c52f90f7b1869de31641132bf087d7560629abb",
+      "locale": "en-GB",
+      "sha256": "723b5cc1ec957e475cd24773326fe5d6b01714974270eb25313fdb383a5ce440"
+    },
+    "c__england-year4-time-graphs__2__approach_0_rafael": {
+      "teacher": "Rafael",
+      "source": "4252f089593dac49e3939ade8bfd4562b18462d073e1cdd322d12f4a8d760c5d",
+      "locale": "en-GB",
+      "sha256": "8baadcdf72064cef948a8739dc4e6dbe9784bdb3c00ebf879999b4ab28d1878c"
+    },
+    "c__england-year4-time-graphs__2__approach_0_alex": {
+      "teacher": "Alex",
+      "source": "84fba27175674b44960fb79d91793525113b12a92901b89a0294e9e2f3f186a8",
+      "locale": "en-GB",
+      "sha256": "9e35bd52a78b95fe6a80aecec746c548c75a4139a3c87dc8cead1874019eb6cb"
+    },
+    "c__england-year4-time-graphs__2__approach_0_elena": {
+      "teacher": "Elena",
+      "source": "8174aa25fa79cebc7f36701b10bcf08fe9c2dacce2c279dd3fea88d8174cbab2",
+      "locale": "en-GB",
+      "sha256": "3ce21b64381e7bdccaf69cdc6af048b8ad4aca143b9c7173135801cdceb4db8b"
+    },
+    "c__us-grade3-scaled-graphs__0": {
+      "teacher": "Maya",
+      "source": "8d1a5fd0f7bd17b26264c03d91e4895e15c692a16d16e5e3458618ffd1fdef5c",
+      "locale": "en-US",
+      "sha256": "b7f7da4e587785c0243f073dd07b7d75c8158700d8c218037c48c8fd17089f6e"
+    },
+    "c__us-grade3-scaled-graphs__0__approach_0_maya": {
+      "teacher": "Maya",
+      "source": "772cea9f040db8d91d800bd84476b104603c748549f468fb644aa74d5059bc2e",
+      "locale": "en-US",
+      "sha256": "1766bf48e2a859eab4c21ce5d2c526af4af507ae428cab479da26d200b2df248"
+    },
+    "c__us-grade3-scaled-graphs__0__approach_0_daniel": {
+      "teacher": "Daniel",
+      "source": "509581c4238e8d7116113b942a64c676619eb02ca810162bd19c7d3d8b8235f6",
+      "locale": "en-US",
+      "sha256": "5ba6aca4d6198807db8c9307e4e8b6ec839faaa04047a7578e1e35601b1624d9"
+    },
+    "c__us-grade3-scaled-graphs__0__approach_0_anika": {
+      "teacher": "Anika",
+      "source": "b95b62f27c110419b16cc435822b4f1ee7285e784f486786bd1614243f5d509e",
+      "locale": "en-US",
+      "sha256": "3f2a1b8e2afcae66611deb7e8caeadac07aa777bc4aef9945387ffac7a119542"
+    },
+    "c__us-grade3-scaled-graphs__0__approach_0_robin": {
+      "teacher": "Robin",
+      "source": "501ab802fbc287cdbaf666d3df3b6d6f57243a6bfca1d035b10ccdeac19c2555",
+      "locale": "en-US",
+      "sha256": "7acc779853f95c1349b4be3b9aaa0233aba4030755c97de706b5c4dbaae92894"
+    },
+    "c__us-grade3-scaled-graphs__0__approach_0_samira": {
+      "teacher": "Samira",
+      "source": "6eb0134d138196eb68692b69551e1022d3db6fbf9fe4621b9b3b8200d96cae9c",
+      "locale": "en-US",
+      "sha256": "b877f0592ac20e7ccaa87ca4d19f7abfcdff122ac8f33d7ad7763fd02ac781f9"
+    },
+    "c__us-grade3-scaled-graphs__0__approach_0_rafael": {
+      "teacher": "Rafael",
+      "source": "bfbac7ed6f1404cd69c9432accda524590edf4558737dbc150de7f0887d6e611",
+      "locale": "en-US",
+      "sha256": "8776cb26b49a875bd2aefea82ba9fb463bee703847db92f011f175a8e2d66eb7"
+    },
+    "c__us-grade3-scaled-graphs__0__approach_0_alex": {
+      "teacher": "Alex",
+      "source": "27b9f59265e949895e5e9af30eb24b7c6f56e8c7ed754587acae7eb3ba2542db",
+      "locale": "en-US",
+      "sha256": "63e10947a4a36fee5950dc87a08d726fd68e5698ac397c59a4ea653223462950"
+    },
+    "c__us-grade3-scaled-graphs__0__approach_0_elena": {
+      "teacher": "Elena",
+      "source": "130ecf88215be5882d88a059d1384db9edb9565486f68c85426c798e4771939d",
+      "locale": "en-US",
+      "sha256": "4f9ab16e61ebb45919385db8d5578a317fdc9457b521f84c671205f6d22dbb30"
+    },
+    "c__us-grade3-scaled-graphs__1": {
+      "teacher": "Maya",
+      "source": "3b7b599c8ba03607ce23d66afbc73ad6b0602a64dadd736c211d6a3b0cc54224",
+      "locale": "en-US",
+      "sha256": "f96222f37541a1726b1b4fdf4e3996e309e70d8c0eb254666f397b6c885b7b50"
+    },
+    "c__us-grade3-scaled-graphs__1__approach_0_maya": {
+      "teacher": "Maya",
+      "source": "477430c4f34cabbf769daa9d6390ed355eee6e116dca3bec1b55653862518343",
+      "locale": "en-US",
+      "sha256": "d605d94d68a69b75fdc30d0a425da5f8f70034d904d5a728c39d408db20edfb1"
+    },
+    "c__us-grade3-scaled-graphs__1__approach_0_daniel": {
+      "teacher": "Daniel",
+      "source": "457d2a01ea1d6831ee399fcbb97780e2bee7616ddc2799f589304bfe3feeb5e0",
+      "locale": "en-US",
+      "sha256": "b33dd6f4aa12fee5da260bba0b7a1cff6631e2b6d381d28ed092ad780a07e2bd"
+    },
+    "c__us-grade3-scaled-graphs__1__approach_0_anika": {
+      "teacher": "Anika",
+      "source": "ee3290d80823e917a2ca1b55282039387eecac11dd188149f14b213bead7f7d2",
+      "locale": "en-US",
+      "sha256": "29ed1bb9675142ffe931d6af8d36a7ab11620307a39915265861bc4e8c7e0ace"
+    },
+    "c__us-grade3-scaled-graphs__1__approach_0_robin": {
+      "teacher": "Robin",
+      "source": "3dcd042bda287b106ea9dbc890afa1ab209db8851ae96e054de57a1a46f2edcc",
+      "locale": "en-US",
+      "sha256": "c25913581158c6fde90ed08a7dcd62fe1b3c069302df2d13c3ec20ed3b291b40"
+    },
+    "c__us-grade3-scaled-graphs__1__approach_0_samira": {
+      "teacher": "Samira",
+      "source": "813b3f58f40ac0b22b974793f27aeef4d94346ba442335f6acda552c1b155f39",
+      "locale": "en-US",
+      "sha256": "04a6ae89cac79ee793f093764a614e372d4e77b65e39b40c342d6c54b1edc45d"
+    },
+    "c__us-grade3-scaled-graphs__1__approach_0_rafael": {
+      "teacher": "Rafael",
+      "source": "e39ca46f65f9e496c10c01981e633552ef98dc3dbf10d2bb1c65244eeef6dec5",
+      "locale": "en-US",
+      "sha256": "8d3476f553dccd3fae9e5db0f29df90681608137caa44694ed4b5063eab55c3f"
+    },
+    "c__us-grade3-scaled-graphs__1__approach_0_alex": {
+      "teacher": "Alex",
+      "source": "68d057b3cc0eab1e1e577fda75124c47efd031a414bdb8155bfdaca856168da0",
+      "locale": "en-US",
+      "sha256": "cce638c5635f49556fe07cec17e81fb2174e1d43e35c5ba8783297209d3e9dcf"
+    },
+    "c__us-grade3-scaled-graphs__1__approach_0_elena": {
+      "teacher": "Elena",
+      "source": "e8631c89670ab61e83dcdfda04972746401f988464e8ba5f729c53256ad6fbd1",
+      "locale": "en-US",
+      "sha256": "ec9f021219f4d34b33b2888e87fd01b6f4cd48c719366b362e03b8b73be588ff"
+    },
+    "c__us-grade3-scaled-graphs__2": {
+      "teacher": "Maya",
+      "source": "97c1943faa0f84e7d5e295075a49bfc50754871b62071bb8cde616138f06981c",
+      "locale": "en-US",
+      "sha256": "dd38abf5d5bbda49e5cba1007b3b69deb525b13eda7f44e21f3a65cef8391dab"
+    },
+    "c__us-grade3-scaled-graphs__2__approach_0_maya": {
+      "teacher": "Maya",
+      "source": "88053bc5cb5cf58cd12d3c4b4d3865a36ca20a8358b96729fe1bad0eae2c33ec",
+      "locale": "en-US",
+      "sha256": "05f5b603d4e0f6dc9369024f3023c716d7cf93fae38df0abb6d0eccbd78d6fa1"
+    },
+    "c__us-grade3-scaled-graphs__2__approach_0_daniel": {
+      "teacher": "Daniel",
+      "source": "0197385859611bc2ae1a8d5a898147ecbb3af8209d4c07bd6cd7c2bcdc3a1966",
+      "locale": "en-US",
+      "sha256": "8b473dc581168552da4037353595a3187415628536017ffc3a93cefc4e145730"
+    },
+    "c__us-grade3-scaled-graphs__2__approach_0_anika": {
+      "teacher": "Anika",
+      "source": "988deaaabf299fe29cfaff90c6958bf491a4c1227715fac89182a03d99b719b7",
+      "locale": "en-US",
+      "sha256": "3bf40a4524679f4313418610ae782eedb5a4b5292d93f0b07e3301435e3099cb"
+    },
+    "c__us-grade3-scaled-graphs__2__approach_0_robin": {
+      "teacher": "Robin",
+      "source": "49ac4541fb5cc21f04ae8a816663f782aa645fc4e40ed53744ede1b7680af660",
+      "locale": "en-US",
+      "sha256": "313f6c436ca276f9a5ebafe4de1c32ecaf1031cf3bb73ef5c6dc3b285cea512f"
+    },
+    "c__us-grade3-scaled-graphs__2__approach_0_samira": {
+      "teacher": "Samira",
+      "source": "55765eb803aa628324fdd6f131dc2259fed3bf3bd1ea67b043a3d64568932378",
+      "locale": "en-US",
+      "sha256": "4472d0d2398255b8d8f23c161d32fdf5883bab1bdaf02f8bb061f3df613df73b"
+    },
+    "c__us-grade3-scaled-graphs__2__approach_0_rafael": {
+      "teacher": "Rafael",
+      "source": "5bdd989a3bf7e77fe714c7227c06db06f9f9d12509eb9d4b4b83513246ee42f4",
+      "locale": "en-US",
+      "sha256": "e4b686881bbbb06dd30a759b0e06b6f928a4f460dea8debe3d70e8654d6f76e1"
+    },
+    "c__us-grade3-scaled-graphs__2__approach_0_alex": {
+      "teacher": "Alex",
+      "source": "15689b07543da211bf2698695936b0431f599e6dee5933d2cf774bc39126070d",
+      "locale": "en-US",
+      "sha256": "4651d5eac9a8a686a320304473390839ebbccae165c2cb64ff4fcbbb0b81e3ff"
+    },
+    "c__us-grade3-scaled-graphs__2__approach_0_elena": {
+      "teacher": "Elena",
+      "source": "e3bb842d557fd69be7317b856eaf21c97206b875c295b15c5ece597e706133c2",
+      "locale": "en-US",
+      "sha256": "76a909792f481c5c6ea51a1d9433c4fe5e2ba7aca45744a73839a0243013416e"
+    },
     "c__england-year4-woodland-links__0": {
       "teacher": "Anika",
       "source": "fe3d777009072c269c620d9ffa584aff10d03703e8b074000e95738414087264",

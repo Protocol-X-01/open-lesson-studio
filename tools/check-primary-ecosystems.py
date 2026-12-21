@@ -1,4 +1,4 @@
-"""Check the two primary ecosystem courses from an offline classroom."""
+"""Check paired primary courses from an offline classroom."""
 
 import argparse
 import json
@@ -13,8 +13,9 @@ from playwright.sync_api import expect, sync_playwright
 root = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--page',type=Path,default=root/'index.html')
+parser.add_argument('--primary-data',action='store_true',help='Check the primary time, picture and bar graphs')
 args = parser.parse_args()
-courses = json.loads((root/'courses/primary-ecosystems.json').read_text())
+courses = json.loads((root/'courses'/('primary-data.json' if args.primary_data else 'primary-ecosystems.json')).read_text())
 
 with sync_playwright() as pw:
     browser = pw.chromium.launch(executable_path=shutil.which('chromium'),args=['--mute-audio'])
@@ -37,7 +38,7 @@ with sync_playwright() as pw:
         page.locator('#school-courses > summary').press('Enter')
         page.select_option('#course-path',course['path'])
         page.select_option('#course-stage',label=course['year'])
-        page.select_option('#course-subject','Science')
+        page.select_option('#course-subject',course['subject'])
         page.select_option('#course-picker',course['id'])
         expect(page.locator('#course-title')).to_have_text(course['title'])
         choices = page.locator('#teacher-decisions')
@@ -58,6 +59,25 @@ with sync_playwright() as pw:
             figure = lesson['figure']
             expect(page.locator('#course-figure')).to_contain_text(figure['caption'])
             expect(page.locator('#course-figure').get_by_role('rowheader')).to_have_count(len(figure['rows']))
+            model = page.locator('#course-figure')
+            if figure.get('connected'):
+                model.get_by_role('button',name='Plot the readings').press('Enter')
+                expect(model.get_by_role('img',name=re.compile('Time graph'))).to_be_visible()
+                line = model.locator('polyline.time-graph-line')
+                assert len(line.get_attribute('points').split()) == len(figure['rows'])
+                time, value = figure['rows'][1]
+                model.get_by_role('button',name=re.compile(rf'^Trace \({time}, {value}\)')).press('Enter')
+                expect(model.locator('.figure-reading')).to_contain_text(f'{time} (Time (min))')
+            if figure['kind'] == 'pictogram':
+                symbols = model.locator('.picture-graph-row')
+                assert [row.count('■') for row in symbols.all_text_contents()] == [
+                    value//figure['scale'] for _,value in figure['rows']]
+            if figure['kind'] == 'bars':
+                expect(model.locator('.chart-ticks span')).to_have_text([
+                    str(tick) for tick in range(0,figure['maximum']+1,figure['scale'])])
+                assert [float(width.removesuffix('%')) for width in model.locator('.scaled-bar').evaluate_all(
+                    "bars => bars.map(bar => bar.style.getPropertyValue('--chart-length'))")] == [
+                        100*value/figure['maximum'] for _,value in figure['rows']]
             recording = f"c__{course['id']}__{index}"
             listen = page.locator('[data-read-lesson=course]')
             listen.press('Enter')
@@ -122,7 +142,8 @@ with sync_playwright() as pw:
         for lesson in course['lessons']:
             assert lesson['figure']['caption'] in questions
             assert lesson['coach']['worked'] not in questions and lesson['coach']['worked'] in answers
-        assert course['lessons'][-1]['practical']['title'] in questions
+            if 'practical' in lesson:
+                assert lesson['practical']['title'] in questions
         assert not errors,errors
         print(f"{course['title']}: three lessons and eight recorded approaches per lesson, plus workbook.",flush=True)
         page.close()

@@ -16,6 +16,8 @@
 - [Key Stage 2 · Share one whole](#course-ks2-share-one-whole)
 - [England · Year 5 · Design a railway timetable](#course-ks2-year-5-design-a-railway-timetable)
 - [US · California · Grade 5 · Pack a community food pantry](#course-ks2-grade-5-pack-a-community-food-pantry)
+- [England · Track temperatures at a weather shelter](#course-ks2-track-temperatures-at-a-weather-shelter)
+- [US · California · Count and compare a school supply swap](#course-ks2-count-and-compare-a-school-supply-swap)
 - [England · Plan a paper gallery](#course-ks2-plan-a-paper-gallery)
 - [US · California · Tile a community art room](#course-ks2-tile-a-community-art-room)
 - [US · California · Mark a park trail](#course-ks2-mark-a-park-trail)
@@ -2739,6 +2741,635 @@ Why can we add these two volumes?
 The spaces do not overlap
 
 No cube occupies both boxes. Different shapes can still have their volumes added.
+
+</details>
+
+<a name="course-ks2-track-temperatures-at-a-weather-shelter"></a>
+## England · Track temperatures at a weather shelter
+
+Read, draw and interpret time graphs
+
+<a name="course-ks2-track-temperatures-at-a-weather-shelter-lesson-1"></a>
+### 1. Read the shelter time graph
+
+A time graph places time along the bottom and the measured temperature up the side. Find the time, move up to the dot, then read across to the temperature scale. The dots mark readings taken at those times.
+
+Model shelter temperatures measured every ten minutes
+
+| Time (min) | Temperature (°C) |
+| --- | --- |
+| 0 | 10 |
+| 10 | 15 |
+| 20 | 20 |
+| 30 | 20 |
+| 40 | 15 |
+
+In the classroom, choose **Plot the readings** and trace a point. On paper, put the first column on the horizontal axis and the second column on the vertical axis. Plot one point per row.
+
+**Try it**
+
+The shelter graph shows five readings. What was the temperature at minute 20?
+
+- 15 degrees
+- 20 degrees
+- 30 degrees
+
+<details>
+<summary>Give me a hint</summary>
+
+Look for minute 20 along the bottom before moving up to its dot.
+
+</details>
+
+<details>
+<summary>Which axis on a time graph shows the minutes?</summary>
+
+Look at the unit under the graph. Find a minute on that scale, and trace straight up to its dot. What unit does the other scale use?
+
+Say the time first and the reading second. Try telling someone what each part of one dot records.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+20 degrees. At minute 20 the dot is at 20 degrees Celsius.
+
+</details>
+
+**Explain your thinking**
+
+Which two times share the same temperature?
+
+**Try it in a new situation**
+
+A different shelter records 9 degrees at the start, 13 at minute 5 and 17 at minute 10. What is the reading at minute 5?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Minute five pairs with 13 degrees Celsius. The 17 degree reading belongs to minute ten.
+
+</details>
+
+Which two labels help you locate a reading?
+
+- A time and a temperature
+- Two times
+
+<details>
+<summary>Check this step</summary>
+
+A time and a temperature
+
+One label identifies when, and the other records how warm it was.
+
+</details>
+
+How would you check the reading after tracing a dot?
+
+- Find the matching row in the table
+- Use the largest value in the graph
+
+<details>
+<summary>Check this step</summary>
+
+Find the matching row in the table
+
+Read the temperature in the row with that minute.
+
+</details>
+
+<a name="course-ks2-track-temperatures-at-a-weather-shelter-lesson-2"></a>
+### 2. Compare changes between readings
+
+On a time graph compare the reading at each end of an interval. Subtract the earlier temperature from the later temperature to find the change. A high dot shows a high temperature. The change depends on both ends.
+
+A second set of shelter temperatures
+
+| Time (min) | Temperature (°C) |
+| --- | --- |
+| 0 | 5 |
+| 10 | 10 |
+| 20 | 20 |
+| 30 | 15 |
+| 40 | 15 |
+
+In the classroom, choose **Plot the readings** and trace a point. On paper, put the first column on the horizontal axis and the second column on the vertical axis. Plot one point per row.
+
+**Try it**
+
+Which interval shows the biggest rise in temperature, minute 0 to 10, 10 to 20, or 20 to 30?
+
+- 0 to 10 minutes
+- 10 to 20 minutes
+- 20 to 30 minutes
+
+<details>
+<summary>Give me a hint</summary>
+
+Compare the start and end of each interval before choosing the largest rise.
+
+</details>
+
+<details>
+<summary>Does the highest point always show the biggest rise?</summary>
+
+A high point shows an ending temperature. To find a rise, compare that value with the reading at the start of its interval. Which pair will you subtract first?
+
+Write each change beside its interval. Then compare the changes in the same units.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+10 to 20 minutes. From minute 10 to 20 the temperature rose from 10 to 20 degrees, a rise of 10 degrees.
+
+</details>
+
+**Explain your thinking**
+
+Which interval has no change between its readings?
+
+**Try it in a new situation**
+
+New readings are 12 degrees at the start, 15 at minute 5 and 21 at minute 10. Which interval shows the bigger rise?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The first rise is 15 minus 12, which is 3 degrees. The second is 21 minus 15, which is 6 degrees. Minute five to ten has the bigger rise.
+
+</details>
+
+What tells you the amount of rise?
+
+- The difference between the readings
+- The time of the higher reading
+
+<details>
+<summary>Check this step</summary>
+
+The difference between the readings
+
+A difference between two temperatures is also measured in degrees.
+
+</details>
+
+How can you compare the rises fairly?
+
+- Choose the interval ending later
+- Find both changes in degrees
+
+<details>
+<summary>Check this step</summary>
+
+Find both changes in degrees
+
+Use the starts and ends to compare the two differences.
+
+</details>
+
+<a name="course-ks2-track-temperatures-at-a-weather-shelter-lesson-3"></a>
+### 3. Mark the reading you did not take
+
+The dots on a time graph show recorded values. A line between them can help you estimate a value at an unobserved time. Keep an estimate labelled as an estimate because the temperature could have changed unevenly.
+
+Three recorded shelter temperatures joined to guide estimates
+
+| Time (min) | Temperature (°C) |
+| --- | --- |
+| 0 | 10 |
+| 20 | 15 |
+| 40 | 20 |
+
+In the classroom, choose **Plot the readings** and trace a point. On paper, put the first column on the horizontal axis and the second column on the vertical axis. Plot one point per row.
+
+**Try it**
+
+The shelter shows readings at minutes 0, 20 and 40. A classmate uses the line to read a value at minute 10. What can they call it?
+
+- A measured reading
+- An estimate
+- The exact highest temperature
+
+<details>
+<summary>Give me a hint</summary>
+
+Look for a recorded dot at minute ten before you call it a measurement.
+
+</details>
+
+<details>
+<summary>Is a value on the line between readings exact?</summary>
+
+Find a dot where a reading was taken. Then choose a time between two dots. Which number would be marked as an estimate?
+
+A real reading might land above or below the line. Name a time when taking one more reading would test your estimate.
+
+</details>
+
+**Draw a time graph from three readings**
+
+Use invented readings. Measure time along the bottom and temperature up the side.
+
+**What you need**
+
+- Squared paper
+- Pencil
+- Ruler
+
+**Plan and measure**
+
+1. Use equal time steps. Mark 0, 10 and 20 minutes along the bottom.
+2. Choose an equal temperature scale that includes 8, 12 and 16 degrees. Plot 8 at the start, 12 at minute 10 and 16 at minute 20.
+3. Join the dots. Mark an estimated value at minute 15 and label it as an estimate.
+
+Your graph readings
+
+| Time | Reading in degrees | Recorded or estimated |
+| --- | --- | --- |
+| 0 minutes |  |  |
+| 10 minutes |  |  |
+| 15 minutes |  |  |
+| 20 minutes |  |  |
+
+**Explain your evidence**
+
+1. What distinguishes the estimates from the measured values?
+2. How would a new reading at minute 15 help you check the join?
+
+<details>
+<summary>Check your thinking</summary>
+
+An estimate. There is no recorded dot at minute ten. A reading from the connecting line there is an estimate.
+
+</details>
+
+**Explain your thinking**
+
+When could you take an extra measurement to test the estimate?
+
+**Try it in a new situation**
+
+A pond thermometer was read at minutes 0 and 12. Mo also reads the joining line at minute 6. Which times should Mo report as measured?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Minute zero and minute twelve were measured. Mo can report a separate estimate for minute six because that value came from the joining line.
+
+</details>
+
+How could another reading help?
+
+- Copy the estimate into the results
+- Measure at the unrecorded time
+
+<details>
+<summary>Check this step</summary>
+
+Measure at the unrecorded time
+
+A measurement checks the estimate independently.
+
+</details>
+
+Which label makes the minute-six value clear?
+
+- Estimated from the line
+- Recorded by the thermometer
+
+<details>
+<summary>Check this step</summary>
+
+Estimated from the line
+
+Say where the number came from and how much evidence the graph gives.
+
+</details>
+
+<a name="course-ks2-count-and-compare-a-school-supply-swap"></a>
+## US · California · Count and compare a school supply swap
+
+Draw and read scaled picture graphs and bar graphs
+
+<a name="course-ks2-count-and-compare-a-school-supply-swap-lesson-1"></a>
+### 1. Use the key in a picture graph
+
+In a scaled picture graph one symbol stands for an equal group. The key tells you the size of that group. Count the symbols in one row and multiply by the number each symbol represents.
+
+Supply swap picture graph. One square represents four items.
+
+| Supply | Items |
+| --- | --- |
+| Notebooks | 12 |
+| Folders | 8 |
+| Pencils | 16 |
+
+**Try it**
+
+At the school supply swap, the notebook row has three squares. Each square stands for four notebooks. How many notebooks are in that row?
+
+- 12 notebooks
+- 3 notebooks
+- 7 notebooks
+
+<details>
+<summary>Give me a hint</summary>
+
+Read the key and count the equal groups.
+
+</details>
+
+<details>
+<summary>Why does one picture stand for more than one item?</summary>
+
+Count the marks first. Then read their key. How could you say the row as equal groups?
+
+Tell a partner the number of symbols and the value of one symbol. Ask them how they would combine those two pieces of information.
+
+</details>
+
+**Draw a picture graph for three supply groups**
+
+Use an invented swap with 8 folders, 12 notebooks and 4 binders.
+
+**What you need**
+
+- Paper
+- Pencil
+
+**Plan and measure**
+
+1. Choose one square to represent four items and write that key.
+2. Write one row label per supply. Draw enough squares to match each count.
+3. Give your graph to someone and ask them to explain how the key works.
+
+Plan the graph
+
+| Supply | Items shown | Symbols drawn |
+| --- | --- | --- |
+| Folders |  |  |
+| Notebooks |  |  |
+| Binders |  |  |
+
+**Explain your evidence**
+
+1. Which row uses the most symbols?
+2. How would you draw a row with twice as many folders?
+
+<details>
+<summary>Check your thinking</summary>
+
+12 notebooks. Three groups of four make 12 notebooks.
+
+</details>
+
+**Explain your thinking**
+
+How many squares would represent eight notebooks at this scale?
+
+**Try it in a new situation**
+
+A library picture graph shows four stars for one shelf. Each star stands for three books. How many books does that shelf hold?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Each of the four stars represents three books. Four times three is 12 books.
+
+</details>
+
+What does the three tell you?
+
+- The number of books in each group
+- The number of groups on the shelf
+
+<details>
+<summary>Check this step</summary>
+
+The number of books in each group
+
+The key gives group size. The drawn stars give the number of groups.
+
+</details>
+
+What can you add to check the count?
+
+- One book for each star
+- Three books for each star
+
+<details>
+<summary>Check this step</summary>
+
+Three books for each star
+
+Add the key value once per symbol to count the books.
+
+</details>
+
+<a name="course-ks2-count-and-compare-a-school-supply-swap-lesson-2"></a>
+### 2. Choose a scale for a bar graph
+
+A scaled bar graph starts at zero and adds the same amount between ticks. Each bar ends at the count for its category. Keep one scale for all bars so their lengths can be compared.
+
+Seedlings in three trays. Each step represents five seedlings.
+
+| Tray | Seedlings |
+| --- | --- |
+| Green | 15 |
+| Blue | 25 |
+| Red | 10 |
+
+**Try it**
+
+Read the seedling bar graph. How many seedlings are in the blue tray?
+
+- 15 seedlings
+- 25 seedlings
+- 5 seedlings
+
+<details>
+<summary>Give me a hint</summary>
+
+Start at the blue tray row and read the number at the end of its bar.
+
+</details>
+
+<details>
+<summary>Why must each step on the bar graph scale have the same size?</summary>
+
+Pick two neighboring marks and check how much the count increases. Would the same length tell the same story if the intervals changed?
+
+Imagine drawing two bars for the same count. Keep one zero and one scale. What should you notice about their lengths?
+
+</details>
+
+**Draw a bar graph for three seedling trays**
+
+Try invented counts of 15, 25 and 10 seedlings for the green, blue and red trays.
+
+**What you need**
+
+- Grid paper
+- Pencil
+- Ruler
+
+**Plan and measure**
+
+1. Write the three tray names down one side.
+2. Start every bar at zero. Mark five seedlings per grid space and label the scale.
+3. Draw three bars ending at the three counts. Check each end with the count in your table.
+
+Plan your bars
+
+| Tray | Number of seedlings | Spaces from zero |
+| --- | --- | --- |
+| Green |  |  |
+| Blue |  |  |
+| Red |  |  |
+
+**Explain your evidence**
+
+1. What must stay the same across the bars?
+2. How could someone use the graph to check a count?
+
+<details>
+<summary>Check your thinking</summary>
+
+25 seedlings. The blue tray bar ends at the tick for 25 seedlings.
+
+</details>
+
+**Explain your thinking**
+
+How many ticks would you count past zero to reach the blue tray count?
+
+**Try it in a new situation**
+
+A graph of game tokens starts at zero and skips by four. A bar reaches the third tick after zero. How many tokens does it show?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The ticks after zero are 4, 8 and 12. The third tick shows 12 tokens.
+
+</details>
+
+Which value repeats in each interval?
+
+- Four tokens
+- Three tokens
+
+<details>
+<summary>Check this step</summary>
+
+Four tokens
+
+Each step on this axis means four more tokens.
+
+</details>
+
+How can you check the bar length?
+
+- Mark the equal steps from zero
+- Start counting at the largest value
+
+<details>
+<summary>Check this step</summary>
+
+Mark the equal steps from zero
+
+Counting from zero keeps all three intervals in the total.
+
+</details>
+
+<a name="course-ks2-count-and-compare-a-school-supply-swap-lesson-3"></a>
+### 3. Compare one bar with two groups together
+
+To compare one category with two categories combined, first add the two counts that belong together. Then compare the combined count with the other bar by subtracting. The answer is a difference in the same units as the bars.
+
+Books at the park swap. Each step represents four books.
+
+| Category | Books |
+| --- | --- |
+| Mystery | 24 |
+| History | 12 |
+| Poetry | 8 |
+
+**Try it**
+
+The park swap collected 24 mystery books, 12 history books and 8 poetry books. How many more mystery books were collected than history and poetry books together?
+
+- 12 books
+- 20 books
+- 4 books
+
+<details>
+<summary>Give me a hint</summary>
+
+Combine the two smaller categories before comparing with the mystery bar.
+
+</details>
+
+<details>
+<summary>Do I add both small bars before I compare?</summary>
+
+Underline the two categories named together. How would you make one total for just those groups before finding the gap?
+
+Write two quantities you can compare. One is a single category. The other comes from more than one row.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+4 books. History and poetry make 20 books together. Twenty-four minus 20 leaves four more mystery books.
+
+</details>
+
+**Explain your thinking**
+
+How many extra poetry books would make the combined group equal to mystery?
+
+**Try it in a new situation**
+
+The art table has 30 pencils. Another table has 15 markers and 10 crayons. How many more pencils are there than markers and crayons together?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Fifteen markers plus ten crayons make 25 items. There are 30 pencils, so there are five more pencils.
+
+</details>
+
+Which numbers are combined?
+
+- The markers and crayons
+- The pencils and the markers
+
+<details>
+<summary>Check this step</summary>
+
+The markers and crayons
+
+It applies to the markers and crayons. The pencil group stays separate.
+
+</details>
+
+What do you do after you get the other table’s total?
+
+- Add 30 for the final answer
+- Find the difference from 30
+
+<details>
+<summary>Check this step</summary>
+
+Find the difference from 30
+
+A difference compares two counts. Adding them gives a total of both tables instead.
 
 </details>
 

@@ -1651,11 +1651,23 @@
     const table = document.createElement('table');
     table.createCaption().textContent = figure.caption;
     const header = table.createTHead().insertRow();
+    const scaledBars = figure.kind === 'bars' && figure.scale;
     for (const label of figure.columns) {
       const cell = document.createElement('th');
       cell.scope = 'col';
       cell.textContent = label;
       header.append(cell);
+    }
+    if (scaledBars) {
+      const ticks = document.createElement('span');
+      ticks.className = 'chart-ticks';
+      ticks.setAttribute('aria-hidden','true');
+      for (let value = 0; value <= figure.maximum; value += figure.scale) {
+        const tick = document.createElement('span');
+        tick.textContent = value;
+        ticks.append(tick);
+      }
+      header.cells[1].append(ticks);
     }
     const body = table.createTBody();
     for (const values of figure.rows) {
@@ -1669,7 +1681,19 @@
         } else {
           const cell = row.insertCell();
           cell.textContent = value;
-          if (figure.kind === 'bars' && index === figure.measureColumn) {
+          if (index === 1 && (scaledBars || figure.kind === 'pictogram')) {
+            const plot = document.createElement('span');
+            plot.setAttribute('aria-hidden','true');
+            if (scaledBars) {
+              plot.className = 'scaled-bar';
+              plot.style.setProperty('--chart-interval',100 * figure.scale / figure.maximum + '%');
+              plot.style.setProperty('--chart-length',100 * value / figure.maximum + '%');
+            } else {
+              plot.className = 'picture-graph-row';
+              plot.textContent = Array(value / figure.scale).fill('■').join(' ');
+            }
+            cell.prepend(plot);
+          } else if (figure.kind === 'bars' && index === figure.measureColumn) {
             const bar = document.createElement('meter');
             bar.className = 'chart-bar';
             bar.min = 0;
@@ -1683,14 +1707,15 @@
     }
     if (figure.diagram) renderGeometry(figure.diagram,panel);
     if (figure.kind === 'number-line') renderNumberLine(figure,panel,interactive);
-    if (figure.kind === 'number-line' || figure.kind === 'bars' || figure.kind === 'timetable' || (figure.kind === 'table' && !figure.plot)) {
+    if (['number-line','bars','pictogram','timetable'].includes(figure.kind) || (figure.kind === 'table' && !figure.plot)) {
       panel.append(table);
       return;
     }
     const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
     svg.setAttribute('viewBox','0 0 320 224');
     svg.setAttribute('role','img');
-    svg.setAttribute('aria-label',figure.caption + (figure.plot ? '. Coordinate plot of the readings. Values in the table.' :
+    svg.setAttribute('aria-label',figure.caption + (figure.connected ? '. Time graph of the readings. Values in the table.' :
+      figure.plot ? '. Coordinate plot of the readings. Values in the table.' :
       '. Scatter graph. Values in the following table.'));
     function draw(tag, attrs, label) {
       const el = document.createElementNS(svg.namespaceURI,tag);
@@ -1713,6 +1738,8 @@
     }
     draw('text',{x:174,y:216},figure.columns[0]);
     draw('text',{transform:'translate(12 98) rotate(-90)'},figure.columns[1]);
+    if (figure.connected) draw('polyline',{class:'time-graph-line',fill:'none',stroke:'currentColor',
+      'stroke-width':2,points:figure.rows.map(([a,b])=>`${x(a)},${y(b)}`).join(' ')});
     const guide = figure.plot && interactive && draw('path',{class:'figure-plot-guide',fill:'none'});
     const dots = figure.rows.map(([a,b]) => draw('circle',{cx:x(a),cy:y(b),r:5}));
     if (figure.plot && !interactive) {

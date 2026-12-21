@@ -18,7 +18,7 @@ test('All lesson recordings match the media inventory, including all 27 large-nu
   assert.equal(scripts.get('c__us-ks4-library-pickup__0').region,'us');
   assert.match(scripts.get('c__england-year4-shape-properties__1__approach_0_elena').text,/^Elena here\. /);
   assert.match(scripts.get('c__us-grade4-angle-measure__1__approach_0_robin').text,/^Robin here\. /);
-  assert.equal(keys.length,2178);
+  assert.equal(keys.length,2232);
   const science = keys.filter(key => key.startsWith('science__'));
   assert.equal(science.length,80);
   const british = 'science__seedling-height__robin__en-gb';
@@ -37,7 +37,12 @@ test('All lesson recordings match the media inventory, including all 27 large-nu
     }
   }
   assert.equal(keys.filter(key => key.startsWith('u__') && key.endsWith('__en-gb')).length,72);
-  assert.equal(keys.filter(key => key.includes('__approach_')).length,536);
+  assert.equal(keys.filter(key => key.includes('__approach_')).length,584);
+  for (const [course,region] of [['england-year4-time-graphs','england'],['us-grade3-scaled-graphs','us']]) {
+    const recordings = keys.filter(key=>key.startsWith('c__'+course+'__'));
+    assert.equal(recordings.length,27);
+    for (const key of recordings) assert.equal(scripts.get(key).region,region);
+  }
   assert.equal(keys.filter(key => key.startsWith('c__england-year2-habitats__')).length,11);
   assert.equal(keys.filter(key => key.startsWith('c__us-grade2-plant-tests__')).length,11);
   assert.equal(keys.filter(key => key.startsWith('c__england-ks3-percentage-change__')).length,27);

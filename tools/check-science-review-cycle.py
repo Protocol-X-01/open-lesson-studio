@@ -21,6 +21,7 @@ mode.add_argument('--first-maths',action='store_true',help='Exercise England Yea
 mode.add_argument('--year3-maths',action='store_true',help='Exercise England Year 3 fractions and California Grade 3 area')
 mode.add_argument('--primary-geometry',action='store_true',help='Exercise England Year 4 geometry and California Grade 4 angle measure')
 mode.add_argument('--primary-ecosystems',action='store_true',help='Exercise England Year 4 woodland and California Grade 5 garden courses')
+mode.add_argument('--primary-data',action='store_true',help='Exercise England Year 4 time graphs and California Grade 3 scaled graphs')
 mode.add_argument('--fraction-lines',action='store_true',help='Exercise California Grade 3 fraction number lines')
 mode.add_argument('--primary-evidence',action='store_true',help='Exercise England Year 6 and California Grade 4 English evidence review')
 mode.add_argument('--algebra',action='store_true',help='Exercise KS3 equations and Grade 8 functions')
@@ -58,6 +59,9 @@ if args.primary_geometry:
 if args.primary_ecosystems:
     selected = ('england-year4-woodland-links','us-grade5-ecosystem-matter')
     course_file = 'primary-ecosystems.json'
+if args.primary_data:
+    selected = ('england-year4-time-graphs','us-grade3-scaled-graphs')
+    course_file = 'primary-data.json'
 if args.fraction_lines:
     selected = ('us-grade3-fraction-lines',)
     course_file = 'primary-foundations.json'
@@ -106,7 +110,7 @@ with sync_playwright() as pw:
     save()
     schedule = [(1,0,3),(3,None,None),(4,1,7),(11,2,14)] if any((
         args.primary_evidence,args.matter,args.algebra,args.upper_maths,args.upper_physical,args.fraction_lines,
-        args.primary_geometry,args.primary_ecosystems)) else [
+        args.primary_geometry,args.primary_ecosystems,args.primary_data)) else [
         (1,0,1),(2,1,3),(4,None,None),(5,2,7)]
     for offset,variant,gap in schedule:
         page.clock.set_fixed_time(today+timedelta(days=offset))

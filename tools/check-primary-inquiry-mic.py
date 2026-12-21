@@ -14,6 +14,7 @@ parser.add_argument('--port', required=True, type=int)
 mode = parser.add_mutually_exclusive_group()
 mode.add_argument('--upper-maths', action='store_true', help='Ask about roots and multiplicative change')
 mode.add_argument('--ecosystems', action='store_true', help='Ask about all six primary ecosystem lessons')
+mode.add_argument('--primary-data', action='store_true', help='Ask about a time graph and a picture graph')
 args = parser.parse_args()
 origin = f'http://127.0.0.1:{args.port}'
 root = Path(__file__).resolve().parents[1]
@@ -30,6 +31,10 @@ elif args.ecosystems:
              (courses[1],0,'Daniel','Does light turn into plant matter?'),
              (courses[1],1,'Alex','Does the food an animal takes in all become part of its body?'),
              (courses[1],2,'Samira','Does a rotting leaf lose its matter completely?')]
+elif args.primary_data:
+    courses = json.loads((root/'courses/primary-data.json').read_text())
+    cases = [(courses[0],2,'Robin','Is a value on the line between readings exact?'),
+             (courses[1],0,'Maya','Why does one picture stand for more than one item?')]
 else:
     courses = json.loads((root/'courses/primary-physical.json').read_text())
     cases = [(courses[0],1,'Anika','Does a stronger pluck change the pitch?'),
@@ -39,7 +44,7 @@ with sync_playwright() as pw, tempfile.TemporaryDirectory() as directory:
         lesson = course['lessons'][step]
         inquiry = lesson['inquiries'][0]
         turns = [(question,inquiry['first'])]
-        if not (args.upper_maths or args.ecosystems):
+        if not (args.upper_maths or args.ecosystems or args.primary_data):
             turns.append(('Can you show me another way?',inquiry['again']))
         for spoken_question, expected in turns:
             audio = synthetic(origin,directory,spoken_question,teacher)

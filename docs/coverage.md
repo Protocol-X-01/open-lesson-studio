@@ -16,14 +16,14 @@ These counts cover the full school and further study course library. A transfer 
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Early years | 30 | 0 | 0 | 0 | 0 | 6 | 24 |
 | Key Stage 1 | 81 | 30 | 33 | 33 | 18 | 0 | 48 |
-| Key Stage 2 | 126 | 63 | 78 | 78 | 30 | 0 | 48 |
+| Key Stage 2 | 132 | 69 | 84 | 84 | 30 | 0 | 48 |
 | Key Stage 3 | 108 | 39 | 42 | 42 | 27 | 0 | 66 |
 | GCSE / Key Stage 4 | 186 | 36 | 42 | 42 | 18 | 0 | 144 |
 | Post-16 | 69 | 0 | 9 | 9 | 0 | 0 | 60 |
 | Adult & community | 108 | 0 | 0 | 0 | 0 | 0 | 108 |
 | Undergraduate | 81 | 0 | 0 | 0 | 0 | 0 | 81 |
 | Master’s | 81 | 0 | 0 | 0 | 0 | 0 | 81 |
-| Total | 870 | 168 | 204 | 204 | 93 | 6 | 660 |
+| Total | 876 | 174 | 210 | 210 | 93 | 6 | 660 |
 
 For shared practice, try [Count to a thousand](subjects/mathematics.md#course-ks2), [Millions, read and compared](subjects/mathematics.md#course-ks2-millions-read-and-compared), [How big is a million?](subjects/mathematics.md#course-ks2-how-big-is-a-million), [Billions, trillions and beyond](subjects/mathematics.md#course-ks3), [Standard form in calculations](subjects/mathematics.md#course-ks4), [Orders of magnitude and estimates](subjects/mathematics.md#course-ks4-orders-of-magnitude-and-estimates), [Astronomical and atomic numbers](subjects/science.md#course-post16), [Bytes to petabytes](subjects/computing.md#course-post16), [Named giants and combinatorial explosion](subjects/mathematics.md#course-post16), [Make ten and use it](subjects/mathematics.md#course-ks1), [Share one whole](subjects/mathematics.md#course-ks2-share-one-whole), [Follow water as it changes](subjects/science.md#course-ks2). These activities carry no regional standards claim.
 
@@ -362,6 +362,22 @@ Choose **Check an AI claim** in **Recover a missing weekly multiplier** to make 
 | [Recover a budget after a cut](subjects/mathematics.md#course-ks3-recover-a-community-hall-budget-lesson-1) | [KS3 ratio and proportion · original values after percentage decreases](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study) | Identify the earlier whole, recover it from the retained fraction and check the cut forwards. | Try an irregular price that gives a non-terminating exact decimal and state when rounding is appropriate. |
 | [Undo a rise in a hire charge](subjects/mathematics.md#course-ks3-recover-a-community-hall-budget-lesson-2) | [KS3 ratio and proportion · original values after percentage increases](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study) | Recover an earlier community booking charge from an increase and check the increase on the earlier charge. | Compare percentage increases with fixed booking charges and with layered fees. |
 | [Work back through two budget changes](subjects/mathematics.md#course-ks3-recover-a-community-hall-budget-lesson-3) | [KS3 ratio and proportion · multi-step percentage change and original values](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study) | Trace the three stages, undo them backwards and justify why the second percentage uses the middle balance. | Explore repeated annual growth, rounding after each transaction and changes explicitly based on an unchanged original total. |
+
+## England · Mathematics · Track temperatures at a weather shelter
+
+| Lesson | Standard or topic | What to look for | Further practice |
+| --- | --- | --- | --- |
+| [Read the shelter time graph](subjects/mathematics.md#course-ks2-track-temperatures-at-a-weather-shelter-lesson-1) | [Year 4 · interpret and present data, including time graphs](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study) | Trace a named time to its recorded temperature and read both units. | Plot measurements using a scale chosen for a new range of values. |
+| [Compare changes between readings](subjects/mathematics.md#course-ks2-track-temperatures-at-a-weather-shelter-lesson-2) | [Year 4 · interpret and present data, including time graphs](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study) | Compare two intervals by calculating the size and direction of changes. | Compare changes across unequal intervals after discussing what a rate measures. |
+| [Mark the reading you did not take](subjects/mathematics.md#course-ks2-track-temperatures-at-a-weather-shelter-lesson-3) | [Year 4 · interpret and present data, including time graphs](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study) | Explain what a time graph shows at recorded times and label a value between readings as an estimate. | Collect additional readings to check when joins give a reasonable picture of change. |
+
+## US · California · Mathematics · Count and compare a school supply swap
+
+| Lesson | Standard or topic | What to look for | Further practice |
+| --- | --- | --- | --- |
+| [Use the key in a picture graph](subjects/mathematics.md#course-ks2-count-and-compare-a-school-supply-swap-lesson-1) | [3.MD.3 · represent and interpret data with scaled graphs](https://www2.cde.ca.gov/cacs/id/web/353) | Interpret a picture graph for three categories by converting equal groups to item counts. | Draw and compare a new graph with a different key or with counts that use half a symbol. |
+| [Choose a scale for a bar graph](subjects/mathematics.md#course-ks2-count-and-compare-a-school-supply-swap-lesson-2) | [3.MD.3 · represent and interpret data with scaled graphs](https://www2.cde.ca.gov/cacs/id/web/353) | Use a common zero and an equal five-unit scale to draw or interpret category bars. | Choose different scales for two new datasets and explain which scale makes a count easier to read. |
+| [Compare one bar with two groups together](subjects/mathematics.md#course-ks2-count-and-compare-a-school-supply-swap-lesson-3) | [3.MD.3 · represent and interpret data with scaled graphs](https://www2.cde.ca.gov/cacs/id/web/353) | Solve a two-step how-many-more problem by combining two categories and comparing with one bar. | Invent a comparison when the combined group is larger, and explain which total to subtract from which. |
 
 ## England · Science · Follow feeding links in a woodland
 
