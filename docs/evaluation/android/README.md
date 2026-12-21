@@ -1,5 +1,7 @@
 # Android rehearsals
 
+The `010cdf3` rehearsal reproduces the unsigned Android packages and checks that tentative answers stay editable in the England money and California ribbon exercises. [Tentative transfer answers on Android](transfer-drafts-010cdf3.md)
+
 The `a359717` rehearsal reproduces the unsigned Android packages and checks guided circuit and momentum reviews after restarting the installed app. It also records Robin’s story playback on a physical Android phone in Chrome. [Guided physics reviews and story playback](physics-reviews-a359717.md)
 
 The `1bbe454` rehearsal compares tentative calculator practice before and after the fix, captures the revised clue through TalkBack, and checks a test-signed copy of the exact bundle. [Calculator practice on Android](calculator-practice-1bbe454.md)

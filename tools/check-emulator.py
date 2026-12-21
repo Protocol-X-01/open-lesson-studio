@@ -63,6 +63,10 @@ parser.add_argument('--everyday-comparisons', action='store_true',
                     help='Try ice and echo investigations and complete written quantities offline')
 parser.add_argument('--offline-reply-sources', action='store_true',
                     help='Check that Android offline replies display their sources without model controls')
+parser.add_argument('--transfer-drafts', choices=['england','us'],
+                    help='Keep tentative transfer answers editable before checking a definite result')
+parser.add_argument('--stage-transfer-reader', action='store_true',
+                    help='Open the fresh transfer question for a separate Android accessibility check')
 parser.add_argument('--stage-investigation-reader', action='store_true',
                     help='Save the selected primary course before enabling TalkBack')
 parser.add_argument('--review-cycle', action='store_true',
@@ -135,7 +139,7 @@ classroom_test = (args.stage_chart or args.primary_reading or args.primary_scien
                   args.measurement_model or args.teacher_comparison or args.evidence_teacher_comparison or args.matter_teacher_comparison or
                   args.secondary_maths or args.offline_reply_sources or args.everyday_comparisons or args.secondary_computing or args.science_inquiry or
                   args.science_coaching or args.number_reasoning or args.explained_choice or args.fractions or args.energy or args.upper_physical or
-                  args.matter_workbook or args.fraction_lines)
+                  args.matter_workbook or args.fraction_lines or args.transfer_drafts)
 if args.stage_chart and any(value for key,value in vars(args).items() if key not in ('device','stage_chart')):
     parser.error('Run chart staging on its own')
 if args.explained_choice and any(value for key,value in vars(args).items() if key not in ('device','explained_choice')):
@@ -205,6 +209,11 @@ if args.everyday_comparisons and any(value for key,value in vars(args).items()
 if args.offline_reply_sources and any(value for key,value in vars(args).items()
                                      if key not in ('device','offline_reply_sources')):
     parser.error('Run the offline reply sources check on its own')
+if args.transfer_drafts and any(value for key,value in vars(args).items()
+                                if key not in ('device','transfer_drafts','stage_transfer_reader')):
+    parser.error('Run the transfer drafts check on its own')
+if args.stage_transfer_reader and not args.transfer_drafts:
+    parser.error('--stage-transfer-reader requires --transfer-drafts')
 if args.science_coaching and any(value for key,value in vars(args).items() if key not in ('device','science_coaching')):
     parser.error('Run science coaching on its own')
 if args.energy and any(value for key,value in vars(args).items() if key not in ('device','energy')):
@@ -365,13 +374,15 @@ def check_answer_bounds(nodes, bottom):
                 and end-y >= int(css_height*420/160)-1, name+' is clipped')
 
 
-def enter(nodes,value,*,keyboard_fit=False):
+def enter(nodes,value,*,keyboard_fit=False,replace=False):
     field = control(nodes,'tutor-question')
     x,y = json.loads(field['center'])
     shell('input','tap',str(x),str(y))
     sleep(.9)
     active = read()
     require('focused' in {s.lower() for s in control(active,'tutor-question').get('state',[])},'Question field lost focus')
+    if replace:
+        shell('input','keycombination','KEYCODE_CTRL_LEFT','KEYCODE_A')
     shell('input','text',value.replace(' ','%s'))
     sleep(.3)
     if keyboard_fit:
@@ -619,10 +630,58 @@ def secondary_classroom():
         expect('higher pitch')
         print('Offline uncertainty, comparison, teacher clue and worked correction passed',flush=True)
         return
-    if args.primary_science or args.first_science:
+    if args.primary_science or args.first_science or args.transfer_drafts:
         press('Review my learning')
         press('review-opt-in')
     press('school-courses')
+    if args.transfer_drafts:
+        england = args.transfer_drafts == 'england'
+        title = 'Change from a pound' if england else 'Same path, different numbers'
+        root = Path(__file__).resolve().parents[1]
+        courses = json.loads((root/'courses/pathways.json').read_text())
+        course,index,lesson = next((course,i,lesson) for course in courses
+                                   for i,lesson in enumerate(course['lessons']) if lesson['title'] == title)
+        coach = lesson['coach']
+        press('course-path')
+        press('England · National Curriculum' if england else 'US · California standards')
+        press('course-stage')
+        press(course['year'])
+        press('course-subject')
+        press(course['subject'])
+        press(f'{index+1}. {title}')
+        press('course-discuss')
+        press('Check my method')
+        press(coach['method']['answer'])
+        press('New problem')
+        expect(coach['transfer'])
+        if args.stage_transfer_reader:
+            reveal(nodes,'tutor-question')
+            return
+        correct,wrong = coach['transferAnswers'][0],coach['transferRetry'][0]['values'][0]
+        for draft,replace in [('I think it is '+correct,False),('I got '+wrong+' is that right',True)]:
+            nodes = enter(reveal(nodes,'tutor-question'),draft,replace=replace)
+            # Returning focus to the draft can bring the Android keyboard back.
+            if 'mInputShown=true' in shell('dumpsys','input_method'):
+                shell('input','keyevent','BACK')
+                sleep(.5)
+                nodes = read()
+            nodes = reveal(nodes,'tutor-status')
+            expect('Your draft sounds tentative')
+            require(not heard(nodes,'A review of this skill is'), 'Tentative answer changed review')
+            nodes = reveal(nodes,'tutor-question',up=True)
+            require(control(nodes,'tutor-question')['text'] == draft,'Tentative draft changed')
+            nodes = reveal(nodes,'stage-board-label',up=True)
+            expect(coach['transfer'])
+            print('Kept the question and editable draft:',draft,flush=True)
+        nodes = enter(reveal(nodes,'tutor-question'),correct,replace=True)
+        nodes = reveal(nodes,'stage-board-label',up=True)
+        expect('That result matches.')
+        expect(coach['transferMethod']['prompt'])
+        press(coach['transferMethod']['answer'])
+        nodes = reveal(nodes,'teacher-review-note')
+        expect('A review of this skill is planned for')
+        print('An explicit result and method planned a review.',flush=True)
+        return
     if args.upper_physical:
         root = Path(__file__).resolve().parents[1]
         courses = json.loads((root/'courses/upper-physical.json').read_text())
