@@ -111,6 +111,17 @@ python3 tools/compare-browser-rights.py "$BASELINE_REVIEW" \
   docs/evaluation/android/maths-f8e326d-rights-summary.json "$BASELINE_REHEARSAL"
 ```
 
+## Browser downloads after the reply recovery update · 21 December 2026
+
+Use `--current-downloads` to verify the exact retained ZIPs against the clean source checkout and include their hashes in the comparison.
+
+```sh
+python3 tools/compare-browser-rights.py "$BASELINE_REVIEW" \
+  "$BASELINE_SUMMARY" "$BASELINE_REHEARSAL" --current-downloads "$BROWSER_DOWNLOADS"
+```
+
+At `e655d81`, both retained downloads matched the committed classroom. Compared with the browser items from the `efac976` rehearsal, 4,624 rows matched by locator, label and digest. The two changed rows cover `tutor-client.js` in the classroom and `serve.mjs` in the spoken ZIP. All 4,626 browser rights decisions remain open. The private review packet links 3,527 recordings to 964 written sources. [Exact browser comparison](evaluation/browser-rights-e655d81.json)
+
 ## Inventory and evidence
 
 | Material | Evidence available | Outstanding review |
