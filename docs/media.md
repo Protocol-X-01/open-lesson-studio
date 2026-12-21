@@ -156,6 +156,21 @@ Use `Unreviewed`, `In review`, `Blocked` or `Approved` in the status column. Rec
 
 The 2,673 rows cover selected teaching content, media, visual assets and native dependencies. Generated worksheets, contributor history, optional speech and chat installations, third-party model terms and independent educational review require separate work. The inventory does not modify the packaged notices.
 
+### Connect recordings to written rights entries
+
+Generate a private lookup using the frozen inventory, the separately retained summary and the four frozen files. The repository must contain the recorded source revision. The tool exports that revision, so local changes to lesson text do not affect these links.
+
+```sh
+python3 tools/prepare-audio-rights-links.py "$PRIVATE_REVIEW" "$RETAINED_SUMMARY" \
+  "$REHEARSAL" "$NEW_PRIVATE_AUDIO_PACKET"
+```
+
+- **audio-to-source.csv** gives each recording’s inventory key and digest alongside the related lesson, English reading edition, introduction or classroom source. It also carries the teacher, locale and written-script fingerprint where available. Use the [listening packet](#prepare-a-private-listening-packet) to hear clips alongside the wording.
+- **source-to-audio.csv** lists how many recordings use each written entry. Use it to check which recordings a change in a lesson, story or flashcard source may affect.
+- **shared-audio.csv** identifies identical recording bytes with multiple inventory entries. Read shared evidence together and record each decision against its own use in the original worksheet.
+
+The frozen `59d75f2` rehearsal links 3,419 audio entries to 952 written entries. Of the audio entries, 702 have no locale in the inventory. One audio digest has two uses. The current browser tutor revision `4943f16` changed six geometry lesson records linked to 22 unchanged recordings. These are relationships between items and files. The review still needs evidence about authorship, original rendering inputs, permitted uses and attribution.
+
 ### Prepare the dependency evidence for review
 
 Use the same private inventory, retained summary and frozen rehearsal to prepare a companion packet. The command checks all four downloads and verifies the indexed notice bytes directly in the AAB.

@@ -17,6 +17,30 @@ native = review.native
 
 
 class Review(unittest.TestCase):
+    def test_audio_links_preserve_each_use_and_reject_stale_sources(self):
+        links = import_module('prepare-audio-rights-links').link_audio
+        clip = native.digest(b'audio')
+        text = native.digest(b'words')
+        source = ('reading','books.json#example/en')
+        card = ('card','first-card-audio.js#es/example')
+        narration = ('tracks','assets/lesson-voices/example.mp3')
+        items = {narration:('Robin',clip),card:('example',clip),
+                 source:('Story',text),('classroom source','flashcards.js'):('cards',text)}
+        track = (*narration,clip,'part-0','Robin','en-GB',text,*source)
+        audio, writing, shared = links(items,[list(track)])
+        self.assertEqual(len(audio),2)
+        self.assertEqual({row[:2] for row in writing}, {source,('classroom source','flashcards.js')})
+        self.assertEqual({row[2:4] for row in shared},{narration,card})
+        self.assertTrue(all(row[0:2] == (clip,2) for row in shared))
+        with self.assertRaisesRegex(ValueError,'no written-source link'):
+            links(items,[])
+        with self.assertRaisesRegex(ValueError,'Audio link differs'):
+            links(items,[track,track])
+        with self.assertRaisesRegex(ValueError,'Audio link differs'):
+            links(items,[(*narration,text,*track[3:])])
+        with self.assertRaisesRegex(ValueError,'Written source is missing'):
+            links(items,[(*track[:-1],'books.json#other/en')])
+
     def test_full_item_coverage(self):
         items = list(review.classroom_items())
         counts = review.Counter(x[0] for x in items)
