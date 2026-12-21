@@ -1765,6 +1765,59 @@ function lessonChoiceQuestion(lesson,input,last) {
   }
 }
 
+function tentativeReply(input, includeThink = false) {
+  const words = input.trim().toLowerCase().replaceAll('’',"'").replace(/\s+/g,' ');
+  if (/[?？؟]/.test(input)) return {asking:true};
+  if ((includeThink && /^i think\b/.test(words)) ||
+      /^(?:(?:could|might|can|would) (?:it|that|the answer) be|is (?:it|that|the answer)|do you think|what if)\b/.test(words) ||
+      /\b(?:maybe|perhaps|i (?:guess|suppose)|i(?:'m|m| am) (?:unsure|(?:just )?guessing)|(?:not|wasn't) (?:quite |really )?sure|i (?:do not|don'?t) know)\b/.test(words)) {
+    return {uncertain:true};
+  }
+}
+
+function methodContinuation(coach, last) {
+  const method = coach?.method;
+  if (!method || !last) return;
+  const clue = method.clue + ' ' + method.prompt;
+  if (last === 'That choice fits. ' + method.prompt || last === clue) {
+    return {method,clue,reason:method.reason + ' ' + coach.reason + ' ' + coach.extend};
+  }
+  const startClue = 'Start with the method. ' + clue;
+  if (last === method.prompt || last === startClue) return {method,clue:startClue,reason:method.reason,standalone:true};
+  const transfer = coach.transferMethod;
+  if (!transfer) return;
+  const step = coach.reasoningStep;
+  const reasoningClue = step && step.clue + ' ' + step.prompt;
+  if (step && (last === 'Let’s test the reasoning. ' + step.prompt || last === reasoningClue)) {
+    return {method:step,clue:reasoningClue,reason:step.reason + ' ' + transfer.prompt};
+  }
+  const transferClue = transfer.clue + ' ' + transfer.prompt;
+  if (last === 'That result matches. ' + transfer.prompt || last === transferClue ||
+      (step && last === step.reason + ' ' + transfer.prompt)) {
+    return {method:transfer,clue:transferClue,reason:transfer.reason + ' ' + transfer.countercheck};
+  }
+}
+
+function methodContinuationReply(round, question, mode) {
+  const canonical = input => input.normalize('NFKC').toLowerCase().trim().replace(/\s+/g,' ');
+  const clean = input => canonical(input).replace(/[.?!؟]+$/,'');
+  const text = canonical(question);
+  const labels = [round.method.answer,round.method.alternative];
+  const submittedQuestion = labels.find(label => label.endsWith('?') && text === 'i choose ' + canonical(label));
+  const choice = submittedQuestion || labels.find(label => clean(label) === clean(question)
+    .replace(/^(?:i choose|i got|my answer is|the answer is) /,''));
+  if (mode === 'hint') return round.clue;
+  if (choice) {
+    if (choice === round.method.answer && (submittedQuestion || !tentativeReply(question,true))) return round.reason;
+    return round.clue;
+  }
+  const proposed = clean(question).replace(/^(?:is it|could it be|would it be|i think|i guess|maybe|perhaps|what about|how about) /,'');
+  const options = proposed.split(/\s+or\s+/);
+  if (options.length <= 2 && options.every(option=>labels.some(label=>clean(label) === option))) return round.clue;
+  if (directAnswerRequest.test(text) || asksForHint(text) || nextHintRequest.test(text) ||
+      /^(?:hint|help|clue|are you sure|what(?:'s| is) the (?:answer|solution))$/.test(clean(question))) return round.clue;
+}
+
 function writtenReply(selected, question, mode, language, previous, teacher) {
   const coach = selected.coach;
   if (language && !/^english$/i.test(language)) return;
@@ -1775,6 +1828,14 @@ function writtenReply(selected, question, mode, language, previous, teacher) {
   }
   const lineReply = fractionLineReply(selected,question,mode,previous,teacher);
   if (lineReply) return lineReply;
+  const round = mode !== 'challenge' && methodContinuation(coach,previous?.answer);
+  if (round) {
+    const step = methodContinuationReply(round,question,mode);
+    if (step) return step;
+  }
+  if (mode !== 'hint' && mode !== 'challenge' && coach?.transferMethod &&
+      previous?.answer === coach.transferMethod.reason + ' ' + coach.transferMethod.countercheck &&
+      /^compare my working[.!?]*$/i.test(question.trim())) return coach.worked;
   if (mode === 'hint') {
     const algebraHint = algebraTurn(selected,question,false,previous?.answer,true);
     if (algebraHint) return algebraHint.text;
@@ -1841,14 +1902,7 @@ function writtenReply(selected, question, mode, language, previous, teacher) {
   if (second) return second;
   const reading = mode !== 'challenge' && mode !== 'hint' && readingTurn(coach,previous?.answer,question);
   if (reading) return reading;
-  // A direct API caller can follow the same reasoning check as the classroom.
-  if (coach.method && mode !== 'challenge') {
-    const m = coach.method;
-    if (previous?.answer === 'That choice fits. ' + m.prompt || previous?.answer === m.clue + ' ' + m.prompt) {
-      if (mode !== 'hint' && attempt === clean(m.answer)) return m.reason + ' ' + coach.reason + ' ' + coach.extend;
-      return m.clue + ' ' + m.prompt;
-    }
-  }
+  if (round && !round.standalone) return round.clue;
   const binary = [coach.answer, ...Object.keys(coach.retry)].every(value => /^[01]{4}$/.test(value));
   if (binary && mode !== 'hint') {
     const sum = attempt.match(/^([01]{4}) *\+ *([01]{4}) *= *([01]{4,5})$/);
@@ -2317,6 +2371,7 @@ writtenReply.lessonInquiry = lessonInquiry;
 writtenReply.tableReading = tableReading;
 writtenReply.algebraTurn = algebraTurn;
 writtenReply.lessonChoiceQuestion = lessonChoiceQuestion;
+writtenReply.tentativeReply = tentativeReply;
 writtenReply.practiceHint = practiceHint;
 writtenReply.asksForHint = asksForHint;
 writtenReply.hintQuestion = hintQuestion;

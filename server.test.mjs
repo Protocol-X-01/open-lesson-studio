@@ -841,6 +841,41 @@ test('all pathway hints, answers and transfer tasks use written feedback without
   assert.equal(calls.length,0);
 });
 
+test('tentative method replies and transfer reasoning stay in the written lesson with an upstream model configured', async t => {
+  const {post,calls} = await setup(t);
+  const {courses} = await readLibrary();
+  for (const course of courses.filter(course=>course.path)) {
+    for (const [index,{coach}] of course.lessons.entries()) {
+      const ask = async (question,answer,mode='auto')=>{
+        const response = await post({...input,subject:'course/'+course.id+'/'+index,question,mode,
+          previous:{question:coach.answer,answer}});
+        assert.equal(response.status,200,course.id);
+        const result = await response.json();
+        assert.equal(result.source,'lesson',question);
+        return result.answer;
+      };
+      const draft = coach.method.answer.replace(/[.?!]+$/,'')+'?';
+      assert.equal(await ask(draft,'That choice fits. '+coach.method.prompt),coach.method.clue+' '+coach.method.prompt);
+      const method = coach.transferMethod;
+      if (!method) continue;
+      const transfer = 'That result matches. '+method.prompt;
+      const clue = await ask('What is the answer?',transfer);
+      assert.equal(clue,method.clue+' '+method.prompt);
+      const reason = await ask('I choose '+method.answer,clue,'check');
+      assert.equal(reason,method.reason+' '+method.countercheck);
+      assert.equal(await ask('Compare my working',reason),coach.worked);
+      const step = coach.reasoningStep;
+      if (!step) continue;
+      const reasoning = 'Let’s test the reasoning. '+step.prompt;
+      const rethink = await ask('Is it '+step.answer.replace(/[.?!]+$/,'')+'?',reasoning);
+      assert.equal(rethink,step.clue+' '+step.prompt);
+      assert.equal(await ask(step.answer,rethink),step.reason+' '+method.prompt);
+      assert.equal(await ask('What is the answer?',step.reason+' '+method.prompt),clue);
+    }
+  }
+  assert.equal(calls.length,0);
+});
+
 test('a different problem, language or transfer context cannot be graded as the original task', async t => {
   const {post,calls} = await setup(t);
   const course = (await readLibrary()).courses.find(c => c.id === 'us-ks2-mathematics');

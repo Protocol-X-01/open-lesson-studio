@@ -933,6 +933,8 @@
   }
   function currentLessonInquiry(input) {
     if (!context || mode.value === 'challenge' || id('study-language').value.trim()) return;
+    // A proposed on-screen choice belongs to the open reasoning round.
+    if (methodRound && !topicChoices && tentativeReply(input,true) && proposedMethodChoice(input)) return;
     const last = lessonInquiryState?.text ?? answer.textContent;
     const {practiceHint,lessonInquiry,tableReading,algebraTurn,lessonChoiceQuestion} = window.studioWrittenReply;
     const lesson = material();
@@ -1331,20 +1333,17 @@
     };
     return {choice:[choice[0],respond],because:true};
   }
-  function tentativeReply(input) {
-    const words = input.trim().toLowerCase().replaceAll('’',"'").replace(/\s+/g,' ');
-    // Callers handle explicit requests (such as “hint?”) separately.
-    if (/[?？؟]/.test(input)) return {asking:true};
-    // Speech transcripts may lack punctuation. Check both the proposed
-    // choice and the reason before treating either as a committed reply.
-    if (/^(?:(?:could|might|can|would) (?:it|that|the answer) be|is (?:it|that|the answer)|do you think|what if)\b/.test(words) ||
-        /\b(?:maybe|perhaps|i (?:guess|suppose)|i(?:'m|m| am) (?:unsure|(?:just )?guessing)|(?:not|wasn't) (?:quite |really )?sure|i (?:do not|don'?t) know)\b/.test(words))
-      return {uncertain:true};
+  const tentativeReply = (input, includeThink) => window.studioWrittenReply.tentativeReply(input,includeThink);
+  function proposedMethodChoice(input, selection = methodSelection(input)) {
+    if (selection.choice) return selection.choice;
+    const proposal = input.replace(/^(?:(?:is|could|would) it (?:be )?|maybe |perhaps )/i,'');
+    if (proposal !== input) return methodSelection(proposal).choice;
   }
   function resolveReply(input, pair = readingPair(input)) {
     if (methodRound && !topicChoices) {
       if (pair?.discussion) return readingReason(input,pair) || {asking:true};
-      if (!methodRound.hunt && !methodRound.claim && !methodRound.prediction && !methodRound.parent) {
+      const ordinary = !methodRound.hunt && !methodRound.claim && !methodRound.prediction && !methodRound.parent;
+      if (ordinary) {
         // The learner can withdraw an earlier choice. Only the complete
         // replacement can select a method. Never grade a mixed explanation.
         const revision = input.trim().match(/(?:^|[.!?;]\s+)(?:actually|i meant|on second thought)[,:]?\s+(.+)$/i) ||
@@ -1358,10 +1357,10 @@
           return choice && [answer,alternative].includes(choice[0]) ? {choice} : {revision:true};
         }
       }
-      const tentative = tentativeReply(input);
+      const tentative = tentativeReply(input,ordinary);
       if (tentative) {
-        const {text} = methodSelection(input);
-        const request = methodRequest(text,input);
+        const selection = methodSelection(input);
+        const request = !proposedMethodChoice(input,selection) && methodRequest(selection.text,input);
         if (request) return {request};
         // Survey options are themselves questions. Require an explicit choice
         // before accepting a quoted question as the learner’s answer.

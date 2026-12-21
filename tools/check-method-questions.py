@@ -51,8 +51,10 @@ with sync_playwright() as pw:
           // Keep the baseline reproducible, with both option orders represented.
           Math.random=()=>counts.rounds%2 ? .1 : .9;
           const check=(ok,msg)=>{if(!ok) throw Error([course.id,i,key,msg,board()].join(' / '))};
-          for(const input of ['first?', 'second?', 'Maybe the first one', 'I am guessing because I lost track',
-                              step.answer+' because I am not sure',step.alternative+' because I guess so','I am not sure']){
+          const probes = ['first?', 'second?', 'Maybe the first one', 'I am guessing because I lost track',
+                          step.answer+' because I am not sure',step.alternative+' because I guess so','I am not sure'];
+          if(['method','original','figure','transfer','reasoning'].includes(key)) probes.push('I think '+step.answer);
+          for(const input of probes){
             studioReview.restore({version:1,records:{}});
             studioLibrary.openCourse(course,i);
             const claim=['prediction','evidence','claim'].includes(key);
@@ -104,7 +106,7 @@ with sync_playwright() as pw:
             if(!measure){
               check(!preview?.choice && (preview?.asking||preview?.uncertain),'preview '+input);
               check(before===snapshot() && order().join('|')===choices.join('|'),'changed '+input);
-              check(board().includes('before you decide') && board().includes(step.prompt||step.claim),'lost task');
+              check(board().includes('before you decide') && board().includes(key==='claim'?step.claim:step.prompt||step.claim),'lost task');
               check(!step.reason || !board().includes(step.reason),'revealed answer');
               check(document.documentElement.scrollWidth<=innerWidth,'overflow');
               await submit(choices[0]===step.answer?'first':'second');
@@ -118,16 +120,18 @@ with sync_playwright() as pw:
     }""", args.measure)
     print(result, flush=True)
     assert not errors, errors
-    expected = page.evaluate('''() => schoolLibrary.courses.filter(course => course.path)
-      .flatMap(course => course.lessons).reduce((total, {coach}) => {
+    expected, ordinary = page.evaluate('''() => schoolLibrary.courses.filter(course => course.path)
+      .flatMap(course => course.lessons).reduce(([total,ordinary], {coach}) => {
         const prediction = coach.discussion?.prediction;
         const hunt = coach.reading?.hunt;
-        return total + 2 * Number(Boolean(coach.method)) +
-          [coach.figureStep, coach.transferMethod, coach.reasoningStep, coach.discussion?.test,
-           prediction, prediction?.evidence, hunt, hunt?.why].filter(Boolean).length;
-      }, 0)''')
+        const ordinaryLessonRounds = 2 * Number(Boolean(coach.method)) +
+          [coach.figureStep, coach.transferMethod, coach.reasoningStep].filter(Boolean).length;
+        return [total + ordinaryLessonRounds +
+          [coach.discussion?.test, prediction, prediction?.evidence, hunt, hunt?.why].filter(Boolean).length,
+          ordinary + ordinaryLessonRounds];
+      }, [0,0])''')
     assert result['teachers'] == 8 and result['rounds'] == expected
-    assert result['questions'] == 6 * expected
+    assert result['questions'] == 6 * expected + ordinary
     if not args.measure:
         assert result['clues'] == expected
     browser.close()

@@ -35,6 +35,19 @@ Seven of eight baseline corrections were wrong or contradictory. The remaining o
 
 Run `node tools/teaching-benchmark.mjs` from the project root to capture the current cases. The browser checks in `tools/check-pathways.py` cover both incorrect choices, successful correction, new practice, hidden solutions and retry reset in every pathway lesson. Use `node --test test.mjs profiles.test.mjs server.test.mjs` for the server and content checks.
 
+### Keep the reasoning question open
+
+The written tutor now keeps tentative method choices open across 168 original questions and 51 transfer checks. A typed or transcribed “I think …” or a choice framed as a question asks the learner to compare the options before choosing, without changing their review schedule. When a displayed option is worded as a question, “I choose” followed by the full option makes the decision explicit. The transfer route gives a clue tied to the current reasoning step, and **Compare my working** opens the worked example after the learner checks their method.
+
+The `a3e0eb1` baseline disclosed a method explanation on 495 of 504 synthetic tentative prompts in original questions. It returned no written response on 251 of 306 sampled transfer follow-ups. The updated written tutor withheld the explanation on all 504 tentative prompts and returned authored feedback on all 306 transfer follow-ups. A loopback API check with an upstream model fixture configured also exercised original and transfer choices, including a tentative reply during the additional reasoning step, with zero model requests. These counts cover synthetic prompts and response handling.
+
+Each extracted browser download passed 4,198 tentative prompts across 623 rounds and all eight teachers at 320 CSS pixels. The rehearsals preserved choice order and review dates during hesitation and accepted the subsequent deliberate choice. All 249 Node tests passed. Transcript tests used supplied text. Independent learner review and physical-device testing remain pending for this build.
+
+| Browser download | SHA-256 |
+| --- | --- |
+| `Open-Lesson-Studio-offline.zip` | `5c7a0d7cf6380b115b3067250db302387154e22abb75af4b878d5ab4c35b3382` |
+| `Spoken-Classroom.zip` | `34c6c76e74ecc1fcac75f4af4bde9d0fa884ced5b72f4d7c03216247a6cf0ba2` |
+
 ## Remaining risks
 
 Written feedback recognises the selected lesson's task, short requests and exact choices with common English phrasing. Learners can still receive unreliable generated replies to unfamiliar wording, explanations, translations and unrelated questions. A question mark and a length limit cannot establish correctness. Test held-out paraphrases, incorrect reasoning with a correct result, alternative valid methods and follow-ups about new problems before widening use. Independent educators should review the content. Learners need delayed review and evaluation with appropriate consent before any claim of improved retention.

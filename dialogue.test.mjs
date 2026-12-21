@@ -386,10 +386,11 @@ test('a correct first choice needs a reason before the explanation, including on
     const ask = (question,answer=first) => reply(lesson,question,'auto',null,{answer});
     const clue = m.clue+' '+m.prompt;
     const explanation = m.reason+' '+c.reason+' '+c.extend;
+    const choice = m.answer.endsWith('?') ? 'I choose '+m.answer : m.answer;
     assert.equal(ask(m.alternative),clue,lesson.title);
     assert.equal(ask('Are you sure?'),clue,lesson.title);
-    assert.equal(ask(m.answer),explanation,lesson.title);
-    assert.equal(ask(m.answer,clue),explanation,lesson.title);
+    assert.equal(ask(choice),explanation,lesson.title);
+    assert.equal(ask(choice,clue),explanation,lesson.title);
     assert.equal(ask('I disagree!',explanation),c.selfCheck);
     assert.equal(ask('I don’t agree.',c.selfCheck),m.prompt);
     assert.notEqual(ask('I disagree with your other lesson.',explanation),c.selfCheck);
@@ -398,6 +399,33 @@ test('a correct first choice needs a reason before the explanation, including on
       for (const question of ['I disagree.', 'Are you sure?', 'That doesn’t make sense.']) {
         assert.equal(ask(question,previous),c.rethink[wrong]);
         assert.notEqual(ask(question,previous+'!'),c.rethink[wrong]);
+      }
+    }
+  }
+});
+
+test('written method rounds wait for a committed choice and keep the new problem in scope', () => {
+  for (const lesson of lessons) {
+    const {coach} = lesson;
+    for (const [method,prior] of [[coach.method,'That choice fits. '], [coach.transferMethod,'That result matches. ']]) {
+      if (!method) continue;
+      const ask = (question,answer=prior+method.prompt,mode='auto')=>reply(lesson,question,mode,null,{answer});
+      const clue = method.clue+' '+method.prompt;
+      const option = method.answer.replace(/[.?!]+$/,'');
+      for (const guess of [option+'?',option+'？',option+'؟','Is it '+option+'?', 'I think '+method.answer,
+        'Maybe '+method.answer,method.answer+' or '+method.alternative,'What is the answer?','Just tell me the answer.']) {
+        assert.equal(ask(guess),clue,`${lesson.title} · ${guess}`);
+      }
+      const choice = 'I choose '+method.answer;
+      assert.equal(ask(choice,clue,'hint'),clue,lesson.title);
+      if (method === coach.transferMethod) {
+        const explanation = method.reason+' '+method.countercheck;
+        assert.equal(ask(choice,clue),explanation,lesson.title);
+        assert.equal(ask('Compare my working',explanation),coach.worked,lesson.title);
+      } else {
+        assert.equal(ask(choice,method.prompt),method.reason,lesson.title);
+        const methodClue = ask('What is the answer?',method.prompt);
+        assert.equal(ask(choice,methodClue),method.reason,lesson.title);
       }
     }
   }
