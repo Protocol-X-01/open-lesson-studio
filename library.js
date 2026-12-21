@@ -1170,6 +1170,7 @@
   }
 
   const figurePlots = new WeakMap();
+  let graphAnnouncementTimer;
 
   function renderNumberLine(figure, panel, interactive) {
     const line = document.createElement('div');
@@ -1761,8 +1762,6 @@
       controls.setAttribute('aria-label','Trace a reading');
       const reading = document.createElement('p');
       reading.className = 'figure-reading';
-      reading.setAttribute('role','status');
-      reading.setAttribute('aria-atomic','true');
       const readPoint = ([a,b]) => `Read across to ${a} (${figure.columns[0]}), then up to ${b} (${figure.columns[1]}).`;
       const buttons = figure.rows.map(([a,b],index) => {
         const button = document.createElement('button');
@@ -1772,6 +1771,13 @@
         button.addEventListener('click',()=> {
           state.selected = index;
           trace();
+          const announcement = id('graph-announcement');
+          announcement.textContent = '';
+          clearTimeout(graphAnnouncementTimer);
+          // Let TalkBack finish the button feedback before announcing the new reading.
+          graphAnnouncementTimer = setTimeout(() => {
+            if (reading.getClientRects().length) announcement.textContent = reading.textContent;
+          }, 900);
         });
         controls.append(button);
         return button;

@@ -1086,6 +1086,9 @@ dialog button { min-width:0; max-width:100%; overflow-wrap:anywhere }
 .figure-plot-controls{display:flex;flex-wrap:wrap;gap:.5rem;margin-block:.5rem}
 .figure-plot-controls button,.lesson-figure button[aria-expanded]{min-height:44px;color:var(--ink)}
 .figure-plot-controls [aria-pressed="true"]{background:var(--forest);color:white}
+#graph-announcement {
+  position: fixed; inset: 0 auto auto 0; width: 1px; height: 1px; overflow: hidden;
+}
 #measurement-model{max-width:28rem;margin-block:1rem;padding:1rem;border:1px solid var(--line);border-radius:1rem}
 #measurement-title{margin-top:0}
 #measurement-diagram{max-width:22rem;margin-block:1rem}
@@ -1932,6 +1935,7 @@ dialog button { min-width:0; max-width:100%; overflow-wrap:anywhere }
   </head>
   <body>
     <a class="skip" href="#classroom">Skip to lesson</a>
+    <div id="graph-announcement" role="status" aria-live="polite" aria-atomic="true"></div>
     <header class="mast">
       <div class="wrap mast-inner">
         <span class="wordmark">
@@ -8835,6 +8839,7 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
   }
 
   const figurePlots = new WeakMap();
+  let graphAnnouncementTimer;
 
   function renderNumberLine(figure, panel, interactive) {
     const line = document.createElement('div');
@@ -9426,8 +9431,6 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
       controls.setAttribute('aria-label','Trace a reading');
       const reading = document.createElement('p');
       reading.className = 'figure-reading';
-      reading.setAttribute('role','status');
-      reading.setAttribute('aria-atomic','true');
       const readPoint = ([a,b]) => `Read across to ${a} (${figure.columns[0]}), then up to ${b} (${figure.columns[1]}).`;
       const buttons = figure.rows.map(([a,b],index) => {
         const button = document.createElement('button');
@@ -9437,6 +9440,13 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
         button.addEventListener('click',()=> {
           state.selected = index;
           trace();
+          const announcement = id('graph-announcement');
+          announcement.textContent = '';
+          clearTimeout(graphAnnouncementTimer);
+          // Let TalkBack finish the button feedback before announcing the new reading.
+          graphAnnouncementTimer = setTimeout(() => {
+            if (reading.getClientRects().length) announcement.textContent = reading.textContent;
+          }, 900);
         });
         controls.append(button);
         return button;
