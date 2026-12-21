@@ -28,6 +28,8 @@ In both downloads Orca announced the descriptions of the rotated tiles and of th
 
 ## Independent transfer tasks
 
+The [primary geometry pilot](primary-geometry-pilot.md) provides printable baseline, immediate and delayed cards for all six lessons, with a separate [observer key](primary-geometry-observer-key.md).
+
 Offer the learner one of the following tasks after the lesson, then another task of the same kind on a later day. Record the first choice, the explanation, and any clue given. Invite a drawing, spoken explanation or written reason. Separate an independent solution from one reached after a clue.
 
 - **England.** Present a rectangle with unequal adjacent sides turned through a quarter turn, beside a square also turned through a quarter turn. Ask which shapes are rectangles and how the learner knows. On another sheet, draw a horizontal mirror line on squared paper with marks at different positions above it. Ask the learner to reflect them and check each with a fold.

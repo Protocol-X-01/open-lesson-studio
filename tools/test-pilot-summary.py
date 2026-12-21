@@ -53,6 +53,15 @@ def probability_session(code, route, slot, cards):
     return rows
 
 
+def geometry_session(code, route, slot, cards):
+    rows = session(code, route, slot, cards)
+    for row in rows:
+        row['build'] = 'abfc0f90eaf79975ba26334da3c6d0ba17862509'
+        if row['phase'] != 'immediate':
+            row['access_barrier'] = 'no'
+    return rows
+
+
 class PilotSummaryTest(unittest.TestCase):
     def parse(self,rows,protocol='matter',*,fields=None):
         if fields is None:
@@ -92,12 +101,12 @@ class PilotSummaryTest(unittest.TestCase):
         self.assertNotIn('T001',str(groups))
 
     def test_each_route_covers_three_card_rotations(self):
-        for protocol in ('matter','maths','physics','computing','probability'):
+        for protocol in ('matter','maths','physics','computing','probability','geometry'):
             with self.subTest(protocol=protocol):
                 rows = []
                 routes = sorted(pilot.PROTOCOLS[protocol][0])
                 make_session = {'physics': physics_session, 'computing': computing_session,
-                                'probability': probability_session}.get(protocol,session)
+                                'probability': probability_session, 'geometry': geometry_session}.get(protocol,session)
                 for route_number, route in enumerate(routes):
                     for slot, cards in enumerate(pilot.CARDS,1):
                         rows.extend(make_session(f'T{3*route_number+slot:03d}',route,slot,cards))
@@ -144,6 +153,22 @@ class PilotSummaryTest(unittest.TestCase):
         recorded[0]['build'] = recorded[0]['build'][:7]
         with self.assertRaisesRegex(ValueError,'classroom revision hash'):
             self.parse(recorded,'probability')
+
+    def test_geometry_requires_reasoning_and_keeps_missed_visits(self):
+        measured = geometry_session('T001','protractor',1,'ABC')
+        measured[0]['reason'] = 'partial'
+        measured[2].update(days='',status='missed',claim='',reason='',support='',
+                           intervening_practice='unknown',access_barrier='yes')
+        prompted = geometry_session('T002','protractor',2,'BCA')
+        prompted[1]['support'] = 'prompted'
+        group, = pilot.summarize(self.parse(measured+prompted,'geometry'),'geometry')
+        self.assertEqual(group['paired_with_before']['immediate']['transitions'],
+                         {'not_met_to_met':1,'excluded':1})
+        self.assertEqual(group['phases']['delayed']['status'],{'missed':1,'done':1})
+        self.assertEqual(group['phases']['delayed']['access_barrier'],{'yes':1,'no':1})
+        measured[0]['build'] = measured[0]['build'][:7]
+        with self.assertRaisesRegex(ValueError,'classroom revision hash'):
+            self.parse(measured,'geometry')
 
     def test_physics_tracks_separate_skills_in_independent_pairs(self):
         observed = physics_session('T001','circuits',1,'ABC')
