@@ -2970,6 +2970,16 @@
       }
     }
     const saved = pauseExperiment();
+    const prior = followup.checked ? previous : undefined;
+    const language = id('study-language').value.trim() || undefined;
+    const line = context?.subject.startsWith('course/') && (!language || /^english$/i.test(language)) &&
+      window.studioWrittenReply.fractionLine(material(),input,mode.value,prior,name());
+    if (line) {
+      question.value = '';
+      present(input,{answer:line,source:'lesson'});
+      offerExperiment(saved);
+      return;
+    }
     const {hintQuestion,asksForHint} = window.studioWrittenReply;
     const hintTopic = ['auto','hint'].includes(mode.value) && hintQuestion(input);
     const helpMode = mode.value === 'auto' && (hintTopic || asksForHint(input)) ? 'hint' : mode.value;
@@ -2990,8 +3000,6 @@
       }
     }
     const subject = questionSubject(saved,input);
-    const prior = followup.checked ? previous : undefined;
-    const language = id('study-language').value.trim() || undefined;
     if ((!context || subject === 'Independent question') && helpMode === 'auto' && (!language || /^english$/i.test(language))) {
       const reading = window.studioReadingGuide.respond(input,answer.textContent,name());
       if (reading) return answerReading(input,reading,saved);

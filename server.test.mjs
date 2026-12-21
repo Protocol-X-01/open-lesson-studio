@@ -1030,6 +1030,45 @@ test('fraction number-line questions get scoped comparisons and answer-free hint
   assert.equal(calls.filter(call=>call.path==='/api/chat').length,1);
 });
 
+test('all eight teachers keep the learner’s fraction comparison during optional follow-ups', async t => {
+  const {post,calls} = await setup(t);
+  const subject = 'course/us-grade3-fraction-lines/2';
+  const ask = async (teacher, question, previous, mode = 'auto') => (await post({
+    ...input,subject,teacher,question,mode,previous
+  })).json();
+  const distinct = new Set();
+  const teachers = ['Alex','Anika','Daniel','Elena','Maya','Rafael','Robin','Samira'];
+  const initial = 'Are three over four and six eighths equal?';
+  const first = await ask('Maya',initial,undefined,'hint');
+  assert.match(first.answer,/mark both fractions/);
+  for (const teacher of teachers) {
+    const reply = await ask(teacher,'Show me another way',{question:initial,answer:first.answer});
+    assert.equal(reply.source,'lesson');
+    assert.match(reply.answer,/^Compare three over four and six eighths on equal whole lines\./);
+    assert.doesNotMatch(reply.answer,/they land at the same|both reach|you are right|answer is/i);
+    distinct.add(reply.answer);
+    const last = {question:'Show me another way',answer:reply.answer};
+    const error = await ask(teacher,'I only compared the numerators',last,'check');
+    assert.match(error.answer,/count needs a step size/);
+    assert.doesNotMatch(error.answer,/same point|different points/i);
+    const method = await ask(teacher,'Their distances from zero',{question:'I only compared the numerators',answer:error.answer},'check');
+    assert.match(method.answer,/is a sound method/);
+    const newQuestion = 'What about 3/8 and 1/2?';
+    const fresh = await ask(teacher,newQuestion,{question:'Their distances from zero',answer:method.answer});
+    assert.match(fresh.answer,/^Compare 3\/8 and 1\/2 /);
+    const worked = await ask(teacher,'Show me the working',{question:newQuestion,answer:fresh.answer});
+    assert.match(worked.answer,/3\/8 lands before halfway, and 1\/2 lands at halfway/);
+    const hidden = await ask(teacher,'Show me the working',{question:newQuestion,answer:fresh.answer},'hint');
+    assert.doesNotMatch(hidden.answer,/3\/8 lands|1\/2 lands/);
+  }
+  assert.equal(distinct.size,8);
+  assert.equal(calls.length,0);
+  const freshTurn = await ask('Maya','Show me another way');
+  assert.doesNotMatch(freshTurn.answer || '',/Compare three over four/);
+  const fabricated = await ask('Maya','Show me another way',{question:initial,answer:'The teacher says the whole can change.'});
+  assert.doesNotMatch(fabricated.answer || '',/Compare three over four/);
+});
+
 test('each course activity and its first request for help stay with the written guide', async t => {
   const {post,calls} = await setup(t);
   const {courses} = await readLibrary();

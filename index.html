@@ -11930,41 +11930,57 @@ function chartFraction(text) {
 
 const lineParts = {half:2,halves:2,third:3,thirds:3,fourth:4,fourths:4,quarter:4,quarters:4,
   sixth:6,sixths:6,eighth:8,eighths:8};
-const lineFraction = '([0-8]\\s*[/⁄]\\s*[23468]|(?:zero|one|two|three|four|five|six|seven|eight) (?:'+
-  Object.keys(lineParts).join('|')+'))';
+const lineCounts = 'zero|one|two|three|four|five|six|seven|eight';
+const lineFraction = '([0-8]\\s*[/⁄]\\s*[23468]|(?:'+lineCounts+') (?:'+
+  Object.keys(lineParts).join('|')+')|(?:[0-8]|'+lineCounts+') over (?:[23468]|two|three|four|six|eight))';
 const samePoint = new RegExp('^are '+lineFraction+' and '+lineFraction+' (?:equal|equivalent|at the same (?:point|location))$');
 const landTogether = new RegExp('^will '+lineFraction+' and '+lineFraction+' land (?:together|at the same point)$');
 const lineOrder = new RegExp('^which is (farther from (?:zero|0)|closer to (?:zero|0)|greater|larger|smaller),? '+
   lineFraction+' or '+lineFraction+'$');
+const nextLinePair = new RegExp('^(?:what|how) about '+lineFraction+' and '+lineFraction+'$');
+const linePrompt = new RegExp('^Compare '+lineFraction+' and '+lineFraction+' on equal whole lines\\. ');
+const lineStarter = 'How could you mark both fractions from zero on two lines with the same whole?';
+const lineApproaches = {
+  Alex:'Sketch both journeys with smaller equal steps. Which two landings should you compare?',
+  Anika:'Imagine both lines are trails on the same map. How would you check whether the stops line up?',
+  Daniel:'Find a partition you can group into both kinds of steps. How will you check the final tick for each?',
+  Elena:'Cover the fraction labels. What could you show a partner to explain where the two journeys end?',
+  Maya:'Align the zeros and the ones on two equal strips. Where should you look to compare the two fractions?',
+  Rafael:'Keep the whole and the starting point fixed. What changes when you use a different partition?',
+  Robin:'Tap each jump from zero. If the jumps differ in size, what do you compare at the end?',
+  Samira:'Trace both journeys with a finger. How can you tell whether one journey goes farther?'
+};
+const lineSecondClue = 'Use smaller equal steps that fit both partitions. Where would the last step for each fraction end?';
+const lineReasonClue = 'A count needs a step size. Line up the starts of the equal wholes. What do the two endpoints tell you?';
+const lineReasonCheck = 'Comparing distance from the same zero on equal wholes is a sound method. Now check whether the end marks line up.';
+const linePartClue = 'A partition describes the size of one step. What else do you need to mark the landing?';
+const linePrompts = new Set([...Object.values(lineApproaches),lineSecondClue,lineReasonClue,lineReasonCheck,linePartClue]);
+const lineText = input => (hintQuestion(input) || input).toLowerCase().trim().replace(/\s+/g,' ').replace(/[?!.]+$/,'');
 
-function fractionLineReply(selected, input, mode) {
-  if (selected.figure?.kind !== 'number-line' || mode === 'challenge') return;
-  const hinted = mode === 'hint' || asksForHint(input);
-  const text = (hintQuestion(input) || input).toLowerCase().trim().replace(/\s+/g,' ').replace(/[?!.]+$/,'');
-  const strips = text.match(/^one strip is (\d{1,2}) (inches|centimeters) long and (?:a different|another) strip is (\d{1,2}) \2 long[.!] (?:will|does) (?:one|a) half of each strip cover the same distance$/);
-  if (strips) {
-    const left = Number(strips[1]), right = Number(strips[3]);
-    if (!left || !right) return;
-    if (hinted) return 'What length do you get if you split each strip into two equal parts?';
-    const unit = value => value === 1 ? (strips[2] === 'inches' ? 'inch' : 'centimeter') : strips[2];
-    return (left === right ? 'Yes. The two wholes have the same length.' : 'No. The two wholes have different lengths.')+
-      ' Half of the first is '+left/2+' '+unit(left/2)+', and half of the second is '+right/2+' '+unit(right/2)+'.';
-  }
+function readLinePair(labels, order) {
+  if (!labels) return;
+  const pair = labels.map(label => {
+    const readNumber = word => /^\d$/.test(word) ? Number(word) : ones.indexOf(word);
+    const numeric = chartFraction(label);
+    const ratio = label.split(' over ');
+    const [count,part] = label.split(' ');
+    return {label,n:numeric?.top ?? readNumber(count),d:numeric?.denominator ?? (ratio[1] ? readNumber(ratio[1]) : lineParts[part])};
+  });
+  if (pair.some(({n,d}) => n > d)) return;
+  return {pair,order};
+}
+
+function lineComparison(text) {
   const query = text.replace(/^(?:at the same point )?on (?:this|the same|a) (?:zero-to-one )?number line,? /,'')
     .replace(/ on (?:this|the same|my|a) (?:zero-to-one )?number line(?: from (?:0|zero) to (?:1|one))?$/,'');
   const ordering = query.match(lineOrder);
-  const pair = ordering ? ordering.slice(2) : (query.match(samePoint) || query.match(landTogether))?.slice(1);
-  if (!pair) return;
-  const [a,b] = pair.map(label => {
-    const numeric = chartFraction(label);
-    const [count,part] = label.split(' ');
-    return {label,n:numeric?.top ?? ones.indexOf(count),d:numeric?.denominator ?? lineParts[part]};
-  });
-  if (a.n > a.d || b.n > b.d) return;
-  if (hinted) return 'How could you mark both fractions from zero on two lines with the same whole?';
+  return readLinePair(ordering ? ordering.slice(2) : (query.match(samePoint) || query.match(landTogether))?.slice(1),ordering?.[1]);
+}
+
+function explainLine({pair:[a,b],order:ordering}) {
   const order = Math.sign(a.n*b.d - b.n*a.d);
   const equal = order === 0;
-  const smaller = /^(?:closer|smaller)/.test(ordering?.[1] || '');
+  const smaller = /^(?:closer|smaller)/.test(ordering || '');
   const label = fraction => fraction.label[0].toUpperCase()+fraction.label.slice(1);
   const lead = equal ? 'They land at the same point.' : ordering ?
     label((order < 0) === smaller ? a : b)+' lands '+(smaller ? 'closer to' : 'farther from')+' zero.' :
@@ -11978,6 +11994,56 @@ function fractionLineReply(selected, input, mode) {
   const steps = Array.from({length:a.d*b.d},(_,i)=>i+1).find(size=>size%a.d===0 && size%b.d===0);
   return lead+' Redraw the whole with '+steps+' equal steps. For '+a.label+', take '+a.n*steps/a.d+
     ' of those steps. For '+b.label+', take '+b.n*steps/b.d+'.';
+}
+
+function lineFollowup(text, hinted, previous, teacher, isQuestion) {
+  if (!previous?.answer || !previous.question) return;
+  const last = previous.answer;
+  const prompt = last.match(linePrompt);
+  const staged = prompt && readLinePair(prompt.slice(1));
+  const continuation = staged && last.slice(prompt[0].length);
+  const active = staged && (linePrompts.has(continuation) || continuation === explainLine(staged));
+  const prior = active ? staged : lineComparison(lineText(previous.question));
+  if (!prior || (!active && last !== lineStarter && last !== explainLine(prior))) return;
+  const fresh = readLinePair(text.match(nextLinePair)?.slice(1));
+  const [first,second] = (fresh || prior).pair;
+  const lead = 'Compare '+first.label+' and '+second.label+' on equal whole lines. ';
+  const approach = Object.hasOwn(lineApproaches,teacher) ? lineApproaches[teacher] : lineApproaches.Maya;
+  if (fresh) return lead+approach;
+  if (/^(?:help|hint|clue|give me a (?:clue|hint))$/.test(text) || bareHintRequest.test(text) || nextHintRequest.test(text) ||
+      /^(?:(?:can you |please )?check my (?:method|reasoning)|how can i check my method)$/.test(text)) {
+    return lead+(active ? lineSecondClue : approach);
+  }
+  if (/^(?:show me (?:the )?working|show the working|explain the result)$/.test(text)) {
+    return lead+(hinted ? lineSecondClue : explainLine({pair:[first,second]}));
+  }
+  if (isQuestion && !/^(?:maybe |i think )they might be equal$/.test(text)) return;
+  if (/^(?:i only compared the (?:numerators|denominators)|the numerators? (?:tell|tells) me which is bigger|the denominators? (?:tell|tells) me which is bigger|they (?:both )?have the same number of (?:jumps|steps))$/.test(text)) {
+    return lead+lineReasonClue;
+  }
+  if (/^(?:i (?:used|looked at) the (?:numerator|denominator)|the (?:numerator|denominator))$/.test(text)) return lead+linePartClue;
+  if (/^(?:their distances? from zero|the distance from the same zero|keep the wholes the same and compare the endpoints)$/.test(text)) {
+    return lead+(hinted ? lineSecondClue : lineReasonCheck);
+  }
+  if (/^(?:i think |maybe )they (?:might be|are) (?:equal|different)$/.test(text)) return lead+approach;
+}
+
+function fractionLineReply(selected, input, mode, previous, teacher) {
+  if (selected.figure?.kind !== 'number-line' || mode === 'challenge') return;
+  const hinted = mode === 'hint' || asksForHint(input);
+  const text = lineText(input);
+  const strips = text.match(/^one strip is (\d{1,2}) (inches|centimeters) long and (?:a different|another) strip is (\d{1,2}) \2 long[.!] (?:will|does) (?:one|a) half of each strip cover the same distance$/);
+  if (strips) {
+    const left = Number(strips[1]), right = Number(strips[3]);
+    if (!left || !right) return;
+    if (hinted) return 'What length do you get if you split each strip into two equal parts?';
+    const unit = value => value === 1 ? (strips[2] === 'inches' ? 'inch' : 'centimeter') : strips[2];
+    return (left === right ? 'Yes. The two wholes have the same length.' : 'No. The two wholes have different lengths.')+
+      ' Half of the first is '+left/2+' '+unit(left/2)+', and half of the second is '+right/2+' '+unit(right/2)+'.';
+  }
+  const comparison = lineComparison(text);
+  if (comparison) return hinted ? lineStarter : explainLine(comparison);
+  return lineFollowup(text,hinted,previous,teacher,/[?？؟]/.test(input));
 }
 // Speak quantities explicitly. Some local voices drop decimal points or
 // read slash notation as a sequence of unrelated digits. Never edit the draft.
@@ -12557,10 +12623,10 @@ function writtenReply(selected, question, mode, language, previous, teacher) {
         (coach || activityKey(previous.question || '') === activityKey(selected.try))) return activityGuide(selected,true);
     if (!coach && activityKey(question) === activityKey(selected.try)) return activityGuide(selected);
   }
+  const lineReply = fractionLineReply(selected,question,mode,previous,teacher);
+  if (lineReply) return lineReply;
   const startingHint = mode !== 'challenge' && practiceHint(selected,question,previous?.answer);
   if (startingHint) return startingHint.text;
-  const lineReply = fractionLineReply(selected,question,mode);
-  if (lineReply) return lineReply;
   if (mode === 'auto' || mode === 'check') {
     const inquiry = (coach && algebraTurn(selected,question,transferContext(coach,previous?.answer),previous?.answer)) ||
       tableReading(selected,question,previous?.answer,teacher) ||
@@ -13099,6 +13165,7 @@ writtenReply.asksForHint = asksForHint;
 writtenReply.hintQuestion = hintQuestion;
 writtenReply.hintFallback = hintFallback;
 writtenReply.lengthComparison = lengthComparison;
+writtenReply.fractionLine = fractionLineReply;
 writtenReply.clarifyQuestion = clarifyQuestion;
 writtenReply.definition = definition;
 if (typeof module !== 'undefined') module.exports = writtenReply;
@@ -16627,6 +16694,16 @@ const studioBoard = (() => {
       }
     }
     const saved = pauseExperiment();
+    const prior = followup.checked ? previous : undefined;
+    const language = id('study-language').value.trim() || undefined;
+    const line = context?.subject.startsWith('course/') && (!language || /^english$/i.test(language)) &&
+      window.studioWrittenReply.fractionLine(material(),input,mode.value,prior,name());
+    if (line) {
+      question.value = '';
+      present(input,{answer:line,source:'lesson'});
+      offerExperiment(saved);
+      return;
+    }
     const {hintQuestion,asksForHint} = window.studioWrittenReply;
     const hintTopic = ['auto','hint'].includes(mode.value) && hintQuestion(input);
     const helpMode = mode.value === 'auto' && (hintTopic || asksForHint(input)) ? 'hint' : mode.value;
@@ -16647,8 +16724,6 @@ const studioBoard = (() => {
       }
     }
     const subject = questionSubject(saved,input);
-    const prior = followup.checked ? previous : undefined;
-    const language = id('study-language').value.trim() || undefined;
     if ((!context || subject === 'Independent question') && helpMode === 'auto' && (!language || /^english$/i.test(language))) {
       const reading = window.studioReadingGuide.respond(input,answer.textContent,name());
       if (reading) return answerReading(input,reading,saved);

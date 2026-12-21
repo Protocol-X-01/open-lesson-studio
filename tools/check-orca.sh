@@ -250,6 +250,18 @@ with sync_playwright() as pw:
             expect(page.locator("#tutor-answer")).to_have_text(answer)
             wait_for_speech(answer, start)
             print(answer, flush=True)
+        page.locator("#use-previous").check()
+        page.fill("#tutor-question", "Show me another way")
+        start = len(announcements())
+        page.locator("#ask-tutor").focus()
+        wait_for_speech("Ask Maya", start)
+        start = len(announcements())
+        key("Return")
+        linked_hint = ("Compare 3/6 and 4/8 on equal whole lines. Align the zeros and the ones on two "
+                       "equal strips. Where should you look to compare the two fractions?")
+        expect(page.locator("#tutor-answer")).to_have_text(linked_hint)
+        wait_for_speech(linked_hint, start)
+        print(linked_hint, flush=True)
         draft = "I want to compare two other fractions."
         page.fill("#tutor-question", draft)
         page.locator("#stage-choose-teacher").focus()
