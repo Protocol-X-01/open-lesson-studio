@@ -42,6 +42,8 @@ The packaged local speech system transcribed two synthetic microphone questions.
 
 At `c9adf6c`, Orca said the coordinates and axis labels when the trace button received focus. Pressing Enter announced the pressed state and left the updated reading unannounced. At `c47dfcd`, the reading is a status update. In both rebuilt downloads, Orca announced the 20-minute, 15°C reading and the 40-minute, 20°C reading after Enter. The lesson graph and teacher board each kept focus on the selected trace button and exposed its pressed state.
 
+At `681073b`, TalkBack requested the updated reading after announcing the button in the installed 16 KB Android classroom. Orca repeated both graph checks in each download. [Traced readings with TalkBack](android/graph-announcement-681073b.md)
+
 The offline checks also passed the six keyboard lesson routes with all eight teacher approaches, both workbook sections, and the simulated Android tablet touch route. Both downloads reproduced byte for byte and retained all 2,232 recordings. All 249 Node tests passed. Run `TIME_GRAPH_ORCA=1 bash tools/check-orca.sh PATH_TO_EXTRACTED_HTML`. The [installed Android rehearsal](android/primary-data-c9adf6c.md) predates the status update. Android TalkBack and iOS VoiceOver still need device verification.
 
 | Browser download at `c47dfcd` | SHA-256 |

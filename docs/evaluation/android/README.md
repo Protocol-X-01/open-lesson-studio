@@ -1,5 +1,7 @@
 # Android rehearsals
 
+The `681073b` rehearsal captures the traced reading as a distinct TalkBack speech request and repeats both curricula’s delayed graph reviews in the installed classroom. [Traced readings with TalkBack](graph-announcement-681073b.md)
+
 The `2901e0b` rehearsal reproduces the unsigned packages and exercises delayed graph reviews in the installed offline classroom. It also records the early flashcard and story playback checks for the frozen browser downloads. [Graph reviews and mobile playback](graph-reviews-2901e0b.md)
 
 The `c9adf6c` rehearsal reproduces the unsigned packages and checks both primary graph courses, including Robin’s British and American follow-ups, on the installed offline classroom. [Primary data rehearsal](primary-data-c9adf6c.md)

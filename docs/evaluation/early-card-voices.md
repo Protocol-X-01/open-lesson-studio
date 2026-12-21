@@ -26,4 +26,6 @@ Both browser downloads from `c9adf6c` repeated the three early deck playback che
 
 The frozen `2901e0b` downloads repeated the early deck, story and continuation checks in the same five profiles while offline. Both downloads played the expected British and American recordings for all eight story teachers in the iPhone 15 portrait and Android tablet profiles. The other three profiles exercised Robin’s full story. [Package and device evidence](android/graph-reviews-2901e0b.md)
 
+Both `681073b` downloads passed the same checks. The installed Android classroom also played all three early decks and started, paused and resumed the selected regional story passage at portrait and landscape tablet viewports. [Current package and device evidence](android/graph-announcement-681073b.md)
+
 These browser tests exercise touch, layout and playback. Physical-device checks and a human pronunciation review are still open. [Playwright’s WebKit testing scope](https://playwright.dev/docs/browsers#webkit)
