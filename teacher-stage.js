@@ -97,7 +97,12 @@
     updateGreeting();
     opener.textContent = stage.hidden ? 'Talk to ' + teacher.name : 'Hide teacher view';
     if (introduce) {
-      showStage();
+      if (stage.hidden) showStage();
+      else {
+        placeStage(stage.previousElementSibling === schoolCourses);
+        byId('stage-name').focus();
+        perform('welcome');
+      }
       voice.toggle(teacher.name);
     }
     else if (!stage.hidden) {

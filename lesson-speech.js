@@ -435,7 +435,9 @@
       parts = parts.map(line => window.studioWrittenReply.speakBits(line,width));
     }
     const output = scope === 'review' ? status : button?.closest('.hero') ? id('hero-speech-status') : id(scope + '-speech-status');
-    const teacher = words('teacher-name');
+    const activeTeacher = words('teacher-name');
+    const teacher = button?.id === 'hear-tutor' && !feedback ?
+      id('tutor-answer').dataset.teacher || activeTeacher : activeTeacher;
     const voiceLocale = window.studioLocale.englishVoice(course);
     const recordings = Array.isArray(clip) ? clip : clip ? [{url:clip,teacher}] : [];
     if (!recordings.length && !local) {
@@ -507,7 +509,7 @@
         const audio = await session.context.decodeAudioData(bytes);
         if (playing !== session) return;
         announce();
-        await playBuffer(session,audio,passage.teacher === teacher);
+        await playBuffer(session,audio,passage.teacher === activeTeacher);
       }
       if (playing === session) { stopReading(); output.textContent = scope === 'review' ? 'Check the words before you confirm. You can also edit or try again.' : 'Finished reading.'; }
     } catch (error) {
@@ -527,7 +529,8 @@
       ? window.studioLibrary.tutorContext().subject.slice('course/'.length) +
         (pictureClip ? '/' + button.dataset.part : '') : '';
     const early = studioEarlyLessonAudio[path];
-    const teacher = words('teacher-name');
+    const teacher = kind === 'tutor' ?
+      id('tutor-answer').dataset.teacher || words('teacher-name') : words('teacher-name');
     const region = window.studioLocale.englishVoice();
     const defaultLocale = studioTeacherIntroductions[teacher]?.speech.default;
     const earlyVoice = region && region !== defaultLocale ? region+'/'+teacher : teacher;

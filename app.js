@@ -6,7 +6,7 @@
   document.addEventListener('studio:locale-change', () => renderLesson());
   const teacherNames = ['Maya', 'Daniel', 'Anika', 'Robin', 'Samira', 'Rafael', 'Alex', 'Elena'];
   const teacherDialog = byId('teacher-dialog');
-  const teacherPicker = byId('choose-teacher');
+  const teacherPickers = [byId('choose-teacher'), byId('stage-choose-teacher')];
   const teacherGrid = byId('teachers');
   const topics = byId('topics').querySelectorAll('[data-topic]');
   const subjectPicker = byId('subject-picker');
@@ -237,11 +237,12 @@
   }
 
   function selectTeacher(index, introduce = false) {
+    const previousName = teacherNames[teacherIndex];
     teacherIndex = index;
     byId('teacher-name').textContent = teacherNames[index];
     byId('teacher-line').textContent = 'Your virtual teacher';
     placePortrait(byId('teacher-avatar'), index);
-    document.dispatchEvent(new CustomEvent('studio:teacher', { detail: {index, name: teacherNames[index], introduce} }));
+    document.dispatchEvent(new CustomEvent('studio:teacher', { detail: {index, name: teacherNames[index], introduce, previousName} }));
     Array.from(teacherGrid.children).forEach((button, i) => {
       button.classList.toggle('is-active', i === index);
       button.setAttribute('aria-pressed', String(i === index));
@@ -273,17 +274,19 @@
     teacherGrid.append(button);
   });
   selectTeacher(0);
-  teacherPicker.setAttribute('aria-haspopup', 'dialog');
-  teacherPicker.setAttribute('aria-controls', 'teacher-dialog');
-  teacherPicker.setAttribute('aria-expanded', 'false');
-  teacherPicker.addEventListener('click', () => {
-    teacherDialog.showModal();
-    teacherPicker.setAttribute('aria-expanded', 'true');
-    teacherGrid.children[teacherIndex].focus();
-  });
+  for (const picker of teacherPickers) {
+    picker.setAttribute('aria-haspopup', 'dialog');
+    picker.setAttribute('aria-controls', 'teacher-dialog');
+    picker.setAttribute('aria-expanded', 'false');
+    picker.addEventListener('click', () => {
+      teacherDialog.showModal();
+      picker.setAttribute('aria-expanded', 'true');
+      teacherGrid.children[teacherIndex].focus();
+    });
+  }
   byId('close-teachers').addEventListener('click', () => teacherDialog.close());
   teacherDialog.addEventListener('close', () => {
-    teacherPicker.setAttribute('aria-expanded', 'false');
+    if (!teacherDialog.open) for (const picker of teacherPickers) picker.setAttribute('aria-expanded', 'false');
   });
 
   function updateAnswers(step, attempt) {

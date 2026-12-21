@@ -2098,6 +2098,7 @@ dialog button { min-width:0; max-width:100%; overflow-wrap:anywhere }
             <label class="read-replies"><input id="speak-replies" type="checkbox" autocomplete="off"> Read replies aloud</label><p id="tutor-status" role="status"></p><button type="button" id="retry-tutor" hidden>Reconnect local AI</button>
           </section>
           <div class="stage-controls">
+            <button type="button" id="stage-choose-teacher">Choose teacher</button>
             <button type="button" id="stage-voice" aria-pressed="false"><span aria-hidden="true" class="voice-icon">🔊</span> <span id="stage-voice-label">Hear my hello</span></button>
             <button type="button" id="stage-wave">Wave hello</button>
             <button type="button" id="stage-replay">Replay gesture</button>
@@ -9234,7 +9235,7 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
   document.addEventListener('studio:locale-change', () => renderLesson());
   const teacherNames = ['Maya', 'Daniel', 'Anika', 'Robin', 'Samira', 'Rafael', 'Alex', 'Elena'];
   const teacherDialog = byId('teacher-dialog');
-  const teacherPicker = byId('choose-teacher');
+  const teacherPickers = [byId('choose-teacher'), byId('stage-choose-teacher')];
   const teacherGrid = byId('teachers');
   const topics = byId('topics').querySelectorAll('[data-topic]');
   const subjectPicker = byId('subject-picker');
@@ -9465,11 +9466,12 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
   }
 
   function selectTeacher(index, introduce = false) {
+    const previousName = teacherNames[teacherIndex];
     teacherIndex = index;
     byId('teacher-name').textContent = teacherNames[index];
     byId('teacher-line').textContent = 'Your virtual teacher';
     placePortrait(byId('teacher-avatar'), index);
-    document.dispatchEvent(new CustomEvent('studio:teacher', { detail: {index, name: teacherNames[index], introduce} }));
+    document.dispatchEvent(new CustomEvent('studio:teacher', { detail: {index, name: teacherNames[index], introduce, previousName} }));
     Array.from(teacherGrid.children).forEach((button, i) => {
       button.classList.toggle('is-active', i === index);
       button.setAttribute('aria-pressed', String(i === index));
@@ -9501,17 +9503,19 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
     teacherGrid.append(button);
   });
   selectTeacher(0);
-  teacherPicker.setAttribute('aria-haspopup', 'dialog');
-  teacherPicker.setAttribute('aria-controls', 'teacher-dialog');
-  teacherPicker.setAttribute('aria-expanded', 'false');
-  teacherPicker.addEventListener('click', () => {
-    teacherDialog.showModal();
-    teacherPicker.setAttribute('aria-expanded', 'true');
-    teacherGrid.children[teacherIndex].focus();
-  });
+  for (const picker of teacherPickers) {
+    picker.setAttribute('aria-haspopup', 'dialog');
+    picker.setAttribute('aria-controls', 'teacher-dialog');
+    picker.setAttribute('aria-expanded', 'false');
+    picker.addEventListener('click', () => {
+      teacherDialog.showModal();
+      picker.setAttribute('aria-expanded', 'true');
+      teacherGrid.children[teacherIndex].focus();
+    });
+  }
   byId('close-teachers').addEventListener('click', () => teacherDialog.close());
   teacherDialog.addEventListener('close', () => {
-    teacherPicker.setAttribute('aria-expanded', 'false');
+    if (!teacherDialog.open) for (const picker of teacherPickers) picker.setAttribute('aria-expanded', 'false');
   });
 
   function updateAnswers(step, attempt) {
@@ -13636,9 +13640,14 @@ const studioBoard = (() => {
       'Choose first or second, or give the words and say why using “because”';
   }
 
-  function identify() {
+  function identify(previousName) {
     id('picture-talk').textContent = submit.textContent = 'Ask ' + name();
-    id('teacher-question-label').textContent = 'What would you like to ask ' + name() + '?';
+    const label = id('teacher-question-label');
+    if (!previousName || label.textContent === 'What would you like to ask ' + previousName + '?') {
+      label.textContent = 'What would you like to ask ' + name() + '?';
+    } else if (label.textContent === 'Tell ' + previousName + ' your choice or how you worked it out.') {
+      label.textContent = 'Tell ' + name() + ' your choice or how you worked it out.';
+    }
     updateShortcut();
     id('talk-teacher').textContent = 'Talk to ' + name();
   }
@@ -13703,7 +13712,7 @@ const studioBoard = (() => {
     playingPattern = false;
     labelRhythm(RhythmContext ? 'Play rhythm' : 'Follow the rhythm');
   }
-  const pattern = (round, variation) => name() === 'Maya'
+  const pattern = (round, variation) => puzzleHost() === 'Maya'
     ? (variation ? '10111' : round ? '111011' : '11011')
     : (variation ? '101001' : round ? '1001' : '1011');
   function followRhythm(start, audio) {
@@ -13954,6 +13963,7 @@ const studioBoard = (() => {
     const reply = id('teacher-reply');
     reply.scrollTop = 0;
     markModelReply(kind === 'model');
+    answer.dataset.teacher = name();
     send('dialogue',{kind:kind === 'model' ? 'reply' : kind,label:name() + ' · ' + label});
     id('hear-tutor').hidden = !text;
     const inquiry = lesson?.coach?.concept?.inquiry;
@@ -14069,16 +14079,18 @@ const studioBoard = (() => {
   };
   function reasonPrompt(raw) {
     const reason = raw.match(/\b(?:because|since|as i)\s+(.+)/)?.[1];
-    const [cue, prompt] = puzzleReasons[name()][gameRound];
+    const [cue, prompt] = puzzleReasons[puzzleHost()][gameRound];
     return reason && cue.test(reason) ? prompt : '';
   }
-  let puzzleStep, solvedRound;
+  let puzzleStep, solvedRound, puzzleAuthor;
+  const puzzleHost = () => puzzleAuthor || name();
   function finishPuzzle(round, variation = false) {
     const next = round ? ['Play again', () => play()] : ['Try the next puzzle', () => play(1)];
     const choices = [next,['Back to my lesson',explain]];
     if (!variation) choices.push(['Test my idea', () => play(round,false,'idea')]);
-    const explanation = round ? teacherGames[name()][8] : studioTeacherIntroductions[name()].answer;
-    say(variation ? puzzleVariations[name()][4] : explanation,'correct',
+    const host = puzzleHost();
+    const explanation = round ? teacherGames[host][8] : studioTeacherIntroductions[host].answer;
+    say(variation ? puzzleVariations[host][4] : explanation,'correct',
       variation ? 'Compare your prediction' : round ? 'Nicely reasoned' : 'Compare ideas',choices);
     stage.dataset.puzzle = 'result';
     solvedRound = {round, variation};
@@ -14150,11 +14162,12 @@ const studioBoard = (() => {
     play(gameRound,retried,step,'',another || explanation === 1 ? 2 : 1);
   }
   function play(round = 0, retried = false, step = false, feedback = '', explanation = 0) {
-    const [,yes,no,hint,second,yes2,no2,hint2] = teacherGames[name()];
-    const intro = studioTeacherIntroductions[name()];
+    const host = puzzleAuthor ||= name();
+    const [,yes,no,hint,second,yes2,no2,hint2] = teacherGames[host];
+    const intro = studioTeacherIntroductions[host];
     const variation = step === 'idea';
     const [experiment, method, misconception, nudge, bridge] = variation
-      ? puzzleVariations[name()] : puzzleChecks[name()][round];
+      ? puzzleVariations[host] : puzzleChecks[host][round];
     const prompt = round ? second : intro.question;
     const correct = step ? method : round ? yes2 : yes;
     const wrong = step ? misconception : round ? no2 : no;
@@ -14174,7 +14187,7 @@ const studioBoard = (() => {
     const row = variation ? 4 : 2 * round + Number(step);
     // The final question must be the one the current choices answer.
     const lines = explanation
-      ? [checking && prompt, puzzleWhy[name()][row][explanation - 1], step ? experiment : prompt]
+      ? [checking && prompt, puzzleWhy[host][row][explanation - 1], step ? experiment : prompt]
       : [!checking && feedback, !variation && prompt, cue, step && experiment, retried && tip];
     const text = lines.filter(Boolean).join('\n');
     const drawing = studioBoard.snapshot();
@@ -14191,7 +14204,7 @@ const studioBoard = (() => {
       answer.replaceChildren(goal,text.slice(prompt.length));
     }
     const beats = pattern(round,variation);
-    studioBoard.start(name(),round,variation,beats,drawing);
+    studioBoard.start(host,round,variation,beats,drawing);
     gameRound = round;
     puzzleStep = {step, retried, cue, explanation, first:options[0][0]};
     id('puzzle-why').hidden = false;
@@ -14199,7 +14212,7 @@ const studioBoard = (() => {
     mode.hidden = true;
     id('leave-puzzle').hidden = false;
     id('teacher-question-label').textContent = 'Tell ' + name() + ' your choice or how you worked it out.';
-    if (['Maya','Robin'].includes(name())) {
+    if (['Maya','Robin'].includes(host)) {
       id('teacher-rhythm').hidden = false;
       const beatNames = [...beats].map(bit => bit === '1' ? 'Tap' : 'Rest');
       beatPattern.setAttribute('aria-label', 'Beats in order. ' +
@@ -14270,7 +14283,7 @@ const studioBoard = (() => {
     // should still lead to a reasoning check, never an inferred vote.
     const correction = raw.match(/^(?:(?:wait|actually|sorry|no)[,.!]?\s+)?(?:i mean|i meant|i changed my mind[,.!]?|my new answer is)[,:]?\s+(.+)$/);
     const choice = correction ? normal(correction[1]) : raw;
-    const count = !puzzleStep.step && (name() === 'Maya' || (name() === 'Robin' && gameRound))
+    const count = !puzzleStep.step && (puzzleHost() === 'Maya' || (puzzleHost() === 'Robin' && gameRound))
       ? choice.replace(/ (?:taps|(?:silent )?beats)$/, '') : choice;
     const word = ({2:'two',3:'three',4:'four',5:'five',6:'six'})[count] || count;
     const button = [...decisions.children].find(item => normal(item.textContent) === word);
@@ -15744,10 +15757,11 @@ const studioBoard = (() => {
     if (gameRound !== undefined) {
       const round = gameRound;
       if (puzzleStep.step === 'idea') {
-        return say(puzzleVariations[name()][4],'example','Let’s work it out',
+        return say(puzzleVariations[puzzleHost()][4],'example','Let’s work it out',
           [['Try again', () => play(round,false,'idea')],['Back to my lesson',explain]]);
       }
-      const explanation = round ? teacherGames[name()][8] : studioTeacherIntroductions[name()].answer;
+      const host = puzzleHost();
+      const explanation = round ? teacherGames[host][8] : studioTeacherIntroductions[host].answer;
       return say(explanation,'example','Let’s work it out',[['Try again', () => play(round)],['Back to my lesson',explain]]);
     }
     const lesson = material();
@@ -15776,10 +15790,12 @@ const studioBoard = (() => {
     connection();
     markModelReply(false);
     independentReply = undefined;
+    puzzleAuthor = undefined;
     transferPrompt = previous = context = transfer = undefined;
     updateShortcut();
     originalHelp = transferHelp = claimHelp = false;
     delete answer.dataset.course;
+    delete answer.dataset.teacher;
     window.studioLocale.markLanguage(stage, window.studioLocale.englishVoice());
     delete stage.dataset.returnTo;
     id('stage-lesson').hidden = id('stage-greeting').hidden = false;
@@ -16263,6 +16279,7 @@ const studioBoard = (() => {
   id('leave-puzzle').onclick = leavePuzzle;
   id('teacher-game').onclick = () => {
     const shortcut = lessonShortcut();
+    puzzleAuthor = undefined;
     transferPrompt = transfer = previous = undefined;
     studioBoard.clear();
     followup.checked = false;
@@ -16314,7 +16331,21 @@ const studioBoard = (() => {
   document.addEventListener('studio:class-open',checkStatus);
   document.addEventListener('studio:class-close',reset);
   document.addEventListener('studio:gesture',() => { if (!stage.hidden) interrupt(); });
-  document.addEventListener('studio:teacher', () => { reset(); identify(); });
+  document.addEventListener('studio:teacher', ({detail}) => {
+    if (!detail.introduce) {
+      reset();
+      identify();
+      return;
+    }
+    if (controller && detail.name !== detail.previousName) {
+      controller.abort();
+      controller = undefined;
+      busy(false);
+      connection('The previous request stopped. You can ask ' + name() + ' when you’re ready.',true);
+    }
+    if (rhythmAudio || playingPattern) stopPattern();
+    identify(detail.previousName);
+  });
   document.addEventListener('studio:course-change', () => {
     if (context) reset();
     else window.studioLocale.markLanguage(stage, window.studioLocale.englishVoice());
@@ -16745,7 +16776,12 @@ const studioTeacherArt = (() => {
     updateGreeting();
     opener.textContent = stage.hidden ? 'Talk to ' + teacher.name : 'Hide teacher view';
     if (introduce) {
-      showStage();
+      if (stage.hidden) showStage();
+      else {
+        placeStage(stage.previousElementSibling === schoolCourses);
+        byId('stage-name').focus();
+        perform('welcome');
+      }
       voice.toggle(teacher.name);
     }
     else if (!stage.hidden) {
@@ -17381,7 +17417,9 @@ const studioTeacherArt = (() => {
       parts = parts.map(line => window.studioWrittenReply.speakBits(line,width));
     }
     const output = scope === 'review' ? status : button?.closest('.hero') ? id('hero-speech-status') : id(scope + '-speech-status');
-    const teacher = words('teacher-name');
+    const activeTeacher = words('teacher-name');
+    const teacher = button?.id === 'hear-tutor' && !feedback ?
+      id('tutor-answer').dataset.teacher || activeTeacher : activeTeacher;
     const voiceLocale = window.studioLocale.englishVoice(course);
     const recordings = Array.isArray(clip) ? clip : clip ? [{url:clip,teacher}] : [];
     if (!recordings.length && !local) {
@@ -17453,7 +17491,7 @@ const studioTeacherArt = (() => {
         const audio = await session.context.decodeAudioData(bytes);
         if (playing !== session) return;
         announce();
-        await playBuffer(session,audio,passage.teacher === teacher);
+        await playBuffer(session,audio,passage.teacher === activeTeacher);
       }
       if (playing === session) { stopReading(); output.textContent = scope === 'review' ? 'Check the words before you confirm. You can also edit or try again.' : 'Finished reading.'; }
     } catch (error) {
@@ -17473,7 +17511,8 @@ const studioTeacherArt = (() => {
       ? window.studioLibrary.tutorContext().subject.slice('course/'.length) +
         (pictureClip ? '/' + button.dataset.part : '') : '';
     const early = studioEarlyLessonAudio[path];
-    const teacher = words('teacher-name');
+    const teacher = kind === 'tutor' ?
+      id('tutor-answer').dataset.teacher || words('teacher-name') : words('teacher-name');
     const region = window.studioLocale.englishVoice();
     const defaultLocale = studioTeacherIntroductions[teacher]?.speech.default;
     const earlyVoice = region && region !== defaultLocale ? region+'/'+teacher : teacher;

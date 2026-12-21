@@ -147,9 +147,14 @@
       'Choose first or second, or give the words and say why using “because”';
   }
 
-  function identify() {
+  function identify(previousName) {
     id('picture-talk').textContent = submit.textContent = 'Ask ' + name();
-    id('teacher-question-label').textContent = 'What would you like to ask ' + name() + '?';
+    const label = id('teacher-question-label');
+    if (!previousName || label.textContent === 'What would you like to ask ' + previousName + '?') {
+      label.textContent = 'What would you like to ask ' + name() + '?';
+    } else if (label.textContent === 'Tell ' + previousName + ' your choice or how you worked it out.') {
+      label.textContent = 'Tell ' + name() + ' your choice or how you worked it out.';
+    }
     updateShortcut();
     id('talk-teacher').textContent = 'Talk to ' + name();
   }
@@ -214,7 +219,7 @@
     playingPattern = false;
     labelRhythm(RhythmContext ? 'Play rhythm' : 'Follow the rhythm');
   }
-  const pattern = (round, variation) => name() === 'Maya'
+  const pattern = (round, variation) => puzzleHost() === 'Maya'
     ? (variation ? '10111' : round ? '111011' : '11011')
     : (variation ? '101001' : round ? '1001' : '1011');
   function followRhythm(start, audio) {
@@ -465,6 +470,7 @@
     const reply = id('teacher-reply');
     reply.scrollTop = 0;
     markModelReply(kind === 'model');
+    answer.dataset.teacher = name();
     send('dialogue',{kind:kind === 'model' ? 'reply' : kind,label:name() + ' · ' + label});
     id('hear-tutor').hidden = !text;
     const inquiry = lesson?.coach?.concept?.inquiry;
@@ -580,16 +586,18 @@
   };
   function reasonPrompt(raw) {
     const reason = raw.match(/\b(?:because|since|as i)\s+(.+)/)?.[1];
-    const [cue, prompt] = puzzleReasons[name()][gameRound];
+    const [cue, prompt] = puzzleReasons[puzzleHost()][gameRound];
     return reason && cue.test(reason) ? prompt : '';
   }
-  let puzzleStep, solvedRound;
+  let puzzleStep, solvedRound, puzzleAuthor;
+  const puzzleHost = () => puzzleAuthor || name();
   function finishPuzzle(round, variation = false) {
     const next = round ? ['Play again', () => play()] : ['Try the next puzzle', () => play(1)];
     const choices = [next,['Back to my lesson',explain]];
     if (!variation) choices.push(['Test my idea', () => play(round,false,'idea')]);
-    const explanation = round ? teacherGames[name()][8] : studioTeacherIntroductions[name()].answer;
-    say(variation ? puzzleVariations[name()][4] : explanation,'correct',
+    const host = puzzleHost();
+    const explanation = round ? teacherGames[host][8] : studioTeacherIntroductions[host].answer;
+    say(variation ? puzzleVariations[host][4] : explanation,'correct',
       variation ? 'Compare your prediction' : round ? 'Nicely reasoned' : 'Compare ideas',choices);
     stage.dataset.puzzle = 'result';
     solvedRound = {round, variation};
@@ -661,11 +669,12 @@
     play(gameRound,retried,step,'',another || explanation === 1 ? 2 : 1);
   }
   function play(round = 0, retried = false, step = false, feedback = '', explanation = 0) {
-    const [,yes,no,hint,second,yes2,no2,hint2] = teacherGames[name()];
-    const intro = studioTeacherIntroductions[name()];
+    const host = puzzleAuthor ||= name();
+    const [,yes,no,hint,second,yes2,no2,hint2] = teacherGames[host];
+    const intro = studioTeacherIntroductions[host];
     const variation = step === 'idea';
     const [experiment, method, misconception, nudge, bridge] = variation
-      ? puzzleVariations[name()] : puzzleChecks[name()][round];
+      ? puzzleVariations[host] : puzzleChecks[host][round];
     const prompt = round ? second : intro.question;
     const correct = step ? method : round ? yes2 : yes;
     const wrong = step ? misconception : round ? no2 : no;
@@ -685,7 +694,7 @@
     const row = variation ? 4 : 2 * round + Number(step);
     // The final question must be the one the current choices answer.
     const lines = explanation
-      ? [checking && prompt, puzzleWhy[name()][row][explanation - 1], step ? experiment : prompt]
+      ? [checking && prompt, puzzleWhy[host][row][explanation - 1], step ? experiment : prompt]
       : [!checking && feedback, !variation && prompt, cue, step && experiment, retried && tip];
     const text = lines.filter(Boolean).join('\n');
     const drawing = studioBoard.snapshot();
@@ -702,7 +711,7 @@
       answer.replaceChildren(goal,text.slice(prompt.length));
     }
     const beats = pattern(round,variation);
-    studioBoard.start(name(),round,variation,beats,drawing);
+    studioBoard.start(host,round,variation,beats,drawing);
     gameRound = round;
     puzzleStep = {step, retried, cue, explanation, first:options[0][0]};
     id('puzzle-why').hidden = false;
@@ -710,7 +719,7 @@
     mode.hidden = true;
     id('leave-puzzle').hidden = false;
     id('teacher-question-label').textContent = 'Tell ' + name() + ' your choice or how you worked it out.';
-    if (['Maya','Robin'].includes(name())) {
+    if (['Maya','Robin'].includes(host)) {
       id('teacher-rhythm').hidden = false;
       const beatNames = [...beats].map(bit => bit === '1' ? 'Tap' : 'Rest');
       beatPattern.setAttribute('aria-label', 'Beats in order. ' +
@@ -781,7 +790,7 @@
     // should still lead to a reasoning check, never an inferred vote.
     const correction = raw.match(/^(?:(?:wait|actually|sorry|no)[,.!]?\s+)?(?:i mean|i meant|i changed my mind[,.!]?|my new answer is)[,:]?\s+(.+)$/);
     const choice = correction ? normal(correction[1]) : raw;
-    const count = !puzzleStep.step && (name() === 'Maya' || (name() === 'Robin' && gameRound))
+    const count = !puzzleStep.step && (puzzleHost() === 'Maya' || (puzzleHost() === 'Robin' && gameRound))
       ? choice.replace(/ (?:taps|(?:silent )?beats)$/, '') : choice;
     const word = ({2:'two',3:'three',4:'four',5:'five',6:'six'})[count] || count;
     const button = [...decisions.children].find(item => normal(item.textContent) === word);
@@ -2255,10 +2264,11 @@
     if (gameRound !== undefined) {
       const round = gameRound;
       if (puzzleStep.step === 'idea') {
-        return say(puzzleVariations[name()][4],'example','Let’s work it out',
+        return say(puzzleVariations[puzzleHost()][4],'example','Let’s work it out',
           [['Try again', () => play(round,false,'idea')],['Back to my lesson',explain]]);
       }
-      const explanation = round ? teacherGames[name()][8] : studioTeacherIntroductions[name()].answer;
+      const host = puzzleHost();
+      const explanation = round ? teacherGames[host][8] : studioTeacherIntroductions[host].answer;
       return say(explanation,'example','Let’s work it out',[['Try again', () => play(round)],['Back to my lesson',explain]]);
     }
     const lesson = material();
@@ -2287,10 +2297,12 @@
     connection();
     markModelReply(false);
     independentReply = undefined;
+    puzzleAuthor = undefined;
     transferPrompt = previous = context = transfer = undefined;
     updateShortcut();
     originalHelp = transferHelp = claimHelp = false;
     delete answer.dataset.course;
+    delete answer.dataset.teacher;
     window.studioLocale.markLanguage(stage, window.studioLocale.englishVoice());
     delete stage.dataset.returnTo;
     id('stage-lesson').hidden = id('stage-greeting').hidden = false;
@@ -2774,6 +2786,7 @@
   id('leave-puzzle').onclick = leavePuzzle;
   id('teacher-game').onclick = () => {
     const shortcut = lessonShortcut();
+    puzzleAuthor = undefined;
     transferPrompt = transfer = previous = undefined;
     studioBoard.clear();
     followup.checked = false;
@@ -2825,7 +2838,21 @@
   document.addEventListener('studio:class-open',checkStatus);
   document.addEventListener('studio:class-close',reset);
   document.addEventListener('studio:gesture',() => { if (!stage.hidden) interrupt(); });
-  document.addEventListener('studio:teacher', () => { reset(); identify(); });
+  document.addEventListener('studio:teacher', ({detail}) => {
+    if (!detail.introduce) {
+      reset();
+      identify();
+      return;
+    }
+    if (controller && detail.name !== detail.previousName) {
+      controller.abort();
+      controller = undefined;
+      busy(false);
+      connection('The previous request stopped. You can ask ' + name() + ' when you’re ready.',true);
+    }
+    if (rhythmAudio || playingPattern) stopPattern();
+    identify(detail.previousName);
+  });
   document.addEventListener('studio:course-change', () => {
     if (context) reset();
     else window.studioLocale.markLanguage(stage, window.studioLocale.englishVoice());
