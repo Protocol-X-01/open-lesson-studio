@@ -507,7 +507,45 @@
               }
             }
           }
-        }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Can an animal be both a predator and a prey animal?",
+              "Why can the same bird have two roles?"
+            ],
+            "cues": [
+              [
+                "predator",
+                "predators",
+                "hunts"
+              ],
+              [
+                "prey",
+                "hunted"
+              ],
+              [
+                "same",
+                "both",
+                "different",
+                "also",
+                "become"
+              ]
+            ],
+            "first": "Draw two separate feeding links. In the first, a robin catches a worm. In the second, a hawk catches the robin. What is the robin doing in each link?",
+            "again": "Predator and prey describe who eats whom in a particular link. Try saying “eats” once for each link. Does the robin go before or after “eats” each time?",
+            "approaches": {
+              "Maya": "Predict what changes if the hawk leaves our picture and the robin still catches the worm. Which feeding link can you still name?",
+              "Daniel": "Explain to a partner what the robin does in the first link. Can your partner describe the robin from the hawk’s point of view?",
+              "Anika": "Imagine two observers, one watching the worm and one watching the hawk. How could both say something different about the same robin and both be right?",
+              "Robin": "Say “robin eats worm”. Pause. Say “hawk eats robin”. Where does the robin’s name sit in each sentence?",
+              "Samira": "Picture the robin picking up the worm, then picture a hawk swooping towards the bird. Whose meal is each picture showing?",
+              "Rafael": "Place a finger on the eater in each row of a two-row table. In which row would your finger land on the robin?",
+              "Alex": "Draw a worm, a robin and a hawk on three cards. Put the robin card next to each animal in turn. Which way does the food arrow go in each pair?",
+              "Elena": "Read each feeding link as a sentence. In which sentence is the robin doing the eating, and in which is it being eaten?"
+            }
+          }
+        ]
       },
       {
         "title": "Check what changed in a habitat",
@@ -774,7 +812,52 @@
               ]
             ]
           }
-        }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Do fewer sightings mean fewer animals live there?",
+              "What if I count fewer butterflies because the wind is stronger?"
+            ],
+            "cues": [
+              [
+                "visit",
+                "visits",
+                "watch",
+                "count",
+                "counted",
+                "counts"
+              ],
+              [
+                "fewer",
+                "less",
+                "lower",
+                "none",
+                "zero",
+                "no"
+              ],
+              [
+                "sightings",
+                "butterflies",
+                "animals",
+                "birds",
+                "seen"
+              ]
+            ],
+            "first": "Make two columns, “What I saw” and “What else might have happened”. Put the lower count in the first column. What could you put in the other if the day was windier?",
+            "again": "A count describes what you saw. Animals can be harder to spot on some visits. How would you set up two similar watches to check whether the lower count keeps happening?",
+            "approaches": {
+              "Maya": "Predict what you might record on a calm day if some butterflies stayed out of sight in the wind. What would make that comparison fairer?",
+              "Daniel": "Tell a partner exactly what you saw and when you saw it. Which details would help your partner repeat the same watch?",
+              "Anika": "Imagine one observer stayed for five minutes and one stayed for twenty. What else would you want to check before comparing the numbers?",
+              "Robin": "Say “I saw fewer today”. Pause. Say “fewer live here now”. Which sentence says only what your notebook records?",
+              "Samira": "Picture a butterfly resting behind a leaf during the watch. What would your record say, and what would it miss?",
+              "Rafael": "Draw columns for minutes watched, wind and butterflies seen. Which entries would help you compare the two counts?",
+              "Alex": "Make a paper tally for a calm visit and a windy visit. What would you keep the same when you plan a third watch?",
+              "Elena": "Try two report openings, “We saw” and “We proved”. Which opening fits one short watch, and what extra evidence would help?"
+            }
+          }
+        ]
       }
     ]
   },
@@ -1294,7 +1377,51 @@
               }
             }
           }
-        }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Can material from a meal leave an animal without being eaten?",
+              "Does the food an animal takes in all become part of its body?"
+            ],
+            "cues": [
+              [
+                "matter",
+                "material",
+                "materials"
+              ],
+              [
+                "eats",
+                "eat",
+                "eating",
+                "food",
+                "meal"
+              ],
+              [
+                "stay",
+                "stays",
+                "leave",
+                "leaves",
+                "body",
+                "waste",
+                "remain",
+                "keeps"
+              ]
+            ],
+            "first": "Draw a box for the animal and one arrow for its meal coming in. Think about what it leaves behind or breathes out. Where would you add another arrow?",
+            "again": "Some of the matter an animal takes in stays in its body for a while. Some leaves in waste or in the gases it breathes out. Which arrow in your model would be missing from a diagram that only shows feeding?",
+            "approaches": {
+              "Maya": "Imagine the diagram shows an animal eating and nothing ever leaving it. What everyday observation could you use to question that diagram?",
+              "Daniel": "Explain to a partner how a meal crosses into the animal. What could your partner add to show matter crossing the other way?",
+              "Anika": "Compare two ideas, that every bit of a meal stays in the animal or that some matter leaves. What ordinary evidence would let you distinguish the ideas?",
+              "Robin": "Say “food in”. Pause. Say “air out”. What would you draw to show that the second arrow carries matter too?",
+              "Samira": "Picture a rabbit feeding in a meadow and walking away. What might still be on the ground after the rabbit has gone?",
+              "Rafael": "List one thing on an “into the animal” line and one on an “out of the animal” line. Which line would a plain food chain leave out?",
+              "Alex": "Draw a boundary around your animal. Use one paper arrow pointing in and one pointing out. What would you write on the arrow pointing out?",
+              "Elena": "Read your food arrow as “matter goes from here to there”. Can you write a second sentence for matter leaving the animal?"
+            }
+          }
+        ]
       },
       {
         "title": "Return materials to the environment",
@@ -1564,7 +1691,56 @@
               ]
             ]
           }
-        }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Does a rotting leaf lose its matter completely?",
+              "Where can the material from a decomposing leaf go?"
+            ],
+            "cues": [
+              [
+                "matter",
+                "material",
+                "materials",
+                "minerals"
+              ],
+              [
+                "decomposes",
+                "decomposing",
+                "decays",
+                "decompose",
+                "decomposers",
+                "decomposition",
+                "rot",
+                "rots",
+                "rotting",
+                "break down"
+              ],
+              [
+                "disappeared",
+                "disappear",
+                "soil",
+                "air",
+                "gone",
+                "vanish",
+                "completely"
+              ]
+            ],
+            "first": "Imagine a dry leaf in a diagram with soil, air, and decomposers nearby. When the leaf is hard to see, what parts of your diagram could now contain some of its matter?",
+            "again": "Decomposers break down the leaf. Its matter can become part of living things, enter the soil or water, or go into the air. What would your diagram miss if you drew just one arrow to the soil?",
+            "approaches": {
+              "Maya": "Predict what a drawing would get wrong if it ended at “leaf gone”. Which other boxes could you add to track the material?",
+              "Daniel": "Explain where the old leaf was, then give a partner two possible next stops for its matter. Can they draw a branch for each route?",
+              "Anika": "Imagine you looked only at the soil after the leaf broke down. What other part of your model could still hold some of the matter?",
+              "Robin": "Say “leaf matter”. Pause. Think of two places it could go. How would you tell those routes apart when you read the labels aloud?",
+              "Samira": "Picture a leaf becoming small and dark against the ground. What is easier to see, the old leaf shape or the places its matter has moved?",
+              "Rafael": "Read the air, soil and decomposer labels on your model. Where would a gas go, and which label would you use for matter taken up into a decomposer?",
+              "Alex": "Draw three destinations around the leaf in a paper diagram. What arrow would you add if a plant later takes up some material through a root?",
+              "Elena": "Try describing the change with the word “moved” instead of “vanished”. Which destinations could make your new sentence specific?"
+            }
+          }
+        ]
       }
     ]
   }

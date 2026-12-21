@@ -457,7 +457,7 @@ test('teacher approaches stay with their inquiry and return to the shared explan
       assert.equal(reply.lessonInquiry(lesson,'Why?',item.first,'constructor')?.text,item.again);
     }
   }
-  assert.equal(combinations,504);
+  assert.equal(combinations,536);
 });
 
 test('primary geometry coaches uncertain choices and checks new angles before explaining them', () => {
@@ -551,7 +551,7 @@ test('upper-secondary computing recognises unfamiliar questions and checks new v
   }
 });
 
-test('new primary maths inquiries recognise unfamiliar questions without taking over submitted answers', () => {
+test('primary inquiries recognise unfamiliar questions without taking over submitted answers', () => {
   const probes = [
     ['Compare one piece','With equal ribbons would a quarter be bigger than an eighth?', 'With equal ribbons my result is one quarter.'],
     ['Share a collection','How can I cut a whole set of counters?', 'Using counters cut on this mat is my method.'],
@@ -559,6 +559,8 @@ test('new primary maths inquiries recognise unfamiliar questions without taking 
     ['Cover a panel with unit squares','Do border squares tell me the area?', 'With squares around the border, my result is 8 square units.'],
     ['Tile the room in rows','Do I add the side lengths instead of using multiplication?', 'Using multiplication and side lengths is my method.'],
     ['Split an L-shaped floor','Should I include the corner twice when parts touch?', 'On the corner parts counted twice, my answer is 16 square units.'],
+    ['Return materials to the environment','When a dead leaf decomposes, has its matter disappeared?', 'When a dead leaf decomposes, its matter enters the soil.'],
+    ['Return materials to the environment','Have the materials from a rotting twig all gone into the soil?', 'The material from a rotting twig has gone into the soil.'],
   ];
   for (const [title,question,statement] of probes) {
     const lesson = lessons.find(item => item.title === title);

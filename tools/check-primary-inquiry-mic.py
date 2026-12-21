@@ -13,7 +13,7 @@ parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--port', required=True, type=int)
 mode = parser.add_mutually_exclusive_group()
 mode.add_argument('--upper-maths', action='store_true', help='Ask about roots and multiplicative change')
-mode.add_argument('--ecosystems', action='store_true', help='Ask about food arrows and plant matter')
+mode.add_argument('--ecosystems', action='store_true', help='Ask about all six primary ecosystem lessons')
 args = parser.parse_args()
 origin = f'http://127.0.0.1:{args.port}'
 root = Path(__file__).resolve().parents[1]
@@ -25,7 +25,11 @@ if args.upper_maths:
 elif args.ecosystems:
     courses = json.loads((root/'courses/primary-ecosystems.json').read_text())
     cases = [(courses[0],0,'Anika','Does the arrow mean the predator is chasing its prey?'),
-             (courses[1],0,'Daniel','Does light turn into plant matter?')]
+             (courses[0],1,'Robin','Can an animal be both a predator and a prey animal?'),
+             (courses[0],2,'Elena','Do fewer sightings mean fewer animals live there?'),
+             (courses[1],0,'Daniel','Does light turn into plant matter?'),
+             (courses[1],1,'Alex','Does the food an animal takes in all become part of its body?'),
+             (courses[1],2,'Samira','Does a rotting leaf lose its matter completely?')]
 else:
     courses = json.loads((root/'courses/primary-physical.json').read_text())
     cases = [(courses[0],1,'Anika','Does a stronger pluck change the pitch?'),

@@ -94,19 +94,26 @@ with sync_playwright() as pw:
             expect(working).to_have_value('I am checking one link.')
             assert page.evaluate('studioReview.snapshot()') is None
 
-        page.locator('#course-steps button').first.press('Enter')
-        inquiry, = course['lessons'][0]['inquiries']
-        for teacher,prompt in inquiry['approaches'].items():
-            page.locator('#course-discuss').press('Enter')
-            page.locator('#stage-choose-teacher').press('Enter')
-            page.get_by_role('button',name='Meet and hear '+teacher,exact=True).press('Enter')
-            ask(inquiry['questions'][0])
-            expect(board).to_have_text(inquiry['first'])
-            choose('Show me another way')
-            expect(board).to_have_text(prompt)
-            page.locator('#hear-tutor').press('Enter')
-            heard(f"c__{course['id']}__0__approach_0_{teacher.lower()}")
-            page.locator('#stage-close').press('Enter')
+        for index,lesson in enumerate(course['lessons']):
+            page.locator('#course-steps button').nth(index).press('Enter')
+            inquiry, = lesson['inquiries']
+            for teacher,prompt in inquiry['approaches'].items():
+                page.locator('#course-discuss').press('Enter')
+                page.locator('#stage-choose-teacher').press('Enter')
+                page.get_by_role('button',name='Meet and hear '+teacher,exact=True).press('Enter')
+                ask(inquiry['questions'][0])
+                expect(board).to_have_text(inquiry['first'])
+                choose('Show me another way')
+                expect(board).to_have_text(prompt)
+                page.locator('#hear-tutor').press('Enter')
+                heard(f"c__{course['id']}__{index}__approach_0_{teacher.lower()}")
+                choose('Show me another way')
+                expect(board).to_have_text(inquiry['again'])
+                choose('Back to my question')
+                expect(board).to_have_text(lesson['try'])
+                page.locator('#stage-close').press('Enter')
+                expect(page.locator('#course-response')).to_have_value('I am checking one link.')
+                assert page.evaluate('studioReview.snapshot()') is None
         assert page.evaluate('document.documentElement.scrollWidth') == 320
         page.locator('#print-course').press('Enter')
         pdf = page.pdf(format='A4' if course['path'] == 'england' else 'Letter')
@@ -117,6 +124,6 @@ with sync_playwright() as pw:
             assert lesson['coach']['worked'] not in questions and lesson['coach']['worked'] in answers
         assert course['lessons'][-1]['practical']['title'] in questions
         assert not errors,errors
-        print(f"{course['title']}: three lessons, eight recorded teacher approaches and workbook verified.",flush=True)
+        print(f"{course['title']}: three lessons and eight recorded approaches per lesson, plus workbook.",flush=True)
         page.close()
     browser.close()

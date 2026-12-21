@@ -2541,6 +2541,15 @@ Which animal takes the caterpillar in this chain?
 </details>
 
 <details>
+<summary>Can an animal be both a predator and a prey animal?</summary>
+
+Draw two separate feeding links. In the first, a robin catches a worm. In the second, a hawk catches the robin. What is the robin doing in each link?
+
+Predator and prey describe who eats whom in a particular link. Try saying “eats” once for each link. Does the robin go before or after “eats” each time?
+
+</details>
+
+<details>
 <summary>Check your thinking</summary>
 
 The blue tit. It eats one animal and is eaten by another.
@@ -2614,6 +2623,15 @@ After a garden strip is cut, two butterflies are seen there instead of seven. Wh
 <summary>Give me a hint</summary>
 
 Would a new place help you compare the same patch over time?
+
+</details>
+
+<details>
+<summary>Do fewer sightings mean fewer animals live there?</summary>
+
+Make two columns, “What I saw” and “What else might have happened”. Put the lower count in the first column. What could you put in the other if the day was windier?
+
+A count describes what you saw. Animals can be harder to spot on some visits. How would you set up two similar watches to check whether the lower count keeps happening?
 
 </details>
 
@@ -2816,6 +2834,15 @@ Who receives the food when the owl eats?
 </details>
 
 <details>
+<summary>Can material from a meal leave an animal without being eaten?</summary>
+
+Draw a box for the animal and one arrow for its meal coming in. Think about what it leaves behind or breathes out. Where would you add another arrow?
+
+Some of the matter an animal takes in stays in its body for a while. Some leaves in waste or in the gases it breathes out. Which arrow in your model would be missing from a diagram that only shows feeding?
+
+</details>
+
+<details>
 <summary>Check your thinking</summary>
 
 Mouse to owl. The owl takes in matter from its food, the mouse.
@@ -2890,6 +2917,15 @@ In a garden model, fallen leaves are broken down. Which arrow shows released mat
 <summary>Give me a hint</summary>
 
 What are you tracking in this link: material leaving the leaves or entering a root?
+
+</details>
+
+<details>
+<summary>Does a rotting leaf lose its matter completely?</summary>
+
+Imagine a dry leaf in a diagram with soil, air, and decomposers nearby. When the leaf is hard to see, what parts of your diagram could now contain some of its matter?
+
+Decomposers break down the leaf. Its matter can become part of living things, enter the soil or water, or go into the air. What would your diagram miss if you drew just one arrow to the soil?
 
 </details>
 

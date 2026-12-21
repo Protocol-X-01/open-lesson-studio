@@ -172,9 +172,9 @@ function lessonInquiry(lesson,input,last,teacher) {
   // misconception using different words. Require every cue group, allow
   // at most one topic, and offer a test rather than judging the learner.
   const question = input.trim().replace(/^(?:please |teacher[, ]+)/i,'');
-  const contextualQuestion = /^(?:with|for|on|in|using|when)\b[^.!?]*?\s+(?:why|how|which|where|do|does|can|could|would|will|should)\b[^.!?]*\?$/i;
-  if (!/^(?:why|how|what|which|where|does|do|can|could|would|will|should|is|are|if|i think|i wonder)\b/i.test(question) &&
-      !/\.\s+(?:why|how|what|which|where|does|do|can|could|would|will|should|is|are)\b[^.!?]*\?$/i.test(question) &&
+  const contextualQuestion = /^(?:with|for|on|in|using|when)\b[^.!?]*?\s+(?:why|how|which|where|do|does|has|have|can|could|would|will|should)\b[^.!?]*\?$/i;
+  if (!/^(?:why|how|what|which|where|does|do|has|have|can|could|would|will|should|is|are|if|i think|i wonder)\b/i.test(question) &&
+      !/\.\s+(?:why|how|what|which|where|does|do|has|have|can|could|would|will|should|is|are)\b[^.!?]*\?$/i.test(question) &&
       !contextualQuestion.test(question)) return;
   const response = cueWords(question);
   if ([lesson?.try,lesson?.coach?.transfer].some(task => task && cueWords(task) === response)) return;
