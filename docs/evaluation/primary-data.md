@@ -27,6 +27,8 @@ Record the representation, comparison and explanation separately. Capture the fi
 
 Both downloads passed all six offline keyboard journeys in Chromium at 320 CSS pixels. The checks traced the England time graphs, verified the picture keys and bar scales in California, played all eight teacher approaches per lesson, and checked both workbook sections for separation of working pages and answers. Each download passed six delayed-review prompts on each of simulated days 1, 4 and 11. Orca announced both axis labels and values for the first traced temperature. Chromium exposed the California bar graph as a named table with a header and count for each category.
 
+Both downloads also passed the six activities with simulated touch in Linux WebKit using iPhone 15 portrait and landscape, iPad Mini portrait and iPad Pro 11 landscape profiles, and in Chromium using an 800 × 1280 Android tablet profile. The checks traced a temperature reading, checked the scaled picture and bar graphs, and started Robin’s recorded follow-up before returning to the original question in each curriculum. Run `python3 tools/check-mobile-media.py PATH_TO_EXTRACTED_HTML --primary-data`. Physical Safari, VoiceOver and Android tablet checks remain open.
+
 The packaged local speech system transcribed two synthetic microphone questions. Robin coached the estimate in England and Maya coached the picture-graph key in California. Both ran through transcript confirmation and a separate **Ask**, with no model request. All 54 new MP3s decoded as non-silent, and the 2,178 previously bundled MP3s matched byte for byte. All 249 Node tests passed. Physical listening and independent educator and learner sessions remain pending for these courses.
 
 | Browser download | SHA-256 |

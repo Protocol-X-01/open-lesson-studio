@@ -1,7 +1,7 @@
 """Reject stale rehearsal files without generating a real Android build."""
 from importlib import import_module
-import io
 from pathlib import Path
+import subprocess
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -15,6 +15,12 @@ class Rehearsal(unittest.TestCase):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
         root = Path(tmp.name)
+        self.source = root/'source'
+        self.source.mkdir()
+        subprocess.run(['git','init','-q',self.source],check=True)
+        local = patch.object(release,'ROOT',self.source)
+        local.start()
+        self.addCleanup(local.stop)
         self.android_outputs = root/release.OUTPUTS
         self.output = root/'result'
         self.output.mkdir()
@@ -32,20 +38,16 @@ class Rehearsal(unittest.TestCase):
                 abi:dict(html_sha256=release.hashlib.sha256(b'page').hexdigest())
                 for abi in ('arm64-v8a','armeabi-v7a')})
 
-        def archived(revision, name):
-            if not name.endswith('.zip'):
-                return b'page'
-            out = io.BytesIO()
-            with ZipFile(out,'w') as archive:
-                archive.writestr(release.BROWSER[Path(name).name], self.browser)
-            return out.getvalue()
-
-        local = patch.object(release, 'archived', archived)
-        local.start()
-        self.addCleanup(local.stop)
-
     def freeze(self):
-        release.freeze(self.output,'abc123',self.packages,self.comparison, outputs=self.android_outputs)
+        (self.source/'examples').mkdir()
+        for name, html in release.BROWSER.items():
+            with ZipFile(self.source/'examples'/name,'w') as archive:
+                archive.writestr(html,self.browser)
+        for name in ('index.html','LICENSE','NOTICE','MEDIA-NOTICES.txt'):
+            (self.source/name).write_bytes(b'page')
+        subprocess.run(['git','add','.'],cwd=self.source,check=True)
+        revision = subprocess.check_output(['git','write-tree'],cwd=self.source,text=True).strip()
+        release.freeze(self.output,revision,self.packages,self.comparison,outputs=self.android_outputs)
 
     def test_success(self):
         self.freeze()

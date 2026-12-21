@@ -1,7 +1,9 @@
 """Check real media playback at iPhone, iPad and Android tablet viewports."""
 
 import argparse
+import json
 import os
+import re
 import shutil
 from pathlib import Path
 
@@ -383,6 +385,53 @@ def check_geometry(page):
             expect(practice.locator('#mirror-feedback')).to_contain_text('All three beads match')
 
 
+def check_primary_data(page):
+    courses = Path(__file__).resolve().parents[1]/'courses'/'primary-data.json'
+    page.locator('#choose-teacher').tap()
+    page.get_by_role('button',name='Meet and hear Robin',exact=True).tap()
+    for course in json.loads(courses.read_text()):
+        set_region(page,course['path'])
+        page.locator('#course-stage').select_option(label=course['year'])
+        page.locator('#course-subject').select_option(course['subject'])
+        page.locator('#course-picker').select_option(course['id'])
+        expect(page.locator('#course-title')).to_have_text(course['title'])
+        for index,lesson in enumerate(course['lessons']):
+            page.locator('#course-steps button').nth(index).tap()
+            figure = lesson['figure']
+            model = page.locator('#course-figure')
+            expect(model).to_contain_text(figure['caption'])
+            expect(model.get_by_role('rowheader')).to_have_count(len(figure['rows']))
+            if figure.get('connected'):
+                model.get_by_role('button',name='Plot the readings').tap()
+                time, value = figure['rows'][1]
+                trace = model.get_by_role('button',name=re.compile(rf'^Trace \({time}, {value}\)'))
+                trace.tap()
+                expect(trace).to_have_attribute('aria-pressed','true')
+                expect(model.locator('.figure-reading')).to_contain_text(f'{value} (Temperature (°C))')
+            elif figure['kind'] == 'pictogram':
+                assert [row.count('■') for row in model.locator('.picture-graph-row').all_text_contents()] == [
+                    value//figure['scale'] for _,value in figure['rows']]
+            elif figure['kind'] == 'bars':
+                expect(model.locator('.chart-ticks span')).to_have_text([
+                    str(tick) for tick in range(0,figure['maximum']+1,figure['scale'])])
+            else:
+                raise AssertionError('Unexpected figure in '+lesson['title'])
+            assert page.evaluate('document.documentElement.scrollWidth === window.innerWidth'),lesson['title']
+        inquiry, = course['lessons'][-1]['inquiries']
+        page.locator('#course-discuss').tap()
+        page.locator('#tutor-question').fill(inquiry['questions'][0])
+        page.locator('#ask-tutor').tap()
+        expect(page.locator('#tutor-answer')).to_have_text(inquiry['first'])
+        page.get_by_role('button',name='Show me another way',exact=True).tap()
+        expect(page.locator('#tutor-answer')).to_have_text(inquiry['approaches']['Robin'])
+        offset = page.evaluate('mediaStarts.length')
+        page.locator('#hear-tutor').tap()
+        advance_recording(page,offset,f"c__{course['id']}__2__approach_0_robin.mp3")
+        page.get_by_role('button',name='Back to my question',exact=True).tap()
+        expect(page.locator('#tutor-answer')).to_have_text(course['lessons'][-1]['try'])
+        page.locator('#stage-close').tap()
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('page',help='An extracted classroom HTML file or an HTTP preview URL')
@@ -392,6 +441,7 @@ def main():
     mode.add_argument('--story-continue',action='store_true',help='Check that interrupted English stories can continue from the current part')
     mode.add_argument('--fraction-lines',action='store_true',help='Check the California fraction course instead')
     mode.add_argument('--primary-geometry',action='store_true',help='Check both primary geometry courses instead')
+    mode.add_argument('--primary-data',action='store_true',help='Check the primary time, picture and bar graphs')
     args = parser.parse_args()
     offline = not args.page.startswith(('http://','https://'))
     url = Path(args.page).resolve().as_uri() if offline else args.page
@@ -422,6 +472,9 @@ def main():
             elif args.primary_geometry:
                 check_geometry(page)
                 features = 'regional geometry diagrams, narration and misconception feedback'
+            elif args.primary_data:
+                check_primary_data(page)
+                features = 'regional graphs, touch tracing and recorded teacher coaching'
             elif args.story_continue:
                 check_story_continue(page)
                 features = 'story continuation, regional teacher choice and session isolation'
