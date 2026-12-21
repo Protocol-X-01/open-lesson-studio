@@ -167,8 +167,19 @@
       select('');
     }
 
+    function finishRecordedRemoval(token) {
+      // The native journal already committed to deleting this identity. A
+      // save changes its contents, while a reused nickname changes its token.
+      try {
+        recoverRemovals([token], () => {});
+      } finally {
+        if (active?.token === token) select('');
+      }
+    }
+
     return {
-      read, save, clear, list, create, select, forget, prepareRemoval, recoverRemovals, eraseReviews, removed,
+      read, save, clear, list, create, select, forget, prepareRemoval, finishRecordedRemoval,
+      recoverRemovals, eraseReviews, removed,
       activeName: () => active?.name || '',
       activeKey: () => active?.key || '',
       activeToken: () => active?.token || '',
@@ -198,15 +209,19 @@
   function recordRemoval(token) {
     return new Promise((resolve, reject) => {
       const failure = new Error('Could not confirm removal. Reopen the classroom and check your notebooks.');
-      const timer = setTimeout(() => reject(failure), 5000);
-      journal.onmessage = event => {
-        if (event.data === 'saved:' + token) resolve();
-        else if (event.data === 'failed:' + token) reject(failure);
-        else return;
+      function settle(saved) {
         clearTimeout(timer);
+        journal.onmessage = null;
+        if (saved) resolve();
+        else reject(failure);
+      }
+      const timer = setTimeout(() => settle(false), 5000);
+      journal.onmessage = event => {
+        if (event.data === 'saved:' + token) settle(true);
+        else if (event.data === 'failed:' + token) settle(false);
       };
       try { journal.postMessage('forget:' + token); }
-      catch { clearTimeout(timer); reject(failure); }
+      catch { settle(false); }
     });
   }
   window.studioNotebooks = notebooks;
@@ -333,10 +348,17 @@
         message.textContent = 'Removing notebook…';
         try { await recordRemoval(token); }
         finally { panel.inert = false; }
-        if (notebooks.activeToken() !== token) return;
+        const closing = notebooks.activeToken() === token;
+        try { notebooks.finishRecordedRemoval(token); }
+        finally {
+          if (closing) finishSwitch();
+          else render();
+        }
+        if (!closing) return;
+      } else {
+        notebooks.forget();
+        finishSwitch();
       }
-      notebooks.forget();
-      finishSwitch();
       message.textContent = 'Notebook removed.';
       select.focus();
     } catch (error) {

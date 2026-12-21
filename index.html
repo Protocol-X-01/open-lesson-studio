@@ -2259,8 +2259,8 @@ dialog button { min-width:0; max-width:100%; overflow-wrap:anywhere }
                 <div id="line-practice-drawing"></div>
                 <form id="line-practice-form" aria-describedby="line-practice-prompt">
                   <div class="library-choices">
-                    <div><label for="line-practice-spaces">Equal spaces from 0 to 1</label><input id="line-practice-spaces" type="number" min="1" max="12" step="1" required></div>
-                    <div><label for="line-practice-landing">Spaces from 0 to your landing</label><input id="line-practice-landing" type="number" min="0" max="12" step="1" required></div>
+                    <div><label for="line-practice-spaces">Equal spaces from 0 to 1</label><input id="line-practice-spaces" type="number" min="1" max="12" step="1" autocomplete="off" required></div>
+                    <div><label for="line-practice-landing">Spaces from 0 to your landing</label><input id="line-practice-landing" type="number" min="0" max="12" step="1" autocomplete="off" required></div>
                   </div>
                   <button type="submit">Check my line</button>
                   <button id="line-practice-reset" type="reset">Clear my line</button>
@@ -3305,8 +3305,19 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
       select('');
     }
 
+    function finishRecordedRemoval(token) {
+      // The native journal already committed to deleting this identity. A
+      // save changes its contents, while a reused nickname changes its token.
+      try {
+        recoverRemovals([token], () => {});
+      } finally {
+        if (active?.token === token) select('');
+      }
+    }
+
     return {
-      read, save, clear, list, create, select, forget, prepareRemoval, recoverRemovals, eraseReviews, removed,
+      read, save, clear, list, create, select, forget, prepareRemoval, finishRecordedRemoval,
+      recoverRemovals, eraseReviews, removed,
       activeName: () => active?.name || '',
       activeKey: () => active?.key || '',
       activeToken: () => active?.token || '',
@@ -3336,15 +3347,19 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
   function recordRemoval(token) {
     return new Promise((resolve, reject) => {
       const failure = new Error('Could not confirm removal. Reopen the classroom and check your notebooks.');
-      const timer = setTimeout(() => reject(failure), 5000);
-      journal.onmessage = event => {
-        if (event.data === 'saved:' + token) resolve();
-        else if (event.data === 'failed:' + token) reject(failure);
-        else return;
+      function settle(saved) {
         clearTimeout(timer);
+        journal.onmessage = null;
+        if (saved) resolve();
+        else reject(failure);
+      }
+      const timer = setTimeout(() => settle(false), 5000);
+      journal.onmessage = event => {
+        if (event.data === 'saved:' + token) settle(true);
+        else if (event.data === 'failed:' + token) settle(false);
       };
       try { journal.postMessage('forget:' + token); }
-      catch { clearTimeout(timer); reject(failure); }
+      catch { settle(false); }
     });
   }
   window.studioNotebooks = notebooks;
@@ -3471,10 +3486,17 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
         message.textContent = 'Removing notebook…';
         try { await recordRemoval(token); }
         finally { panel.inert = false; }
-        if (notebooks.activeToken() !== token) return;
+        const closing = notebooks.activeToken() === token;
+        try { notebooks.finishRecordedRemoval(token); }
+        finally {
+          if (closing) finishSwitch();
+          else render();
+        }
+        if (!closing) return;
+      } else {
+        notebooks.forget();
+        finishSwitch();
       }
-      notebooks.forget();
-      finishSwitch();
       message.textContent = 'Notebook removed.';
       select.focus();
     } catch (error) {
@@ -8839,6 +8861,7 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
     explanation.hidden = true;
     id('line-practice-worked').textContent = '';
     form.oninput = form.onsubmit = form.onreset = null;
+    form.reset();
     feedback.textContent = '';
     drawing.replaceChildren();
     reference.replaceChildren();
@@ -9025,6 +9048,7 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
     reason.hidden = true;
     position.textContent = feedback.textContent = reasonFeedback.textContent = '';
     form.oninput = form.onsubmit = picker.onchange = reason.onclick = null;
+    form.reset();
     if (!tasks) return;
 
     for (const [index,task] of tasks.entries()) picker.add(new Option(task.title,String(index)));

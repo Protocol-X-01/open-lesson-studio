@@ -1233,6 +1233,7 @@
     explanation.hidden = true;
     id('line-practice-worked').textContent = '';
     form.oninput = form.onsubmit = form.onreset = null;
+    form.reset();
     feedback.textContent = '';
     drawing.replaceChildren();
     reference.replaceChildren();
@@ -1419,6 +1420,7 @@
     reason.hidden = true;
     position.textContent = feedback.textContent = reasonFeedback.textContent = '';
     form.oninput = form.onsubmit = picker.onchange = reason.onclick = null;
+    form.reset();
     if (!tasks) return;
 
     for (const [index,task] of tasks.entries()) picker.add(new Option(task.title,String(index)));

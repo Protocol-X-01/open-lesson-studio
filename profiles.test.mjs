@@ -199,6 +199,42 @@ test('replay an interrupted removal, then retire its token without deleting a re
   assert.equal(again.list().some(entry => entry.key === other), true);
 });
 
+test('a recorded removal survives a later save and is limited to the agreed identity', () => {
+  const {book, open, storage} = setup();
+  const key = book.create('Birch');
+  const peer = open();
+  book.select(key);
+  peer.select(key);
+  const token = book.prepareRemoval();
+  peer.save('saved while the native journal responds');
+  book.finishRecordedRemoval(token);
+  assert.equal(book.activeKey(), '');
+  assert.equal(storage.getItem(key), null);
+  assert.equal(peer.removed(), true);
+
+  const replacement = book.create('Birch');
+  book.select(replacement);
+  const oldToken = book.prepareRemoval();
+  book.forget();
+  book.select(book.create('Birch'));
+  book.save('new identity');
+  book.finishRecordedRemoval(oldToken);
+  assert.equal(book.activeKey(), replacement);
+  assert.equal(book.read(), 'new identity');
+});
+
+test('a failed recorded removal closes the selected identity and blocks it until replay', () => {
+  const {book,storage} = setup();
+  const key = book.create('Birch');
+  book.select(key);
+  const token = book.prepareRemoval();
+  storage.removeItem = () => { throw Error('read only'); };
+  assert.throws(() => book.finishRecordedRemoval(token),/read only/);
+  assert.equal(book.activeKey(),'');
+  assert.equal(book.list().length,0);
+  assert.throws(() => book.select(key),/unavailable/);
+});
+
 test('an interrupted deletion cannot be selected even if storage refuses writes', () => {
   const {book, open, storage} = setup();
   const key = book.create('Birch');

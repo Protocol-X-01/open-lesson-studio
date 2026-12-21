@@ -18,6 +18,14 @@ Both ZIPs also passed the notebook privacy checks for discard, name reuse after 
 
 At `4f06bf2`, the extracted browser downloads repeated those notebook checks. In the separate local AI classroom, retry and reconnect preserved the draft without sending it again. An optional microphone follow-up sent one previous exchange only after the learner opted in, confirmed the transcript and pressed **Ask**. The temporary model and speech services ran on the test computer. [Local AI recovery and privacy trace](../../docs/evaluation/tutor-recovery-4f06bf2.txt)
 
+### Confirmed notebook removal
+
+A browser regression check held the simulated Android deletion acknowledgement while a second tab saved the selected notebook. Before the fix, the late save left the notebook visible even after the app received confirmation that the removal had been recorded. The classroom now finishes that recorded removal by notebook ID. A later save to that ID does not stop the deletion. A new notebook with the same nickname has a different ID and keeps its saved work.
+
+Run `python3 tools/check-notebook-privacy.py --page EXTRACTED_CLASSROOM_HTML` for the delayed acknowledgement, nickname reuse and interrupted-removal checks. The fixture uses synthetic notes and a simulated Android bridge. The older native freeze remains separate device evidence.
+
+Fraction and protractor practice now clear their form values when the learner changes lesson or switches notebooks. The active notebook keeps its in-session working for a return to the same exercise. The fraction fields have autocomplete disabled. Run `python3 tools/check-notebook-history.py --page EXTRACTED_CLASSROOM_HTML` to verify draft retention when another tab saves, and clearing on Back after the notebook has been removed.
+
 ## What the rehearsal proves
 
 Use the [reproducible Android package and device rehearsal](../../docs/evaluation/android/uncertainty-4fd935f.md) and the [later Android read-aloud check](../../docs/evaluation/android/audio-99d7c7a.md). The later build can pass requested read-aloud text to Android’s text-to-speech service when it finds an installed offline English voice. The classroom’s policy describes that handoff. Recheck the public policy and signed package together before release.

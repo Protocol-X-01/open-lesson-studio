@@ -55,6 +55,13 @@ with sync_playwright() as pw:
     learner.select_option('#welcome-notebook', key)
     learner.click('#welcome-resume')
     learner.click('a[href="#school-courses"]:not([data-stage])')
+    learner.select_option('#course-path', 'us')
+    learner.select_option('#course-stage', label='Grade 3')
+    learner.select_option('#course-subject', 'Mathematics')
+    learner.select_option('#course-picker', label='Mark a park trail')
+    learner.click('#course-line-practice > summary')
+    learner.fill('#line-practice-spaces', '8')
+    learner.fill('#line-practice-landing', '6')
     learner.fill('#course-response', 'Private working')
     learner.click('#course-discuss')
     learner.fill('#tutor-question', 'Private question')
@@ -70,7 +77,21 @@ with sync_playwright() as pw:
     expect(waiting.locator('#welcome-resume')).to_be_enabled()
     assert learner.input_value('#course-response') == 'Private working'
     assert learner.input_value('#tutor-question') == 'Private question'
+    assert learner.input_value('#line-practice-spaces') == '8'
+    assert learner.input_value('#line-practice-landing') == '6'
     print('Same notebook saved while suspended kept the selection and unsaved drafts')
+
+    learner.click('#stage-close')
+    learner.select_option('#course-stage', label='Grade 4')
+    learner.select_option('#course-subject', 'Mathematics')
+    picker = learner.locator('#course-picker')
+    if picker.is_visible():
+        picker.select_option(label='Plan a robot’s turns')
+    learner.locator('#course-steps button').nth(1).click()
+    assert not learner.input_value('#line-practice-spaces')
+    assert not learner.input_value('#line-practice-landing')
+    learner.click('#course-protractor > summary')
+    learner.fill('#protractor-reading','70')
 
     for tab in (waiting, learner):
         tab.goto(origin + 'away')
@@ -83,6 +104,7 @@ with sync_playwright() as pw:
     assert not learner.input_value('#learner-notebook')
     assert not learner.input_value('#course-response')
     assert not learner.input_value('#tutor-question')
+    assert not learner.input_value('#protractor-reading')
     assert not waiting.input_value('#welcome-notebook'), 'Resume still selects the replacement notebook'
     expect(waiting.locator('#welcome-resume')).to_be_disabled()
     expect(waiting.locator('#welcome-status')).to_contain_text('choose again')
