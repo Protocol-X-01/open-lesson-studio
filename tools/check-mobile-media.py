@@ -199,6 +199,19 @@ def check_geometry(page):
         expect(page.locator('#tutor-answer')).to_contain_text(
             'square corner' if region == 'england' else 'Estimate the opening first')
         page.locator('#stage-close').tap()
+        if region == 'england':
+            page.locator('#course-steps button').nth(2).tap()
+            practice = page.locator('#course-mirror')
+            practice.locator('summary').tap()
+            check = practice.get_by_role('button',name='Check my pattern')
+            check.tap()
+            expect(practice.locator('#mirror-feedback')).to_contain_text('choose a square')
+            grid = practice.locator('#mirror-grid')
+            for index,(row,column) in enumerate(((1,5),(4,4),(3,3))):
+                practice.locator('#mirror-bead').select_option(str(index))
+                grid.get_by_role('button',name=f'Row {row}, column {column}',exact=False).tap()
+            check.tap()
+            expect(practice.locator('#mirror-feedback')).to_contain_text('All three beads match')
 
 
 def main():

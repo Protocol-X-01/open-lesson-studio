@@ -830,9 +830,13 @@
         "alignment": {
           "standard": "Year 4 · complete a symmetric figure for a given mirror line",
           "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
-          "evidence": "Complete a vertical reflection and explain why both perpendicular distance and row matter.",
-          "gap": "Complete multi-point figures across horizontal and sloping lines and identify all symmetry lines in other shapes."
+          "evidence": "Complete three-point patterns across vertical and horizontal mirrors and explain why a point on the mirror stays in place.",
+          "gap": "Reflect figures across sloping mirror lines and identify all lines of symmetry in unfamiliar shapes."
         },
+        "mirrorPractice": [
+          {"axis":"vertical","beads":[[1,1],[4,2],[3,3]]},
+          {"axis":"horizontal","beads":[[1,5],[2,2],[3,4]]}
+        ],
         "figure": {
           "kind": "table",
           "caption": "One bead and three possible reflected positions",

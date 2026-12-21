@@ -17,6 +17,80 @@ parser.add_argument('--screens', type=Path)
 args = parser.parse_args()
 courses = json.loads((root/'courses/primary-geometry.json').read_text())
 
+def check_mirror(page):
+    practice = page.locator('#course-mirror')
+    practice.locator('summary').press('Enter')
+    bead = practice.get_by_role('combobox',name='Bead to reflect')
+    mirror = practice.get_by_role('combobox',name='Choose a mirror')
+    grid = practice.get_by_role('group',name=re.compile('mirror passes through'))
+    check = practice.get_by_role('button',name='Check my pattern')
+    feedback = practice.locator('#mirror-feedback')
+    reason = practice.get_by_role('group',name='Why does bead C stay in its square?')
+    assert grid.evaluate('(grid) => grid.offsetWidth <= grid.parentElement.clientWidth')
+
+    def cell(row,column):
+        return grid.get_by_role('button',name=re.compile(fr'^Row {row}, column {column}(?:,|$)'))
+
+    def place(row,column):
+        cell(row,column).press('Enter')
+        expect(cell(row,column)).to_have_attribute('aria-pressed','true')
+
+    bead.press('Tab')
+    expect(cell(1,1)).to_be_focused()
+    cell(1,1).press('ArrowRight')
+    expect(cell(1,2)).to_be_focused()
+    cell(1,2).press('ArrowLeft')
+    cell(1,1).press('Enter')
+    check.press('Enter')
+    expect(feedback).to_contain_text('opposite side')
+    expect(reason).to_be_hidden()
+    place(2,5)
+    check.press('Enter')
+    expect(feedback).to_contain_text('keep the row')
+    place(1,4)
+    check.press('Enter')
+    expect(feedback).to_contain_text('same distance')
+    place(1,5)
+    check.press('Enter')
+    expect(feedback).to_contain_text('Bead B — choose a square')
+    bead.select_option('1')
+    place(4,4)
+    bead.select_option('2')
+    place(3,4)
+    check.press('Enter')
+    expect(feedback).to_contain_text('it starts on the mirror')
+    place(3,3)
+    check.press('Enter')
+    expect(feedback).to_contain_text('All three beads match')
+    reason.get_by_role('button',name=re.compile('must move')).press('Enter')
+    expect(reason.get_by_role('status')).to_contain_text('How far away is bead C?')
+    reason.get_by_role('button',name=re.compile('distance to the mirror is zero')).press('Enter')
+    expect(reason.get_by_role('status')).to_contain_text('same place')
+    if args.screens:
+        grid.screenshot(path=args.screens/'vertical-reflection.png')
+
+    mirror.press('End')
+    expect(grid).to_have_accessible_name('The horizontal mirror passes through row 3.')
+    expect(reason).to_be_hidden()
+    place(5,4)
+    check.press('Enter')
+    expect(feedback).to_contain_text('keep the column')
+    place(5,5)
+    bead.select_option('1')
+    place(4,2)
+    bead.select_option('2')
+    place(3,4)
+    check.press('Enter')
+    expect(feedback).to_contain_text('All three beads match')
+    practice.get_by_role('button',name='Clear my pattern').press('Enter')
+    expect(reason).to_be_hidden()
+    expect(grid.locator('[aria-pressed=true]')).to_have_count(0)
+    mirror.press('Home')
+    expect(cell(3,3)).to_have_attribute('aria-pressed','true')
+    expect(reason.get_by_role('status')).to_contain_text('same place')
+    print('Mirror practice: both orientations, keyboard placement, separate drafts, and targeted clues passed.')
+
+
 with sync_playwright() as pw:
     browser = pw.chromium.launch(executable_path=shutil.which('chromium'), args=['--mute-audio'])
     for course in courses:
@@ -66,6 +140,10 @@ with sync_playwright() as pw:
             }"""), lesson['title']
             if args.screens:
                 diagram.screenshot(path=args.screens/f"{course['id']}-{index}.png")
+            if 'mirrorPractice' in lesson:
+                saved = page.evaluate('studioReview.snapshot()')
+                check_mirror(page)
+                assert page.evaluate('studioReview.snapshot()') == saved
             if 'protractorPractice' in lesson:
                 practice = page.locator('#course-protractor')
                 practice.locator('summary').press('Enter')
@@ -193,6 +271,11 @@ with sync_playwright() as pw:
             assert lesson['figure']['caption'] in questions
             assert lesson['coach']['worked'] in answers
             assert lesson['coach']['worked'] not in questions
+        if course['path'] == 'england':
+            assert 'Build a vertical mirror pattern' in questions
+            assert 'Build a horizontal mirror pattern' in questions
+            key = 'Reflection of bead A lands in row 5, column 5.'
+            assert key in answers and key not in questions
         assert not failures, failures
         print(f"{course['title']}: diagrams, narration, three transfers, eight teacher recordings and workbook passed.",flush=True)
         page.close()

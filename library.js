@@ -23,7 +23,7 @@
   const usToggle = id('us-locale');
   const localize = window.studioLocale.localize;
   const stageLabel = code => ({ks1:'Key Stage 1 / US elementary',ks2:'Key Stage 2 / US elementary',ks3:'Key Stage 3 / US middle school',ks4:'Key Stage 4 / US high school'})[code] || stageNames[code];
-  let steps, notes, done, currentStep, paragraph, swapped, guideIndex, lineWork, protractorWork;
+  let steps, notes, done, currentStep, paragraph, swapped, guideIndex, lineWork, protractorWork, mirrorWork;
   let activeRequest;
   const dirty = () => window.studioNotebooks.markDirty();
   function buildStageOptions() {
@@ -1493,6 +1493,154 @@
     picker.onchange();
   }
 
+  function reflectedBead(axis,[row,column]) {
+    return axis === 'vertical' ? [row,6-column] : [6-row,column];
+  }
+
+  function renderMirrorPractice(tasks) {
+    const panel = id('course-mirror');
+    const picker = id('mirror-task'), beadPicker = id('mirror-bead'), grid = id('mirror-grid');
+    const axisLabel = id('mirror-axis'), placement = id('mirror-placement'), feedback = id('mirror-feedback');
+    const check = id('mirror-check'), clear = id('mirror-clear');
+    const reason = id('mirror-reason'), reasonFeedback = id('mirror-reason-feedback');
+    panel.open = false;
+    panel.hidden = !tasks;
+    reason.hidden = true;
+    picker.replaceChildren();
+    beadPicker.replaceChildren();
+    grid.replaceChildren();
+    axisLabel.textContent = placement.textContent = feedback.textContent = reasonFeedback.textContent = '';
+    picker.onchange = beadPicker.onchange = grid.onclick = grid.onkeydown = check.onclick = clear.onclick = reason.onclick = null;
+    if (!tasks) return;
+
+    const names = ['A','B','C'];
+    for (const [i,task] of tasks.entries()) picker.add(new Option(task.axis === 'vertical' ? 'Vertical mirror' : 'Horizontal mirror',String(i)));
+    for (const [i,name] of names.entries()) beadPicker.add(new Option('Bead '+name,String(i)));
+    const drafts = mirrorWork.get(tasks) || tasks.map(() => ({
+      bead:0, placed:[null,null,null], feedback:'', matched:false, reason:''
+    }));
+    mirrorWork.set(tasks,drafts);
+    const current = () => [tasks[Number(picker.value)],drafts[Number(picker.value)]];
+    const squares = Array.from({length:25},(_,index) => [Math.floor(index/5)+1,index%5+1]);
+    const describe = ([row,column]) => 'Row '+row+', column '+column;
+    const indexOf = ([row,column]) => (row-1)*5+column-1;
+    const cells = squares.map((_,index) => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.dataset.square = String(index);
+      button.tabIndex = index === 0 ? 0 : -1;
+      grid.append(button);
+      return button;
+    });
+
+    function draw() {
+      const [task,draft] = current();
+      const vertical = task.axis === 'vertical';
+      grid.dataset.axis = task.axis;
+      axisLabel.textContent = vertical ? 'The vertical mirror passes through column 3.' : 'The horizontal mirror passes through row 3.';
+      for (const [index,point] of squares.entries()) {
+        const button = cells[index];
+        const original = task.beads.findIndex(bead => indexOf(bead) === index);
+        const copies = names.filter((_,bead) => draft.placed[bead] === index);
+        const onMirror = point[vertical ? 1 : 0] === 3;
+        button.classList.toggle('mirror-axis',onMirror);
+        button.setAttribute('aria-pressed',String(draft.placed[draft.bead] === index));
+        const description = [describe(point),onMirror && 'on the mirror',
+          original >= 0 && 'original bead '+names[original],copies.length && 'reflections of '+copies.join(', ')];
+        button.setAttribute('aria-label',description.filter(Boolean).join(', '));
+        button.replaceChildren();
+        for (const [label,isCopy] of [[names[original],false],[copies.map(name => name+'′').join(' '),true]]) {
+          if (!label) continue;
+          const span = document.createElement('span');
+          span.textContent = label;
+          if (isCopy) span.className = 'mirror-copy';
+          button.append(span);
+        }
+      }
+      const destination = draft.placed[draft.bead];
+      placement.textContent = 'Bead '+names[draft.bead]+' starts at '+describe(task.beads[draft.bead]).toLowerCase()+'. '+
+        (destination === null ? 'Choose a square for its reflection.' : 'Its reflection is placed at '+describe(squares[destination]).toLowerCase()+'.');
+      feedback.textContent = draft.feedback;
+      reason.hidden = !draft.matched;
+      reasonFeedback.textContent = draft.reason;
+    }
+
+    function setSquare(index, focus = false) {
+      const previous = grid.querySelector('[tabindex="0"]');
+      if (previous) previous.tabIndex = -1;
+      cells[index].tabIndex = 0;
+      if (focus) cells[index].focus();
+    }
+
+    picker.onchange = () => {
+      const [,draft] = current();
+      beadPicker.value = String(draft.bead);
+      setSquare(draft.placed[draft.bead] ?? 0);
+      draw();
+    };
+    beadPicker.onchange = () => {
+      const [,draft] = current();
+      draft.bead = Number(beadPicker.value);
+      setSquare(draft.placed[draft.bead] ?? 0);
+      draw();
+    };
+    grid.onclick = event => {
+      const cell = event.target.closest('[data-square]');
+      if (!cell) return;
+      const index = Number(cell.dataset.square);
+      const [,draft] = current();
+      draft.placed[draft.bead] = index;
+      Object.assign(draft,{feedback:'',matched:false,reason:''});
+      setSquare(index,true);
+      draw();
+    };
+    grid.onkeydown = event => {
+      const square = squares[Number(event.target.dataset.square)];
+      if (!square) return;
+      const [row,column] = square;
+      const moves = {ArrowUp:[row-1,column],ArrowDown:[row+1,column],ArrowLeft:[row,column-1],ArrowRight:[row,column+1]};
+      if (!Object.hasOwn(moves,event.key)) return;
+      const next = moves[event.key];
+      event.preventDefault();
+      if (next.every(value => value >= 1 && value <= 5)) setSquare(indexOf(next),true);
+    };
+    check.onclick = () => {
+      const [task,draft] = current();
+      const axis = task.axis === 'vertical' ? 1 : 0;
+      const firstError = task.beads.findIndex((bead,index) => draft.placed[index] !== indexOf(reflectedBead(task.axis,bead)));
+      draft.matched = firstError === -1;
+      if (draft.matched) {
+        draft.feedback = 'All three beads match when the pattern folds along the mirror.';
+      } else {
+        const original = task.beads[firstError];
+        const target = draft.placed[firstError];
+        const copy = squares[target];
+        const clue = target === null ? 'choose a square for its reflection.' :
+          original[axis] === 3 ? 'it starts on the mirror. Where would the fold put a bead on the line?' :
+          copy[1-axis] !== original[1-axis] ? 'keep the '+(axis ? 'row' : 'column')+' and move straight across the mirror.' :
+          (copy[axis]-3)*(original[axis]-3) >= 0 ? 'look for a square on the opposite side of the mirror.' :
+            'count the spaces from the mirror. Use the same distance on both sides.';
+        draft.feedback = 'Bead '+names[firstError]+' — '+clue;
+      }
+      draw();
+    };
+    clear.onclick = () => {
+      const [,draft] = current();
+      Object.assign(draft,{placed:[null,null,null],matched:false,reason:'',feedback:'Pattern cleared.'});
+      setSquare(0);
+      draw();
+    };
+    reason.onclick = event => {
+      const choice = event.target.dataset.mirrorReason;
+      const [,draft] = current();
+      if (!choice || !draft.matched) return;
+      draft.reason = choice === 'zero' ? 'A point on the mirror lies on the fold, so its reflection is in the same place.' :
+        'A reflection keeps the original distance from the mirror. How far away is bead C?';
+      reasonFeedback.textContent = draft.reason;
+    };
+    picker.onchange();
+  }
+
   function renderFigure(figure, panel = id('course-figure'), {interactive = true} = {}) {
     panel.replaceChildren();
     if (figurePlots.get(panel)?.figure !== figure) figurePlots.delete(panel);
@@ -1730,6 +1878,7 @@
     renderFigure(lesson.figure);
     renderLinePractice(lesson.linePractice);
     renderProtractorPractice(lesson.protractorPractice);
+    renderMirrorPractice(lesson.mirrorPractice);
     renderMeasurement(lesson.measurementModel);
     id('course-task').textContent = localize(lesson.try);
     id('course-answer').textContent = localize(lesson.check);
@@ -1852,6 +2001,7 @@
     steps = Object.create(null); done = Object.create(null); notes = Object.create(null);
     lineWork = new WeakMap();
     protractorWork = new WeakMap();
+    mirrorWork = new WeakMap();
     // Older notebooks stored this course under its former stage.
     const oldId = 'maths-ks1-thousand', newId = 'maths-ks2-thousand';
     for (const course of courses) {
@@ -2008,6 +2158,6 @@
     dirty();
   }
   window.addEventListener('pagehide', () => id('practical-measurements').querySelector('form')?.reset());
-  window.studioLibrary = {scienceExperiment,renderFigure,renderPractical,openCourse,snapshot,restore,setStage,alignReader,currentCourse,tutorContext,
+  window.studioLibrary = {scienceExperiment,renderFigure,renderPractical,reflectedBead,openCourse,snapshot,restore,setStage,alignReader,currentCourse,tutorContext,
     usedHelp:() => supported || id('course-check').open};
 })();

@@ -61,6 +61,12 @@
           if (practice.reasonPrompt) add(block,'p',practice.reasonPrompt);
           add(block,'div','','writing-space');
         }
+        for (const {axis,beads} of unit.mirrorPractice || []) {
+          add(block,'h2',axis === 'vertical' ? 'Build a vertical mirror pattern' : 'Build a horizontal mirror pattern');
+          add(block,'p','Draw a grid with five rows and five columns. Count rows down from the top and columns across from the left. Draw the mirror through the middle of '+(axis === 'vertical' ? 'column 3.' : 'row 3.'));
+          beads.forEach(([row,column],i) => add(block,'p','Bead '+'ABC'[i]+' starts at row '+row+', column '+column+'. Draw its reflection.'));
+          add(block,'div','','writing-space');
+        }
         if (unit.coach) {
           const {transfer,discussion,reasoningStep} = unit.coach;
           add(block,'h2','Try a new problem');
@@ -107,6 +113,14 @@
               .map(parts => (parts * landing / spaces)+'/'+parts);
             add(section,'p',matches.join(', ')+(matches.length > 1 ? ' all reach' : ' reaches')+' the same point as '+landing+'/'+spaces+'.');
           }
+        }
+        for (const {axis,beads} of unit.mirrorPractice || []) {
+          add(section,'h3',axis === 'vertical' ? 'Vertical mirror pattern' : 'Horizontal mirror pattern');
+          beads.forEach((point,i) => {
+            const [row,column] = window.studioLibrary.reflectedBead(axis,point);
+            add(section,'p','Reflection of bead '+'ABC'[i]+' lands in row '+row+', column '+column+'.');
+          });
+          add(section,'p','Bead C stays on the mirror because its distance from the fold is zero.');
         }
         if (unit.practical?.worked) {
           add(section,'h3','Check your investigation');

@@ -385,6 +385,28 @@
                   <p id="protractor-reason-feedback" role="status" aria-atomic="true"></p>
                 </fieldset>
               </details>
+              <details id="course-mirror" class="family-note" hidden>
+                <summary>Build a mirror pattern</summary>
+                <p id="mirror-instructions">Choose a bead, then choose the square for its reflection. Use arrow keys to move around the grid and Enter to place the bead.</p>
+                <div class="library-choices">
+                  <div><label for="mirror-task">Choose a mirror</label><select id="mirror-task" autocomplete="off"></select></div>
+                  <div><label for="mirror-bead">Bead to reflect</label><select id="mirror-bead" autocomplete="off"></select></div>
+                </div>
+                <p id="mirror-axis"></p>
+                <div class="mirror-scroll">
+                  <div id="mirror-grid" role="group" aria-labelledby="mirror-axis" aria-describedby="mirror-instructions"></div>
+                </div>
+                <p id="mirror-placement" role="status" aria-atomic="true"></p>
+                <button type="button" id="mirror-check">Check my pattern</button>
+                <button type="button" id="mirror-clear">Clear my pattern</button>
+                <p id="mirror-feedback" role="status" aria-atomic="true"></p>
+                <fieldset id="mirror-reason" hidden>
+                  <legend>Why does bead C stay in its square?</legend>
+                  <button type="button" data-mirror-reason="zero">Its distance to the mirror is zero.</button>
+                  <button type="button" data-mirror-reason="side">Its reflection must move one square across the mirror.</button>
+                  <p id="mirror-reason-feedback" role="status" aria-atomic="true"></p>
+                </fieldset>
+              </details>
               <section id="measurement-model" aria-labelledby="measurement-title" hidden>
                 <h4 id="measurement-title"></h4>
                 <div id="measurement-diagram" aria-hidden="true"></div>

@@ -228,6 +228,25 @@ with sync_playwright() as pw:
                 sleep(.25)
             else:
                 raise AssertionError((grade,phrase,requests))
+            if region == "england":
+                page.locator("#course-steps button").nth(2).click()
+                page.locator("#course-mirror > summary").click()
+                check_pattern = page.get_by_role("button",name="Check my pattern",exact=True)
+                start = len(announcements())
+                check_pattern.focus()
+                wait_for_speech("Check my pattern",start)
+                start = len(announcements())
+                key("Return")
+                clue = "choose a square for its reflection."
+                for _ in range(30):
+                    requests = announcements()[start:]
+                    spoken = next((line for line in requests if clue in line), None)
+                    if spoken:
+                        print(grade + ": " + spoken,flush=True)
+                        break
+                    sleep(.25)
+                else:
+                    raise AssertionError((grade,clue,requests))
         page.locator("#course-protractor > summary").click()
         check = page.get_by_role("button",name="Check my measurement",exact=True)
         start = len(announcements())
