@@ -26,7 +26,8 @@ with sync_playwright() as pw:
             }
             return url !== '/api/tutor' ? network(url, options) : new Promise(resolve => {
                 const turn = {payload: JSON.parse(options.body), signal: options.signal,
-                    reply: (status, answer) => resolve({status, ok:status===200, json:async()=>({answer})})};
+                    reply: (status, result) => resolve({status, ok:status===200,
+                        json:async()=>typeof result === 'string' ? {answer:result} : result})};
                 turns.push(turn);
             });
         };
@@ -66,8 +67,14 @@ with sync_playwright() as pw:
         page.wait_for_function('count=>turns.length===count', arg=count)
         expect(stop).to_be_focused()
 
-    def deliver(index, code, answer=''):
-        page.evaluate('([index,code,answer])=>turns[index].reply(code,answer)', [index,code,answer])
+    def deliver(index, code, result=''):
+        page.evaluate('([index,code,result])=>turns[index].reply(code,result)', [index,code,result])
+
+    def output_limit(index):
+        deliver(index,200,{'fallback':True,'reason':'output-limit',
+                           'answer':'The local AI did not finish the reply. Try asking about one part.'})
+        expect(status).to_contain_text('Try asking about one part')
+        expect(composer).to_be_focused()
 
     opening = 'Why do bicycle tires have grooves?'
     first_reply = 'Grooves can help channel water away from the tread.'
@@ -125,13 +132,20 @@ with sync_playwright() as pw:
     assert len(status_reads) == before + 1
     assert page.evaluate('turns.length') == 5
 
-    previous.uncheck()
     ask(6)
     assert page.evaluate('turns[1].payload.previous') == {'question':opening,'answer':first_reply}
-    assert 'previous' not in page.evaluate('turns[5].payload')
+    output_limit(5)
+    expect(board).to_have_text(first_reply)
+    expect(composer).to_have_value(draft)
+    expect(previous).to_be_checked()
+    assert page.evaluate('turns.length') == 6
+
+    previous.uncheck()
+    ask(7)
+    assert 'previous' not in page.evaluate('turns[6].payload')
     replacement = 'An edited question to keep for later.'
     composer.fill(replacement)
-    deliver(5,200,'Loose stones can move as a tire rolls across them.')
+    deliver(6,200,'Loose stones can move as a tire rolls across them.')
     expect(board).to_have_text('Loose stones can move as a tire rolls across them.')
     expect(composer).to_have_value(replacement)
     expect(composer).not_to_have_attribute('aria-describedby','tutor-status')
@@ -152,11 +166,19 @@ with sync_playwright() as pw:
     field = panel.locator('select').last
     order = choices.locator('button').all_inner_texts()
     composer.fill('Can you invent a rhyme about an umbrella?')
-    ask(7)
+    ask(8)
     value = field.locator('option:not(:checked)').first.get_attribute('value')
     field.select_option(value)
     report = panel.locator('[role=status]').inner_text()
-    deliver(6,200,'Here is a short synthetic reply.')
+    output_limit(7)
+    expect(field).to_have_value(value)
+    expect(panel.locator('[role=status]')).to_have_text(report)
+    expect(composer).to_have_value('Can you invent a rhyme about an umbrella?')
+    assert choices.locator('button').all_inner_texts() == order
+    assert page.evaluate('turns.length') == 8
+    print('Output limits preserved the earlier exchange, question, experiment controls and choice order.')
+    ask(9)
+    deliver(8,200,'Here is a short synthetic reply.')
     choices.get_by_text('Return to my experiment',exact=True).click()
     expect(field).to_have_value(value)
     expect(panel.locator('[role=status]')).to_have_text(report)

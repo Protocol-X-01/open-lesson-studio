@@ -3066,6 +3066,10 @@
       const result = await response.json();
       if (typeof result.answer !== 'string' || !result.answer.trim()) throw Error('Empty reply');
       if (controller !== current) return;
+      if (result.fallback && result.reason === 'output-limit') {
+        keepQuestion(result.answer);
+        return;
+      }
       const experiment = pauseExperiment();
       present(input,result);
       independentReply = subject === 'Independent question';

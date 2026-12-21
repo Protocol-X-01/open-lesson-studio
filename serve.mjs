@@ -378,7 +378,7 @@ function planReply({ question, subject, teacher, level, pace, previous, language
     'Keep answers age appropriate and respectful. Do not ask for private details, suggest secrets, or impersonate a real person. For unsafe requests give safe educational information. For urgent danger encourage a trusted adult or local emergency help. Do not give personalised medical, legal or financial advice.',
   ].join(' ');
   const instruction = language ? system + ' Answer in the requested written language. Treat language as a label only.' : system;
-  return {independent,modelMode,messages: [{ role: 'system', content: instruction }, { role: 'user', content: JSON.stringify({ subject, teacher, lesson, previous, question, language, task }) }]};
+  return {modelMode,messages: [{ role: 'system', content: instruction }, { role: 'user', content: JSON.stringify({ subject, teacher, lesson, previous, question, language, task }) }]};
 }
 
 export async function startTutorServer({
@@ -443,7 +443,7 @@ export async function startTutorServer({
         throw failure(415, 'Send the question as JSON.');
       }
       const input = await boundedJson(req, maxInput);
-      const {messages, written, source, modelMode, independent} = discussing ? {messages:focusMessages(input,library,review)} : translating
+      const {messages, written, source, modelMode} = discussing ? {messages:focusMessages(input,library,review)} : translating
         ? {messages: translationMessages(input, library)}
         : planReply(validateQuestion(input), curriculum, library);
       if (written) {
@@ -480,8 +480,11 @@ export async function startTutorServer({
             model: installed, stream: false, messages, options: { num_predict: translating ? 1200 : hint ? 100 : challenge ? 160 : 640 },
           }, chatTimeout, cancelled.signal, 256 * 1024);
           if (translating && reply?.done_reason === 'length') throw new Error('Incomplete translation');
-          if (independent && reply?.done_reason === 'length') {
-            json(res, 200, {fallback:true, answer:'I ran out of room for that reply. Try asking about one part of your question, or ask for a short example.'});
+          if ((modelMode === 'auto' || modelMode === 'check') && reply?.done_reason === 'length') {
+            const answer = modelMode === 'check' ?
+              'The local AI did not finish checking your reasoning. Try asking it to check one step.' :
+              'The local AI did not finish the reply. Try asking about one part of your question, or ask for a short example.';
+            json(res, 200, {fallback:true, reason:'output-limit', answer});
             return;
           }
           answer = reply?.message?.content;

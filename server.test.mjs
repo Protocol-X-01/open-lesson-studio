@@ -329,14 +329,25 @@ test('independent tutoring forwards only explicitly supplied context', async t =
   }
 });
 
-test('an incomplete independent reply becomes a study prompt instead of a partial answer', async t => {
-  const {post} = await setup(t,{chatReply:{message:{content:'A half-finished thought'},done_reason:'length'}});
-  const response = await post({...input,subject:'Independent question'});
-  assert.equal(response.status,200);
-  const result = await response.json();
-  assert.equal(result.fallback,true);
-  assert.match(result.answer,/one part of your question/);
-  assert.doesNotMatch(result.answer,/half-finished/);
+test('an incomplete explanation or reasoning check never exposes the partial model reply', async t => {
+  const {post,calls} = await setup(t,{
+    chatReply:{message:{content:'Your reasoning is correct because'},done_reason:'length'},
+  });
+  const question = 'Would a second counterexample help test how I reasoned?';
+  for (const [subject,mode,message] of [
+    ['Independent question','auto',/one part of your question/],
+    ['course/england-ks3-equations/0','auto',/one part of your question/],
+    ['Independent question','check',/check one step/],
+  ]) {
+    const response = await post({...input,subject,mode,question});
+    assert.equal(response.status,200);
+    const result = await response.json();
+    assert.equal(result.fallback,true);
+    assert.equal(result.reason,'output-limit');
+    assert.match(result.answer,message);
+    assert.doesNotMatch(result.answer,/reasoning is correct/);
+  }
+  assert.equal(calls.filter(call=>call.path === '/api/chat').length,3);
 });
 
 test('a Primary evidence follow-up includes Mia’s authored example in the mock model request', async t => {

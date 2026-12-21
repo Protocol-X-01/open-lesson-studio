@@ -147,6 +147,9 @@ with sync_playwright() as pw:
     if tutor_recovery:
         origin = "http://127.0.0.1:4178/"
         source = Path(os.environ["CLASSROOM"]).resolve()
+        busy_message = "The local AI is busy. You can try your question again."
+        output_limit = "The local AI did not finish the reply. Try asking about one part of your question, or ask for a short example."
+        replies = iter(((429,{}),(200,{"fallback":True,"reason":"output-limit","answer":output_limit})))
         def reply(route):
             url = route.request.url
             if url == origin:
@@ -155,7 +158,8 @@ with sync_playwright() as pw:
                 route.fulfill(json={"available":True})
             elif url == origin+"api/tutor":
                 sleep(.7)
-                route.fulfill(status=429,json={})
+                status, result = next(replies)
+                route.fulfill(status=status,json=result)
             else:
                 route.fulfill(json={})
         page.route(origin+"**",reply)
@@ -516,15 +520,15 @@ with sync_playwright() as pw:
         page.click("#talk-teacher")
         question = "Why do bicycle tires have grooves?"
         page.fill("#tutor-question",question)
-        page.focus("#ask-tutor")
-        start = len(announcements())
-        key("Return")
-        message = "The local AI is busy. You can try your question again."
-        page.wait_for_function("message => document.getElementById(\x22tutor-status\x22).textContent === message",
-                               arg=message)
-        wait_for_speech(message,start)
-        assert page.locator("#tutor-question:focus").input_value() == question
-        print(message,flush=True)
+        for message in (busy_message,output_limit):
+            page.focus("#ask-tutor")
+            start = len(announcements())
+            key("Return")
+            page.wait_for_function("message => document.getElementById(\x22tutor-status\x22).textContent === message",
+                                   arg=message)
+            wait_for_speech(message,start)
+            assert page.locator("#tutor-question:focus").input_value() == question
+            print(message,flush=True)
         browser.close()
         raise SystemExit(0)
 
