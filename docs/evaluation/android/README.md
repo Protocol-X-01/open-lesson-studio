@@ -1,5 +1,7 @@
 # Android rehearsals
 
+The `c9adf6c` rehearsal reproduces the unsigned packages and checks both primary graph courses, including Robin’s British and American follow-ups, on the installed offline classroom. [Primary data rehearsal](primary-data-c9adf6c.md)
+
 The `fc273e1` rehearsal reproduces the unsigned packages, tests story continuation and both primary ecosystem courses, and checks that Android’s local backup transport refuses the classroom package. [Ecosystems, story continuation and backup evidence](ecosystems-and-backup-fc273e1.md)
 
 The `d8385a8` rehearsal reproduces the unsigned packages, tests story pause and resume, and exercises the updated England hinge and California protractor follow-ups in the installed offline classroom. [Updated story and geometry rehearsal](story-practice-d8385a8.md)
