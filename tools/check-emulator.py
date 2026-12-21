@@ -104,6 +104,8 @@ parser.add_argument('--stage-circuit-reader',action='store_true',
                     help='With --upper-physical england, save the first circuit lesson for TalkBack')
 parser.add_argument('--fractions', action='store_true',
                     help='Revise an equal-shares misconception and complete a new fraction problem offline')
+parser.add_argument('--fraction-lines', action='store_true',
+                    help='Trace California Grade 3 fractions and ask for a hint offline')
 parser.add_argument('--number-reasoning', action='store_true',
                     help='Explain and revise two place-value choices on a fresh Pixel 6 emulator')
 parser.add_argument('--science-coaching', action='store_true',
@@ -129,7 +131,7 @@ classroom_test = (args.stage_chart or args.primary_reading or args.primary_scien
                   args.measurement_model or args.teacher_comparison or args.evidence_teacher_comparison or args.matter_teacher_comparison or
                   args.secondary_maths or args.offline_reply_sources or args.everyday_comparisons or args.secondary_computing or args.science_inquiry or
                   args.science_coaching or args.number_reasoning or args.explained_choice or args.fractions or args.energy or args.upper_physical or
-                  args.matter_workbook)
+                  args.matter_workbook or args.fraction_lines)
 if args.stage_chart and any(value for key,value in vars(args).items() if key not in ('device','stage_chart')):
     parser.error('Run chart staging on its own')
 if args.explained_choice and any(value for key,value in vars(args).items() if key not in ('device','explained_choice')):
@@ -215,6 +217,8 @@ if args.stage_circuit_reader and (args.upper_physical != 'england' or args.physi
     parser.error('--stage-circuit-reader requires only --upper-physical england')
 if args.fractions and any(value for key,value in vars(args).items() if key not in ('device','fractions')):
     parser.error('Run fractions on its own')
+if args.fraction_lines and any(value for key,value in vars(args).items() if key not in ('device','fraction_lines')):
+    parser.error('Run fraction lines on their own')
 if args.number_reasoning and any(value for key,value in vars(args).items() if key not in ('device','number_reasoning')):
     parser.error('Run number reasoning on its own')
 if args.science_inquiry and any(value for key,value in vars(args).items() if key not in ('device','science_inquiry')):
@@ -275,12 +279,19 @@ def flatten(item):
 def read():
     with tempfile.TemporaryDirectory() as folder:
         dest = Path(folder) / 'layout.json'
-        subprocess.run(['android','--sdk='+os.environ['ANDROID_HOME'],'layout', *(['--no-idle'] if args.notebook_restart or args.review_cycle or args.greeting or classroom_test else []),
+        subprocess.run(['android','--no-metrics','--sdk='+os.environ['ANDROID_HOME'],'layout', *(['--no-idle'] if args.notebook_restart or args.review_cycle or args.greeting or classroom_test else []),
                         '--device='+args.device,'-o',dest],check=True,stdout=subprocess.DEVNULL)
         windows = json.loads(dest.read_text())
-    if any(w.get('type') == 'APPLICATION' and w.get('focused') and 'package' not in w for w in windows):
-        raise RuntimeError('Android CLI layout omitted the app package. Use the tested CLI 1.1.17205650 via ANDROID_USER_HOME.')
-    return [node for window in windows if window.get('package') == APP for node in flatten(window)]
+    classroom = [window for window in windows if window.get('package') == APP]
+    if not classroom:
+        # Some CLI versions omit the package. Android itself must identify the
+        # focused activity before coordinates from that window are usable.
+        unnamed = [window for window in windows if window.get('type') == 'APPLICATION'
+                   and window.get('focused') and 'package' not in window]
+        if unnamed and APP+'/' in shell('dumpsys','window','|','grep','mCurrentFocus'):
+            require(len(unnamed) == 1, 'Multiple unnamed focused application windows')
+            classroom = unnamed
+    return [node for window in classroom for node in flatten(window)]
 
 
 def welcome():
@@ -1295,6 +1306,52 @@ def secondary_classroom():
             require(monotonic()<deadline,'Android print preview did not open')
             sleep(1)
         print('Native print preview opened. Inspect and dismiss it on the disposable emulator.',flush=True)
+        return
+    if args.fraction_lines:
+        press('course-path')
+        press('US · California standards')
+        press('course-stage')
+        press('Grade 3')
+        press('course-subject')
+        press('Mathematics')
+        press('course-picker')
+        press('Mark a park trail')
+
+        pid = shell('pidof', APP)
+        for title, marker, distance, whole in (
+            ('1. Make equal steps', 'A', '1 step', 4),
+            ('2. Locate a trail marker', 'T', '4 equal steps', 6),
+            ('3. Give one spot two names', 'Q', '4 equal steps', 8),
+        ):
+            press(title, up=True)
+            nodes = reveal(nodes, 'Read activity aloud')
+            touch(nodes, 'Read activity aloud')
+            wait_audio(pid, True)
+            nodes = read()
+            expect('Playing the lesson recording.')
+            press('Stop listening', up=True)
+            wait_audio(pid, False)
+            press('Trace to ' + marker)
+            status = f'Marker {marker} is {distance} from 0. The whole line has {whole} equal steps.'
+            expect(status)
+            print(status, flush=True)
+
+        press('course-discuss')
+        ask('Are 3/6 and 4/8 equal on this number line?')
+        expect('They land at the same point. Each fraction reaches halfway along the same whole.')
+        print('The written comparison named the common halfway point.', flush=True)
+        # Reopen at the same lesson to check the hint without a worked answer
+        # already on the board.
+        press('stage-close', up=True)
+        press('course-discuss')
+        ask('Give me a clue: Are 3/6 and 4/8 equal?')
+        expect('How could you mark both fractions from zero on two lines with the same whole?')
+        require(not heard(nodes, 'Each fraction reaches halfway'), 'The hint revealed the worked result')
+        print('Recorded narration, three native traces, the comparison and an open hint passed.', flush=True)
+        press('stage-close', up=True)
+        press('My notebook & printing', up=True)
+        press('save-progress')
+        expect('Saved your place')
         return
     if args.fractions:
         press('course-stage')

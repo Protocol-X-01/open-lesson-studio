@@ -11,6 +11,12 @@ The ordered bundle declares 16 KB page alignment. The two ARM libraries passed 1
 
 The first installed rehearsal exposed low contrast on the teacher’s number line. It is fixed in the classroom source. The package hashes above identify the build that exposed it.
 
+## Installed rehearsal
+
+The ARM64 test split passed 16 KB ZIP alignment. On an offline API 36 emulator, installed split readback matched the bundle’s native library, DEX and asset payloads before and after the rehearsal. Android showed active playback for each of the three classroom recordings and stopped each one on request. The three traces reported the expected distances. Maya gave the halfway comparison. A separate pass reopened the classroom, requested the open hint and saved the selected lesson to the local notebook. The first automated pass ended during the second question. These observations cover the individual steps across two runs.
+
+The silent TalkBack fixture did not observe the trace control during its cold keyboard traversal. Tracing from the selected lesson with TalkBack remains open.
+
 ## Physical-device checks
 
 Open **School courses → US · California standards → Grade 3 → Mathematics → Mark a park trail**. Check the three activities in order. Each **Read activity aloud** control should play Maya’s American English recording and stop on request. In the three diagrams, tracing to A, T and Q should report one of four steps, four of six and four of eight respectively. In the last lesson, ask whether 3/6 and 4/8 are equal. The comparison should say that both land halfway along the same whole. When explicitly asked for a clue, Maya should ask how to mark both lines from zero using the same whole.

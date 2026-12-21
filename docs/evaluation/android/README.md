@@ -1,5 +1,7 @@
 # Android rehearsals
 
+The `30a11ce` rehearsal checks California Grade 3 fraction narration, marker tracing and written coaching on offline Android 16. It also identified the low contrast on the teacher’s number line, corrected in later classroom source. [Fraction number-line rehearsal](fraction-lines-30a11ce.md)
+
 The `71b8196` rehearsal reproduces the unsigned packages and checks Robin’s two regional story voices, the Stop control and a single **Learn together** turn on offline Android 16. [English story recordings on Android](stories-71b8196.md)
 
 The `c117224` rehearsal checks Maya’s British and American science coaching recordings on offline Android 16. It captures the emulator audio and matches it against the bundled recordings. [Recorded science coaching on Android](science-voices-c117224.md)
