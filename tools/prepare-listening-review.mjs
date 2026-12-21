@@ -4,6 +4,7 @@ import {execFileSync} from 'node:child_process';
 import {lstat, mkdir, mkdtemp, readFile, realpath, rename, rm, writeFile} from 'node:fs/promises';
 import {basename, dirname, isAbsolute, join, relative, resolve, sep} from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {parseArgs} from 'node:util';
 import {buildPage, readCurriculum} from '../build.mjs';
 import {readLibrary} from '../library-data.mjs';
 import {expectedEmbedded, expectedTracks} from './media-index.mjs';
@@ -115,7 +116,7 @@ ${groups.map(group=>'<section id="'+group.region+'"><h2>'+group.label+'</h2>'+gr
 </main></body></html>\n`;
 }
 
-async function prepare(destination,inline) {
+async function prepare(destination,inline,courseIds) {
   const parent = await realpath(dirname(resolve(destination)));
   const output = join(parent,basename(resolve(destination)));
   const fromRoot = relative(root,output);
@@ -138,7 +139,12 @@ async function prepare(destination,inline) {
   const page = (await read('index.html')).toString();
   if (await buildPage() !== page) throw Error('Rebuild the classroom before making a review packet');
   execFileSync('python3',['tools/spoken_package.py','--both','--check'],{cwd:root,stdio:'inherit'});
-  const rows = inline ? await inlineRows(page) : await listeningRows();
+  const allRows = inline ? await inlineRows(page) : await listeningRows();
+  const rows = courseIds.size ? allRows.filter(row=>courseIds.has(row.courseId)) : allRows;
+  const found = new Set(rows.map(row=>row.courseId));
+  for (const courseId of courseIds) {
+    if (!found.has(courseId)) throw Error('No recorded lessons for course '+courseId);
+  }
   const archives = Object.fromEntries(await Promise.all(downloads.map(async name=>[name,hash(await read('examples/'+name))])));
   const staging = await mkdtemp(join(parent,'.ols-listening-'));
   try {
@@ -155,6 +161,7 @@ async function prepare(destination,inline) {
     ].map(csv).join(','));
     const summary = {
       revision,archives,scope:inline ? 'Embedded classroom audio' : 'Downloadable lesson recordings',recordings:rows.length,
+      ...(courseIds.size ? {courseIds:[...courseIds]} : {}),
       groups:Object.fromEntries([...Map.groupBy(rows,row=>row.region)].map(([key,entries])=>[key,entries.length])),
       unspecifiedLocale:rows.filter(row=>!row.locale).length
     };
@@ -170,12 +177,15 @@ async function prepare(destination,inline) {
 }
 
 try {
-  const [, , destination, scope, unexpected] = process.argv;
-  if (!destination || (scope && scope !== '--inline') || unexpected) {
-    throw Error('Usage: node tools/prepare-listening-review.mjs NEW_PRIVATE_DIRECTORY [--inline]');
+  const {values,positionals} = parseArgs({allowPositionals:true,options:{
+    inline:{type:'boolean',default:false},
+    course:{type:'string',multiple:true,default:[]},
+  }});
+  if (positionals.length !== 1 || (values.inline && values.course.length)) {
+    throw Error('Usage: node tools/prepare-listening-review.mjs NEW_PRIVATE_DIRECTORY [--inline | --course COURSE_ID ...]');
   }
   process.umask(0o077);
-  await prepare(destination,scope === '--inline');
+  await prepare(positionals[0],values.inline,new Set(values.course));
 } catch (error) {
   console.error(error.message);
   process.exitCode = 1;

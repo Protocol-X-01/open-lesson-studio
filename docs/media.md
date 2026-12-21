@@ -2,6 +2,23 @@
 
 The [software licence](../LICENSE), [scope notice](../NOTICE) and [media credits](../MEDIA-NOTICES.txt) appear in the offline classroom footer and both ZIPs. Only the original software is offered under Apache-2.0. Free access to learning materials does not establish permission to redistribute them.
 
+## Provenance for the ecosystem recordings and Android dependencies
+
+For the frozen `fc273e1` candidate, all 54 new ecosystem MP3s reproduced byte for byte from a clean source export using the pinned voice pack. The two browser downloads contain those same bytes. The private provenance packet ties each clip to its render script, teacher profile, locale, speech rate, model file hashes, tool versions and lesson and recording rows in both rights inventories. The upstream model card identifies its weights as Apache-2.0 and lists training-data credits. The packet retains that statement, the separate ONNX release references and the runtime licence for reviewer use. Permission to redistribute the classroom recordings, applicable attribution and the human listening checks remain open. [Pinned model card](https://huggingface.co/hexgrad/Kokoro-82M/blob/f3ff3571791e39611d31c381e3a41a3af07b4987/README.md) · [ONNX voice pack release](https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0)
+
+The Android dependency packet covers `alloc-stdlib`, `ndk`, `ndk-context`, `ndk-sys` and `selectors`. It checks each cached crate archive against the frozen inventory, then uses the archive’s declared source revision to retrieve upstream licence files or the matching source header. The saved upstream licence files had no byte-identical entry among the 35 packaged texts in this candidate. Reviewers have the pinned source and terms to assess what accompanying notices and source material the distribution needs. Their decisions remain open. [Pinned alloc-stdlib terms](https://github.com/dropbox/rust-alloc-no-stdlib/blob/0a81fd6928ea3b33c8cd484aa4575d50ffb98012/LICENSE) · [Pinned NDK terms](https://github.com/rust-mobile/ndk/blob/49bbbba16c58ff63cb8a0ad0eca5a9fb7ecaec25/LICENSE-APACHE) · [Pinned ndk-context terms](https://github.com/rust-mobile/ndk/blob/10f2ba388fca20f7349996ebae26ccda7a6fda5c/LICENSE-APACHE) · [Selectors source header](https://github.com/servo/stylo/blob/34d25f741765a0bdb894f8271852e633299352d8/selectors/lib.rs) · [MPL 2.0](https://www.mozilla.org/en-US/MPL/2.0/)
+
+### Prepare a private listening packet
+
+Run from the source revision matching the two downloads in `examples/`. Without a filter, the tool includes all downloadable lesson recordings. Use `--inline` for embedded teacher audio and flashcards or repeat `--course` to select just the courses being reviewed. For the ecosystem recordings, run:
+
+```sh
+node tools/prepare-listening-review.mjs "$NEW_PRIVATE_LISTENING_FOLDER" \
+  --course england-year4-woodland-links --course us-grade5-ecosystem-matter
+```
+
+Open `review.html` with its audio folder beside it. The included CSV captures listening observations and the summary records the source revision and exact download hashes. The ecosystem provenance packet also has the exact render wording, including punctuation used for synthesis.
+
 ## England and California recordings
 
 The media inventory records the speaker and accent for regional lesson audio. Each regional subject has a named narrator. Teacher comparisons retain the individual speakers and follow the course accent. The offline greeting and English flashcard recordings have both accent options. With the pinned local speech pack, `python tools/record-regional-voices.py STAGING_DIRECTORY` recreates the regional additions in a separate directory for review. Listen to the intended teacher, accent and lesson vocabulary before approving those recordings.
