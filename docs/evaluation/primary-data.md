@@ -46,3 +46,20 @@ The offline checks also passed the six keyboard lesson routes with all eight tea
 | --- | --- |
 | `Open-Lesson-Studio-offline.zip` | `6890f1bd824a41594242c6dab9989cdee3f8f4787e9a14aa61d90e140be48a21` |
 | `Spoken-Classroom.zip` | `20a965d9d9b06e598b3222ed6fe6faf0bfe24bfd935d0690cac4382a23211677` |
+
+## Written and spoken reasoning in delayed review
+
+At `2901e0b`, all 18 review questions accept additional ways to explain an idea. In England’s time-graph reviews the follow-up distinguishes a recorded point from a value estimated between readings. In California’s reviews the questions check whether learners apply a key to every symbol, read a scale from zero, and combine the named categories before comparing. The follow-up asks the learner to check their method before showing a worked explanation.
+
+The earlier build did not recognise any of 72 newly authored phrasings. The updated matcher recognised 36 sound reasons and 36 misconceptions. It left all 504 variations containing tentative, conflicting, negated or question-shaped wording ungraded. These are synthetic cases used to check specific authored responses.
+
+Both downloaded classrooms exercised all 18 supported reviews with network access disabled. Tentative reasons kept the worked explanation hidden and left the review date as it was. Comparing reasons and returning to writing preserved the draft and the choice order. A recognised misconception brought the next variant forward to tomorrow. Correcting it kept that scheduling decision, and the reloaded review showed the fresh question with an empty draft. Run `python3 tools/check-science-review-cycle.py --primary-data --page PATH_TO_EXTRACTED_HTML`.
+
+The packaged loopback classroom transcribed Robin’s synthetic British-English misconception about the joining line and Maya’s synthetic American-English explanation of the picture key. Confirming the transcript copied it into the reason field. The schedule changed only after **Check my reason**. Robin’s example prompted a check and set the next variant for tomorrow. Maya’s example advanced a seven-day interval to fourteen days. Only the local transcription endpoint received the recorded speech. Physical microphone use and independent learner results remain open.
+
+All 249 Node tests passed. Both downloads reproduced byte for byte and retained all 2,232 recordings.
+
+| Browser download at `2901e0b` | SHA-256 |
+| --- | --- |
+| `Open-Lesson-Studio-offline.zip` | `205669e6f82a8e5be527a553c59b5511c7c3b0a66384688fb65b997868bd44f1` |
+| `Spoken-Classroom.zip` | `1e7430c8ab2a4086348b9b58a76014d1dc580a23777cdfe658026701913f6214` |
