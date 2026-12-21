@@ -43,6 +43,19 @@ On the earlier `e376d0f` classroom, the same question about what a plotted point
 
 Both exact downloads passed all six upper-secondary keyboard journeys, scoped axe checks, 18 delayed-review questions and 12 workbook exports each. All 211 Node tests passed. In two synthetic spoken journeys through the exact spoken download, Whisper Tiny recognised the corrected coordinate pairs without edits. The learner had to confirm the transcript and press **Ask** before the teacher replied. Kokoro read the feedback aloud. The checks observed local playback and made no tutor-model requests. Human speech recognition and learning outcomes remain unmeasured. [Speech trace](plot-practice-mic.jsonl) · [Microphone check](../../tools/check-plot-practice-mic.py)
 
+## Keeping the practice point open
+
+At `e57e864`, asking the teacher to read the active practice row disclosed its coordinates in all 56 tested lesson and teacher combinations. A correct pair phrased as a tentative question also received confirmation in all 56 combinations. The revised classroom gives each teacher a clue for the active row, asks the learner to settle tentative wording, and keeps the row open when explaining an axis. If a pair describes a different row, the teacher asks the learner to recheck the row number.
+
+Five of the seven plotted lessons offer a further row after a correct pair. Both coordinate values change. The two shorter sensor tables already use one demonstration row and one practice row. California’s subscriber graph accepts “two and one hundred” for the additional point.
+
+The spoken-classroom API passed 360 authored turns across all seven lessons and all eight teachers with a failing test model endpoint. It sent zero requests to that endpoint. Both offline ZIPs reproduced byte for byte. The six upper-secondary keyboard journeys in each ZIP checked targeted help, a tentative pair, a mistaken reuse of the earlier pair, the fresh point and return to the original method. The selected trace and review schedule survived. All 250 Node tests passed. The latest rehearsal used typed and simulated transcript text. The [frozen Android candidate](android/graph-announcement-681073b.md) predates this coaching update.
+
+| Browser download | SHA-256 |
+| --- | --- |
+| `Open-Lesson-Studio-offline.zip` | `69ed1325cf4334c8442f1dff417c0ce3b4016ceae2703d3f69a4cf50b8edca35` |
+| `Spoken-Classroom.zip` | `a97fc3656170281c2d41aa0433373d05f2a21eddd230d3b9472d58e483bec065` |
+
 Compared with `e376d0f`, three browser review rows changed: the dialogue source, the arch lesson record and the spoken download's course JSON. All 1,264 recording fingerprints match. [Exact download hashes and rights comparison](browser-rights-0e4b733.json)
 
 ## Measurement allowance and gaps between observations

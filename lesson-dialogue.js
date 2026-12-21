@@ -563,6 +563,17 @@ const tableReadingPrompts = {
   Elena:'Which words in the headings help you explain the pair?',
 };
 
+const plotPracticeCues = {
+  Maya:'Point to the requested row. Predict which axis you would move along first, then check its heading.',
+  Daniel:'Read the first heading and its value. Stay on that row for the second heading and its value.',
+  Anika:'Test one point against the table. Do both of its values come from the requested row?',
+  Robin:'Say the across value on the first beat and the up value on the second.',
+  Samira:'Tell a partner which row to follow and which heading they should read first.',
+  Rafael:'Check the units on the axes. Which column carries the units of the horizontal axis?',
+  Alex:'Trace across first, then sketch a short arrow up to the point.',
+  Elena:'Use the two headings to tell the story of the point. Say what the across value describes first.',
+};
+
 const intervalOrder = 'Give the steady pump’s reading first, then the other reading.';
 const pauseExample = 'Imagine 12 gallons at minute two and 24 gallons at minute six. One pump adds 3 gallons each minute. Another pauses for two minutes, then adds 6 gallons each minute for two minutes. Both finish at 24 gallons. What would each log show at minute four? ' + intervalOrder;
 const intervalPractice = 'Try a different log. Both pumps start the interval at 14 gallons at minute one and reach 34 gallons at minute five. Only one pump is known to run steadily, and neither tank loses water. At minute three, what would the steady pump’s reading be, and what other feasible reading could rule out a steady rate? ' + intervalOrder;
@@ -619,40 +630,80 @@ const tankReadingHelp = [
     pauseExample],
 ];
 
-function plotPointHelp(figure,text,last,askAgain) {
+function requestedDataRow(text, count) {
+  const order = ['first','second','third','fourth','fifth'];
+  const row = text.match(/^(?:(?:what does|what is in|what is|how do i read|explain|read|(?:tell|show) me) (?:the )?(?:(first|second|third|fourth|fifth|last) (?:data )?row|(?:data )?row (\d+|one|two|three|four|five))(?: tell me| mean| show| say)?)$/);
+  if (!row) return;
+  if (row[1] === 'last') return count - 1;
+  if (row[1]) return order.indexOf(row[1]);
+  return Number(numericForm(row[2])) - 1;
+}
+
+function plotCoordinate(text) {
+  const hundreds = text.match(/^([a-z]+) hundred(?: (?:and )?([a-z -]+))?$/);
+  if (hundreds && ones.indexOf(hundreds[1]) > 0 && ones.indexOf(hundreds[1]) < 10) {
+    const rest = hundreds[2] ? numericForm(hundreds[2]) : '0';
+    if (/^\d{1,2}$/.test(rest)) return ones.indexOf(hundreds[1]) * 100 + Number(rest);
+  }
+  const value = numericForm(text);
+  return /^-?\d+(?:\.\d+)?$/.test(value) ? Number(value) : undefined;
+}
+
+const plotPracticePrompt = index => `Try data row ${index+1}. Give two numbers, horizontal first and vertical second.`;
+
+function plotPointHelp(figure,input,text,last,askAgain,teacher,requestedRow) {
   const [horizontal,vertical] = figure.columns;
   const point = `Each point shows one pair from the table. Read across for “${horizontal}”, then up for “${vertical}”. Match both values to the same row.`;
   const exampleIndex = Math.max(0,figure.rows.findIndex(([x,y]) => x !== y));
   const [x,y] = figure.rows[exampleIndex];
   const practiceIndex = (exampleIndex+1) % figure.rows.length;
-  const practice = `Try data row ${practiceIndex+1}. Give two numbers, horizontal first and vertical second.`;
+  const [firstAcross,firstUp] = figure.rows[practiceIndex];
+  const freshIndex = figure.rows.findIndex(([a,b], index) =>
+    index !== exampleIndex && index !== practiceIndex && a !== firstAcross && b !== firstUp);
+  const success = (index,[across,up]) =>
+    `That matches data row ${index+1}. ${across} goes across for “${horizontal}” and ${up} goes up for “${vertical}”.`;
   const reply = text => ({text,figure:true});
+  const fresh = freshIndex < 0 ? undefined : {
+    ...reply(plotPracticePrompt(freshIndex)),label:'Try a different row',
+  };
+  if (fresh && text === 'try a different row' && last === success(practiceIndex,figure.rows[practiceIndex])) return fresh;
   const question = /^(?:what (?:does each (?:dot|point)|do the (?:dots|points)) (?:show|mean|represent)|how do i read (?:a|one) (?:dot|point))$/;
   if (question.test(text) || (askAgain && last === point)) {
     const example = reply(`Trace data row ${exampleIndex+1}. Go across to ${x} for “${horizontal}”, then up to ${y} for “${vertical}”.` +
-      (figure.rows.length > 1 ? ' ' + practice : ''));
+      (figure.rows.length > 1 ? ' ' + plotPracticePrompt(practiceIndex) : ''));
     return askAgain ? example : {...reply(point),followup:example};
   }
-  if (figure.rows.length > 1 && last?.endsWith(practice)) {
-    const [across,up] = figure.rows[practiceIndex];
+  const active = [practiceIndex,freshIndex].find(index => index >= 0 && last?.endsWith(plotPracticePrompt(index)));
+  if (figure.rows.length > 1 && active !== undefined) {
+    const practice = plotPracticePrompt(active);
+    const [across,up] = figure.rows[active];
     const retry = clue => reply(clue + ' ' + practice);
-    if (askAgain) return retry('Keep your place on that row. Take the number from the first column before you move to the second.');
-    const pair = text.replace(/^(?:i got |i think (?:it is |it's )?)/,'').replaceAll('−','-');
+    const currentRowQuestion = /^(?:read|what is in|what does|how do i read|(?:tell|show) me) (?:this|that|the requested) (?:data )?(?:row|point)(?: (?:show|mean))?$/;
+    if (askAgain || asksForHint(input) || bareHintRequest.test(text) ||
+        /^(?:help|hint|clue|what(?:'s| is) the (?:answer|solution))$/.test(text) ||
+        directAnswerRequest.test(text) || currentRowQuestion.test(text) || requestedRow === active) {
+      const cue = Object.hasOwn(plotPracticeCues,teacher) ? plotPracticeCues[teacher] : plotPracticeCues.Daniel;
+      return retry(cue);
+    }
+    if (tentativeReply(input,true) && /\d|\b(?:and|or|maybe|perhaps|guess|unsure|sure)\b/.test(text))
+      return retry('Your pair sounds tentative. Read both values on the same row, then give one pair when you’re ready.');
+    const pair = text.replace(/^(?:i got |my answer is )/,'').replaceAll('−','-');
     if (/^-?\d{1,3},\d{3}$/.test(pair))
       return retry('That could be one number. Use “and” between the two values.');
-    const values = pair.replace(/^\(([^()]+)\)$/,'$1')
+    const values = pair.replace(/^\(([^()]+)\)$/,'$1').replace(/\bhundred and (?=[a-z])/g,'hundred ')
       .split(/,\s*(?:and\s+)?|\s+and\s+/)
-      .map(value => numericForm(value.trim()))
-      .map(value => /^-?\d+(?:\.\d+)?$/.test(value) ? Number(value) : undefined);
+      .map(value => plotCoordinate(value.trim()));
     if (values.every(value => value === undefined)) return;
     if (values.length !== 2 || values.some(value => value === undefined))
       return retry('Give one pair of numbers, separated by a comma or “and”.');
     if (values[0] === across && values[1] === up)
-      return reply(`That matches data row ${practiceIndex+1}. ${across} goes across for “${horizontal}” and ${up} goes up for “${vertical}”.`);
+      return {...reply(success(active,[across,up])),followup:active === practiceIndex ? fresh : undefined};
     if (values[0] === up && values[1] === across)
       return retry(`You found both values. Swap their order so “${horizontal}” comes first.`);
     if (values[0] === across)
       return retry(`You found the horizontal value. Stay on that row and check the “${vertical}” column.`);
+    if (figure.rows.some(([a,b]) => values[0] === a && values[1] === b))
+      return retry('Both values belong to a different row. Check the requested row number before reading the headings.');
     return retry(`Start with the “${horizontal}” value in the requested row, then read across that same row.`);
   }
 }
@@ -675,6 +726,7 @@ function tableReading(lesson,input,last,teacher) {
   const prompt = Object.hasOwn(tableReadingPrompts,teacher) ? tableReadingPrompts[teacher] : tableReadingPrompts.Daniel;
   const followup = {text:prompt,figure:true};
   const askAgain = nextHintRequest.test(input.trim().replaceAll('’',"'"));
+  const row = requestedDataRow(text,figure.rows.length);
   if (figure.plot && inputHeading === 'Time in minutes' && outputHeading === 'Volume in gallons') {
     const response = intervalResponse(text,last,askAgain);
     if (response) return response;
@@ -687,7 +739,7 @@ function tableReading(lesson,input,last,teacher) {
     }
   }
   if (figure.plot) {
-    const point = plotPointHelp(figure,text,last,askAgain);
+    const point = plotPointHelp(figure,input,text,last,askAgain,teacher,row);
     if (point) return point;
     const headings = figure.columns.map(heading => heading.toLowerCase());
     const axisNotes = [
@@ -700,18 +752,16 @@ function tableReading(lesson,input,last,teacher) {
     const named = quantity ? headings.filter(heading => heading === quantity[1] || heading.split(' in ')[0] === quantity[1]) : [];
     const note = axis ? axisNotes[axis[1] === 'horizontal' || axis[1] === 'x' ? 0 : 1] :
       named.length === 1 ? axisNotes[headings.indexOf(named[0])] : undefined;
-    if (note) return {text:note,figure:true,followup};
+    if (note) {
+      const practice = figure.rows.map((_,index) => plotPracticePrompt(index)).find(text => last?.endsWith(text));
+      return practice ? {text:note + ' ' + practice,figure:true} : {text:note,figure:true,followup};
+    }
   }
   if (askAgain && [...prompts,...columns].includes(last)) return followup;
 
-  const order = ['first','second','third','fourth','fifth'];
-  const row = text.match(/^(?:(?:what does|what is in|what is|how do i read|explain|read) (?:the )?(?:(first|second|third|fourth|fifth|last) (?:data )?row|(?:data )?row (\d+|one|two|three|four|five))(?: tell me| mean| show| say)?)$/);
-  if (row) {
-    const numbers = ['one','two','three','four','five'];
-    const index = row[1] === 'last' ? prompts.length-1 : row[1] ? order.indexOf(row[1]) :
-      /^\d+$/.test(row[2]) ? Number(row[2])-1 : numbers.indexOf(row[2]);
-    if (!prompts[index]) return {text:`This table has ${prompts.length} data rows. Choose a row below the headings.`,figure:true};
-    return {text:prompts[index],figure:true,followup};
+  if (row !== undefined) {
+    if (!prompts[row]) return {text:`This table has ${prompts.length} data rows. Choose a row below the headings.`,figure:true};
+    return {text:prompts[row],figure:true,followup};
   }
   const column = text.match(/^(?:what does|what is|how do i read|explain|read) (?:the )?([a-z ]+?) column(?: tell me| mean| measure| show| say)?$/) ||
     text.match(/^which column (?:is|shows|gives) (?:the )?(input|output)$/);

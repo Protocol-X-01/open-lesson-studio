@@ -184,6 +184,12 @@ with sync_playwright() as pw:
                 practice = 'Try data row 3.' if course['path'] == 'england' else 'Try data row 2.'
                 expect(answer).to_contain_text(practice)
                 row = figure['rows'][2] if course['path'] == 'england' else figure['rows'][1]
+                ask('Read ' + practice.removeprefix('Try ').rstrip('.'))
+                expect(answer).to_contain_text(practice)
+                expect(answer).not_to_contain_text(' pairs ')
+                ask(f'I think it is {row[0]} and {row[1]}?')
+                expect(answer).to_contain_text('Your pair sounds tentative')
+                expect(answer).not_to_contain_text('That matches')
                 ask(f'{row[1]} and {row[0]}')
                 expect(answer).to_contain_text('Swap their order')
                 expect(answer).to_contain_text(practice)
@@ -191,6 +197,15 @@ with sync_playwright() as pw:
                 ask(f'{row[0]},{row[1]:03d}')
                 expect(answer).to_contain_text('That could be one number')
                 ask(f'{row[0]}, {row[1]}')
+                expect(answer).to_contain_text('That matches data row')
+                choose('Try a different row')
+                fresh = 1 if course['path'] == 'england' else 3
+                expect(answer).to_contain_text(f'Try data row {fresh}.')
+                ask(f'{row[0]} and {row[1]}')
+                expect(answer).to_contain_text(f'Try data row {fresh}.')
+                expect(answer).not_to_contain_text('That matches')
+                across_value, up_value = figure['rows'][fresh-1]
+                ask('two and one hundred' if course['path'] == 'us' else f'{across_value} and {up_value}')
                 expect(answer).to_contain_text('That matches data row')
                 expect(trace).to_have_attribute('aria-pressed','true')
                 choose('Back to my question')

@@ -1951,6 +1951,55 @@ test('plotted points use the current axes and let the learner repair a reversed 
   }
 });
 
+test('plotted-point practice keeps the current pair open and offers a fresh row after correction', () => {
+  const teachers = ['Maya','Daniel','Anika','Robin','Samira','Rafael','Alex','Elena'];
+  const graphs = lessons.filter(lesson => lesson.coach && lesson.figure?.plot);
+  let transfers = 0;
+  for (const lesson of graphs) {
+    const {rows} = lesson.figure;
+    const cues = new Set();
+    for (const teacher of teachers) {
+      const ask = (text,last) => reply.tableReading(lesson,text,last,teacher);
+      const example = ask('What does each point represent?').followup.text;
+      const row = Number(example.match(/Try data row (\d+)/)[1]);
+      const [x,y] = rows[row-1];
+      const pair = `${x} and ${y}`;
+      const cue = ask(`Read data row ${row}`,example).text;
+      cues.add(cue);
+      assert.match(cue,/Give two numbers/);
+      assert.doesNotMatch(cue,/pairs |That matches/);
+      assert.equal(ask('What is the answer?',example).text,cue);
+      assert.equal(ask(`Could you tell me row ${row}?`,example).text,cue);
+      const column = ask('What is on the vertical axis?',cue);
+      assert.match(column.text,/up the vertical axis/);
+      assert.match(column.text,new RegExp(`Try data row ${row}\\.`));
+      assert.equal(ask('Read this row',column.text).text,cue);
+      for (const guess of [`Maybe ${pair}`,`I think it is ${pair}?`,`${pair} or ${y}`]) {
+        const retry = ask(guess,cue);
+        assert.match(retry.text,new RegExp(`Try data row ${row}\\.`));
+        assert.doesNotMatch(retry.text,/That matches/);
+      }
+      const result = ask(pair,cue);
+      assert.match(result.text,/^That matches data row/);
+      if (!result.followup) continue;
+      transfers++;
+      assert.equal(result.followup.label,'Try a different row');
+      const next = Number(result.followup.text.match(/Try data row (\d+)/)[1]);
+      assert.notEqual(row,next);
+      assert.equal(ask('Try a different row',result.text).text,result.followup.text);
+      assert.match(ask(pair,result.followup.text).text,/Both values belong to a different row/);
+      assert.match(ask(rows[next-1].join(' and '),result.followup.text).text,/^That matches/);
+    }
+    assert.equal(cues.size,teachers.length,lesson.title);
+  }
+  assert.equal(graphs.length,7);
+  assert.equal(transfers,40);
+  const growth = graphs.find(lesson => lesson.title === 'Distinguish adding from multiplying');
+  const worked = reply.tableReading(growth,'What do the dots show?').followup.text;
+  const transfer = reply.tableReading(growth,'one and eighty',worked).followup.text;
+  assert.match(reply.tableReading(growth,'two and one hundred',transfer).text,/^That matches/);
+});
+
 test('upper maths inquiries give scoped feedback before moving to new numerical work', () => {
   for (const [title, tries, correct] of [
     ['Check whether a rectangular display will fit',['18.5','17.5','21.5'],['Seventeen point five centimetres','16 cm','21']],
