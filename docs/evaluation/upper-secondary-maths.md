@@ -95,3 +95,20 @@ Both browser downloads at `d5dfdce` passed 64 checks each across both lessons, b
 Workbook verification found a blank page when the new writing space broke away from its instruction. Grouping them resolved it. Both downloads passed blank and personal workbook checks for the two maths and two computing courses in A4, Letter and A5 formats. The repeat included all 213 Node tests, the existing keyboard and delayed-review journeys, and scoped axe scans. [Exact downloads and rights comparison](browser-rights-d5dfdce.json)
 
 The browser rights comparison against the earlier Android candidate found 3,211 matches and four changed rows. All 1,264 recording fingerprints matched. The later `81cb62d` Android rehearsal passed the new prediction and evidence activities for both regions, saved one blank and one personal workbook, and checked the England plot with TalkBack. Independent learner evaluation is pending. [Current Android maths rehearsal](android/maths-81cb62d.md)
+
+## Checking model estimates with new data
+
+At `69cb77f`, **Try it with numbers** opens three checks in each of two existing teacher conversations. In England, the learner distinguishes the vertical intercept from a root and uses a straight segment between sampled heights to estimate the crossing. A second profile checks whether the learner applies the fraction to the whole horizontal span and treats the result as an estimate. [England key stage 4 mathematics](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study#key-stage-4)
+
+In California, the learner separates a forecast, service capacity and recorded requests. After a capacity change, they add completed and turned-away requests before comparing the forecast. The calculation describes the records available for that period. [California Algebra I standards](https://www2.cde.ca.gov/cacs/id/web/595)
+
+Each sequence keeps the eight recorded teacher approaches. Wrong values receive clues aimed at the specific misconception. The clue button stays in the current practice, and a tentative value leaves the prompt and draft in place. Returning from practice restores the original method. The schedules and choice order survived the keyboard journeys. [Learner cards](upper-secondary-maths-learner-cards.md) · [Observer key](upper-secondary-maths-observer-key.md)
+
+Exact arithmetic checked the six practice answers and the six new independent scoring items. The spoken ZIP’s local API handled 192 synthetic turns across both curricula and all eight teachers, including wrong values, tentative attempts and explicit corrections, with zero upstream calls. These checks establish the tested interactions. The observer materials are ready for independent use and contain no participant results.
+
+All 250 Node tests and the six upper-secondary keyboard journeys passed in both downloads. Both ZIPs also passed the 18 scheduled questions across simulated days 1, 4 and 11. Orca read the prompt to edit a tentative value in the England check on the offline ZIP and in the California check on the spoken ZIP. Both rebuilds were byte-identical and all 2,232 MP3 files per ZIP matched the previous version. The Android rehearsal remains pinned to the previous classroom.
+
+| Browser download | SHA-256 |
+| --- | --- |
+| `Open-Lesson-Studio-offline.zip` | `4faa378484fb6e0eae64e61279adcd3bbbbf5996f562ba840a2724b8bce3ef67` |
+| `Spoken-Classroom.zip` | `029286464eedca0e403220c73ab471e8e0e2addc1d5190f76e5925fe611a9a0b` |
