@@ -171,12 +171,21 @@ class Review(unittest.TestCase):
                   patch.object(delta.subprocess,'run',return_value=Mock(returncode=0)),
                   patch.object(review,'verified_page',return_value=b'classroom'),
                   patch.object(review,'classroom_items',return_value=[('classroom source','algebra.js','Algebra',new)]),
-                  patch.object(review.rehearsal,'build_browser_downloads'),
-                  patch.object(review,'browser_distribution',return_value={})):
+                  patch.object(review.rehearsal,'build_browser_downloads') as build,
+                  patch.object(review,'browser_distribution',return_value={}) as verify):
                 result = delta.browser_delta(folder,pinned,folder)
                 self.assertEqual(result['totals'],{'changed':1})
                 self.assertEqual(result['changes'],[{'group':'classroom source','source':'algebra.js','status':'changed'}])
                 self.assertNotIn('Rust crate',result['groups'])
+                build.assert_called_once()
+                build.reset_mock()
+                current = folder/'retained'
+                verify.return_value = {'Spoken-Classroom.zip':new}
+                result = delta.browser_delta(folder,pinned,folder,current_downloads=current)
+                self.assertEqual(result['current']['sha256'],verify.return_value)
+                verify.assert_called_with(current,'b'*40,b'classroom',
+                                          [('classroom source','algebra.js','Algebra',new)])
+                build.assert_not_called()
                 (folder/'Spoken-Classroom.zip').write_bytes(b'altered download')
                 with self.assertRaisesRegex(ValueError,'Baseline browser download differs'):
                     delta.browser_delta(folder,pinned,folder)

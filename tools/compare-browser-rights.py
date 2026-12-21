@@ -14,7 +14,7 @@ read_inventory = import_module('compare-rights-review').read_inventory
 NATIVE_GROUPS = {'Maven artifact', 'Maven metadata', 'Rust crate', 'launcher', 'store'}
 
 
-def browser_delta(review_folder, expected_summary, rehearsal_folder):
+def browser_delta(review_folder, expected_summary, rehearsal_folder, *, current_downloads=None):
     review.require(not expected_summary.samefile(review_folder/'summary.json'),
                    'Use a separately retained review summary')
     pinned = json.loads(expected_summary.read_bytes())
@@ -30,10 +30,13 @@ def browser_delta(review_folder, expected_summary, rehearsal_folder):
     review.require(clean.returncode == 0, 'Use a clean checkout of the browser revision being compared')
     page = review.verified_page()
     items = list(review.classroom_items(include_android=False))
-    with TemporaryDirectory() as work:
-        folder = Path(work)
-        review.rehearsal.build_browser_downloads(revision,folder)
-        downloads = review.browser_distribution(folder,revision,page,items)
+    if current_downloads is None:
+        with TemporaryDirectory() as work:
+            folder = Path(work)
+            review.rehearsal.build_browser_downloads(revision,folder)
+            downloads = review.browser_distribution(folder,revision,page,items)
+    else:
+        downloads = review.browser_distribution(current_downloads,revision,page,items)
     after = {(group, review.cell(name)): (review.cell(label), key) for group, name, label, key in items}
     review.require(len(after) == len(items), 'Duplicate current browser review row')
 
@@ -63,9 +66,12 @@ def main():
     parser.add_argument('review_folder', type=Path)
     parser.add_argument('expected_summary', type=Path)
     parser.add_argument('rehearsal_folder', type=Path)
+    parser.add_argument('--current-downloads', type=Path,
+                        help='Verify the two retained browser ZIPs instead of rebuilding them')
     args = parser.parse_args()
     try:
-        result = browser_delta(args.review_folder, args.expected_summary, args.rehearsal_folder)
+        result = browser_delta(args.review_folder, args.expected_summary, args.rehearsal_folder,
+                               current_downloads=args.current_downloads)
     except (OSError, ValueError, KeyError, TypeError, csv.Error, subprocess.CalledProcessError) as error:
         parser.error(str(error))
     print(json.dumps(result, indent=2))
