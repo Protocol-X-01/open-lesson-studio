@@ -1,5 +1,7 @@
 # Android rehearsals
 
+The `efac976` rehearsal captures the fresh graph question as a separate TalkBack speech request after **Try a different row**. It also checks early flashcards and regional story playback in both offline ZIPs. [Fresh graph practice with TalkBack](point-announcement-efac976.md)
+
 The `5e23c6b` rehearsal exercises the revised point practice in both curricula, the accessibility action for the fresh row and the Android notebook journal after a simulated stale snapshot. [Android point practice and notebook recovery](point-practice-5e23c6b.md)
 
 The `681073b` rehearsal captures the traced reading as a distinct TalkBack speech request and repeats both curricula’s delayed graph reviews in the installed classroom. [Traced readings with TalkBack](graph-announcement-681073b.md)

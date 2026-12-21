@@ -56,6 +56,8 @@ The spoken-classroom API passed 360 authored turns across all seven lessons and 
 | `Open-Lesson-Studio-offline.zip` | `69ed1325cf4334c8442f1dff417c0ce3b4016ceae2703d3f69a4cf50b8edca35` |
 | `Spoken-Classroom.zip` | `a97fc3656170281c2d41aa0433373d05f2a21eddd230d3b9472d58e483bec065` |
 
+In the `efac976` Android candidate, TalkBack requested the new question once after the fresh-row button label. Orca read the question once in each browser ZIP. The existing read-aloud option controls teacher playback. [Fresh graph practice with TalkBack](android/point-announcement-efac976.md)
+
 Compared with `e376d0f`, three browser review rows changed: the dialogue source, the arch lesson record and the spoken download's course JSON. All 1,264 recording fingerprints match. [Exact download hashes and rights comparison](browser-rights-0e4b733.json)
 
 ## Measurement allowance and gaps between observations
