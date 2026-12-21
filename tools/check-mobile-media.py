@@ -442,6 +442,91 @@ def check_primary_data(page):
         page.locator('#stage-close').tap()
 
 
+def check_chemistry(page):
+    courses = Path(__file__).resolve().parents[1] / 'courses' / 'upper-chemistry.json'
+    course_data = {course['id']: course for course in json.loads(courses.read_text())}
+    page.locator('#choose-teacher').tap()
+    page.locator('#teachers [data-teacher=Maya]').tap()
+    for region, year, key, index, question in (
+        ('england', 'Key Stage 4', 'england-ks4-reaction-mass', 1, 'Why did the balance get lighter when gas left?'),
+        ('us', 'High school', 'us-hs-atom-accounting', 2, 'Why use the balanced equation before working out the grams?'),
+    ):
+        set_region(page, region)
+        page.locator('#course-stage').select_option(label=year)
+        page.locator('#course-subject').select_option('Science')
+        page.locator('#course-picker').select_option(key)
+        page.locator('#course-steps button').nth(index).tap()
+
+        lesson = course_data[key]['lessons'][index]
+        inquiry, = lesson['inquiries']
+        working = 'My own first attempt'
+        response = page.locator('#course-response')
+        response.fill(working)
+        page.locator('#course-discuss').tap()
+        board = page.locator('#tutor-answer')
+        decisions = page.locator('#teacher-decisions')
+
+        def choose(label):
+            decisions.get_by_role('button', name=label, exact=True).tap()
+
+        choose('Check my method')
+        expect(board).to_have_text(lesson['coach']['method']['prompt'])
+        choices = decisions.locator('[data-spoken-choice]').all_text_contents()
+        assert len(choices) >= 2
+        review = page.evaluate("""key => {
+            studioReview.restore({version:1, records:{
+                [key]:{gap:7, due:Math.floor(Date.now()/86400000)+5, variant:1}
+            }});
+            return studioReview.snapshot();
+        }""", f'{key}/{index}')
+        assert review['records'][f'{key}/{index}']['gap'] == 7
+
+        entry = page.locator('#tutor-question')
+        entry.fill(question)
+        page.locator('#ask-tutor').tap()
+        expect(board).to_have_text(inquiry['first'])
+        choose('Show me another way')
+        expect(board).to_have_text(inquiry['approaches']['Maya'])
+        choose('Compare with Daniel')
+        expect(board.locator('[data-approach-speaker]')).to_have_text([
+            'Maya asks, “' + inquiry['approaches']['Maya'] + '”',
+            'Daniel asks, “' + inquiry['approaches']['Daniel'] + '”',
+        ])
+        offset = page.evaluate('mediaStarts.length')
+        hear = page.locator('#hear-tutor')
+        hear.tap()
+        tracks = [f'c__{key}__{index}__approach_0_{speaker}.mp3' for speaker in ('maya', 'daniel')]
+        for track in tracks:
+            advance_recording(page, offset, track)
+        expect(hear).to_have_attribute('aria-pressed', 'false')
+        assert [Path(url).name for url in page.evaluate('offset => mediaStarts.slice(offset)', offset)] == tracks
+
+        choose('Back to the explanation')
+        choose('Show me another way')
+        choose('Try it with numbers')
+        practice, = inquiry['practice']
+        expect(board).to_have_text(practice['prompt'])
+        tentative = f"Could it be {practice['answer']} {practice['units'][-1]}?"
+        viewport = page.viewport_size
+        page.set_viewport_size({**viewport, 'height': min(viewport['height'], 320)})
+        try:
+            entry.fill(tentative)
+            page.locator('#ask-tutor').tap()
+            expect(board).to_have_text(practice['prompt'])
+            expect(page.locator('#tutor-status')).to_contain_text('Share one value')
+            expect(entry).to_have_value(tentative)
+            expect(entry).to_be_focused()
+            assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+        finally:
+            page.set_viewport_size(viewport)
+        choose('Back to my question')
+        expect(board).to_have_text(lesson['coach']['method']['prompt'])
+        expect(decisions.locator('[data-spoken-choice]')).to_have_text(choices)
+        assert page.evaluate('studioReview.snapshot()') == review
+        page.locator('#stage-close').tap()
+        expect(response).to_have_value(working)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('page',help='An extracted classroom HTML file or an HTTP preview URL')
@@ -452,6 +537,7 @@ def main():
     mode.add_argument('--fraction-lines',action='store_true',help='Check the California fraction course instead')
     mode.add_argument('--primary-geometry',action='store_true',help='Check both primary geometry courses instead')
     mode.add_argument('--primary-data',action='store_true',help='Check the primary time, picture and bar graphs')
+    mode.add_argument('--chemistry',action='store_true',help='Check regional chemistry inquiry, recordings and interrupted practice')
     args = parser.parse_args()
     offline = not args.page.startswith(('http://','https://'))
     url = Path(args.page).resolve().as_uri() if offline else args.page
@@ -489,6 +575,9 @@ def main():
             elif args.primary_data:
                 check_primary_data(page)
                 features = 'regional graphs, touch tracing and recorded teacher coaching'
+            elif args.chemistry:
+                check_chemistry(page)
+                features = 'regional chemistry inquiry, both teacher recordings and preserved working'
             elif args.story_continue:
                 check_story_continue(page)
                 features = 'story continuation, regional teacher choice and session isolation'

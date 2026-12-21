@@ -52,6 +52,43 @@ def expect_saved(page):
         'The classroom and recordings are saved on this device.',timeout=90000)
 
 
+def check_recording_range(page, folder, recording):
+    response = page.evaluate('''async recording => {
+        const response = await fetch(recording,{headers:{Range:'bytes=0-15'}});
+        return [response.status,response.headers.get('Content-Range'),
+          Array.from(new Uint8Array(await response.arrayBuffer()))];
+    }''',recording)
+    contents = (folder/recording).read_bytes()
+    assert response == [206,f'bytes 0-15/{len(contents)}',list(contents[:16])], response
+
+
+def check_chemistry_recordings(page, folder, repaired_recording):
+    page.locator('#choose-teacher').tap()
+    page.locator('#teachers [data-teacher=Maya]').tap()
+    if page.locator('#school-courses').get_attribute('open') is None:
+        page.locator('#school-courses > summary').tap()
+    page.locator('#course-path').select_option('england')
+    page.locator('#course-stage').select_option(label='Key Stage 4')
+    page.locator('#course-subject').select_option('Science')
+    page.locator('#course-picker').select_option('england-ks4-reaction-mass')
+    page.locator('#course-steps button').nth(1).tap()
+    page.locator('#course-discuss').tap()
+    decisions = page.locator('#teacher-decisions')
+    decisions.get_by_role('button',name='Can escaped gas still have mass?',exact=True).tap()
+    decisions.get_by_role('button',name='Compare with Daniel',exact=True).tap()
+    passages = page.locator('#tutor-answer [data-approach-speaker]')
+    assert passages.evaluate_all('lines => lines.map(line => line.dataset.approachSpeaker)') == ['Maya','Daniel']
+    page.locator('#hear-tutor').tap()
+    speaking = page.locator('#tutor-answer [data-speaking]')
+    for teacher in ('Maya','Daniel'):
+        expect(speaking).to_have_attribute('data-approach-speaker',teacher,timeout=20000)
+    expect(page.locator('#tutor-speech-status')).to_have_text('Finished reading.',timeout=20000)
+    expect(page.locator('#hear-tutor')).to_have_attribute('aria-pressed','false')
+    for recording in (repaired_recording.replace('_daniel.mp3','_maya.mp3'),repaired_recording):
+        check_recording_range(page,folder,recording)
+    page.locator('#stage-close').tap()
+
+
 def check(browser, device, server, folder):
     location = f'http://localhost:{server.server_port}/classroom/'
     context = browser.new_context(**device)
@@ -121,11 +158,11 @@ def check(browser, device, server, folder):
     assert counts == [len(pack['entries']),2], counts
 
     # An incomplete cache is still removable and can be repaired in place.
-    recording = 'assets/lesson-voices/story__pocket-for-a-pea__part-0__robin__en-gb.mp3'
+    repaired_recording = 'assets/lesson-voices/c__england-ks4-reaction-mass__1__approach_0_daniel.mp3'
     original_cache = page.evaluate('''async recording => {
       const name = (await caches.keys()).find(key=>key.includes(':pack-'));
       return await (await caches.open(name)).delete(recording) ? name : null;
-    }''',recording)
+    }''',repaired_recording)
     assert original_cache
     repair = context.new_page()
     repair.goto(location)
@@ -135,7 +172,7 @@ def check(browser, device, server, folder):
     expect(repair.locator('#offline-status')).to_contain_text('The offline copy is incomplete')
     expect(repair.locator('#remove-offline')).to_be_visible()
     expect(repair.locator('#save-offline')).to_have_text('Repair offline copy')
-    server.blocked = '/'+recording
+    server.blocked = '/'+repaired_recording
     repair.locator('#save-offline').tap()
     expect(repair.locator('#offline-status')).to_contain_text('could not be changed',timeout=90000)
     expect(repair.locator('#save-offline')).to_have_text('Repair offline copy')
@@ -149,13 +186,13 @@ def check(browser, device, server, folder):
         server.requests = None
     # Registration may independently check for a worker update on navigation.
     assert [path for path in repaired_requests if path != '/classroom-worker.js'] == [
-        '/offline-files.json','/'+recording], repaired_requests
+        '/offline-files.json','/'+repaired_recording], repaired_requests
     expect_saved(page)
     expect_saved(peer)
     assert repair.evaluate('''async ([recording,name]) => {
       return (await caches.keys()).filter(key=>key.includes(':pack-')).length === 1 &&
         Boolean(await caches.match(recording,{cacheName:name}));
-    }''',[recording,original_cache])
+    }''',[repaired_recording,original_cache])
     repair.close()
 
     # A mismatched update must preserve the already complete pack.
@@ -177,6 +214,7 @@ def check(browser, device, server, folder):
     fresh.locator('#offline-classroom > summary').tap()
     expect_saved(fresh)
     assert fresh.evaluate('document.documentElement.scrollWidth') <= device['viewport']['width']
+    check_chemistry_recordings(fresh,folder,repaired_recording)
     fresh.locator('#choose-teacher').tap()
     fresh.locator('#teachers [data-teacher=Robin]').tap()
     for region,locale in [('england','en-gb'),('us','en-us')]:
@@ -206,13 +244,7 @@ def check(browser, device, server, folder):
         fresh.locator('#story-pause').tap()
         expect(fresh.locator('#story-speech-status')).to_have_text('Robin is reading aloud.')
         fresh.locator('[data-read-lesson=story]').tap()
-        response = fresh.evaluate('''async recording=>{
-            const response = await fetch(recording,{headers:{Range:'bytes=0-15'}});
-            return [response.status,response.headers.get('Content-Range'),
-              Array.from(new Uint8Array(await response.arrayBuffer()))];
-        }''',recording)
-        contents = (folder/recording).read_bytes()
-        assert response == [206,f'bytes 0-15/{len(contents)}',list(contents[:16])], response
+        check_recording_range(fresh,folder,recording)
 
     server.offline = False
     server.update['/index.html'] = (updated,'text/html; charset=utf-8')

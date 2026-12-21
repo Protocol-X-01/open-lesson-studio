@@ -37,3 +37,13 @@ In the initial model run, a question about a sealed box incorrectly elicited the
 [Local inference runtime identity](https://github.com/ggml-org/llama.cpp/attestations/81337316)
 
 The installed Android rehearsal covered typed questions, two recorded teachers, a tentative answer, correction and advancing to a review for each curriculum. [Exact Android rehearsal](android/chemistry-d47ecda.md)
+
+## Phone and tablet browser rehearsal
+
+The two browser ZIPs from `d47ecda` played Maya’s and Daniel’s recordings in order for the England escaped-gas lesson and California moles-to-grams lesson. Touch tests ran in Linux WebKit with iPhone 15 portrait and landscape, iPad Mini portrait and iPad Pro 11 landscape profiles, and in Chromium with an Android tablet profile. With a short viewport, the teacher left a tentative numerical reply editable. Returning to the lesson restored the original method choices in the same order, with the learner’s unfinished working and seeded review date preserved. The local archives made zero HTTP requests. Repeat with `python tools/check-mobile-media.py --chemistry PATH_TO_EXTRACTED_HTML`.
+
+In the California lesson, “Why use the balanced equation before working out the grams?” opened the recorded comparison. “How do I convert product moles to grams?” fell back to the method-choice prompt. The shorter question still needs a response focused on converting an already known amount of product.
+
+The staged project site also exercised Save offline classroom on the two portrait WebKit profiles and the Chromium Android tablet profile. After removing Daniel’s escaped-gas recording from the browser cache, Repair offline copy fetched the file list and that recording alone. With the origin disconnected, both teachers played to completion and the cache served verified byte ranges for both recordings. The existing story and flashcard checks ran alongside this check, and saving, repairing and removing the offline copy preserved the notebook. Repeat with `bash tools/stage-pages.sh NEW_SITE_DIR` and `python tools/check-web-offline.py NEW_SITE_DIR`.
+
+Physical iPhone and iPad Safari, Home Screen relaunch, VoiceOver, on-screen keyboard behavior and audible pronunciation remain to be checked.
