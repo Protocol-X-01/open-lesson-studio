@@ -1086,7 +1086,7 @@ dialog button { min-width:0; max-width:100%; overflow-wrap:anywhere }
 .figure-plot-controls{display:flex;flex-wrap:wrap;gap:.5rem;margin-block:.5rem}
 .figure-plot-controls button,.lesson-figure button[aria-expanded]{min-height:44px;color:var(--ink)}
 .figure-plot-controls [aria-pressed="true"]{background:var(--forest);color:white}
-#graph-announcement {
+#graph-announcement, #teacher-announcement {
   position: fixed; inset: 0 auto auto 0; width: 1px; height: 1px; overflow: hidden;
 }
 #measurement-model{max-width:28rem;margin-block:1rem;padding:1rem;border:1px solid var(--line);border-radius:1rem}
@@ -1936,6 +1936,7 @@ dialog button { min-width:0; max-width:100%; overflow-wrap:anywhere }
   <body>
     <a class="skip" href="#classroom">Skip to lesson</a>
     <div id="graph-announcement" role="status" aria-live="polite" aria-atomic="true"></div>
+    <div id="teacher-announcement" role="status" aria-live="polite" aria-atomic="true"></div>
     <header class="mast">
       <div class="wrap mast-inner">
         <span class="wordmark">
@@ -12127,7 +12128,7 @@ function plotPointHelp(figure,input,text,last,askAgain,teacher,requestedRow) {
     `That matches data row ${index+1}. ${across} goes across for “${horizontal}” and ${up} goes up for “${vertical}”.`;
   const reply = text => ({text,figure:true});
   const fresh = freshIndex < 0 ? undefined : {
-    ...reply(plotPracticePrompt(freshIndex)),label:'Try a different row',
+    ...reply(plotPracticePrompt(freshIndex)),label:'Try a different row',announceOnAndroid:true,
   };
   if (fresh && text === 'try a different row' && last === success(practiceIndex,figure.rows[practiceIndex])) return fresh;
   const question = /^(?:what (?:does each (?:dot|point)|do the (?:dots|points)) (?:show|mean|represent)|how do i read (?:a|one) (?:dot|point))$/;
@@ -14461,6 +14462,7 @@ const studioBoard = (() => {
   let methodRound, quantityTask, transferPrompt, topicChoices, confirmNumber;
   let originalHelp = false, transferHelp = false, claimHelp = false;
   let available = false, controller, previous, context, probe, pendingStatus, gameRound, transfer;
+  let teacherAnnouncementTimer;
   const send = (type,detail) => document.dispatchEvent(new CustomEvent('studio:' + type,{detail}));
   const teacherGames = {
     Maya: ['Count with me','Four','Two','That counts the first pair. What happens after the pause?',
@@ -14768,6 +14770,7 @@ const studioBoard = (() => {
   document.addEventListener('studio:drawing-tap',() => playRhythm('1',false));
   document.addEventListener('studio:audio-start',event => {
     if (event.detail !== 'rhythm') silenceRhythm();
+    clearTeacherAnnouncement();
   });
   let checkpointTurn, lessonInquiryState;
   function closeClaimCheck(clear = false) {
@@ -14837,7 +14840,12 @@ const studioBoard = (() => {
         evidencePrompts[button.dataset.claimFinding] : 'Start by naming one claim you want to check.';
     });
   }
+  function clearTeacherAnnouncement() {
+    clearTimeout(teacherAnnouncementTimer);
+    id('teacher-announcement').textContent = '';
+  }
   function interrupt() {
+    clearTeacherAnnouncement();
     closeClaimCheck(true);
     lessonInquiryState = undefined;
     computingTalk = undefined;
@@ -15456,6 +15464,14 @@ const studioBoard = (() => {
     const showFigure = result.figure || id('teacher-figure').childElementCount > 0;
     say(reply,'hint',result.example ? 'Smaller algebra example' : result.algebra ? 'Check your algebra' : result.figure ? 'Read the table' : 'Explore the idea',
       [...controls,...commands,...options],false,showFigure);
+    if (result.announceOnAndroid && window.studioNativeVoice && !id('speak-replies').checked) {
+      const announcement = id('teacher-announcement');
+      announcement.lang = stage.lang;
+      // TalkBack reads the pressed control before it can announce the new prompt.
+      teacherAnnouncementTimer = setTimeout(() => {
+        if (!stage.hidden && !id('speak-replies').checked) announcement.textContent = result.text;
+      },900);
+    }
     lessonInquiryState = {text:result.text,returnOptions:options,
       commands:result.followup?.label ? [...controls,...commands] : commands};
   }

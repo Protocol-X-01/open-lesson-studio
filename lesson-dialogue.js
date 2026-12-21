@@ -664,7 +664,7 @@ function plotPointHelp(figure,input,text,last,askAgain,teacher,requestedRow) {
     `That matches data row ${index+1}. ${across} goes across for “${horizontal}” and ${up} goes up for “${vertical}”.`;
   const reply = text => ({text,figure:true});
   const fresh = freshIndex < 0 ? undefined : {
-    ...reply(plotPracticePrompt(freshIndex)),label:'Try a different row',
+    ...reply(plotPracticePrompt(freshIndex)),label:'Try a different row',announceOnAndroid:true,
   };
   if (fresh && text === 'try a different row' && last === success(practiceIndex,figure.rows[practiceIndex])) return fresh;
   const question = /^(?:what (?:does each (?:dot|point)|do the (?:dots|points)) (?:show|mean|represent)|how do i read (?:a|one) (?:dot|point))$/;

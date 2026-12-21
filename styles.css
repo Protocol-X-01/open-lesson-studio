@@ -1079,7 +1079,7 @@ dialog button { min-width:0; max-width:100%; overflow-wrap:anywhere }
 .figure-plot-controls{display:flex;flex-wrap:wrap;gap:.5rem;margin-block:.5rem}
 .figure-plot-controls button,.lesson-figure button[aria-expanded]{min-height:44px;color:var(--ink)}
 .figure-plot-controls [aria-pressed="true"]{background:var(--forest);color:white}
-#graph-announcement {
+#graph-announcement, #teacher-announcement {
   position: fixed; inset: 0 auto auto 0; width: 1px; height: 1px; overflow: hidden;
 }
 #measurement-model{max-width:28rem;margin-block:1rem;padding:1rem;border:1px solid var(--line);border-radius:1rem}

@@ -12,6 +12,7 @@
   let methodRound, quantityTask, transferPrompt, topicChoices, confirmNumber;
   let originalHelp = false, transferHelp = false, claimHelp = false;
   let available = false, controller, previous, context, probe, pendingStatus, gameRound, transfer;
+  let teacherAnnouncementTimer;
   const send = (type,detail) => document.dispatchEvent(new CustomEvent('studio:' + type,{detail}));
   const teacherGames = {
     Maya: ['Count with me','Four','Two','That counts the first pair. What happens after the pause?',
@@ -319,6 +320,7 @@
   document.addEventListener('studio:drawing-tap',() => playRhythm('1',false));
   document.addEventListener('studio:audio-start',event => {
     if (event.detail !== 'rhythm') silenceRhythm();
+    clearTeacherAnnouncement();
   });
   let checkpointTurn, lessonInquiryState;
   function closeClaimCheck(clear = false) {
@@ -388,7 +390,12 @@
         evidencePrompts[button.dataset.claimFinding] : 'Start by naming one claim you want to check.';
     });
   }
+  function clearTeacherAnnouncement() {
+    clearTimeout(teacherAnnouncementTimer);
+    id('teacher-announcement').textContent = '';
+  }
   function interrupt() {
+    clearTeacherAnnouncement();
     closeClaimCheck(true);
     lessonInquiryState = undefined;
     computingTalk = undefined;
@@ -1007,6 +1014,14 @@
     const showFigure = result.figure || id('teacher-figure').childElementCount > 0;
     say(reply,'hint',result.example ? 'Smaller algebra example' : result.algebra ? 'Check your algebra' : result.figure ? 'Read the table' : 'Explore the idea',
       [...controls,...commands,...options],false,showFigure);
+    if (result.announceOnAndroid && window.studioNativeVoice && !id('speak-replies').checked) {
+      const announcement = id('teacher-announcement');
+      announcement.lang = stage.lang;
+      // TalkBack reads the pressed control before it can announce the new prompt.
+      teacherAnnouncementTimer = setTimeout(() => {
+        if (!stage.hidden && !id('speak-replies').checked) announcement.textContent = result.text;
+      },900);
+    }
     lessonInquiryState = {text:result.text,returnOptions:options,
       commands:result.followup?.label ? [...controls,...commands] : commands};
   }

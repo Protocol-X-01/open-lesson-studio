@@ -16,11 +16,14 @@ mode.add_argument('--algebra', action='store_true', help='Exercise the KS3 equat
 mode.add_argument('--upper-maths', action='store_true', help='Exercise GCSE quadratic graphs and California Algebra I growth models')
 parser.add_argument('--interval', action='store_true', help='Check the two-pump practice after the sensor explanation')
 parser.add_argument('--cancellation', action='store_true', help='Check the workshop plans where both variable terms cancel')
+parser.add_argument('--android-announcements', action='store_true', help='Exercise the fresh-row announcement with a simulated Android bridge')
 args = parser.parse_args()
 if args.interval and not args.algebra:
     parser.error('--interval requires --algebra')
 if args.cancellation and not args.algebra:
     parser.error('--cancellation requires --algebra')
+if args.android_announcements and not args.upper_maths:
+    parser.error('--android-announcements requires --upper-maths')
 courses = {course['id']:course for course in json.loads((root/'courses/pathways.json').read_text())}
 paraphrases = {
     'england-year6-evidence':[
@@ -71,6 +74,8 @@ if args.upper_maths:
 with sync_playwright() as pw:
     browser = pw.chromium.launch(executable_path=shutil.which('chromium'))
     page = browser.new_page(offline=True, viewport={'width':320,'height':720}, reduced_motion='reduce')
+    if args.android_announcements:
+        page.add_init_script('window.studioNativeVoice = {}')
     page.set_default_timeout(6000)
     issues = []
     page.on('pageerror',lambda error: issues.append(str(error)))
@@ -201,7 +206,14 @@ with sync_playwright() as pw:
                 choose('Try a different row')
                 fresh = 1 if course['path'] == 'england' else 3
                 expect(answer).to_contain_text(f'Try data row {fresh}.')
+                announcement = page.locator('#teacher-announcement')
+                if args.android_announcements:
+                    expect(announcement).to_have_text(answer.inner_text())
+                    expect(announcement).to_have_attribute('lang','en-GB' if course['path'] == 'england' else 'en-US')
+                else:
+                    expect(announcement).to_be_empty()
                 ask(f'{row[0]} and {row[1]}')
+                expect(announcement).to_be_empty()
                 expect(answer).to_contain_text(f'Try data row {fresh}.')
                 expect(answer).not_to_contain_text('That matches')
                 across_value, up_value = figure['rows'][fresh-1]
