@@ -2,15 +2,16 @@
   'use strict';
   const id = name => document.getElementById(name);
   const words = name => id(name).textContent.trim();
-  function storyParts() {
+  function storyParts(start = id('story-start').value) {
     const parts = [...id('story-reader').querySelectorAll('[data-story-recording]:not([hidden])')];
-    const start = id('story-start').value;
     return id('story-start-choice').hidden || !start ? parts : parts.slice(Number(start) + 1);
   }
   const dialog = id('spoken-answer-dialog');
   const draft = id('spoken-draft');
   const status = id('spoken-status');
   const storyPause = id('story-pause');
+  const storyContinue = id('story-continue');
+  const storyRead = document.querySelector('[data-read-lesson="story"]');
   const local = ['127.0.0.1', 'localhost', '[::1]'].includes(location.hostname) && /^https?:$/.test(location.protocol);
   const packaged = location.hostname === 'tauri.localhost' || location.protocol === 'tauri:';
   const nativeVoice = packaged ? window.studioNativeVoice : undefined;
@@ -204,7 +205,6 @@
         ...Array.from(id('teacher-decisions').querySelectorAll('[data-spoken-action]'),
           button => 'You can also say, “' + button.textContent + '”.')];
       case 'course-check': return [words('course-answer')];
-      case 'story': return storyParts().map(part=>part.textContent);
       default: return [];
     }
   }
@@ -250,6 +250,7 @@
       session.button.lastElementChild.textContent = session.button.dataset.readLabel || labels.get(session.button);
       session.button.setAttribute('aria-pressed', 'false');
     }
+    session.story?.bookmark?.(session.story.part, session.story.finished);
     session.output.textContent = '';
   }
   storyPause.addEventListener('click', async () => {
@@ -506,7 +507,10 @@
     if (!useMedia && !AudioPlayer) { output.textContent = 'This browser cannot play classroom audio.'; return; }
     ownAudio();
     const session = {scope, button, output, voiceLocale, abort:new AbortController(), context:null, source:null};
-    if (scope === 'story' && recordings.length && button) session.story = {};
+    if (scope === 'story' && recordings.length && button) {
+      session.story = {bookmark:window.studioLibrary.storyBookmark()};
+      storyContinue.hidden = true;
+    }
     playing = session;
     try {
       if (!useMedia) {
@@ -531,6 +535,10 @@
           node?.setAttribute('data-speaking','');
           if (output.textContent !== status) output.textContent = status;
           if (session.story) {
+            const key = node.dataset.storyRecording;
+            const part = key.match(/__part-(\d+)$/);
+            if (part) session.story.part = Number(part[1]);
+            else if (key.endsWith('__title')) session.story.part = 0;
             session.story.reading = status;
             storyPause.hidden = false;
             storyPause.removeAttribute('aria-disabled');
@@ -568,7 +576,11 @@
         announce();
         await playBuffer(session,audio,passage.teacher === activeTeacher);
       }
-      if (playing === session) { stopReading(); output.textContent = scope === 'review' ? 'Check the words before you confirm. You can also edit or try again.' : 'Finished reading.'; }
+      if (playing === session) {
+        if (session.story) session.story.finished = true;
+        stopReading();
+        output.textContent = scope === 'review' ? 'Check the words before you confirm. You can also edit or try again.' : 'Finished reading.';
+      }
     } catch (error) {
       if (playing !== session) return;
       stopReading();
@@ -577,10 +589,24 @@
       else setupMessage(output, error.message === 'A voice is busy. Try again in a moment.' ? error.message : 'The classroom voice is unavailable. Try again or read along on screen.');
     }
   }
+  function readStory(start) {
+    const teacher = words('teacher-name');
+    const locale = window.studioLocale.englishVoice() || studioTeacherIntroductions[teacher]?.speech.default;
+    const parts = storyParts(start);
+    const suffix = '__'+teacher.toLowerCase()+'__'+locale?.toLowerCase();
+    const recordings = parts.map(node => ({node, teacher, url:studioLessonVoiceFiles[node.dataset.storyRecording+suffix]}));
+    read('story',storyRead,parts.map(node => node.textContent),recordings.every(part => part.url) ? recordings : '');
+  }
+  storyContinue.addEventListener('click', () => {
+    if (storyContinue.hidden) return;
+    storyRead.focus({preventScroll:true});
+    readStory(storyContinue.dataset.part);
+  });
   document.querySelectorAll('[data-read-lesson]').forEach(button => button.addEventListener('click', () => {
     const kind = button.dataset.readLesson;
+    if (kind === 'story') { readStory(); return; }
     if (kind === 'course-picture') id('picture-quiet').hidden = playing?.button === button;
-    const scope = kind.startsWith('course') ? 'course' : kind === 'story' ? 'story' : ['tutor','puzzle'].includes(kind) ? 'tutor' : kind === 'recall' ? 'recall' : 'guided';
+    const scope = kind.startsWith('course') ? 'course' : ['tutor','puzzle'].includes(kind) ? 'tutor' : kind === 'recall' ? 'recall' : 'guided';
     const pictureClip = kind === 'course-picture' || kind === 'course-description';
     const path = pictureClip || kind === 'course' || kind === 'course-measurement'
       ? window.studioLibrary.tutorContext().subject.slice('course/'.length) +
@@ -592,10 +618,7 @@
     const defaultLocale = studioTeacherIntroductions[teacher]?.speech.default;
     const earlyVoice = region && region !== defaultLocale ? region+'/'+teacher : teacher;
     const script = scriptFor(kind);
-    const passages = kind === 'story' && (region || defaultLocale) ? storyParts().map(node => ({
-      node, teacher, url:studioLessonVoiceFiles[node.dataset.storyRecording+'__'+teacher.toLowerCase()+'__'+
-        (region || defaultLocale).toLowerCase()]
-    })) : kind === 'tutor' ? [...id('tutor-answer').querySelectorAll('[data-approach-speaker]')].map(node => ({
+    const passages = kind === 'tutor' ? [...id('tutor-answer').querySelectorAll('[data-approach-speaker]')].map(node => ({
       node, teacher:node.dataset.approachSpeaker, url:studioLessonVoiceFiles[node.dataset.recording]
     })) : [];
     const scienceKey = kind === 'tutor' && window.scienceReply.approachRecording(teacher,script);

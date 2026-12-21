@@ -12,10 +12,14 @@ For independent listening, choose **Start listening at** and select **Beginning*
 
 **Pause reading** holds the current passage and retains its highlight. **Resume reading** continues from that point while the same classroom session stays open. The pause position is kept in memory during playback. Changing the teacher, book, accent or passage, closing the shelf, or leaving the classroom ends the playback session.
 
+**Continue from part …** starts an interrupted English passage again, using the teacher and accent selected when the listener continues. The place belongs to the book in the current tab. It clears after the closing question, on reload or on a notebook switch.
+
 With the pinned speech pack, FFmpeg and Node.js installed, run `python3 tools/record-regional-voices.py NEW_STAGING_DIRECTORY --stories` to reproduce the recordings for review. The media index binds each track to its source passage and records the expected teacher, locale and audio fingerprint.
 
 Run `python3 tools/check-mobile-media.py PATH_TO_EXTRACTED_HTML --stories` with Playwright WebKit and Chromium. The test opens both curricula, plays each part of Robin’s *A Pocket for a Pea*, checks the active passage highlight, and starts from a selected passage. It pauses, resumes within that passage, and changes the starting passage while paused to check that playback ends. It also verifies that a later **Learn together** turn plays only that part. The iPhone 15 portrait and Android tablet profiles check passage playback using all eight teachers in both accents. The same tests can use a loopback spoken classroom URL. The offline run blocks network access.
 
 Run `STORY_ORCA=1 bash tools/check-orca.sh PATH_TO_EXTRACTED_HTML` with isolated Chromium and Orca to check that the start selector and reading button are announced. The check uses the keyboard to start the chosen passage, reach **Pause reading**, and pause and resume with spoken status updates.
+
+Run `python3 tools/check-mobile-media.py PATH_TO_EXTRACTED_HTML --story-continue` to check a stopped story. The check starts Robin in England, interrupts the second part, returns from a different book and continues with Maya in California. It checks keyboard focus when starting playback, the separate **Start listening at** selection, the last track, and the cleared place after completion and after reload.
 
 These browser tests exercise touch, layout and playback. Physical-device checks and a human pronunciation review are still open. [Playwright’s WebKit testing scope](https://playwright.dev/docs/browsers#webkit)

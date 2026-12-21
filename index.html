@@ -2401,6 +2401,7 @@ dialog button { min-width:0; max-width:100%; overflow-wrap:anywhere }
               <div id="story-start-choice" hidden><label for="story-start">Start listening at</label><select id="story-start" autocomplete="off"></select></div>
               <button type="button" data-read-lesson="story"><span aria-hidden="true">🔊</span> <span>Read this story aloud</span></button>
               <button type="button" id="story-pause" hidden>Pause reading</button>
+              <button type="button" id="story-continue" hidden></button>
             </div>
             <p id="story-speech-status" class="speech-status" role="status"></p>
             <article id="story-reader" dir="auto"><h3 id="story-heading"></h3><p id="story-credit"></p><div id="story-body"></div><p id="story-prompt"></p></article>
@@ -7678,12 +7679,13 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
     (!path.value || courseYear(item) === stage.selectedOptions[0]?.text);
   const coursesFor = subjectName => courses.filter(item => matchesStage(item) && item.subject === subjectName).sort((a,b) => Number(!!a.path) - Number(!!b.path));
   const shelf = id('story-select'), edition = id('story-language'), storyStart = id('story-start');
+  const storyContinue = id('story-continue');
   const family = id('family-mode'), target = id('study-language');
   const usToggle = id('us-locale');
   const localize = window.studioLocale.localize;
   const stageLabel = code => ({ks1:'Key Stage 1 / US elementary',ks2:'Key Stage 2 / US elementary',ks3:'Key Stage 3 / US middle school',ks4:'Key Stage 4 / US high school'})[code] || stageNames[code];
   let steps, notes, done, currentStep, paragraph, swapped, guideIndex, lineWork, protractorWork, mirrorWork, storyStarts;
-  let activeRequest;
+  let activeRequest, storyPositions;
   const dirty = () => window.studioNotebooks.markDirty();
   function buildStageOptions() {
     id('path-description').textContent = path.value
@@ -9621,6 +9623,24 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
       storyStart.value ? 'Read aloud from part ' + (Number(storyStart.value) + 1) : 'Read this story aloud';
     read.lastElementChild.textContent = read.dataset.readLabel;
   }
+  function updateStoryContinue() {
+    const part = storyPositions.get(currentBook());
+    storyContinue.hidden = part === undefined || edition.value !== 'en' || family.checked ||
+      document.querySelector('[data-read-lesson="story"]').getAttribute('aria-pressed') === 'true';
+    if (storyContinue.hidden) delete storyContinue.dataset.part;
+    else storyContinue.dataset.part = String(part);
+    storyContinue.textContent = storyContinue.hidden ? '' : 'Continue from part ' + (part + 1);
+  }
+  function storyBookmark() {
+    if (edition.value !== 'en' || family.checked) return;
+    const book = currentBook(), positions = storyPositions;
+    return (part, finished) => {
+      if (positions !== storyPositions) return;
+      if (finished) positions.delete(book);
+      else if (part !== undefined) positions.set(book, part);
+      updateStoryContinue();
+    };
+  }
   function renderBook() {
     document.dispatchEvent(new Event('studio:story-change'));
     id('story-speech-status').textContent = '';
@@ -9635,6 +9655,7 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
       storyStart.value = storyStarts.get(book) || '';
     }
     updateStoryReadLabel();
+    updateStoryContinue();
     paragraph = Math.min(paragraph, parts.length - 1);
     id('story-heading').textContent = loc(text.title);
     if (family.checked && paragraph > 0) delete id('story-heading').dataset.storyRecording;
@@ -9674,6 +9695,7 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
     protractorWork = new WeakMap();
     mirrorWork = new WeakMap();
     storyStarts = new WeakMap();
+    storyPositions = new WeakMap();
     // Older notebooks stored this course under its former stage.
     const oldId = 'maths-ks1-thousand', newId = 'maths-ks2-thousand';
     for (const course of courses) {
@@ -9836,7 +9858,7 @@ const studioLessonVoiceFiles = {"c__ac-ma-complexity2__0":"assets/lesson-voices/
     dirty();
   }
   window.addEventListener('pagehide', () => id('practical-measurements').querySelector('form')?.reset());
-  window.studioLibrary = {scienceExperiment,renderFigure,renderPractical,reflectedBead,openCourse,snapshot,restore,setStage,alignReader,currentCourse,tutorContext,
+  window.studioLibrary = {scienceExperiment,renderFigure,renderPractical,reflectedBead,openCourse,snapshot,restore,setStage,alignReader,currentCourse,tutorContext,storyBookmark,
     usedHelp:() => supported || id('course-check').open};
 })();
 
@@ -17746,15 +17768,16 @@ const studioTeacherArt = (() => {
   'use strict';
   const id = name => document.getElementById(name);
   const words = name => id(name).textContent.trim();
-  function storyParts() {
+  function storyParts(start = id('story-start').value) {
     const parts = [...id('story-reader').querySelectorAll('[data-story-recording]:not([hidden])')];
-    const start = id('story-start').value;
     return id('story-start-choice').hidden || !start ? parts : parts.slice(Number(start) + 1);
   }
   const dialog = id('spoken-answer-dialog');
   const draft = id('spoken-draft');
   const status = id('spoken-status');
   const storyPause = id('story-pause');
+  const storyContinue = id('story-continue');
+  const storyRead = document.querySelector('[data-read-lesson="story"]');
   const local = ['127.0.0.1', 'localhost', '[::1]'].includes(location.hostname) && /^https?:$/.test(location.protocol);
   const packaged = location.hostname === 'tauri.localhost' || location.protocol === 'tauri:';
   const nativeVoice = packaged ? window.studioNativeVoice : undefined;
@@ -17948,7 +17971,6 @@ const studioTeacherArt = (() => {
         ...Array.from(id('teacher-decisions').querySelectorAll('[data-spoken-action]'),
           button => 'You can also say, “' + button.textContent + '”.')];
       case 'course-check': return [words('course-answer')];
-      case 'story': return storyParts().map(part=>part.textContent);
       default: return [];
     }
   }
@@ -17994,6 +18016,7 @@ const studioTeacherArt = (() => {
       session.button.lastElementChild.textContent = session.button.dataset.readLabel || labels.get(session.button);
       session.button.setAttribute('aria-pressed', 'false');
     }
+    session.story?.bookmark?.(session.story.part, session.story.finished);
     session.output.textContent = '';
   }
   storyPause.addEventListener('click', async () => {
@@ -18250,7 +18273,10 @@ const studioTeacherArt = (() => {
     if (!useMedia && !AudioPlayer) { output.textContent = 'This browser cannot play classroom audio.'; return; }
     ownAudio();
     const session = {scope, button, output, voiceLocale, abort:new AbortController(), context:null, source:null};
-    if (scope === 'story' && recordings.length && button) session.story = {};
+    if (scope === 'story' && recordings.length && button) {
+      session.story = {bookmark:window.studioLibrary.storyBookmark()};
+      storyContinue.hidden = true;
+    }
     playing = session;
     try {
       if (!useMedia) {
@@ -18275,6 +18301,10 @@ const studioTeacherArt = (() => {
           node?.setAttribute('data-speaking','');
           if (output.textContent !== status) output.textContent = status;
           if (session.story) {
+            const key = node.dataset.storyRecording;
+            const part = key.match(/__part-(\d+)$/);
+            if (part) session.story.part = Number(part[1]);
+            else if (key.endsWith('__title')) session.story.part = 0;
             session.story.reading = status;
             storyPause.hidden = false;
             storyPause.removeAttribute('aria-disabled');
@@ -18312,7 +18342,11 @@ const studioTeacherArt = (() => {
         announce();
         await playBuffer(session,audio,passage.teacher === activeTeacher);
       }
-      if (playing === session) { stopReading(); output.textContent = scope === 'review' ? 'Check the words before you confirm. You can also edit or try again.' : 'Finished reading.'; }
+      if (playing === session) {
+        if (session.story) session.story.finished = true;
+        stopReading();
+        output.textContent = scope === 'review' ? 'Check the words before you confirm. You can also edit or try again.' : 'Finished reading.';
+      }
     } catch (error) {
       if (playing !== session) return;
       stopReading();
@@ -18321,10 +18355,24 @@ const studioTeacherArt = (() => {
       else setupMessage(output, error.message === 'A voice is busy. Try again in a moment.' ? error.message : 'The classroom voice is unavailable. Try again or read along on screen.');
     }
   }
+  function readStory(start) {
+    const teacher = words('teacher-name');
+    const locale = window.studioLocale.englishVoice() || studioTeacherIntroductions[teacher]?.speech.default;
+    const parts = storyParts(start);
+    const suffix = '__'+teacher.toLowerCase()+'__'+locale?.toLowerCase();
+    const recordings = parts.map(node => ({node, teacher, url:studioLessonVoiceFiles[node.dataset.storyRecording+suffix]}));
+    read('story',storyRead,parts.map(node => node.textContent),recordings.every(part => part.url) ? recordings : '');
+  }
+  storyContinue.addEventListener('click', () => {
+    if (storyContinue.hidden) return;
+    storyRead.focus({preventScroll:true});
+    readStory(storyContinue.dataset.part);
+  });
   document.querySelectorAll('[data-read-lesson]').forEach(button => button.addEventListener('click', () => {
     const kind = button.dataset.readLesson;
+    if (kind === 'story') { readStory(); return; }
     if (kind === 'course-picture') id('picture-quiet').hidden = playing?.button === button;
-    const scope = kind.startsWith('course') ? 'course' : kind === 'story' ? 'story' : ['tutor','puzzle'].includes(kind) ? 'tutor' : kind === 'recall' ? 'recall' : 'guided';
+    const scope = kind.startsWith('course') ? 'course' : ['tutor','puzzle'].includes(kind) ? 'tutor' : kind === 'recall' ? 'recall' : 'guided';
     const pictureClip = kind === 'course-picture' || kind === 'course-description';
     const path = pictureClip || kind === 'course' || kind === 'course-measurement'
       ? window.studioLibrary.tutorContext().subject.slice('course/'.length) +
@@ -18336,10 +18384,7 @@ const studioTeacherArt = (() => {
     const defaultLocale = studioTeacherIntroductions[teacher]?.speech.default;
     const earlyVoice = region && region !== defaultLocale ? region+'/'+teacher : teacher;
     const script = scriptFor(kind);
-    const passages = kind === 'story' && (region || defaultLocale) ? storyParts().map(node => ({
-      node, teacher, url:studioLessonVoiceFiles[node.dataset.storyRecording+'__'+teacher.toLowerCase()+'__'+
-        (region || defaultLocale).toLowerCase()]
-    })) : kind === 'tutor' ? [...id('tutor-answer').querySelectorAll('[data-approach-speaker]')].map(node => ({
+    const passages = kind === 'tutor' ? [...id('tutor-answer').querySelectorAll('[data-approach-speaker]')].map(node => ({
       node, teacher:node.dataset.approachSpeaker, url:studioLessonVoiceFiles[node.dataset.recording]
     })) : [];
     const scienceKey = kind === 'tutor' && window.scienceReply.approachRecording(teacher,script);

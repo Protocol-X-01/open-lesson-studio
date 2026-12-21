@@ -176,6 +176,104 @@ def check_story_teacher_choices(page):
             expect(page.locator(f'[data-story-recording="{key}"]')).to_have_attribute('data-speaking','')
 
 
+def check_story_continue(page):
+    set_region(page,'england')
+    open_section(page,'reading-shelf')
+    select = page.locator('#story-select')
+    read = page.locator('[data-read-lesson=story]')
+    continuation = page.locator('#story-continue')
+    start = page.locator('#story-start')
+    status = page.locator('#story-speech-status')
+    page.locator('#choose-teacher').tap()
+    page.locator('#teachers [data-teacher=Robin]').tap()
+    select.select_option('pocket-for-a-pea')
+    page.locator('#story-language').select_option('en')
+    start.select_option('0')
+    before = page.evaluate('studioLibrary.snapshot()')
+    expect(continuation).to_be_hidden()
+    offset = page.evaluate('mediaStarts.length')
+    read.tap()
+    advance_recording(page,offset,'pocket-for-a-pea__part-0__robin__en-gb.mp3')
+    advance_recording(page,offset,'pocket-for-a-pea__part-1__robin__en-gb.mp3')
+    read.tap()
+    expect(continuation).to_have_text('Continue from part 2')
+    assert continuation.bounding_box()['height'] >= 44
+    assert page.evaluate('studioLibrary.snapshot()') == before
+
+    select.select_option(index=0 if select.evaluate('(el) => el.selectedIndex') else 1)
+    expect(continuation).to_be_hidden()
+    select.select_option('pocket-for-a-pea')
+    expect(continuation).to_be_visible()
+    page.locator('#story-language').select_option('es')
+    expect(continuation).to_be_hidden()
+    page.locator('#story-language').select_option('en')
+    page.locator('#family-mode').check()
+    expect(continuation).to_be_hidden()
+    page.locator('#family-mode').uncheck()
+    expect(continuation).to_be_visible()
+
+    set_region(page,'us')
+    expect(continuation).to_be_visible()
+    page.locator('#choose-teacher').tap()
+    page.locator('#teachers [data-teacher=Maya]').tap()
+    offset = page.evaluate('mediaStarts.length')
+    continuation.press('Enter')
+    expect(read).to_be_focused()
+    expect(continuation).to_be_hidden()
+    expect(start).to_have_value('0')
+    parts = page.locator('#story-body p').count()
+    for track in (*(f'part-{i}' for i in range(1,parts)), 'question'):
+        advance_recording(page,offset,f'pocket-for-a-pea__{track}__maya__en-us.mp3')
+    expect(status).to_have_text('Finished reading.')
+    expect(continuation).to_be_hidden()
+    played = page.evaluate('offset => mediaStarts.slice(offset)',offset)
+    story_tracks = [Path(url).name for url in played if Path(url).name.startswith('story__')]
+    assert story_tracks == [
+        f'story__pocket-for-a-pea__{track}__maya__en-us.mp3'
+        for track in (*(f'part-{i}' for i in range(1,parts)), 'question')
+    ], story_tracks
+    offset = page.evaluate('mediaStarts.length')
+    read.tap()
+    advance_recording(page,offset,'pocket-for-a-pea__part-0__maya__en-us.mp3')
+    page.locator('#reading-shelf > summary').tap()
+    expect(read).to_have_attribute('aria-pressed','false')
+    open_section(page,'reading-shelf')
+    expect(continuation).to_have_text('Continue from part 1')
+    if page.url.startswith(('http://','https://')):
+        def confirm_switch(dialog):
+            if dialog.message.startswith('Switch notebooks and leave your unsaved changes?'):
+                dialog.accept()
+            else:
+                dialog.dismiss()
+
+        page.on('dialog',confirm_switch)
+        notebook_panel = page.locator('details.notebook')
+        if notebook_panel.get_attribute('open') is None:
+            notebook_panel.locator('summary').tap()
+        notebook = page.locator('#learner-notebook')
+        previous_notebook = notebook.input_value()
+        page.locator('#new-notebook').tap()
+        page.locator('#notebook-nickname').fill('Story rehearsal')
+        page.locator('#new-notebook-form button').tap()
+        assert notebook.input_value() != previous_notebook
+        page.locator('#welcome-skip').tap()
+        open_section(page,'reading-shelf')
+        select.select_option('pocket-for-a-pea')
+        expect(continuation).to_be_hidden()
+        notebook.select_option(previous_notebook)
+        expect(notebook).to_have_value(previous_notebook)
+        page.locator('#welcome-skip').tap()
+        open_section(page,'reading-shelf')
+        select.select_option('pocket-for-a-pea')
+        expect(continuation).to_be_hidden()
+        page.remove_listener('dialog',confirm_switch)
+    page.reload()
+    page.locator('#welcome-skip').tap()
+    open_section(page,'reading-shelf')
+    select.select_option('pocket-for-a-pea')
+    expect(continuation).to_be_hidden()
+
+
 def check_fraction_lines(page):
     set_region(page,'us')
     page.locator('#course-stage').select_option(label='Grade 3')
@@ -291,6 +389,7 @@ def main():
     parser.add_argument('--chromium-only',action='store_true',help='Run the Android tablet viewport without WebKit')
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument('--stories',action='store_true',help='Also check the recorded English stories')
+    mode.add_argument('--story-continue',action='store_true',help='Check that interrupted English stories can continue from the current part')
     mode.add_argument('--fraction-lines',action='store_true',help='Check the California fraction course instead')
     mode.add_argument('--primary-geometry',action='store_true',help='Check both primary geometry courses instead')
     args = parser.parse_args()
@@ -323,6 +422,9 @@ def main():
             elif args.primary_geometry:
                 check_geometry(page)
                 features = 'regional geometry diagrams, narration and misconception feedback'
+            elif args.story_continue:
+                check_story_continue(page)
+                features = 'story continuation, regional teacher choice and session isolation'
             else:
                 if args.stories:
                     page.locator('#choose-teacher').tap()

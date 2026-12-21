@@ -19,12 +19,13 @@
     (!path.value || courseYear(item) === stage.selectedOptions[0]?.text);
   const coursesFor = subjectName => courses.filter(item => matchesStage(item) && item.subject === subjectName).sort((a,b) => Number(!!a.path) - Number(!!b.path));
   const shelf = id('story-select'), edition = id('story-language'), storyStart = id('story-start');
+  const storyContinue = id('story-continue');
   const family = id('family-mode'), target = id('study-language');
   const usToggle = id('us-locale');
   const localize = window.studioLocale.localize;
   const stageLabel = code => ({ks1:'Key Stage 1 / US elementary',ks2:'Key Stage 2 / US elementary',ks3:'Key Stage 3 / US middle school',ks4:'Key Stage 4 / US high school'})[code] || stageNames[code];
   let steps, notes, done, currentStep, paragraph, swapped, guideIndex, lineWork, protractorWork, mirrorWork, storyStarts;
-  let activeRequest;
+  let activeRequest, storyPositions;
   const dirty = () => window.studioNotebooks.markDirty();
   function buildStageOptions() {
     id('path-description').textContent = path.value
@@ -1962,6 +1963,24 @@
       storyStart.value ? 'Read aloud from part ' + (Number(storyStart.value) + 1) : 'Read this story aloud';
     read.lastElementChild.textContent = read.dataset.readLabel;
   }
+  function updateStoryContinue() {
+    const part = storyPositions.get(currentBook());
+    storyContinue.hidden = part === undefined || edition.value !== 'en' || family.checked ||
+      document.querySelector('[data-read-lesson="story"]').getAttribute('aria-pressed') === 'true';
+    if (storyContinue.hidden) delete storyContinue.dataset.part;
+    else storyContinue.dataset.part = String(part);
+    storyContinue.textContent = storyContinue.hidden ? '' : 'Continue from part ' + (part + 1);
+  }
+  function storyBookmark() {
+    if (edition.value !== 'en' || family.checked) return;
+    const book = currentBook(), positions = storyPositions;
+    return (part, finished) => {
+      if (positions !== storyPositions) return;
+      if (finished) positions.delete(book);
+      else if (part !== undefined) positions.set(book, part);
+      updateStoryContinue();
+    };
+  }
   function renderBook() {
     document.dispatchEvent(new Event('studio:story-change'));
     id('story-speech-status').textContent = '';
@@ -1976,6 +1995,7 @@
       storyStart.value = storyStarts.get(book) || '';
     }
     updateStoryReadLabel();
+    updateStoryContinue();
     paragraph = Math.min(paragraph, parts.length - 1);
     id('story-heading').textContent = loc(text.title);
     if (family.checked && paragraph > 0) delete id('story-heading').dataset.storyRecording;
@@ -2015,6 +2035,7 @@
     protractorWork = new WeakMap();
     mirrorWork = new WeakMap();
     storyStarts = new WeakMap();
+    storyPositions = new WeakMap();
     // Older notebooks stored this course under its former stage.
     const oldId = 'maths-ks1-thousand', newId = 'maths-ks2-thousand';
     for (const course of courses) {
@@ -2177,6 +2198,6 @@
     dirty();
   }
   window.addEventListener('pagehide', () => id('practical-measurements').querySelector('form')?.reset());
-  window.studioLibrary = {scienceExperiment,renderFigure,renderPractical,reflectedBead,openCourse,snapshot,restore,setStage,alignReader,currentCourse,tutorContext,
+  window.studioLibrary = {scienceExperiment,renderFigure,renderPractical,reflectedBead,openCourse,snapshot,restore,setStage,alignReader,currentCourse,tutorContext,storyBookmark,
     usedHelp:() => supported || id('course-check').open};
 })();
