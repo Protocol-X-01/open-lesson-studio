@@ -135,3 +135,16 @@ The packaged tutor returned 48 authored replies across all eight teachers. Two s
 | --- | --- |
 | Offline classroom | `08a1fa1f34121ae8e9115f471cd29ae5b8ddfefed52543576793d81c45d83f74` |
 | Spoken classroom | `8b2072270f93f7b68af6d2d1ac724e436327c138517355b1f67daa67e3dba05b` |
+
+### Wait for a choice about each plan
+
+A question such as “No solutions and every value works?” now keeps the two plans open. A learner can ask for a clue about the remaining fixed lengths, or state one choice for each plan to check it. The teacher understands the plan labels in either order, including “All for Plan B and none for Plan A”. Repeated or conflicting labels prompt the learner to identify both plans. The transcript preview flags tentative wording before **Ask**. The same choices and clues work on the fresh pair of equations.
+
+Five of nine synthetic baseline probes opened worked explanations after tentative or conflicting wording. The baseline also rejected a correct answer given in reverse label order. On a separate loopback run with Qwen2.5 0.5B Instruct Q4_K_M, “What are the answers?” reached the model and it returned only “The answer is no values.” The updated downloads gave 112 matching written answers across eight teachers, seven prompts each, with and without that local model available. An unrelated creative request reached the model and it echoed the request. These observations describe the sampled prompts. [Qwen model file](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/blob/main/qwen2.5-0.5b-instruct-q4_k_m.gguf)
+
+Both downloads passed the six regional keyboard journeys at 320 CSS pixels, including the two recorded approaches, the tentative transcript preview, the corrected label order and return to the original method and review state. Each download passed 126 delayed-review checks across the England and California algebra lessons. All 247 Node tests passed. This rehearsal used supplied transcript text and synthetic questions. Human listening, independent learner evaluation and native Android testing of this change remain pending.
+
+| Download | SHA-256 |
+| --- | --- |
+| Offline classroom | `085f8e63899646ef25dc684af907566ddd5fada918de560450a13a174ef5a689` |
+| Spoken classroom | `5a597f5ba3b496b43446314f31f6495af6c0507c4307efdda74a8e235300ad52` |

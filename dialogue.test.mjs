@@ -2084,3 +2084,38 @@ test('the workshop comparison checks each remaining equality without grading the
   assert.equal(reply(lesson,'no solutions and every value works','auto',null,{answer:lesson.coach.method.prompt}),undefined);
   assert.equal(reply(lesson,'no solutions and every value works','auto',null,{answer:lesson.coach.transfer}),lesson.coach.transferHint);
 });
+
+test('tentative and conflicting workshop comparisons preserve both plans and the relevant clue', () => {
+  const lesson = lessons.find(item => item.title === 'Find an unknown on both sides');
+  const first = lesson.inquiries[1].first;
+  const step = (input,answer=first,mode='auto')=>reply(lesson,input,mode,null,{answer},'Maya');
+  const fresh = step('Plan B: every value. Plan A: no values.');
+  assert.match(fresh,/Both choices fit.*Try two new workshop plans/);
+  assert.equal(step('All for Plan B and none for Plan A'),fresh);
+  const unseen = 'Try two new workshop plans. ' + fresh.split('Try two new workshop plans. ')[1];
+  for (const [current,attempts] of [[first,['No solutions and every value works?',
+    'I think no solutions and every value works.', 'Could it be no solutions and every value works?',
+    'No solutions and all, is that right?']], [fresh,['Every x works and no solution?',
+    'I think every x works and no solution.', 'Every x works and no solution？']]]) {
+    const prompt = current === first ? first : unseen;
+    for (const attempt of attempts) {
+      const answer = step(attempt,current);
+      assert.match(answer,/Share one choice for each plan/);
+      assert.ok(answer.endsWith(prompt));
+      assert.doesNotMatch(answer,/Both choices fit|Plan A leaves/);
+      assert.match(reply.algebraTurn(lesson,attempt,false,current).practiceDraft,/tentative/);
+    }
+    for (const request of ['What are the answers?', 'Just give me the answer.', 'Give me a hint', 'What should I do first?']) {
+      assert.match(step(request,current),/^Compare the numbers left/);
+      assert.ok(step(request,current).endsWith(prompt));
+    }
+    assert.match(step('every x works and no solution',current,'hint'),/^Compare the numbers left/);
+    assert.match(reply.algebraTurn(lesson,'hint',false,current,true).text,/Compare the numbers left/);
+  }
+  for (const ambiguous of ['Plan A: no values. Plan A: every value.',
+    'Plan A: no values and every value.', 'Plan B: no values for Plan A. Plan B: every value.']) {
+    assert.match(step(ambiguous),/^Label both choices/);
+  }
+  assert.match(step('No solution for Plan B and every value for A',fresh),/Plan A leaves −5 = −5/);
+  assert.equal(step('Why do some equations use y?'),undefined);
+});

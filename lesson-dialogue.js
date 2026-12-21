@@ -349,31 +349,58 @@ const algebraTransferLead = 'For the new problem. ';
 const cancellationQuestion = 'What if the x terms cancel on both sides?';
 const cancellationTransfer = 'Try two new workshop plans. Plan A uses 7x − 5 = −5 + 7x. Plan B uses 2(x + 3) = 2x + 5. After cancelling the matching terms, how many values work for A, then for B?';
 
-function cancellationPractice(lesson,input,last) {
+function cancellationPractice(lesson,input,last,hintOnly = false) {
   const topic = lesson.inquiries?.find(item => item.questions[0] === cancellationQuestion);
   if (!topic || !last) return;
   const fresh = last.endsWith(cancellationTransfer);
   const approach = Object.values(topic.approaches || {}).includes(last);
   if (!fresh && !last.endsWith(topic.first) && last !== topic.again && !approach) return;
   const prompt = fresh ? cancellationTransfer : topic.first;
-  const respond = (feedback,next = prompt) => ({text:feedback + ' ' + next,algebra:true});
-  const text = input.toLowerCase().trim().replace(/[.!?]+$/,'').replace(/^i think /,'');
+  const draft = 'Check that your draft gives one choice for each plan before pressing Ask.';
+  const respond = (feedback,next = prompt,practiceDraft = draft) => ({text:feedback + ' ' + next,algebra:true,practiceDraft});
+  const clue = 'Compare the numbers left after removing the matching copies. Can changing x now change those numbers?';
+  const giveClue = () => respond(clue,prompt,'Check your request for help with the two plans before pressing Ask.');
+  const text = input.normalize('NFKC').toLowerCase().replaceAll('’',"'").trim();
+  const words = text.replace(/[.!?؟]+$/,'');
+  if (hintOnly || directAnswerRequest.test(text) || asksForHint(text) || bareHintRequest.test(text) ||
+      /^(?:hint|clue|help|what(?:'s| is| are) the (?:answers?|solutions?))$/.test(words)) return giveClue();
+  const uncertainty = /^(?:i (?:think|guess)|maybe|perhaps|(?:is|could|would) it (?:be )?)\b\s*/;
+  const checking = /[?؟]|\b(?:am i right|is that (?:right|correct))\b/;
+  const attempt = words.replace(uncertainty,'').replace(/^(?:i (?:choose|got)|my answer is) /,'')
+    .replace(/[,.]? (?:am i right|is that (?:right|correct))$/,'');
   const labels = [
     ['none', /^(?:none|(?:no|0|zero) (?:values?(?: of x)?(?: work| fit)?|solutions?))$/],
     ['one', /^(?:one|1)(?: (?:value(?: of x)?(?: works| fits)?|solution))?$/],
-    ['all', /^(?:(?:all|every|any) (?:values?(?: of x)?(?: work| works| fits?)?|x(?: works| fits)?)|infinitely many solutions)$/],
+    ['all', /^(?:all|(?:all|every|any) (?:values?(?: of x)?(?: work| works| fits?)?|x(?: works| fits)?)|infinitely many solutions)$/],
   ];
-  const choices = text.split(/[,.;]\s*(?:and\s+)?|\s+and\s+/)
-    .map(part => part.replace(/^(?:plan )?[ab](?=[:= ])\s*(?:(?:[:=]|has\b|is\b|works for\b)\s*)?/,''));
-  const results = choices.map(part => labels.find(([,pattern]) => pattern.test(part))?.[0]);
+  const choices = attempt.split(/[,.;]\s*(?:and\s+)?|\s+and\s+/).map(part=>{
+    const labeled = part.match(/^(?:plan )?([ab])(?=[:= ])\s*(?:(?:[:=]|has\b|is\b|works for\b)\s*)?/);
+    const suffix = part.match(/\s+for (?:plan )?([ab])$/);
+    const answer = part.slice(labeled?.[0].length ?? 0,suffix?.index);
+    const mismatched = labeled && suffix && labeled[1] !== suffix[1];
+    return {plan:labeled?.[1] ?? suffix?.[1],choice:labels.find(([,pattern])=>pattern.test(answer))?.[0],mismatched};
+  });
+  let results = choices.map(({choice})=>choice);
   if (results.every(value => value === undefined)) {
-    if ((last === topic.first || approach) && /^(?:(?:can you )?show me another way|why)$/.test(text)) return;
-    if (!nextHintRequest.test(input.trim().replaceAll('’',"'")) && !bareHintRequest.test(input.trim()) &&
-        !/^(?:\d+\s*=\s*\d+|[a-z0-9 ]+ equals [a-z0-9 ]+)(?:\s+and\s+.*)?$/.test(text)) return;
-    return respond('Compare the numbers left after removing the matching copies. Can changing x now change those numbers?');
+    if ((last === topic.first || approach) && /^(?:(?:can you )?show me another way|why)$/.test(words)) return;
+    if (nextHintRequest.test(text) || /^(?:\d+\s*=\s*\d+|[a-z0-9 ]+ equals [a-z0-9 ]+)(?:\s+and\s+.*)?$/.test(words)) {
+      return giveClue();
+    }
+    return;
+  }
+  if (uncertainty.test(text) || checking.test(text)) {
+    return respond('Keep both plans open while you compare the remaining lengths. Share one choice for each plan when you are ready.',
+      prompt,'Your draft sounds tentative. Check your wording before pressing Ask.');
   }
   if (results.length !== 2 || results.some(value => value === undefined)) {
     return respond('Give a choice for each plan in order: no values, one value or every value.');
+  }
+  if (choices.some(({plan})=>plan)) {
+    const byPlan = new Map(choices.map(({plan,choice})=>[plan,choice]));
+    if (!byPlan.has('a') || !byPlan.has('b') || choices.some(({mismatched})=>mismatched)) {
+      return respond('Label both choices, one for Plan A and one for Plan B. You can also give the choices in A, then B order.');
+    }
+    results = [byPlan.get('a'),byPlan.get('b')];
   }
   const expected = fresh ? ['all','none'] : ['none','all'];
   const firstError = results.findIndex((choice,index) => choice !== expected[index]);
@@ -386,14 +413,14 @@ function cancellationPractice(lesson,input,last) {
   if (!fresh) {
     return respond('Both choices fit. Plan A leaves 6 = 2, which is false for every value. Expanding Plan B and cancelling leaves 8 = 8, which is true for every value.',cancellationTransfer);
   }
-  return {text:'Plan A leaves −5 = −5, so every value works. Expanding Plan B and cancelling leaves 6 = 5, so no value works. The original equations tell you what remains after cancelling.',algebra:true};
+  return {text:'Plan A leaves −5 = −5, so every value works. Expanding Plan B and cancelling leaves 6 = 5, so no value works. The original equations tell you what remains after cancelling.',algebra:true,practiceDraft:draft};
 }
 
-function algebraTurn(lesson,input,fresh,last) {
+function algebraTurn(lesson,input,fresh,last,hintOnly = false) {
   const task = lesson.algebra?.[fresh ? 'transfer' : 'activity'];
   if (!task || input.length > 160) return;
-  const cancellation = cancellationPractice(lesson,input,last);
-  if (cancellation) return cancellation;
+  const cancellation = cancellationPractice(lesson,input,last,hintOnly);
+  if (cancellation || hintOnly) return cancellation;
   const lead = fresh ? algebraTransferLead : '';
   const example = text => ({text:lead+text,algebra:true,example:true});
   const prior = last?.startsWith(lead) ? last.slice(lead.length) : undefined;
@@ -1748,6 +1775,10 @@ function writtenReply(selected, question, mode, language, previous, teacher) {
   }
   const lineReply = fractionLineReply(selected,question,mode,previous,teacher);
   if (lineReply) return lineReply;
+  if (mode === 'hint') {
+    const algebraHint = algebraTurn(selected,question,false,previous?.answer,true);
+    if (algebraHint) return algebraHint.text;
+  }
   const startingHint = mode !== 'challenge' && practiceHint(selected,question,previous?.answer);
   if (startingHint) return startingHint.text;
   if (mode === 'auto' || mode === 'check') {

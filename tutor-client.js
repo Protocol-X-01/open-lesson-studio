@@ -937,8 +937,8 @@
     const {practiceHint,lessonInquiry,tableReading,algebraTurn,lessonChoiceQuestion} = window.studioWrittenReply;
     const lesson = material();
     return (!transfer && practiceHint(lesson,input,last)) ||
+      (!methodRound?.parent && !methodRound?.claim && algebraTurn(lesson,input,Boolean(transfer),last,mode.value === 'hint')) ||
       (mode.value !== 'hint' && (
-        (!methodRound?.parent && !methodRound?.claim && algebraTurn(lesson,input,Boolean(transfer),last)) ||
         (!transfer && !methodRound?.parent && tableReading(lesson,input,last,name())) ||
         lessonInquiry(lesson,input,last,name())
       )) || (!methodRound && !transfer && !checkpointTurn && lessonChoiceQuestion(lesson,input,last));
