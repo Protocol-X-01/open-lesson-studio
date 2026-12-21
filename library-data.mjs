@@ -376,19 +376,28 @@ export async function readLibrary() {
           /^https:\/\/www\.gov\.uk\/government\/publications\/[a-z0-9/-]+$/;
         if (!source.test(alignment.source)) throw Error('Invalid curriculum source: ' + id);
         if (linePractice !== undefined) {
-          for (const field of ['prompt','partitionHint','landingHint','worked']) requireText(linePractice?.[field],id);
-          const {spaces,landing,start,equivalentSpaces} = linePractice;
-          if (!Number.isInteger(spaces) || spaces < 2 || spaces > 12 ||
-              !Number.isInteger(landing) || landing < 0 || landing > spaces ||
-              (start !== undefined && (!Number.isInteger(start) || start <= 0 || start >= spaces))) {
-            throw Error('Invalid blank number-line practice: '+id);
+          const transfer = linePractice?.transfer;
+          for (const practice of [linePractice, ...(transfer === undefined ? [] : [transfer])]) {
+            for (const field of ['prompt','partitionHint','landingHint','worked']) requireText(practice?.[field],id);
+            const {spaces,landing,start,equivalentSpaces,requiredMatches = 2} = practice;
+            if (!Number.isInteger(spaces) || spaces < 2 || spaces > 12 ||
+                !Number.isInteger(landing) || landing < 0 || landing > spaces ||
+                (start !== undefined && (!Number.isInteger(start) || start <= 0 || start >= spaces))) {
+              throw Error('Invalid blank number-line practice: '+id);
+            }
+            if (equivalentSpaces === undefined && transfer === undefined) continue;
+            requireText(practice.reasonPrompt,id);
+            if (!Array.isArray(equivalentSpaces) || new Set(equivalentSpaces).size !== equivalentSpaces.length ||
+                !equivalentSpaces.every(value => Number.isInteger(value) && value >= 2 && value <= 12) ||
+                !equivalentSpaces.includes(spaces) || start !== undefined || landing <= 0 || landing >= spaces ||
+                ![1,2].includes(requiredMatches) ||
+                equivalentSpaces.filter(value => value !== spaces && (value * landing) % spaces === 0).length < requiredMatches) {
+              throw Error('Invalid partitions or match target for the equivalence practice: '+id);
+            }
           }
-          if (equivalentSpaces !== undefined && (
-            !Array.isArray(equivalentSpaces) || new Set(equivalentSpaces).size !== equivalentSpaces.length ||
-            !equivalentSpaces.every(value => Number.isInteger(value) && value >= 2 && value <= 12) ||
-            !equivalentSpaces.includes(spaces) || start !== undefined || landing <= 0 || landing >= spaces ||
-            equivalentSpaces.filter(value => value !== spaces && (value * landing) % spaces === 0).length < 2
-          )) throw Error('Expected at least two different partitions for the equivalence practice: '+id);
+          if (transfer && (transfer.transfer !== undefined || transfer.landing * linePractice.spaces === linePractice.landing * transfer.spaces)) {
+            throw Error('Expected one transfer task at a different point on the number line: '+id);
+          }
         }
         if (figure) {
           requireText(figure.caption, id);

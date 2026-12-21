@@ -266,7 +266,7 @@ with sync_playwright() as pw:
         print(context.replace("Maya", "Robin"), flush=True)
         page.click("#stage-close")
         page.get_by_role("button", name="2. Locate a trail marker").click()
-        page.locator("#course-line-practice summary").click()
+        page.locator("#course-line-practice > summary").click()
         page.locator("#line-practice-spaces").fill("8")
         page.locator("#line-practice-landing").fill("5")
         start = len(announcements())
@@ -280,7 +280,7 @@ with sync_playwright() as pw:
         wait_for_speech(worked, start)
         print(worked, flush=True)
         page.get_by_role("button", name="3. Give one spot two names").click()
-        page.locator("#course-line-practice summary").click()
+        page.locator("#course-line-practice > summary").click()
         page.locator("#line-practice-spaces").fill("6")
         page.locator("#line-practice-landing").fill("3")
         start = len(announcements())
@@ -288,11 +288,22 @@ with sync_playwright() as pw:
         wait_for_speech("Check my line", start)
         start = len(announcements())
         key("Return")
-        match = ("3/6 lands at R. Changing the partition changes the size of each step. "
-                 "Both lines show the same distance from zero, so the fractions are equivalent. "
-                 "Try another number of spaces to find a second match. L marks your landing.")
+        match = ("3/6 lands at R. Try another number of spaces to find a second match. "
+                 "L marks your landing.")
         wait_for_speech(match, start)
         print(match, flush=True)
+        page.locator("#line-practice-task").select_option("transfer")
+        page.locator("#line-practice-spaces").fill("8")
+        page.locator("#line-practice-landing").fill("6")
+        start = len(announcements())
+        page.get_by_role("button", name="Check my line", exact=True).focus()
+        wait_for_speech("Check my line", start)
+        start = len(announcements())
+        key("Return")
+        reasoning = ("6/8 lands at R. How could you show that the marks line up even if you "
+                     "covered the fraction labels? L marks your landing.")
+        wait_for_speech(reasoning, start)
+        print(reasoning, flush=True)
         browser.close()
         raise SystemExit(0)
 

@@ -3579,6 +3579,8 @@ The reference line marks two fourths. Make two different fraction names for the 
 
 Draw a blank line with 0 and 1 at its ends. Add your own marks.
 
+How can the landings match when your lines have different numbers of steps?
+
 <details>
 <summary>Give me a clue</summary>
 
@@ -3592,6 +3594,30 @@ Keep your number of equal spaces and adjust how many you cross from 0.
 <summary>Compare with a worked line</summary>
 
 Changing the partition changes the size of each step. Both lines show the same distance from zero, so the fractions are equivalent.
+
+</details>
+
+**Try a new point**
+
+A trail marker is at three fourths. On a line of the same length, find a different name that reaches this marker. Try 2, 3, 4, 6 or 8 equal spaces.
+
+Draw a blank line with 0 and 1 at its ends. Add your own marks.
+
+How could you show that the marks line up even if you covered the fraction labels?
+
+<details>
+<summary>Give me a clue</summary>
+
+That uses fourths again. Which partition lets one fourth reach an exact tick?
+
+Line up the zero marks. Compare one fourth with a step on your line before you decide how many steps to take.
+
+</details>
+
+<details>
+<summary>Compare with a worked line</summary>
+
+Each fourth fits exactly two eighths. Three fourths cover three pairs of eighths, so both lines reach the same point after six eighths.
 
 </details>
 

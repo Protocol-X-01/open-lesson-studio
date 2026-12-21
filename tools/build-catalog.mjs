@@ -121,10 +121,12 @@ function courseSection(course) {
     content.push('**Try it**', prose(lesson.try));
     if (lesson.coach) content.push([lesson.coach.answer, ...Object.keys(lesson.coach.retry)].sort().map(text => '- ' + prose(text)).join('\n'));
     if (lesson.coach) content.push(feedback('Give me a hint', [prose(lesson.coach.hint)]));
-    if (lesson.linePractice) {
-      const {prompt,partitionHint,landingHint,worked} = lesson.linePractice;
-      content.push('**Build a number line**',prose(prompt),
+    for (const [practice,label] of [[lesson.linePractice,'Build a number line'],[lesson.linePractice?.transfer,'Try a new point']]) {
+      if (!practice) continue;
+      const {prompt,partitionHint,landingHint,reasonPrompt,worked} = practice;
+      content.push('**'+label+'**',prose(prompt),
         'Draw a blank line with 0 and 1 at its ends. Add your own marks.',
+        ...(reasonPrompt ? [prose(reasonPrompt)] : []),
         feedback('Give me a clue',[prose(partitionHint),prose(landingHint)]),
         feedback('Compare with a worked line',[prose(worked)]));
     }

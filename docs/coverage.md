@@ -417,7 +417,7 @@ Choose **Check an AI claim** in **Recover a missing weekly multiplier** to make 
 | --- | --- | --- | --- |
 | [Make equal steps](subjects/mathematics.md#course-ks2-mark-a-park-trail-lesson-1) | [3.NF.2.a](https://www2.cde.ca.gov/cacs/id/web/345) | Choose the partition and locate the unit fraction on a fresh digital line. | Draw equally spaced marks by hand and justify the spacing without the digital construction. |
 | [Locate a trail marker](subjects/mathematics.md#course-ks2-mark-a-park-trail-lesson-2) | [3.NF.2.b](https://www2.cde.ca.gov/cacs/id/web/346) | Start at zero and count a specified number of unit-fraction steps to an endpoint. | Locate a fraction on a hand-drawn line and justify the spacing as well as the landing. |
-| [Give one spot two names](subjects/mathematics.md#course-ks2-mark-a-park-trail-lesson-3) | [3.NF.3.a](https://www2.cde.ca.gov/cacs/id/web/347) | Explain two names for the same position on one 0-to-1 interval and construct two more names using different partitions. | Hand-draw equal marks and construct equivalent pairs at positions other than halfway. |
+| [Give one spot two names](subjects/mathematics.md#course-ks2-mark-a-park-trail-lesson-3) | [3.NF.3.a](https://www2.cde.ca.gov/cacs/id/web/347) | Construct names for the same midpoint using different partitions, then use a new line to explain a match at three fourths. | Hand-draw equal marks and generalise equivalence across other positions and beyond 1. |
 
 ## England · Science · Explore life under a hedge
 

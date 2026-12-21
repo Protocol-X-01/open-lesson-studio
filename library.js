@@ -1212,14 +1212,26 @@
 
   function renderLinePractice(task) {
     const panel = id('course-line-practice');
+    const chooser = id('line-practice-task');
+    panel.hidden = !task;
+    panel.open = false;
+    id('line-practice-choice').hidden = !task?.transfer;
+    chooser.value = 'first';
+    chooser.onchange = task?.transfer ? () => renderLineTask(chooser.value === 'transfer' ? task.transfer : task) : null;
+    renderLineTask(task);
+  }
+
+  function renderLineTask(task) {
     const form = id('line-practice-form');
     const feedback = id('line-practice-feedback');
     const drawing = id('line-practice-drawing');
     const reference = id('line-practice-reference');
     const matches = id('line-practice-matches');
+    const explanation = id('line-practice-explanation');
     const equivalentSpaces = task?.equivalentSpaces;
-    panel.hidden = !task;
-    panel.open = false;
+    explanation.open = false;
+    explanation.hidden = true;
+    id('line-practice-worked').textContent = '';
     form.oninput = form.onsubmit = form.onreset = null;
     feedback.textContent = '';
     drawing.replaceChildren();
@@ -1228,6 +1240,7 @@
     matches.hidden = true;
     matches.textContent = '';
     if (!task) return;
+    const requiredMatches = task.requiredMatches ?? 2;
     id('line-practice-prompt').textContent = localize(task.prompt);
     const spaces = id('line-practice-spaces'), landing = id('line-practice-landing');
     const draft = lineWork.get(task) || {spaces:'',landing:'',checked:false,matches:new Set()};
@@ -1268,8 +1281,8 @@
       if (difference) return (difference < 0 ? 'Your landing is before R. ' : 'Your landing is past R. ') + task.landingHint;
       const fraction = point+'/'+parts;
       draft.matches.add(fraction);
-      return fraction+' lands at R. '+task.worked+
-        (draft.matches.size < 2 ? ' Try another number of spaces to find a second match.' : ' You found at least two other names.');
+      return fraction+' lands at R. '+(draft.matches.size < requiredMatches ?
+        'Try another number of spaces to find a second match.' : task.reasonPrompt);
     }
 
     function check() {
@@ -1287,6 +1300,9 @@
       }
       matches.hidden = !draft.matches.size;
       matches.textContent = draft.matches.size ? 'Matches found: '+[...draft.matches].join(', ')+'.' : '';
+      explanation.hidden = !equivalentSpaces || draft.matches.size < requiredMatches;
+      id('line-practice-worked').textContent = explanation.hidden ? '' : localize(task.worked);
+      if (explanation.hidden) explanation.open = false;
     }
     form.oninput = () => {
       Object.assign(draft,{spaces:spaces.value,landing:landing.value,checked:false});

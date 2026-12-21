@@ -53,10 +53,12 @@
         const response = notes?.[(course.id || course.stage + '/' + course.subject) + '/' + i];
         if (response) add(block,'p','','printed-response').textContent = response;
         add(block,'div','','writing-space');
-        if (unit.linePractice) {
-          add(block,'h2','Build a number line');
-          add(block,'p',unit.linePractice.prompt);
+        for (const [practice,label] of [[unit.linePractice,'Build a number line'],[unit.linePractice?.transfer,'Try a new point']]) {
+          if (!practice) continue;
+          add(block,'h2',label);
+          add(block,'p',practice.prompt);
           add(block,'p','Draw a blank line with 0 and 1 at its ends. Add your own marks.');
+          if (practice.reasonPrompt) add(block,'p',practice.reasonPrompt);
           add(block,'div','','writing-space');
         }
         if (unit.coach) {
@@ -96,13 +98,14 @@
         const section = add(guide,'section','');
         add(section,'h2',unit.title);
         add(section,'p',unit.check);
-        if (unit.linePractice) {
-          const {spaces,landing,equivalentSpaces,worked} = unit.linePractice;
+        for (const practice of [unit.linePractice,unit.linePractice?.transfer]) {
+          if (!practice) continue;
+          const {spaces,landing,equivalentSpaces,worked} = practice;
           add(section,'p',worked);
           if (equivalentSpaces) {
             const matches = equivalentSpaces.filter(parts => parts !== spaces && (parts * landing) % spaces === 0)
               .map(parts => (parts * landing / spaces)+'/'+parts);
-            add(section,'p',matches.join(', ')+' all reach the same point as '+landing+'/'+spaces+'.');
+            add(section,'p',matches.join(', ')+(matches.length > 1 ? ' all reach' : ' reaches')+' the same point as '+landing+'/'+spaces+'.');
           }
         }
         if (unit.practical?.worked) {

@@ -328,6 +328,13 @@
               <h4>Try it</h4><div id="course-figure" class="lesson-figure"></div><p id="course-task"></p>
               <details id="course-line-practice" class="family-note" hidden>
                 <summary>Build a number line</summary>
+                <div id="line-practice-choice" hidden>
+                  <label for="line-practice-task">Choose a practice line</label>
+                  <select id="line-practice-task" autocomplete="off">
+                    <option value="first">Match the first point</option>
+                    <option value="transfer">Try a new point</option>
+                  </select>
+                </div>
                 <p id="line-practice-prompt"></p>
                 <div id="line-practice-reference" hidden></div>
                 <p id="line-practice-drawing-label" hidden>Your line</p>
@@ -342,6 +349,10 @@
                 </form>
                 <p id="line-practice-feedback" role="status"></p>
                 <p id="line-practice-matches" hidden></p>
+                <details id="line-practice-explanation" hidden>
+                  <summary>Compare my explanation</summary>
+                  <p id="line-practice-worked"></p>
+                </details>
               </details>
               <section id="measurement-model" aria-labelledby="measurement-title" hidden>
                 <h4 id="measurement-title"></h4>
