@@ -47,6 +47,10 @@ Open `review.html` to play recordings while reading the current lesson wording. 
 
 The lesson packet for `b29d8df` contains all 1,380 downloadable tracks, including 702 without an explicit locale in the media inventory. Every packet MP3 matched both classroom downloads byte for byte. Chromium played one verified example per group offline and opened the course groups by keyboard. The worksheet records listening observations separately from the permissions and attribution decisions in the rights inventory.
 
+Add `--missing-locale` to review only downloadable recordings with a blank locale. You can also pass `--course COURSE_ID` to narrow that review to a course. For the `69cb77f` downloads, all 702 tracks with a blank locale are shared-library lesson narrations. Every MP3 matches both downloads, and every current narration field matches its earliest checked snapshot. The matching audio and written fields were present in `f2ff002` for 351 tracks, `c9abcf3` for 324 and `1c635a2` for 27. The worksheet leaves the inventory locale blank. The file comparison establishes audio and written source identity. Render inputs, pronunciation and redistribution rights require their own evidence.
+
+The archived `1c635a2` renderer reproduced all 27 large-number recordings byte for byte using Maya's `af_heart` voice at `en-US`, speech rate 0.94, the pinned Kokoro model files and FFmpeg 9.0.2. The 675 other recordings still need historical render evidence or replacement. Listening review and distribution decisions remain open for all 702.
+
 For a companion packet covering the embedded classroom audio, use a second private directory.
 
 ```sh

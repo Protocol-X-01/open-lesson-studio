@@ -30,4 +30,6 @@ Both `681073b` downloads passed the same checks. The installed Android classroom
 
 Both `efac976` downloads passed the five simulated layouts for the early decks, story pause and resume, and continuation after interruption. The iPhone 15 portrait and Android tablet profiles played the correct recordings for all eight story teachers in both accents. All 2,232 MP3 files matched the previous rehearsal. [Exact download evidence](android/point-announcement-efac976.md#browser-downloads)
 
+For `69cb77f`, both browser downloads contain identical classroom HTML and all 544 expected story MP3s. The extracted offline classroom and the local classroom server passed the early-deck and story checks in four Linux WebKit phone and tablet profiles and the Chromium Android tablet profile. The iPhone 15 portrait and Android tablet profiles played the expected recordings for all eight story teachers in both accents. The offline run blocked HTTP requests. Chromium also passed the story continuation check after a teacher and curriculum switch.
+
 These browser tests exercise touch, layout and playback. Physical-device checks and a human pronunciation review are still open. [Playwright’s WebKit testing scope](https://playwright.dev/docs/browsers#webkit)

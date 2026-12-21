@@ -13,6 +13,14 @@ from playwright.sync_api import TimeoutError, expect, sync_playwright
 def audio_probe():
     return """
       window.mediaStarts = [];
+      window.storyHighlights = [];
+      new MutationObserver(records => {
+        for (const {target} of records) {
+          if (target.hasAttribute('data-speaking') && target.dataset.storyRecording) {
+            storyHighlights.push(target.dataset.storyRecording);
+          }
+        }
+      }).observe(document, {subtree:true, attributes:true, attributeFilter:['data-speaking']});
       const play = HTMLMediaElement.prototype.play;
       HTMLMediaElement.prototype.play = function (...args) {
         return play.apply(this, args).then(() => {
@@ -111,13 +119,15 @@ def check_stories(page, locale):
     start.select_option('')
     toward = 'robin__'+locale
     parts = page.locator('#story-body p').count()
+    tracks = ['story__pocket-for-a-pea__'+track
+              for track in ('title', *(f'part-{i}' for i in range(parts)), 'question')]
     offset = page.evaluate('mediaStarts.length')
+    highlight_offset = page.evaluate('storyHighlights.length')
     read.tap()
-    for track in ('title', *(f'part-{i}' for i in range(parts)), 'question'):
-        key = 'story__pocket-for-a-pea__'+track
+    for key in tracks:
         advance_recording(page,offset,key+'__'+toward+'.mp3')
-        expect(page.locator(f'[data-story-recording="{key}"]')).to_have_attribute('data-speaking','')
     expect(page.locator('#story-speech-status')).to_have_text('Finished reading.')
+    assert page.evaluate('offset => storyHighlights.slice(offset)', highlight_offset) == tracks
     expect(page.locator('#story-reader [data-speaking]')).to_have_count(0)
     read.tap()
     expect(read).to_have_attribute('aria-pressed','true')
@@ -456,7 +466,11 @@ def main():
         profiles.append((chromium,'Android tablet',dict(viewport={'width':800,'height':1280},
                                                        is_mobile=True,has_touch=True)))
         for browser,name,device in profiles:
-            context = browser.new_context(**device,offline=offline)
+            # WebKit's offline emulation can block file URL navigation. Block HTTP
+            # traffic directly for local pages and still fail on attempted requests.
+            context = browser.new_context(**device,offline=offline and browser.browser_type.name == 'chromium')
+            if offline:
+                context.route(re.compile(r'^https?://'),lambda route:route.abort())
             page = context.new_page()
             width = device['viewport']['width']
             page.set_default_timeout(15000)

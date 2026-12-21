@@ -116,7 +116,7 @@ ${groups.map(group=>'<section id="'+group.region+'"><h2>'+group.label+'</h2>'+gr
 </main></body></html>\n`;
 }
 
-async function prepare(destination,inline,courseIds) {
+async function prepare(destination,{inline,missingLocale,courseIds}) {
   const parent = await realpath(dirname(resolve(destination)));
   const output = join(parent,basename(resolve(destination)));
   const fromRoot = relative(root,output);
@@ -140,11 +140,13 @@ async function prepare(destination,inline,courseIds) {
   if (await buildPage() !== page) throw Error('Rebuild the classroom before making a review packet');
   execFileSync('python3',['tools/spoken_package.py','--both','--check'],{cwd:root,stdio:'inherit'});
   const allRows = inline ? await inlineRows(page) : await listeningRows();
-  const rows = courseIds.size ? allRows.filter(row=>courseIds.has(row.courseId)) : allRows;
+  const rows = allRows.filter(row=>
+    (!missingLocale || !row.locale) && (!courseIds.size || courseIds.has(row.courseId)));
   const found = new Set(rows.map(row=>row.courseId));
   for (const courseId of courseIds) {
     if (!found.has(courseId)) throw Error('No recorded lessons for course '+courseId);
   }
+  if (!rows.length) throw Error('No recordings match the listening scope');
   const archives = Object.fromEntries(await Promise.all(downloads.map(async name=>[name,hash(await read('examples/'+name))])));
   const staging = await mkdtemp(join(parent,'.ols-listening-'));
   try {
@@ -162,10 +164,12 @@ async function prepare(destination,inline,courseIds) {
     const summary = {
       revision,archives,scope:inline ? 'Embedded classroom audio' : 'Downloadable lesson recordings',recordings:rows.length,
       ...(courseIds.size ? {courseIds:[...courseIds]} : {}),
+      ...(missingLocale ? {missingLocaleOnly:true} : {}),
       groups:Object.fromEntries([...Map.groupBy(rows,row=>row.region)].map(([key,entries])=>[key,entries.length])),
       unspecifiedLocale:rows.filter(row=>!row.locale).length
     };
-    await writeFile(join(staging,'review.html'),reviewPage(rows,revision,inline ? inlineGroups : lessonGroups));
+    const groups = (inline ? inlineGroups : lessonGroups).filter(([region])=>Object.hasOwn(summary.groups,region));
+    await writeFile(join(staging,'review.html'),reviewPage(rows,revision,groups));
     await writeFile(join(staging,'listening.csv'),[headers.map(csv).join(','),...lines].join('\r\n')+'\r\n');
     await writeFile(join(staging,'summary.json'),JSON.stringify(summary,null,2)+'\n');
     await absent();
@@ -179,13 +183,14 @@ async function prepare(destination,inline,courseIds) {
 try {
   const {values,positionals} = parseArgs({allowPositionals:true,options:{
     inline:{type:'boolean',default:false},
+    'missing-locale':{type:'boolean',default:false},
     course:{type:'string',multiple:true,default:[]},
   }});
-  if (positionals.length !== 1 || (values.inline && values.course.length)) {
-    throw Error('Usage: node tools/prepare-listening-review.mjs NEW_PRIVATE_DIRECTORY [--inline | --course COURSE_ID ...]');
+  if (positionals.length !== 1 || (values.inline && (values['missing-locale'] || values.course.length))) {
+    throw Error('Usage: node tools/prepare-listening-review.mjs NEW_PRIVATE_DIRECTORY [--inline | [--missing-locale] [--course COURSE_ID ...]]');
   }
   process.umask(0o077);
-  await prepare(positionals[0],values.inline,new Set(values.course));
+  await prepare(positionals[0],{inline:values.inline,missingLocale:values['missing-locale'],courseIds:new Set(values.course)});
 } catch (error) {
   console.error(error.message);
   process.exitCode = 1;
