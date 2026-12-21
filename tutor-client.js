@@ -1552,6 +1552,7 @@
   }
   function showTransfer(action = 'start', input = '') {
     const lesson = material(), coach = lesson.coach;
+    connection();
     transfer = coach;
     mode.value = 'auto';
     previous = undefined;
@@ -2940,6 +2941,17 @@
       connection();
       question.value = '';
       return inquiryAction[1]();
+    }
+    if (transfer && !methodRound && !topicChoices && window.studioWrittenReply.transferAnswerDraft(transfer,input)) {
+      question.focus();
+      clearTimeout(teacherAnnouncementTimer);
+      // Let the screen reader announce the editable field before updating its status.
+      teacherAnnouncementTimer = setTimeout(() => {
+        if (transfer && !stage.hidden && question.value.trim() === input) {
+          connection('Your draft sounds tentative. Share one answer when you’re ready, or ask for a clue.',true);
+        }
+      },300);
+      return;
     }
     const lessonInquiry = currentLessonInquiry(input);
     if (lessonInquiry) {

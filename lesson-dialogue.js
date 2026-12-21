@@ -1798,6 +1798,8 @@ function transferContext(coach,last) {
     (coach.discussion && (coach.discussion.connect === last || coach.discussion.ideas.some(idea => idea.ask === last)));
 }
 
+const choiceClue = clue => clue + ' What would help you decide? Share one choice when you are ready to check it.';
+
 function lessonChoiceQuestion(lesson,input,last) {
   const coach = lesson.coach;
   if (!coach?.method) return;
@@ -1817,7 +1819,7 @@ function lessonChoiceQuestion(lesson,input,last) {
   const namesChoice = option => labels.some(label => equivalent(label.toLowerCase(),option)) ||
     (measuresAngles && /^\d+(?:\.\d+)?\s*(?:°|degrees?)?$/.test(option));
   if (options.length <= 2 && options.every(namesChoice)) {
-    return {text:clue + ' What would help you decide? Share one choice when you are ready to check it.'};
+    return {text:choiceClue(clue)};
   }
 }
 
@@ -1829,6 +1831,21 @@ function tentativeReply(input, includeThink = false) {
       /\b(?:maybe|perhaps|i (?:guess|suppose)|i(?:'m|m| am) (?:unsure|(?:just )?guessing)|(?:not|wasn't) (?:quite |really )?sure|i (?:do not|don'?t) know)\b/.test(words)) {
     return {uncertain:true};
   }
+}
+
+function transferAnswerDraft(coach,input) {
+  if (!coach?.transferAnswers?.length) return false;
+  const text = input.trim().toLowerCase().replaceAll('’',"'").replace(/\s+/g,' ').replace(/[.!?？؟]+$/,'');
+  const check = /[.,;]? (?:is that right|is that correct|am i right)$/;
+  const proposal = /^(?:is (?:it|that|the answer)|(?:could|might|can|would) (?:it|that|the answer) be|(?:what|how) about|maybe|perhaps|i (?:think|guess|suppose)(?: it is| it might be| it's)?) /;
+  if (!tentativeReply(input,true) && !check.test(text) && !proposal.test(text) && !/\bor\b/.test(text)) return false;
+  const attempt = text.replace(check,'').replace(proposal,'')
+    .replace(/^(?:i got|i found|my answer is|the answer is|it is|it's) /,'');
+  const result = explainedResult(attempt)?.[1] || attempt;
+  const values = [...coach.transferAnswers,...(coach.transferRetry || []).flatMap(item=>item.values)];
+  const choices = result.split(/ or /);
+  return choices.length <= 2 && choices.every(choice=>
+    values.some(value=>equivalent(value.toLowerCase(),choice)) || Boolean(clarifyNumber(coach,choice)));
 }
 
 function methodContinuation(coach, last) {
@@ -1877,6 +1894,8 @@ function methodContinuationReply(round, question, mode) {
 function writtenReply(selected, question, mode, language, previous, teacher) {
   const coach = selected.coach;
   if (language && !/^english$/i.test(language)) return;
+  if ((mode === 'auto' || mode === 'check') && coach && transferContext(coach,previous?.answer) &&
+      transferAnswerDraft(coach,question)) return choiceClue(coach.transferHint);
   if (selected.try && mode !== 'challenge') {
     if (previous?.answer && activityFollowup(question) && previous.answer === activityGuide(selected) &&
         (coach || activityKey(previous.question || '') === activityKey(selected.try))) return activityGuide(selected,true);
@@ -2448,6 +2467,7 @@ writtenReply.tableReading = tableReading;
 writtenReply.algebraTurn = algebraTurn;
 writtenReply.lessonChoiceQuestion = lessonChoiceQuestion;
 writtenReply.tentativeReply = tentativeReply;
+writtenReply.transferAnswerDraft = transferAnswerDraft;
 writtenReply.practiceHint = practiceHint;
 writtenReply.asksForHint = asksForHint;
 writtenReply.hintQuestion = hintQuestion;

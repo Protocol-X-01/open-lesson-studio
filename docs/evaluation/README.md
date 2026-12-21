@@ -275,6 +275,16 @@ The three additional direct matches were “eight inches”, “six inches” an
 
 These examples were used to design the matching rules. The numbers above describe this sample only. Natural voices, background noise, varied dialects and accessibility with independent learners still need evaluation. A match does not demonstrate understanding. Audio playback completion is not a listening review. The Android app has no microphone permission and its packaged release rehearsal predates this change.
 
+### Tentative results on a new problem
+
+At `82af327`, “I think it is 33p” advanced the England money problem to its method question. The California ribbon problem also advanced on “I think it is 24 inches”. In both problems, asking whether a known wrong value was right triggered feedback for a submitted mistake.
+
+The classroom keeps a recognised tentative result in the answer field, keeps the current question and choices in place, and leaves the optional review schedule alone. Learners can edit the draft, ask for a clue or submit a definite result. The written API responds to recognised proposals with a clue and an invitation to choose.
+
+The check in `tools/check-number-dialogue.py` passed in both rebuilt offline downloads for all eight teachers in the two regional exercises. It checked the editable draft, focus, no network requests and the three-day review interval after a definite result and correct method. It also replayed the earlier 15 transcript cases. The loopback API returned 912 authored responses with the model disabled and the same number with a model endpoint configured. The test endpoint received zero requests. Both downloads reproduced byte for byte, and all 2,232 recordings in each matched the prior candidate. These checks use written or supplied transcript inputs. Natural speech and installed Android verification remain open for this change.
+
+Orca 51.2 with Chromium 156 announced the England money guidance after focus returned to the existing draft. All 252 Node tests passed.
+
 ## Teacher conversations and optional review · 15 December 2026
 
 On 5aa231a, a correct typed answer to the first England money question created no record with review enabled. The teacher now updates the same local plan as the lesson buttons. Recognised wrong answers and failed method choices shorten the gap to one day. A new numerical transfer result needs a matching method choice to start an independent three-day gap. Only delayed recall can extend an existing interval. A card already due stays due, with its current question variant.

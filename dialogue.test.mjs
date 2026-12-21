@@ -42,6 +42,23 @@ test('every pathway keeps its check, clue and new problem distinct', () => {
   }
 });
 
+test('a proposed transfer result receives a clue without judging the choice', () => {
+  for (const lesson of lessons.filter(item => item.coach.transferAnswers)) {
+    const {coach} = lesson;
+    const value = coach.transferAnswers[0];
+    const wrong = coach.transferRetry?.[0]?.values[0];
+    for (const proposal of [value+'?', 'I think it is '+value, 'Perhaps it is '+value,
+      'What about '+value+'?', 'I got '+value+', is that right?',
+      ...(wrong ? [wrong+'?', 'I got '+wrong+', am I right?', value+' or '+wrong] : [])]) {
+      const feedback = reply(lesson,proposal,'check',null,{answer:coach.transfer});
+      assert.equal(feedback,coach.transferHint+' What would help you decide? Share one choice when you are ready to check it.',
+        `${lesson.title} · ${proposal}`);
+    }
+    assert.equal(reply(lesson,'I got '+value,'check',null,{answer:coach.transfer}),
+      'That result matches. '+coach.transferMethod.prompt,lesson.title);
+  }
+});
+
 test('science investigations explain the concept, then change the demonstration without leaking hints', () => {
   for (const [title, question, concept] of [
     ['The missing dragon','Why does a clear window make a much fainter shadow than cardboard?',/less light reaches/],
