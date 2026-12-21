@@ -24,6 +24,8 @@ class ClassroomHandler(SimpleHTTPRequestHandler):
             self.send_error(404)
             return
         self.path = self.path.removeprefix('/classroom')
+        if (requests := self.server.requests) is not None:
+            requests.append(self.path)
         if self.path == self.server.held_path:
             self.server.request_held.set()
             if not self.server.resume_request.wait(15):
@@ -118,6 +120,44 @@ def check(browser, device, server, folder):
     }''')
     assert counts == [len(pack['entries']),2], counts
 
+    # An incomplete cache is still removable and can be repaired in place.
+    recording = 'assets/lesson-voices/story__pocket-for-a-pea__part-0__robin__en-gb.mp3'
+    original_cache = page.evaluate('''async recording => {
+      const name = (await caches.keys()).find(key=>key.includes(':pack-'));
+      return await (await caches.open(name)).delete(recording) ? name : null;
+    }''',recording)
+    assert original_cache
+    repair = context.new_page()
+    repair.goto(location)
+    if repair.locator('#welcome-skip').is_visible():
+        repair.locator('#welcome-skip').tap()
+    repair.locator('#offline-classroom > summary').tap()
+    expect(repair.locator('#offline-status')).to_contain_text('The offline copy is incomplete')
+    expect(repair.locator('#remove-offline')).to_be_visible()
+    expect(repair.locator('#save-offline')).to_have_text('Repair offline copy')
+    server.blocked = '/'+recording
+    repair.locator('#save-offline').tap()
+    expect(repair.locator('#offline-status')).to_contain_text('could not be changed',timeout=90000)
+    expect(repair.locator('#save-offline')).to_have_text('Repair offline copy')
+    server.blocked = None
+    repaired_requests = []
+    server.requests = repaired_requests
+    try:
+        repair.locator('#save-offline').tap()
+        expect_saved(repair)
+    finally:
+        server.requests = None
+    # Registration may independently check for a worker update on navigation.
+    assert [path for path in repaired_requests if path != '/classroom-worker.js'] == [
+        '/offline-files.json','/'+recording], repaired_requests
+    expect_saved(page)
+    expect_saved(peer)
+    assert repair.evaluate('''async ([recording,name]) => {
+      return (await caches.keys()).filter(key=>key.includes(':pack-')).length === 1 &&
+        Boolean(await caches.match(recording,{cacheName:name}));
+    }''',[recording,original_cache])
+    repair.close()
+
     # A mismatched update must preserve the already complete pack.
     html = (folder/'index.html').read_bytes()
     updated = html.replace(b'<title>',b'<title>Updated ')
@@ -207,6 +247,7 @@ def main():
         server.blocked = None
         server.update = None
         server.offline = False
+        server.requests = None
         server.held_path = None
         server.request_held = Event()
         server.resume_request = Event()

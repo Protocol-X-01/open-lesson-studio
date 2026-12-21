@@ -11,9 +11,17 @@ self.addEventListener('activate',event=>event.waitUntil(self.clients.claim()));
 
 async function savedPack() {
   const response = await caches.match(pointer,{cacheName:prefix+'state'});
-  if (!response) return null;
-  const pack = await response.json();
-  return await caches.has(pack.cacheName) ? pack : null;
+  return response ? response.json() : null;
+}
+
+async function missingFiles(cache,entries) {
+  const urls = new Set((await cache.keys()).map(request=>request.url));
+  return entries.filter(([path])=>!urls.has(scope+path));
+}
+
+async function isComplete(pack) {
+  if (!await caches.has(pack.cacheName)) return false;
+  return !(await missingFiles(await caches.open(pack.cacheName),pack.entries)).length;
 }
 
 async function cleanPacks(keep) {
@@ -22,11 +30,11 @@ async function cleanPacks(keep) {
     .map(name=>caches.delete(name)));
 }
 
-async function tellOtherTabs(saved, senderId) {
+async function tellOtherTabs(state, senderId) {
   const tabs = await self.clients.matchAll({type:'window',includeUncontrolled:true});
   for (const tab of tabs) {
     if (tab.id !== senderId && tab.url.startsWith(scope)) {
-      tab.postMessage({kind:'classroom-offline-copy',saved});
+      tab.postMessage({kind:'classroom-offline-copy',...state});
     }
   }
 }
@@ -42,30 +50,28 @@ async function savePack(previous,notify) {
     throw new Error('Invalid offline file list.');
   }
   await cleanPacks(previous?.cacheName);
-  if (pack.version === previous?.version) {
-    const saved = await caches.open(previous.cacheName);
-    const keys = new Set((await saved.keys()).map(request=>request.url));
-    if ([...files.keys()].every(path=>keys.has(scope+path))) return;
-  }
-
-  const cacheName = prefix+'pack-'+crypto.randomUUID();
+  const repair = previous && pack.version === previous.version && files.size === previous.entries.length &&
+    previous.entries.every(([path,digest])=>files.get(path) === digest);
+  const cacheName = repair ? previous.cacheName : prefix+'pack-'+crypto.randomUUID();
   const cache = await caches.open(cacheName);
+  const pending = repair ? await missingFiles(cache,pack.entries) : pack.entries;
+  if (!pending.length) return;
   const oldIndex = new Map(previous?.entries);
   let completed = 0;
   let position = 0;
   let failed;
   async function copyFiles() {
-    while (position < pack.entries.length && !failed) {
-      const [path,integrity] = pack.entries[position++];
+    while (position < pending.length && !failed) {
+      const [path,integrity] = pending[position++];
       const url = scope+path;
       try {
-        const cached = oldIndex.get(path) === integrity && await caches.match(url,{cacheName:previous.cacheName});
+        const cached = !repair && oldIndex.get(path) === integrity && await caches.match(url,{cacheName:previous.cacheName});
         const response = cached || await fetch(url,{cache:'no-store',integrity,redirect:'error'});
         if (response.status !== 200) throw new Error('Offline file is unavailable.');
         await cache.put(url,response);
         completed++;
-        if (completed === pack.entries.length || completed % 20 === 0) {
-          notify({progress:Math.floor(100 * completed / pack.entries.length)});
+        if (completed === pending.length || completed % 20 === 0) {
+          notify({progress:Math.floor(100 * completed / pending.length)});
         }
       } catch (error) {
         failed = error;
@@ -76,10 +82,11 @@ async function savePack(previous,notify) {
     // Wait for all writers before discarding an incomplete download.
     await Promise.all(Array.from({length:6},()=>copyFiles()));
     if (failed) throw failed;
+    if (repair) return;
     const state = await caches.open(prefix+'state');
     await state.put(pointer,Response.json({...pack,cacheName}));
   } catch (error) {
-    await caches.delete(cacheName);
+    if (!repair) await caches.delete(cacheName);
     throw error;
   }
   await cleanPacks(cacheName).catch(()=>{});
@@ -102,9 +109,11 @@ self.addEventListener('message',event=>{
         await caches.delete(prefix+'state');
         await cleanPacks();
       }
-      const saved = Boolean(await savedPack());
-      if (action !== 'status') await tellOtherTabs(saved,event.source.id).catch(()=>{});
-      notify({saved});
+      const current = action === 'status' ? previous : await savedPack();
+      const saved = Boolean(current && await isComplete(current));
+      const state = {saved,incomplete:Boolean(current && !saved)};
+      if (action !== 'status') await tellOtherTabs(state,event.source.id).catch(()=>{});
+      notify(state);
     } catch {
       notify({error:'The offline copy could not be changed. Check your connection and available storage, then try again.'});
     }

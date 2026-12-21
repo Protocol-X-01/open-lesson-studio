@@ -11,18 +11,19 @@
   const workerUrl = new URL('classroom-worker.js',scope).href;
   let peerState;
 
-  function showSaved(saved) {
-    save.textContent = saved ? 'Refresh offline copy' : 'Save offline classroom';
-    remove.hidden = !saved;
+  function showCopy({saved,incomplete}) {
+    save.textContent = saved ? 'Refresh offline copy' : incomplete ? 'Repair offline copy' : 'Save offline classroom';
+    remove.hidden = !saved && !incomplete;
     status.textContent = saved ? 'The classroom and recordings are saved on this device.'
+      : incomplete ? 'The offline copy is incomplete. Connect to the internet to repair it.'
       : 'Save the classroom and recordings for when you are offline.';
   }
 
   service.addEventListener('message',({source,data})=>{
     if (source?.scriptURL !== workerUrl || data?.kind !== 'classroom-offline-copy' ||
         typeof data.saved !== 'boolean') return;
-    peerState = data.saved;
-    if (!save.disabled) showSaved(peerState);
+    peerState = data;
+    if (!save.disabled) showCopy(peerState);
   });
 
   function send(worker,action) {
@@ -33,7 +34,7 @@
         channel.port1.close();
         clearTimeout(deadline);
         if (message.error) reject(new Error(message.error));
-        else resolve(message.saved);
+        else resolve(message);
       }
       function waitForReply() {
         clearTimeout(deadline);
@@ -94,12 +95,12 @@
     status.textContent = action === 'save' ? 'Preparing the offline classroom…' : 'Removing the offline copy…';
     try {
       const worker = await getActiveWorker();
-      showSaved(await send(worker,action));
+      showCopy(await send(worker,action));
     } catch (error) {
       status.textContent = error.message || 'Offline storage is unavailable.';
     } finally {
       save.disabled = remove.disabled = false;
-      if (peerState !== undefined) showSaved(peerState);
+      if (peerState !== undefined) showCopy(peerState);
       if (action === 'remove' && remove.hidden) save.focus();
     }
   }
@@ -107,8 +108,8 @@
   save.addEventListener('click',()=>changeCopy('save'));
   remove.addEventListener('click',()=>changeCopy('remove'));
   findActiveWorker().then(async worker=>{
-    const saved = worker ? await send(worker,'status') : false;
-    showSaved(peerState ?? saved);
+    const state = worker ? await send(worker,'status') : {saved:false};
+    showCopy(peerState ?? state);
     save.hidden = false;
   }).catch(()=>{
     status.textContent = 'Offline storage could not be opened. You can still download the classroom ZIP.';
