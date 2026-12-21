@@ -18,12 +18,12 @@
   const matchesStage = item => inPath(item) && item.stage === stageCode() &&
     (!path.value || courseYear(item) === stage.selectedOptions[0]?.text);
   const coursesFor = subjectName => courses.filter(item => matchesStage(item) && item.subject === subjectName).sort((a,b) => Number(!!a.path) - Number(!!b.path));
-  const shelf = id('story-select'), edition = id('story-language');
+  const shelf = id('story-select'), edition = id('story-language'), storyStart = id('story-start');
   const family = id('family-mode'), target = id('study-language');
   const usToggle = id('us-locale');
   const localize = window.studioLocale.localize;
   const stageLabel = code => ({ks1:'Key Stage 1 / US elementary',ks2:'Key Stage 2 / US elementary',ks3:'Key Stage 3 / US middle school',ks4:'Key Stage 4 / US high school'})[code] || stageNames[code];
-  let steps, notes, done, currentStep, paragraph, swapped, guideIndex, lineWork, protractorWork, mirrorWork;
+  let steps, notes, done, currentStep, paragraph, swapped, guideIndex, lineWork, protractorWork, mirrorWork, storyStarts;
   let activeRequest;
   const dirty = () => window.studioNotebooks.markDirty();
   function buildStageOptions() {
@@ -1954,16 +1954,26 @@
     edition.replaceChildren(...versions.map(code => new Option(languages[code] || code,code)));
     edition.value = versions.includes(wanted) ? wanted : 'en';
   }
+  function updateStoryReadLabel() {
+    const read = document.querySelector('[data-read-lesson="story"]');
+    read.dataset.readLabel = family.checked ? 'Read this part aloud' :
+      storyStart.value ? 'Read aloud from part ' + (Number(storyStart.value) + 1) : 'Read this story aloud';
+    read.lastElementChild.textContent = read.dataset.readLabel;
+  }
   function renderBook() {
     document.dispatchEvent(new Event('studio:story-change'));
     id('story-speech-status').textContent = '';
     const readStory = document.querySelector('[data-read-lesson="story"]');
     readStory.hidden = edition.value !== 'en';
-    readStory.dataset.readLabel = family.checked ? 'Read this part aloud' : 'Read this story aloud';
-    readStory.lastElementChild.textContent = readStory.dataset.readLabel;
     const book = currentBook(), text = book.editions[edition.value];
     const loc = edition.value === 'en' ? localize : words => words;
     const parts = text.body.split(/\n\s*\n/);
+    id('story-start-choice').hidden = readStory.hidden || family.checked;
+    if (!id('story-start-choice').hidden) {
+      storyStart.replaceChildren(new Option('Beginning',''), ...parts.map((_, i) => new Option('Part ' + (i + 1),String(i))));
+      storyStart.value = storyStarts.get(book) || '';
+    }
+    updateStoryReadLabel();
     paragraph = Math.min(paragraph, parts.length - 1);
     id('story-heading').textContent = loc(text.title);
     if (family.checked && paragraph > 0) delete id('story-heading').dataset.storyRecording;
@@ -2002,6 +2012,7 @@
     lineWork = new WeakMap();
     protractorWork = new WeakMap();
     mirrorWork = new WeakMap();
+    storyStarts = new WeakMap();
     // Older notebooks stored this course under its former stage.
     const oldId = 'maths-ks1-thousand', newId = 'maths-ks2-thousand';
     for (const course of courses) {
@@ -2104,6 +2115,12 @@
   id('course-swap').addEventListener('click', () => { swapped = !swapped; renderFamily(); });
   shelf.addEventListener('change', () => { contextChanged(); dirty(); paragraph=0; populateEditions(edition.value); renderBook(); });
   edition.addEventListener('change', () => { contextChanged(); dirty(); renderBook(); });
+  storyStart.addEventListener('change', () => {
+    document.dispatchEvent(new Event('studio:story-change'));
+    id('story-speech-status').textContent = '';
+    storyStarts.set(currentBook(),storyStart.value);
+    updateStoryReadLabel();
+  });
   id('story-back').addEventListener('click', () => { paragraph--; dirty(); renderBook(); });
   id('story-pass').addEventListener('click', () => { paragraph++; dirty(); renderBook(); });
   target.addEventListener('input', () => { contextChanged(); dirty(); });

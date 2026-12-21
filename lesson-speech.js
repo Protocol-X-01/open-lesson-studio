@@ -2,7 +2,11 @@
   'use strict';
   const id = name => document.getElementById(name);
   const words = name => id(name).textContent.trim();
-  const storyParts = () => [...id('story-reader').querySelectorAll('[data-story-recording]:not([hidden])')];
+  function storyParts() {
+    const parts = [...id('story-reader').querySelectorAll('[data-story-recording]:not([hidden])')];
+    const start = id('story-start').value;
+    return id('story-start-choice').hidden || !start ? parts : parts.slice(Number(start) + 1);
+  }
   const dialog = id('spoken-answer-dialog');
   const draft = id('spoken-draft');
   const status = id('spoken-status');

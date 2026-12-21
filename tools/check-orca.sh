@@ -137,10 +137,11 @@ with sync_playwright() as pw:
     clarify_question = os.environ.get("CLARIFY_QUESTION_ORCA") == "1"
     fraction_lines = os.environ.get("FRACTION_LINES_ORCA") == "1"
     primary_geometry = os.environ.get("PRIMARY_GEOMETRY_ORCA") == "1"
+    story = os.environ.get("STORY_ORCA") == "1"
     if (clarify_question or worked_review or reflection or computing_questions or computing_examples or science_examples or
             primary_examples or energy_examples or choice_examples or first_science or measurement_models or
             teacher_approaches or cart_runs or sound_path or evidence_reviews or delayed_quantities or upper_predictions or
-            probability or tutor_recovery or fraction_lines or primary_geometry) and not port:
+            probability or tutor_recovery or fraction_lines or primary_geometry or story) and not port:
         page.context.set_offline(True)
     if tutor_recovery:
         origin = "http://127.0.0.1:4178/"
@@ -194,6 +195,33 @@ with sync_playwright() as pw:
                 key("Return")
                 return label
         raise AssertionError(text)
+
+    if story:
+        from playwright.sync_api import expect
+
+        page.bring_to_front()
+        page.click("#welcome-skip")
+        page.locator("#reading-shelf > summary").click()
+        page.select_option("#story-select","pocket-for-a-pea")
+        start = len(announcements())
+        page.locator("#story-language").focus()
+        key("Tab")
+        expect(page.locator("#story-start")).to_be_focused()
+        wait_for_speech("Start listening at",start)
+        parts = page.locator("#story-body p").count()
+        key("End")
+        expect(page.locator("#story-start")).to_have_value(str(parts - 1))
+        start = len(announcements())
+        key("Tab")
+        expect(page.locator("[data-read-lesson=story]")).to_be_focused()
+        wait_for_speech(f"Read aloud from part {parts}",start)
+        start = len(announcements())
+        key("Return")
+        wait_for_speech("Maya is reading aloud.",start)
+        expect(page.locator(f"[data-story-recording$=part-{parts - 1}]")).to_have_attribute("data-speaking","")
+        print("Keyboard and Orca reached the last passage and heard the playback status.",flush=True)
+        browser.close()
+        raise SystemExit(0)
 
     if primary_geometry:
         from playwright.sync_api import expect

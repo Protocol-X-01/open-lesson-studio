@@ -77,6 +77,9 @@ def check_stories(page, locale):
     page.locator('#story-language').select_option('en')
     read = page.locator('[data-read-lesson=story]')
     assert read.bounding_box()['height'] >= 44
+    start = page.get_by_role('combobox',name='Start listening at')
+    assert start.bounding_box()['height'] >= 44
+    start.select_option('')
     toward = 'robin__'+locale
     parts = page.locator('#story-body p').count()
     offset = page.evaluate('mediaStarts.length')
@@ -91,7 +94,27 @@ def check_stories(page, locale):
     expect(read).to_have_attribute('aria-pressed','true')
     read.tap()
     expect(read).to_have_attribute('aria-pressed','false')
+    last = parts - 1
+    start.select_option(str(last))
+    expect(read).to_have_text(f'🔊 Read aloud from part {parts}')
+    offset = page.evaluate('mediaStarts.length')
+    read.tap()
+    for track in (f'part-{last}', 'question'):
+        key = 'story__pocket-for-a-pea__'+track
+        advance_recording(page,offset,key+'__'+toward+'.mp3')
+    expect(page.locator('#story-speech-status')).to_have_text('Finished reading.')
+    played = page.evaluate('offset => mediaStarts.slice(offset)',offset)
+    assert [Path(url).name for url in played] == [
+        f'story__pocket-for-a-pea__part-{last}__{toward}.mp3',
+        f'story__pocket-for-a-pea__question__{toward}.mp3',
+    ]
+    read.tap()
+    expect(read).to_have_attribute('aria-pressed','true')
+    start.select_option('0')
+    expect(read).to_have_attribute('aria-pressed','false')
+    expect(page.locator('#story-reader [data-speaking]')).to_have_count(0)
     family.check()
+    expect(start).to_be_hidden()
     expect(page.locator('#story-body p')).to_have_count(1)
     expect(read).to_contain_text('Read this part aloud')
     page.locator('#story-pass').tap()
@@ -102,7 +125,32 @@ def check_stories(page, locale):
     assert len(page.evaluate('({offset})=>mediaStarts.slice(offset)',{'offset':offset})) == 1
     page.locator('#story-language').select_option('es')
     expect(read).to_be_hidden()
+    expect(start).to_be_hidden()
     expect(page.locator('#story-reader [data-speaking]')).to_have_count(0)
+    page.locator('#story-language').select_option('en')
+    family.uncheck()
+    expect(start).to_have_value('0')
+
+
+def check_story_teacher_choices(page):
+    read = page.locator('[data-read-lesson=story]')
+    start = page.locator('#story-start')
+    teachers = page.locator('#teachers [data-teacher]').evaluate_all('buttons => buttons.map(button => button.dataset.teacher)')
+    assert len(teachers) == 8
+    for region, locale in (('england','en-gb'),('us','en-us')):
+        set_region(page,region)
+        expect(read).to_have_attribute('aria-pressed','false')
+        for teacher in teachers:
+            page.locator('#choose-teacher').tap()
+            page.locator(f'#teachers [data-teacher="{teacher}"]').tap()
+            expect(read).to_have_attribute('aria-pressed','false')
+            expect(start).to_have_value('0')
+            offset = page.evaluate('mediaStarts.length')
+            read.tap()
+            key = 'story__pocket-for-a-pea__part-0'
+            advance_recording(page,offset,f'{key}__{teacher.lower()}__{locale}.mp3')
+            expect(page.locator('#story-speech-status')).to_have_text(f'{teacher} is reading aloud.')
+            expect(page.locator(f'[data-story-recording="{key}"]')).to_have_attribute('data-speaking','')
 
 
 def check_fraction_lines(page):
@@ -263,6 +311,9 @@ def main():
                 check_cards(page,'en-US')
                 if args.stories:
                     check_stories(page,'en-us')
+                    if name in ('iPhone 15','Android tablet'):
+                        check_story_teacher_choices(page)
+                        print(browser.browser_type.name, name, 'all eight story teachers in both accents passed',flush=True)
                 features = 'flashcards and story in both accents' if args.stories else 'flashcards in both accents'
             assert page.evaluate('document.documentElement.scrollWidth') <= width, name
             assert not errors,errors
