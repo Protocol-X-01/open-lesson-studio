@@ -35,3 +35,14 @@ The packaged local speech system transcribed two synthetic microphone questions.
 | --- | --- |
 | `Open-Lesson-Studio-offline.zip` | `0298c996f914d6bce7aad802aa2b31395ffff1b0ca356318d2be14d65a8dfa99` |
 | `Spoken-Classroom.zip` | `de43927fcec1e315ffa6a79e3ff315ad8acdd5e9367ace2a64b95f6d0c9289bb` |
+
+## Announcing a traced reading
+
+At `c9adf6c`, Orca said the coordinates and axis labels when the trace button received focus. Pressing Enter announced the pressed state and left the updated reading unannounced. At `c47dfcd`, the reading is a status update. In both rebuilt downloads, Orca announced the 20-minute, 15°C reading and the 40-minute, 20°C reading after Enter. The lesson graph and teacher board each kept focus on the selected trace button and exposed its pressed state.
+
+The offline checks also passed the six keyboard lesson routes with all eight teacher approaches, both workbook sections, and the simulated Android tablet touch route. Both downloads reproduced byte for byte and retained all 2,232 recordings. All 249 Node tests passed. Run `TIME_GRAPH_ORCA=1 bash tools/check-orca.sh PATH_TO_EXTRACTED_HTML`. The [installed Android rehearsal](android/primary-data-c9adf6c.md) predates the status update. Android TalkBack and iOS VoiceOver still need device verification.
+
+| Browser download at `c47dfcd` | SHA-256 |
+| --- | --- |
+| `Open-Lesson-Studio-offline.zip` | `6890f1bd824a41594242c6dab9989cdee3f8f4787e9a14aa61d90e140be48a21` |
+| `Spoken-Classroom.zip` | `20a965d9d9b06e598b3222ed6fe6faf0bfe24bfd935d0690cac4382a23211677` |
