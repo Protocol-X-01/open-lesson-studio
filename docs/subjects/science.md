@@ -25,6 +25,8 @@
 - [GCSE / Key Stage 4 · Read an investigation critically](#course-ks4)
 - [England · Audit energy in a household](#course-ks4-audit-energy-in-a-household)
 - [US · California · Test a temperature model](#course-ks4-test-a-temperature-model)
+- [England · Account for mass in a reaction](#course-ks4-account-for-mass-in-a-reaction)
+- [US · California · Track atoms through a reaction](#course-ks4-track-atoms-through-a-reaction)
 - [England · Test a circuit model](#course-ks4-test-a-circuit-model)
 - [US · California · Explain a cart collision](#course-ks4-explain-a-cart-collision)
 - [Post-16 · Astronomical and atomic numbers](#course-post16)
@@ -5015,6 +5017,460 @@ What is inside the line you drew and what can leave it?
 Look for unmeasured stores and transfers
 
 A mismatch can result from omitted transfers or uncertainty. It is evidence to investigate, not evidence of destruction.
+
+</details>
+
+<a name="course-ks4-account-for-mass-in-a-reaction"></a>
+## England · Account for mass in a reaction
+
+Chemistry · conservation of mass, open systems and measurement
+
+**Before you begin**
+
+Subtract decimal masses in grams. Read endpoints of a number range.
+
+**What you will learn**
+
+Explain mass changes using gases crossing a measured boundary. Decide whether two readings are consistent with equal mass.
+
+**Final project**
+
+Put a boundary around an imagined reaction. Explain how you would distinguish a gas transfer from a balance discrepancy using readings and uncertainty.
+
+<a name="course-ks4-account-for-mass-in-a-reaction-lesson-1"></a>
+### 1. Explain a mass gain in air
+
+A simulation follows an iron sample as it reacts with oxygen in air. A balance shows 12.0 g before the reaction and 12.8 g after it. The model assumes only oxygen enters the sample and nothing leaves it. The balance measures the solid sample each time.
+
+**Try it**
+
+What mass of oxygen joined the sample?
+
+- 0 grams
+- 0.8 grams
+- 12.8 grams
+
+<details>
+<summary>Give me a hint</summary>
+
+Compare the balance reading after the reaction with the reading before it.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+0.8 grams. The 0.8 g increase is oxygen added to the solid. Subtract 12.0 g from 12.8 g.
+
+</details>
+
+**Explain your thinking**
+
+Predict how the oxygen mass in the surrounding air changes.
+
+**Try it in a new situation**
+
+A different model starts with 14.5 g of solid and finishes with 16.0 g. Only oxygen enters the solid. What mass of oxygen entered?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+16.0 − 14.5 = 1.5 g. The solid gained 1.5 g of oxygen and the surrounding air lost that much mass.
+
+</details>
+
+Why can this solid gain mass?
+
+- Matter crosses into the measured solid
+- The reaction creates new matter
+
+<details>
+<summary>Check this step</summary>
+
+Matter crosses into the measured solid
+
+The gain is accounted for by oxygen from the air becoming part of the solid.
+
+</details>
+
+Which subtraction matches the mass gained?
+
+- Final mass minus initial mass
+- Initial mass minus final mass
+
+<details>
+<summary>Check this step</summary>
+
+Final mass minus initial mass
+
+The final reading is greater, so subtract the initial mass from it.
+
+</details>
+
+<a name="course-ks4-account-for-mass-in-a-reaction-lesson-2"></a>
+### 2. Account for gas that escapes
+
+A reaction model shows a gas forming inside an open vessel and escaping into the room. The balance weighs the vessel and everything still inside. The readings are 35.2 g before and 34.0 g after. Only the gas moves across the vessel boundary.
+
+**Try it**
+
+What mass of gas escaped?
+
+- 0 grams
+- 1.2 grams
+- 34 grams
+
+<details>
+<summary>Give me a hint</summary>
+
+The reading fell. Compare the starting mass with the material still on the balance.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+1.2 grams. 35.2 − 34.0 = 1.2 g. The missing mass on the balance belongs to gas now in the room.
+
+</details>
+
+**Explain your thinking**
+
+Sketch a larger boundary that includes the escaped gas.
+
+**Try it in a new situation**
+
+A model balance drops from 45.6 g to 43.2 g when gas escapes. No other material crosses the boundary. What mass escaped?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+45.6 − 43.2 = 2.4 g of gas. The gas still has mass after it enters the room.
+
+</details>
+
+Where should the difference be counted in a full mass account?
+
+- In the surrounding air
+- Nowhere after the reaction
+
+<details>
+<summary>Check this step</summary>
+
+In the surrounding air
+
+The emitted gas adds to the mass outside the vessel.
+
+</details>
+
+How should you calculate the amount that left?
+
+- Final reading divided by initial reading
+- Initial reading minus final reading
+
+<details>
+<summary>Check this step</summary>
+
+Initial reading minus final reading
+
+A subtraction gives the difference in grams between the two measurements.
+
+</details>
+
+<a name="course-ks4-account-for-mass-in-a-reaction-lesson-3"></a>
+### 3. Judge what a balance can establish
+
+A simulated model weighs an entire closed system. The displayed masses are 75.2 g before and 75.1 g after. For this example each actual mass could be up to 0.1 g above or below its reading. To test whether equal actual masses are possible, compare the two ranges.
+
+**Try it**
+
+Is the apparent mass loss resolved by these readings?
+
+- The change proves mass disappeared
+- The readings are consistent with equal mass
+- The readings prove exact equality
+
+<details>
+<summary>Give me a hint</summary>
+
+Build a possible interval around each displayed value and look for a shared value.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+The readings are consistent with equal mass. The ranges 75.1–75.3 g and 75.0–75.2 g share values, so the readings allow the same actual mass.
+
+</details>
+
+**Explain your thinking**
+
+Explain what a discrepancy outside both error ranges would make you check.
+
+**Try it in a new situation**
+
+A model of a closed system gives 83.0 ± 0.1 g and 82.6 ± 0.1 g. Are equal actual masses compatible with these stated ranges?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The smaller range ends at 82.7 g and the larger starts at 82.9 g. They do not overlap. Check for matter crossing the measured boundary or a measurement problem.
+
+</details>
+
+What should you investigate first if the ranges are separate?
+
+- The measured boundary and the balance
+- Whether the atoms stopped existing
+
+<details>
+<summary>Check this step</summary>
+
+The measured boundary and the balance
+
+A leak or an incorrect measurement could generate an apparent discrepancy.
+
+</details>
+
+Which pair of bounds decides whether these ranges share a value?
+
+- The two closest edges
+- The two outside edges
+
+<details>
+<summary>Check this step</summary>
+
+The two closest edges
+
+The upper edge of the smaller interval and lower edge of the larger one bound the gap.
+
+</details>
+
+<a name="course-ks4-track-atoms-through-a-reaction"></a>
+## US · California · Track atoms through a reaction
+
+Chemistry · atom tallies, reacting masses and moles
+
+**Before you begin**
+
+Read element symbols and subscripts, multiply ratios, and subtract masses in grams.
+
+**What you will learn**
+
+Connect atom counts, mole ratios, and grams to explain where mass goes during a chemical reaction.
+
+**Final project**
+
+Use the paper model 2 CO + O₂ → 2 CO₂ to account for carbon and oxygen. Given molar masses of 28, 32, and 44 grams per mole respectively, show the mass on both sides for one mole of oxygen molecules.
+
+<a name="course-ks4-track-atoms-through-a-reaction-lesson-1"></a>
+### 1. Count atoms on both sides
+
+In a paper model, 2 H₂O₂ → 2 H₂O + O₂. A coefficient multiplies the entire formula. A subscript tells how many atoms of its element are in one molecule. A missing coefficient or subscript means one.
+
+**Try it**
+
+How many oxygen atoms are represented in the products?
+
+- 2 oxygen atoms
+- 3 oxygen atoms
+- 4 oxygen atoms
+
+<details>
+<summary>Give me a hint</summary>
+
+Make an oxygen subtotal for each product, then add the subtotals.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+4 oxygen atoms. The two water molecules contribute two oxygen atoms and the oxygen molecule contributes two more.
+
+</details>
+
+**Explain your thinking**
+
+Check whether the number of hydrogen atoms also matches on both sides.
+
+**Try it in a new situation**
+
+The model 6 CO + 3 O₂ → 6 CO₂ shows carbon monoxide and oxygen forming carbon dioxide. How many oxygen atoms are on the reactant side?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+6 CO contributes 6 oxygen atoms and 3 O₂ contributes another 6. The 12 oxygen atoms match the tally in 6 CO₂.
+
+</details>
+
+How can you check the equation using these tallies?
+
+- Compare each element across the arrow
+- Compare the number of molecules only
+
+<details>
+<summary>Check this step</summary>
+
+Compare each element across the arrow
+
+A balanced model gives equal counts for each element.
+
+</details>
+
+How do you count oxygen in 6 CO?
+
+- Count the oxygen in only one molecule
+- Multiply the oxygen per molecule by six
+
+<details>
+<summary>Check this step</summary>
+
+Multiply the oxygen per molecule by six
+
+Each of the six CO molecules contributes one oxygen atom.
+
+</details>
+
+<a name="course-ks4-track-atoms-through-a-reaction-lesson-2"></a>
+### 2. Include reactant that remains
+
+Use a closed paper reaction model in which 12 g of carbon reacts with 32 g of oxygen to give 44 g of carbon dioxide. A second model starts with 12 g of carbon and 40 g of oxygen. Assume the carbon reacts completely, this is the only reaction, and the model retains all materials.
+
+**Try it**
+
+What mass of oxygen remains unused in the second model?
+
+- 0 grams
+- 40 grams
+- 8 grams
+
+<details>
+<summary>Give me a hint</summary>
+
+Separate the oxygen present at the start from the oxygen required by the given ratio.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+8 grams. The same amount of carbon uses the same 32 g of oxygen. 40 − 32 = 8 g of oxygen remains.
+
+</details>
+
+**Explain your thinking**
+
+Add the unused oxygen and the product to check the total mass.
+
+**Try it in a new situation**
+
+A closed model starts with 6 g of carbon and 20 g of oxygen. The same reaction uses 16 g of oxygen for 6 g of carbon. The carbon reacts completely. What mass of carbon dioxide forms?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+6 + 16 = 22 g of carbon dioxide. The 4 g of unused oxygen brings the final total to 26 g, matching the starting mass.
+
+</details>
+
+Where do the extra oxygen atoms appear after the reaction?
+
+- In additional carbon dioxide despite no carbon remaining
+- In unreacted oxygen molecules
+
+<details>
+<summary>Check this step</summary>
+
+In unreacted oxygen molecules
+
+Any added product would need more carbon, so surplus oxygen stays unreacted.
+
+</details>
+
+Which quantities give the product mass?
+
+- Consumed carbon plus all available oxygen
+- Consumed carbon plus consumed oxygen
+
+<details>
+<summary>Check this step</summary>
+
+Consumed carbon plus consumed oxygen
+
+The unused oxygen is still in the system as a separate substance.
+
+</details>
+
+<a name="course-ks4-track-atoms-through-a-reaction-lesson-3"></a>
+### 3. Connect moles to grams
+
+The balanced paper model 2 Mg + O₂ → 2 MgO describes a ratio of 2 moles of magnesium to 1 mole of oxygen molecules to 2 moles of magnesium oxide. Use these rounded molar masses: Mg 24 g/mol, O₂ 32 g/mol, and MgO 40 g/mol. Assume the reactants are in exactly the needed proportion and react completely.
+
+**Try it**
+
+What mass of magnesium oxide corresponds to 2 moles of product?
+
+- 40 grams
+- 56 grams
+- 80 grams
+
+<details>
+<summary>Give me a hint</summary>
+
+Multiply the amount of the product in moles by its mass per mole.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+80 grams. 2 × 40 = 80 g of product. The reactant masses add to the same value: 2 × 24 + 32 = 80 g.
+
+</details>
+
+**Explain your thinking**
+
+Use the same equation to compare the reactant and product masses at half this scale.
+
+**Try it in a new situation**
+
+Use 2 Mg + O₂ → 2 MgO. In a closed paper model, a quarter mole of O₂ reacts with exactly enough magnesium. MgO has a molar mass of 40 g/mol. What is the product mass?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+A quarter mole of O₂ produces half a mole of MgO, or 20 g. In the rounded model, 12 g of magnesium and 8 g of oxygen give 20 g.
+
+</details>
+
+Why can you also add the reactant masses to check the result?
+
+- Each substance has the same mass per mole
+- The atoms remain accounted for in the product
+
+<details>
+<summary>Check this step</summary>
+
+The atoms remain accounted for in the product
+
+All reacting atoms are included in MgO, so the mass on both sides of this model is the same.
+
+</details>
+
+How many moles of product correspond to each mole of oxygen molecules?
+
+- One mole of product
+- Two moles of product
+
+<details>
+<summary>Check this step</summary>
+
+Two moles of product
+
+A missing coefficient means one. The ratio of O₂ to MgO is one to two.
 
 </details>
 

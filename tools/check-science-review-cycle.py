@@ -16,6 +16,7 @@ mode.add_argument('--scale-rate',action='store_true',help='Exercise England KS3 
 mode.add_argument('--primary-physical',action='store_true',help='Exercise England Year 4 Sound and California Grade 4 Energy')
 mode.add_argument('--energy',action='store_true',help='Exercise England KS4 household energy and California high school thermal models')
 mode.add_argument('--upper-physical',action='store_true',help='Exercise England circuits and California momentum')
+mode.add_argument('--reaction-mass',action='store_true',help='Exercise England reaction mass and California atom accounting')
 mode.add_argument('--first-science',action='store_true',help='Exercise England Year 1 plants and California Grade 1 design')
 mode.add_argument('--first-maths',action='store_true',help='Exercise England Year 1 measures and California Grade 1 lengths')
 mode.add_argument('--year3-maths',action='store_true',help='Exercise England Year 3 fractions and California Grade 3 area')
@@ -44,6 +45,9 @@ if args.energy:
 if args.upper_physical:
     selected = ('england-ks4-circuits','us-hs-momentum')
     course_file = 'upper-physical.json'
+if args.reaction_mass:
+    selected = ('england-ks4-reaction-mass','us-hs-atom-accounting')
+    course_file = 'upper-chemistry.json'
 if args.first_science:
     selected = ('england-ks1-science','us-ks1-science')
     course_file = 'primary-foundations.json'
@@ -109,7 +113,7 @@ with sync_playwright() as pw:
     assert page.is_hidden('#review-start')
     save()
     schedule = [(1,0,3),(3,None,None),(4,1,7),(11,2,14)] if any((
-        args.primary_evidence,args.matter,args.algebra,args.upper_maths,args.upper_physical,args.fraction_lines,
+        args.primary_evidence,args.matter,args.algebra,args.upper_maths,args.upper_physical,args.reaction_mass,args.fraction_lines,
         args.primary_geometry,args.primary_ecosystems,args.primary_data)) else [
         (1,0,1),(2,1,3),(4,None,None),(5,2,7)]
     for offset,variant,gap in schedule:

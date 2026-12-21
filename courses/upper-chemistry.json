@@ -1,0 +1,1138 @@
+[
+  {
+    "id": "england-ks4-reaction-mass",
+    "path": "england",
+    "year": "Key Stage 4",
+    "subject": "Science",
+    "stage": "ks4",
+    "title": "Account for mass in a reaction",
+    "reference": "Chemistry · conservation of mass, open systems and measurement",
+    "prerequisites": "Subtract decimal masses in grams. Read endpoints of a number range.",
+    "outcomes": "Explain mass changes using gases crossing a measured boundary. Decide whether two readings are consistent with equal mass.",
+    "capstone": "Put a boundary around an imagined reaction. Explain how you would distinguish a gas transfer from a balance discrepancy using readings and uncertainty.",
+    "lessons": [
+      {
+        "title": "Explain a mass gain in air",
+        "teach": "A simulation follows an iron sample as it reacts with oxygen in air. A balance shows 12.0 g before the reaction and 12.8 g after it. The model assumes only oxygen enters the sample and nothing leaves it. The balance measures the solid sample each time.",
+        "try": "What mass of oxygen joined the sample?",
+        "check": "0.8 grams. The 0.8 g increase is oxygen added to the solid. Subtract 12.0 g from 12.8 g.",
+        "spoken": "Explain a mass gain in air. A balance measures an iron sample before and after it reacts with oxygen in a simulation. It reads twelve point zero grams before and twelve point eight grams after. Only oxygen enters the sample and nothing leaves. What mass of oxygen joined the sample?",
+        "coach": {
+          "answer": "0.8 grams",
+          "reason": "The 0.8 g increase is oxygen added to the solid. Subtract 12.0 g from 12.8 g.",
+          "extend": "Predict how the oxygen mass in the surrounding air changes.",
+          "hint": "Compare the balance reading after the reaction with the reading before it.",
+          "selfCheck": "Which material came in from outside the solid sample?",
+          "retry": {
+            "12.8 grams": "Which part of the final reading was already present?",
+            "0 grams": "What exactly was sitting on the balance?"
+          },
+          "rethink": {
+            "12.8 grams": "How much of the final reading would still be there if no oxygen had entered?",
+            "0 grams": "Would the sample and all the surrounding air give the same reading as the sample alone?"
+          },
+          "concept": {
+            "terms": [
+              "oxygen",
+              "oxidation",
+              "mass gain",
+              "open system"
+            ],
+            "meaning": "Oxygen can become part of a solid product. The solid gains mass by taking in matter from the air. Counting the solid and the air together conserves total mass."
+          },
+          "method": {
+            "prompt": "What does the increase on this balance measure?",
+            "answer": "Oxygen added to the solid",
+            "alternative": "The full mass of the product",
+            "clue": "Separate what was there before from what crossed into the sample.",
+            "reason": "The original sample already contributed the starting mass, so the increase measures what entered.",
+            "countercheck": "Would a balance weighing both the sample and all the air show this same gain?",
+            "practice": {
+              "prompt": "A simulated solid starts at 6 g and ends at 8 g. Only oxygen enters. How much joins it?",
+              "answer": "2 grams",
+              "alternative": "8 grams",
+              "clue": "Find the change between the two readings.",
+              "rethink": "How much of the end reading was already present at the start?",
+              "reason": "Eight minus six gives two grams of incoming oxygen.",
+              "aliases": {
+                "answer": [
+                  "two grams"
+                ],
+                "alternative": [
+                  "eight grams"
+                ]
+              }
+            }
+          },
+          "transfer": "A different model starts with 14.5 g of solid and finishes with 16.0 g. Only oxygen enters the solid. What mass of oxygen entered?",
+          "transferHint": "Use the two readings for the same solid boundary.",
+          "worked": "16.0 − 14.5 = 1.5 g. The solid gained 1.5 g of oxygen and the surrounding air lost that much mass.",
+          "transferAnswers": [
+            "1.5 grams",
+            "1.5 g",
+            "one point five grams"
+          ],
+          "transferRetry": [
+            {
+              "values": [
+                "16 grams"
+              ],
+              "feedback": "Where did the starting mass go in your account?",
+              "rethink": "Identify which reading contains both the original sample and what entered."
+            },
+            {
+              "values": [
+                "0 grams"
+              ],
+              "feedback": "Does the boundary include all the air?",
+              "rethink": "Which direction did oxygen cross the edge of the measured solid?"
+            }
+          ],
+          "transferMethod": {
+            "prompt": "Which subtraction matches the mass gained?",
+            "answer": "Final mass minus initial mass",
+            "alternative": "Initial mass minus final mass",
+            "clue": "A gain has a positive size.",
+            "reason": "The final reading is greater, so subtract the initial mass from it.",
+            "countercheck": "How would you write a positive amount lost if the readings went the other way?"
+          },
+          "reasoningStep": {
+            "prompt": "Why can this solid gain mass?",
+            "answer": "Matter crosses into the measured solid",
+            "alternative": "The reaction creates new matter",
+            "clue": "Think about what was outside the balance at the start.",
+            "reason": "The gain is accounted for by oxygen from the air becoming part of the solid.",
+            "countercheck": "What additional material belongs in a boundary that captures the whole change?"
+          }
+        },
+        "review": {
+          "prompt": "Only oxygen enters a model iron sample. Its mass rises from 20.0 g to 21.7 g. How much mass did it gain?",
+          "answer": "1.7 grams",
+          "alternatives": [
+            "21.7 grams",
+            "0 grams"
+          ],
+          "hint": "Find the difference between the readings.",
+          "choiceHints": {
+            "21.7 grams": "Which part of the end reading came from material already there?",
+            "0 grams": "Does conservation of total mass prevent matter moving between the solid and the air?"
+          },
+          "explanation": "21.7 − 20.0 = 1.7 g. That mass came from oxygen in the air.",
+          "reasoning": {
+            "prompt": "Why does the sample gain mass?",
+            "answer": "Oxygen moves from air into the solid",
+            "alternative": "The solid makes new atoms",
+            "probe": "Where were the oxygen atoms at the start?",
+            "wording": {
+              "answer": [
+                "The surrounding air supplies the oxygen"
+              ],
+              "alternative": [
+                "Brand new atoms appear in the solid"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A solid begins at 9 g and gains 3 g solely from oxygen. What should the balance read afterwards?",
+            "answer": "12 grams",
+            "alternatives": [
+              "9 grams",
+              "6 grams"
+            ],
+            "hint": "Count the original solid and what entered.",
+            "choiceHints": {
+              "9 grams": "What would that reading imply about the oxygen that entered?",
+              "6 grams": "Should adding material make the reading increase or decrease?"
+            },
+            "explanation": "The solid contains its original 9 g plus 3 g of oxygen, for a total of 12 g.",
+            "reasoning": {
+              "prompt": "What belongs in the final mass?",
+              "answer": "The original solid and the added oxygen",
+              "alternative": "Only the oxygen that joined",
+              "probe": "What does the balance support after the reaction?",
+              "wording": {
+                "answer": [
+                  "Both the old material and the oxygen now in it"
+                ],
+                "alternative": [
+                  "Only the newly added material counts"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "In a model, the solid gains 2.4 g solely from oxygen in the surrounding air. What mass did the air lose?",
+            "answer": "2.4 grams",
+            "alternatives": [
+              "4.8 grams",
+              "0 grams"
+            ],
+            "hint": "Follow the same oxygen across the boundary.",
+            "choiceHints": {
+              "4.8 grams": "Do the two changes describe one transfer or two?",
+              "0 grams": "What would supply the solid’s gain if there were no change in the air?"
+            },
+            "explanation": "The air loses 2.4 g as the solid gains 2.4 g. They are two records of the same transfer.",
+            "reasoning": {
+              "prompt": "Why do the changes match?",
+              "answer": "The same matter leaves the air and enters the solid",
+              "alternative": "The air loses twice what the solid gains",
+              "probe": "Draw one arrow for each actual movement of matter. How many arrows do you need?",
+              "wording": {
+                "answer": [
+                  "One transfer accounts for both readings"
+                ],
+                "alternative": [
+                  "The transfer happens twice"
+                ]
+              }
+            }
+          }
+        },
+        "alignment": {
+          "evidence": "Use two simulated solid readings to explain oxygen uptake and account for the matching loss from air.",
+          "gap": "Practise measuring an appropriate reaction with a teacher and account for uncertainty in real readings.",
+          "standard": "GCSE combined science · conservation of mass and interpretation of measurements",
+          "source": "https://www.gov.uk/government/publications/gcse-combined-science"
+        }
+      },
+      {
+        "title": "Account for gas that escapes",
+        "teach": "A reaction model shows a gas forming inside an open vessel and escaping into the room. The balance weighs the vessel and everything still inside. The readings are 35.2 g before and 34.0 g after. Only the gas moves across the vessel boundary.",
+        "try": "What mass of gas escaped?",
+        "check": "1.2 grams. 35.2 − 34.0 = 1.2 g. The missing mass on the balance belongs to gas now in the room.",
+        "spoken": "Account for gas that escapes. In a reaction model a gas forms in an open vessel and enters the room. The vessel and everything still inside read thirty-five point two grams before, and thirty-four point zero grams after. Only the gas crosses the boundary. What mass of gas escaped?",
+        "coach": {
+          "answer": "1.2 grams",
+          "reason": "35.2 − 34.0 = 1.2 g. The missing mass on the balance belongs to gas now in the room.",
+          "extend": "Sketch a larger boundary that includes the escaped gas.",
+          "hint": "The reading fell. Compare the starting mass with the material still on the balance.",
+          "selfCheck": "Where is the gas when the final reading is taken?",
+          "retry": {
+            "34 grams": "Which reading shows what remained rather than what left?",
+            "0 grams": "Is the escaped gas still on the balance?"
+          },
+          "rethink": {
+            "34 grams": "If the vessel had released nothing, what difference would you see?",
+            "0 grams": "Can total mass stay constant while the measured part loses material?"
+          },
+          "concept": {
+            "terms": [
+              "gas",
+              "mass loss",
+              "open vessel",
+              "escaped"
+            ],
+            "meaning": "Gas has mass. An open vessel can lose mass when gas escapes. A bigger system that includes the escaped gas still has the original total."
+          },
+          "method": {
+            "prompt": "Which boundary matches the actual reading?",
+            "answer": "The vessel and everything still inside",
+            "alternative": "The vessel and the whole room",
+            "clue": "Identify what the balance physically supports.",
+            "reason": "Once the gas enters the room, the balance no longer measures its mass.",
+            "countercheck": "What change would a hypothetical measurement including the escaped gas show?",
+            "practice": {
+              "prompt": "A paper model shows 16 g before and 15 g after gas leaves. What mass of gas left?",
+              "answer": "1 gram",
+              "alternative": "15 grams",
+              "clue": "Find how much the balance reading dropped.",
+              "rethink": "If you use the end reading alone, have you accounted for matter left in the vessel?",
+              "reason": "Sixteen minus fifteen gives one gram.",
+              "aliases": {
+                "answer": [
+                  "one gram"
+                ],
+                "alternative": [
+                  "fifteen grams"
+                ]
+              }
+            }
+          },
+          "transfer": "A model balance drops from 45.6 g to 43.2 g when gas escapes. No other material crosses the boundary. What mass escaped?",
+          "transferHint": "Subtract the smaller reading from the larger and include a unit.",
+          "worked": "45.6 − 43.2 = 2.4 g of gas. The gas still has mass after it enters the room.",
+          "transferAnswers": [
+            "2.4 grams",
+            "2.4 g",
+            "two point four grams"
+          ],
+          "transferRetry": [
+            {
+              "values": [
+                "43.2 grams"
+              ],
+              "feedback": "Which measured material is still in the vessel?",
+              "rethink": "Point to the reading before any gas left and the reading after. What comparison is missing?"
+            },
+            {
+              "values": [
+                "0 grams"
+              ],
+              "feedback": "Does this balance include what has entered the room?",
+              "rethink": "Locate the escaped gas relative to what the balance is supporting."
+            }
+          ],
+          "transferMethod": {
+            "prompt": "How should you calculate the amount that left?",
+            "answer": "Initial reading minus final reading",
+            "alternative": "Final reading divided by initial reading",
+            "clue": "The question asks for mass in grams rather than a fraction.",
+            "reason": "A subtraction gives the difference in grams between the two measurements.",
+            "countercheck": "What does a result of zero tell you about the net change in measured mass?"
+          },
+          "reasoningStep": {
+            "prompt": "Where should the difference be counted in a full mass account?",
+            "answer": "In the surrounding air",
+            "alternative": "Nowhere after the reaction",
+            "clue": "Track where the gas ended up.",
+            "reason": "The emitted gas adds to the mass outside the vessel.",
+            "countercheck": "How would the readings change if no material could cross the measured boundary?"
+          }
+        },
+        "review": {
+          "prompt": "Only gas leaves an open vessel in a model. The balance falls from 48.0 g to 46.3 g. What mass escaped?",
+          "answer": "1.7 grams",
+          "alternatives": [
+            "46.3 grams",
+            "0 grams"
+          ],
+          "hint": "Compare the starting and ending readings.",
+          "choiceHints": {
+            "46.3 grams": "Is that the amount remaining or the amount missing?",
+            "0 grams": "Is all the gas still in the vessel when the second reading is taken?"
+          },
+          "explanation": "48.0 − 46.3 = 1.7 g. Gas carried that mass away from the balance.",
+          "reasoning": {
+            "prompt": "Where did the missing mass go?",
+            "answer": "It moved into the room as gas",
+            "alternative": "It stopped having mass after the reaction",
+            "probe": "What would you need to include to recover the starting total?",
+            "wording": {
+              "answer": [
+                "The gas is now in the air outside"
+              ],
+              "alternative": [
+                "The reaction removed the mass entirely"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "An open vessel would weigh 65 g if all matter stayed inside. In a model 4 g of gas escapes. What is the final reading?",
+            "answer": "61 grams",
+            "alternatives": [
+              "65 grams",
+              "69 grams"
+            ],
+            "hint": "Take away only what moves out of the weighed region.",
+            "choiceHints": {
+              "65 grams": "Where would all the gas have to be for that reading?",
+              "69 grams": "Does the escape of gas add matter to the vessel or remove it?"
+            },
+            "explanation": "65 − 4 = 61 g. The gas contributes another 4 g outside the vessel.",
+            "reasoning": {
+              "prompt": "Why should the reading decrease?",
+              "answer": "Some material leaves the balance",
+              "alternative": "Gas makes the vessel gain material",
+              "probe": "Where is the gas in relation to the weighing area?",
+              "wording": {
+                "answer": [
+                  "The measured region loses matter"
+                ],
+                "alternative": [
+                  "The escaping gas adds to what is weighed"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "A model accounts for 52 g still in a vessel and 7 g of escaped gas. What is the total for both regions?",
+            "answer": "59 grams",
+            "alternatives": [
+              "52 grams",
+              "45 grams"
+            ],
+            "hint": "Combine the matter remaining and the matter that escaped.",
+            "choiceHints": {
+              "52 grams": "Where have you counted the gas?",
+              "45 grams": "Which operation combines masses from two different places?"
+            },
+            "explanation": "52 + 7 = 59 g. The total includes the gas outside the vessel.",
+            "reasoning": {
+              "prompt": "Why add both amounts?",
+              "answer": "The total includes material in both regions",
+              "alternative": "Only the solid material contributes mass",
+              "probe": "If you trace each bit of matter, where would each be recorded?",
+              "wording": {
+                "answer": [
+                  "Everything is counted once across both places"
+                ],
+                "alternative": [
+                  "Gases contribute nothing to the total"
+                ]
+              }
+            }
+          }
+        },
+        "alignment": {
+          "evidence": "Calculate an escaping gas mass and reconcile the readings with a larger boundary.",
+          "gap": "Use teacher-supervised observations to distinguish a gas transfer from other causes of a changing reading.",
+          "standard": "GCSE combined science · conservation of mass and interpretation of measurements",
+          "source": "https://www.gov.uk/government/publications/gcse-combined-science"
+        }
+      },
+      {
+        "title": "Judge what a balance can establish",
+        "teach": "A simulated model weighs an entire closed system. The displayed masses are 75.2 g before and 75.1 g after. For this example each actual mass could be up to 0.1 g above or below its reading. To test whether equal actual masses are possible, compare the two ranges.",
+        "try": "Is the apparent mass loss resolved by these readings?",
+        "check": "The readings are consistent with equal mass. The ranges 75.1–75.3 g and 75.0–75.2 g share values, so the readings allow the same actual mass.",
+        "spoken": "Judge what a balance can establish. A model weighs an entire closed system. The displays read seventy-five point two and seventy-five point one grams. Each actual mass can be a tenth of a gram above or below the display. Is the apparent mass loss resolved by these readings?",
+        "coach": {
+          "answer": "The readings are consistent with equal mass",
+          "reason": "The ranges 75.1–75.3 g and 75.0–75.2 g share values, so the readings allow the same actual mass.",
+          "extend": "Explain what a discrepancy outside both error ranges would make you check.",
+          "hint": "Build a possible interval around each displayed value and look for a shared value.",
+          "selfCheck": "Can one actual mass fall inside both intervals?",
+          "retry": {
+            "The change proves mass disappeared": "Could a single actual mass produce both displays?",
+            "The readings prove exact equality": "Do both intervals contain only one value?"
+          },
+          "rethink": {
+            "The change proves mass disappeared": "Try a value between the two readings and see how far it is from each.",
+            "The readings prove exact equality": "Could the actual masses also differ while staying inside their intervals?"
+          },
+          "concept": {
+            "terms": [
+              "measurement",
+              "uncertainty",
+              "interval",
+              "closed system"
+            ],
+            "meaning": "Overlapping ranges allow equal underlying values. A discrepancy larger than the combined stated bounds calls for a check of the boundary, measurements and assumptions."
+          },
+          "method": {
+            "prompt": "What is enough to show that equal mass is possible?",
+            "answer": "One value lies in both intervals",
+            "alternative": "Both displays have the same digits",
+            "clue": "Compare allowed actual values for each display.",
+            "reason": "A shared value is consistent with both observations.",
+            "countercheck": "Could the intervals still overlap if the central readings differed slightly more?",
+            "practice": {
+              "prompt": "One allowed range is 7.0 to 7.4 g and another is 7.3 to 7.7 g. Do the ranges share any values?",
+              "answer": "They overlap",
+              "alternative": "They are separate",
+              "clue": "Compare the first upper edge with the second lower edge.",
+              "rethink": "Try checking a mass between 7.3 and 7.4 g against each range.",
+              "reason": "Any value between 7.3 and 7.4 g is allowed by both.",
+              "aliases": {
+                "answer": [
+                  "there is a shared range"
+                ],
+                "alternative": [
+                  "there is no shared range"
+                ]
+              }
+            }
+          },
+          "transfer": "A model of a closed system gives 83.0 ± 0.1 g and 82.6 ± 0.1 g. Are equal actual masses compatible with these stated ranges?",
+          "transferHint": "Write the high end of the smaller range and the low end of the larger range.",
+          "worked": "The smaller range ends at 82.7 g and the larger starts at 82.9 g. They do not overlap. Check for matter crossing the measured boundary or a measurement problem.",
+          "transferAnswers": [
+            "The intervals do not overlap",
+            "no"
+          ],
+          "transferRetry": [
+            {
+              "values": [
+                "The intervals overlap"
+              ],
+              "feedback": "What is the largest allowed value from the smaller reading?",
+              "rethink": "Compare the two closest edges rather than the two central readings."
+            },
+            {
+              "values": [
+                "The readings prove lost atoms"
+              ],
+              "feedback": "Which assumptions about the apparatus or readings might have failed?",
+              "rethink": "Could a leak change the reading while the full amount of matter still exists?"
+            }
+          ],
+          "transferMethod": {
+            "prompt": "Which pair of bounds decides whether these ranges share a value?",
+            "answer": "The two closest edges",
+            "alternative": "The two outside edges",
+            "clue": "Find the edges on either side of a possible gap.",
+            "reason": "The upper edge of the smaller interval and lower edge of the larger one bound the gap.",
+            "countercheck": "When the closest edges coincide, how many values do the intervals share?"
+          },
+          "reasoningStep": {
+            "prompt": "What should you investigate first if the ranges are separate?",
+            "answer": "The measured boundary and the balance",
+            "alternative": "Whether the atoms stopped existing",
+            "clue": "Revisit what the model assumed about the system.",
+            "reason": "A leak or an incorrect measurement could generate an apparent discrepancy.",
+            "countercheck": "What extra reading could help distinguish an instrument problem from a boundary problem?"
+          }
+        },
+        "review": {
+          "prompt": "Two allowed ranges for a model’s actual mass are 30.0–30.4 g and 30.3–30.7 g. What can you conclude?",
+          "answer": "Equal mass is possible",
+          "alternatives": [
+            "Exact equality is certain",
+            "A mass change is certain"
+          ],
+          "hint": "Look for any mass that both ranges permit.",
+          "choiceHints": {
+            "Exact equality is certain": "Do all the allowed pairs give the same actual value?",
+            "A mass change is certain": "Could 30.35 g fit inside the two ranges?"
+          },
+          "explanation": "The overlap from 30.3 to 30.4 g allows equal actual masses.",
+          "reasoning": {
+            "prompt": "What supports the conclusion?",
+            "answer": "Some values fit inside both bounds",
+            "alternative": "Central readings have identical digits",
+            "probe": "Which two ends mark the overlap?",
+            "wording": {
+              "answer": [
+                "The ranges share permitted masses"
+              ],
+              "alternative": [
+                "The central readings look exactly the same"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "The actual mass could be 50.0–50.2 g before and 49.7–49.9 g afterwards. Is equality consistent with these intervals?",
+            "answer": "No shared value",
+            "alternatives": [
+              "A shared value exists",
+              "Both intervals are identical"
+            ],
+            "hint": "Compare the nearest endpoints.",
+            "choiceHints": {
+              "A shared value exists": "Can a value of 49.9 g also belong to the first interval?",
+              "Both intervals are identical": "Do the intervals start at the same value?"
+            },
+            "explanation": "49.9 g is below 50.0 g. The intervals have no shared value.",
+            "reasoning": {
+              "prompt": "What can the instrument bounds tell you here?",
+              "answer": "The stated uncertainty alone cannot account for the difference",
+              "alternative": "The smaller reading proves atoms vanished",
+              "probe": "Which other assumption could you check if the balance was supposed to weigh a closed system?",
+              "wording": {
+                "answer": [
+                  "The two permitted ranges cannot explain it by themselves"
+                ],
+                "alternative": [
+                  "Atoms must have been destroyed"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "The before and after ranges meet at exactly 92.5 g. What does that allow?",
+            "answer": "One shared value",
+            "alternatives": [
+              "No shared values",
+              "All values are shared"
+            ],
+            "hint": "Count the values at the point of contact.",
+            "choiceHints": {
+              "No shared values": "Does the word “exactly” remove the endpoint from either interval?",
+              "All values are shared": "If only the endpoints meet, what happens if you move slightly to one side?"
+            },
+            "explanation": "Both stated intervals include 92.5 g. That single value allows equal mass without establishing equality.",
+            "reasoning": {
+              "prompt": "How does a point of contact affect the comparison?",
+              "answer": "The common endpoint is allowed by both ranges",
+              "alternative": "Contact between endpoints requires different masses",
+              "probe": "Can the two actual masses both take the value where the ranges touch?",
+              "wording": {
+                "answer": [
+                  "Both ranges include the same edge value"
+                ],
+                "alternative": [
+                  "Touching edges exclude the common mass"
+                ]
+              }
+            }
+          }
+        },
+        "alignment": {
+          "evidence": "Use allowed measurement ranges to distinguish a compatible result from a discrepancy that needs investigation.",
+          "gap": "Evaluate actual instrument resolution, repeats and experimental methods with a teacher.",
+          "standard": "GCSE combined science · conservation of mass and interpretation of measurements",
+          "source": "https://www.gov.uk/government/publications/gcse-combined-science"
+        }
+      }
+    ]
+  },
+  {
+    "id": "us-hs-atom-accounting",
+    "path": "us",
+    "year": "High school",
+    "subject": "Science",
+    "stage": "ks4",
+    "title": "Track atoms through a reaction",
+    "reference": "Chemistry · atom tallies, reacting masses and moles",
+    "prerequisites": "Read element symbols and subscripts, multiply ratios, and subtract masses in grams.",
+    "outcomes": "Connect atom counts, mole ratios, and grams to explain where mass goes during a chemical reaction.",
+    "capstone": "Use the paper model 2 CO + O₂ → 2 CO₂ to account for carbon and oxygen. Given molar masses of 28, 32, and 44 grams per mole respectively, show the mass on both sides for one mole of oxygen molecules.",
+    "lessons": [
+      {
+        "title": "Count atoms on both sides",
+        "teach": "In a paper model, 2 H₂O₂ → 2 H₂O + O₂. A coefficient multiplies the entire formula. A subscript tells how many atoms of its element are in one molecule. A missing coefficient or subscript means one.",
+        "try": "How many oxygen atoms are represented in the products?",
+        "check": "4 oxygen atoms. The two water molecules contribute two oxygen atoms and the oxygen molecule contributes two more.",
+        "spoken": "Count atoms on both sides. The paper equation shows two hydrogen peroxide molecules making two water molecules and one oxygen molecule. Each water molecule has one oxygen atom. Each oxygen molecule has two. How many oxygen atoms are represented in the products?",
+        "coach": {
+          "answer": "4 oxygen atoms",
+          "reason": "The two water molecules contribute two oxygen atoms and the oxygen molecule contributes two more.",
+          "extend": "Check whether the number of hydrogen atoms also matches on both sides.",
+          "hint": "Make an oxygen subtotal for each product, then add the subtotals.",
+          "selfCheck": "Which product is easy to leave out when counting oxygen?",
+          "retry": {
+            "2 oxygen atoms": "Which of the two products did you count?",
+            "3 oxygen atoms": "How many oxygen atoms are in the O₂ molecule?"
+          },
+          "rethink": {
+            "2 oxygen atoms": "Trace oxygen through the water molecules as well as the oxygen molecule.",
+            "3 oxygen atoms": "Where does the subscript two apply in the oxygen-only product?"
+          },
+          "concept": {
+            "terms": [
+              "coefficient",
+              "subscript",
+              "atom",
+              "products"
+            ],
+            "meaning": "Coefficients count copies of a whole formula. Subscripts specify the composition of each copy. Check conservation one element at a time."
+          },
+          "method": {
+            "prompt": "Which entries belong in the product oxygen count?",
+            "answer": "Both water and oxygen molecules",
+            "alternative": "The oxygen molecule alone",
+            "clue": "Find every product formula that contains the symbol O.",
+            "reason": "Both formulas contain oxygen, so both contribute to its tally.",
+            "countercheck": "Would a tally of total atoms alone show whether every element was conserved?",
+            "practice": {
+              "prompt": "In the formula expression 3 CO₂, how many oxygen atoms are represented?",
+              "answer": "6 oxygen atoms",
+              "alternative": "2 oxygen atoms",
+              "clue": "Multiply the oxygen count in one molecule by the number of molecules.",
+              "rethink": "Would your tally change if only one molecule were shown?",
+              "reason": "Three copies with two oxygen atoms in each give six.",
+              "aliases": {
+                "answer": [
+                  "six oxygen atoms"
+                ],
+                "alternative": [
+                  "two oxygen atoms"
+                ]
+              }
+            }
+          },
+          "transfer": "The model 6 CO + 3 O₂ → 6 CO₂ shows carbon monoxide and oxygen forming carbon dioxide. How many oxygen atoms are on the reactant side?",
+          "transferHint": "Make a reactant subtotal for the two kinds of molecules.",
+          "worked": "6 CO contributes 6 oxygen atoms and 3 O₂ contributes another 6. The 12 oxygen atoms match the tally in 6 CO₂.",
+          "transferAnswers": [
+            "12 oxygen atoms",
+            "twelve oxygen atoms"
+          ],
+          "transferRetry": [
+            {
+              "values": [
+                "6 oxygen atoms"
+              ],
+              "feedback": "Which reactant has been left outside the count?",
+              "rethink": "Check both formulas to the left of the arrow for oxygen."
+            },
+            {
+              "values": [
+                "9 oxygen atoms"
+              ],
+              "feedback": "Did you count both oxygen atoms in each O₂ molecule?",
+              "rethink": "Multiply the oxygen in one O₂ molecule by its coefficient."
+            }
+          ],
+          "transferMethod": {
+            "prompt": "How do you count oxygen in 6 CO?",
+            "answer": "Multiply the oxygen per molecule by six",
+            "alternative": "Count the oxygen in only one molecule",
+            "clue": "The leading number tells you how many copies are present.",
+            "reason": "Each of the six CO molecules contributes one oxygen atom.",
+            "countercheck": "What would changing the subscript after O do to the identity of the molecule?"
+          },
+          "reasoningStep": {
+            "prompt": "How can you check the equation using these tallies?",
+            "answer": "Compare each element across the arrow",
+            "alternative": "Compare the number of molecules only",
+            "clue": "A reaction can regroup atoms into different numbers of molecules.",
+            "reason": "A balanced model gives equal counts for each element.",
+            "countercheck": "Can the same number of molecules hide an unequal atom count?"
+          }
+        },
+        "review": {
+          "prompt": "In 2 H₂ + O₂ → 2 H₂O, how many hydrogen atoms are in the products?",
+          "answer": "4 hydrogen atoms",
+          "alternatives": [
+            "2 hydrogen atoms",
+            "6 hydrogen atoms"
+          ],
+          "hint": "Count hydrogen in each of the water molecules.",
+          "choiceHints": {
+            "2 hydrogen atoms": "How many copies of the product are shown?",
+            "6 hydrogen atoms": "Have you included oxygen in a hydrogen-only tally?"
+          },
+          "explanation": "There are two copies of H₂O with two hydrogen atoms in each, giving four hydrogen atoms.",
+          "reasoning": {
+            "prompt": "Why multiply the two numbers?",
+            "answer": "Each copy contributes two H atoms",
+            "alternative": "Each oxygen adds to the hydrogen tally",
+            "probe": "Which symbol are you counting for this element?",
+            "wording": {
+              "answer": [
+                "There are two hydrogens per copy of water"
+              ],
+              "alternative": [
+                "Oxygen contributes to the hydrogen count"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "Which coefficient belongs in the blank to balance carbon in CH₄ + 2 O₂ → [blank] CO₂ + 2 H₂O?",
+            "answer": "1 molecule of carbon dioxide",
+            "alternatives": [
+              "2 molecules of carbon dioxide",
+              "3 molecules of carbon dioxide"
+            ],
+            "hint": "Count carbon on each side using the formulas that contain C.",
+            "choiceHints": {
+              "2 molecules of carbon dioxide": "How many carbon atoms would that put on the right?",
+              "3 molecules of carbon dioxide": "Have you included molecules without carbon in your tally?"
+            },
+            "explanation": "One CH₄ contains one carbon atom, so one CO₂ is needed to match it.",
+            "reasoning": {
+              "prompt": "Where is the carbon accounted for on the product side?",
+              "answer": "Only the carbon dioxide contains C",
+              "alternative": "Both products contain C",
+              "probe": "Which letters appear in the formula for water?",
+              "wording": {
+                "answer": [
+                  "Carbon is present in carbon dioxide alone"
+                ],
+                "alternative": [
+                  "Water also contains carbon"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "In the unbalanced draft Fe + O₂ → 2 FeO, which element is already balanced?",
+            "answer": "Oxygen",
+            "alternatives": [
+              "Iron",
+              "Both elements"
+            ],
+            "hint": "Make a separate tally for each element.",
+            "choiceHints": {
+              "Iron": "What does the leading 2 apply to on the right?",
+              "Both elements": "How many Fe atoms are in one Fe entry and two FeO units?"
+            },
+            "explanation": "There are two oxygen atoms on each side. Iron still differs through the count of one on the left and two on the right.",
+            "reasoning": {
+              "prompt": "Why is the draft still unbalanced?",
+              "answer": "The iron counts differ",
+              "alternative": "The molecule counts must match",
+              "probe": "Does one reactant particle have to become one product particle?",
+              "wording": {
+                "answer": [
+                  "The two sides contain different numbers of iron atoms"
+                ],
+                "alternative": [
+                  "The same number of particles must appear on each side"
+                ]
+              }
+            }
+          }
+        },
+        "alignment": {
+          "evidence": "Tally each element and evaluate whether a simple equation represents conserved atoms.",
+          "gap": "Practise constructing balanced equations from additional simple formulas and representing them with particle diagrams.",
+          "standard": "California HS-PS1-7 · mathematical representations of conservation of atoms and mass",
+          "source": "https://www2.cde.ca.gov/cacs/id/web/29145"
+        }
+      },
+      {
+        "title": "Include reactant that remains",
+        "teach": "Use a closed paper reaction model in which 12 g of carbon reacts with 32 g of oxygen to give 44 g of carbon dioxide. A second model starts with 12 g of carbon and 40 g of oxygen. Assume the carbon reacts completely, this is the only reaction, and the model retains all materials.",
+        "try": "What mass of oxygen remains unused in the second model?",
+        "check": "8 grams. The same amount of carbon uses the same 32 g of oxygen. 40 − 32 = 8 g of oxygen remains.",
+        "spoken": "Include reactant that remains. In a closed paper model, twelve grams of carbon uses thirty-two grams of oxygen. A second model has twelve grams of carbon and forty grams of oxygen. The carbon reacts completely. What mass of oxygen remains unused?",
+        "coach": {
+          "answer": "8 grams",
+          "reason": "The same amount of carbon uses the same 32 g of oxygen. 40 − 32 = 8 g of oxygen remains.",
+          "extend": "Add the unused oxygen and the product to check the total mass.",
+          "hint": "Separate the oxygen present at the start from the oxygen required by the given ratio.",
+          "selfCheck": "Would extra oxygen increase the product if all the carbon is already used?",
+          "retry": {
+            "0 grams": "Does having oxygen present guarantee it reacts?",
+            "40 grams": "What portion of the original oxygen became part of the product?"
+          },
+          "rethink": {
+            "0 grams": "What reactant would be needed to use the extra oxygen?",
+            "40 grams": "Which amount matches the oxygen required by the first model?"
+          },
+          "concept": {
+            "terms": [
+              "reactant",
+              "excess",
+              "ratio",
+              "conservation"
+            ],
+            "meaning": "A reaction has a fixed mass ratio for its reacting substances. Excess reactant remains in the system, so it belongs in the final mass account."
+          },
+          "method": {
+            "prompt": "Which two oxygen amounts belong in the subtraction?",
+            "answer": "Oxygen supplied and oxygen required",
+            "alternative": "Oxygen supplied and total product mass",
+            "clue": "Both numbers should describe the same substance.",
+            "reason": "Subtract oxygen used from oxygen available to obtain oxygen left over.",
+            "countercheck": "What would a negative result tell you about the stated assumption of complete carbon reaction?",
+            "practice": {
+              "prompt": "A model uses 4 g of one reactant from 10 g available. How much of it is left?",
+              "answer": "6 grams",
+              "alternative": "10 grams",
+              "clue": "Compare the starting amount with the part taken away.",
+              "rethink": "What happens to the four grams used?",
+              "reason": "Ten minus four gives six grams remaining.",
+              "aliases": {
+                "answer": [
+                  "six grams"
+                ],
+                "alternative": [
+                  "ten grams"
+                ]
+              }
+            }
+          },
+          "transfer": "A closed model starts with 6 g of carbon and 20 g of oxygen. The same reaction uses 16 g of oxygen for 6 g of carbon. The carbon reacts completely. What mass of carbon dioxide forms?",
+          "transferHint": "Add the masses that actually react. Account for the unused oxygen separately.",
+          "worked": "6 + 16 = 22 g of carbon dioxide. The 4 g of unused oxygen brings the final total to 26 g, matching the starting mass.",
+          "transferAnswers": [
+            "22 grams",
+            "22 g",
+            "twenty two grams"
+          ],
+          "transferRetry": [
+            {
+              "values": [
+                "26 grams"
+              ],
+              "feedback": "Is all the oxygen part of the product?",
+              "rethink": "Where will you show the unused part of the oxygen in your tally?"
+            },
+            {
+              "values": [
+                "16 grams"
+              ],
+              "feedback": "Which other reactant contributes mass to the product?",
+              "rethink": "Name each material that becomes part of carbon dioxide."
+            }
+          ],
+          "transferMethod": {
+            "prompt": "Which quantities give the product mass?",
+            "answer": "Consumed carbon plus consumed oxygen",
+            "alternative": "Consumed carbon plus all available oxygen",
+            "clue": "Count what entered the product and set aside what remained.",
+            "reason": "The unused oxygen is still in the system as a separate substance.",
+            "countercheck": "Which sum represents the final mass of all substances together?"
+          },
+          "reasoningStep": {
+            "prompt": "Where do the extra oxygen atoms appear after the reaction?",
+            "answer": "In unreacted oxygen molecules",
+            "alternative": "In additional carbon dioxide despite no carbon remaining",
+            "clue": "Keep track of both elements for each product molecule.",
+            "reason": "Any added product would need more carbon, so surplus oxygen stays unreacted.",
+            "countercheck": "What happens to the surplus if more carbon is available under the model’s assumptions?"
+          }
+        },
+        "review": {
+          "prompt": "A paper model needs 8 g oxygen to use up its carbon. It starts with 11 g oxygen. How much oxygen is unreacted?",
+          "answer": "3 grams",
+          "alternatives": [
+            "8 grams",
+            "19 grams"
+          ],
+          "hint": "Compare oxygen available with oxygen required.",
+          "choiceHints": {
+            "8 grams": "Does this number describe material entering the product or remaining?",
+            "19 grams": "Would adding the oxygen used a second time count it twice?"
+          },
+          "explanation": "11 − 8 = 3 g of oxygen remains after the carbon is used.",
+          "reasoning": {
+            "prompt": "Why does oxygen remain?",
+            "answer": "There is too little carbon to use it all",
+            "alternative": "Unreacted oxygen loses its mass",
+            "probe": "What other element is needed to make another carbon dioxide molecule?",
+            "wording": {
+              "answer": [
+                "Carbon runs out while oxygen is left"
+              ],
+              "alternative": [
+                "Leftover oxygen stops contributing weight"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A closed model consumes 3 g carbon and 8 g oxygen. Another 2 g of oxygen stays unused. What mass of carbon dioxide forms?",
+            "answer": "11 grams",
+            "alternatives": [
+              "13 grams",
+              "8 grams"
+            ],
+            "hint": "Use the masses that enter the product.",
+            "choiceHints": {
+              "13 grams": "Which mass in this sum stays outside the product?",
+              "8 grams": "Have you accounted for carbon in the product?"
+            },
+            "explanation": "3 + 8 = 11 g of product. The other 2 g remains oxygen.",
+            "reasoning": {
+              "prompt": "What does the closed system also contain?",
+              "answer": "Oxygen remaining beside the product",
+              "alternative": "Extra product made from oxygen alone",
+              "probe": "Could a carbon dioxide molecule form without another carbon atom?",
+              "wording": {
+                "answer": [
+                  "Surplus oxygen is still present"
+                ],
+                "alternative": [
+                  "Only new carbon dioxide remains"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "A reaction model starts with 12 g carbon and 42 g oxygen. At the end there are 44 g of carbon dioxide and 10 g of unused oxygen. What is the final mass inside?",
+            "answer": "54 grams",
+            "alternatives": [
+              "44 grams",
+              "64 grams"
+            ],
+            "hint": "Include the product and the unreacted gas.",
+            "choiceHints": {
+              "44 grams": "What happens in the tally to the unused oxygen?",
+              "64 grams": "Could that sum include the surplus twice?"
+            },
+            "explanation": "44 + 10 = 54 g, matching 12 + 42 g at the start.",
+            "reasoning": {
+              "prompt": "What conservation check works here?",
+              "answer": "Add every final substance exactly once",
+              "alternative": "Count only newly formed material",
+              "probe": "Which substances are still inside the measured boundary?",
+              "wording": {
+                "answer": [
+                  "Both final substances belong in the total"
+                ],
+                "alternative": [
+                  "Only the product counts at the end"
+                ]
+              }
+            }
+          }
+        },
+        "alignment": {
+          "evidence": "Use a fixed reacting mass ratio to separate reacted mass, product mass and leftover reactant.",
+          "gap": "Compare other limiting-reactant models and use measurements to test when their assumptions hold.",
+          "standard": "California HS-PS1-7 · mathematical representations of conservation of atoms and mass",
+          "source": "https://www2.cde.ca.gov/cacs/id/web/29145"
+        }
+      },
+      {
+        "title": "Connect moles to grams",
+        "teach": "The balanced paper model 2 Mg + O₂ → 2 MgO describes a ratio of 2 moles of magnesium to 1 mole of oxygen molecules to 2 moles of magnesium oxide. Use these rounded molar masses: Mg 24 g/mol, O₂ 32 g/mol, and MgO 40 g/mol. Assume the reactants are in exactly the needed proportion and react completely.",
+        "try": "What mass of magnesium oxide corresponds to 2 moles of product?",
+        "check": "80 grams. 2 × 40 = 80 g of product. The reactant masses add to the same value: 2 × 24 + 32 = 80 g.",
+        "spoken": "Connect moles to grams. A paper model shows that two moles of magnesium react with one mole of oxygen molecules to form two moles of magnesium oxide. One mole of magnesium oxide has a mass of forty grams in this model. What mass corresponds to two moles of product?",
+        "coach": {
+          "answer": "80 grams",
+          "reason": "2 × 40 = 80 g of product. The reactant masses add to the same value: 2 × 24 + 32 = 80 g.",
+          "extend": "Use the same equation to compare the reactant and product masses at half this scale.",
+          "hint": "Multiply the amount of the product in moles by its mass per mole.",
+          "selfCheck": "Which conversion factor belongs to the product?",
+          "retry": {
+            "40 grams": "How much product does forty grams represent?",
+            "56 grams": "Did you count the magnesium indicated by its coefficient?"
+          },
+          "rethink": {
+            "40 grams": "Where does the factor of two appear in your calculation?",
+            "56 grams": "Work out the mass of both moles of magnesium before adding the oxygen."
+          },
+          "concept": {
+            "terms": [
+              "mole",
+              "molar mass",
+              "magnesium oxide",
+              "amount of substance"
+            ],
+            "meaning": "A mole counts a fixed number of entities. Molar mass tells how many grams one mole has. Multiplying by the number of moles gives the mass of that substance."
+          },
+          "method": {
+            "prompt": "Which factor converts product moles to grams here?",
+            "answer": "Grams per mole of magnesium oxide",
+            "alternative": "Grams per mole of oxygen molecules",
+            "clue": "Choose the conversion factor for the substance being weighed.",
+            "reason": "Moles of MgO times its molar mass in grams per mole gives grams of MgO.",
+            "countercheck": "How would you convert from grams of this product back to moles?",
+            "practice": {
+              "prompt": "In this model one mole of MgO has a mass of 40 g. What is the mass of half a mole?",
+              "answer": "20 grams",
+              "alternative": "40 grams",
+              "clue": "Scale the one-mole mass by one half.",
+              "rethink": "Which amount would the full forty grams describe?",
+              "reason": "0.5 × 40 = 20 g.",
+              "aliases": {
+                "answer": [
+                  "twenty grams"
+                ],
+                "alternative": [
+                  "forty grams"
+                ]
+              }
+            }
+          },
+          "transfer": "Use 2 Mg + O₂ → 2 MgO. In a closed paper model, a quarter mole of O₂ reacts with exactly enough magnesium. MgO has a molar mass of 40 g/mol. What is the product mass?",
+          "transferHint": "Use the equation to convert the moles of oxygen molecules into moles of product first.",
+          "worked": "A quarter mole of O₂ produces half a mole of MgO, or 20 g. In the rounded model, 12 g of magnesium and 8 g of oxygen give 20 g.",
+          "transferAnswers": [
+            "20 grams",
+            "20 g",
+            "twenty grams"
+          ],
+          "transferRetry": [
+            {
+              "values": [
+                "10 grams"
+              ],
+              "feedback": "Does one mole of oxygen molecules give one mole of product in this model?",
+              "rethink": "Compare the coefficient of O₂ with the coefficient of MgO."
+            },
+            {
+              "values": [
+                "40 grams"
+              ],
+              "feedback": "What amount of oxygen molecules would produce one mole of MgO?",
+              "rethink": "Compare the supplied oxygen with the amount that would yield forty grams of product."
+            }
+          ],
+          "transferMethod": {
+            "prompt": "How many moles of product correspond to each mole of oxygen molecules?",
+            "answer": "Two moles of product",
+            "alternative": "One mole of product",
+            "clue": "Compare the coefficients for oxygen molecules and magnesium oxide.",
+            "reason": "A missing coefficient means one. The ratio of O₂ to MgO is one to two.",
+            "countercheck": "What amount of oxygen molecules corresponds to three moles of product?"
+          },
+          "reasoningStep": {
+            "prompt": "Why can you also add the reactant masses to check the result?",
+            "answer": "The atoms remain accounted for in the product",
+            "alternative": "Each substance has the same mass per mole",
+            "clue": "Which masses go into the only modeled product?",
+            "reason": "All reacting atoms are included in MgO, so the mass on both sides of this model is the same.",
+            "countercheck": "What extra term would the mass account need if oxygen remained unused?"
+          }
+        },
+        "review": {
+          "prompt": "In 2 Mg + O₂ → 2 MgO, 1.5 moles of oxygen molecules react completely. How much MgO forms if its molar mass is 40 g/mol?",
+          "answer": "120 grams",
+          "alternatives": [
+            "60 grams",
+            "80 grams"
+          ],
+          "hint": "Use the coefficient ratio, then convert product moles to grams.",
+          "choiceHints": {
+            "60 grams": "Did you convert the oxygen amount to the amount of product before multiplying?",
+            "80 grams": "Which oxygen amount would produce two moles of product?"
+          },
+          "explanation": "1.5 moles of O₂ produces 3 moles of MgO. 3 × 40 = 120 g.",
+          "reasoning": {
+            "prompt": "What does the coefficient ratio tell you?",
+            "answer": "The product amount in moles is twice the oxygen amount",
+            "alternative": "The masses of oxygen and product are identical",
+            "probe": "Are the coefficients expressed as amounts of entities or as grams?",
+            "wording": {
+              "answer": [
+                "There are two moles of product for each mole of oxygen molecules"
+              ],
+              "alternative": [
+                "The coefficient gives equal masses"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A different paper model is C + O₂ → CO₂. With enough carbon, 0.5 mole of O₂ reacts completely. The molar mass of CO₂ is 44 g/mol. What mass of CO₂ forms?",
+            "answer": "22 grams",
+            "alternatives": [
+              "44 grams",
+              "16 grams"
+            ],
+            "hint": "Read the ratio of O₂ to CO₂ from this equation.",
+            "choiceHints": {
+              "44 grams": "How much product is one full mole, and what amount was used here?",
+              "16 grams": "Does that calculation measure oxygen or the complete product?"
+            },
+            "explanation": "This equation has a one-to-one ratio of O₂ and CO₂ amounts. 0.5 × 44 = 22 g.",
+            "reasoning": {
+              "prompt": "Why use a one-to-one ratio here?",
+              "answer": "O₂ and CO₂ have the same coefficient",
+              "alternative": "All reactions use the same ratio",
+              "probe": "Which numbers are implied when the formulas have no leading coefficients?",
+              "wording": {
+                "answer": [
+                  "The two coefficients are both one"
+                ],
+                "alternative": [
+                  "A single ratio applies to every equation"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "A closed model follows 2 Mg + O₂ → 2 MgO. You have 4 moles of MgO as the only product. How much oxygen reacted if O₂ has a molar mass of 32 g/mol?",
+            "answer": "64 grams",
+            "alternatives": [
+              "128 grams",
+              "160 grams"
+            ],
+            "hint": "Work backward from product moles to oxygen moles.",
+            "choiceHints": {
+              "128 grams": "Does the equation use equal mole amounts of O₂ and MgO?",
+              "160 grams": "Which substance does multiplying by 40 measure?"
+            },
+            "explanation": "Four moles of MgO corresponds to two moles of O₂, whose mass is 2 × 32 = 64 g.",
+            "reasoning": {
+              "prompt": "Why can you work backward from the product amount?",
+              "answer": "The balanced model gives a fixed mole ratio",
+              "alternative": "The products and reactants have equal molar masses",
+              "probe": "What quantity is represented by the coefficients?",
+              "wording": {
+                "answer": [
+                  "The coefficients connect the two amounts"
+                ],
+                "alternative": [
+                  "Every substance has the same grams per mole"
+                ]
+              }
+            }
+          }
+        },
+        "alignment": {
+          "evidence": "Convert between proportional amounts and mass in different balanced reaction models and check conservation.",
+          "gap": "Interpret a mole with a particle count as well as molar mass, and derive molar masses from a periodic table.",
+          "standard": "California HS-PS1-7 · mathematical representations of conservation of atoms and mass",
+          "source": "https://www2.cde.ca.gov/cacs/id/web/29145"
+        }
+      }
+    ]
+  }
+]

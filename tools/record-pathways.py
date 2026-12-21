@@ -23,6 +23,7 @@ source = {
     '--large-numbers':'large-numbers.json',
     '--energy':'energy.json',
     '--upper-physical':'upper-physical.json',
+    '--upper-chemistry':'upper-chemistry.json',
     '--upper-computing':'upper-secondary-computing.json',
     '--primary-physical':'primary-physical.json',
     '--primary-ecosystems':'primary-ecosystems.json',

@@ -109,3 +109,7 @@ The BSL introduction examines visual communication and regional variation. The B
 The six reading-shelf titles, their discussion prompts and the nine language editions are original to Open Lesson Studio. The short literary passages used for close reading and editorial comparison were written for these lessons. Third-party sources are linked for context; their books and illustrations have not been copied into the library.
 
 The illustrated virtual teachers and working classroom appear in the presentation. The physical home humanoid scene is concept artwork.
+
+### Upper-secondary conservation of mass
+
+England's GCSE sequence explains simulated mass changes when gases cross a measured boundary and asks learners to judge what uncertain readings can establish. California's high-school sequence uses atom tallies, surplus reactants and mole ratios to account for mass. The lessons use original paper models and invented readings. [GCSE combined science subject content](https://www.gov.uk/government/publications/gcse-combined-science) · [California HS-PS1-7](https://www2.cde.ca.gov/cacs/id/web/29145) · [Independent transfer cards](docs/evaluation/upper-secondary-chemistry.md)

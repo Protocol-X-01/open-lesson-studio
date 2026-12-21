@@ -18,7 +18,7 @@ test('All lesson recordings match the media inventory, including all 27 large-nu
   assert.equal(scripts.get('c__us-ks4-library-pickup__0').region,'us');
   assert.match(scripts.get('c__england-year4-shape-properties__1__approach_0_elena').text,/^Elena here\. /);
   assert.match(scripts.get('c__us-grade4-angle-measure__1__approach_0_robin').text,/^Robin here\. /);
-  assert.equal(keys.length,2232);
+  assert.equal(keys.length,2238);
   const science = keys.filter(key => key.startsWith('science__'));
   assert.equal(science.length,80);
   const british = 'science__seedling-height__robin__en-gb';

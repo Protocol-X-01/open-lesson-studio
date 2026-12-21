@@ -1,0 +1,27 @@
+# Conservation of mass pilot
+
+Use this sheet after learners have tried the regional chemistry sequence. Ask each learner to explain their answer before opening the worked checks. Present the probes privately and record any assistance separately from independent work. Use the later probe on another day, without showing the answer key to the learner beforehand.
+
+## England · Key Stage 4
+
+- **New setting.** A simulated solid gains 2.2 g solely by taking up material from an enclosed volume of air. A learner predicts that the solid and all the original air together gain 2.2 g. Draw the two boundaries and evaluate the prediction.
+- **Later probe.** A closed-system model reports 41.5 ± 0.2 g before and 41.1 ± 0.2 g afterwards. Can the true masses be equal under these bounds? What would you check if the two allowed intervals were separated?
+- **Worked checks.** The solid gains 2.2 g and the air loses 2.2 g. The combined change is zero. The ranges in the second probe are 41.3–41.7 g and 40.9–41.3 g. Both allow exactly 41.3 g. Separate ranges warrant checking the balance and whether all matter stayed inside the measured boundary.
+
+[GCSE combined science subject content](https://www.gov.uk/government/publications/gcse-combined-science)
+
+## California · Grades 9–12
+
+- **New setting.** A paper model uses N₂ + 3 H₂ → 2 NH₃. Show the nitrogen and hydrogen tallies. With exactly enough hydrogen, how much ammonia can 0.5 mole of N₂ produce if NH₃ has a molar mass of 17 g/mol? Show how the answer relates to the atoms on both sides.
+- **Later probe.** A different closed paper model starts with 28 g of nitrogen and 10 g of hydrogen. It consumes all the nitrogen and 6 g of hydrogen to form ammonia. A learner assigns all 38 g to ammonia. Evaluate that claim and account for the whole 38 g.
+- **Worked checks.** Both sides have two nitrogen atoms and six hydrogen atoms per equation as written. The one-to-two ratio converts 0.5 mole of N₂ to 1 mole of NH₃, which has a mass of 17 g. In the second probe, 28 + 6 = 34 g of ammonia and 10 − 6 = 4 g of hydrogen remains. These add to 38 g.
+
+[California HS-PS1-7](https://www2.cde.ca.gov/cacs/id/web/29145)
+
+## Record for a pilot
+
+For each probe, distinguish the first answer, the first reason, changes after the learner checks their reasoning, and any prompt or tool used. Ask whether the text or narration made formulas, bounds and units easy to follow. Use anonymous records with an agreed retention period. Invite an educator to check whether the work shows understanding of the standard and a family to check whether they can follow the activity independently. These probes are authored for future evaluation. Participant outcomes are pending.
+
+## Offline rehearsal
+
+Each downloadable edition passed 48 teacher-and-lesson journeys at 320 CSS pixels in Chromium, covering six lessons with all eight teachers. The browser played all six bundled lesson recordings. The tutor checks exercised wrong answers, follow-up clues, response previews, reasoning and opening the worked solution. With the notebook enabled, a separate test advanced the saved review schedule on simulated days 1, 4 and 11. These runs used automated input and file-based playback. Physical listening, microphone interactions for these lessons, Android and independent learner outcomes remain open.

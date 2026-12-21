@@ -18,12 +18,12 @@ These counts cover the full school and further study course library. A transfer 
 | Key Stage 1 | 81 | 30 | 33 | 33 | 18 | 0 | 48 |
 | Key Stage 2 | 132 | 69 | 84 | 84 | 30 | 0 | 48 |
 | Key Stage 3 | 108 | 39 | 42 | 42 | 27 | 0 | 66 |
-| GCSE / Key Stage 4 | 186 | 36 | 42 | 42 | 24 | 0 | 144 |
+| GCSE / Key Stage 4 | 192 | 42 | 48 | 48 | 24 | 0 | 144 |
 | Post-16 | 69 | 0 | 9 | 9 | 0 | 0 | 60 |
 | Adult & community | 108 | 0 | 0 | 0 | 0 | 0 | 108 |
 | Undergraduate | 81 | 0 | 0 | 0 | 0 | 0 | 81 |
 | Master’s | 81 | 0 | 0 | 0 | 0 | 0 | 81 |
-| Total | 876 | 174 | 210 | 210 | 99 | 6 | 660 |
+| Total | 882 | 180 | 216 | 216 | 99 | 6 | 660 |
 
 For shared practice, try [Count to a thousand](subjects/mathematics.md#course-ks2), [Millions, read and compared](subjects/mathematics.md#course-ks2-millions-read-and-compared), [How big is a million?](subjects/mathematics.md#course-ks2-how-big-is-a-million), [Billions, trillions and beyond](subjects/mathematics.md#course-ks3), [Standard form in calculations](subjects/mathematics.md#course-ks4), [Orders of magnitude and estimates](subjects/mathematics.md#course-ks4-orders-of-magnitude-and-estimates), [Astronomical and atomic numbers](subjects/science.md#course-post16), [Bytes to petabytes](subjects/computing.md#course-post16), [Named giants and combinatorial explosion](subjects/mathematics.md#course-post16), [Make ten and use it](subjects/mathematics.md#course-ks1), [Share one whole](subjects/mathematics.md#course-ks2-share-one-whole), [Follow water as it changes](subjects/science.md#course-ks2). These activities carry no regional standards claim.
 
@@ -514,6 +514,22 @@ Choose **Check an AI claim** in **Recover a missing weekly multiplier** to make 
 | [Build a model from cup drops](subjects/mathematics.md#course-ks3-model-a-chance-experiment-lesson-1) | [7.SP.7.b](https://www2.cde.ca.gov/cacs/id/web/509) | Build an approximate non-uniform model from a frequency tally. | Collect and compare trials using a physical cup and controlled release conditions. |
 | [List ordered spinner outcomes](subjects/mathematics.md#course-ks3-model-a-chance-experiment-lesson-2) | [7.SP.8.b](https://www2.cde.ca.gov/cacs/id/web/511) | Enumerate ordered outcomes and identify pairs in a compound event. | Draw a tree and a table for unequal spinner sizes and compare how each shows the chosen event. |
 | [Simulate a high total](subjects/mathematics.md#course-ks3-model-a-chance-experiment-lesson-3) | [7.SP.8.c](https://www2.cde.ca.gov/cacs/id/web/512) | Run independent simulated trials for a compound event and compare model and observed frequency. | Design a simulation for a different event and justify the chosen random inputs and number of trials. |
+
+## England · Science · Account for mass in a reaction
+
+| Lesson | Standard or topic | What to look for | Further practice |
+| --- | --- | --- | --- |
+| [Explain a mass gain in air](subjects/science.md#course-ks4-account-for-mass-in-a-reaction-lesson-1) | [GCSE combined science · conservation of mass and interpretation of measurements](https://www.gov.uk/government/publications/gcse-combined-science) | Use two simulated solid readings to explain oxygen uptake and account for the matching loss from air. | Practise measuring an appropriate reaction with a teacher and account for uncertainty in real readings. |
+| [Account for gas that escapes](subjects/science.md#course-ks4-account-for-mass-in-a-reaction-lesson-2) | [GCSE combined science · conservation of mass and interpretation of measurements](https://www.gov.uk/government/publications/gcse-combined-science) | Calculate an escaping gas mass and reconcile the readings with a larger boundary. | Use teacher-supervised observations to distinguish a gas transfer from other causes of a changing reading. |
+| [Judge what a balance can establish](subjects/science.md#course-ks4-account-for-mass-in-a-reaction-lesson-3) | [GCSE combined science · conservation of mass and interpretation of measurements](https://www.gov.uk/government/publications/gcse-combined-science) | Use allowed measurement ranges to distinguish a compatible result from a discrepancy that needs investigation. | Evaluate actual instrument resolution, repeats and experimental methods with a teacher. |
+
+## US · California · Science · Track atoms through a reaction
+
+| Lesson | Standard or topic | What to look for | Further practice |
+| --- | --- | --- | --- |
+| [Count atoms on both sides](subjects/science.md#course-ks4-track-atoms-through-a-reaction-lesson-1) | [California HS-PS1-7 · mathematical representations of conservation of atoms and mass](https://www2.cde.ca.gov/cacs/id/web/29145) | Tally each element and evaluate whether a simple equation represents conserved atoms. | Practise constructing balanced equations from additional simple formulas and representing them with particle diagrams. |
+| [Include reactant that remains](subjects/science.md#course-ks4-track-atoms-through-a-reaction-lesson-2) | [California HS-PS1-7 · mathematical representations of conservation of atoms and mass](https://www2.cde.ca.gov/cacs/id/web/29145) | Use a fixed reacting mass ratio to separate reacted mass, product mass and leftover reactant. | Compare other limiting-reactant models and use measurements to test when their assumptions hold. |
+| [Connect moles to grams](subjects/science.md#course-ks4-track-atoms-through-a-reaction-lesson-3) | [California HS-PS1-7 · mathematical representations of conservation of atoms and mass](https://www2.cde.ca.gov/cacs/id/web/29145) | Convert between proportional amounts and mass in different balanced reaction models and check conservation. | Interpret a mole with a particle count as well as molar mass, and derive molar masses from a periodic table. |
 
 ## England · Science · Test a circuit model
 
