@@ -230,7 +230,11 @@ with sync_playwright() as pw:
             wait_for_speech(status, start)
             print(status, flush=True)
 
+        start = len(announcements())
         page.click("#course-discuss")
+        context = "In class with Maya Discussing “Give one spot two names” region"
+        wait_for_speech(context, start)
+        print(context, flush=True)
         for question, answer in [
             ("Are 3/6 and 4/8 equal on this number line?",
              "They land at the same point. Each fraction reaches halfway along the same whole."),

@@ -64,7 +64,13 @@ with sync_playwright() as pw:
         assert page.evaluate('document.documentElement.scrollWidth') <= 320
         assert page.evaluate('studioReview.snapshot()') == before
 
+    working = page.locator('#course-response')
+    working.fill('I will count the spaces between the ticks.')
     page.locator('#course-discuss').press('Enter')
+    stage = page.locator('#school-courses + #teacher-stage')
+    expect(stage.locator('.stage-heading #tutor-source')).to_have_text('Discussing “Give one spot two names”')
+    expect(stage).to_have_accessible_name('In class with Maya Discussing “Give one spot two names”')
+    expect(page.locator('#lesson-check-return + #guided-check')).to_have_count(1)
     question = page.locator('#tutor-question')
     response = page.locator('#tutor-answer')
 
@@ -110,6 +116,20 @@ with sync_playwright() as pw:
     ask('Give me a clue: Are 3/6 and 4/8 equal?')
     expect(response).to_have_text('How could you mark both fractions from zero on two lines with the same whole?')
     assert page.evaluate('studioReview.snapshot().records') == schedule
+    page.locator('#teacher-reply').press('Escape')
+    expect(page.locator('#course-discuss')).to_be_focused()
+    expect(working).to_have_value('I will count the spaces between the ticks.')
+    expect(page.locator('.hero + #teacher-stage')).to_be_hidden()
+    page.locator('#course-discuss').press('Enter')
+    courses_summary = page.locator('#school-courses summary').first
+    courses_summary.press('Enter')
+    expect(stage).to_be_visible()
+    page.locator('#stage-close').press('Enter')
+    expect(courses_summary).to_be_focused()
+    page.locator('#open-teacher-stage').press('Enter')
+    expect(page.locator('.hero + #teacher-stage')).to_be_visible()
+    expect(page.locator('#stage-lesson #guided-check')).to_be_visible()
+    expect(page.locator('#tutor-source')).to_be_hidden()
     assert not errors, errors
-    print('Three equal-step layouts, keyboard tracing, regional recordings and the lesson-to-review path passed.')
+    print('Tracing, recording, review and separate placements for the course and guided teacher passed.')
     browser.close()

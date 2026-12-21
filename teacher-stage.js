@@ -1,6 +1,8 @@
 (() => {
   const byId = id => document.getElementById(id);
   const stage = byId('teacher-stage');
+  const guidedHero = stage.previousElementSibling;
+  const schoolCourses = byId('school-courses');
   const opener = byId('open-teacher-stage');
   const actor = byId('stage-actor');
   const motionButton = byId('stage-motion');
@@ -160,15 +162,25 @@
     byId('stage-cue').textContent = cue.cue;
   }
 
-  function showStage() {
+  function placeStage(course) {
+    const anchor = course ? schoolCourses : guidedHero;
+    if (stage.previousElementSibling !== anchor) anchor.after(stage);
+    const guidedCheck = byId('guided-check');
+    const stageLesson = byId('stage-lesson');
+    const returnLink = byId('lesson-check-return');
+    const guided = !stage.hidden && !course;
+    if (guided && guidedCheck.parentElement !== stageLesson) stageLesson.append(guidedCheck);
+    if (!guided && guidedCheck.previousElementSibling !== returnLink) returnLink.after(guidedCheck);
+    byId('check-title').textContent = guided ? 'Try it with ' + teacher.name : 'Try it yourself';
+    returnLink.textContent = 'Continue the activity with ' + teacher.name;
+    returnLink.hidden = !guided;
+  }
+
+  function showStage(course = false) {
     stage.hidden = false;
     opener.setAttribute('aria-expanded', 'true');
     opener.textContent = 'Hide teacher view';
-    byId('stage-lesson').append(byId('guided-check'));
-    byId('check-title').textContent = 'Try it with ' + teacher.name;
-    const returnLink = byId('lesson-check-return');
-    returnLink.textContent = 'Continue the activity with ' + teacher.name;
-    returnLink.hidden = false;
+    placeStage(course);
     updateGreeting();
     board(activeCue());
     byId('stage-name').focus({preventScroll:true});
@@ -177,9 +189,13 @@
     document.dispatchEvent(new Event('studio:class-open'));
   }
 
-  document.addEventListener('studio:open-class', () => {
-    if (stage.hidden) showStage();
-    else stage.scrollIntoView({block:'start'});
+  document.addEventListener('studio:open-class', event => {
+    const course = event.detail?.course;
+    if (stage.hidden) showStage(course);
+    else {
+      placeStage(course);
+      stage.scrollIntoView({block:'start'});
+    }
   });
   document.addEventListener('studio:drawing-open', () => {
     if (!stage.hidden) perform('drawing');
@@ -191,18 +207,19 @@
     byId('tutor-answer').hidden = false;
     perform(kind);
   });
-  document.addEventListener('studio:restore-board', () => board(activeCue()));
+  document.addEventListener('studio:restore-board', () => {
+    placeStage(false);
+    board(activeCue());
+  });
 
   function hideStage() {
     voice.stop();
-    const returnLink = byId('lesson-check-return');
-    returnLink.after(byId('guided-check'));
-    returnLink.hidden = true;
-    byId('check-title').textContent = 'Try it yourself';
     const origin = byId(stage.dataset.returnTo);
-    const returnTo = origin?.getClientRects().length ? origin : opener;
+    const fallback = stage.previousElementSibling === schoolCourses ? schoolCourses.querySelector('summary') : opener;
+    const returnTo = origin?.getClientRects().length && !origin.closest('details:not([open])') ? origin : fallback;
     delete stage.dataset.returnTo;
     stage.hidden = true;
+    placeStage(false);
     document.dispatchEvent(new Event('studio:class-close'));
     actor.dataset.playing = 'false';
     opener.setAttribute('aria-expanded', 'false');

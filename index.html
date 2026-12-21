@@ -1997,11 +1997,12 @@ dialog button { min-width:0; max-width:100%; overflow-wrap:anywhere }
             <button type="button" id="choose-teacher">Choose teacher</button>
           </div>
         </section>
-        <section id="teacher-stage" aria-labelledby="stage-name" hidden>
+        <section id="teacher-stage" aria-labelledby="stage-name tutor-source" hidden>
           <header class="stage-heading">
             <div>
               <span class="eyebrow">Virtual classroom</span>
               <h2 id="stage-name" tabindex="-1"></h2>
+              <p id="tutor-source" hidden></p>
               <p id="stage-greeting"></p>
               <p id="stage-introduction"></p>
             </div>
@@ -2077,7 +2078,6 @@ dialog button { min-width:0; max-width:100%; overflow-wrap:anywhere }
               <button type="button" hidden id="hear-tutor" data-read-lesson="tutor"><span aria-hidden="true">🔊</span> <span>Hear this reply</span></button>
             </div>
             <p id="tutor-speech-status" role="status"></p>
-            <p id="tutor-source" hidden></p>
             <p id="teacher-review-note" role="status"></p>
             <form id="tutor-form">
               <label for="tutor-question" id="teacher-question-label">Your question</label>
@@ -15794,7 +15794,6 @@ const studioBoard = (() => {
   }
   function open(source, input = '') {
     reset();
-    send('open-class');
     context = source;
     answer.dataset.course = source?.subject?.split('/')[1] || '';
     window.studioLocale.markLanguage(stage, window.studioLocale.englishVoice(answer.dataset.course));
@@ -15806,6 +15805,7 @@ const studioBoard = (() => {
     question.value = input;
     id('tutor-source').hidden = !source;
     id('tutor-source').textContent = source ? 'Discussing “' + source.title + '”' : '';
+    send('open-class',{course:!input && Boolean(source?.subject.startsWith('course/'))});
     if (source) {
       id('stage-lesson').hidden = id('stage-greeting').hidden = true;
       originalProblem();
@@ -16649,6 +16649,8 @@ const studioTeacherArt = (() => {
 (() => {
   const byId = id => document.getElementById(id);
   const stage = byId('teacher-stage');
+  const guidedHero = stage.previousElementSibling;
+  const schoolCourses = byId('school-courses');
   const opener = byId('open-teacher-stage');
   const actor = byId('stage-actor');
   const motionButton = byId('stage-motion');
@@ -16808,15 +16810,25 @@ const studioTeacherArt = (() => {
     byId('stage-cue').textContent = cue.cue;
   }
 
-  function showStage() {
+  function placeStage(course) {
+    const anchor = course ? schoolCourses : guidedHero;
+    if (stage.previousElementSibling !== anchor) anchor.after(stage);
+    const guidedCheck = byId('guided-check');
+    const stageLesson = byId('stage-lesson');
+    const returnLink = byId('lesson-check-return');
+    const guided = !stage.hidden && !course;
+    if (guided && guidedCheck.parentElement !== stageLesson) stageLesson.append(guidedCheck);
+    if (!guided && guidedCheck.previousElementSibling !== returnLink) returnLink.after(guidedCheck);
+    byId('check-title').textContent = guided ? 'Try it with ' + teacher.name : 'Try it yourself';
+    returnLink.textContent = 'Continue the activity with ' + teacher.name;
+    returnLink.hidden = !guided;
+  }
+
+  function showStage(course = false) {
     stage.hidden = false;
     opener.setAttribute('aria-expanded', 'true');
     opener.textContent = 'Hide teacher view';
-    byId('stage-lesson').append(byId('guided-check'));
-    byId('check-title').textContent = 'Try it with ' + teacher.name;
-    const returnLink = byId('lesson-check-return');
-    returnLink.textContent = 'Continue the activity with ' + teacher.name;
-    returnLink.hidden = false;
+    placeStage(course);
     updateGreeting();
     board(activeCue());
     byId('stage-name').focus({preventScroll:true});
@@ -16825,9 +16837,13 @@ const studioTeacherArt = (() => {
     document.dispatchEvent(new Event('studio:class-open'));
   }
 
-  document.addEventListener('studio:open-class', () => {
-    if (stage.hidden) showStage();
-    else stage.scrollIntoView({block:'start'});
+  document.addEventListener('studio:open-class', event => {
+    const course = event.detail?.course;
+    if (stage.hidden) showStage(course);
+    else {
+      placeStage(course);
+      stage.scrollIntoView({block:'start'});
+    }
   });
   document.addEventListener('studio:drawing-open', () => {
     if (!stage.hidden) perform('drawing');
@@ -16839,18 +16855,19 @@ const studioTeacherArt = (() => {
     byId('tutor-answer').hidden = false;
     perform(kind);
   });
-  document.addEventListener('studio:restore-board', () => board(activeCue()));
+  document.addEventListener('studio:restore-board', () => {
+    placeStage(false);
+    board(activeCue());
+  });
 
   function hideStage() {
     voice.stop();
-    const returnLink = byId('lesson-check-return');
-    returnLink.after(byId('guided-check'));
-    returnLink.hidden = true;
-    byId('check-title').textContent = 'Try it yourself';
     const origin = byId(stage.dataset.returnTo);
-    const returnTo = origin?.getClientRects().length ? origin : opener;
+    const fallback = stage.previousElementSibling === schoolCourses ? schoolCourses.querySelector('summary') : opener;
+    const returnTo = origin?.getClientRects().length && !origin.closest('details:not([open])') ? origin : fallback;
     delete stage.dataset.returnTo;
     stage.hidden = true;
+    placeStage(false);
     document.dispatchEvent(new Event('studio:class-close'));
     actor.dataset.playing = 'false';
     opener.setAttribute('aria-expanded', 'false');

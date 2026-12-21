@@ -18,6 +18,8 @@ Both extracted downloads passed touch tracing, all three recordings and the teac
 
 The Android rehearsal exposed a dark number line on the teacher’s green board. The browser regression test reproduced contrast as low as 1.38:1 after tracing a marker. The board now uses its light foreground for the line and labels, with thicker ticks and underlined labels for traced steps. The measured minimum on the board is 8.45:1. [Android rehearsal](android/fraction-lines-30a11ce.md)
 
+Opening a teacher from a school course places the conversation directly below the course. The classroom header names the specific lesson, for example **Give one spot two names**, and the screen-reader region includes that lesson name. Closing the classroom returns keyboard focus to its launcher. If the learner has collapsed the course, focus returns to the course summary. The fraction journey checks that both actions retain the course notes and that the guided lesson can still open its own teacher view.
+
 ## Local tutor replay
 
 Sixteen synthetic questions were replayed through the spoken classroom API using local Qwen 2.5 1.5B Q4_K_M. The `ac56370` run returned three generic fallback hints and five generic self-check prompts in place of direct fraction comparisons. On a question about halves of 8-inch and 12-inch strips, the model gave the correct measurements and then incorrectly said one strip was half the length of the other. [Ollama runtime](https://github.com/ollama/ollama/releases/tag/v0.34.0) · [llama.cpp CPU runner](https://github.com/ggml-org/llama.cpp/releases/tag/b13304)

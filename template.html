@@ -98,11 +98,12 @@
             <button type="button" id="choose-teacher">Choose teacher</button>
           </div>
         </section>
-        <section id="teacher-stage" aria-labelledby="stage-name" hidden>
+        <section id="teacher-stage" aria-labelledby="stage-name tutor-source" hidden>
           <header class="stage-heading">
             <div>
               <span class="eyebrow">Virtual classroom</span>
               <h2 id="stage-name" tabindex="-1"></h2>
+              <p id="tutor-source" hidden></p>
               <p id="stage-greeting"></p>
               <p id="stage-introduction"></p>
             </div>
@@ -178,7 +179,6 @@
               <button type="button" hidden id="hear-tutor" data-read-lesson="tutor"><span aria-hidden="true">🔊</span> <span>Hear this reply</span></button>
             </div>
             <p id="tutor-speech-status" role="status"></p>
-            <p id="tutor-source" hidden></p>
             <p id="teacher-review-note" role="status"></p>
             <form id="tutor-form">
               <label for="tutor-question" id="teacher-question-label">Your question</label>

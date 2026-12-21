@@ -506,7 +506,8 @@ with sync_playwright() as pw:
     activate('#open-teacher-stage')
     tab_to('#tutor-question')
     page.keyboard.type('How does a rainbow form?')
-    activate('#ask-tutor')
+    with page.expect_request(lambda request: request.method == 'POST' and request.url.endswith('/api/tutor')):
+        activate('#ask-tutor')
     page.wait_for_selector('#cancel-tutor:focus', timeout=4000)
     expect_focus('#cancel-tutor')
     assert pending

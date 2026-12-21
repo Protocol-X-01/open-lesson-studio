@@ -2305,7 +2305,6 @@
   }
   function open(source, input = '') {
     reset();
-    send('open-class');
     context = source;
     answer.dataset.course = source?.subject?.split('/')[1] || '';
     window.studioLocale.markLanguage(stage, window.studioLocale.englishVoice(answer.dataset.course));
@@ -2317,6 +2316,7 @@
     question.value = input;
     id('tutor-source').hidden = !source;
     id('tutor-source').textContent = source ? 'Discussing “' + source.title + '”' : '';
+    send('open-class',{course:!input && Boolean(source?.subject.startsWith('course/'))});
     if (source) {
       id('stage-lesson').hidden = id('stage-greeting').hidden = true;
       originalProblem();
