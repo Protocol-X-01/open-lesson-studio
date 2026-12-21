@@ -184,6 +184,8 @@ Ask **How many square centimetres are in 0.25 square metres?** under **Ask a stu
 
 Choose **Ask my teacher** and submit the question. **Try a similar calculation** changes a number and waits for your attempt. For the new area, include your unit, for example `cm²` or `square centimeters`. If you get stuck, ask for a clue before comparing the working. Choose **Ask another question** to leave the exercise.
 
+If you send a tentative reply such as “I think it is 20 cm²” or ask about two possible answers, your reply stays in the result field and the teacher gives you a clue. Edit it to one result when you’re ready to check. In the spoken classroom, **Add to reply** copies your words for editing. Press **Ask** separately to use them.
+
 The offline calculator understands one complete English calculation at a time. Examples include `(5 + 3) × 4`, `1/3 + 1/6`, `12.5% of 96`, `3.5 feet in inches`, `1 m³ in litres`, `1.75 hours to minutes` and `Is 5 + 3 × 4 equal to 20?`. Use a decimal point. You can use number words from zero to twenty. Fractions can appear when a decimal would repeat or require more than twelve places. For a fraction in a practice answer, write it as `2/3`.
 
 Word problems, algebra, mixed units such as feet plus inches and ambiguous units such as gallons need further interpretation. The **Calculation** label identifies the built-in checker. For other replies, compare with a reliable source and explain your reasoning to another person.

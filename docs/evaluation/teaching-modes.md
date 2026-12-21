@@ -72,3 +72,16 @@ All 250 Node tests passed. Both exact browser downloads passed keyboard recovery
 | --- | --- |
 | `Open-Lesson-Studio-offline.zip` | `5ef52226056be1d18fecf6776d7a98a51179c1e89124c1d6343a58c9899cac39` |
 | `Spoken-Classroom.zip` | `d10a4d3e37194b181318f6a024a05ba3eefe5aec8ebd8a9c58129cb0e6871102` |
+
+## Tentative replies in calculator practice
+
+At `5de9233`, a question such as “22500 cm²?” or a tentative result such as “I think it is 22500 cm²” immediately revealed the worked area conversion. The exact check likewise accepted tentative forms of equivalent fractions and negative numbers.
+
+At `1bbe454`, questions and unresolved choices keep the current problem, clue controls and editable result. A clue beside the result says what to check before making a choice. “Why?” offers a clue and **Show the working** opens the explanation. A definite answer in the requested unit or an equivalent fraction still gets checked. Using the clue leaves the saved review schedule unchanged.
+
+All 250 Node tests passed. The two browser downloads reproduced byte for byte, kept all 2,232 MP3 recordings and passed keyboard recovery. Orca read the clue when focus returned to the result. In a loopback test of the exact spoken ZIP, a controlled transcription stayed editable and needed **Add to reply** and a separate **Ask**. The tentative reply kept the exercise open. A revised, explicit result opened the worked explanation. These checks cover the packaged interaction and a controlled transcript. Physical speech and learning outcomes remain open. [Keyboard check](../../tools/check-quantities.py)
+
+| Browser download | SHA-256 |
+| --- | --- |
+| `Open-Lesson-Studio-offline.zip` | `afdf44dbd6b8327f107339ac4e7dfc4fbbb4211ae200430079e2db807ecb2436` |
+| `Spoken-Classroom.zip` | `78f62831c08f2bc3508484369e88c182a4b6fa075b03d3415f0ab023efba65b0` |
