@@ -1,5 +1,7 @@
 # Android rehearsals
 
+The `d47ecda` rehearsal reproduces both unsigned packages and checks the regional chemistry dialogue, two teacher recordings and a scheduled transfer on offline 16 KB Android. [Chemistry dialogue on Android](chemistry-d47ecda.md)
+
 The `010cdf3` rehearsal reproduces the unsigned Android packages and checks that tentative answers stay editable in the England money and California ribbon exercises. [Tentative transfer answers on Android](transfer-drafts-010cdf3.md)
 
 The `a359717` rehearsal reproduces the unsigned Android packages and checks guided circuit and momentum reviews after restarting the installed app. It also records Robin’s story playback on a physical Android phone in Chrome. [Guided physics reviews and story playback](physics-reviews-a359717.md)

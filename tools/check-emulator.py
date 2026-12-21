@@ -104,6 +104,8 @@ parser.add_argument('--energy', choices=['england','us'],
                     help='Check a thermal model and practical readings on a fresh offline emulator')
 parser.add_argument('--upper-physical', choices=['england','us'],
                     help='Try England circuits or California momentum on a fresh offline emulator')
+parser.add_argument('--upper-chemistry', choices=['england','us'],
+                    help='Try the regional chemistry inquiry, paired teachers and fresh practice offline')
 parser.add_argument('--physics-workbook', action='store_true',
                     help='With --upper-physical, open the regional workbook after the lesson')
 parser.add_argument('--physics-investigation', action='store_true',
@@ -138,7 +140,7 @@ if args.greeting and any(value for key,value in vars(args).items() if key not in
 classroom_test = (args.stage_chart or args.primary_reading or args.primary_science or args.first_science or args.primary_investigation or
                   args.measurement_model or args.teacher_comparison or args.evidence_teacher_comparison or args.matter_teacher_comparison or
                   args.secondary_maths or args.offline_reply_sources or args.everyday_comparisons or args.secondary_computing or args.science_inquiry or
-                  args.science_coaching or args.number_reasoning or args.explained_choice or args.fractions or args.energy or args.upper_physical or
+                  args.science_coaching or args.number_reasoning or args.explained_choice or args.fractions or args.energy or args.upper_physical or args.upper_chemistry or
                   args.matter_workbook or args.fraction_lines or args.transfer_drafts)
 if args.stage_chart and any(value for key,value in vars(args).items() if key not in ('device','stage_chart')):
     parser.error('Run chart staging on its own')
@@ -222,6 +224,9 @@ if args.upper_physical and any(value for key,value in vars(args).items()
                                if key not in ('device','upper_physical','physics_workbook','physics_investigation',
                                               'workbook_with_answers','stage_circuit_reader')):
     parser.error('Run upper-secondary physics on its own')
+if args.upper_chemistry and any(value for key,value in vars(args).items()
+                               if key not in ('device','upper_chemistry')):
+    parser.error('Run upper-secondary chemistry on its own')
 if args.physics_workbook and not args.upper_physical:
     parser.error('--physics-workbook requires --upper-physical')
 if args.physics_investigation and not args.upper_physical:
@@ -630,7 +635,7 @@ def secondary_classroom():
         expect('higher pitch')
         print('Offline uncertainty, comparison, teacher clue and worked correction passed',flush=True)
         return
-    if args.primary_science or args.first_science or args.transfer_drafts:
+    if args.primary_science or args.first_science or args.transfer_drafts or args.upper_chemistry:
         press('Review my learning')
         press('review-opt-in')
     press('school-courses')
@@ -681,6 +686,79 @@ def secondary_classroom():
         nodes = reveal(nodes,'teacher-review-note')
         expect('A review of this skill is planned for')
         print('An explicit result and method planned a review.',flush=True)
+        return
+    if args.upper_chemistry:
+        root = Path(__file__).resolve().parents[1]
+        courses = json.loads((root/'courses/upper-chemistry.json').read_text())
+        course = next(course for course in courses if course['path'] == args.upper_chemistry)
+        england = course['path'] == 'england'
+        index = 1 if england else 2
+        lesson = course['lessons'][index]
+        coach = lesson['coach']
+        method = coach['method']
+        topic = lesson['inquiries'][0]
+        step = topic['practice'][0]
+        press('course-path')
+        press('England · National Curriculum' if england else 'US · California standards')
+        press('course-stage')
+        press(course['year'])
+        press('course-subject')
+        press('Science')
+        press('course-picker')
+        press(course['title'])
+        press(f"{index+1}. {lesson['title']}")
+        press('course-discuss')
+        press('Check my method')
+        choices = method_choices(method,method['answer'])
+        ask('What happens to the mass of gas that leaves the container' if england
+            else 'Why use the balanced equation before converting to grams')
+        expect(topic['first'])
+        require(not heard(nodes,coach['worked']),'Inquiry revealed the assigned solution')
+        press('Compare with Daniel')
+        nodes = reveal(nodes,'stage-board-label',up=True)
+        expect(topic['approaches']['Maya'])
+        expect(topic['approaches']['Daniel'])
+        pid = shell('pidof',APP)
+        nodes, _, _ = play_comparison(nodes,course['id'],index,0,pid)
+        press('Back to the explanation')
+        press('Show me another way')
+        press('Show me another way')
+        press('Try it with numbers')
+        value = str(step['answer'])+' grams'
+        draft = 'Could it be '+value
+        nodes = enter(reveal(nodes,'tutor-question'),draft)
+        if 'mInputShown=true' in shell('dumpsys','input_method'):
+            shell('input','keyevent','BACK')
+            sleep(.5)
+            nodes = read()
+        nodes = reveal(nodes,'tutor-question')
+        require(control(nodes,'tutor-question')['text'] == draft,'The tentative reply changed')
+        nodes = reveal(nodes,'tutor-status')
+        expect('Share one value')
+        require(not heard(nodes,step['worked']),'A tentative reply revealed the working')
+        mistake, clue = next(iter(step['retry'].items()))
+        nodes = enter(reveal(nodes,'tutor-question'),mistake+' grams',replace=True)
+        nodes = reveal(nodes,'stage-board-label',up=True)
+        expect(clue)
+        require(not heard(nodes,step['worked']),'The retry revealed the working')
+        ask(value)
+        expect(step['worked'])
+        require(not heard(nodes,'A review of this skill is planned'), 'Optional practice scheduled a review')
+        press('Back to my question')
+        expect(method['prompt'])
+        require(method_choices(method,choices[0]) == choices,'Inquiry changed the method choices')
+        print('Typed inquiry, paired teacher playback, editable draft, correction and choice order passed.',flush=True)
+        press(method['answer'])
+        press('New problem')
+        expect(coach['transfer'])
+        require(not heard(nodes,coach['worked']),'Transfer revealed the working')
+        ask(coach['transferAnswers'][0])
+        expect(coach['transferMethod']['prompt'])
+        press(coach['transferMethod']['answer'])
+        nodes = reveal(nodes,'teacher-review-note')
+        expect('A review of this skill is planned for')
+        require(shell('pidof',APP) == pid,'Classroom process changed during the check')
+        print('A definite transfer result and method planned a review in the same installed session.',flush=True)
         return
     if args.upper_physical:
         root = Path(__file__).resolve().parents[1]
