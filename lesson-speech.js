@@ -10,6 +10,7 @@
   const dialog = id('spoken-answer-dialog');
   const draft = id('spoken-draft');
   const status = id('spoken-status');
+  const storyPause = id('story-pause');
   const local = ['127.0.0.1', 'localhost', '[::1]'].includes(location.hostname) && /^https?:$/.test(location.protocol);
   const packaged = location.hostname === 'tauri.localhost' || location.protocol === 'tauri:';
   const nativeVoice = packaged ? window.studioNativeVoice : undefined;
@@ -229,6 +230,13 @@
     const session = playing;
     playing = null;
     session.abort.abort();
+    if (session.story) {
+      session.story.release?.();
+      if (document.activeElement === storyPause) session.button.focus();
+      storyPause.hidden = true;
+      storyPause.removeAttribute('aria-disabled');
+      storyPause.textContent = 'Pause reading';
+    }
     if (session.source) { try { session.source.stop(); } catch {} }
     session.context?.close().catch(() => {});
     if (session.device) window.speechSynthesis?.cancel();
@@ -244,6 +252,42 @@
     }
     session.output.textContent = '';
   }
+  storyPause.addEventListener('click', async () => {
+    const session = playing;
+    const story = session?.story;
+    if (!story || storyPause.getAttribute('aria-disabled') === 'true') return;
+    storyPause.setAttribute('aria-disabled','true');
+    const resuming = Boolean(story.release);
+    try {
+      if (resuming) {
+        if (session.media) {
+          if (!session.media.ended) await session.media.play();
+        } else await session.context.resume();
+        if (playing !== session) return;
+        story.release();
+        story.release = null;
+        storyPause.textContent = 'Pause reading';
+        session.output.textContent = story.reading;
+      } else {
+        story.wait = new Promise(resolve => { story.release = resolve; });
+        if (session.media) session.media.pause();
+        else await session.context.suspend();
+        if (playing !== session) return;
+        storyPause.textContent = 'Resume reading';
+        session.output.textContent = 'Reading paused.';
+      }
+    } catch {
+      if (playing !== session) return;
+      if (!resuming) {
+        story.release();
+        story.release = null;
+      }
+      session.output.textContent = resuming ? 'Could not resume. Try again or read along on screen.' :
+        'Could not pause. You can still stop listening.';
+    } finally {
+      if (playing === session) storyPause.removeAttribute('aria-disabled');
+    }
+  });
   // Sample actual output energy, including the pauses between spoken words.
   function animateVoice(session, analyser) {
     const actor = id('stage-actor');
@@ -462,6 +506,7 @@
     if (!useMedia && !AudioPlayer) { output.textContent = 'This browser cannot play classroom audio.'; return; }
     ownAudio();
     const session = {scope, button, output, voiceLocale, abort:new AbortController(), context:null, source:null};
+    if (scope === 'story' && recordings.length && button) session.story = {};
     playing = session;
     try {
       if (!useMedia) {
@@ -473,6 +518,9 @@
       output.textContent = 'Getting ' + teacher + ' ready…';
       const passages = recordings.length ? recordings : chunks(parts).map(text => ({text,teacher}));
       for (const [position, passage] of passages.entries()) {
+        if (session.story?.release) await session.story.wait;
+        if (playing !== session) return;
+        if (session.story) storyPause.setAttribute('aria-disabled','true');
         const {url = '', node} = passage;
         session.speaking?.removeAttribute('data-speaking');
         const status = node ? passage.teacher + ' is reading aloud.' :
@@ -482,6 +530,11 @@
           session.speaking = node;
           node?.setAttribute('data-speaking','');
           if (output.textContent !== status) output.textContent = status;
+          if (session.story) {
+            session.story.reading = status;
+            storyPause.hidden = false;
+            storyPause.removeAttribute('aria-disabled');
+          }
         };
         if (useMedia) {
           await playMediaRecording(session,url,announce);

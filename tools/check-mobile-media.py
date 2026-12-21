@@ -69,6 +69,33 @@ def advance_recording(page, offset, suffix):
     page.evaluate('lastMedia.playbackRate = 4')
 
 
+def check_story_pause(page, read, start, track):
+    pause = page.locator('#story-pause')
+    status = page.locator('#story-speech-status')
+    expect(pause).to_be_hidden()
+    read.tap()
+    page.wait_for_function("""track => window.lastMedia?.currentSrc.endsWith(track)
+      && !lastMedia.paused && lastMedia.currentTime >= 0.15""",arg=track)
+    assert pause.bounding_box()['height'] >= 44
+    pause.tap()
+    expect(pause).to_have_text('Resume reading')
+    expect(status).to_have_text('Reading paused.')
+    expect(page.locator('#story-reader [data-speaking]')).to_have_count(1)
+    mark = page.evaluate('lastMedia.currentTime')
+    assert page.evaluate('lastMedia.paused')
+    pause.tap()
+    expect(pause).to_have_text('Pause reading')
+    page.wait_for_function('mark => !lastMedia.paused && lastMedia.currentTime > mark',arg=mark)
+    assert page.evaluate('lastMedia.currentSrc').endswith(track)
+    pause.tap()
+    expect(pause).to_have_text('Resume reading')
+    start.select_option('0')
+    expect(pause).to_be_hidden()
+    expect(read).to_have_attribute('aria-pressed','false')
+    assert page.evaluate('lastMedia.paused')
+    expect(page.locator('#story-reader [data-speaking]')).to_have_count(0)
+
+
 def check_stories(page, locale):
     open_section(page,'reading-shelf')
     family = page.locator('#family-mode')
@@ -108,11 +135,7 @@ def check_stories(page, locale):
         f'story__pocket-for-a-pea__part-{last}__{toward}.mp3',
         f'story__pocket-for-a-pea__question__{toward}.mp3',
     ]
-    read.tap()
-    expect(read).to_have_attribute('aria-pressed','true')
-    start.select_option('0')
-    expect(read).to_have_attribute('aria-pressed','false')
-    expect(page.locator('#story-reader [data-speaking]')).to_have_count(0)
+    check_story_pause(page,read,start,f'story__pocket-for-a-pea__part-{last}__{toward}.mp3')
     family.check()
     expect(start).to_be_hidden()
     expect(page.locator('#story-body p')).to_have_count(1)
@@ -265,6 +288,7 @@ def check_geometry(page):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('page',help='An extracted classroom HTML file or an HTTP preview URL')
+    parser.add_argument('--chromium-only',action='store_true',help='Run the Android tablet viewport without WebKit')
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument('--stories',action='store_true',help='Also check the recorded English stories')
     mode.add_argument('--fraction-lines',action='store_true',help='Check the California fraction course instead')
@@ -273,14 +297,15 @@ def main():
     offline = not args.page.startswith(('http://','https://'))
     url = Path(args.page).resolve().as_uri() if offline else args.page
     with sync_playwright() as pw:
-        webkit = pw.webkit.launch(env={**os.environ,'GST_AUDIO_SINK':'fakesink'})
         chromium = pw.chromium.launch(executable_path=shutil.which('chromium'),args=['--mute-audio'])
-        profiles = [(webkit,'iPhone 15',pw.devices['iPhone 15']),
-                    (webkit,'iPhone 15 landscape',pw.devices['iPhone 15 landscape']),
-                    (webkit,'iPad Mini',pw.devices['iPad Mini']),
-                    (webkit,'iPad Pro 11 landscape',pw.devices['iPad Pro 11 landscape']),
-                    (chromium,'Android tablet',dict(viewport={'width':800,'height':1280},
-                                                  is_mobile=True,has_touch=True))]
+        profiles = []
+        if not args.chromium_only:
+            webkit = pw.webkit.launch(env={**os.environ,'GST_AUDIO_SINK':'fakesink'})
+            profiles.extend((webkit,name,pw.devices[name]) for name in (
+                'iPhone 15','iPhone 15 landscape','iPad Mini','iPad Pro 11 landscape'
+            ))
+        profiles.append((chromium,'Android tablet',dict(viewport={'width':800,'height':1280},
+                                                       is_mobile=True,has_touch=True)))
         for browser,name,device in profiles:
             context = browser.new_context(**device,offline=offline)
             page = context.new_page()
