@@ -16,14 +16,14 @@ These counts cover the full school and further study course library. A transfer 
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Early years | 30 | 0 | 0 | 0 | 0 | 6 | 24 |
 | Key Stage 1 | 81 | 30 | 33 | 33 | 18 | 0 | 48 |
-| Key Stage 2 | 111 | 48 | 63 | 63 | 30 | 0 | 48 |
+| Key Stage 2 | 114 | 51 | 66 | 66 | 30 | 0 | 48 |
 | Key Stage 3 | 108 | 39 | 42 | 42 | 27 | 0 | 66 |
 | GCSE / Key Stage 4 | 186 | 36 | 42 | 42 | 18 | 0 | 144 |
 | Post-16 | 69 | 0 | 9 | 9 | 0 | 0 | 60 |
 | Adult & community | 108 | 0 | 0 | 0 | 0 | 0 | 108 |
 | Undergraduate | 81 | 0 | 0 | 0 | 0 | 0 | 81 |
 | Master’s | 81 | 0 | 0 | 0 | 0 | 0 | 81 |
-| Total | 855 | 153 | 189 | 189 | 93 | 6 | 660 |
+| Total | 858 | 156 | 192 | 192 | 93 | 6 | 660 |
 
 For shared practice, try [Count to a thousand](subjects/mathematics.md#course-ks2), [Millions, read and compared](subjects/mathematics.md#course-ks2-millions-read-and-compared), [How big is a million?](subjects/mathematics.md#course-ks2-how-big-is-a-million), [Billions, trillions and beyond](subjects/mathematics.md#course-ks3), [Standard form in calculations](subjects/mathematics.md#course-ks4), [Orders of magnitude and estimates](subjects/mathematics.md#course-ks4-orders-of-magnitude-and-estimates), [Astronomical and atomic numbers](subjects/science.md#course-post16), [Bytes to petabytes](subjects/computing.md#course-post16), [Named giants and combinatorial explosion](subjects/mathematics.md#course-post16), [Make ten and use it](subjects/mathematics.md#course-ks1), [Share one whole](subjects/mathematics.md#course-ks2-share-one-whole), [Follow water as it changes](subjects/science.md#course-ks2). These activities carry no regional standards claim.
 
@@ -410,6 +410,14 @@ Choose **Check an AI claim** in **Recover a missing weekly multiplier** to make 
 | [Cover a panel with unit squares](subjects/mathematics.md#course-ks2-tile-a-community-art-room-lesson-1) | [3.MD.6 · count unit squares](https://www2.cde.ca.gov/cacs/id/web/357) | Count covered cells once and record square units. | Use square inches, square centimeters and improvised units to measure real surfaces. |
 | [Tile the room in rows](subjects/mathematics.md#course-ks2-tile-a-community-art-room-lesson-2) | [3.MD.7.b · multiply side lengths](https://www2.cde.ca.gov/cacs/id/web/359) | Use equal rows to interpret multiplication as an area count. | Compare rectangles with the same perimeter and different areas, and reverse the calculation to find a missing side. |
 | [Split an L-shaped floor](subjects/mathematics.md#course-ks2-tile-a-community-art-room-lesson-3) | [3.MD.7.d · add areas of non-overlapping rectangles](https://www2.cde.ca.gov/cacs/id/web/361) | Partition a rectilinear surface and justify why adding the rectangular areas counts it once. | Find two different decompositions of a more complex floor plan and compare the totals. |
+
+## US · California · Mathematics · Mark a park trail
+
+| Lesson | Standard or topic | What to look for | Further practice |
+| --- | --- | --- | --- |
+| [Make equal steps](subjects/mathematics.md#course-ks2-mark-a-park-trail-lesson-1) | [3.NF.2.a](https://www2.cde.ca.gov/cacs/id/web/345) | Partition one interval into equal steps and locate the first endpoint. | Construct equally spaced marks on a blank line and justify the spacing. |
+| [Locate a trail marker](subjects/mathematics.md#course-ks2-mark-a-park-trail-lesson-2) | [3.NF.2.b](https://www2.cde.ca.gov/cacs/id/web/346) | Start at zero and count a specified number of unit-fraction steps to an endpoint. | Draw a fresh line with only its endpoints and locate a fraction without provided ticks. |
+| [Give one spot two names](subjects/mathematics.md#course-ks2-mark-a-park-trail-lesson-3) | [3.NF.3.a](https://www2.cde.ca.gov/cacs/id/web/347) | Explain two names for the same position on one 0-to-1 interval. | Generate additional equivalent pairs and place them together on a blank line. |
 
 ## England · Science · Explore life under a hedge
 

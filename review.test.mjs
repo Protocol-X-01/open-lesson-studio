@@ -344,7 +344,7 @@ test('each review has a distinct prompt and a clue that avoids the literal answe
       }
     }
   }
-  assert.equal(prompts.size,918);
+  assert.equal(prompts.size,936);
 });
 
 test('recent difficulty shortens a long interval without hiding an imminent or overdue review', () => {
@@ -435,7 +435,7 @@ test('each delayed misconception gets a distinct follow-up before the worked exp
       }
     }
   }
-  assert.equal(probes.size,585);
+  assert.equal(probes.size,594);
 });
 
 test('review explanations require an unambiguous complete claim', async () => {
@@ -456,7 +456,7 @@ test('review explanations require an unambiguous complete claim', async () => {
       assert.equal(reasonMatch(r,r.answer+' or '+r.alternative,subject),null);
     }
   }
-  assert.equal(count,2075);
+  assert.equal(count,2111);
   assert.equal(reasonMatch({answer:'A',alternative:'B',wording:{alternative:['a']}},'A'),null);
 });
 
@@ -688,7 +688,7 @@ for (const [subject,expected] of [
   ['English',{england:54,us:54}],
   ['Science',{england:72,us:72,shared:18}],
   ['Computing',{england:27,us:27,shared:9}],
-  ['Mathematics',{england:90,us:81,shared:81}],
+  ['Mathematics',{england:90,us:90,shared:81}],
 ]) test(subject+' reviews give each distractor a different question without quoting the key', async () => {
   const {readLibrary} = await import('./library-data.mjs');
   const paths = new Map();

@@ -18,6 +18,7 @@
 - [US · California · Grade 5 · Pack a community food pantry](#course-ks2-grade-5-pack-a-community-food-pantry)
 - [England · Plan a paper gallery](#course-ks2-plan-a-paper-gallery)
 - [US · California · Tile a community art room](#course-ks2-tile-a-community-art-room)
+- [US · California · Mark a park trail](#course-ks2-mark-a-park-trail)
 - [Key Stage 3 · Billions, trillions and beyond](#course-ks3)
 - [Key Stage 3 · From a pattern to a rule](#course-ks3-from-a-pattern-to-a-rule)
 - [England · Key Stage 3 · Plan a scale map](#course-ks3-key-stage-3-plan-a-scale-map)
@@ -3278,6 +3279,290 @@ How could a partner check a different cut of the booth plan?
 Add the two new areas and check every cell is included once
 
 A different valid cut partitions the same surface and preserves the total.
+
+</details>
+
+<a name="course-ks2-mark-a-park-trail"></a>
+## US · California · Mark a park trail
+
+3.NF.2.a–b and 3.NF.3.a · fractions on a number line
+
+<a name="course-ks2-mark-a-park-trail-lesson-1"></a>
+### 1. Make equal steps
+
+For a map of the riverside trail, let 0 be the entrance and 1 be the end of one whole trail. On a practice strip with two equal jumps, the first jump ends at one half. On the trail map with four equal jumps, each jump is one fourth. Count the spaces you cross from 0 to find a landing.
+
+A number line from 0 to 1 with 4 equal steps.
+
+| Equal steps from 0 | Marker |
+| --- | --- |
+| 0 | 0 |
+| 1 | A |
+| 2 | B |
+| 3 | C |
+| 4 | 1 |
+
+In the classroom, choose **Trace to** followed by a marker. On paper, draw a line from 0 to 1 and put one tick per row. Leave the same space between each pair of ticks. Start at 0 and count the spaces up to the marker.
+
+**Try it**
+
+Use the line to find the first quarter of the trail. Which marker names the end of one equal step from 0?
+
+- Marker A
+- Marker B
+- Marker C
+
+<details>
+<summary>Give me a hint</summary>
+
+Point to 0 first. Where does the first gap end?
+
+</details>
+
+<details>
+<summary>Why do I count the spaces instead of the marks?</summary>
+
+Place a finger at zero. Have you traveled any distance before your finger moves?
+
+The marks are boundaries. Each jump is the distance between two marks, so count the gaps you cross.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Marker A. Start at 0. The first jump ends at A. It covers one of four equal intervals.
+
+</details>
+
+**Explain your thinking**
+
+Use a spare strip to show a partner why you count spaces between marks.
+
+**Try it in a new situation**
+
+A game counter travels one jump on a line split into six equal jumps from 0 to 1. What fraction of the line has it traveled?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+One jump is one of six equal lengths, so the counter has traveled one sixth of the line.
+
+</details>
+
+What does the whole mean for the game counter?
+
+- The distance of its first jump
+- The full distance from 0 to 1
+
+<details>
+<summary>Check this step</summary>
+
+The full distance from 0 to 1
+
+The full distance is the unit being partitioned.
+
+</details>
+
+How could a friend check that one jump is a fair fraction of the line?
+
+- Count only the inside marks on the line
+- Repeat the same jump until it reaches 1
+
+<details>
+<summary>Check this step</summary>
+
+Repeat the same jump until it reaches 1
+
+Repeating equal lengths checks the partition against the original whole.
+
+</details>
+
+<a name="course-ks2-mark-a-park-trail-lesson-2"></a>
+### 2. Locate a trail marker
+
+A different trail uses six equal jumps from 0 to 1. Every jump is one sixth. To locate 5/6, take five jumps of 1/6, starting at 0. The fraction is the spot where the fifth jump ends.
+
+A number line from 0 to 1 with 6 equal steps.
+
+| Equal steps from 0 | Marker |
+| --- | --- |
+| 0 | 0 |
+| 1 | — |
+| 2 | S |
+| 3 | — |
+| 4 | T |
+| 5 | U |
+| 6 | 1 |
+
+In the classroom, choose **Trace to** followed by a marker. On paper, draw a line from 0 to 1 and put one tick per row. Leave the same space between each pair of ticks. Start at 0 and count the spaces up to the marker.
+
+**Try it**
+
+Use the trail line to locate 4/6. Which marker is four equal jumps from 0?
+
+- Marker S
+- Marker T
+- Marker U
+
+<details>
+<summary>Give me a hint</summary>
+
+How many jumps does the top number tell you to make?
+
+</details>
+
+<details>
+<summary>Why does the top number count jumps?</summary>
+
+Trace forward in equal jumps. Which mark did you reach on the last jump?
+
+The numerator counts how many equal lengths you use. The last landing is the point for the fraction.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Marker T. Four jumps from 0 land at T. Each jump is one sixth, so T names four sixths.
+
+</details>
+
+**Explain your thinking**
+
+Ask a partner to name a marker while you describe how to reach it from the start.
+
+**Try it in a new situation**
+
+A ribbon line is split into eight equal jumps. A bead takes three jumps from 0. What fraction marks its stop?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Each jump is one eighth. Three jumps reach the point three eighths.
+
+</details>
+
+Which count is the numerator for the bead?
+
+- How many jumps the bead makes
+- How many jumps the whole needs
+
+<details>
+<summary>Check this step</summary>
+
+How many jumps the bead makes
+
+The numerator counts the unit lengths used to reach the bead.
+
+</details>
+
+How could your partner check the position without reading your fraction?
+
+- Start counting jumps at 1
+- Trace the same three jumps from zero
+
+<details>
+<summary>Check this step</summary>
+
+Trace the same three jumps from zero
+
+Tracing three adjacent jumps from the same origin locates the same spot.
+
+</details>
+
+<a name="course-ks2-mark-a-park-trail-lesson-3"></a>
+### 3. Give one spot two names
+
+The midpoint on a trail can have two fraction names. If the whole is split into two equal lengths, the midpoint is one half. If each half is cut into two equal pieces, two fourths reach the same midpoint. The pieces changed size. The distance from 0 stayed the same.
+
+A number line from 0 to 1 with 8 equal steps.
+
+| Equal steps from 0 | Marker |
+| --- | --- |
+| 0 | 0 |
+| 1 | — |
+| 2 | — |
+| 3 | P |
+| 4 | Q |
+| 5 | — |
+| 6 | R |
+| 7 | — |
+| 8 | 1 |
+
+In the classroom, choose **Trace to** followed by a marker. On paper, draw a line from 0 to 1 and put one tick per row. Leave the same space between each pair of ticks. Start at 0 and count the spaces up to the marker.
+
+**Try it**
+
+Find the halfway marker Q on the eight-step line. Which two fractions name this same location?
+
+- One half and four eighths
+- One half and six eighths
+- One half and three eighths
+
+<details>
+<summary>Give me a hint</summary>
+
+Trace from zero to Q. How many of the eight equal spaces did you cross?
+
+</details>
+
+<details>
+<summary>How can one spot have two fraction names?</summary>
+
+Put both ribbons at zero. Can you reach one landing using two different step sizes?
+
+Two lengths can match even when you count different numbers of steps. Compare the starts and stops with the same whole.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+One half and four eighths. Q is halfway along one whole. Four of the eight unit steps reach Q, so four eighths name the same point.
+
+</details>
+
+**Explain your thinking**
+
+Show both names for the same point with two paper strips, then ask a partner to try a new pair.
+
+**Try it in a new situation**
+
+A path map uses two equal whole-length strips. At a stop, two of three gaps have been traveled on the thirds strip. How many sixths reach that same stop on the other strip?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Each third contains two sixths. Repeating that distance twice gives four sixths, which reaches the same stop.
+
+</details>
+
+What shows that the two fractions give the same location for the stop?
+
+- Both start at zero and end at the same mark
+- Both use the same count of jumps
+
+<details>
+<summary>Check this step</summary>
+
+Both start at zero and end at the same mark
+
+Two large jumps and four small jumps can cover the same distance when the endpoints match.
+
+</details>
+
+How can your partner check that one third can be replaced by two sixths?
+
+- Compare the written bottom numbers alone
+- Place the shorter steps against one third
+
+<details>
+<summary>Check this step</summary>
+
+Place the shorter steps against one third
+
+The endpoints of one third line up with two adjacent sixths.
 
 </details>
 

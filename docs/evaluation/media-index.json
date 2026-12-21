@@ -5241,6 +5241,168 @@
       "locale": "en-US",
       "sha256": "1d57db15a474a4cefe187308245de8fc67d97371c99db0660387ebaf825b2269"
     },
+    "c__us-grade3-fraction-lines__0": {
+      "teacher": "Maya",
+      "source": "90cb7644391a13b58a5d7f0fd59baf6e7c2a4955e54ab555b692fe113e1d09c3",
+      "locale": "en-US",
+      "sha256": "d3b66734dba069934c630d93b88ea375de887685dda668326f48413cf7727c07"
+    },
+    "c__us-grade3-fraction-lines__0__approach_0_maya": {
+      "teacher": "Maya",
+      "source": "40770267c13744c5440cc1ca9896c6775031b1f3ca9ff734e8d568223ddf4582",
+      "locale": "en-US",
+      "sha256": "10caf1ba3998bfee1997b19a6129d5a1a8902ee3b7f78d7fd866ce3578256197"
+    },
+    "c__us-grade3-fraction-lines__0__approach_0_daniel": {
+      "teacher": "Daniel",
+      "source": "0ee96a42900a0cd6b0a696e8158eb29d0d4797aa3c3e505d26ed600ce66c735e",
+      "locale": "en-US",
+      "sha256": "e93d034fd752dc293a3dbabda5e29164bf13af2898dc8e1ef9066da09a4f5fd8"
+    },
+    "c__us-grade3-fraction-lines__0__approach_0_anika": {
+      "teacher": "Anika",
+      "source": "d30216bfbfe4d87068292c27ab9e9a304329faa074045111b33bea81b04db57a",
+      "locale": "en-US",
+      "sha256": "55a8dd706e5c5b3f57dd2505a9de55c1d95d499ac0a6cbc77239ad1cca6dc0db"
+    },
+    "c__us-grade3-fraction-lines__0__approach_0_robin": {
+      "teacher": "Robin",
+      "source": "bdc1fd9b5d0623e69a932f44147a703cda061907b0faf0eae856354378ce89b4",
+      "locale": "en-US",
+      "sha256": "e8a290242afcabb1f11c3d0add1dd29547fc63a68ae65b53af1f89c9de3ab01b"
+    },
+    "c__us-grade3-fraction-lines__0__approach_0_samira": {
+      "teacher": "Samira",
+      "source": "3775abd7ade1b7ac69e66ce9b5f3c622acfd4c063d28d3896024b916aa73994a",
+      "locale": "en-US",
+      "sha256": "64e4a973b5edf3cc7594d698a4846050be136e70d831e470e639cb6746350892"
+    },
+    "c__us-grade3-fraction-lines__0__approach_0_rafael": {
+      "teacher": "Rafael",
+      "source": "41606fc8102dcc4752a0e5c49340711a923675761b91b6b6381af7d7720072ac",
+      "locale": "en-US",
+      "sha256": "d18f06a3cf42d423fa030acae6928de894f793dd79b3bd9c3d1ae9180cda9927"
+    },
+    "c__us-grade3-fraction-lines__0__approach_0_alex": {
+      "teacher": "Alex",
+      "source": "69c3116dec0a294602b2f74b9c8f127eec47c3a587238695fd73af052c41e97d",
+      "locale": "en-US",
+      "sha256": "2b805934062a9b334453a5ac51948d4003b864e8886e04f7ca4fbeb3e6ab9e7a"
+    },
+    "c__us-grade3-fraction-lines__0__approach_0_elena": {
+      "teacher": "Elena",
+      "source": "779744f9e11b4bbeea178b3dd48e44d66a65d5a0cd2a9e9276c32529820ad3e6",
+      "locale": "en-US",
+      "sha256": "8ae4fc82bf28571965754be2765a53029a50b80028cc89ae56a8f32289c28d38"
+    },
+    "c__us-grade3-fraction-lines__1": {
+      "teacher": "Maya",
+      "source": "283b555e6f575d1a49ea66d34fd7c62fa59fd6ea398499d06c7ad2971119dbf6",
+      "locale": "en-US",
+      "sha256": "84e4e34ca1e22e7c32f65d0bdbf5239d11cc2884af68e8255bcaf5af2fab87cb"
+    },
+    "c__us-grade3-fraction-lines__1__approach_0_maya": {
+      "teacher": "Maya",
+      "source": "edceb6e95d4c1513949073f42607117f1a740623b16e14e7efc7ccc8ac8f9624",
+      "locale": "en-US",
+      "sha256": "6e71085f4849c5f56abec7f76159047fa511ed759250f753a50b3ac274ff8ff9"
+    },
+    "c__us-grade3-fraction-lines__1__approach_0_daniel": {
+      "teacher": "Daniel",
+      "source": "1efea29befcbcd0e85a689857f6ba9092e55c42350fb454567a79bb03c2fe435",
+      "locale": "en-US",
+      "sha256": "814105328d507735fe91c9bb639b36c6a0e8abaddeddf7076075b3a9f9e3004b"
+    },
+    "c__us-grade3-fraction-lines__1__approach_0_anika": {
+      "teacher": "Anika",
+      "source": "06545c716cdd88a9e7ad44fb0f717d97c4017e0373f9bbacc45f0f32aec72022",
+      "locale": "en-US",
+      "sha256": "5db147df5669bc8ee2b64344b57ab5c7052f8e224a9f20de6e16348792b19c6b"
+    },
+    "c__us-grade3-fraction-lines__1__approach_0_robin": {
+      "teacher": "Robin",
+      "source": "e37a32da187042fcefb4532d44c0ebcfc5d32cdf9da513b1ce43b271fa82ec0c",
+      "locale": "en-US",
+      "sha256": "c4f2314f1ec99a07e7b98557fdb7a2ea1852ebf9613ea9a373774a045d28b9f7"
+    },
+    "c__us-grade3-fraction-lines__1__approach_0_samira": {
+      "teacher": "Samira",
+      "source": "6fb3f1f699991429b9226fb8d2ce6296167c188c2b84f6ea5be6353a2a96a278",
+      "locale": "en-US",
+      "sha256": "0a26d54e709ae80dddc7377c8ccb8c45dd87769b9f300367f1a3e94cb5d25191"
+    },
+    "c__us-grade3-fraction-lines__1__approach_0_rafael": {
+      "teacher": "Rafael",
+      "source": "b453c7828afc1435312874e57c39d8f96cbe3a2cdfb182997780757a337b51a4",
+      "locale": "en-US",
+      "sha256": "e0d98d05038c08aa99f7d746e4a84e802008afb3513c57131bc9f0bb8b8a995a"
+    },
+    "c__us-grade3-fraction-lines__1__approach_0_alex": {
+      "teacher": "Alex",
+      "source": "72f0c8327f67a90b853fb7920ca51544ee9cdb4e81df01ad325579517be1e609",
+      "locale": "en-US",
+      "sha256": "ab6be5ef2a554fe6f601576c0b8a1a3fa2c05563d53776ebd89586e3a76ad4bf"
+    },
+    "c__us-grade3-fraction-lines__1__approach_0_elena": {
+      "teacher": "Elena",
+      "source": "da5d3083490f7f4cbe4c936f879dee8afee9ae620d06bca65b8747993ee31019",
+      "locale": "en-US",
+      "sha256": "d072959ff9cda6a24a35170258970dbda78b73b26067c264d9ef92783d9aed13"
+    },
+    "c__us-grade3-fraction-lines__2": {
+      "teacher": "Maya",
+      "source": "5a92aa737a89782e69a9f8b641bdfbc26e2ef3c67786d49ca6cc97bc44ba5121",
+      "locale": "en-US",
+      "sha256": "be80312e1bcf0210ca378d1d638fd6964e6edd7e44292b761ad49d89c6bda7c4"
+    },
+    "c__us-grade3-fraction-lines__2__approach_0_maya": {
+      "teacher": "Maya",
+      "source": "442f02212cf73259bd8153b77dba637f5855d53afcf4238de7485ee9d4f03526",
+      "locale": "en-US",
+      "sha256": "36645e78f79625d788c80f0843ec2d385583b1dbe44272fea3daa5de87654d8f"
+    },
+    "c__us-grade3-fraction-lines__2__approach_0_daniel": {
+      "teacher": "Daniel",
+      "source": "604d76a1ae44df5a76fb6ee57c5f876a131b7d39eb5bc95d17805c732e7b0060",
+      "locale": "en-US",
+      "sha256": "0bd1cabb66fe4289e21e80c1d6635b608a224a39e1be2ede85c7ca8bed7d713c"
+    },
+    "c__us-grade3-fraction-lines__2__approach_0_anika": {
+      "teacher": "Anika",
+      "source": "fc5a3152a2c4affc5c6f26513563e660706d471c416e64f3223dd51074fd38ce",
+      "locale": "en-US",
+      "sha256": "505e3546d99be22a6c0123145bdef9f27adf1c6851ff020ea52b5a25c13cc8cb"
+    },
+    "c__us-grade3-fraction-lines__2__approach_0_robin": {
+      "teacher": "Robin",
+      "source": "e2744ea21093d1d6a13d6504677673778700d65a213dc6acfcd95a5aa70f40f7",
+      "locale": "en-US",
+      "sha256": "7fee558132a3034edead4a23a460da1c41948f73f09141625aeda3b3b3972112"
+    },
+    "c__us-grade3-fraction-lines__2__approach_0_samira": {
+      "teacher": "Samira",
+      "source": "9e46c7abc51946398c1814c2f92f2a995e24cf49d3886da39bbcd8e856a18332",
+      "locale": "en-US",
+      "sha256": "b4d3a73624a4895388c4fa187e0ffbfc7fb756c3f54be24fce278894d451f22b"
+    },
+    "c__us-grade3-fraction-lines__2__approach_0_rafael": {
+      "teacher": "Rafael",
+      "source": "35c7529f6f1d5395c3feaf34f685f10376b899f6b51b0c65ec6eedc10a481556",
+      "locale": "en-US",
+      "sha256": "6a448d890d374683e17d0a8b154d112e0842f462421431e4e4dc079d26cefb89"
+    },
+    "c__us-grade3-fraction-lines__2__approach_0_alex": {
+      "teacher": "Alex",
+      "source": "d34e0844d2e1596025793e7078ae6970fc211a0248f845864f7b8b178591d67e",
+      "locale": "en-US",
+      "sha256": "49846046f407e4f0ad5331dfb4297b78504008baf6680a1176f261aec58e65c5"
+    },
+    "c__us-grade3-fraction-lines__2__approach_0_elena": {
+      "teacher": "Elena",
+      "source": "594490f90a4d0a6908faee5c64f66b4ca032b850764ae3dd9b98ea6586f7f58b",
+      "locale": "en-US",
+      "sha256": "4380ae8c958ee5d756934af3516a7450b0ae34bc4719a466fb55bbdb9f351de7"
+    },
     "c__england-year2-habitats__0": {
       "teacher": "Anika",
       "source": "0bdf0550dbadfeb46b77556894c2ecb628432c03ec505c9481587b3c29aa9ba7",

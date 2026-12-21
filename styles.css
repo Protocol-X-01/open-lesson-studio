@@ -1045,6 +1045,12 @@ dialog button { min-width:0; max-width:100%; overflow-wrap:anywhere }
 .lesson-figure .chart-bar{display:block;width:100%;height:.8rem}
 .lesson-figure :is(th,td){text-align:center;padding:.35em;border:1px solid currentColor}
 .figure-plot{margin-block:.75rem}
+.fraction-number-line{display:flex;justify-content:space-between;direction:ltr;margin:1.1rem .9rem .65rem;padding-block-start:.45rem;border-block-start:2px solid currentColor;color:var(--ink)}
+.fraction-number-line>div{position:relative;width:0;min-height:1.5rem}
+.fraction-number-line>div::before{content:'';position:absolute;top:-.75rem;left:-1px;width:2px;height:.5rem;background:currentColor}
+.fraction-number-line span{display:block;width:1.8rem;transform:translateX(-50%);text-align:center;font-weight:650}
+.fraction-number-line [data-traced] span{color:var(--forest);text-decoration:underline;text-underline-offset:.2em}
+.fraction-number-line [data-traced]::before{width:4px;left:-2px;height:.65rem}
 .figure-plot-guide{stroke:currentColor;stroke-width:1.5;stroke-dasharray:4 3}
 .figure-plot-controls{display:flex;flex-wrap:wrap;gap:.5rem;margin-block:.5rem}
 .figure-plot-controls button,.lesson-figure button[aria-expanded]{min-height:44px;color:var(--ink)}

@@ -1,0 +1,9 @@
+# California Grade 3 fraction number lines
+
+**Mark a park trail** adds three related lessons. Learners partition the interval from zero to one, locate a fraction by counting equal steps from zero, and check whether two fraction names land at the same point. The coverage map records the remaining independent drawing and explanation work. [California Grade 3 coverage](../coverage.md#us--california--mathematics--mark-a-park-trail)
+
+The number line shows equally spaced ticks and offers keyboard-operable **Trace to** buttons. The table underneath records the same ticks with row headers. The teacher can show the same line and ask a learner to justify a method before explaining the answer. Common errors lead to a clue and a second approach. All eight teachers have recorded comparison prompts. Maya narrates the three lessons in American English.
+
+The two browser ZIPs passed a Chromium check at 320 CSS pixels with networking disabled. In both ZIPs, the check measured equal tick spacing, verified the table and touch-target heights, operated the trace controls with Enter, played the three lesson recordings, and used the regular classroom controls to ask a question, request another approach, and give a reason. With review enabled, the completed reasoning scheduled only the lesson being practiced. All 27 recordings decoded to non-silent audio and matched the course media index.
+
+In both ZIPs, the automated review check saved a fixture notebook and reloaded the classroom on several simulated local dates. The three lessons each offered a fresh question on days 1, 4 and 11, withheld review on day 3, and moved to a 14-day interval after the third reasoned response. The fixture seeded practice history to exercise scheduling, persistence and review feedback. Independent learner outcomes and physical-device behavior on this revision remain open. [Learner cards and observer key](california-fraction-lines-pilot.md)

@@ -1170,6 +1170,45 @@
 
   const figurePlots = new WeakMap();
 
+  function renderNumberLine(figure, panel, interactive) {
+    const line = document.createElement('div');
+    line.className = 'fraction-number-line';
+    line.setAttribute('aria-hidden','true');
+    const ticks = figure.rows.map(([,label]) => {
+      const tick = document.createElement('div');
+      const name = document.createElement('span');
+      name.textContent = label === '—' ? '' : label;
+      tick.append(name);
+      line.append(tick);
+      return tick;
+    });
+    panel.append(line);
+    if (!interactive) return;
+    const choices = document.createElement('div');
+    choices.className = 'figure-plot-controls';
+    choices.setAttribute('role','group');
+    choices.setAttribute('aria-label','Trace from zero');
+    const reading = document.createElement('p');
+    reading.setAttribute('role','status');
+    const buttons = [];
+    for (const [steps,label] of figure.rows) {
+      if (label === '—' || label === '0' || label === '1') continue;
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = 'Trace to '+label;
+      button.setAttribute('aria-pressed','false');
+      button.addEventListener('click', () => {
+        for (const choice of buttons) choice.setAttribute('aria-pressed',String(choice === button));
+        ticks.forEach((tick,index) => tick.toggleAttribute('data-traced',index <= steps));
+        reading.textContent = 'Marker '+label+' is '+steps+(steps === 1 ? ' step' : ' equal steps')+
+          ' from 0. The whole line has '+(ticks.length-1)+' equal steps.';
+      });
+      buttons.push(button);
+      choices.append(button);
+    }
+    panel.append(choices,reading);
+  }
+
   function renderFigure(figure, panel = id('course-figure'), {interactive = true} = {}) {
     panel.replaceChildren();
     if (figurePlots.get(panel)?.figure !== figure) figurePlots.delete(panel);
@@ -1207,7 +1246,8 @@
         }
       }
     }
-    if (figure.kind === 'bars' || figure.kind === 'timetable' || (figure.kind === 'table' && !figure.plot)) {
+    if (figure.kind === 'number-line') renderNumberLine(figure,panel,interactive);
+    if (figure.kind === 'number-line' || figure.kind === 'bars' || figure.kind === 'timetable' || (figure.kind === 'table' && !figure.plot)) {
       panel.append(table);
       return;
     }

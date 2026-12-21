@@ -112,10 +112,11 @@ function courseSection(course) {
     const example = examples.find(item => item.subject === course.subject && item.lesson === lessonId);
     if (example) content.push('![' + prose(example.alt) + '](../images/examples/' + example.file + '.png)');
     if (lesson.figure) {
-      const {caption, columns, rows, plot} = lesson.figure;
+      const {caption, columns, rows, plot, kind} = lesson.figure;
       const row = cells => '| ' + cells.map(value => prose(String(value))).join(' | ') + ' |';
       content.push(prose(caption), [row(columns), '| --- | --- |', ...rows.map(row)].join('\n'));
       if (plot) content.push('In the classroom, choose **Plot the readings** and trace a point. On paper, put the first column on the horizontal axis and the second column on the vertical axis. Plot one point per row.');
+      if (kind === 'number-line') content.push('In the classroom, choose **Trace to** followed by a marker. On paper, draw a line from 0 to 1 and put one tick per row. Leave the same space between each pair of ticks. Start at 0 and count the spaces up to the marker.');
     }
     content.push('**Try it**', prose(lesson.try));
     if (lesson.coach) content.push([lesson.coach.answer, ...Object.keys(lesson.coach.retry)].sort().map(text => '- ' + prose(text)).join('\n'));

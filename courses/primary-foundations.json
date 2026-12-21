@@ -4771,5 +4771,873 @@
         }
       }
     ]
+  },
+  {
+    "id": "us-grade3-fraction-lines",
+    "path": "us",
+    "year": "Grade 3",
+    "stage": "ks2",
+    "subject": "Mathematics",
+    "title": "Mark a park trail",
+    "reference": "3.NF.2.a–b and 3.NF.3.a · fractions on a number line",
+    "lessons": [
+      {
+        "title": "Make equal steps",
+        "teach": "For a map of the riverside trail, let 0 be the entrance and 1 be the end of one whole trail. On a practice strip with two equal jumps, the first jump ends at one half. On the trail map with four equal jumps, each jump is one fourth. Count the spaces you cross from 0 to find a landing.",
+        "try": "Use the line to find the first quarter of the trail. Which marker names the end of one equal step from 0?",
+        "spoken": "Make equal steps. Let zero be the entrance and one be the end of one whole trail. Divide that space into four equal steps. One step has length one fourth. On the practice line, which marker is one step from zero?",
+        "check": "Marker A. Start at 0. The first jump ends at A. It covers one of four equal intervals.",
+        "alignment": {
+          "standard": "3.NF.2.a",
+          "source": "https://www2.cde.ca.gov/cacs/id/web/345",
+          "evidence": "Partition one interval into equal steps and locate the first endpoint.",
+          "gap": "Construct equally spaced marks on a blank line and justify the spacing."
+        },
+        "figure": {
+          "kind": "number-line",
+          "caption": "A number line from 0 to 1 with 4 equal steps.",
+          "columns": [
+            "Equal steps from 0",
+            "Marker"
+          ],
+          "rowHeaders": true,
+          "rows": [
+            [
+              0,
+              "0"
+            ],
+            [
+              1,
+              "A"
+            ],
+            [
+              2,
+              "B"
+            ],
+            [
+              3,
+              "C"
+            ],
+            [
+              4,
+              "1"
+            ]
+          ]
+        },
+        "coach": {
+          "answer": "Marker A",
+          "reason": "Start at 0. The first jump ends at A. It covers one of four equal intervals.",
+          "retry": {
+            "Marker B": "How many spaces did you cross from the entrance to B?",
+            "Marker C": "Where does the first jump end on your way to C?"
+          },
+          "rethink": {
+            "Marker B": "Trace only the space between 0 and the first mark.",
+            "Marker C": "Stop after the first gap and read its letter."
+          },
+          "hint": "Point to 0 first. Where does the first gap end?",
+          "extend": "Use a spare strip to show a partner why you count spaces between marks.",
+          "selfCheck": "Draw a line from 0 to 1. Label the endpoints and show the equal steps.",
+          "concept": {
+            "terms": [
+              "denominator",
+              "fourth",
+              "interval"
+            ],
+            "meaning": "An interval is the space between two points. A denominator tells how many equal intervals fill one whole."
+          },
+          "method": {
+            "prompt": "What must stay the same when you split the trail for this map?",
+            "answer": "The length of each jump",
+            "alternative": "Only the number of letters on the signs",
+            "clue": "Could four gaps of different lengths be fourths?",
+            "reason": "Four fourths cover one whole when the gaps have equal lengths.",
+            "countercheck": "How could you check the spacing with a strip of paper?",
+            "practice": {
+              "prompt": "A blank line from 0 to 1 needs thirds. How many equally spaced marks go between the endpoints?",
+              "answer": "Two marks",
+              "alternative": "Three marks",
+              "clue": "Look at the two endpoints you already have.",
+              "rethink": "Cut a paper strip into three equal strips and put it back together.",
+              "reason": "The two joins separate three equal gaps.",
+              "aliases": {
+                "answer": [
+                  "two marks"
+                ],
+                "alternative": [
+                  "three marks"
+                ]
+              }
+            }
+          },
+          "figureStep": {
+            "prompt": "Where should your pencil start before you trace to A?",
+            "answer": "At the end labeled 0",
+            "alternative": "At the end labeled 1",
+            "clue": "Which end is the entrance?",
+            "reason": "A location on this line tells how far from zero you have traveled.",
+            "countercheck": "Which mark would you reach first if you started at the other end?",
+            "label": "Read the number line",
+            "practice": {
+              "prompt": "A map has eight equal gaps from 0 to 1. What is the length of one gap?",
+              "answer": "One eighth",
+              "alternative": "One seventh",
+              "clue": "Count the gaps again, including the one next to 1.",
+              "rethink": "Use a fingertip to follow each space, without counting marks.",
+              "reason": "One gap out of eight equal gaps has length one eighth.",
+              "aliases": {
+                "answer": [
+                  "one eighth"
+                ],
+                "alternative": [
+                  "one seventh"
+                ]
+              }
+            }
+          },
+          "transfer": "A game counter travels one jump on a line split into six equal jumps from 0 to 1. What fraction of the line has it traveled?",
+          "transferHint": "How many equal jumps fill the entire line from 0 to 1?",
+          "worked": "One jump is one of six equal lengths, so the counter has traveled one sixth of the line.",
+          "transferAnswers": [
+            "one sixth",
+            "1/6"
+          ],
+          "transferRetry": [
+            {
+              "values": [
+                "one fifth",
+                "1/5"
+              ],
+              "feedback": "Which space near an endpoint could be missing from the count?",
+              "rethink": "Point to every space from 0 to 1, including the first and last."
+            },
+            {
+              "values": [
+                "five sixths",
+                "5/6"
+              ],
+              "feedback": "How many jumps has the counter already taken?",
+              "rethink": "Compare the distance already traveled with the distance still to go."
+            }
+          ],
+          "reasoningStep": {
+            "prompt": "What does the whole mean for the game counter?",
+            "answer": "The full distance from 0 to 1",
+            "alternative": "The distance of its first jump",
+            "clue": "Which two marks bound one complete line?",
+            "reason": "The full distance is the unit being partitioned.",
+            "countercheck": "What would change if every jump covered a longer distance but the line still had the same number of jumps?"
+          },
+          "transferMethod": {
+            "prompt": "How could a friend check that one jump is a fair fraction of the line?",
+            "answer": "Repeat the same jump until it reaches 1",
+            "alternative": "Count only the inside marks on the line",
+            "clue": "Would six copies of the jump exactly cover the line?",
+            "reason": "Repeating equal lengths checks the partition against the original whole.",
+            "countercheck": "What would an uncovered space at 1 tell you about the partition?"
+          }
+        },
+        "review": {
+          "prompt": "A drawing line from 0 to 1 has eight equal steps. What fraction names the first step?",
+          "answer": "One eighth",
+          "alternatives": [
+            "One seventh",
+            "Seven eighths"
+          ],
+          "hint": "Which gap next to an endpoint could you have left out?",
+          "choiceHints": {
+            "One seventh": "Which gap next to an endpoint could you have left out?",
+            "Seven eighths": "How many steps from 0 did the pencil take?"
+          },
+          "explanation": "A single step of an eight-part whole is one eighth.",
+          "reasoning": {
+            "prompt": "What does a gap on the drawing represent?",
+            "answer": "A length between two marks",
+            "alternative": "The number of ink marks",
+            "probe": "How would you point to a gap without touching a mark?",
+            "wording": {
+              "answer": [
+                "a length between two marks"
+              ],
+              "alternative": [
+                "the number of ink marks"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A strip from 0 to 1 is divided into three equal lengths. How many marks lie strictly inside the endpoints?",
+            "answer": "Two marks",
+            "alternatives": [
+              "Three marks",
+              "Four marks"
+            ],
+            "hint": "Are the number of gaps and the number of inside marks the same?",
+            "choiceHints": {
+              "Three marks": "Are the number of gaps and the number of inside marks the same?",
+              "Four marks": "Did you include either endpoint in your inside count?"
+            },
+            "explanation": "Three gaps fit between four boundary marks, including both endpoints. Only the two middle marks are inside.",
+            "reasoning": {
+              "prompt": "What do the inside marks do?",
+              "answer": "Separate the equal spaces",
+              "alternative": "Stand for one space each",
+              "probe": "Where does the last space end?",
+              "wording": {
+                "answer": [
+                  "separate the equal spaces"
+                ],
+                "alternative": [
+                  "stand for one space each"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "A race strip from 0 to 1 has four gaps, but the first gap is visibly longer. Which check is needed before calling it one fourth?",
+            "answer": "Check that all gaps have equal length",
+            "alternatives": [
+              "Count the five marks",
+              "Check that the end says 1"
+            ],
+            "hint": "Could five marks still be unevenly spaced?",
+            "choiceHints": {
+              "Count the five marks": "Could five marks still be unevenly spaced?",
+              "Check that the end says 1": "Does the end label tell you how wide the first space is?"
+            },
+            "explanation": "The four parts have to be equal for any one of them to be a fourth of the whole.",
+            "reasoning": {
+              "prompt": "What would a tracing strip help you compare?",
+              "answer": "The widths of the gaps",
+              "alternative": "The colors of the marks",
+              "probe": "What would a short gap look like next to your tracing strip?",
+              "wording": {
+                "answer": [
+                  "the widths of the gaps"
+                ],
+                "alternative": [
+                  "the colors of the marks"
+                ]
+              }
+            }
+          }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Why do I count the spaces instead of the marks?",
+              "Should I count the zero mark as a jump?"
+            ],
+            "cues": [
+              [
+                "mark",
+                "marks",
+                "tick",
+                "ticks",
+                "zero"
+              ],
+              [
+                "space",
+                "spaces",
+                "gap",
+                "gaps",
+                "jump",
+                "jumps",
+                "count"
+              ]
+            ],
+            "first": "Place a finger at zero. Have you traveled any distance before your finger moves?",
+            "again": "The marks are boundaries. Each jump is the distance between two marks, so count the gaps you cross.",
+            "approaches": {
+              "Maya": "Can you find a way a friend could count one mark too many before making the first jump?",
+              "Daniel": "Where is your starting finger, and where does it land after one move?",
+              "Anika": "Draw a line with only its two endpoints. How many jumps can you make across that whole line?",
+              "Robin": "Say “start” at zero, then clap when you land. How many claps go with the first gap?",
+              "Samira": "Imagine standing at the park entrance before taking a step. Which part of the trail have you traveled then?",
+              "Rafael": "Look just at the pencil mark at zero. Does a mark have the length of a gap?",
+              "Alex": "Sketch two dots and shade the space between them. How many distances did you shade?",
+              "Elena": "A sign says zero. What could you tell someone who wants to count that sign as the first jump?"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Locate a trail marker",
+        "teach": "A different trail uses six equal jumps from 0 to 1. Every jump is one sixth. To locate 5/6, take five jumps of 1/6, starting at 0. The fraction is the spot where the fifth jump ends.",
+        "try": "Use the trail line to locate 4/6. Which marker is four equal jumps from 0?",
+        "spoken": "Locate a trail marker. This trail has six equal jumps from zero to one. Every jump is one sixth. To locate five sixths, start at zero and take five jumps. For the practice question take four jumps. Which letter is at that landing?",
+        "check": "Marker T. Four jumps from 0 land at T. Each jump is one sixth, so T names four sixths.",
+        "alignment": {
+          "standard": "3.NF.2.b",
+          "source": "https://www2.cde.ca.gov/cacs/id/web/346",
+          "evidence": "Start at zero and count a specified number of unit-fraction steps to an endpoint.",
+          "gap": "Draw a fresh line with only its endpoints and locate a fraction without provided ticks."
+        },
+        "figure": {
+          "kind": "number-line",
+          "caption": "A number line from 0 to 1 with 6 equal steps.",
+          "columns": [
+            "Equal steps from 0",
+            "Marker"
+          ],
+          "rowHeaders": true,
+          "rows": [
+            [
+              0,
+              "0"
+            ],
+            [
+              1,
+              "—"
+            ],
+            [
+              2,
+              "S"
+            ],
+            [
+              3,
+              "—"
+            ],
+            [
+              4,
+              "T"
+            ],
+            [
+              5,
+              "U"
+            ],
+            [
+              6,
+              "1"
+            ]
+          ]
+        },
+        "coach": {
+          "answer": "Marker T",
+          "reason": "Four jumps from 0 land at T. Each jump is one sixth, so T names four sixths.",
+          "retry": {
+            "Marker S": "If you stop at S, how many jumps have you taken?",
+            "Marker U": "Which landing comes just before U?"
+          },
+          "rethink": {
+            "Marker S": "Start over at 0 and say a number each time you finish a jump.",
+            "Marker U": "Compare the endpoint after four jumps with the endpoint after a further jump."
+          },
+          "hint": "How many jumps does the top number tell you to make?",
+          "extend": "Ask a partner to name a marker while you describe how to reach it from the start.",
+          "selfCheck": "Draw a line from 0 to 1. Label the endpoints and show the equal steps.",
+          "concept": {
+            "terms": [
+              "numerator",
+              "sixth",
+              "endpoint"
+            ],
+            "meaning": "The numerator is the number of equal jumps from zero. The denominator tells how many of those jumps fill one whole."
+          },
+          "method": {
+            "prompt": "Which action would locate three sixths on this line?",
+            "answer": "Take three jumps starting at 0",
+            "alternative": "Point to the third tick including 0",
+            "clue": "Are you pointing at a start or a landing?",
+            "reason": "A jump counts when it reaches the next mark. Three jumps land three intervals from zero.",
+            "countercheck": "How could a friend show where the second jump ends?",
+            "practice": {
+              "prompt": "A line is divided into fourths. Which walk reaches 3/4?",
+              "answer": "Three jumps of one fourth",
+              "alternative": "Four jumps of one third",
+              "clue": "Which number tells you how many gaps fill the whole?",
+              "rethink": "Sketch four gaps first. Then trace only the required number of gaps.",
+              "reason": "Three of the four unit steps give three fourths.",
+              "aliases": {
+                "answer": [
+                  "three jumps of one fourth"
+                ],
+                "alternative": [
+                  "four jumps of one third"
+                ]
+              }
+            }
+          },
+          "figureStep": {
+            "prompt": "Which marker is farther from 0, S or T?",
+            "answer": "T because you take more equal jumps",
+            "alternative": "S because you reach it sooner",
+            "clue": "Trace to each marker using the same jump size.",
+            "reason": "On the same line, more jumps of equal length cover a greater distance.",
+            "countercheck": "What is one way to show the extra distance between S and T?",
+            "label": "Read the number line",
+            "practice": {
+              "prompt": "A robot takes one jump on a line divided into halves. Where does it stop?",
+              "answer": "Halfway between 0 and 1",
+              "alternative": "At the end labeled 1",
+              "clue": "Does the first jump cover both equal spaces?",
+              "rethink": "Make two equal steps. Pause at the first boundary.",
+              "reason": "The landing after the first of two jumps is one half.",
+              "aliases": {
+                "answer": [
+                  "halfway between 0 and 1"
+                ],
+                "alternative": [
+                  "at the end labeled 1"
+                ]
+              }
+            }
+          },
+          "transfer": "A ribbon line is split into eight equal jumps. A bead takes three jumps from 0. What fraction marks its stop?",
+          "transferHint": "What fraction of the full ribbon does each jump cover? How many of those jumps did the bead make?",
+          "worked": "Each jump is one eighth. Three jumps reach the point three eighths.",
+          "transferAnswers": [
+            "three eighths",
+            "3/8"
+          ],
+          "transferRetry": [
+            {
+              "values": [
+                "four eighths",
+                "4/8"
+              ],
+              "feedback": "Did the bead make an extra jump to the midpoint?",
+              "rethink": "Count one landing after each move and stop on the third."
+            },
+            {
+              "values": [
+                "two eighths",
+                "2/8"
+              ],
+              "feedback": "What did you count before the first move?",
+              "rethink": "Treat zero as the start, then label the landings as you cross gaps."
+            }
+          ],
+          "reasoningStep": {
+            "prompt": "Which count is the numerator for the bead?",
+            "answer": "How many jumps the bead makes",
+            "alternative": "How many jumps the whole needs",
+            "clue": "What are you counting when you follow just the bead’s movement?",
+            "reason": "The numerator counts the unit lengths used to reach the bead.",
+            "countercheck": "What would the numerator say if the bead stayed at its start?"
+          },
+          "transferMethod": {
+            "prompt": "How could your partner check the position without reading your fraction?",
+            "answer": "Trace the same three jumps from zero",
+            "alternative": "Start counting jumps at 1",
+            "clue": "Where should both pencils start?",
+            "reason": "Tracing three adjacent jumps from the same origin locates the same spot.",
+            "countercheck": "If a jump jumped over a marked point, what should your partner check?"
+          }
+        },
+        "review": {
+          "prompt": "A camera moves from 0 along two of six equal gaps on a rail. Which fraction marks the stop?",
+          "answer": "Two sixths",
+          "alternatives": [
+            "Three sixths",
+            "One sixth"
+          ],
+          "hint": "Did the zero mark accidentally add a move?",
+          "choiceHints": {
+            "Three sixths": "Did the zero mark accidentally add a move?",
+            "One sixth": "Did the camera stop after the first landing?"
+          },
+          "explanation": "The camera travels two gaps on a rail that has six equal gaps, so it reaches two sixths.",
+          "reasoning": {
+            "prompt": "Which count names the numerator?",
+            "answer": "The actual moves taken",
+            "alternative": "The full count of gaps",
+            "probe": "How many jumps would a camera still at the start have taken?",
+            "wording": {
+              "answer": [
+                "the actual moves taken"
+              ],
+              "alternative": [
+                "the full count of gaps"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "An ant moves four equal jumps on a line whose whole takes eight jumps. Where does it stop?",
+            "answer": "Four eighths",
+            "alternatives": [
+              "Five eighths",
+              "Three eighths"
+            ],
+            "hint": "Did you count an extra place before the ant moved?",
+            "choiceHints": {
+              "Five eighths": "Did you count an extra place before the ant moved?",
+              "Three eighths": "Can you recall the landing after the final step?"
+            },
+            "explanation": "Each jump takes up one eighth, and the ant takes four jumps. It lands at four eighths.",
+            "reasoning": {
+              "prompt": "What should you count from zero?",
+              "answer": "The equal spaces crossed",
+              "alternative": "The starting mark plus the landings",
+              "probe": "Where would you place a mark to show the very first landing?",
+              "wording": {
+                "answer": [
+                  "the equal spaces crossed"
+                ],
+                "alternative": [
+                  "the starting mark plus the landings"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "A bus icon moves one of three equal jumps along a route line. What is its position?",
+            "answer": "One third",
+            "alternatives": [
+              "Two thirds",
+              "One fourth"
+            ],
+            "hint": "Does the icon pass just one gap or two?",
+            "choiceHints": {
+              "Two thirds": "Does the icon pass just one gap or two?",
+              "One fourth": "How many gaps, rather than marks, make the whole?"
+            },
+            "explanation": "One jump out of the three equal jumps places the bus icon at one third.",
+            "reasoning": {
+              "prompt": "How would you locate the same place without a bus icon?",
+              "answer": "Mark the end of the first jump",
+              "alternative": "Circle the whole route",
+              "probe": "How could a friend show where that same jump begins and ends?",
+              "wording": {
+                "answer": [
+                  "mark the end of the first jump"
+                ],
+                "alternative": [
+                  "circle the whole route"
+                ]
+              }
+            }
+          }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Why does the top number count jumps?",
+              "What does the numerator tell me on the number line?"
+            ],
+            "cues": [
+              [
+                "numerator",
+                "top"
+              ],
+              [
+                "number",
+                "count",
+                "jump",
+                "jumps",
+                "line"
+              ]
+            ],
+            "first": "Trace forward in equal jumps. Which mark did you reach on the last jump?",
+            "again": "The numerator counts how many equal lengths you use. The last landing is the point for the fraction.",
+            "approaches": {
+              "Maya": "Trace three jumps, pause, then add one more. How should the top number change?",
+              "Daniel": "Can you explain aloud where each jump starts and where it ends?",
+              "Anika": "Suppose the top number stays the same but the steps get smaller. Would you land at the same point?",
+              "Robin": "Say the jump count as you land on each mark. When do you say the first number?",
+              "Samira": "Imagine the colored strip left behind after your jumps. Which sections of the whole were covered?",
+              "Rafael": "Compare two neighboring marks. What does one extra jump add to the distance?",
+              "Alex": "Draw a tiny arc over each jump. Which arc leads to the endpoint you want?",
+              "Elena": "A friend starts counting at the label zero. What instruction could you give them before they move?"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Give one spot two names",
+        "teach": "The midpoint on a trail can have two fraction names. If the whole is split into two equal lengths, the midpoint is one half. If each half is cut into two equal pieces, two fourths reach the same midpoint. The pieces changed size. The distance from 0 stayed the same.",
+        "try": "Find the halfway marker Q on the eight-step line. Which two fractions name this same location?",
+        "spoken": "Give one spot two names. A trail midpoint can have two fraction names. Divide the whole into halves, then split each half into two equal pieces. One half reaches the same point as two fourths. On the eight-step practice line, which two fractions name point Q?",
+        "check": "One half and four eighths. Q is halfway along one whole. Four of the eight unit steps reach Q, so four eighths name the same point.",
+        "alignment": {
+          "standard": "3.NF.3.a",
+          "source": "https://www2.cde.ca.gov/cacs/id/web/347",
+          "evidence": "Explain two names for the same position on one 0-to-1 interval.",
+          "gap": "Generate additional equivalent pairs and place them together on a blank line."
+        },
+        "figure": {
+          "kind": "number-line",
+          "caption": "A number line from 0 to 1 with 8 equal steps.",
+          "columns": [
+            "Equal steps from 0",
+            "Marker"
+          ],
+          "rowHeaders": true,
+          "rows": [
+            [
+              0,
+              "0"
+            ],
+            [
+              1,
+              "—"
+            ],
+            [
+              2,
+              "—"
+            ],
+            [
+              3,
+              "P"
+            ],
+            [
+              4,
+              "Q"
+            ],
+            [
+              5,
+              "—"
+            ],
+            [
+              6,
+              "R"
+            ],
+            [
+              7,
+              "—"
+            ],
+            [
+              8,
+              "1"
+            ]
+          ]
+        },
+        "coach": {
+          "answer": "One half and four eighths",
+          "reason": "Q is halfway along one whole. Four of the eight unit steps reach Q, so four eighths name the same point.",
+          "retry": {
+            "One half and three eighths": "Which marker is one step short of Q?",
+            "One half and six eighths": "How many jumps past Q would reach the sixth tick?"
+          },
+          "rethink": {
+            "One half and three eighths": "Trace from zero to P, then continue to Q. Compare the endpoints.",
+            "One half and six eighths": "Fold a strip once at the middle and see which eighth lands on the crease."
+          },
+          "hint": "Trace from zero to Q. How many of the eight equal spaces did you cross?",
+          "extend": "Show both names for the same point with two paper strips, then ask a partner to try a new pair.",
+          "selfCheck": "Draw a line from 0 to 1. Label the endpoints and show the equal steps.",
+          "concept": {
+            "terms": [
+              "equivalent",
+              "midpoint",
+              "half"
+            ],
+            "meaning": "Equivalent fractions name the same amount. When the whole stays the same, their locations on the line coincide."
+          },
+          "method": {
+            "prompt": "What should stay fixed when you compare a line of halves with a line of eighths?",
+            "answer": "The positions of 0 and 1",
+            "alternative": "The number of marks on each line",
+            "clue": "Would a shorter whole still show the same distance from zero?",
+            "reason": "Keep the same whole so that the distance from zero can be compared directly.",
+            "countercheck": "How would you line up two strips to check their wholes are identical?",
+            "practice": {
+              "prompt": "Two equal strips each measure one whole. One is folded into halves, and one into sixths. How many of the sixths reach the crease at one half?",
+              "answer": "Three sixths",
+              "alternative": "Two sixths",
+              "clue": "Which mark on the sixths strip divides it into two equal distances?",
+              "rethink": "Lay the half crease against the sixth marks.",
+              "reason": "Three equal sixths fit before the midpoint and three fit after it.",
+              "aliases": {
+                "answer": [
+                  "three sixths"
+                ],
+                "alternative": [
+                  "two sixths"
+                ]
+              }
+            }
+          },
+          "figureStep": {
+            "prompt": "What do you see when the two names refer to Q?",
+            "answer": "Both names end at exactly the same marker",
+            "alternative": "Each name needs its own marker",
+            "clue": "Can one location be measured with two different step sizes?",
+            "reason": "The names count differently sized steps, but the final distance is the same.",
+            "countercheck": "Which mark would you compare if a friend picked the one just before Q?",
+            "label": "Read the number line",
+            "practice": {
+              "prompt": "A route has six equal steps. A partner says one half reaches the fourth step. How can you check?",
+              "answer": "Compare the distance on each side of the landing",
+              "alternative": "Compare only the first and last step lengths",
+              "clue": "Where would a landing need to be to leave equal distances on both sides?",
+              "rethink": "Count the steps after the proposed landing as well as the steps before it.",
+              "reason": "A halfway landing leaves the same number of equal steps on both sides.",
+              "aliases": {
+                "answer": [
+                  "compare the distance on each side of the landing"
+                ],
+                "alternative": [
+                  "compare only the first and last step lengths"
+                ]
+              }
+            }
+          },
+          "transfer": "A path map uses two equal whole-length strips. At a stop, two of three gaps have been traveled on the thirds strip. How many sixths reach that same stop on the other strip?",
+          "transferHint": "Place one third against the sixths. How many smaller gaps fit inside one third?",
+          "worked": "Each third contains two sixths. Repeating that distance twice gives four sixths, which reaches the same stop.",
+          "transferAnswers": [
+            "four sixths",
+            "4/6"
+          ],
+          "transferRetry": [
+            {
+              "values": [
+                "two sixths",
+                "2/6"
+              ],
+              "feedback": "Did one third take one smaller jump or more than one?",
+              "rethink": "Match a single third to the corresponding sixths before tracing the second third."
+            },
+            {
+              "values": [
+                "six sixths",
+                "6/6"
+              ],
+              "feedback": "Does the stop reach the end of one whole path?",
+              "rethink": "Look for the boundary reached after two of the three thirds. Compare it with the last boundary."
+            }
+          ],
+          "reasoningStep": {
+            "prompt": "What shows that the two fractions give the same location for the stop?",
+            "answer": "Both start at zero and end at the same mark",
+            "alternative": "Both use the same count of jumps",
+            "clue": "Line up the two strips at their starts. Where do they end for this journey?",
+            "reason": "Two large jumps and four small jumps can cover the same distance when the endpoints match.",
+            "countercheck": "What would it tell you if one end went past the other?"
+          },
+          "transferMethod": {
+            "prompt": "How can your partner check that one third can be replaced by two sixths?",
+            "answer": "Place the shorter steps against one third",
+            "alternative": "Compare the written bottom numbers alone",
+            "clue": "How many small spaces fit exactly inside one third?",
+            "reason": "The endpoints of one third line up with two adjacent sixths.",
+            "countercheck": "What if the strips had different whole lengths?"
+          }
+        },
+        "review": {
+          "prompt": "Two equal ropes describe the same distance from zero. One marker is at one half. Which name on the fourths rope reaches there?",
+          "answer": "Two fourths",
+          "alternatives": [
+            "One fourth",
+            "Three fourths"
+          ],
+          "hint": "Does the first fourth reach the middle?",
+          "choiceHints": {
+            "One fourth": "Does the first fourth reach the middle?",
+            "Three fourths": "Can you check if that mark lies past the middle?"
+          },
+          "explanation": "Two equal fourths cover the same distance as one half on ropes of equal length.",
+          "reasoning": {
+            "prompt": "What must match before you line up the marks?",
+            "answer": "The whole lengths and their starts",
+            "alternative": "The fraction denominators",
+            "probe": "What would happen if one rope stretched but the other did not?",
+            "wording": {
+              "answer": [
+                "the whole lengths and their starts"
+              ],
+              "alternative": [
+                "the fraction denominators"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A park guide marks four eighths on one map line. Where is the same spot on an equal whole divided into halves?",
+            "answer": "One half",
+            "alternatives": [
+              "Zero halves",
+              "Two halves"
+            ],
+            "hint": "Does the guide start and stop at zero?",
+            "choiceHints": {
+              "Zero halves": "Does the guide start and stop at zero?",
+              "Two halves": "Is the guide’s stop the end of the whole line?"
+            },
+            "explanation": "Four of eight equal jumps reach the middle, so one half reaches the same spot.",
+            "reasoning": {
+              "prompt": "What does the equal length on both sides of the middle show?",
+              "answer": "The marker is halfway across",
+              "alternative": "The marker has reached the finish",
+              "probe": "How could your partner test the spaces on both sides with a strip?",
+              "wording": {
+                "answer": [
+                  "the marker is halfway across"
+                ],
+                "alternative": [
+                  "the marker has reached the finish"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "One marker is at one third on a map. The same whole is also divided into sixths. Which label reaches the same point?",
+            "answer": "Two sixths",
+            "alternatives": [
+              "One sixth",
+              "Three sixths"
+            ],
+            "hint": "How many small spaces fit inside one of the larger spaces?",
+            "choiceHints": {
+              "One sixth": "How many small spaces fit inside one of the larger spaces?",
+              "Three sixths": "Is the position for three sixths closer to the middle?"
+            },
+            "explanation": "One third has room for exactly two sixths when both lines show the same whole.",
+            "reasoning": {
+              "prompt": "What makes the labels equivalent on these lines?",
+              "answer": "The distances from zero match",
+              "alternative": "The numbers of jumps match",
+              "probe": "What could you show at the landing to convince someone?",
+              "wording": {
+                "answer": [
+                  "the distances from zero match"
+                ],
+                "alternative": [
+                  "the numbers of jumps match"
+                ]
+              }
+            }
+          }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "How can one spot have two fraction names?",
+              "Does a larger bottom number always mean a different spot?"
+            ],
+            "cues": [
+              [
+                "same",
+                "equivalent",
+                "two",
+                "larger",
+                "different"
+              ],
+              [
+                "name",
+                "names",
+                "denominator",
+                "bottom",
+                "spot",
+                "point",
+                "position",
+                "fractions"
+              ]
+            ],
+            "first": "Put both ribbons at zero. Can you reach one landing using two different step sizes?",
+            "again": "Two lengths can match even when you count different numbers of steps. Compare the starts and stops with the same whole.",
+            "approaches": {
+              "Maya": "Can you check whether a different step size moves the halfway point of the same strip?",
+              "Daniel": "How could you tell a partner what has stayed the same after dividing each gap into two?",
+              "Anika": "Try two strips with unequal whole lengths. Is the matching fraction label enough to guarantee matching distances?",
+              "Robin": "Take one big step, then rewind and try two half steps. Where do your feet finish?",
+              "Samira": "Fold one paper strip into halves. Fold an equal strip into eighths. Where do the creases coincide?",
+              "Rafael": "What are two ways to reach the same endpoint using different sizes of jump?",
+              "Alex": "Sketch both lines on top of each other. Where can you draw a single point with two labels?",
+              "Elena": "How could you explain why the trail did not get longer just because you counted smaller steps?"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]

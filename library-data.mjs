@@ -380,15 +380,26 @@ export async function readLibrary() {
           if (figure.rowHeaders !== undefined && typeof figure.rowHeaders !== 'boolean') throw Error('Invalid figure row headers: ' + id);
           for (const field of ['label','prompt','answer','alternative','clue','reason']) requireText(coach?.figureStep?.[field],id);
           if (coach.figureStep.answer === coach.figureStep.alternative) throw Error('Repeated figure choice: ' + id);
-          if (!['timetable','scatter','table'].includes(figure.kind) || !Array.isArray(figure.columns) ||
+          if (!['timetable','scatter','table','number-line'].includes(figure.kind) || !Array.isArray(figure.columns) ||
               figure.columns.length !== 2 || !Array.isArray(figure.rows) || !figure.rows.length ||
               figure.rows.some(row => !Array.isArray(row) || row.length !== 2)) throw Error('Invalid figure: ' + id);
           for (const label of figure.columns) requireText(label, id);
           for (const value of figure.rows.flat()) {
             const valid = figure.kind === 'scatter' ? Number.isFinite(value) && value > 0 :
-              figure.kind === 'table' ? Number.isFinite(value) || (typeof value === 'string' && value.trim()) :
+              ['table','number-line'].includes(figure.kind) ? Number.isFinite(value) || (typeof value === 'string' && value.trim()) :
                 typeof value === 'string' && /^([01]\d|2[0-3]):[0-5]\d$/.test(value);
             if (!valid) throw Error('Invalid figure value: ' + id);
+          }
+          if (figure.kind === 'number-line') {
+            const inside = figure.rows.slice(1,-1).map(([,label])=>label);
+            const markers = inside.filter(label=>label !== '—');
+            if (![2,3,4,6,8].includes(figure.rows.length-1) ||
+                figure.rows[0][1] !== '0' || figure.rows.at(-1)[1] !== '1' ||
+                !figure.rows.every(([steps],index)=>steps === index) || !markers.length ||
+                !markers.every(label=>typeof label === 'string' && /^[A-Z]$/.test(label)) ||
+                new Set(markers).size !== markers.length) {
+              throw Error('Expected evenly spaced ticks with unique markers from zero to one: ' + id);
+            }
           }
           if (figure.plot !== undefined && typeof figure.plot !== 'boolean') throw Error('Invalid figure plot: ' + id);
           if (figure.plot && (figure.kind !== 'table' || !figure.rowHeaders ||
