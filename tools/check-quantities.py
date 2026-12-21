@@ -32,6 +32,7 @@ with sync_playwright() as pw:
         if url.startswith('http:'):
             expect(page.locator('#tutor-status')).to_contain_text('Local model detected')
         board = page.locator('#tutor-answer')
+        status = page.locator('#tutor-status')
         decisions = page.locator('#teacher-decisions')
         composer = page.locator('#tutor-question')
         review = page.evaluate('JSON.stringify(studioReview.snapshot())')
@@ -41,6 +42,13 @@ with sync_playwright() as pw:
             expect(board).to_contain_text(expected)
             expect(page.locator('#teacher-reply')).to_be_focused()
             assert page.evaluate('document.body.scrollWidth <= innerWidth')
+        def hesitate(draft):
+            composer.fill(draft)
+            page.press('#ask-tutor','Enter')
+            expect(status).to_contain_text('Share one result when you’re ready.')
+            expect(composer).to_have_value(draft)
+            expect(composer).to_be_focused()
+            expect(composer).to_have_attribute('aria-describedby','tutor-status')
         ask('0.25 m² in cm²','2500 cm²')
         decisions.get_by_text('Try a similar calculation').click()
         expect(board).to_contain_text('2.25 m² in cm²')
@@ -48,10 +56,9 @@ with sync_playwright() as pw:
         for draft in ['22500 cm²?', 'I think it is 22500 cm²', 'What is 22500 cm²?',
                       'What is 22500 cm²',
                       '22500 cm² or 2500 cm²']:
-            ask(draft,'Share one result when you’re ready.')
+            hesitate(draft)
             preview = page.evaluate('draft=>studioReplyDraft(draft)',draft)
             assert 'tentative' in preview['practiceDraft']
-            expect(composer).to_have_value(draft)
             expect(board).to_contain_text('2.25 m² in cm²')
             assert '22500' not in board.inner_text()
             assert decisions.get_by_role('button').all_inner_texts() == options
@@ -70,10 +77,11 @@ with sync_playwright() as pw:
         assert '12' not in board.inner_text()
         page.select_option('#tutor-mode','challenge')
         ask('2 ÷ 6','4 ÷ 6')
-        ask('8/12?','Share one result when you’re ready.')
-        expect(composer).to_have_value('8/12?')
+        hesitate('8/12?')
         assert '2/3' not in board.inner_text()
         ask('8/12','2/3')
+        expect(composer).not_to_have_attribute('aria-describedby','tutor-status')
+        expect(status).not_to_contain_text('Share one result')
         decisions.get_by_text('Try another').click()
         page.click('#teacher-clue')
         assert '=' not in board.inner_text()

@@ -396,6 +396,7 @@
   }
   function interrupt() {
     clearTeacherAnnouncement();
+    if (quantityTask) connection();
     closeClaimCheck(true);
     lessonInquiryState = undefined;
     computingTalk = undefined;
@@ -1525,10 +1526,8 @@
       else say('What would you like to try next?', 'question', 'Your turn');
       question.focus();
     }];
-    const deciding = action === 'attempt' && quantityDeciding(input);
-    if (action === 'attempt' && !deciding) question.value = '';
-    const feedback = action === 'attempt' && (deciding ?
-      'Share one result when you’re ready. '+task.hint : window.studioQuantity.assess(task,input));
+    if (action === 'attempt') question.value = '';
+    const feedback = action === 'attempt' && window.studioQuantity.assess(task,input);
     if (action === 'worked' || feedback === null) {
       question.value = '';
       const next = window.studioQuantity.practice(task.prompt);
@@ -1538,7 +1537,7 @@
       return;
     }
     const lead = action === 'hint' ? task.hint : feedback || 'Try this one.';
-    say(lead+' '+task.prompt,deciding || action === 'hint' ? 'hint' : feedback ? 'retry' : 'question','Calculation practice',
+    say(lead+' '+task.prompt,feedback ? 'retry' : action === 'hint' ? 'hint' : 'question','Calculation practice',
       [['Give me a clue',clue],['Show the working',explain],back]);
     quantityTask = task;
     decisions.dataset.calculation = 'true';
@@ -2961,6 +2960,11 @@
     }
     if (quantityTask) {
       const request = quantityRequest(input);
+      if (!request && quantityDeciding(input)) {
+        connection('Share one result when you’re ready. '+quantityTask.hint,true);
+        question.focus();
+        return;
+      }
       if (request) question.value = '';
       return quantityPractice(quantityTask,request || 'attempt',input);
     }
