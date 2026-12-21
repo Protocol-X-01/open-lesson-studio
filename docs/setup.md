@@ -30,6 +30,14 @@ The spoken classroom uses a separate English voice and listening pack. You can u
 
 With the speech pack installed, choose **Talk to my teacher about this lesson**. Choose **Speak a question**, then start and finish recording. Review the transcript and choose **Add to question**. You can edit it before **Ask followed by the teacher’s name**. **Hear this reply** reads the result with the chosen teacher’s English voice. Only include a previous exchange when you want the model to refer to it. The selected teacher guides the teaching approach. A model may still reveal too much in a hint or give an incorrect explanation.
 
+## Use the website offline on a phone or tablet
+
+Open the HTTPS classroom and choose **Use this classroom offline** at the bottom of the page. Select **Save offline classroom** and leave the page open until it confirms the save. It downloads the written classroom, teacher recordings, stories and flashcard audio. Allow about 135 MB for this release. The classroom keeps a complete saved copy while preparing a refresh, so a refresh can temporarily need extra storage.
+
+For an iPhone or iPad Home Screen app, open the website in Safari, choose **Add to Home Screen** and **Open as Web App**, then open the new icon before saving the classroom. [Apple’s iPhone guide](https://support.apple.com/guide/iphone/open-as-web-app-iphea86e5236/ios) · [Apple’s iPad guide](https://support.apple.com/en-gb/guide/ipad/ipad8f1f7a29/ipados)
+
+Reopen the same site or Home Screen app while offline. **Refresh offline copy** checks for a new version when connected. Reopen the classroom to use it after the refresh completes. **Remove offline copy** releases the classroom files. Manage personal notebooks and other learner information through the notebook controls. The offline copy uses browser storage, which the device can clear under storage pressure. [WebKit storage policy](https://webkit.org/blog/14403/updates-to-storage-policy/)
+
 ## Build and verify
 
 The repository includes the built classroom. To edit the source, change the teaching units under `curriculum/`, then run:
@@ -43,7 +51,7 @@ node --test test.mjs server.test.mjs profiles.test.mjs
 
 The build embeds the teacher portraits, authored lessons, styles and interactions in the single HTML file. Each lesson has a worked example, two multiple-choice checks with specific feedback, a teach-back prompt, two self-check criteria and a takeaway. The tests validate the lesson structure, offline packaging and local tutor request handling.
 
-Both ZIPs are generated in `examples/` for local use. The Pages workflow builds the same two editions under `downloads/` with a `SHA256SUMS` file. To prepare the site locally, run `bash tools/stage-pages.sh` with a new output directory. Android rehearsals build the browser downloads from the same pinned Git revision and keep the hashes of the frozen files. Rehearsals from older revisions still use their committed archives.
+Both ZIPs are generated in `examples/` for local use. The Pages workflow builds the same two editions under `downloads/` with a `SHA256SUMS` file. To prepare the site locally, run `bash tools/stage-pages.sh` with a new output directory. The staged website includes the Home Screen manifest and an opt-in offline copy. Run `python3 tools/check-web-offline.py PATH_TO_STAGED_SITE` with Chromium and Playwright WebKit to check interrupted download, failed refresh, offline playback, and removal. Android rehearsals build the browser downloads from the same pinned Git revision and keep the hashes of the frozen files. Rehearsals from older revisions still use their committed archives.
 
 
 **Language choices.** The six books have complete offline editions in English, Spanish, French and Arabic. The course texts are written in English. You can name another written language for replies and translations with a compatible local chat model. A translation sends only the library selection and requested language to the local server. Your personal notes stay in your notebook. Output quality and language coverage depend on the installed model.

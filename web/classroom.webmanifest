@@ -1,0 +1,11 @@
+{
+  "id": "./",
+  "name": "Open Lesson Studio",
+  "short_name": "Lesson Studio",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#163d34",
+  "background_color": "#f8f5ec",
+  "icons": [{"src": "classroom-512.png", "sizes": "512x512", "type": "image/png"}]
+}

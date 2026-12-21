@@ -12,6 +12,7 @@ mkdir -- "$site"
 mkdir "$site/assets" "$site/downloads"
 cp index.html privacy.html "$site/"
 cp -r assets/lesson-voices "$site/assets/"
+node tools/stage-web-classroom.mjs "$site"
 python3 tools/spoken_package.py --both --output "$site/downloads/Spoken-Classroom.zip"
 (
     cd "$site/downloads"
