@@ -119,6 +119,7 @@ with sync_playwright() as pw:
     science_examples = os.environ.get("SCIENCE_EXAMPLE_ORCA") == "1"
     primary_examples = os.environ.get("PRIMARY_EXAMPLE_ORCA") == "1"
     energy_examples = os.environ.get("ENERGY_EXAMPLE_ORCA") == "1"
+    upper_physics_examples = os.environ.get("UPPER_PHYSICS_EXAMPLE_ORCA") == "1"
     english_examples = os.environ.get("ENGLISH_EXAMPLE_ORCA") == "1"
     first_maths_examples = os.environ.get("FIRST_MATHS_EXAMPLE_ORCA") == "1"
     choice_examples = english_examples or first_maths_examples
@@ -140,7 +141,7 @@ with sync_playwright() as pw:
     time_graph = os.environ.get("TIME_GRAPH_ORCA") == "1"
     story = os.environ.get("STORY_ORCA") == "1"
     if (clarify_question or worked_review or reflection or computing_questions or computing_examples or science_examples or
-            primary_examples or energy_examples or choice_examples or first_science or measurement_models or
+            primary_examples or energy_examples or upper_physics_examples or choice_examples or first_science or measurement_models or
             teacher_approaches or cart_runs or sound_path or evidence_reviews or delayed_quantities or upper_predictions or
             probability or tutor_recovery or fraction_lines or primary_geometry or time_graph or story) and not port:
         page.context.set_offline(True)
@@ -1541,9 +1542,16 @@ with sync_playwright() as pw:
         browser.close()
         raise SystemExit(0)
 
-    if computing_examples or science_examples or primary_examples or energy_examples or choice_examples:
+    if computing_examples or science_examples or primary_examples or energy_examples or upper_physics_examples or choice_examples:
         page.click("#welcome-skip")
-        if primary_examples:
+        if upper_physics_examples:
+            examples = [
+                ("england-ks4-circuits/0",0,"0.5 amperes","In a model pump circuit",
+                 "9 amps","leaves out a component the same current passes through"),
+                ("us-hs-momentum/0",0,"2 kilogram meters per second to the left","Two skaters have momenta",
+                 "+13 kg m/s","counts both skaters as moving in the same direction")
+            ]
+        elif primary_examples:
             examples = [
                 ("england-year4-sound/1",0,"The note from the music box","one clip is longer","Count all repeats in each clip as it is","A longer clip can capture extra repeats"),
                 ("us-grade4-energy/1",1,"Does the target travel farther in the faster trial?","a tally of blocks","Does changing the release point make the car arrive sooner?","you would need a time measurement")
@@ -1627,8 +1635,11 @@ with sync_playwright() as pw:
                 assert first_reason.evaluate("button=>button===document.activeElement")
                 wait_for_speech(first_reason.get_attribute("aria-label"),offset)
             else:
+                offset = len(announcements())
                 key("Tab")
                 assert page.locator("#review-writing:focus").count() and page.input_value("#review-writing")=="My idea"
+                if upper_physics_examples:
+                    wait_for_speech(page.locator("label[for=review-writing]").inner_text(),offset)
             assert page.evaluate("studioReview.snapshot()")==supported
             print(course,message,flush=True)
         browser.close()

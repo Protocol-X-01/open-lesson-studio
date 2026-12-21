@@ -24,6 +24,8 @@ Choose **Try a different example · review again tomorrow** to get help. The cla
 
 Both extracted downloads passed 18 independent review checks on simulated days 1, 4 and 11, and all 18 guided examples across the eight teachers at 320 CSS pixels. The guided checks covered correct, mistaken and uncertain choices, keyboard focus, return to the original draft and one saved rotation for tomorrow. The two downloads reproduced byte for byte on the same host. All 2,232 standalone recordings match the previous candidate.
 
+Orca 51.2 with Chromium 156 announced the original question, the guided-example action, the new question and the worked correction for one circuits review and one momentum review in both extracted `a359717` downloads. Tab returned to **My reason** and Orca announced the field label. The draft and the next-day schedule stayed intact. Run `UPPER_PHYSICS_EXAMPLE_ORCA=1 bash tools/check-orca.sh /path/to/classroom.html` to repeat the offline keyboard check. [Android TalkBack rehearsal and its remaining checks](android/physics-reviews-a359717.md#installed-delayed-reviews)
+
 Three synthetic microphone inputs in the packaged local classroom passed through Kokoro and Whisper Tiny. The British-English recording of “They overlap” returned “They overlapped,” and “One point one amps” returned “1.1A.” Both previews matched the intended choice. The American-English input “The ranges can agree” also matched. Each choice required confirmation, preserved the original draft and kept the saved interval. Physical microphones, pronunciation quality and independent learner outcomes remain open.
 
 ## Repeat a comparison
