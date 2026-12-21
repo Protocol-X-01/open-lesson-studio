@@ -74,11 +74,11 @@ if (process.argv[1] && pathToFileURL(resolve(process.argv[1])).href === import.m
   if (library === '--preflight') {
     if (!build) throw Error('Pass the Android Cargo target directory');
     console.log('Checked '+checkCache(build)+' cached Android classroom files.');
-    process.exit(0);
+  } else {
+    const dist = new URL('../app/dist/',import.meta.url);
+    const folder = 'assets/lesson-voices/';
+    const files = ['index.html', ...readdirSync(new URL(folder,dist)).map(file => folder+file)];
+    const staged = new Map(files.map(name => [name,readFileSync(new URL(name,dist))]));
+    console.log(JSON.stringify(verifyAssets(readFileSync(library),staged,candidates(build))));
   }
-  const dist = new URL('../app/dist/',import.meta.url);
-  const folder = 'assets/lesson-voices/';
-  const files = ['index.html', ...readdirSync(new URL(folder,dist)).map(file => folder+file)];
-  const staged = new Map(files.map(name => [name,readFileSync(new URL(name,dist))]));
-  console.log(JSON.stringify(verifyAssets(readFileSync(library),staged,candidates(build))));
 }

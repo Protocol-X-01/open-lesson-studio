@@ -79,6 +79,10 @@ parser.add_argument('--review-english', choices=['england','us'],
                     help='With --review-cycle, use a secondary English example and revisit fresh questions')
 parser.add_argument('--review-upper-maths', choices=['england','us'],
                     help='With --review-cycle, test numerical coaching and the delayed upper-secondary transfer')
+parser.add_argument('--review-physics', choices=['england','us'],
+                    help='With --review-cycle, test a guided circuits or momentum review and its next two variants')
+parser.add_argument('--stage-physics-review-reader', action='store_true',
+                    help='Stop at the guided example control for a separate TalkBack check')
 parser.add_argument('--upper-review-part', choices=['coach','day1','day4','day11','day12'],
                     help='Run one part of the upper-secondary check, reopening the saved notebook for each review day')
 parser.add_argument('--notebook-restart', action='store_true',
@@ -235,11 +239,13 @@ if args.secondary_computing and any([args.review_cycle, args.notebook_restart, a
                                      args.puzzle_reason, args.source_trail]):
     parser.error('Run secondary computing on its own')
 review_paths = [args.review_work, args.review_evidence, args.review_inquiry, args.review_primary, args.review_english,
-                args.review_upper_maths]
+                args.review_upper_maths, args.review_physics]
 if any(review_paths) and (not args.review_cycle or sum(map(bool,review_paths)) > 1):
     parser.error('Choose one review path with --review-cycle')
 if args.upper_review_part and not args.review_upper_maths:
     parser.error('--upper-review-part requires --review-upper-maths')
+if args.stage_physics_review_reader and not args.review_physics:
+    parser.error('--stage-physics-review-reader requires --review-physics')
 if args.review_cycle and (args.notebook_restart or args.drawing or args.puzzle_reason or args.source_trail):
     parser.error('Run the review cycle on its own')
 if args.puzzle_screens and not args.puzzle_reason:
@@ -1881,29 +1887,36 @@ def review_cycle():
         print('Day two',review['alternate']['prompt'],flush=True)
 
     def guided_cycle(paths):
-        region = args.review_english or args.review_primary
+        region = args.review_english or args.review_primary or args.review_physics
         english = bool(args.review_english)
-        source = Path(__file__).resolve().parents[1]/'courses'/('pathways.json' if english else 'primary-physical.json')
+        physics = bool(args.review_physics)
+        source_name = 'upper-physical.json' if physics else 'pathways.json' if english else 'primary-physical.json'
+        source = Path(__file__).resolve().parents[1]/'courses'/source_name
         courses = json.loads(source.read_text())
         if english:
             course = next(c for c in courses if c['id']==region+'-ks4-english')
-            lesson = course['lessons'][0]
         else:
             course = next(c for c in courses if c['path']==region)
-            lesson = course['lessons'][1]
+        index = 2 if physics else 0 if english else 1
+        lesson = course['lessons'][index]
         review, coach = lesson['review'], lesson['coach']
         label = 'England · National Curriculum' if region=='england' else 'US · California standards'
         nodes = pick(paths,label)
         for field,option in [('course-stage',course['year']),('course-subject',course['subject'])]:
             nodes = pick(tap(reveal(nodes,field),field),option)
-        title = ('1. ' if english else '2. ') + lesson['title']
+        if physics:
+            nodes = pick(tap(reveal(nodes,'course-picker'),'course-picker'),course['title'])
+        title = f"{index+1}. {lesson['title']}"
         nodes = tap(reveal(nodes,title),title)
         nodes = tap(reveal(nodes,'course-discuss'),'course-discuss')
         wrong = next(iter(coach['retry']))
         nodes = enter(reveal(nodes,'tutor-question'),wrong)
         require(heard(nodes,coach['retry'][wrong]),'Missing targeted clue')
         require(heard(nodes,'A review of this skill is planned for'),'Missing supported practice review')
-        tap(reveal(nodes,'stage-close',up=True),'stage-close')
+        if physics:
+            shell('input','keyevent','KEYCODE_ESCAPE')
+        else:
+            tap(reveal(nodes,'stage-close',up=True),'stage-close')
         save()
 
         nodes = visit(1)
@@ -1917,6 +1930,10 @@ def review_cycle():
         if written:
             nodes = submit(nodes,draft)
         example = review['example']
+        if args.stage_physics_review_reader:
+            reveal(nodes,'review-example')
+            print('Guided example control is ready for TalkBack.',flush=True)
+            return
         nodes = tap(reveal(nodes,'review-example'),'review-example')
         clue = control(nodes,'review-clue')['text']
         require(example['prompt'] in clue and example['explain'] not in clue,'Example leaked or failed to open')
@@ -2082,7 +2099,7 @@ def review_cycle():
             return
         if args.review_evidence:
             return evidence(paths)
-        if args.review_primary or args.review_english:
+        if args.review_primary or args.review_english or args.review_physics:
             return guided_cycle(paths)
         courses = pick(paths, 'England · National Curriculum')
         stages = tap(reveal(courses, 'course-stage', limit=1650), 'course-stage')
