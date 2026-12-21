@@ -309,7 +309,7 @@ function inquiryPractice(steps,input,last) {
       if (!count) return match;
       const rest = parts.slice(count).join(' ');
       return whole+'.'+digits.slice(0,count).join('')+(rest ? ' '+rest : '');
-    }).replace(/^\.(?=\d)/,'0.').replace(/\bkg\s*[⋅·]\s*m\s*\/\s*s\b/g,'kg m/s');
+    }).replace(/^\.(?=\d)/,'0.').replace(/ *°$/,' degrees').replace(/\bkg\s*[⋅·]\s*m\s*\/\s*s\b/g,'kg m/s');
   const division = value.match(/^(\d{1,4})\s*(?:\/|÷| divided by )\s*(.+)$/);
   if (division) return retry(step.retry?.[division[1]+'/'+numericForm(division[2])] ?? step.clue);
   const match = value.match(/^(\d{1,4}(?:\.\d{1,3})?)(?: *([a-z]+(?:[ /][a-z]+)*))?$/);
@@ -1703,6 +1703,29 @@ function transferContext(coach,last) {
     (coach.discussion && (coach.discussion.connect === last || coach.discussion.ideas.some(idea => idea.ask === last)));
 }
 
+function lessonChoiceQuestion(lesson,input,last) {
+  const coach = lesson.coach;
+  if (!coach?.method) return;
+  const fresh = transferContext(coach,last);
+  const clue = fresh ? coach.transferHint : coach.hint;
+  const question = input.toLowerCase().trim().replace(/\s+/g,' ').replace(/^(?:please )/,'');
+  if (/^(?:can you |could you )?(?:just )?(?:tell|give|show) me (?:the )?(?:answer|solution)(?: please)?[.!?]*$/.test(question)) {
+    return {text:clue + ' Tell me what you would check first.'};
+  }
+  const proposed = question.match(/^(?:is it|could it be|would it be|what about|how about|maybe|perhaps) (.+?)[?.!]*$/);
+  const asked = /[?？]\s*$/.test(question);
+  if (!proposed && !asked) return;
+  const labels = fresh ? [...(coach.transferAnswers || []),...(coach.transferRetry || []).flatMap(item => item.values)] :
+    [coach.answer,...Object.keys(coach.retry)];
+  const options = (proposed?.[1] || question).replace(/[?.!？]+$/,'').split(/\s+or\s+/);
+  const measuresAngles = labels.some(label => /^\d+ degrees$/.test(label));
+  const namesChoice = option => labels.some(label => equivalent(label.toLowerCase(),option)) ||
+    (measuresAngles && /^\d+(?:\.\d+)?\s*(?:°|degrees?)?$/.test(option));
+  if (options.length <= 2 && options.every(namesChoice)) {
+    return {text:clue + ' What would help you decide? Share one choice when you are ready to check it.'};
+  }
+}
+
 function writtenReply(selected, question, mode, language, previous, teacher) {
   const coach = selected.coach;
   if (language && !/^english$/i.test(language)) return;
@@ -1721,6 +1744,8 @@ function writtenReply(selected, question, mode, language, previous, teacher) {
       lessonInquiry(selected,question,previous?.answer,teacher);
     if (inquiry) return inquiry.text;
   }
+  const choiceQuestion = mode !== 'challenge' && lessonChoiceQuestion(selected,question,previous?.answer);
+  if (choiceQuestion) return choiceQuestion.text;
   if (!coach) return;
   const clean = text => text.normalize('NFC').toLowerCase().trim()
     .replace(/\s+/g, ' ').replace(/[.?!]+$/, '');
@@ -2248,6 +2273,7 @@ writtenReply.inquiry = inquiry;
 writtenReply.lessonInquiry = lessonInquiry;
 writtenReply.tableReading = tableReading;
 writtenReply.algebraTurn = algebraTurn;
+writtenReply.lessonChoiceQuestion = lessonChoiceQuestion;
 writtenReply.practiceHint = practiceHint;
 writtenReply.asksForHint = asksForHint;
 writtenReply.hintQuestion = hintQuestion;

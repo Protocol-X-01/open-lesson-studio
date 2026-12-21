@@ -93,6 +93,12 @@ def check_mirror(page):
 
 with sync_playwright() as pw:
     browser = pw.chromium.launch(executable_path=shutil.which('chromium'), args=['--mute-audio'])
+    inquiry_questions = {
+        'england': ['Do longer arms make a bigger angle?', 'Would the tilted tile stop being a rectangle?',
+                    'Can a point on the mirror move when it is reflected?'],
+        'us': ['Do I count the marks or the gaps on the dial?', 'Which side do I read from?',
+               'Should I add the part we know to the total?'],
+    }
     for course in courses:
         page = browser.new_page(viewport={'width':320,'height':720},offline=True,reduced_motion='reduce')
         failures = []
@@ -213,8 +219,33 @@ with sync_playwright() as pw:
                 arg=f"c__{course['id']}__{index}.mp3")
             listen.press('Enter')
             expect(listen).to_have_attribute('aria-pressed','false')
+            working = page.locator('#course-response')
+            working.fill('I will use the drawing to check.')
             page.locator('#course-discuss').press('Enter')
             coach = lesson['coach']
+            inquiry, = lesson['inquiries']
+            ask('Is it '+coach['answer']+'?')
+            expect(board).to_contain_text('Share one choice when you are ready to check it.')
+            expect(board).not_to_contain_text(coach['reason'])
+            ask(inquiry_questions[course['path']][index])
+            expect(board).to_have_text(inquiry['first'])
+            if 'practice' in inquiry:
+                choose('Show me another way')
+                expect(board).to_have_text(inquiry['again'])
+                choose('Try it with numbers')
+                for step in inquiry['practice']:
+                    expect(board).to_contain_text(step['prompt'])
+                    ask(f"Is it {step['answer']} degrees?")
+                    expect(board).to_contain_text('Share one value when you are ready')
+                    expect(board).not_to_contain_text(step['worked'])
+                    wrong, clue = next(iter(step['retry'].items()))
+                    ask(wrong+' degrees')
+                    expect(board).to_contain_text(clue)
+                    expect(board).not_to_contain_text(step['worked'])
+                    ask(f"{step['answer']}°")
+                    expect(board).to_contain_text(step['worked'])
+            choose('Back to my question')
+            assert page.evaluate('studioReview.snapshot()') is None
 
             choose('Read the drawing')
             figure_step = coach['figureStep']
@@ -240,6 +271,7 @@ with sync_playwright() as pw:
             assert page.evaluate('studioReview.snapshot()') is None
             assert page.evaluate('document.documentElement.scrollWidth') == 320
             page.locator('#stage-close').press('Enter')
+            expect(working).to_have_value('I will use the drawing to check.')
 
         index = 1
         lesson = course['lessons'][index]

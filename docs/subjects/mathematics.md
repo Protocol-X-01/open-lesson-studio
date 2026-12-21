@@ -3717,6 +3717,15 @@ Place the corner of a square at each hinge. Which opening stays inside it?
 </details>
 
 <details>
+<summary>Will a hinge open wider if I extend its arms?</summary>
+
+Trace the directions of the two arms. Extend one arm along the same line. Which direction changed?
+
+Put a square corner at the hinge before and after extending the arm. Compare how much the arms turn away from each other.
+
+</details>
+
+<details>
 <summary>Check your thinking</summary>
 
 Hinge A. Its opening is smaller than a right angle even though its arms reach farther.
@@ -3887,6 +3896,15 @@ Count the spaces between the bead and the mirror. Does the position on the right
 </details>
 
 <details>
+<summary>Where does the reflection of a bead on the fold go?</summary>
+
+Mark a dot on the fold of a piece of paper. When you fold the paper, where does that dot meet the crease?
+
+Measure from the dot to the mirror. A reflection keeps this distance. What does that tell you when the starting distance is zero?
+
+</details>
+
+<details>
 <summary>Check your thinking</summary>
 
 Square P. It keeps the row and puts the bead the same distance across the mirror.
@@ -3968,6 +3986,15 @@ The robot starts at P and turns through Q to R. How many degrees does it turn?
 <summary>Give me a hint</summary>
 
 How many complete gaps did the robot travel after leaving P?
+
+</details>
+
+<details>
+<summary>Should I count the spaces between marks when the pointer turns?</summary>
+
+Move a finger from the starting mark to the very next mark. Count that move once. What movement would you count before your finger leaves the start?
+
+A mark gives a direction. A gap measures the turn to the next mark. On an evenly divided dial, how could you find the size of one gap before counting several?
 
 </details>
 
@@ -4137,6 +4164,15 @@ The full turn from ray A to ray C shown here is 115 degrees. Ray B splits off 40
 <summary>Give me a hint</summary>
 
 Which labelled number covers both parts of the diagram?
+
+</details>
+
+<details>
+<summary>Do I add the marked part to the whole angle?</summary>
+
+Trace the opening that the total measures. Now trace the known part inside it. Would adding that part to the total count any of the opening twice?
+
+Draw a bar for the whole turn and mark the known part inside it. What length of bar is still unmarked? Check by putting both parts back together.
 
 </details>
 

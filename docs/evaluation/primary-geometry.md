@@ -10,13 +10,21 @@ In **Align a protractor**, learners position the center, tilt the tool, select a
 
 Each lesson includes a new problem, two misconception-specific retries and three delayed review variants. In one lesson per course, all eight teachers offer a different spoken way to test the learner’s idea. The six lesson recordings and 16 teacher replies use the course accent. The workbook puts new problems in the working pages and worked explanations in the answer section.
 
+## Teacher questions and follow-up practice
+
+Each lesson recognises a common question in several wordings. The teacher can guide learners to compare hinge directions, check corners after rotation, follow a point on a fold, count gaps between dial marks, find the starting zero, or separate a known angle from the whole. An undecided choice brings a clue and an invitation to make a choice. Checking a submitted choice still leads to the method question.
+
+Two California inquiries offer extra practice with ten equal gaps and a new pair of adjacent angles. The teacher asks for one value, lets learners revise their answer and shows the worked arithmetic after they reach the correct measure. The learner can then return to the original question. The new practice leaves scheduled review intact.
+
+Nine synthetic questions were tested through the previous and updated tutor with and without a model. The previous offline tutor could answer one of the nine and confirmed a tentative guess. With Qwen 2.5 1.5B, one run treated arm length as a cause of angle size, incorrectly restricted rectangles to squares, read the protractor from 60 to 120, and advised adding a known part to the total. It also disclosed the target for two requests. The updated tutor returned a written lesson reply for all nine, with identical answers whether the same local model was available or absent. This is a regression sample for these lesson routes. Independent learner performance and open-ended model accuracy remain separate evaluation work.
+
 ## Local checks
 
-Run `python3 tools/check-primary-geometry.py --page PATH_TO_EXTRACTED_HTML` for the two regional routes in offline Chromium at 320 CSS pixels. It checks drawings and their accessible names, lesson recordings, retries, explicit feedback, all eight recorded replies per course, and the A4 and Letter workbooks. Run `python3 tools/check-science-review-cycle.py --primary-geometry --page PATH_TO_EXTRACTED_HTML` for the 18 delayed-review prompts and their reason checks at days 1, 4 and 11.
+Run `python3 tools/check-primary-geometry.py --page PATH_TO_EXTRACTED_HTML` for the two regional routes in offline Chromium at 320 CSS pixels. It checks drawings and their accessible names, lesson recordings, tentative choices, questions in new wording, new numerical practice, transfer retries, all eight recorded replies per course, and the A4 and Letter workbooks. Run `python3 tools/check-science-review-cycle.py --primary-geometry --page PATH_TO_EXTRACTED_HTML` for the 18 delayed-review prompts and their reason checks at days 1, 4 and 11.
 
 Both download editions passed the geometry route in four simulated iPhone and iPad profiles in Linux WebKit and an Android tablet Chromium profile. The touch test used the normal course selections, diagram, audio, targeted misconception feedback, the vertical mirror pattern and the first protractor measurement. At 320 CSS pixels the keyboard route checked both mirror orientations, each feedback branch, separate working for each pattern and the full grid width. It also checked the tilted second protractor setup, both reasoning choices and the draft after switching angles or visiting a different lesson. Run `python3 tools/check-mobile-media.py PATH_TO_EXTRACTED_HTML --primary-geometry`.
 
-In both downloads Orca announced the descriptions of the rotated tiles and of the two-scale protractor after the harness focused each figure. After keyboard submission it announced the missing reflection clue in **Build a mirror pattern**, and the misplaced-center clue and successful 70-degree measurement in **Align a protractor**. Run `PRIMARY_GEOMETRY_ORCA=1 bash tools/check-orca.sh PATH_TO_EXTRACTED_HTML` in the isolated Chromium and Orca environment.
+In both downloads Orca announced the descriptions of the rotated tiles and of the two-scale protractor after the harness focused each figure. After keyboard submission it announced the missing reflection clue, the teacher’s reply about a point on the fold, and the feedback from the protractor exercise. Run `PRIMARY_GEOMETRY_ORCA=1 bash tools/check-orca.sh PATH_TO_EXTRACTED_HTML` in the isolated Chromium and Orca environment.
 
 ## Independent transfer tasks
 

@@ -460,6 +460,44 @@ test('teacher approaches stay with their inquiry and return to the shared explan
   assert.equal(combinations,488);
 });
 
+test('primary geometry coaches uncertain choices and checks new angles before explaining them', () => {
+  const cases = [
+    ['Compare the puppet hinges','Do longer arms make a bigger angle?'],
+    ['Sort the stage tiles','Would the tilted tile stop being a rectangle?'],
+    ['Mirror a costume pattern','Can a point on the mirror move when it is reflected?'],
+    ['Measure a turn in degrees','Do I count the marks or the gaps on the dial?'],
+    ['Read the correct protractor scale','Which side do I read from?'],
+    ['Find the missing part of a turn','Should I add the part we know to the total?']
+  ];
+  for (const [title,question] of cases) {
+    const lesson = lessons.find(item => item.title === title);
+    const topic = lesson.inquiries[0];
+    const {coach} = lesson;
+    assert.equal(reply(lesson,question,'auto',null,null,'Robin'),topic.first);
+    assert.equal(reply(lesson,'Why?','auto',null,{answer:topic.first},'Robin'),
+      topic.approaches?.Robin ?? topic.again);
+    assert.equal(reply.lessonInquiry(lesson,'Do I add sugar to the cake?',undefined),undefined);
+    const choice = coach.answer.replace(' degrees','°');
+    assert.match(reply(lesson,'Is it '+choice+'?','auto'),/Share one choice/);
+    if (choice.endsWith('°')) {
+      assert.equal(reply(lesson,'Could it be 61°?','auto'),reply(lesson,'Is it '+choice+'?','auto'));
+    }
+    assert.match(reply(lesson,choice+' or '+Object.keys(coach.retry)[0]+'?','check'),/Share one choice/);
+    assert.equal(reply(lesson,choice,'check'),'That choice fits. '+coach.method.prompt);
+    assert.equal(reply(lesson,'Please tell me the answer.','auto'),coach.hint+' Tell me what you would check first.');
+    assert.match(reply(lesson,'Could it be '+coach.transferAnswers[0]+'?','auto',null,{answer:coach.transfer}),
+      /Share one choice/);
+    for (const step of topic.practice || []) {
+      const wrong = Object.keys(step.retry)[0];
+      const retry = reply.lessonInquiry(lesson,wrong+' degrees',step.prompt);
+      assert.equal(retry.text,step.retry[wrong]+' '+step.prompt);
+      assert.equal(reply.lessonInquiry(lesson,'Is it '+step.answer+'°?',step.prompt).text,
+        'Share one value when you are ready to check it. '+step.prompt);
+      assert.ok(reply.lessonInquiry(lesson,step.answer+'°',step.prompt).text.startsWith(step.worked));
+    }
+  }
+});
+
 test('upper-secondary computing recognises unfamiliar questions and checks new values without revealing them', () => {
   const routes = [
     {

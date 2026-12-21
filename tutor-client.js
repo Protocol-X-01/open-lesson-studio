@@ -934,14 +934,14 @@
   function currentLessonInquiry(input) {
     if (!context || mode.value === 'challenge' || id('study-language').value.trim()) return;
     const last = lessonInquiryState?.text ?? answer.textContent;
-    const {practiceHint,lessonInquiry,tableReading,algebraTurn} = window.studioWrittenReply;
+    const {practiceHint,lessonInquiry,tableReading,algebraTurn,lessonChoiceQuestion} = window.studioWrittenReply;
     const lesson = material();
     return (!transfer && practiceHint(lesson,input,last)) ||
       (mode.value !== 'hint' && (
         (!methodRound?.parent && !methodRound?.claim && algebraTurn(lesson,input,Boolean(transfer),last)) ||
         (!transfer && !methodRound?.parent && tableReading(lesson,input,last,name())) ||
         lessonInquiry(lesson,input,last,name())
-      ));
+      )) || (!methodRound && !transfer && !checkpointTurn && lessonChoiceQuestion(lesson,input,last));
   }
   function lessonInquiryAction(input) {
     if (!lessonInquiryState) return;

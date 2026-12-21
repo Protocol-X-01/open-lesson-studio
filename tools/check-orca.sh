@@ -275,6 +275,22 @@ with sync_playwright() as pw:
                     sleep(.25)
                 else:
                     raise AssertionError((grade,clue,requests))
+                page.locator("#course-discuss").click()
+                page.locator("#tutor-question").fill("Can a point on the mirror move when it is reflected?")
+                page.locator("#ask-tutor").focus()
+                start = len(announcements())
+                key("Return")
+                passage = "Mark a dot on the fold of a piece of paper."
+                for _ in range(30):
+                    requests = announcements()[start:]
+                    spoken = next((line for line in requests if passage in line),None)
+                    if spoken:
+                        print(grade + ": " + spoken,flush=True)
+                        break
+                    sleep(.25)
+                else:
+                    raise AssertionError((grade,passage,requests))
+                page.locator("#stage-close").click()
         page.locator("#course-protractor > summary").click()
         check = page.get_by_role("button",name="Check my measurement",exact=True)
         start = len(announcements())

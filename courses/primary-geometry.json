@@ -474,7 +474,38 @@
               }
             }
           }
-        }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Will a hinge open wider if I extend its arms?",
+              "Does a longer arm change the angle?"
+            ],
+            "cues": [
+              [
+                "arms",
+                "arm",
+                "rays",
+                "ray"
+              ],
+              [
+                "longer",
+                "long",
+                "length",
+                "shorter",
+                "extend"
+              ],
+              [
+                "angle",
+                "opening",
+                "wider",
+                "wider opening"
+              ]
+            ],
+            "first": "Trace the directions of the two arms. Extend one arm along the same line. Which direction changed?",
+            "again": "Put a square corner at the hinge before and after extending the arm. Compare how much the arms turn away from each other."
+          }
+        ]
       },
       {
         "title": "Sort the stage tiles",
@@ -817,7 +848,23 @@
               "Rafael": "Keep the tile itself fixed and rotate the page. Which observations would count as evidence that its corners stayed the same?",
               "Robin": "Imagine four actors standing at the corners of a paper tile. When the tile turns, what opening should each actor still see?",
               "Samira": "Trace around a square with a finger, then turn the page. Which feature should you compare before naming the shape again?"
-            }
+            },
+            "cues": [
+              [
+                "tilted",
+                "turning",
+                "rotated",
+                "turn",
+                "rotate",
+                "tip"
+              ],
+              [
+                "rectangle",
+                "rectangles",
+                "corners",
+                "corner"
+              ]
+            ]
           }
         ]
       },
@@ -1319,7 +1366,32 @@
               }
             }
           }
-        }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Where does the reflection of a bead on the fold go?",
+              "Does a bead on the mirror stay in place?"
+            ],
+            "cues": [
+              [
+                "on the mirror",
+                "on the fold",
+                "on the line"
+              ],
+              [
+                "move",
+                "go",
+                "stay",
+                "same place",
+                "reflected",
+                "reflection"
+              ]
+            ],
+            "first": "Mark a dot on the fold of a piece of paper. When you fold the paper, where does that dot meet the crease?",
+            "again": "Measure from the dot to the mirror. A reflection keeps this distance. What does that tell you when the starting distance is zero?"
+          }
+        ]
       }
     ]
   },
@@ -1903,7 +1975,68 @@
               }
             }
           }
-        }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Should I count the spaces between marks when the pointer turns?",
+              "Does the starting mark count as part of the turn?"
+            ],
+            "cues": [
+              [
+                "count",
+                "counting",
+                "counted"
+              ],
+              [
+                "gap",
+                "gaps",
+                "spaces",
+                "marks",
+                "mark"
+              ],
+              [
+                "dial",
+                "turn",
+                "pointer",
+                "sector",
+                "sectors"
+              ]
+            ],
+            "first": "Move a finger from the starting mark to the very next mark. Count that move once. What movement would you count before your finger leaves the start?",
+            "again": "A mark gives a direction. A gap measures the turn to the next mark. On an evenly divided dial, how could you find the size of one gap before counting several?",
+            "practice": [
+              {
+                "prompt": "A dial has ten equal gaps. A pointer moves across one gap. How many degrees does it turn?",
+                "answer": 36,
+                "units": [
+                  "degree",
+                  "degrees"
+                ],
+                "clue": "Split one full turn equally into ten gaps. Check that ten of your chosen angle would make a full turn.",
+                "retry": {
+                  "10": "Ten is the number of gaps. Find the size of just one of them.",
+                  "360": "That is one full turn. Count how many equal gaps make that whole turn."
+                },
+                "worked": "A full turn measures 360 degrees. Ten equal gaps give 360 ÷ 10 = 36 degrees in one gap."
+              },
+              {
+                "prompt": "On the same dial, the pointer moves across exactly two gaps. How many degrees is that?",
+                "answer": 72,
+                "units": [
+                  "degree",
+                  "degrees"
+                ],
+                "clue": "Use the size of one gap twice.",
+                "retry": {
+                  "36": "That measures one move between marks. The pointer made two equal moves.",
+                  "108": "Check how many moves the pointer made. The starting mark is its position before the first move."
+                },
+                "worked": "Add the two equal gaps: 36 + 36 = 72 degrees."
+              }
+            ]
+          }
+        ]
       },
       {
         "title": "Read the correct protractor scale",
@@ -2163,7 +2296,27 @@
               "Rafael": "Compare the opening with a right angle first. How could that estimate help you rule out one of the readings?",
               "Robin": "Imagine counting along the tick marks as the ray turns. On which side would you begin your count?",
               "Samira": "Trace the starting ray all the way to the edge of the protractor. What number should you see on the row you use?"
-            }
+            },
+            "cues": [
+              [
+                "which",
+                "what",
+                "where",
+                "two"
+              ],
+              [
+                "scale",
+                "side",
+                "zero",
+                "numbers"
+              ],
+              [
+                "protractor",
+                "read",
+                "tick",
+                "start"
+              ]
+            ]
           }
         ]
       },
@@ -2640,7 +2793,53 @@
               }
             }
           }
-        }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Do I add the marked part to the whole angle?",
+              "How do I use the total and a known part to find a missing angle?"
+            ],
+            "cues": [
+              [
+                "add",
+                "subtract",
+                "take away",
+                "difference"
+              ],
+              [
+                "part",
+                "missing",
+                "inside",
+                "known"
+              ],
+              [
+                "total",
+                "whole",
+                "both parts"
+              ]
+            ],
+            "first": "Trace the opening that the total measures. Now trace the known part inside it. Would adding that part to the total count any of the opening twice?",
+            "again": "Draw a bar for the whole turn and mark the known part inside it. What length of bar is still unmarked? Check by putting both parts back together.",
+            "practice": [
+              {
+                "prompt": "Two adjacent angles make a turn of 142 degrees. The first measures 53 degrees. How many degrees is the second?",
+                "answer": 89,
+                "units": [
+                  "degree",
+                  "degrees"
+                ],
+                "clue": "Draw one bar for the total and mark the known angle inside it. Find the length of the piece left.",
+                "retry": {
+                  "53": "That is the marked angle. Look for the other opening.",
+                  "142": "That covers both parts. Which part of it is already known?",
+                  "195": "Adding the known part to the whole uses part of the opening twice."
+                },
+                "worked": "Subtract the known angle from the full opening: 142 − 53 = 89 degrees. Check: 53 + 89 = 142 degrees."
+              }
+            ]
+          }
+        ]
       }
     ]
   }
