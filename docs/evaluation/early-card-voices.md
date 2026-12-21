@@ -22,4 +22,6 @@ Run `STORY_ORCA=1 bash tools/check-orca.sh PATH_TO_EXTRACTED_HTML` with isolated
 
 Run `python3 tools/check-mobile-media.py PATH_TO_EXTRACTED_HTML --story-continue` to check a stopped story. The check starts Robin in England, interrupts the second part, returns from a different book and continues with Maya in California. It checks keyboard focus when starting playback, the separate **Start listening at** selection, the last track, and the cleared place after completion and after reload.
 
+Both browser downloads from `c9adf6c` repeated the three early deck playback checks and story continuation without network access. Each passed the four iPhone and iPad profiles in Linux WebKit and the Android tablet profile in Chromium. The [primary data rehearsal](primary-data.md#rehearsal) records the exact download hashes.
+
 These browser tests exercise touch, layout and playback. Physical-device checks and a human pronunciation review are still open. [Playwright’s WebKit testing scope](https://playwright.dev/docs/browsers#webkit)
