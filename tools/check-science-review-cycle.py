@@ -150,7 +150,7 @@ with sync_playwright() as pw:
         assert page.is_hidden('#review-start')
         save()
         print('Day',offset,'verified',count,'questions and a gap of',gap,flush=True)
-    if args.primary_geometry:
+    if args.primary_geometry or args.primary_data:
         page.clock.set_fixed_time(today+timedelta(days=30))
         page.reload()
         open_reviews()
@@ -171,6 +171,15 @@ with sync_playwright() as pw:
                 initial = page.evaluate('studioReview.snapshot()')
                 reason = card['reasoning']
                 wrong_reason = reason['wording']['alternative'][1]
+                if args.primary_data:
+                    for uncommitted in ['Maybe '+wrong_reason,
+                                        reason['wording']['answer'][1]+' or '+wrong_reason]:
+                        draft.fill(uncommitted)
+                        check_reason.press('Enter')
+                        assert 'I couldn’t check those words.' in page.inner_text('#review-clue')
+                        assert draft.input_value() == uncommitted
+                        assert page.evaluate('studioReview.snapshot()') == initial
+                        assert not page.inner_text('#review-feedback')
                 draft.fill(wrong_reason+'?')
                 check_reason.press('Enter')
                 assert 'That sounds like a question.' in page.inner_text('#review-clue')
@@ -202,7 +211,7 @@ with sync_playwright() as pw:
                 assert 'tomorrow' in page.inner_text('#review-feedback')
                 assert page.evaluate('studioReview.snapshot()') == supported and draft.input_value() == ''
                 tested += 1
-        print(tested,'supported geometry reviews preserved their drafts and choice order and rotated once.',flush=True)
+        print(tested,'supported reviews preserved their drafts and choice order and rotated once.',flush=True)
         save()
         assert wrong_reason not in page.evaluate('JSON.stringify(localStorage)')
         page.clock.set_fixed_time(today+timedelta(days=31))

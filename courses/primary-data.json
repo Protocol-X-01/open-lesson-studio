@@ -188,13 +188,17 @@
             "prompt": "Why do you start with four?",
             "answer": "It locates the reading in time",
             "alternative": "It is the measured temperature",
-            "probe": "Which of the two inputs is measured in minutes?",
+            "probe": "Look at the axis units. Would you find a minute on a thermometer?",
             "wording": {
               "answer": [
-                "use the time to locate a row"
+                "use the time to locate a row",
+                "four tells me when the reading was taken",
+                "i find minute four before reading the temperature"
               ],
               "alternative": [
-                "read four as a temperature"
+                "read four as a temperature",
+                "the thermometer showed four degrees",
+                "the number on the time axis is the temperature"
               ]
             }
           },
@@ -215,13 +219,17 @@
               "prompt": "What does eighteen record?",
               "answer": "Temperature at that time",
               "alternative": "Times the reading was repeated",
-              "probe": "Which quantity could you measure with a thermometer?",
+              "probe": "Point to the degrees axis. Does it measure warmth or count the dots?",
               "wording": {
                 "answer": [
-                  "eighteen is the temperature"
+                  "eighteen is the temperature",
+                  "it was eighteen degrees at minute six",
+                  "eighteen tells how warm it was at that time"
                 ],
                 "alternative": [
-                  "there were eighteen readings"
+                  "there were eighteen readings",
+                  "someone took eighteen separate readings",
+                  "eighteen counts how many times the reading was taken"
                 ]
               }
             }
@@ -243,13 +251,17 @@
               "prompt": "What would the two dots share?",
               "answer": "The same height",
               "alternative": "The same time position",
-              "probe": "Which scale controls vertical position?",
+              "probe": "If you move straight across between the dots, which axis value stays the same?",
               "wording": {
                 "answer": [
-                  "share the vertical reading"
+                  "share the vertical reading",
+                  "they line up across the graph at fourteen degrees",
+                  "the dots have equal temperatures at different times"
                 ],
                 "alternative": [
-                  "share a time on the bottom"
+                  "share a time on the bottom",
+                  "they sit at the same spot along the time axis",
+                  "both readings were taken at the same minute"
                 ]
               }
             }
@@ -468,13 +480,17 @@
             "prompt": "Which values should you compare?",
             "answer": "The changes in degrees",
             "alternative": "Only the final readings",
-            "probe": "Can two intervals finish together after rising by different amounts?",
+            "probe": "Find the starting reading for each interval. Could the warmer finish have had a warmer start?",
             "wording": {
               "answer": [
-                "compare the temperature differences"
+                "compare the temperature differences",
+                "i work out how many degrees each interval gained",
+                "compare each end temperature with its own start"
               ],
               "alternative": [
-                "compare only the ends"
+                "compare only the ends",
+                "i look at the two temperatures where the intervals end",
+                "the interval with the hottest end must have gained most"
               ]
             }
           },
@@ -495,13 +511,17 @@
               "prompt": "Which subtraction finds the size of the fall?",
               "answer": "Higher reading minus lower reading",
               "alternative": "Later time minus earlier time",
-              "probe": "Which numbers both have the unit degrees?",
+              "probe": "Which pair would give a difference in degrees? What would a difference in minutes describe?",
               "wording": {
                 "answer": [
-                  "subtract the two temperatures"
+                  "subtract the two temperatures",
+                  "take twelve degrees away from sixteen degrees",
+                  "use sixteen minus twelve to find the drop"
                 ],
                 "alternative": [
-                  "subtract the times"
+                  "subtract the times",
+                  "take two minutes away from seven minutes",
+                  "i subtract the earlier minute from the later minute"
                 ]
               }
             }
@@ -523,13 +543,17 @@
               "prompt": "What remains possible?",
               "answer": "A change between observations",
               "alternative": "A measured rise of ten degrees",
-              "probe": "Were the middle minutes measured?",
+              "probe": "Compare the units for the ten-minute gap and the two readings. Which change did the thermometer record?",
               "wording": {
                 "answer": [
-                  "it could change between readings"
+                  "it could change between readings",
+                  "the temperature might have moved in between and come back",
+                  "the two dots do not tell me what happened in the middle"
                 ],
                 "alternative": [
-                  "it must have risen by ten"
+                  "it must have risen by ten",
+                  "the ten minutes mean a rise of ten degrees",
+                  "going from minute ten to minute twenty adds ten degrees"
                 ]
               }
             }
@@ -739,13 +763,17 @@
             "prompt": "Why label it separately?",
             "answer": "The exact value may differ",
             "alternative": "All values on a line were measured",
-            "probe": "Where did the number come from?",
+            "probe": "Is there a recorded dot at minute three? What evidence would turn your estimate into a measurement?",
             "wording": {
               "answer": [
-                "the actual reading could differ"
+                "the actual reading could differ",
+                "no reading was taken there so the line only gives a guess",
+                "the thermometer could have shown something different at minute three"
               ],
               "alternative": [
-                "every point was recorded"
+                "every point was recorded",
+                "joining the dots makes every point on the line a reading",
+                "the line shows exactly what the thermometer read between the dots"
               ]
             }
           },
@@ -766,13 +794,17 @@
               "prompt": "What is this extra value?",
               "answer": "An observation at the chosen time",
               "alternative": "Another value copied from the line",
-              "probe": "Which action used a measuring tool?",
+              "probe": "Think about where each value comes from. Which action would add a new dot to the graph?",
               "wording": {
                 "answer": [
-                  "a new measured reading"
+                  "a new measured reading",
+                  "a thermometer reading at minute four would give new evidence",
+                  "it is a reading taken at the time we want to check"
                 ],
                 "alternative": [
-                  "copied the line again"
+                  "copied the line again",
+                  "i read the same joined line again",
+                  "following the line at minute four would give a second measurement"
                 ]
               }
             }
@@ -794,13 +826,17 @@
               "prompt": "What would tell you about the middle?",
               "answer": "Another observation between the times",
               "alternative": "The same pair of dots copied twice",
-              "probe": "How could you collect evidence about an unobserved time?",
+              "probe": "Would copying an end dot tell you what happened in the middle? What evidence could you add?",
               "wording": {
                 "answer": [
-                  "measure between the times"
+                  "measure between the times",
+                  "take a thermometer reading at a time between the dots",
+                  "measure once more before the second reading time"
                 ],
                 "alternative": [
-                  "copy the two points again"
+                  "copy the two points again",
+                  "i copy the two readings that are already there",
+                  "read the two end dots again and use those as the middle reading"
                 ]
               }
             }
@@ -1069,13 +1105,17 @@
             "prompt": "Why multiply three by five?",
             "answer": "There are three equal groups of five",
             "alternative": "Only the first mark represents five",
-            "probe": "Does the key change in the middle of the row?",
+            "probe": "Does the key change from one diamond to the next? Check each mark.",
             "wording": {
               "answer": [
-                "three marks each stand for five"
+                "three marks each stand for five",
+                "five pots for the first diamond and five for each of the next two",
+                "each of the three diamonds stands for five pots"
               ],
               "alternative": [
-                "count the key just once"
+                "count the key just once",
+                "i give five pots to the first diamond and one to the others",
+                "i only use the five for the first diamond"
               ]
             }
           },
@@ -1096,13 +1136,17 @@
               "prompt": "What does four count?",
               "answer": "The circles in the row",
               "alternative": "The balls represented by each circle",
-              "probe": "Which part of the graph lists the number of circles?",
+              "probe": "Point to the key and then to the row. Where do you see the balls per circle, and where do you count circles?",
               "wording": {
                 "answer": [
-                  "the number of circles"
+                  "the number of circles",
+                  "four is how many circles i can see in the row",
+                  "i count four marks before using the key"
                 ],
                 "alternative": [
-                  "the group size"
+                  "the group size",
+                  "four tells me the balls in one circle",
+                  "each circle stands for four balls"
                 ]
               }
             }
@@ -1124,13 +1168,17 @@
               "prompt": "How could you verify the total?",
               "answer": "Add six for each mark",
               "alternative": "Count one ticket per mark",
-              "probe": "Which number represents the group size?",
+              "probe": "What is a star worth in this graph? Use the same value for each star.",
               "wording": {
                 "answer": [
-                  "six plus six"
+                  "six plus six",
+                  "count by six once for each of the two stars",
+                  "add one group of six tickets to another group of six"
                 ],
                 "alternative": [
-                  "count each mark as one"
+                  "count each mark as one",
+                  "each star is one ticket so i count two tickets",
+                  "i count the stars without using the key"
                 ]
               }
             }
@@ -1382,13 +1430,17 @@
             "prompt": "What is the scale interval?",
             "answer": "Three items between ticks",
             "alternative": "One item between ticks",
-            "probe": "Compare the first two numbers along the scale. What is added?",
+            "probe": "Read the numbers on two neighboring marks. How many items do you add to get to the next one?",
             "wording": {
               "answer": [
-                "the marks increase by three"
+                "the marks increase by three",
+                "the count goes up by three each time i move to the next tick",
+                "from zero to three and three to six i add the same three items"
               ],
               "alternative": [
-                "each mark adds one"
+                "each mark adds one",
+                "each tick stands for one more item",
+                "i go up by one on each line"
               ]
             }
           },
@@ -1409,13 +1461,17 @@
               "prompt": "Why is the starting mark zero?",
               "answer": "Lengths represent total counts",
               "alternative": "Zero stands for five donations",
-              "probe": "What does a bar of length zero show?",
+              "probe": "Imagine a bar that stops at its starting tick. How many donations would it show?",
               "wording": {
                 "answer": [
-                  "use a common zero for the whole count"
+                  "use a common zero for the whole count",
+                  "the bar starts with no donations and grows to show the total",
+                  "start at no donations so the length shows the whole count"
                 ],
                 "alternative": [
-                  "zero means five"
+                  "zero means five",
+                  "the zero mark already includes five donations",
+                  "there are five donations before the bar starts"
                 ]
               }
             }
@@ -1437,13 +1493,17 @@
               "prompt": "How is the whole bar marked off?",
               "answer": "In equal steps of four",
               "alternative": "In steps that get larger each time",
-              "probe": "How much is added from four to eight, then eight to twelve?",
+              "probe": "Compare zero to four, four to eight, and eight to twelve. Does the amount added change?",
               "wording": {
                 "answer": [
-                  "each interval adds four"
+                  "each interval adds four",
+                  "each piece of the bar adds four to the count",
+                  "the count goes up by four each time i pass a tick"
                 ],
                 "alternative": [
-                  "the spaces change size"
+                  "the spaces change size",
+                  "each step adds more than the step before it",
+                  "i add four first and then a bigger amount at every tick"
                 ]
               }
             }
@@ -1697,13 +1757,17 @@
             "prompt": "What should you subtract from eighteen?",
             "answer": "The combined blue and green count",
             "alternative": "The blue count by itself",
-            "probe": "Which two kinds of flag were named together?",
+            "probe": "Which two colors are named together? Check what your plan does with each of those colors.",
             "wording": {
               "answer": [
-                "pool the blue and green flags"
+                "pool the blue and green flags",
+                "put the eight blue and six green flags into one count",
+                "add the blue flags and green flags before comparing with red"
               ],
               "alternative": [
-                "use only the blue flags"
+                "use only the blue flags",
+                "subtract the blue flags without counting the green flags",
+                "i compare the red flags with only the eight blue flags"
               ]
             }
           },
@@ -1724,13 +1788,17 @@
               "prompt": "Which operation finds the difference once the groups are ready?",
               "answer": "Subtraction between the two totals",
               "alternative": "Addition of both totals",
-              "probe": "Which operation answers “how many more”?",
+              "probe": "Which operation shows how far apart the totals are? Think about the meaning of “how many more.”",
               "wording": {
                 "answer": [
-                  "take the totals away from each other"
+                  "take the totals away from each other",
+                  "subtract the combined group from the cube total",
+                  "i subtract to find how far apart the two totals are"
                 ],
                 "alternative": [
-                  "add the two totals"
+                  "add the two totals",
+                  "add the cube count to the combined total",
+                  "i find the gap by putting the two totals together"
                 ]
               }
             }
@@ -1752,13 +1820,17 @@
               "prompt": "What does the combined number represent?",
               "answer": "The elm and maple leaves together",
               "alternative": "All the leaves in the chart",
-              "probe": "Which bar stays separate during the comparison?",
+              "probe": "Which leaves were asked about together? Which leaves are on the other side of the comparison?",
               "wording": {
                 "answer": [
-                  "group elm and maple"
+                  "group elm and maple",
+                  "it counts elm and maple leaves in one group",
+                  "put the elm leaves and maple leaves together but keep oak separate"
                 ],
                 "alternative": [
-                  "sum every category"
+                  "sum every category",
+                  "the combined count includes oak leaves too",
+                  "i add oak leaves with elm and maple to find the combined group"
                 ]
               }
             }

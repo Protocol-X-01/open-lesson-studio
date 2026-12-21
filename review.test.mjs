@@ -456,7 +456,7 @@ test('review explanations require an unambiguous complete claim', async () => {
       assert.equal(reasonMatch(r,r.answer+' or '+r.alternative,subject),null);
     }
   }
-  assert.equal(count,2399);
+  assert.equal(count,2471);
   assert.equal(reasonMatch({answer:'A',alternative:'B',wording:{alternative:['a']}},'A'),null);
 });
 
