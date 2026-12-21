@@ -24,6 +24,8 @@ Use this sheet after learners have tried the regional chemistry sequence. Ask ea
 
 For each probe, distinguish the first answer, the first reason, changes after the learner checks their reasoning, and any prompt or tool used. Ask whether the text or narration made formulas, bounds and units easy to follow. Use anonymous records with an agreed retention period. Invite an educator to check whether the work shows understanding of the standard and a family to check whether they can follow the activity independently. These probes are authored for future evaluation. Participant outcomes are pending.
 
+The [two-visit pilot](upper-secondary-chemistry-pilot.md) separates learner cards from the observer key and rotates three forms in each region.
+
 ## Offline rehearsal
 
 Each downloadable edition passed 48 teacher-and-lesson journeys at 320 CSS pixels in Chromium, covering six lessons with all eight teachers. The browser played all six bundled lesson recordings. The tutor checks exercised wrong answers, follow-up clues, response previews, reasoning and opening the worked solution. With the notebook enabled, a separate test advanced the saved review schedule on simulated days 1, 4 and 11. These runs used automated input and file-based playback. The later checks below cover synthetic microphone use and the installed Android classroom.
