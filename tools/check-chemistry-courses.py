@@ -60,8 +60,9 @@ with sync_playwright() as pw:
       for (const teacher of teachers) {
         get('choose-teacher').click();
         teacher.click();
-        for (const course of courses) for (const [index, lesson] of course.lessons.entries()) {
-          const {coach, inquiries:[topic]} = lesson;
+        for (const course of courses) for (const [index, lesson] of course.lessons.entries())
+        for (const [topicIndex, topic] of lesson.inquiries.entries()) {
+          const {coach} = lesson;
           const check = (condition, stage) => {
             if (!condition) throw Error([teacher.dataset.teacher, lesson.title, stage, board()].join(' / '));
           };
@@ -70,7 +71,6 @@ with sync_playwright() as pw:
           check(get('teacher-name').textContent.trim() === teacher.dataset.teacher, 'selected teacher');
           const order = () => [...get('teacher-decisions').querySelectorAll('[data-spoken-choice]')]
             .map(button => button.textContent).join('|');
-          const [step] = topic.practice;
           get('course-response').value = 'private work in progress';
           choose('Check my method');
           const choices = order();
@@ -86,7 +86,7 @@ with sync_playwright() as pw:
           check(board() === topic.first && stillWorking(), 'local inquiry');
           choose('Show me another way');
           const active = teacher.dataset.teacher;
-          const recording = speaker => 'c__'+course.id+'__'+index+'__approach_0_'+speaker.toLowerCase();
+          const recording = speaker => 'c__'+course.id+'__'+index+'__approach_'+topicIndex+'_'+speaker.toLowerCase();
           check(board().includes(topic.approaches[active]), 'individual approach');
           let speakers = [...get('tutor-answer').querySelectorAll('[data-approach-speaker]')];
           check(speakers.length === 1 && speakers[0].dataset.recording === recording(active), 'individual recording');
@@ -100,15 +100,19 @@ with sync_playwright() as pw:
           choose('Back to the explanation');
           choose('Show me another way');
           choose('Try it with numbers');
-          check(board() === step.prompt && stillWorking(), 'optional new practice');
-          await submit('Could it be '+step.answer+' '+step.units.at(-1)+'?');
-          check(board() === step.prompt && get('tutor-status').textContent.includes('Share one value') &&
-            get('tutor-question').value.startsWith('Could it be ') && stillWorking(), 'tentative practice');
-          const [mistake, hint] = Object.entries(step.retry)[0];
-          await submit(mistake+' '+step.units.at(-1));
-          check(board().includes(hint) && !board().includes(step.worked) && stillWorking(), 'practice misconception');
-          await submit(step.answer+' '+step.units.at(-1));
-          check(board() === step.worked && stillWorking(), 'practice explanation');
+          for (const [practiceIndex, step] of topic.practice.entries()) {
+            const before = board();
+            check(before.endsWith(step.prompt) && stillWorking(), 'optional new practice');
+            await submit('Could it be '+step.answer+' '+step.units.at(-1)+'?');
+            check(board() === before && get('tutor-status').textContent.includes('Share one value') &&
+              get('tutor-question').value.startsWith('Could it be ') && stillWorking(), 'tentative practice');
+            const [mistake, hint] = Object.entries(step.retry)[0];
+            await submit(mistake+' '+step.units.at(-1));
+            check(board().includes(hint) && !board().includes(step.worked) && stillWorking(), 'practice misconception');
+            await submit(step.answer+' '+step.units.at(-1));
+            const next = topic.practice[practiceIndex+1];
+            check(board() === step.worked+(next ? ' '+next.prompt : '') && stillWorking(), 'practice explanation');
+          }
           choose('Back to my question');
           check(board() === coach.method.prompt && order() === choices && stillWorking(), 'return to assigned method');
           choose('Back to the problem');
@@ -141,20 +145,24 @@ with sync_playwright() as pw:
       }
       return journeys;
     }""", keys)
-    assert journeys == 48 and not errors, (journeys, errors)
-    for key in keys:
-        page.evaluate('key => studioLibrary.openCourse(schoolLibrary.courses.find(c => c.id === key), 0)', key)
+    assert journeys == 56 and not errors, (journeys, errors)
+    for key, step, topic, prompt in (
+        (keys[0], 0, 0, 'Why can a piece of iron get heavier in air?'),
+        (keys[1], 0, 0, 'Why count oxygen in water as well as the oxygen molecule?'),
+        (keys[1], 2, 1, 'How do I convert product moles to grams?'),
+    ):
+        page.evaluate('([key, step]) => studioLibrary.openCourse(schoolLibrary.courses.find(c => c.id === key), step)',
+                      [key, step])
         page.locator('#course-discuss').press('Enter')
         choices = page.locator('#teacher-decisions')
-        choices.get_by_role('button', name='Why can a piece of iron get heavier in air?' if key == keys[0]
-                            else 'Why count oxygen in water as well as the oxygen molecule?', exact=True).press('Enter')
+        choices.get_by_role('button', name=prompt, exact=True).press('Enter')
         choices.get_by_role('button', name='Compare with Maya', exact=True).press('Enter')
         page.evaluate('playedRecordings.length = 0')
         page.locator('[data-read-lesson=tutor]').press('Enter')
-        expected = [f'/assets/lesson-voices/c__{key}__0__approach_0_{name}.mp3' for name in ['elena', 'maya']]
+        expected = [f'/assets/lesson-voices/c__{key}__{step}__approach_{topic}_{name}.mp3' for name in ['elena', 'maya']]
         page.wait_for_function('suffixes => playedRecordings.length === 2 && '
                                'suffixes.every((suffix, index) => playedRecordings[index].endsWith(suffix))',
                                arg=expected, timeout=20000)
         page.locator('#stage-close').press('Enter')
     assert not errors, errors
-    print('Six lesson recordings and two regional duets played. All 48 offline inquiry and transfer journeys passed.')
+    print('Six lesson recordings and three teacher comparisons played. All 56 offline inquiry and transfer journeys passed.')

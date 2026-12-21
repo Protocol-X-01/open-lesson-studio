@@ -447,9 +447,10 @@ def check_chemistry(page):
     course_data = {course['id']: course for course in json.loads(courses.read_text())}
     page.locator('#choose-teacher').tap()
     page.locator('#teachers [data-teacher=Maya]').tap()
-    for region, year, key, index, question in (
-        ('england', 'Key Stage 4', 'england-ks4-reaction-mass', 1, 'Why did the balance get lighter when gas left?'),
-        ('us', 'High school', 'us-hs-atom-accounting', 2, 'Why use the balanced equation before working out the grams?'),
+    for region, year, key, index, topic, question in (
+        ('england', 'Key Stage 4', 'england-ks4-reaction-mass', 1, 0, 'Why did the balance get lighter when gas left?'),
+        ('us', 'High school', 'us-hs-atom-accounting', 2, 0, 'Why use the balanced equation before working out the grams?'),
+        ('us', 'High school', 'us-hs-atom-accounting', 2, 1, 'How do I convert product moles to grams?'),
     ):
         set_region(page, region)
         page.locator('#course-stage').select_option(label=year)
@@ -458,7 +459,7 @@ def check_chemistry(page):
         page.locator('#course-steps button').nth(index).tap()
 
         lesson = course_data[key]['lessons'][index]
-        inquiry, = lesson['inquiries']
+        inquiry = lesson['inquiries'][topic]
         working = 'My own first attempt'
         response = page.locator('#course-response')
         response.fill(working)
@@ -495,7 +496,7 @@ def check_chemistry(page):
         offset = page.evaluate('mediaStarts.length')
         hear = page.locator('#hear-tutor')
         hear.tap()
-        tracks = [f'c__{key}__{index}__approach_0_{speaker}.mp3' for speaker in ('maya', 'daniel')]
+        tracks = [f'c__{key}__{index}__approach_{topic}_{speaker}.mp3' for speaker in ('maya', 'daniel')]
         for track in tracks:
             advance_recording(page, offset, track)
         expect(hear).to_have_attribute('aria-pressed', 'false')
@@ -504,7 +505,7 @@ def check_chemistry(page):
         choose('Back to the explanation')
         choose('Show me another way')
         choose('Try it with numbers')
-        practice, = inquiry['practice']
+        practice = inquiry['practice'][0]
         expect(board).to_have_text(practice['prompt'])
         tentative = f"Could it be {practice['answer']} {practice['units'][-1]}?"
         viewport = page.viewport_size

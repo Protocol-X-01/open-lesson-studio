@@ -29,8 +29,7 @@ try {
   let pairs = 0;
   for (const course of selected) for (const [index, lesson] of course.lessons.entries()) {
     const subject = 'course/'+course.id+'/'+index;
-    const [topic] = lesson.inquiries;
-    for (const teacher of Object.keys(teachers)) {
+    for (const topic of lesson.inquiries) for (const teacher of Object.keys(teachers)) {
       const [question] = topic.questions;
       const [offline, online] = await Promise.all(servers.map(server => ask(server,subject,question,teacher)));
       assert.deepEqual(offline,online);
@@ -43,7 +42,7 @@ try {
       pairs += 2;
     }
   }
-  assert.equal(pairs,96);
+  assert.equal(pairs,112);
   console.log(JSON.stringify({identicalWrittenPairs:pairs,model}));
 
   const claim = 'Two equally large sealed metal boxes cool from warm to room temperature. The boxes cannot exchange matter with the room. A classmate thinks cooling alone makes several grams disappear. What is a useful way to test that claim using a balance?';

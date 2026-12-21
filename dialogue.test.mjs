@@ -502,7 +502,7 @@ test('teacher approaches stay with their inquiry and return to the shared explan
       assert.equal(reply.lessonInquiry(lesson,'Why?',item.first,'constructor')?.text,item.again);
     }
   }
-  assert.equal(combinations,632);
+  assert.equal(combinations,640);
 });
 
 test('primary geometry coaches uncertain choices and checks new angles before explaining them', () => {
@@ -2230,11 +2230,12 @@ test('chemistry inquiries give all eight teachers a scoped question and check fr
     ['Count atoms on both sides','How do both products contribute to the oxygen tally?','six oxygen atoms','3 oxygen atoms','6 molecules'],
     ['Include reactant that remains','Should surplus oxygen be included in the mass account?','twenty three grams','18.3 grams','23 ounces'],
     ['Connect moles to grams','Why use the balanced equation before converting to grams?','sixty six grams','88 grams','66 moles'],
+    ['Connect moles to grams','What mass in grams goes with the moles of product I already know?','thirty grams','40 grams','30 moles',1],
   ];
-  for (const [title, paraphrase, right, wrong, wrongUnit] of probes) {
+  for (const [title, paraphrase, right, wrong, wrongUnit, topicIndex = 0] of probes) {
     const lesson = lessons.find(l => l.title === title);
-    const [topic] = lesson.inquiries;
-    const [step] = topic.practice;
+    const topic = lesson.inquiries[topicIndex];
+    const [step, fresh] = topic.practice;
     const teachers = Object.keys(topic.approaches);
     assert.equal(teachers.length,8);
     assert.equal(new Set(Object.values(topic.approaches)).size,8);
@@ -2255,11 +2256,18 @@ test('chemistry inquiries give all eight teachers a scoped question and check fr
       assert.match(ask('Could it be '+right+'?',step.prompt).text,/^Share one value/);
       const retry = ask(wrong,step.prompt);
       assert.ok(Object.values(step.retry).some(clue => retry.text===clue+' '+step.prompt),title);
-      assert.equal(ask(right,retry.text).text,step.worked,title);
+      const result = ask(right,retry.text);
+      assert.equal(result.text,[step.worked,fresh?.prompt].filter(Boolean).join(' '),title);
+      if (fresh) {
+        assert.equal(ask('How do I convert from grams to product moles?'),undefined);
+        assert.equal(ask('Is the product 80 grams?'),undefined);
+        assert.equal(ask('35.2 grams',result.text).text,fresh.retry['35.2']+' '+fresh.prompt);
+        assert.equal(ask('fifty five grams',result.text).text,fresh.worked);
+      }
       assert.equal(ask(right,lesson.coach.transfer),undefined);
     }
     for (const text of [topic.first,topic.again,...Object.values(topic.approaches),step.clue,...Object.values(step.retry)]) {
-      for (const key of [lesson.coach.answer,lesson.coach.reason,lesson.coach.worked,step.worked]) {
+      for (const key of [lesson.coach.answer,lesson.coach.reason,lesson.coach.worked,step.worked,fresh?.worked].filter(Boolean)) {
         assert.ok(!text.toLowerCase().includes(key.toLowerCase()),title+' reveals '+key);
       }
     }

@@ -15,6 +15,8 @@ Use this sheet after learners have tried the regional chemistry sequence. Ask ea
 - **New setting.** A paper model uses N₂ + 3 H₂ → 2 NH₃. Show the nitrogen and hydrogen tallies. With exactly enough hydrogen, how much ammonia can 0.5 mole of N₂ produce if NH₃ has a molar mass of 17 g/mol? Show how the answer relates to the atoms on both sides.
 - **Later probe.** A different closed paper model starts with 28 g of nitrogen and 10 g of hydrogen. It consumes all the nitrogen and 6 g of hydrogen to form ammonia. A learner assigns all 38 g to ammonia. Evaluate that claim and account for the whole 38 g.
 - **Worked checks.** Both sides have two nitrogen atoms and six hydrogen atoms per equation as written. The one-to-two ratio converts 0.5 mole of N₂ to 1 mole of NH₃, which has a mass of 17 g. In the second probe, 28 + 6 = 34 g of ammonia and 10 − 6 = 4 g of hydrogen remains. These add to 38 g.
+- **Known amount.** A sample already contains 1.5 moles of sodium chloride, with a model molar mass of 58.5 g/mol. Find its mass and show which units cancel. On another day, use a sample that already contains 0.60 mole of sulfur dioxide, with a molar mass of 64 g/mol. A student divides 64 by 0.60. Explain how the size and units of that result help you spot the error.
+- **Known-amount checks.** The samples have masses of 87.75 g and 38.4 g. For sulfur dioxide, 0.60 mole has less mass than one mole. Multiplying by grams per mole cancels moles. Dividing grams per mole by moles leaves grams per mole squared.
 
 [California HS-PS1-7](https://www2.cde.ca.gov/cacs/id/web/29145)
 
@@ -42,8 +44,14 @@ The installed Android rehearsal covered typed questions, two recorded teachers, 
 
 The two browser ZIPs from `d47ecda` played Maya’s and Daniel’s recordings in order for the England escaped-gas lesson and California moles-to-grams lesson. Touch tests ran in Linux WebKit with iPhone 15 portrait and landscape, iPad Mini portrait and iPad Pro 11 landscape profiles, and in Chromium with an Android tablet profile. With a short viewport, the teacher left a tentative numerical reply editable. Returning to the lesson restored the original method choices in the same order, with the learner’s unfinished working and seeded review date preserved. The local archives made zero HTTP requests. Repeat with `python tools/check-mobile-media.py --chemistry PATH_TO_EXTRACTED_HTML`.
 
-In the California lesson, “Why use the balanced equation before working out the grams?” opened the recorded comparison. “How do I convert product moles to grams?” fell back to the method-choice prompt. The shorter question still needs a response focused on converting an already known amount of product.
+In the `d47ecda` rehearsal, “Why use the balanced equation before working out the grams?” opened the recorded comparison. “How do I convert product moles to grams?” fell back to the method-choice prompt.
 
 The staged project site also exercised Save offline classroom on the two portrait WebKit profiles and the Chromium Android tablet profile. After removing Daniel’s escaped-gas recording from the browser cache, Repair offline copy fetched the file list and that recording alone. With the origin disconnected, both teachers played to completion and the cache served verified byte ranges for both recordings. The existing story and flashcard checks ran alongside this check, and saving, repairing and removing the offline copy preserved the notebook. Repeat with `bash tools/stage-pages.sh NEW_SITE_DIR` and `python tools/check-web-offline.py NEW_SITE_DIR`.
 
 Physical iPhone and iPad Safari, Home Screen relaunch, VoiceOver, on-screen keyboard behavior and audible pronunciation remain to be checked.
+
+## Converting an already known amount
+
+The California lesson now gives separate guidance for using a balanced equation to find moles of product and for converting a known amount of product to grams. The second route starts with what grams per mole tells you about one mole. All eight teachers offer recorded ways to reason about that conversion. The first sample is smaller than one mole and the second is larger. Feedback addresses relabeling the given number, using the mass of one mole and dividing. Each worked calculation follows a definite answer, and the learner can return to the original problem with the same method choices, working and review schedule.
+
+The two rebuilt browser downloads passed 56 offline chemistry journeys each across all eight teachers and played six lesson recordings and three teacher comparisons. The local speech pack transcribed the new question in a synthetic American English sample. Editing or confirming the transcript left the original method open until Ask. A repeat comparison matched 112 initial and follow-up replies with and without local Qwen 2.5 1.5B. The creative control exercised model generation. These tests used simulated input and no participant data.

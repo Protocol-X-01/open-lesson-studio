@@ -1,4 +1,4 @@
-"""Check two synthetic chemistry questions on the real local speech service."""
+"""Check regional synthetic chemistry questions on the real local speech service."""
 import argparse
 import json
 from pathlib import Path
@@ -15,12 +15,14 @@ origin = f'http://127.0.0.1:{args.port}'
 source = Path(__file__).resolve().parents[1] / 'courses' / 'upper-chemistry.json'
 england, california = json.loads(source.read_text())
 cases = [
-    (england, 1, 'Robin', 'en-GB', 'What happens to the mass of gas that leaves the container?'),
-    (california, 2, 'Maya', 'en-US', 'Why use the balanced equation before converting to grams?'),
+    (england, 1, 0, 'Robin', 'en-GB', 'What happens to the mass of gas that leaves the container?'),
+    (california, 2, 0, 'Maya', 'en-US', 'Why use the balanced equation before converting to grams?'),
+    (california, 2, 1, 'Maya', 'en-US', 'How do I convert product moles to grams?'),
 ]
 
 with tempfile.TemporaryDirectory() as scratch, sync_playwright() as pw:
-    for course, index, teacher, locale, question in cases:
+    for course, index, topic_index, teacher, locale, question in cases:
+        topic = course['lessons'][index]['inquiries'][topic_index]
         wav = synthetic(origin, scratch, question, teacher, locale)
         browser = pw.chromium.launch(executable_path=shutil.which('chromium'), args=[
             '--use-fake-device-for-media-stream', '--use-fake-ui-for-media-stream',
@@ -62,9 +64,9 @@ with tempfile.TemporaryDirectory() as scratch, sync_playwright() as pw:
         draft.fill('Can you check this?')
         assert board.inner_text() == before and page.evaluate('studioReview.snapshot()') == saved
         draft.fill(heard)
-        auto_matched = page.evaluate('([key,i,q])=>Boolean(studioWrittenReply.lessonInquiry('
-                                     'schoolLibrary.courses.find(c=>c.id===key).lessons[i],q))',
-                                     [course['id'], index, heard])
+        auto_matched = page.evaluate('([key,i,q])=>studioWrittenReply.lessonInquiry('
+                                     'schoolLibrary.courses.find(c=>c.id===key).lessons[i],q)?.text',
+                                     [course['id'], index, heard]) == topic['first']
         if not auto_matched:
             draft.fill(question)
         confirmed = draft.input_value()
@@ -73,7 +75,6 @@ with tempfile.TemporaryDirectory() as scratch, sync_playwright() as pw:
         assert board.inner_text() == before and page.evaluate('studioReview.snapshot()') == saved
         assert posts == [origin+'/api/speech/transcribe'], posts
         page.locator('#ask-tutor').press('Enter')
-        topic = course['lessons'][index]['inquiries'][0]
         assert board.inner_text() == topic['first']
         decision.get_by_text('Show me another way', exact=True).press('Enter')
         assert topic['approaches'][teacher] in board.inner_text()

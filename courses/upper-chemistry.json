@@ -1475,6 +1475,65 @@
                 "worked": "The equation gives two moles of carbon dioxide for every mole of oxygen molecules. 0.75 × 2 = 1.5 moles of carbon dioxide, then 1.5 × 44 = 66 grams."
               }
             ]
+          },
+          {
+            "questions": [
+              "How do I convert product moles to grams?",
+              "How do I convert moles to grams?",
+              "If I already know the moles of product, do I still need a mole ratio?"
+            ],
+            "cues": [
+              [
+                "product moles",
+                "moles of product",
+                "moles of the product",
+                "product amount",
+                "amount in moles"
+              ],
+              [
+                "to grams",
+                "into grams",
+                "in grams",
+                "as grams"
+              ]
+            ],
+            "first": "Start with the product you already counted in moles. What does that product’s molar mass tell you about the mass of one mole?",
+            "again": "Multiply the known number of product moles by that product’s molar mass in grams per mole. Moles cancel, leaving grams. A mole ratio is needed when you have to work out the number of moles of a different substance.",
+            "approaches": {
+              "Maya": "If you already have the amount of product in moles, what unit would cancel when you multiply by grams per mole?",
+              "Daniel": "Can you explain the difference between the amount of product you have and the mass of one mole of that product?",
+              "Anika": "If a sample holds less than one mole, how could you check whether its mass should be less than the mass of one mole?",
+              "Robin": "You know the number of moles for this product. What tells you how many grams one mole of it has?",
+              "Samira": "If a full bag of this product were one mole, how would the mass of a part of that bag compare with a full bag?",
+              "Rafael": "If two different products have the same number of moles, what property could still make their masses different?",
+              "Alex": "Can you draw a line from moles at the start to grams at the end and label the conversion on that line?",
+              "Elena": "Could you finish the sentence: for every one mole of this product, there are how many grams?"
+            },
+            "practice": [
+              {
+                "prompt": "A sample already contains 0.75 mole of magnesium oxide. In this model magnesium oxide has a molar mass of 40 grams per mole. What is the sample’s mass in grams?",
+                "answer": 30,
+                "units": ["g", "gram", "grams"],
+                "clue": "Use the mass of one mole to find the mass of three quarters of a mole. Your result should be smaller than the mass of one mole.",
+                "retry": {
+                  "0.75": "That is the amount in moles. Which conversion would leave grams as the unit?",
+                  "40": "That is the mass of one mole. What fraction of one mole is in this sample?",
+                  "60": "The product amount has already been found. How does using it directly change your calculation?"
+                },
+                "worked": "0.75 mol × 40 g/mol = 30 g. The unit mole cancels. The sample has three quarters of the mass of one mole."
+              },
+              {
+                "prompt": "A different sample already contains 1.25 moles of carbon dioxide. Its molar mass is 44 grams per mole. What is the mass of this sample in grams?",
+                "answer": 55,
+                "units": ["g", "gram", "grams"],
+                "clue": "The sample has one mole plus a quarter of a mole. Use the mass of one mole of carbon dioxide for both parts.",
+                "retry": {
+                  "35.2": "Dividing made the result smaller than the mass of one mole. This sample holds more than one mole. Which operation gives grams?",
+                  "44": "That accounts for the first mole. How could you find the mass of the extra quarter mole?"
+                },
+                "worked": "1.25 mol × 44 g/mol = 55 g. One mole contributes 44 grams and the extra quarter mole contributes 11 grams."
+              }
+            ]
           }
         ]
       }

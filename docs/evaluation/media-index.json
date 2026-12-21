@@ -7452,6 +7452,54 @@
       "locale": "en-US",
       "sha256": "26cb0cb9cbd21f91cd4bed9c7cdc939dca1c136233abb367625daac30c484b7d"
     },
+    "c__us-hs-atom-accounting__2__approach_1_maya": {
+      "teacher": "Maya",
+      "source": "c150b648b1258695da68c73476b66a58e9999437c740490a412be2b6a3acc03d",
+      "locale": "en-US",
+      "sha256": "73a74707241de6da26a2d5c1cb9d84e62084339560ee71a94ae4f1693453013c"
+    },
+    "c__us-hs-atom-accounting__2__approach_1_daniel": {
+      "teacher": "Daniel",
+      "source": "f893c0946ad22b720c475fc917ab399b9ef67ab39017a1e0f565a58a95131cca",
+      "locale": "en-US",
+      "sha256": "e3a8fd418c4ad3b9ed40081c39543f7e22a5e3f2f5575ceda90d3b48fa135549"
+    },
+    "c__us-hs-atom-accounting__2__approach_1_anika": {
+      "teacher": "Anika",
+      "source": "8236da5b708d035c3fdd7e07362395e2a5f10c664d91084dde80f960ee738346",
+      "locale": "en-US",
+      "sha256": "e878c706f3b4d6096dcc8ce24316d65bb145b2d1c4f10f4dc6526cfc31ba6ed8"
+    },
+    "c__us-hs-atom-accounting__2__approach_1_robin": {
+      "teacher": "Robin",
+      "source": "707524a5910061e7dca3fa3b15742a549647a1bb8c9c841fef680ba54864a405",
+      "locale": "en-US",
+      "sha256": "59a4b511f2444d0902bd29f23aed9e9d5eabb755686da0386ff02dcb6677d3e9"
+    },
+    "c__us-hs-atom-accounting__2__approach_1_samira": {
+      "teacher": "Samira",
+      "source": "a87b01e074cdad7aeb94874647719680e61fefb051e7fddb24864213685e93d2",
+      "locale": "en-US",
+      "sha256": "dabaff76b4c0cc52833165f265b8adc07c7091b325b1d2175e647f1cadd004e1"
+    },
+    "c__us-hs-atom-accounting__2__approach_1_rafael": {
+      "teacher": "Rafael",
+      "source": "1a197134e141a37db9222c832a25e0f66f5f8c80cddbd8f0a860e8aa7670b864",
+      "locale": "en-US",
+      "sha256": "a1799de1eb6fe8d9ffe6c9f86467fbe62f9d2410c2a6bbef68f42e11c8e5c6d8"
+    },
+    "c__us-hs-atom-accounting__2__approach_1_alex": {
+      "teacher": "Alex",
+      "source": "e34429a8af91de24c3bd6aaf6515ecf4851373fa3c646358c78385973f74be9f",
+      "locale": "en-US",
+      "sha256": "048e80db4bca906899201b43537a6efb35a7c0fbc476bb83ffb8246281e99774"
+    },
+    "c__us-hs-atom-accounting__2__approach_1_elena": {
+      "teacher": "Elena",
+      "source": "69617cd9e56cc788b5a8c82122f5125577ef9df7b4a5e469a6168cbe45f3d5b4",
+      "locale": "en-US",
+      "sha256": "6190fb0be63baac7957be08c57c4ec81268f5213e20646413d384a604775896f"
+    },
     "c__england-ks4-circuits__0": {
       "teacher": "Anika",
       "source": "f5beded20366e56bfbabefa78d9798c9cef844b2061517b0f8c9b39693f779d6",
