@@ -59,3 +59,16 @@ If a learner changes an experiment setting while waiting, **Return to my experim
 Orca initially moved back to the question field without announcing the busy message. Associating the message with that field made Orca read it when focus returned in each download.
 
 Both exact browser downloads passed synthetic busy, failed, stopped and reconnect cases. The checks also covered keyboard use at 320 and 1280 CSS pixels, scoped axe scans, the generated-claim workflow and notebook isolation. On the spoken download, local Qwen 2.5 1.5B, with cloud access disabled, handled a typed detour from the science experiment. The test stopped a second question and resumed the experiment. A separate synthetic microphone trial went through local Whisper Tiny, editable confirmation and a separate **Ask** before the model received the one selected exchange. This evidence measures request handling and classroom recovery. Independent learners, the current native build and the accuracy of other generated replies still need separate evaluation. [Exact browser downloads](browser-rights-4f06bf2.json)
+
+## When a generated reply reaches its output limit
+
+At `dc3bc5a`, a controlled local endpoint returned “Your reasoning is correct because” and reported that it had reached its output limit. A selected lesson’s generated explanation and an independent reasoning check both showed that unfinished feedback. A matched written lesson check still used the authored follow-up.
+
+At `19276ee`, the API returns an edit-and-retry prompt for an unfinished explanation or reasoning check. The earlier teacher reply, question, one-turn context choice and live experiment stay available. The learner chooses which part to ask about and presses **Ask** again. Completed replies and the authored paths still appeared in the controlled replay. Hint and new-problem modes kept their existing study prompts.
+
+All 250 Node tests passed. Both exact browser downloads passed keyboard recovery. Orca read the output-limit message when focus returned to the retained question. An end-to-end check used the extracted spoken classroom and its local API, with a controlled upstream response. It recovered from the limit and handled a revised question after the learner opted out of sharing the prior exchange. These tests measure recovery from a known response condition. The Android rehearsal remains pinned to the earlier classroom. [Recovery check](../../tools/check-tutor-recovery.py) · [Android rehearsal](android/point-announcement-efac976.md)
+
+| Browser download | SHA-256 |
+| --- | --- |
+| `Open-Lesson-Studio-offline.zip` | `5ef52226056be1d18fecf6776d7a98a51179c1e89124c1d6343a58c9899cac39` |
+| `Spoken-Classroom.zip` | `d10a4d3e37194b181318f6a024a05ba3eefe5aec8ebd8a9c58129cb0e6871102` |
