@@ -25,6 +25,7 @@ source = {
     '--upper-physical':'upper-physical.json',
     '--upper-computing':'upper-secondary-computing.json',
     '--primary-physical':'primary-physical.json',
+    '--primary-ecosystems':'primary-ecosystems.json',
     '--primary-foundations':'primary-foundations.json',
     '--regional-probability':'regional-probability.json',
     '--percentage-change':'percentage-change.json',

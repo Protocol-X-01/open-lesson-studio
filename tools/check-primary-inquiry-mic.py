@@ -11,7 +11,9 @@ from synthetic_voice import synthetic
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--port', required=True, type=int)
-parser.add_argument('--upper-maths', action='store_true', help='Ask about roots and multiplicative change')
+mode = parser.add_mutually_exclusive_group()
+mode.add_argument('--upper-maths', action='store_true', help='Ask about roots and multiplicative change')
+mode.add_argument('--ecosystems', action='store_true', help='Ask about food arrows and plant matter')
 args = parser.parse_args()
 origin = f'http://127.0.0.1:{args.port}'
 root = Path(__file__).resolve().parents[1]
@@ -20,6 +22,10 @@ if args.upper_maths:
     library = {course['id']:course for course in json.loads((root/'courses/pathways.json').read_text())}
     cases = [(library[ids[0]],0,'Anika','Could the highest point still be a root?'),
              (library[ids[1]],0,'Maya','Does the same percentage give the same increase?')]
+elif args.ecosystems:
+    courses = json.loads((root/'courses/primary-ecosystems.json').read_text())
+    cases = [(courses[0],0,'Anika','Does the arrow mean the predator is chasing its prey?'),
+             (courses[1],0,'Daniel','Does light turn into plant matter?')]
 else:
     courses = json.loads((root/'courses/primary-physical.json').read_text())
     cases = [(courses[0],1,'Anika','Does a stronger pluck change the pitch?'),
@@ -29,7 +35,7 @@ with sync_playwright() as pw, tempfile.TemporaryDirectory() as directory:
         lesson = course['lessons'][step]
         inquiry = lesson['inquiries'][0]
         turns = [(question,inquiry['first'])]
-        if not args.upper_maths:
+        if not (args.upper_maths or args.ecosystems):
             turns.append(('Can you show me another way?',inquiry['again']))
         for spoken_question, expected in turns:
             audio = synthetic(origin,directory,spoken_question,teacher)

@@ -79,7 +79,7 @@ test('explained answers get a method check without endorsement or a leaked solut
 
 test('targeted transfer clues require a whole attempt and keep the next question open', () => {
   const numeric = lessons.filter(l => l.coach.transferAnswers);
-  assert.equal(numeric.length,45);
+  assert.equal(numeric.length,51);
   for (const lesson of numeric) {
     const {coach} = lesson;
     const previous = {answer:coach.transfer};
@@ -185,7 +185,7 @@ test('every submitted misconception has a second explanation and a route to a me
       count++;
     }
   }
-  assert.equal(count,324);
+  assert.equal(count,336);
 });
 
 test('spoken number words preserve units, dimensions, time and the direction of change', async () => {
@@ -377,7 +377,7 @@ test('primary science follow-ups stay with the current concept and never credit 
 });
 
 test('a correct first choice needs a reason before the explanation, including on a direct follow-up', () => {
-  assert.equal(lessons.length,162);
+  assert.equal(lessons.length,168);
   for (const lesson of lessons) {
     const {coach:c} = lesson;
     const m = c.method;
@@ -457,7 +457,7 @@ test('teacher approaches stay with their inquiry and return to the shared explan
       assert.equal(reply.lessonInquiry(lesson,'Why?',item.first,'constructor')?.text,item.again);
     }
   }
-  assert.equal(combinations,488);
+  assert.equal(combinations,504);
 });
 
 test('primary geometry coaches uncertain choices and checks new angles before explaining them', () => {
@@ -628,7 +628,7 @@ test('evidence accepts only a complete reason and rejects collisions', () => {
 
 test('smaller examples recognise whole responses without inferring from a fragment', () => {
   const tasks = lessons.flatMap(({coach:c})=>[c.method.practice,c.figureStep?.practice,c.discussion?.prediction?.practice]).filter(Boolean);
-  assert.equal(tasks.length,192);
+  assert.equal(tasks.length,204);
   assert.equal(new Set(tasks.map(s=>s.prompt)).size,tasks.length);
   for (const step of tasks) {
     assert.equal(new Set([step.clue,step.rethink,step.reason]).size,3);
@@ -693,7 +693,7 @@ test('each guided decision has a distinct follow-up without the answer label or 
       prompts.add(text);
     }
   }
-  assert.equal(prompts.size,419);
+  assert.equal(prompts.size,443);
 });
 
 async function scienceCases(stage) {
@@ -1199,7 +1199,7 @@ test('a wrong choice with a reason keeps the specific clue without endorsing the
       }
     }
   }
-  assert.deepEqual([originals,variations],[324,204]);
+  assert.deepEqual([originals,variations],[336,228]);
   assert.match(reply(box,'12 cubic inches because 5 + 4 = 12','auto'),/unequal/);
   assert.equal(reply(box,'Twelve cubic inches because I measured the base','auto'),
     'Try again. '+box.coach.retry['12 cubic inches']);
@@ -1225,7 +1225,7 @@ test('transfer challenges keep the misconception and accept revisions without le
         assert.ok(!retry.rethink.toLowerCase().includes(answer.toLowerCase()),lesson.title);
     }
   }
-  assert.equal(probes,270);
+  assert.equal(probes,306);
 });
 
 test('computing inquiries use a second analogy only in context and return to reasoning', () => {

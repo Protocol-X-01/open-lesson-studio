@@ -16,14 +16,14 @@ These counts cover the full school and further study course library. A transfer 
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Early years | 30 | 0 | 0 | 0 | 0 | 6 | 24 |
 | Key Stage 1 | 81 | 30 | 33 | 33 | 18 | 0 | 48 |
-| Key Stage 2 | 120 | 57 | 72 | 72 | 30 | 0 | 48 |
+| Key Stage 2 | 126 | 63 | 78 | 78 | 30 | 0 | 48 |
 | Key Stage 3 | 108 | 39 | 42 | 42 | 27 | 0 | 66 |
 | GCSE / Key Stage 4 | 186 | 36 | 42 | 42 | 18 | 0 | 144 |
 | Post-16 | 69 | 0 | 9 | 9 | 0 | 0 | 60 |
 | Adult & community | 108 | 0 | 0 | 0 | 0 | 0 | 108 |
 | Undergraduate | 81 | 0 | 0 | 0 | 0 | 0 | 81 |
 | Master’s | 81 | 0 | 0 | 0 | 0 | 0 | 81 |
-| Total | 864 | 162 | 198 | 198 | 93 | 6 | 660 |
+| Total | 870 | 168 | 204 | 204 | 93 | 6 | 660 |
 
 For shared practice, try [Count to a thousand](subjects/mathematics.md#course-ks2), [Millions, read and compared](subjects/mathematics.md#course-ks2-millions-read-and-compared), [How big is a million?](subjects/mathematics.md#course-ks2-how-big-is-a-million), [Billions, trillions and beyond](subjects/mathematics.md#course-ks3), [Standard form in calculations](subjects/mathematics.md#course-ks4), [Orders of magnitude and estimates](subjects/mathematics.md#course-ks4-orders-of-magnitude-and-estimates), [Astronomical and atomic numbers](subjects/science.md#course-post16), [Bytes to petabytes](subjects/computing.md#course-post16), [Named giants and combinatorial explosion](subjects/mathematics.md#course-post16), [Make ten and use it](subjects/mathematics.md#course-ks1), [Share one whole](subjects/mathematics.md#course-ks2-share-one-whole), [Follow water as it changes](subjects/science.md#course-ks2). These activities carry no regional standards claim.
 
@@ -362,6 +362,22 @@ Choose **Check an AI claim** in **Recover a missing weekly multiplier** to make 
 | [Recover a budget after a cut](subjects/mathematics.md#course-ks3-recover-a-community-hall-budget-lesson-1) | [KS3 ratio and proportion · original values after percentage decreases](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study) | Identify the earlier whole, recover it from the retained fraction and check the cut forwards. | Try an irregular price that gives a non-terminating exact decimal and state when rounding is appropriate. |
 | [Undo a rise in a hire charge](subjects/mathematics.md#course-ks3-recover-a-community-hall-budget-lesson-2) | [KS3 ratio and proportion · original values after percentage increases](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study) | Recover an earlier community booking charge from an increase and check the increase on the earlier charge. | Compare percentage increases with fixed booking charges and with layered fees. |
 | [Work back through two budget changes](subjects/mathematics.md#course-ks3-recover-a-community-hall-budget-lesson-3) | [KS3 ratio and proportion · multi-step percentage change and original values](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study) | Trace the three stages, undo them backwards and justify why the second percentage uses the middle balance. | Explore repeated annual growth, rounding after each transaction and changes explicitly based on an unchanged original total. |
+
+## England · Science · Follow feeding links in a woodland
+
+| Lesson | Standard or topic | What to look for | Further practice |
+| --- | --- | --- | --- |
+| [Read a food arrow](subjects/science.md#course-ks2-follow-feeding-links-in-a-woodland-lesson-1) | [Year 4 · construct and interpret food chains](https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study) | Read two links and justify an arrow from what is eaten to the eater. | Construct and compare several local chains using evidence from field guides. |
+| [Spot a predator that is also prey](subjects/science.md#course-ks2-follow-feeding-links-in-a-woodland-lesson-2) | [Year 4 · identify predators and prey](https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study) | Explain two roles using the feeding links in a chain. | Use more than one feeding route for the same species and compare how its role depends on the link. |
+| [Check what changed in a habitat](subjects/science.md#course-ks2-follow-feeding-links-in-a-woodland-lesson-3) | [Year 4 · recognise changes to habitats and possible effects](https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study) | Compare observations after a habitat change and name a next step to test the pattern. | Use several comparable observations over time without disturbing the habitat. |
+
+## US · California · Science · Follow matter through a garden
+
+| Lesson | Standard or topic | What to look for | Further practice |
+| --- | --- | --- | --- |
+| [Where a plant gets its materials](subjects/science.md#course-ks2-follow-matter-through-a-garden-lesson-1) | [5-LS1-1 · evidence for plant growth materials](https://www2.cde.ca.gov/cacs/id/web/29040) | Use a soil-free example and a simple dry-mass comparison to separate an observation from a stronger claim. | Compare actual growth evidence over time and account for which inputs were measured. |
+| [Follow matter in food](subjects/science.md#course-ks2-follow-matter-through-a-garden-lesson-2) | [5-LS2-1 · track materials through feeding and waste](https://www2.cde.ca.gov/cacs/id/web/29041) | Use arrows for materials entering an animal through food and returning through waste. | Add breathing and other material paths to a food web without combining them with energy arrows. |
+| [Return materials to the environment](subjects/science.md#course-ks2-follow-matter-through-a-garden-lesson-3) | [5-LS2-1 · model decomposition and matter cycling](https://www2.cde.ca.gov/cacs/id/web/29041) | Draw a reusable path among dead material, its surroundings and living roots, and name a path the model omits. | Develop and revise a model that includes more than one path into air, water, soil and organisms. |
 
 ## England · Science · Be a plant detective
 

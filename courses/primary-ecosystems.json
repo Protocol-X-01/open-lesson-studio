@@ -1,0 +1,1571 @@
+[
+  {
+    "id": "england-year4-woodland-links",
+    "path": "england",
+    "year": "Year 4",
+    "subject": "Science",
+    "stage": "ks2",
+    "title": "Follow feeding links in a woodland",
+    "reference": "Living things, habitats and food chains",
+    "lessons": [
+      {
+        "title": "Read a food arrow",
+        "teach": "A food chain shows one route through a habitat. Start with a producer, such as a plant that makes its own food. An arrow goes from the food to the living thing that eats it. It shows the direction in which food passes.",
+        "try": "A caterpillar eats a bramble leaf. A great tit eats the caterpillar. Which arrow connects the first two links?",
+        "check": "Bramble to caterpillar. The leaf is the food. It passes from the bramble to the caterpillar.",
+        "alignment": {
+          "standard": "Year 4 · construct and interpret food chains",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "evidence": "Read two links and justify an arrow from what is eaten to the eater.",
+          "gap": "Construct and compare several local chains using evidence from field guides."
+        },
+        "figure": {
+          "kind": "table",
+          "caption": "One possible bramble chain",
+          "columns": [
+            "Link",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Bramble → caterpillar",
+              "The caterpillar eats the plant."
+            ],
+            [
+              "Caterpillar → great tit",
+              "The great tit eats the caterpillar."
+            ]
+          ],
+          "rowHeaders": true
+        },
+        "coach": {
+          "answer": "Bramble to caterpillar",
+          "reason": "The leaf is the food. It passes from the bramble to the caterpillar.",
+          "hint": "Which one is eaten in the first link?",
+          "extend": "How could you check that idea with a different example?",
+          "selfCheck": "Show someone which detail led you to your answer.",
+          "retry": {
+            "Caterpillar to bramble": "Which one is eaten in the first link?",
+            "Great tit to bramble": "Look only at the first bite. What is being eaten?"
+          },
+          "rethink": {
+            "Caterpillar to bramble": "Start at the leaf and point towards the animal that takes the bite.",
+            "Great tit to bramble": "Trace what the bird eats before you include it in the chain."
+          },
+          "concept": {
+            "terms": [
+              "food chain",
+              "producer",
+              "food arrow"
+            ],
+            "meaning": "A food chain shows one route through a habitat. Start with a producer, such as a plant that makes its own food. An arrow goes from the food to the living thing that eats it. It shows the direction in which food passes."
+          },
+          "method": {
+            "prompt": "Where would you start drawing a food arrow?",
+            "answer": "At the food",
+            "alternative": "At the animal that eats",
+            "clue": "Which organism supplies the bite?",
+            "reason": "The arrow begins with what gets eaten and points to the eater.",
+            "countercheck": "If a bird eats a seed, where would you place the arrowhead?",
+            "practice": {
+              "prompt": "A snail eats a lettuce leaf. Should the arrowhead touch the lettuce or the snail?",
+              "answer": "The snail",
+              "alternative": "The lettuce",
+              "clue": "What takes the bite?",
+              "rethink": "Follow one bit of leaf from the plant.",
+              "reason": "The snail receives the food, so put the arrowhead by the snail.",
+              "aliases": {
+                "answer": [
+                  "snail"
+                ],
+                "alternative": [
+                  "lettuce"
+                ]
+              }
+            }
+          },
+          "figureStep": {
+            "prompt": "In the second row, which animal takes in food?",
+            "answer": "The great tit",
+            "alternative": "The caterpillar",
+            "clue": "Look at where the arrow points.",
+            "reason": "The great tit eats the caterpillar in this link.",
+            "countercheck": "Can an animal receive food in one row and supply it in another?",
+            "practice": {
+              "prompt": "A frog eats a fly. Which organism receives the food?",
+              "answer": "The frog",
+              "alternative": "The fly",
+              "clue": "Who took the bite?",
+              "rethink": "Follow the food between those two animals.",
+              "reason": "The frog eats the fly, so it receives food.",
+              "aliases": {
+                "answer": [
+                  "frog"
+                ],
+                "alternative": [
+                  "fly"
+                ]
+              }
+            },
+            "label": "Read the model"
+          },
+          "transfer": "An aphid feeds on a rose plant, and a ladybird eats the aphid. Which arrow joins the two animals?",
+          "transferHint": "Follow the bite between the two animals.",
+          "transferAnswers": [
+            "aphid to ladybird",
+            "from aphid to ladybird",
+            "aphid to the ladybird"
+          ],
+          "transferRetry": [
+            {
+              "values": [
+                "ladybird to aphid",
+                "from ladybird to aphid"
+              ],
+              "feedback": "Which animal supplies food to the other?",
+              "rethink": "Track the bite rather than the direction the hunter moves."
+            },
+            {
+              "values": [
+                "rose to ladybird",
+                "from rose to ladybird"
+              ],
+              "feedback": "Which link did you leave out?",
+              "rethink": "The ladybird eats one animal here. Find it before drawing another arrow."
+            }
+          ],
+          "reasoningStep": {
+            "prompt": "Why does the arrowhead face the ladybird?",
+            "answer": "It gets food from the aphid",
+            "alternative": "It gives food to the aphid",
+            "clue": "Which animal takes in the food?",
+            "reason": "The ladybird receives food when it eats the aphid.",
+            "countercheck": "If a bird also eats a ladybird, which way would that new arrow point?"
+          },
+          "transferMethod": {
+            "prompt": "A robin eats a worm. Which organism starts this food arrow?",
+            "answer": "The worm",
+            "alternative": "The robin",
+            "clue": "Which thing supplies the bite?",
+            "reason": "The worm supplies food to the robin.",
+            "countercheck": "Would you draw the same direction if the bird walks towards its food?"
+          },
+          "worked": "The rose supplies food to the aphid, and the aphid supplies food to the ladybird. Draw rose to aphid, then aphid to ladybird."
+        },
+        "review": {
+          "prompt": "A mouse eats a grass seed. Which direction should the arrow face?",
+          "answer": "Grass to mouse",
+          "alternatives": [
+            "Mouse to grass",
+            "Mouse to ground"
+          ],
+          "hint": "Where did the food start?",
+          "choiceHints": {
+            "Mouse to grass": "Where did the food start?",
+            "Mouse to ground": "What supplied the bite rather than providing a place to stand?"
+          },
+          "explanation": "The mouse eats a seed from the grass plant, so the arrow faces the mouse.",
+          "reasoning": {
+            "prompt": "What did you trace?",
+            "answer": "Food moving to its eater",
+            "alternative": "Feet moving toward a meal",
+            "probe": "Could an animal walk toward its food while the diagram points the other way?",
+            "wording": {
+              "answer": [
+                "the arrow follows the food"
+              ],
+              "alternative": [
+                "the arrow follows the mouse walking"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A green nettle grows beside a feeding caterpillar and a feeding bird. Which one is a producer?",
+            "answer": "The nettle",
+            "alternatives": [
+              "The bird",
+              "The caterpillar"
+            ],
+            "hint": "Which living thing makes its own food?",
+            "choiceHints": {
+              "The bird": "Which living thing makes its own food?",
+              "The caterpillar": "Which of these lives by eating part of another organism?"
+            },
+            "explanation": "The nettle makes food as it grows. The two animals obtain food by eating.",
+            "reasoning": {
+              "prompt": "Which fact helped you decide?",
+              "answer": "It is a plant making food",
+              "alternative": "It is eaten and therefore cannot make food",
+              "probe": "Can a leaf make food even if an animal later eats it?",
+              "wording": {
+                "answer": [
+                  "it can make food as it grows"
+                ],
+                "alternative": [
+                  "being eaten means it cannot make food"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "A fox eats a rabbit in a model chain. Where does that food arrow start?",
+            "answer": "At the rabbit",
+            "alternatives": [
+              "At the fox",
+              "At the hedge"
+            ],
+            "hint": "Who supplies the food on this link?",
+            "choiceHints": {
+              "At the fox": "Who supplies the food on this link?",
+              "At the hedge": "Which two living things are named in this feeding event?"
+            },
+            "explanation": "The rabbit supplies food to the fox, so start the arrow at the rabbit.",
+            "reasoning": {
+              "prompt": "How can you check the arrow?",
+              "answer": "Read it as supplies food to",
+              "alternative": "Read it as runs toward",
+              "probe": "If the eater is standing still, does the direction of food change?",
+              "wording": {
+                "answer": [
+                  "it means gives food to the next animal"
+                ],
+                "alternative": [
+                  "it means the hunter runs towards the food"
+                ]
+              }
+            }
+          }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Why does the food arrow point away from the leaf?",
+              "Does the arrow mean the predator is chasing its prey?"
+            ],
+            "cues": [
+              [
+                "arrow",
+                "arrows"
+              ],
+              [
+                "point",
+                "points",
+                "direction",
+                "backwards"
+              ],
+              [
+                "food",
+                "eats",
+                "eaten",
+                "predator",
+                "prey",
+                "leaf"
+              ]
+            ],
+            "first": "Put a paper dot on the food. Move the dot to the organism that takes it in. Where did your dot start?",
+            "again": "Read the arrow aloud as “supplies food to”. Try that reading on a different pair before returning to the picture.",
+            "approaches": {
+              "Maya": "Predict which way you would move a leaf token when a snail feeds. Where would your mark begin?",
+              "Daniel": "Tell someone who took the bite, then point to what was eaten. How would they follow your arrow?",
+              "Anika": "Imagine the animal approaches from the other side. Would a map of the food need to point the other way?",
+              "Robin": "Say the food first. Pause. Say the eater next. Which word belongs at the arrowhead?",
+              "Samira": "Picture a tiny piece of leaf disappearing into a caterpillar. Where does that piece end up?",
+              "Rafael": "Read the arrow as a short sentence. Which organism supplies food in that sentence?",
+              "Alex": "Draw two circles and move a dot between them as the food moves. Which circle should the arrowhead touch?",
+              "Elena": "Try the words “supplies food to” between the two names. Which name would you read first?"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Spot a predator that is also prey",
+        "teach": "A predator hunts and eats another animal. The animal it eats is its prey. These labels describe a feeding relationship. The same animal can be a predator on one link and prey on the next.",
+        "try": "A blue tit eats a caterpillar. A sparrowhawk eats the blue tit. Which animal is both predator and prey in this chain?",
+        "check": "The blue tit. It eats one animal and is eaten by another.",
+        "alignment": {
+          "standard": "Year 4 · identify predators and prey",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "evidence": "Explain two roles using the feeding links in a chain.",
+          "gap": "Use more than one feeding route for the same species and compare how its role depends on the link."
+        },
+        "figure": {
+          "kind": "table",
+          "caption": "Feeding links in a woodland model",
+          "columns": [
+            "Eater",
+            "Food"
+          ],
+          "rows": [
+            [
+              "Caterpillar",
+              "Oak leaf"
+            ],
+            [
+              "Blue tit",
+              "Caterpillar"
+            ],
+            [
+              "Sparrowhawk",
+              "Blue tit"
+            ]
+          ],
+          "rowHeaders": true
+        },
+        "coach": {
+          "answer": "The blue tit",
+          "reason": "It eats one animal and is eaten by another.",
+          "hint": "Which animal takes the caterpillar in this chain?",
+          "extend": "How could you check that idea with a different example?",
+          "selfCheck": "Show someone which detail led you to your answer.",
+          "retry": {
+            "The caterpillar": "Which animal takes the caterpillar in this chain?",
+            "The sparrowhawk": "What eats the sparrowhawk in the model?"
+          },
+          "rethink": {
+            "The caterpillar": "Find an animal that does the eating on one link and is eaten on another.",
+            "The sparrowhawk": "Check whether the diagram includes a feeding link after the sparrowhawk."
+          },
+          "concept": {
+            "terms": [
+              "predator",
+              "prey",
+              "feeding relationship"
+            ],
+            "meaning": "A predator hunts and eats another animal. The animal it eats is its prey. These labels describe a feeding relationship. The same animal can be a predator on one link and prey on the next."
+          },
+          "method": {
+            "prompt": "Which two observations show that an animal has both roles?",
+            "answer": "It eats an animal and another animal eats it",
+            "alternative": "It eats two different plants",
+            "clue": "Which observation would show that it is food for another animal?",
+            "reason": "Predator and prey describe two different feeding links.",
+            "countercheck": "Would the role change if you looked at only one link?",
+            "practice": {
+              "prompt": "A frog eats a fly and a grass snake eats the frog. Who has both roles?",
+              "answer": "The frog",
+              "alternative": "The fly",
+              "clue": "Compare the two feeding actions.",
+              "rethink": "Find the animal that appears in the middle of the chain.",
+              "reason": "The frog eats the fly and is eaten by the grass snake.",
+              "aliases": {
+                "answer": [
+                  "frog"
+                ],
+                "alternative": [
+                  "fly"
+                ]
+              }
+            }
+          },
+          "figureStep": {
+            "prompt": "Which row shows the blue tit as prey?",
+            "answer": "The sparrowhawk row",
+            "alternative": "The blue tit row",
+            "clue": "Look for the row that lists the bird as food.",
+            "reason": "The sparrowhawk row lists a blue tit as its food in this model.",
+            "countercheck": "Which row shows the blue tit acting as a predator?",
+            "practice": {
+              "prompt": "A lizard eats a cricket and a bird eats the lizard. In the bird link, what is the lizard?",
+              "answer": "Its prey",
+              "alternative": "Its predator",
+              "clue": "Which way does the bite go?",
+              "rethink": "Find the organism being eaten.",
+              "reason": "The lizard is prey in the bird’s feeding link.",
+              "aliases": {
+                "answer": [
+                  "its prey"
+                ],
+                "alternative": [
+                  "its predator"
+                ]
+              }
+            },
+            "label": "Read the model"
+          },
+          "transfer": "A spider catches a fly. A wren eats the spider. Which animal is the predator on one link and prey on the next?",
+          "transferHint": "Look for the animal that appears in both feeding statements.",
+          "transferAnswers": [
+            "the spider",
+            "spider"
+          ],
+          "transferRetry": [
+            {
+              "values": [
+                "fly",
+                "the fly"
+              ],
+              "feedback": "Which animal catches the fly?",
+              "rethink": "Does this model say the fly eats another animal?"
+            },
+            {
+              "values": [
+                "wren",
+                "the wren"
+              ],
+              "feedback": "Find the food that the wren eats.",
+              "rethink": "Which other line includes that food as a hunter?"
+            }
+          ],
+          "reasoningStep": {
+            "prompt": "What makes the spider prey in this chain?",
+            "answer": "The wren eats it",
+            "alternative": "It catches the fly",
+            "clue": "Which event puts the spider in the role of food?",
+            "reason": "The spider is prey on the link where the wren eats it.",
+            "countercheck": "If you remove that link, does the small model still show the spider as prey?"
+          },
+          "transferMethod": {
+            "prompt": "A beetle eats a slug and a bird eats the beetle. What is the beetle on the final link?",
+            "answer": "Prey to the bird",
+            "alternative": "Predator of the bird",
+            "clue": "Which animal eats the other on that link?",
+            "reason": "The beetle is prey on this link because the bird eats it.",
+            "countercheck": "What label fits the beetle when it eats the slug?"
+          },
+          "worked": "The spider is a predator of the fly and prey for the wren. In another link its role could be different."
+        },
+        "review": {
+          "prompt": "A heron eats a small fish. Which animal is the predator in this link?",
+          "answer": "The heron",
+          "alternatives": [
+            "The small fish",
+            "Both are predators on this link"
+          ],
+          "hint": "Who took the bite?",
+          "choiceHints": {
+            "The small fish": "Who took the bite?",
+            "Both are predators on this link": "Which animal is food in the stated event?"
+          },
+          "explanation": "The heron is the predator here and the fish is its prey.",
+          "reasoning": {
+            "prompt": "What supports that label?",
+            "answer": "It catches and eats the other animal",
+            "alternative": "It lives near water",
+            "probe": "Could prey also spend time near water?",
+            "wording": {
+              "answer": [
+                "the heron eats the fish"
+              ],
+              "alternative": [
+                "it stands beside the water"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A shrew eats a beetle. A barn owl eats the shrew. Which animal has both roles?",
+            "answer": "The shrew",
+            "alternatives": [
+              "The beetle",
+              "The barn owl"
+            ],
+            "hint": "Who features in both feeding links?",
+            "choiceHints": {
+              "The beetle": "Who features in both feeding links?",
+              "The barn owl": "Which animal is eaten in the link with the owl?"
+            },
+            "explanation": "The shrew is predator of the beetle and prey of the owl.",
+            "reasoning": {
+              "prompt": "What makes the shrew prey here?",
+              "answer": "A barn owl hunts it",
+              "alternative": "It hunts the beetle",
+              "probe": "Which event would still show its prey role if you covered the first link?",
+              "wording": {
+                "answer": [
+                  "the owl catches the shrew"
+                ],
+                "alternative": [
+                  "it feeds on the beetle"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "In one model, a frog eats insects. In a second link, a grass snake eats the frog. Can the frog be both predator and prey?",
+            "answer": "Yes, on different links",
+            "alternatives": [
+              "No, it can only be a predator",
+              "No, it can only be prey"
+            ],
+            "hint": "Who eats the frog in the second link?",
+            "choiceHints": {
+              "No, it can only be a predator": "Who eats the frog in the second link?",
+              "No, it can only be prey": "What does the frog eat in the first link?"
+            },
+            "explanation": "The frog is a predator when it eats insects and is prey when the snake eats it.",
+            "reasoning": {
+              "prompt": "What should you use to decide its role?",
+              "answer": "Which animal eats which in this link",
+              "alternative": "A permanent label for every frog",
+              "probe": "Would the label be the same if you looked at just the insect link?",
+              "wording": {
+                "answer": [
+                  "compare the two animals in the event"
+                ],
+                "alternative": [
+                  "a frog is always one or the other"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "title": "Check what changed in a habitat",
+        "teach": "Habitats provide things living organisms need, such as shelter and food. A change can affect these resources. A count tells us how many animals we saw under those conditions. To make a stronger comparison, look more than once and keep the timing and search method similar.",
+        "try": "After a garden strip is cut, two butterflies are seen there instead of seven. Which next step helps check whether the difference lasts?",
+        "check": "Repeat both counts in the same way. Matching the way you look makes it easier to compare the observations.",
+        "alignment": {
+          "standard": "Year 4 · recognise changes to habitats and possible effects",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "evidence": "Compare observations after a habitat change and name a next step to test the pattern.",
+          "gap": "Use several comparable observations over time without disturbing the habitat."
+        },
+        "figure": {
+          "kind": "table",
+          "caption": "Two invented butterfly observations",
+          "columns": [
+            "Observation",
+            "Count in ten minutes"
+          ],
+          "rows": [
+            [
+              "Before cutting at 10 am",
+              "7 seen"
+            ],
+            [
+              "After cutting at 10 am",
+              "2 seen"
+            ]
+          ],
+          "rowHeaders": true
+        },
+        "coach": {
+          "answer": "Repeat both counts in the same way",
+          "reason": "Matching the way you look makes it easier to compare the observations.",
+          "hint": "Would a new place help you compare the same patch over time?",
+          "extend": "How could you check that idea with a different example?",
+          "selfCheck": "Show someone which detail led you to your answer.",
+          "retry": {
+            "Count only beside a different fence": "Would a new place help you compare the same patch over time?",
+            "Decide the butterflies are all gone": "Did the count include every butterfly, even hidden ones?"
+          },
+          "rethink": {
+            "Count only beside a different fence": "Think about which area you need to revisit.",
+            "Decide the butterflies are all gone": "Does seeing fewer today tell you what you will see next time?"
+          },
+          "concept": {
+            "terms": [
+              "habitat",
+              "observation",
+              "shelter"
+            ],
+            "meaning": "Habitats provide things living organisms need, such as shelter and food. A change can affect these resources. A count tells us how many animals we saw under those conditions. To make a stronger comparison, look more than once and keep the timing and search method similar."
+          },
+          "method": {
+            "prompt": "Which comparison makes two butterfly counts easier to interpret?",
+            "answer": "Use the same area and time window",
+            "alternative": "Search twice as long on the second day",
+            "clue": "How could a longer search affect what you see?",
+            "reason": "Keeping the search comparable reduces changes in how you find the animals.",
+            "countercheck": "How could strong wind change what you notice?",
+            "practice": {
+              "prompt": "You count birds for five minutes on Monday. Which comparison is fairer on Tuesday?",
+              "answer": "Count for five minutes again",
+              "alternative": "Count for twenty minutes",
+              "clue": "Would more time let you spot more birds?",
+              "rethink": "Keep the observation window the same.",
+              "reason": "A matched five-minute watch makes the counts easier to compare.",
+              "aliases": {
+                "answer": [
+                  "count for five minutes again"
+                ],
+                "alternative": [
+                  "count for twenty minutes"
+                ]
+              }
+            }
+          },
+          "figureStep": {
+            "prompt": "What can you say from these two observations?",
+            "answer": "Fewer butterflies were seen on the second visit",
+            "alternative": "Exactly five butterflies left the garden",
+            "clue": "What did you actually record?",
+            "reason": "The counts show what was seen. They do not follow individual butterflies.",
+            "countercheck": "Would hidden butterflies necessarily appear in the count?",
+            "practice": {
+              "prompt": "You see no beetles on one visit. Which statement fits your note?",
+              "answer": "No beetles were seen on that visit",
+              "alternative": "No beetles ever live there",
+              "clue": "What does one visit cover?",
+              "rethink": "Could an animal have been out of sight?",
+              "reason": "The observation records what you saw on one visit.",
+              "aliases": {
+                "answer": [
+                  "no beetles were seen on that visit"
+                ],
+                "alternative": [
+                  "no beetles ever live there"
+                ]
+              }
+            },
+            "label": "Read the model"
+          },
+          "transfer": "A hedge loses some cover. A single ten-minute watch records fewer birds than before. What should you do next?",
+          "transferHint": "What could show whether this was more than an unusual visit?",
+          "transferAnswers": [
+            "repeat the watch",
+            "repeat the count",
+            "watch again"
+          ],
+          "transferRetry": [
+            {
+              "values": [
+                "say all birds left",
+                "all birds left"
+              ],
+              "feedback": "What could have been out of sight?",
+              "rethink": "Consider a bird hidden on the other side of the hedge."
+            },
+            {
+              "values": [
+                "watch for an hour once",
+                "count for an hour"
+              ],
+              "feedback": "Would a different watch length change the chance of seeing a bird?",
+              "rethink": "Choose a plan that gives repeat observations you can compare."
+            }
+          ],
+          "reasoningStep": {
+            "prompt": "Why repeat a ten-minute watch rather than lengthen a single visit?",
+            "answer": "Repeat visits can show whether the pattern lasts",
+            "alternative": "One long visit proves what caused it",
+            "clue": "What question does a repeat visit answer?",
+            "reason": "Repeated comparable counts can show whether the difference is consistent, while several factors might still explain it.",
+            "countercheck": "Could weather or season change how many animals you see?"
+          },
+          "transferMethod": {
+            "prompt": "A quieter day follows a windy day. Which useful note goes beside a butterfly count?",
+            "answer": "Wind conditions during the watch",
+            "alternative": "The colour of your notebook",
+            "clue": "Which detail might alter butterfly activity or visibility?",
+            "reason": "Wind conditions may affect whether butterflies fly and are seen.",
+            "countercheck": "What else would you try to keep similar each visit?"
+          },
+          "worked": "Repeat the same short watch on several days and record conditions. A lasting pattern is stronger evidence than one count, but it does not isolate the cause."
+        },
+        "review": {
+          "prompt": "You saw fewer bees after flowers were removed. What helps check whether the change lasts?",
+          "answer": "Repeat the same short watch",
+          "alternatives": [
+            "Look only at a new patch",
+            "Say all bees have gone"
+          ],
+          "hint": "Which action checks the original patch over time?",
+          "choiceHints": {
+            "Look only at a new patch": "Which action checks the original patch over time?",
+            "Say all bees have gone": "Can you tell where every bee is from one count?"
+          },
+          "explanation": "Repeating the original observation helps show whether the pattern lasts.",
+          "reasoning": {
+            "prompt": "What should you keep alike?",
+            "answer": "The length of each count",
+            "alternative": "The number of bees you see",
+            "probe": "If the counts differ, should that difference be erased?",
+            "wording": {
+              "answer": [
+                "watch for the same amount of time"
+              ],
+              "alternative": [
+                "make both counts come out the same"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A visit in heavy rain finds fewer birds than a dry visit. What should you record?",
+            "answer": "The conditions on each visit",
+            "alternatives": [
+              "The result you expected instead",
+              "Only the higher count"
+            ],
+            "hint": "Which detail could affect the chance of seeing birds?",
+            "choiceHints": {
+              "The result you expected instead": "Which detail could affect the chance of seeing birds?",
+              "Only the higher count": "What would you lose by skipping the wet visit?"
+            },
+            "explanation": "Recording conditions helps you interpret the difference in sightings.",
+            "reasoning": {
+              "prompt": "What does this comparison leave uncertain?",
+              "answer": "Which factor caused the difference",
+              "alternative": "Whether the two written counts differ",
+              "probe": "Could shelter and weather both affect what you observe?",
+              "wording": {
+                "answer": [
+                  "we do not yet know the cause"
+                ],
+                "alternative": [
+                  "we cannot tell which number is bigger"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "You see no pond skaters during one brief watch. What can you report?",
+            "answer": "None were seen during the watch",
+            "alternatives": [
+              "None live in the pond",
+              "They have become extinct"
+            ],
+            "hint": "How long did you look?",
+            "choiceHints": {
+              "None live in the pond": "How long did you look?",
+              "They have become extinct": "Can this visit tell you about every pond and every day?"
+            },
+            "explanation": "Report what was observed. Some animals might be hidden or active later.",
+            "reasoning": {
+              "prompt": "Which fact limits your claim?",
+              "answer": "The observation covers one visit",
+              "alternative": "The pond is full of water",
+              "probe": "Would a second visit provide evidence about a different time?",
+              "wording": {
+                "answer": [
+                  "you looked only once"
+                ],
+                "alternative": [
+                  "the presence of water settles it"
+                ]
+              }
+            }
+          }
+        },
+        "practical": {
+          "title": "Compare two short habitat watches",
+          "intro": "Use a window or a safe path with a grown-up if needed. Watch without touching animals or changing their habitat.",
+          "materials": [
+            "Paper and pencil",
+            "A timer",
+            "One place you can watch safely"
+          ],
+          "steps": [
+            "Choose a small patch and record the time and weather.",
+            "Watch the same area for five minutes on two visits. Count animals you recognise, or record a clear description.",
+            "Write one thing you saw and one thing you cannot tell from the counts."
+          ],
+          "questions": [
+            "What changed between visits?",
+            "What could you keep the same on another visit?"
+          ],
+          "table": {
+            "caption": "Two observations of the same patch",
+            "columns": [
+              "Visit",
+              "Weather and time",
+              "What you saw"
+            ],
+            "rows": [
+              [
+                "First",
+                "",
+                ""
+              ],
+              [
+                "Second",
+                "",
+                ""
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "us-grade5-ecosystem-matter",
+    "path": "us",
+    "year": "Grade 5",
+    "subject": "Science",
+    "stage": "ks2",
+    "title": "Follow matter through a garden",
+    "reference": "5-LS1-1 and 5-LS2-1 · materials and ecosystems",
+    "lessons": [
+      {
+        "title": "Where a plant gets its materials",
+        "teach": "Plants use light to make sugars from matter that comes mainly from air and water. Light supplies energy for this process. Plants also need small amounts of minerals, which roots can take up from water. Soil can support roots, but most material for growth does not come from soil.",
+        "try": "A bean plant makes new leaves in water with dissolved minerals and no soil. What does that observation show?",
+        "check": "New leaves can grow without soil. The plant grew even though no soil was present. One observation alone does not tell us how much material came from air or water.",
+        "alignment": {
+          "standard": "5-LS1-1 · evidence for plant growth materials",
+          "source": "https://www2.cde.ca.gov/cacs/id/web/29040",
+          "evidence": "Use a soil-free example and a simple dry-mass comparison to separate an observation from a stronger claim.",
+          "gap": "Compare actual growth evidence over time and account for which inputs were measured."
+        },
+        "figure": {
+          "kind": "table",
+          "caption": "A bean plant grown without soil",
+          "columns": [
+            "Input",
+            "What it provides"
+          ],
+          "rows": [
+            [
+              "Air",
+              "Carbon dioxide used in making plant material."
+            ],
+            [
+              "Water with dissolved minerals",
+              "Water and small amounts of minerals."
+            ],
+            [
+              "Light",
+              "Energy for making sugars."
+            ]
+          ],
+          "rowHeaders": true
+        },
+        "coach": {
+          "answer": "New leaves can grow without soil",
+          "reason": "The plant grew even though no soil was present. One observation alone does not tell us how much material came from air or water.",
+          "hint": "Which part of the setup supplies energy? Which parts contain matter?",
+          "extend": "How could you check that idea with a different example?",
+          "selfCheck": "Show someone which detail led you to your answer.",
+          "retry": {
+            "Light turned into all the new matter": "Which part of the setup supplies energy? Which parts contain matter?",
+            "Plants need no minerals": "What was dissolved in the water?"
+          },
+          "rethink": {
+            "Light turned into all the new matter": "Name something the roots can take in and something the leaves get from the air.",
+            "Plants need no minerals": "Look at what the roots could still take in without any soil."
+          },
+          "concept": {
+            "terms": [
+              "air",
+              "water",
+              "light",
+              "plant matter"
+            ],
+            "meaning": "Plants use light to make sugars from matter that comes mainly from air and water. Light supplies energy for this process. Plants also need small amounts of minerals, which roots can take up from water. Soil can support roots, but most material for growth does not come from soil."
+          },
+          "method": {
+            "prompt": "What can this observation help rule out?",
+            "answer": "All new leaf material has to come from soil",
+            "alternative": "The plant need not use anything around it",
+            "clue": "What input did the setup remove?",
+            "reason": "The setup shows that soil is not the only possible source of plant matter.",
+            "countercheck": "What would you have to measure to estimate where the new material came from?",
+            "practice": {
+              "prompt": "Mint grows in water with dissolved minerals. Which claim needs more evidence?",
+              "answer": "Water supplied all the new dry mass",
+              "alternative": "Mint can grow without soil in this setup",
+              "clue": "What can you see directly, and what would need measurements?",
+              "rethink": "Keep air and water in mind as different sources.",
+              "reason": "This shows growth without soil, but does not tell us what fraction of the plant material came from water.",
+              "aliases": {
+                "answer": [
+                  "water supplied all the new dry mass"
+                ],
+                "alternative": [
+                  "mint can grow without soil in this setup"
+                ]
+              }
+            }
+          },
+          "figureStep": {
+            "prompt": "What does the light row identify?",
+            "answer": "An energy input",
+            "alternative": "Where the roots get water",
+            "clue": "Look at the job the row gives to light.",
+            "reason": "Light provides energy. The model shows the materials separately.",
+            "countercheck": "Could two inputs have different roles in the same model?",
+            "practice": {
+              "prompt": "A plant survives beside a sunny window. Which is a material input, water or light?",
+              "answer": "Water",
+              "alternative": "Light",
+              "clue": "Which one enters through roots?",
+              "rethink": "Which can you pour into the pot?",
+              "reason": "Water is matter. Light is an energy input.",
+              "aliases": {
+                "answer": [
+                  "water"
+                ],
+                "alternative": [
+                  "light"
+                ]
+              }
+            },
+            "label": "Read the model"
+          },
+          "transfer": "A simulated dry-mass record shows 8 grams of new plant matter and just 1 gram less dry soil. What does a comparison support?",
+          "transferHint": "Compare the size of the two dry-mass changes.",
+          "transferAnswers": [
+            "the soil loss does not explain all the plant gain",
+            "soil alone cannot explain the gain",
+            "soil alone cannot explain all the gain"
+          ],
+          "transferRetry": [
+            {
+              "values": [
+                "the soil explains it all",
+                "all the gain came from soil"
+              ],
+              "feedback": "Did the mass of soil fall by the same amount the plant gained?",
+              "rethink": "Try removing one gram from an eight-gram pile. Is the whole pile gone?"
+            },
+            {
+              "values": [
+                "sunlight is the new matter",
+                "light supplied the matter"
+              ],
+              "feedback": "Which substances can enter the plant once light supplies energy?",
+              "rethink": "Name a material that roots take up and a material leaves can take from air."
+            }
+          ],
+          "reasoningStep": {
+            "prompt": "What does the record leave uncertain?",
+            "answer": "How much came from each source",
+            "alternative": "Whether eight is larger than one",
+            "clue": "Which inputs were measured separately?",
+            "reason": "The numbers make soil loss alone an insufficient explanation. They do not measure the air and water contributions separately.",
+            "countercheck": "Would a water measurement alone establish how much came from air?"
+          },
+          "transferMethod": {
+            "prompt": "In another garden model, a lamp powers plant growth. Which arrow should show energy entering?",
+            "answer": "Lamp light to plant",
+            "alternative": "Dry soil to lamp",
+            "clue": "What input does the lamp provide?",
+            "reason": "Light carries energy from the lamp to the plant.",
+            "countercheck": "Which different arrow could show matter entering the roots?"
+          },
+          "worked": "The recorded soil loss of 1 gram cannot account for 8 grams of new plant dry matter by itself. Air and water provide most material for growth. Light supplies energy and is a different part of the model."
+        },
+        "review": {
+          "prompt": "A seedling grows in a soil-free setup. Which observation can you report?",
+          "answer": "New plant material formed without soil",
+          "alternatives": [
+            "None of the plant material came from water",
+            "The seedling used no energy"
+          ],
+          "hint": "Which part of the setup did the seedling actually grow without?",
+          "choiceHints": {
+            "None of the plant material came from water": "Which part of the setup did the seedling actually grow without?",
+            "The seedling used no energy": "What did growing leaves still need from the light?"
+          },
+          "explanation": "Growth without soil is observed. It does not measure how much water, air or light the plant used.",
+          "reasoning": {
+            "prompt": "What supports your report?",
+            "answer": "The seedling grew in the setup",
+            "alternative": "It was impossible to measure light",
+            "probe": "Which observation would be the same even if you had no light meter?",
+            "wording": {
+              "answer": [
+                "there were new leaves without soil"
+              ],
+              "alternative": [
+                "we did not measure the light"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A plant receives air, water and light. In this model, what does light supply?",
+            "answer": "Energy to make sugars",
+            "alternatives": [
+              "Water for the roots",
+              "Minerals dissolved in water"
+            ],
+            "hint": "What does light allow the plant to do?",
+            "choiceHints": {
+              "Water for the roots": "What does light allow the plant to do?",
+              "Minerals dissolved in water": "Which of these can be carried to a root in a liquid?"
+            },
+            "explanation": "Light provides energy. Water and materials from air are matter inputs.",
+            "reasoning": {
+              "prompt": "Which distinction matters here?",
+              "answer": "Energy has a different role from matter",
+              "alternative": "Light becomes soil when it reaches roots",
+              "probe": "Which arrow would you label differently from an arrow bringing water to a plant?",
+              "wording": {
+                "answer": [
+                  "light supplies energy and water is matter"
+                ],
+                "alternative": [
+                  "light changes into dirt"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "A plant’s dry mass increased by 6 grams, but its dry soil lost less than 1 gram. What can you conclude from the model data?",
+            "answer": "Soil loss alone cannot explain the gain",
+            "alternatives": [
+              "The plant got all its matter from the soil",
+              "Exactly 6 grams came from the air"
+            ],
+            "hint": "How big is the loss compared with the gain?",
+            "choiceHints": {
+              "The plant got all its matter from the soil": "How big is the loss compared with the gain?",
+              "Exactly 6 grams came from the air": "Was matter from the air measured in the example?"
+            },
+            "explanation": "The recorded soil loss is smaller than the gain. The data do not separate the contributions from air and water.",
+            "reasoning": {
+              "prompt": "What makes the comparison convincing?",
+              "answer": "The changes have very different sizes",
+              "alternative": "The labels have the same unit so they must be equal",
+              "probe": "Does measuring two things in grams make their measurements equal?",
+              "wording": {
+                "answer": [
+                  "the soil did not lose enough mass"
+                ],
+                "alternative": [
+                  "both numbers are in grams so they match"
+                ]
+              }
+            }
+          }
+        },
+        "inquiries": [
+          {
+            "questions": [
+              "Does light turn into plant matter?",
+              "Does the plant get all its material from the soil?"
+            ],
+            "cues": [
+              [
+                "plant",
+                "plants",
+                "leaf",
+                "leaves"
+              ],
+              [
+                "light",
+                "sunlight",
+                "soil",
+                "dirt"
+              ],
+              [
+                "matter",
+                "mass",
+                "material",
+                "materials",
+                "grow",
+                "growth"
+              ]
+            ],
+            "first": "Draw two columns, materials and energy. Trace one thing roots take in and one thing a leaf receives from a lamp. Which column would you put each in?",
+            "again": "Imagine the plant grew with its roots in water containing minerals. What would that observation tell you about soil, and what would you still need to measure?",
+            "approaches": {
+              "Maya": "Predict what would happen to your explanation if you saw new leaves in a setup without soil. Which claim would you revise?",
+              "Daniel": "Explain to a partner what enters a leaf and what helps the leaf use those inputs. Can you separate the two roles?",
+              "Anika": "Try the claim “soil supplies all the new material”. What result from a soil-free setup would challenge it?",
+              "Robin": "Say one material from the air. Pause. Say one material from the roots. Where would light fit in your model?",
+              "Samira": "Picture a plant beside a lamp with its roots in water. Which parts of your picture supply material the plant can use?",
+              "Rafael": "Look at the air, water and light rows. Which word in each row tells you whether it is about material or energy?",
+              "Alex": "Draw three arrows into a plant. Give one arrow an energy label. How would you label the other two?",
+              "Elena": "Use two sentences, one about materials and one about energy. Which claim about the plant would each sentence help you explain?"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Follow matter in food",
+        "teach": "An animal takes in matter when it eats. It uses some of the matter to grow and repair its body and releases some in its wastes and in gases it breathes out. A food arrow can follow matter from the organism eaten to the eater. A food model does not show every path.",
+        "try": "A mouse eats an acorn. An owl later eats the mouse. Which arrow tracks matter moving into the owl in this model?",
+        "check": "Mouse to owl. The owl takes in matter from its food, the mouse.",
+        "alignment": {
+          "standard": "5-LS2-1 · track materials through feeding and waste",
+          "source": "https://www2.cde.ca.gov/cacs/id/web/29041",
+          "evidence": "Use arrows for materials entering an animal through food and returning through waste.",
+          "gap": "Add breathing and other material paths to a food web without combining them with energy arrows."
+        },
+        "figure": {
+          "kind": "table",
+          "caption": "Follow an acorn’s materials",
+          "columns": [
+            "Path",
+            "What the model follows"
+          ],
+          "rows": [
+            [
+              "Oak → mouse",
+              "Some matter in an acorn enters the mouse."
+            ],
+            [
+              "Mouse → owl",
+              "Some matter in the mouse enters the owl."
+            ],
+            [
+              "Owl → environment",
+              "Some matter leaves again in waste or exhaled gases."
+            ]
+          ],
+          "rowHeaders": true
+        },
+        "coach": {
+          "answer": "Mouse to owl",
+          "reason": "The owl takes in matter from its food, the mouse.",
+          "hint": "Who receives the food when the owl eats?",
+          "extend": "How could you check that idea with a different example?",
+          "selfCheck": "Show someone which detail led you to your answer.",
+          "retry": {
+            "Owl to mouse": "Who receives the food when the owl eats?",
+            "Light to owl": "Is light matter entering the owl through food?"
+          },
+          "rethink": {
+            "Owl to mouse": "Follow one bit of food from what was eaten to the eater.",
+            "Light to owl": "Find the organism the owl consumes in this model."
+          },
+          "concept": {
+            "terms": [
+              "food",
+              "matter",
+              "waste"
+            ],
+            "meaning": "An animal takes in matter when it eats. It uses some of the matter to grow and repair its body and releases some in its wastes and in gases it breathes out. A food arrow can follow matter from the organism eaten to the eater. A food model does not show every path."
+          },
+          "method": {
+            "prompt": "When food enters an animal, what has happened to some matter?",
+            "answer": "It moved from food into the animal",
+            "alternative": "It all disappeared immediately",
+            "clue": "What would you include if you were tracking all the material?",
+            "reason": "Matter enters the animal. Some can become part of its body, and some leaves again.",
+            "countercheck": "Where could some of that matter go later?",
+            "practice": {
+              "prompt": "A grasshopper eats part of a grass blade. Which direction tracks the material in that bite?",
+              "answer": "Grass to grasshopper",
+              "alternative": "Grasshopper to grass",
+              "clue": "What takes in the bite?",
+              "rethink": "Begin at the material that is being eaten.",
+              "reason": "Some matter from the grass enters the grasshopper.",
+              "aliases": {
+                "answer": [
+                  "grass to grasshopper"
+                ],
+                "alternative": [
+                  "grasshopper to grass"
+                ]
+              }
+            }
+          },
+          "figureStep": {
+            "prompt": "Which row tracks material leaving the owl without another animal eating it?",
+            "answer": "Owl to environment",
+            "alternative": "Mouse to owl",
+            "clue": "Look for an arrow that starts inside the owl.",
+            "reason": "The owl releases matter to its surroundings.",
+            "countercheck": "Why is a diagram of feeding alone incomplete?",
+            "practice": {
+              "prompt": "A mouse breathes out gas. Which way should a matter arrow point?",
+              "answer": "Mouse to air",
+              "alternative": "Air to mouse",
+              "clue": "Where does that gas go next?",
+              "rethink": "Trace one breath leaving the animal.",
+              "reason": "The exhaled gas goes from the mouse to the air.",
+              "aliases": {
+                "answer": [
+                  "mouse to air"
+                ],
+                "alternative": [
+                  "air to mouse"
+                ]
+              }
+            },
+            "label": "Read the model"
+          },
+          "transfer": "A rabbit eats clover and then releases solid waste. Which arrow adds the waste path to the model?",
+          "transferHint": "Where is the material before and after it leaves the rabbit?",
+          "transferAnswers": [
+            "rabbit to environment",
+            "rabbit to the environment",
+            "from the rabbit to the environment"
+          ],
+          "transferRetry": [
+            {
+              "values": [
+                "environment to rabbit",
+                "from the environment to the rabbit"
+              ],
+              "feedback": "Is the rabbit taking in material or letting it out in this event?",
+              "rethink": "Start where the solid matter was before it left."
+            },
+            {
+              "values": [
+                "sun to rabbit",
+                "from the sun to the rabbit"
+              ],
+              "feedback": "Does this arrow show matter being released?",
+              "rethink": "Locate the waste itself rather than the original energy source."
+            }
+          ],
+          "reasoningStep": {
+            "prompt": "Which part of the model shows that not all the food stays in the body?",
+            "answer": "An arrow for waste leaving",
+            "alternative": "An arrow adding more food",
+            "clue": "Which event tracks matter out of the animal?",
+            "reason": "Waste carries matter out of the animal and back to its surroundings.",
+            "countercheck": "Could another arrow show a gas leaving the animal?"
+          },
+          "transferMethod": {
+            "prompt": "A deer eats leaves and grows. What could happen to some matter in the leaves?",
+            "answer": "Become part of the deer",
+            "alternative": "Turn into sunlight",
+            "clue": "Which living thing took in that material?",
+            "reason": "Some matter the deer eats can become part of its body.",
+            "countercheck": "Could any of the ingested material leave again instead?"
+          },
+          "worked": "Draw rabbit to environment for matter released in waste. The clover to rabbit arrow shows matter coming in. Both are needed to describe more than the feeding step."
+        },
+        "review": {
+          "prompt": "A caterpillar eats a milkweed leaf. Which arrow tracks matter entering the caterpillar?",
+          "answer": "Milkweed to caterpillar",
+          "alternatives": [
+            "Caterpillar to milkweed",
+            "Sun to caterpillar"
+          ],
+          "hint": "Which thing gives the material?",
+          "choiceHints": {
+            "Caterpillar to milkweed": "Which thing gives the material?",
+            "Sun to caterpillar": "Does the example describe the caterpillar eating sunlight?"
+          },
+          "explanation": "Matter in the leaf can enter the caterpillar when it eats.",
+          "reasoning": {
+            "prompt": "Why does this direction fit?",
+            "answer": "Food supplies material to the eater",
+            "alternative": "Matter moves only toward plants",
+            "probe": "Could an animal take in plant matter without passing matter into a plant at that moment?",
+            "wording": {
+              "answer": [
+                "the bite goes into the caterpillar"
+              ],
+              "alternative": [
+                "material only travels into plants"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "A bird eats seeds and later leaves droppings on the ground. What does the dropping arrow show?",
+            "answer": "Matter returning to the surroundings",
+            "alternatives": [
+              "All matter staying in the bird",
+              "An animal taking in sunlight"
+            ],
+            "hint": "What came out of the bird?",
+            "choiceHints": {
+              "All matter staying in the bird": "What came out of the bird?",
+              "An animal taking in sunlight": "What specific material did the observation describe?"
+            },
+            "explanation": "The droppings carry matter out of the bird and into its environment.",
+            "reasoning": {
+              "prompt": "Where should this arrow start?",
+              "answer": "At the bird releasing the waste",
+              "alternative": "At the ground receiving the waste",
+              "probe": "Where was the material just before it was released?",
+              "wording": {
+                "answer": [
+                  "from inside the bird"
+                ],
+                "alternative": [
+                  "from the ground below the bird"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "A model has food entering a fox and waste leaving it. What other arrow could describe released matter?",
+            "answer": "Fox to air for gases breathed out",
+            "alternatives": [
+              "Sun to fox for energy only",
+              "Tree to root for minerals"
+            ],
+            "hint": "Which option would track matter leaving the fox through breathing?",
+            "choiceHints": {
+              "Sun to fox for energy only": "Which option would track matter leaving the fox through breathing?",
+              "Tree to root for minerals": "Does that example show a material leaving the fox?"
+            },
+            "explanation": "Exhaled gases are matter moving from a fox into the surrounding air.",
+            "reasoning": {
+              "prompt": "Why is the breathing arrow useful?",
+              "answer": "It includes a path missed by the feeding links",
+              "alternative": "It proves the fox gets all its matter from food",
+              "probe": "Would an animal also take in gases as it breathes?",
+              "wording": {
+                "answer": [
+                  "it adds material leaving by another route"
+                ],
+                "alternative": [
+                  "food is the only input to a fox"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "title": "Return materials to the environment",
+        "teach": "Dead leaves and animal waste contain matter. Decomposers such as fungi and bacteria break down these materials. Some of the matter becomes part of the decomposers, some returns to the soil or water, and some is released to the air. Plants can take up some of the available materials again.",
+        "try": "In a garden model, fallen leaves are broken down. Which arrow shows released materials becoming available in the soil?",
+        "check": "Breaking-down leaves to soil. The arrow follows some material from the leaves back into the environment.",
+        "alignment": {
+          "standard": "5-LS2-1 · model decomposition and matter cycling",
+          "source": "https://www2.cde.ca.gov/cacs/id/web/29041",
+          "evidence": "Draw a reusable path among dead material, its surroundings and living roots, and name a path the model omits.",
+          "gap": "Develop and revise a model that includes more than one path into air, water, soil and organisms."
+        },
+        "figure": {
+          "kind": "table",
+          "caption": "Three ways to track leaf material",
+          "columns": [
+            "Model path",
+            "What moves"
+          ],
+          "rows": [
+            [
+              "Fallen leaves → decomposers",
+              "Some matter becomes part of fungi and other decomposers."
+            ],
+            [
+              "Fallen leaves → surroundings",
+              "Some matter is released to soil, water or air as the leaves break down."
+            ],
+            [
+              "Soil water → plant",
+              "Roots take in water and dissolved minerals."
+            ]
+          ],
+          "rowHeaders": true
+        },
+        "coach": {
+          "answer": "Breaking-down leaves to soil",
+          "reason": "The arrow follows some material from the leaves back into the environment.",
+          "hint": "What are you tracking in this link: material leaving the leaves or entering a root?",
+          "extend": "How could you check that idea with a different example?",
+          "selfCheck": "Show someone which detail led you to your answer.",
+          "retry": {
+            "Soil to fallen leaves": "What are you tracking in this link: material leaving the leaves or entering a root?",
+            "Leaves to nowhere": "What happened to the leaf matter as the leaf broke down?"
+          },
+          "rethink": {
+            "Soil to fallen leaves": "Start with the material before decomposition.",
+            "Leaves to nowhere": "Name a place that might receive part of the material after the leaf shape disappears."
+          },
+          "concept": {
+            "terms": [
+              "decomposer",
+              "matter cycle",
+              "minerals"
+            ],
+            "meaning": "Dead leaves and animal waste contain matter. Decomposers such as fungi and bacteria break down these materials. Some of the matter becomes part of the decomposers, some returns to the soil or water, and some is released to the air. Plants can take up some of the available materials again."
+          },
+          "method": {
+            "prompt": "Why should a model include decomposers?",
+            "answer": "They help move matter from dead material back into the surroundings",
+            "alternative": "They make material vanish from the system",
+            "clue": "Where could the pieces go when the leaf no longer looks like a leaf?",
+            "reason": "Decomposition changes the form and location of matter. It can make some material available again.",
+            "countercheck": "What arrow could show some released matter reaching the air?",
+            "practice": {
+              "prompt": "Broken-down plant material releases minerals to the ground. Which way does a matter arrow point?",
+              "answer": "From dead plant material toward soil",
+              "alternative": "From soil toward the dead plant material",
+              "clue": "Where were those minerals before the release?",
+              "rethink": "Follow released rather than absorbed material.",
+              "reason": "Some material moves from the dead plant into the surrounding soil.",
+              "aliases": {
+                "answer": [
+                  "from dead plant material toward soil"
+                ],
+                "alternative": [
+                  "from soil toward the dead plant material"
+                ]
+              }
+            }
+          },
+          "figureStep": {
+            "prompt": "Which link could let a living plant take in some material released earlier?",
+            "answer": "Soil water to plant",
+            "alternative": "Fallen leaves to decomposers",
+            "clue": "Which link takes you from the environment into roots?",
+            "reason": "The roots can take in water and some dissolved materials.",
+            "countercheck": "Would this arrow track all plant growth materials?",
+            "practice": {
+              "prompt": "Minerals are dissolved in water near a root. Which end of your arrow shows where the minerals go during uptake?",
+              "answer": "The root",
+              "alternative": "The surrounding soil water",
+              "clue": "Where do the minerals enter?",
+              "rethink": "Trace only this moment of uptake.",
+              "reason": "The arrowhead points to the receiving root.",
+              "aliases": {
+                "answer": [
+                  "root"
+                ],
+                "alternative": [
+                  "surrounding soil water"
+                ]
+              }
+            },
+            "label": "Read the model"
+          },
+          "transfer": "After leaf litter decomposes, some dissolved minerals enter the roots of a nearby plant. Which arrow models this next step?",
+          "transferHint": "Follow a dissolved mineral from where it is to where it is taken up.",
+          "transferAnswers": [
+            "soil water to plant roots",
+            "from soil water to plant roots",
+            "water to roots"
+          ],
+          "transferRetry": [
+            {
+              "values": [
+                "roots to soil water",
+                "plant roots to soil water"
+              ],
+              "feedback": "Is the root taking in the mineral or releasing it?",
+              "rethink": "Find the point where the material started before uptake."
+            },
+            {
+              "values": [
+                "sunlight to plant roots",
+                "light to roots"
+              ],
+              "feedback": "Which arrow follows a dissolved material?",
+              "rethink": "Sunlight provides energy. Here the arrow should point along the mineral path."
+            }
+          ],
+          "reasoningStep": {
+            "prompt": "What is a different destination for matter during decomposition?",
+            "answer": "Some matter can enter the air",
+            "alternative": "All matter must stay forever in the leaves",
+            "clue": "Does a soil arrow describe every material path?",
+            "reason": "A soil arrow explains part of the story. Gases released during decomposition are another matter path.",
+            "countercheck": "Could some matter also become part of a decomposer?"
+          },
+          "transferMethod": {
+            "prompt": "A diagram shows plant to leaf litter to soil to plant. What does the loop represent?",
+            "answer": "Some material can be used again",
+            "alternative": "The same whole leaf comes back",
+            "clue": "Is the material being tracked as a whole leaf or as smaller parts?",
+            "reason": "The loop tracks some reused material. Whole leaves do not travel around the loop.",
+            "countercheck": "What other path could you add if some matter enters the air?"
+          },
+          "worked": "Some material passes from dead leaves into soil water, then into living roots. A fuller model also includes decomposers and paths to the air. The loop represents some matter being used again."
+        },
+        "review": {
+          "prompt": "A dead leaf breaks down until its shape is gone. What happened to its matter?",
+          "answer": "It moved into other parts of the system",
+          "alternatives": [
+            "It vanished from the world",
+            "All of it became a single new leaf"
+          ],
+          "hint": "Does being hard to see mean the material disappeared?",
+          "choiceHints": {
+            "It vanished from the world": "Does being hard to see mean the material disappeared?",
+            "All of it became a single new leaf": "Does the model say that every bit followed one path?"
+          },
+          "explanation": "Breaking down changes the form and location of the matter.",
+          "reasoning": {
+            "prompt": "What could a fuller model show?",
+            "answer": "Several destinations for leaf material",
+            "alternative": "A single end point where matter ceases to exist",
+            "probe": "Could different parts of a leaf take different routes after it breaks down?",
+            "wording": {
+              "answer": [
+                "the material can go to more than one place"
+              ],
+              "alternative": [
+                "it reaches a place where it simply vanishes"
+              ]
+            }
+          },
+          "alternate": {
+            "prompt": "Dissolved minerals reach a new plant. Which arrow models the uptake step?",
+            "answer": "Soil water to roots",
+            "alternatives": [
+              "Roots to soil water",
+              "Lamp to soil water"
+            ],
+            "hint": "Is the plant receiving this material?",
+            "choiceHints": {
+              "Roots to soil water": "Is the plant receiving this material?",
+              "Lamp to soil water": "Which place already contains the dissolved material?"
+            },
+            "explanation": "Roots take in the dissolved material from water in the soil.",
+            "reasoning": {
+              "prompt": "Where should the arrowhead point?",
+              "answer": "To the tissue receiving the materials",
+              "alternative": "To the place the materials just left",
+              "probe": "Would uptake be shown with the same arrow direction as release from a root?",
+              "wording": {
+                "answer": [
+                  "at the plant tissue receiving it"
+                ],
+                "alternative": [
+                  "back where the minerals came from"
+                ]
+              }
+            }
+          },
+          "extension": {
+            "prompt": "A diagram shows matter going from fallen leaves to soil and then to living roots. Which claim is supported by this loop?",
+            "answer": "Some matter can be used again",
+            "alternatives": [
+              "The whole leaf travels into the roots",
+              "Light cycles into the roots as matter"
+            ],
+            "hint": "What does the diagram track when the leaf breaks down?",
+            "choiceHints": {
+              "The whole leaf travels into the roots": "What does the diagram track when the leaf breaks down?",
+              "Light cycles into the roots as matter": "Which part of the diagram concerns material from a leaf?"
+            },
+            "explanation": "The loop follows some matter through several forms. It does not mean an entire object stays together.",
+            "reasoning": {
+              "prompt": "What could you add to show a model limitation?",
+              "answer": "A path for matter moving into the air",
+              "alternative": "A note that soil receives every bit of matter",
+              "probe": "Could decomposition release material that does not stay in the ground?",
+              "wording": {
+                "answer": [
+                  "another arrow for gases going to the air"
+                ],
+                "alternative": [
+                  "every bit of leaf must go to dirt"
+                ]
+              }
+            }
+          }
+        },
+        "practical": {
+          "title": "Draw two routes for leaf matter",
+          "intro": "Use a paper model of a garden. Test it by following parts of a leaf along two different routes.",
+          "materials": [
+            "Paper and pencil",
+            "Four scraps of paper to use as labels"
+          ],
+          "steps": [
+            "Label four places: fallen leaves, decomposers, soil water, and a plant. Draw arrows and say what each one means.",
+            "Trace a bit of material from fallen leaves through the environment to a plant. Draw a separate arrow for material reaching the air.",
+            "Ask someone to follow both routes. Add a label wherever they cannot tell what the arrow follows."
+          ],
+          "questions": [
+            "Which part of your model shows matter returning to a living plant?",
+            "What movement does your model still miss?"
+          ],
+          "table": {
+            "caption": "Check your two routes",
+            "columns": [
+              "Route",
+              "Where it starts",
+              "Where it goes"
+            ],
+            "rows": [
+              [
+                "Route 1",
+                "",
+                ""
+              ],
+              [
+                "Route 2",
+                "",
+                ""
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  }
+]

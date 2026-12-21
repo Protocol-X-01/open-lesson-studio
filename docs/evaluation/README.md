@@ -1,5 +1,7 @@
 # Teaching quality review · 15 December 2026
 
+The [upper-primary ecosystems rehearsal](primary-ecosystems.md) covers England woodland feeding links, California garden matter, and fresh questions for an observer.
+
 The [California fraction number-line rehearsal](california-fraction-lines.md) covers equal intervals, position and equivalence. Its [learner cards](california-fraction-lines-pilot.md) give fresh examples before, immediately after and on a later visit.
 
 The England community-hall course has [independent learner cards and a separate observer protocol](percentage-change-pilot.md) for original values after cuts, rises and successive changes.

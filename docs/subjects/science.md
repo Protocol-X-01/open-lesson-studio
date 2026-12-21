@@ -15,6 +15,8 @@
 - [US · California · Grade 3 · Design a magnetic rescue game](#course-ks2-grade-3-design-a-magnetic-rescue-game)
 - [England · Separate the allotment mixtures](#course-ks2-separate-the-allotment-mixtures)
 - [US · California · Keep track of matter](#course-ks2-keep-track-of-matter)
+- [England · Follow feeding links in a woodland](#course-ks2-follow-feeding-links-in-a-woodland)
+- [US · California · Follow matter through a garden](#course-ks2-follow-matter-through-a-garden)
 - [England · Test the sounds you hear](#course-ks2-test-the-sounds-you-hear)
 - [US · California · Follow energy through a toy lab](#course-ks2-follow-energy-through-a-toy-lab)
 - [Key Stage 3 · Build a particle explanation](#course-ks3)
@@ -2416,6 +2418,555 @@ What was weighed at each time?
 Ask whether water left the area measured
 
 The lower reading shows that the measured setup lost material. It gives no evidence that matter was destroyed.
+
+</details>
+
+<a name="course-ks2-follow-feeding-links-in-a-woodland"></a>
+## England · Follow feeding links in a woodland
+
+Living things, habitats and food chains
+
+<a name="course-ks2-follow-feeding-links-in-a-woodland-lesson-1"></a>
+### 1. Read a food arrow
+
+A food chain shows one route through a habitat. Start with a producer, such as a plant that makes its own food. An arrow goes from the food to the living thing that eats it. It shows the direction in which food passes.
+
+One possible bramble chain
+
+| Link | Meaning |
+| --- | --- |
+| Bramble → caterpillar | The caterpillar eats the plant. |
+| Caterpillar → great tit | The great tit eats the caterpillar. |
+
+**Try it**
+
+A caterpillar eats a bramble leaf. A great tit eats the caterpillar. Which arrow connects the first two links?
+
+- Bramble to caterpillar
+- Caterpillar to bramble
+- Great tit to bramble
+
+<details>
+<summary>Give me a hint</summary>
+
+Which one is eaten in the first link?
+
+</details>
+
+<details>
+<summary>Why does the food arrow point away from the leaf?</summary>
+
+Put a paper dot on the food. Move the dot to the organism that takes it in. Where did your dot start?
+
+Read the arrow aloud as “supplies food to”. Try that reading on a different pair before returning to the picture.
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Bramble to caterpillar. The leaf is the food. It passes from the bramble to the caterpillar.
+
+</details>
+
+**Explain your thinking**
+
+How could you check that idea with a different example?
+
+**Try it in a new situation**
+
+An aphid feeds on a rose plant, and a ladybird eats the aphid. Which arrow joins the two animals?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The rose supplies food to the aphid, and the aphid supplies food to the ladybird. Draw rose to aphid, then aphid to ladybird.
+
+</details>
+
+Why does the arrowhead face the ladybird?
+
+- It gets food from the aphid
+- It gives food to the aphid
+
+<details>
+<summary>Check this step</summary>
+
+It gets food from the aphid
+
+The ladybird receives food when it eats the aphid.
+
+</details>
+
+A robin eats a worm. Which organism starts this food arrow?
+
+- The robin
+- The worm
+
+<details>
+<summary>Check this step</summary>
+
+The worm
+
+The worm supplies food to the robin.
+
+</details>
+
+<a name="course-ks2-follow-feeding-links-in-a-woodland-lesson-2"></a>
+### 2. Spot a predator that is also prey
+
+A predator hunts and eats another animal. The animal it eats is its prey. These labels describe a feeding relationship. The same animal can be a predator on one link and prey on the next.
+
+Feeding links in a woodland model
+
+| Eater | Food |
+| --- | --- |
+| Caterpillar | Oak leaf |
+| Blue tit | Caterpillar |
+| Sparrowhawk | Blue tit |
+
+**Try it**
+
+A blue tit eats a caterpillar. A sparrowhawk eats the blue tit. Which animal is both predator and prey in this chain?
+
+- The blue tit
+- The caterpillar
+- The sparrowhawk
+
+<details>
+<summary>Give me a hint</summary>
+
+Which animal takes the caterpillar in this chain?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+The blue tit. It eats one animal and is eaten by another.
+
+</details>
+
+**Explain your thinking**
+
+How could you check that idea with a different example?
+
+**Try it in a new situation**
+
+A spider catches a fly. A wren eats the spider. Which animal is the predator on one link and prey on the next?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The spider is a predator of the fly and prey for the wren. In another link its role could be different.
+
+</details>
+
+What makes the spider prey in this chain?
+
+- It catches the fly
+- The wren eats it
+
+<details>
+<summary>Check this step</summary>
+
+The wren eats it
+
+The spider is prey on the link where the wren eats it.
+
+</details>
+
+A beetle eats a slug and a bird eats the beetle. What is the beetle on the final link?
+
+- Predator of the bird
+- Prey to the bird
+
+<details>
+<summary>Check this step</summary>
+
+Prey to the bird
+
+The beetle is prey on this link because the bird eats it.
+
+</details>
+
+<a name="course-ks2-follow-feeding-links-in-a-woodland-lesson-3"></a>
+### 3. Check what changed in a habitat
+
+Habitats provide things living organisms need, such as shelter and food. A change can affect these resources. A count tells us how many animals we saw under those conditions. To make a stronger comparison, look more than once and keep the timing and search method similar.
+
+Two invented butterfly observations
+
+| Observation | Count in ten minutes |
+| --- | --- |
+| Before cutting at 10 am | 7 seen |
+| After cutting at 10 am | 2 seen |
+
+**Try it**
+
+After a garden strip is cut, two butterflies are seen there instead of seven. Which next step helps check whether the difference lasts?
+
+- Count only beside a different fence
+- Decide the butterflies are all gone
+- Repeat both counts in the same way
+
+<details>
+<summary>Give me a hint</summary>
+
+Would a new place help you compare the same patch over time?
+
+</details>
+
+**Compare two short habitat watches**
+
+Use a window or a safe path with a grown-up if needed. Watch without touching animals or changing their habitat.
+
+**What you need**
+
+- Paper and pencil
+- A timer
+- One place you can watch safely
+
+**Plan and measure**
+
+1. Choose a small patch and record the time and weather.
+2. Watch the same area for five minutes on two visits. Count animals you recognise, or record a clear description.
+3. Write one thing you saw and one thing you cannot tell from the counts.
+
+Two observations of the same patch
+
+| Visit | Weather and time | What you saw |
+| --- | --- | --- |
+| First |  |  |
+| Second |  |  |
+
+**Explain your evidence**
+
+1. What changed between visits?
+2. What could you keep the same on another visit?
+
+<details>
+<summary>Check your thinking</summary>
+
+Repeat both counts in the same way. Matching the way you look makes it easier to compare the observations.
+
+</details>
+
+**Explain your thinking**
+
+How could you check that idea with a different example?
+
+**Try it in a new situation**
+
+A hedge loses some cover. A single ten-minute watch records fewer birds than before. What should you do next?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Repeat the same short watch on several days and record conditions. A lasting pattern is stronger evidence than one count, but it does not isolate the cause.
+
+</details>
+
+Why repeat a ten-minute watch rather than lengthen a single visit?
+
+- One long visit proves what caused it
+- Repeat visits can show whether the pattern lasts
+
+<details>
+<summary>Check this step</summary>
+
+Repeat visits can show whether the pattern lasts
+
+Repeated comparable counts can show whether the difference is consistent, while several factors might still explain it.
+
+</details>
+
+A quieter day follows a windy day. Which useful note goes beside a butterfly count?
+
+- The colour of your notebook
+- Wind conditions during the watch
+
+<details>
+<summary>Check this step</summary>
+
+Wind conditions during the watch
+
+Wind conditions may affect whether butterflies fly and are seen.
+
+</details>
+
+<a name="course-ks2-follow-matter-through-a-garden"></a>
+## US · California · Follow matter through a garden
+
+5-LS1-1 and 5-LS2-1 · materials and ecosystems
+
+<a name="course-ks2-follow-matter-through-a-garden-lesson-1"></a>
+### 1. Where a plant gets its materials
+
+Plants use light to make sugars from matter that comes mainly from air and water. Light supplies energy for this process. Plants also need small amounts of minerals, which roots can take up from water. Soil can support roots, but most material for growth does not come from soil.
+
+A bean plant grown without soil
+
+| Input | What it provides |
+| --- | --- |
+| Air | Carbon dioxide used in making plant material. |
+| Water with dissolved minerals | Water and small amounts of minerals. |
+| Light | Energy for making sugars. |
+
+**Try it**
+
+A bean plant makes new leaves in water with dissolved minerals and no soil. What does that observation show?
+
+- Light turned into all the new matter
+- New leaves can grow without soil
+- Plants need no minerals
+
+<details>
+<summary>Give me a hint</summary>
+
+Which part of the setup supplies energy? Which parts contain matter?
+
+</details>
+
+<details>
+<summary>Does light turn into plant matter?</summary>
+
+Draw two columns, materials and energy. Trace one thing roots take in and one thing a leaf receives from a lamp. Which column would you put each in?
+
+Imagine the plant grew with its roots in water containing minerals. What would that observation tell you about soil, and what would you still need to measure?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+New leaves can grow without soil. The plant grew even though no soil was present. One observation alone does not tell us how much material came from air or water.
+
+</details>
+
+**Explain your thinking**
+
+How could you check that idea with a different example?
+
+**Try it in a new situation**
+
+A simulated dry-mass record shows 8 grams of new plant matter and just 1 gram less dry soil. What does a comparison support?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+The recorded soil loss of 1 gram cannot account for 8 grams of new plant dry matter by itself. Air and water provide most material for growth. Light supplies energy and is a different part of the model.
+
+</details>
+
+What does the record leave uncertain?
+
+- How much came from each source
+- Whether eight is larger than one
+
+<details>
+<summary>Check this step</summary>
+
+How much came from each source
+
+The numbers make soil loss alone an insufficient explanation. They do not measure the air and water contributions separately.
+
+</details>
+
+In another garden model, a lamp powers plant growth. Which arrow should show energy entering?
+
+- Dry soil to lamp
+- Lamp light to plant
+
+<details>
+<summary>Check this step</summary>
+
+Lamp light to plant
+
+Light carries energy from the lamp to the plant.
+
+</details>
+
+<a name="course-ks2-follow-matter-through-a-garden-lesson-2"></a>
+### 2. Follow matter in food
+
+An animal takes in matter when it eats. It uses some of the matter to grow and repair its body and releases some in its wastes and in gases it breathes out. A food arrow can follow matter from the organism eaten to the eater. A food model does not show every path.
+
+Follow an acorn’s materials
+
+| Path | What the model follows |
+| --- | --- |
+| Oak → mouse | Some matter in an acorn enters the mouse. |
+| Mouse → owl | Some matter in the mouse enters the owl. |
+| Owl → environment | Some matter leaves again in waste or exhaled gases. |
+
+**Try it**
+
+A mouse eats an acorn. An owl later eats the mouse. Which arrow tracks matter moving into the owl in this model?
+
+- Light to owl
+- Mouse to owl
+- Owl to mouse
+
+<details>
+<summary>Give me a hint</summary>
+
+Who receives the food when the owl eats?
+
+</details>
+
+<details>
+<summary>Check your thinking</summary>
+
+Mouse to owl. The owl takes in matter from its food, the mouse.
+
+</details>
+
+**Explain your thinking**
+
+How could you check that idea with a different example?
+
+**Try it in a new situation**
+
+A rabbit eats clover and then releases solid waste. Which arrow adds the waste path to the model?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Draw rabbit to environment for matter released in waste. The clover to rabbit arrow shows matter coming in. Both are needed to describe more than the feeding step.
+
+</details>
+
+Which part of the model shows that not all the food stays in the body?
+
+- An arrow adding more food
+- An arrow for waste leaving
+
+<details>
+<summary>Check this step</summary>
+
+An arrow for waste leaving
+
+Waste carries matter out of the animal and back to its surroundings.
+
+</details>
+
+A deer eats leaves and grows. What could happen to some matter in the leaves?
+
+- Become part of the deer
+- Turn into sunlight
+
+<details>
+<summary>Check this step</summary>
+
+Become part of the deer
+
+Some matter the deer eats can become part of its body.
+
+</details>
+
+<a name="course-ks2-follow-matter-through-a-garden-lesson-3"></a>
+### 3. Return materials to the environment
+
+Dead leaves and animal waste contain matter. Decomposers such as fungi and bacteria break down these materials. Some of the matter becomes part of the decomposers, some returns to the soil or water, and some is released to the air. Plants can take up some of the available materials again.
+
+Three ways to track leaf material
+
+| Model path | What moves |
+| --- | --- |
+| Fallen leaves → decomposers | Some matter becomes part of fungi and other decomposers. |
+| Fallen leaves → surroundings | Some matter is released to soil, water or air as the leaves break down. |
+| Soil water → plant | Roots take in water and dissolved minerals. |
+
+**Try it**
+
+In a garden model, fallen leaves are broken down. Which arrow shows released materials becoming available in the soil?
+
+- Breaking-down leaves to soil
+- Leaves to nowhere
+- Soil to fallen leaves
+
+<details>
+<summary>Give me a hint</summary>
+
+What are you tracking in this link: material leaving the leaves or entering a root?
+
+</details>
+
+**Draw two routes for leaf matter**
+
+Use a paper model of a garden. Test it by following parts of a leaf along two different routes.
+
+**What you need**
+
+- Paper and pencil
+- Four scraps of paper to use as labels
+
+**Plan and measure**
+
+1. Label four places: fallen leaves, decomposers, soil water, and a plant. Draw arrows and say what each one means.
+2. Trace a bit of material from fallen leaves through the environment to a plant. Draw a separate arrow for material reaching the air.
+3. Ask someone to follow both routes. Add a label wherever they cannot tell what the arrow follows.
+
+Check your two routes
+
+| Route | Where it starts | Where it goes |
+| --- | --- | --- |
+| Route 1 |  |  |
+| Route 2 |  |  |
+
+**Explain your evidence**
+
+1. Which part of your model shows matter returning to a living plant?
+2. What movement does your model still miss?
+
+<details>
+<summary>Check your thinking</summary>
+
+Breaking-down leaves to soil. The arrow follows some material from the leaves back into the environment.
+
+</details>
+
+**Explain your thinking**
+
+How could you check that idea with a different example?
+
+**Try it in a new situation**
+
+After leaf litter decomposes, some dissolved minerals enter the roots of a nearby plant. Which arrow models this next step?
+
+<details>
+<summary>Compare with a worked example</summary>
+
+Some material passes from dead leaves into soil water, then into living roots. A fuller model also includes decomposers and paths to the air. The loop represents some matter being used again.
+
+</details>
+
+What is a different destination for matter during decomposition?
+
+- All matter must stay forever in the leaves
+- Some matter can enter the air
+
+<details>
+<summary>Check this step</summary>
+
+Some matter can enter the air
+
+A soil arrow explains part of the story. Gases released during decomposition are another matter path.
+
+</details>
+
+A diagram shows plant to leaf litter to soil to plant. What does the loop represent?
+
+- Some material can be used again
+- The same whole leaf comes back
+
+<details>
+<summary>Check this step</summary>
+
+Some material can be used again
+
+The loop tracks some reused material. Whole leaves do not travel around the loop.
 
 </details>
 
