@@ -1203,6 +1203,9 @@ def secondary_classroom():
         press('Year 4' if england else 'Grade 4')
         press('course-subject')
         press('Science')
+        if england:
+            press('course-picker')
+            press('Test the sounds you hear')
         press('1. Find what is vibrating' if england else '1. Compare two runs of the same cart')
         if args.stage_investigation_reader:
             press('My notebook & printing',up=True)
