@@ -10,7 +10,18 @@
   const path = id('course-path');
   const sharedPictureCourse = item => item?.stage === 'early' && !item.path &&
     item.lessons.every(lesson=>lesson.picture);
-  const inPath = item => !path.value || item.path === path.value || sharedPictureCourse(item);
+  const depthSubjects = new Set(['Mathematics','Computing','Science','Physics','Chemistry','Biology']);
+  const sharedDepth = item => !item?.path && depthSubjects.has(item?.subject);
+  const inPath = item => !path.value || item.path === path.value || sharedPictureCourse(item) || sharedDepth(item);
+  const narrators = {
+    england: {Mathematics:'Alex', English:'Samira', Science:'Anika', Computing:'Robin', Physics:'Anika', Chemistry:'Anika', Biology:'Anika'},
+    us: {Mathematics:'Maya', English:'Elena', Science:'Daniel', Computing:'Rafael', Physics:'Daniel', Chemistry:'Daniel', Biology:'Daniel'}
+  };
+  function courseNarrator(course) {
+    if (!course) return '';
+    if (course.narrator) return course.narrator;
+    return narrators[path.value]?.[course.subject] || '';
+  }
   const courseYear = item => item.year || stageNames[item.stage];
   // A stage can contain several years. Keep the underlying stage key for
   // notebooks, translations and links, and use the year only in this picker.
@@ -29,7 +40,7 @@
   const dirty = () => window.studioNotebooks.markDirty();
   function buildStageOptions() {
     id('path-description').textContent = path.value
-      ? 'Choose a year or grade for regional lessons. Both curricula include the same early science and physics pictures with their selected accent.'
+      ? 'School lessons follow this curriculum. Post-16, undergraduate and master’s Computing, Mathematics and Sciences stay in the list, taught at a distance in this curriculum’s accent.'
       : 'Choose England or US for distinct courses with teacher feedback. The full library includes all stages and subjects.';
     const wanted = stage.value;
     stage.replaceChildren();
@@ -1864,7 +1875,7 @@
   }
   function markCourseLanguage(course) {
     const guidedLanguage = window.studioLocale.englishVoice();
-    const language = window.studioLocale.courseLanguage(course.path) || (sharedPictureCourse(course) ? guidedLanguage : '');
+    const language = window.studioLocale.courseLanguage(course?.path) || guidedLanguage;
     for (const name of ['course-title', 'course-overview', 'course-steps', 'course-lesson']) {
       window.studioLocale.markLanguage(id(name), language);
     }
@@ -1884,8 +1895,12 @@
     id('course-position').textContent = 'Lesson ' + (currentStep + 1) + ' of ' + course.lessons.length;
     id('course-lesson-title').textContent = localize(lesson.title);
     const narrator = id('course-narrator');
-    narrator.hidden = !course.narrator;
-    narrator.textContent = course.narrator ? 'Lesson recording with ' + course.narrator + '.' : '';
+    const narratorName = courseNarrator(course);
+    const accent = path.value === 'england' ? 'British' : path.value === 'us' ? 'American' : '';
+    narrator.hidden = !narratorName;
+    narrator.textContent = !narratorName ? '' : course.narrator
+      ? 'Distance lesson with ' + narratorName + (accent ? '. ' + accent + ' voice.' : '.')
+      : 'Distance lesson with ' + narratorName + (accent ? ', in a ' + accent + ' voice.' : '.');
     if (lesson.picture) identifyTeacher();
     window.studioPictures(lesson.picture, tutorContext(course,currentStep).subject);
     const shadowModel = id('shadow-model');
@@ -2233,6 +2248,6 @@
     dirty();
   }
   window.addEventListener('pagehide', () => id('practical-measurements').querySelector('form')?.reset());
-  window.studioLibrary = {scienceExperiment,renderFigure,renderPractical,reflectedBead,openCourse,snapshot,restore,setStage,alignReader,currentCourse,tutorContext,storyBookmark,
+  window.studioLibrary = {scienceExperiment,renderFigure,renderPractical,reflectedBead,openCourse,snapshot,restore,setStage,alignReader,currentCourse,courseNarrator,tutorContext,storyBookmark,
     usedHelp:() => supported || id('course-check').open};
 })();

@@ -2,7 +2,7 @@
 
 An offline classroom for families and independent learners, from first sounds and counting to master’s-level projects. Everything through diploma level — GCSE, A-level and the US high school diploma — is free. The current university courses are free too.
 
-**[▶ Open the live classroom](https://protocol-x-01.github.io/open-lesson-studio/)** · [Open the classroom showcase](showcase/README.md) · [🔊 Hear the teachers](showcase/README.md#hear-the-teachers) · [Teach and answer out loud](docs/spoken-lessons.md) · [Browse every subject](docs/subjects.md) · [Privacy](privacy.html)
+**[▶ Open the live classroom](https://protocol-x-01.github.io/open-lesson-studio/)** · [Open the classroom showcase](showcase/README.md) · [🔊 Hear the teachers](showcase/README.md#hear-the-teachers) · [Teach and answer out loud](docs/spoken-lessons.md) · [Browse every subject](docs/subjects.md) · [Privacy](https://protocol-x-01.github.io/open-lesson-studio/privacy.html)
 
 [![Open Lesson Studio classroom showcase](showcase/cover.jpg)](showcase/README.md)
 
@@ -26,7 +26,7 @@ Choose **Talk to Maya** and **Count with me**. Listen to the taps, try an answer
 
 For a later check, enable **Review my learning** before a pathway lesson and choose **Save my place** afterwards. Each pathway review asks for an answer and a reason. Choose **I’m not sure. Show me why.** for a worked explanation and another chance tomorrow. The six early science and physics activities also offer picture reviews. Point to two choices or confirm each spoken choice in the voice classroom. The [classroom guide](docs/classroom.md#review-my-learning) explains what is saved.
 
-Open **School courses** and choose **England** or **US · California** under **Curriculum**. The [course map](SOURCES.md#curriculum-pathways) covers 44 short courses with 132 lessons. [See the standards and gaps for each lesson](docs/coverage.md). In England’s Year 3 science course, direct a shadow play and question the crew’s measurements. In California’s Grade 3 science course, investigate magnetic forces and design a rescue game. In Grade 5 maths, try packing a carton. If you add its side lengths, your teacher will ask you to sketch the rows. Try again, then explain how a different carton could hold the same number of cubes.
+Open **School courses** and choose **England** or **US · California** under **Curriculum**. Post-16, undergraduate and master’s Computing, Mathematics and Sciences stay in that list. England uses a British voice and California uses an American voice. The [course map](SOURCES.md#curriculum-pathways) covers 44 short courses with 132 lessons. [See the standards and gaps for each lesson](docs/coverage.md). In England’s Year 3 science course, direct a shadow play and question the crew’s measurements. In California’s Grade 3 science course, investigate magnetic forces and design a rescue game. In Grade 5 maths, try packing a carton. If you add its side lengths, your teacher will ask you to sketch the rows. Try again, then explain how a different carton could hold the same number of cubes.
 
 In **England → Year 3 → Mathematics**, compare folded paper strips, find fractions of collections and change the number of shaded tenths. In **US · California → Grade 3 → Mathematics**, cover a panel with square tiles, find a rug’s area from its rows and split an L-shaped floor in two ways. Ask “How do I start this problem?” for a clue or choose **Show me another way** for another step. Ask a question about the idea to compare two teachers’ prompts.
 

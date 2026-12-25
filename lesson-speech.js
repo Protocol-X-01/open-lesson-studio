@@ -390,9 +390,10 @@
       try {
         // The platform default may use a network service. Check each passage
         // in case the selected voice disappears while the lesson is playing.
+        const wanted = (voiceLocale || window.studioLocale.englishVoice() || '').toLowerCase();
         const voices = synth.getVoices().filter(v => v.localService === true &&
-          (voiceLocale ? v.lang.toLowerCase().replaceAll('_','-') === voiceLocale.toLowerCase() : /^en(?:[-_]|$)/i.test(v.lang)));
-        const voice = voices.find(v => v.default) || voices.find(v => /^en[-_]GB$/i.test(v.lang)) || voices[0];
+          (wanted ? v.lang.toLowerCase().replaceAll('_','-') === wanted : /^en(?:[-_]|$)/i.test(v.lang)));
+        const voice = voices.find(v => v.lang.toLowerCase().replaceAll('_','-') === wanted) || voices.find(v => v.default) || voices[0];
         if (!voice) {
           if (index) return unavailable();
           output.textContent = 'Looking for an offline English voice…';
@@ -648,7 +649,7 @@
       const measure = kind === 'course-measurement' ? '__measure_' + id('measurement-model').dataset.state : '';
       const key = 'c__' + course + '__' + path.slice(cut + 1) + measure;
       const url = studioLessonVoiceFiles[key];
-      const teacher = window.studioLibrary.currentCourse().narrator || 'Maya';
+      const teacher = window.studioLibrary.courseNarrator(window.studioLibrary.currentCourse()) || 'Maya';
       return url ? [{url,teacher}] : '';
     }
     if (kind === 'guided') {
