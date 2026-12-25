@@ -6,7 +6,7 @@ An offline classroom for families and independent learners, from first sounds an
 
 [![Open Lesson Studio classroom showcase](showcase/cover.jpg)](showcase/README.md)
 
-**[Download the offline classroom](https://protocol-x-01.github.io/open-lesson-studio/downloads/Open-Lesson-Studio-offline.zip)** · [Download the PDF slides](showcase/Open-Lesson-Studio.pdf?raw=1) · [Download the PowerPoint](showcase/Open-Lesson-Studio.pptx?raw=1) · [Native apps for Windows, Linux and Android](https://github.com/Protocol-X-01/open-lesson-studio/releases/tag/v1.0.0)
+**[Download the offline classroom](https://protocol-x-01.github.io/open-lesson-studio/downloads/Open-Lesson-Studio-offline.zip)** · [Download the PDF slides](showcase/Open-Lesson-Studio.pdf?raw=1) · [Download the PowerPoint](showcase/Open-Lesson-Studio.pptx?raw=1) · [Native apps for Windows, Linux and Android](https://github.com/Protocol-X-01/open-lesson-studio/releases/tag/v1.1.1)
 
 Extract the ZIP and open `Open-Lesson-Studio.html` in a browser. It works without an account or an internet connection. The classroom includes lesson recordings. For other text, it can use an English voice that your browser identifies as installed locally.
 
